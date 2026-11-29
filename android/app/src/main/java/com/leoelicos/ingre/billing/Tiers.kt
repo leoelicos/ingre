@@ -4,7 +4,7 @@ import com.leoelicos.ingre.BuildConfig
 
 /**
  * #314: the three tiers from #208/#312, sold as Google Play subscriptions. The product ids
- * are the same as the Stripe lookup keys and the App Store product ids.
+ * are the same as the App Store product ids and the #312 lookup keys.
  */
 enum class Tier(val productId: String, val label: String, val usdPerMonth: Int) {
     EXPLORER("ingre_explorer_monthly", "Explorer", 4),

@@ -17,12 +17,12 @@ fun UpgradeScreen() {
         Text("Upgrade", fontSize = 28.sp)
         Text("Why upgrade?", fontSize = 18.sp, modifier = Modifier.padding(top = 16.dp))
         Text(
-            "Get an extra button that opens cooking instructions for each recipe. Only 5 USD. Secure payment with Stripe.",
+            "Get an extra button that opens cooking instructions for each recipe. Only 5 USD. Secure payment with Paddle.",
             modifier = Modifier.padding(vertical = 12.dp)
         )
         Button(onClick = {}, modifier = Modifier.fillMaxWidth()) {
-            Text("Checkout with Stripe")
+            Text("Continue to checkout")
         }
-        Text("Stripe checkout is not wired on Android yet.", fontSize = 12.sp, modifier = Modifier.padding(top = 8.dp))
+        Text("Checkout is not wired on Android yet.", fontSize = 12.sp, modifier = Modifier.padding(top = 8.dp))
     }
 }
