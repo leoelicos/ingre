@@ -123,7 +123,7 @@ public final class UpgradeStarter: @unchecked Sendable {
     }
 }
 
-public let upgradeStarting = "Starting the Stripe checkout…"
+public let upgradeStarting = "Starting checkout…"
 
 /// The login mutation body, so the request can be checked without a server.
 public func loginBody(email: String, password: String) -> String {
