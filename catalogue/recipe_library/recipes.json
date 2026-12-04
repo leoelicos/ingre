@@ -4273,7 +4273,9 @@
   {
     "id": "bbq-ribs",
     "name": "BBQ ribs",
-    "name_variations": [],
+    "name_variations": [
+      "Texas BBQ ribs"
+    ],
     "description": "BBQ ribs — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "American",
     "category": "main",
@@ -4321,12 +4323,36 @@
         "kind": "opened-page",
         "verified": true,
         "note": "Barbecue ribs redirects here. The article is about ribs in general and states what American barbecue ribs are. No author or article year is printed."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Barbecue in Texas",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Barbecue_in_Texas",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Texas barbecue page names pork ribs. Central Texas style is salt and black pepper."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Franklin Barbecue menu",
+        "author": "",
+        "year": "",
+        "url": "https://franklinbbq.com/menu/",
+        "publication": "Franklin Barbecue",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Menu lists pork ribs, brisket, pork shoulder, turkey, and sausage."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened via the Barbecue ribs redirect. The page says ribs of pork, beef, lamb, and venison are a cut of meat, and that in American cuisine ribs usually refers to barbecue pork ribs, or sometimes beef ribs, served with various barbecue sauces. It says they can be roasted, grilled, fried, baked, braised, or smoked, and that slow roasting or barbecuing makes them tender. They are served as a rack torn apart by hand. No rub spices, salt, pepper, sugar, water, or oil are named, and no course category is given.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ribs (food), https://en.wikipedia.org/wiki/Ribs_(food)"
+    "authenticity_basis": "Wikipedia: Ribs (food), https://en.wikipedia.org/wiki/Ribs_(food)",
+    "restaurant_score": 1,
+    "restaurant_basis": "Franklin Barbecue, Austin. Menu lists pork ribs."
   },
   {
     "id": "blt",
@@ -29763,53 +29789,6 @@
     "authenticity_basis": "Wikipedia: Laksa, https://en.wikipedia.org/wiki/Laksa"
   },
   {
-    "id": "lamb-kebab",
-    "name": "Lamb kebab",
-    "name_variations": [],
-    "description": "Lamb kebab — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Turkish",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "lamb"
-      },
-      {
-        "ingredient_id": "pita"
-      },
-      {
-        "ingredient_id": "garlic-yogurt-or-tahini"
-      },
-      {
-        "ingredient_id": "salad"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "dairy",
-      "sesame"
-    ],
-    "sources": [
-      {
-        "title": "Lamb kebab",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Lamb kebab."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "lanzhou-beef-noodles",
     "name": "Lanzhou beef noodles",
     "name_variations": [
@@ -50011,7 +49990,9 @@
   {
     "id": "shish-kebab",
     "name": "Shish kebab",
-    "name_variations": [],
+    "name_variations": [
+      "Lamb kebab"
+    ],
     "description": "Shish kebab — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Turkish",
     "category": "main",
@@ -50048,12 +50029,23 @@
         "kind": "opened-page",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kebab",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Kebab",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Kebab article. Lamb is named as the traditional meat. Origin given as the Middle East, not one country."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shish kebab, https://en.wikipedia.org/wiki/Shish_kebab"
+    "authenticity_basis": "Wikipedia: Shish kebab, https://en.wikipedia.org/wiki/Shish_kebab. Lamb kebab folded in. The kebab page names lamb as the traditional meat."
   },
   {
     "id": "shochu",
@@ -56344,73 +56336,6 @@
     "authenticity_basis": "Wikipedia: Teriyaki, https://en.wikipedia.org/wiki/Teriyaki"
   },
   {
-    "id": "texas-bbq-ribs",
-    "name": "Texas BBQ ribs",
-    "name_variations": [],
-    "description": "Texas BBQ ribs — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "smoked-meat"
-      },
-      {
-        "ingredient_id": "dry-rub"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Texas BBQ ribs",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Texas BBQ ribs."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page is about this exact dish. English Wikipedia has no article titled Texas BBQ ribs or Texas barbecue ribs. The page Barbecue in Texas was opened and was not used: it is about Texas barbecue methods and says beef brisket, pork ribs, and sausage are common dishes, not a dish called Texas BBQ ribs. Recipe pages for Texas-style smoked beef ribs and Texas-style pork spare ribs are different preparations and were not used. No URL is recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "texas-chili",
-    "name": "Texas chili",
-    "name_variations": [],
-    "description": "Texas chili — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Texas chili",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Texas chili."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page is about this exact dish. English Wikipedia has no article titled Texas chili. The page Texan cuisine was opened and was not used: it is a survey of Texan cuisine that says Texas is known for its variation of chili con carne and then describes Texas chili in one paragraph, so the page is not about that dish. The page Chili con carne is about chili con carne and only discusses Texas-style chili as part of that broader dish, so it was not used. Recipe pages for one cook's Texas chili were not used. No URL is recorded.",
-    "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "thai-iced-tea",
     "name": "Thai iced tea",
     "name_variations": [],
@@ -58231,7 +58156,7 @@
     "name": "Tuna tartare",
     "name_variations": [],
     "description": "raw tuna dish",
-    "cuisine": "Unspecified",
+    "cuisine": "French",
     "category": "main",
     "core_ingredients": [
       {
@@ -58300,12 +58225,23 @@
         "accessed": "2026-11-30",
         "verified": true,
         "note": "TasteAtlas page for this dish. Page title: Tuna Tartare | Traditional Appetizer From Los Angeles, United States of America | TasteAtlas. Page not copied. No ingredients invented."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Steak tartare",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Steak_tartare",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Steak tartare page mentions tuna tartare as a later form, introduced in 1975 at Le Duc in Paris. Not a classical dish."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page is about this exact dish. English Wikipedia has no article titled Tuna tartare. The page Tartare was opened and was not used: it is a general preparation, and tuna tartare appears only in a list with salmon, sea bass, scallop, and shrimp. The seasonings on that page are for tartare in general, not for tuna. The page Steak tartare was opened and was not used: it is raw minced beef, and it mentions tuna tartare only as another dish to which the name is sometimes applied, naming a Paris restaurant and giving no ingredients. No URL is recorded.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Wikidata: https://www.wikidata.org/wiki/Q63956134 TasteAtlas: https://www.tasteatlas.com/tuna-tartare"
+    "authenticity_score": 3,
+    "authenticity_basis": "Named on the steak tartare page as a 1975 restaurant dish from Le Duc, Paris. Not a classical text."
   },
   {
     "id": "turkish-baklava",
@@ -325287,11 +325223,22 @@
   {
     "id": "chili-con-carne",
     "name": "Chili con carne",
-    "name_variations": [],
+    "name_variations": [
+      "Texas chili"
+    ],
     "description": "Chili con carne (Spanish: [ˈtʃili koŋ ˈkaɾne], lit. 'chili with meat'), often shortened to chili, is a spicy stew of Mexican origin containing chili peppers (sometimes in the form of chili powder), meat (usually beef), tomatoes, and beans. Other seasonings may include garlic, onions, and cumin. The types of meat and other ingredients used vary based on geographic and personal tastes. Recipes provoke disputes among aficionados, some of whom insist that the word chili...",
     "cuisine": "Unspecified",
     "category": "Unspecified",
-    "core_ingredients": [],
+    "core_ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity_note": ""
+      },
+      {
+        "ingredient_id": "chili-pepper",
+        "quantity_note": ""
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -325311,8 +325258,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of legume dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chili con carne, https://en.wikipedia.org/wiki/Chili_con_carne"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia chili con carne article names the dish, a Mexican origin, and Texas. Cuisine left blank because the page names more than one place."
   },
   {
     "id": "cocido-lebaniego",
