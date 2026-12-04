@@ -389512,36 +389512,6 @@
     "authenticity_basis": "Wikipedia: Spizzico, https://en.wikipedia.org/wiki/Spizzico"
   },
   {
-    "id": "street-food-tv-series",
-    "name": "Street Food (TV series)",
-    "name_variations": [],
-    "description": "Street Food is an American documentary that premiered on Netflix on April 26, 2019, created by David Gelb and Brian McGinn, exploring street food around the world. Archival footage is combined with face-to-face interviews and follows street food chefs and their history, which is intertwined with the big picture of how influential street food is in their native country.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Street Food (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Street_Food_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Street food. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Street Food (TV series), https://en.wikipedia.org/wiki/Street_Food_(TV_series)"
-  },
-  {
     "id": "sweet-corn-arepa",
     "name": "Sweet corn arepa",
     "name_variations": [],
@@ -423185,47 +423155,6 @@
     "authenticity_basis": "Wikipedia: If You Give a Mouse a Cookie, https://en.wikipedia.org/wiki/If_You_Give_a_Mouse_a_Cookie"
   },
   {
-    "id": "if-you-give-a-mouse-a-cookie-tv-series",
-    "name": "If You Give a Mouse a Cookie (TV series)",
-    "name_variations": [],
-    "description": "If You Give a Mouse a Cookie is an animated children's adventure comedy television series based on the 1985 book of the same name. The pilot was originally released on November 4, 2015; the series officially debuted on Amazon Video on November 7, 2017. The show was preceded by a Christmas special If You Give a Mouse a Christmas Cookie, which was released on November 24, 2016. The second season was released on September 27, 2019, with a Halloween special If You Give a...",
-    "cuisine": "American",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "If You Give a Mouse a Cookie (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/If_You_Give_a_Mouse_a_Cookie_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "If You Give a Mouse a Cookie (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q48804181",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Cookies in popular culture. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: If You Give a Mouse a Cookie (TV series), https://en.wikipedia.org/wiki/If_You_Give_a_Mouse_a_Cookie_(TV_series)"
-  },
-  {
     "id": "the-gingerdead-man",
     "name": "The Gingerdead Man",
     "name_variations": [],
@@ -423355,47 +423284,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: The Gingerbread Man (Wood musical), https://en.wikipedia.org/wiki/The_Gingerbread_Man_(Wood_musical)"
-  },
-  {
-    "id": "the-gingerbread-man-tv-series",
-    "name": "The Gingerbread Man (TV series)",
-    "name_variations": [],
-    "description": "The Gingerbread Man is a British stop motion animated children's television series about a gingerbread man and his friends who come to life on a kitchen dresser after the household’s occupants, known as the Big Ones, have gone to sleep. The series was written by David Wood, adapted from his two-act musical play The Gingerbread Man, which premiered in 1976 at the Towngate Theatre in Basildon, Essex, and went on to great international success. The play is inspired by \"The...",
-    "cuisine": "British",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Gingerbread Man (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Gingerbread_Man_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "The Gingerbread Man (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q7736462",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Gingerbread men. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: The Gingerbread Man (TV series), https://en.wikipedia.org/wiki/The_Gingerbread_Man_(TV_series)"
   },
   {
     "id": "the-gingerbread-man-sloane-and-rankin-musical",
@@ -453050,36 +452938,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Apfelschorle, https://en.wikipedia.org/wiki/Apfelschorle"
-  },
-  {
-    "id": "beer-garden",
-    "name": "Beer garden",
-    "name_variations": [],
-    "description": "A beer garden (German: Biergarten) is an outdoor area in which beer and food are served, typically at shared tables shaded by trees. Beer gardens originated in Bavaria, of which Munich is the capital city, in the 19th century, and remain common in Southern Germany. They are usually attached to a brewery, beer hall, pub, or restaurant.",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Beer garden",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Beer_garden",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:German cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:German cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Beer garden, https://en.wikipedia.org/wiki/Beer_garden"
   },
   {
     "id": "beer-in-germany",
@@ -523885,36 +523743,6 @@
     "authenticity_basis": "Wikipedia: Big Katsu, https://en.wikipedia.org/wiki/Big_Katsu"
   },
   {
-    "id": "blessings-tv-series",
-    "name": "Blessings (TV series)",
-    "name_variations": [],
-    "description": "Blessings (Chinese: 祖先保佑) is a time-travelling drama series produced by MediaCorp Studios and aired on MediaCorp Channel 8 starting in 2014. The show aired at 9pm on weekdays and had a repeat telecast at 8am the following day. The series stars Shaun Chen, Chen Hanwei, Yao Wenlong, Sora Ma, Yvonne Lim and Jesseca Liu as the main characters of the series. The series is producer Kwek Leng Soong's final drama series before she left MediaCorp in August 2015. A sequel,...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Blessings (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Blessings_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Blessings (TV series), https://en.wikipedia.org/wiki/Blessings_(TV_series)"
-  },
-  {
     "id": "ceylon-biscuits-limited",
     "name": "Ceylon Biscuits Limited",
     "name_variations": [],
@@ -536542,36 +536370,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: David Lebovitz, https://en.wikipedia.org/wiki/David_Lebovitz"
-  },
-  {
-    "id": "philip-khoury-chef",
-    "name": "Philip Khoury (chef)",
-    "name_variations": [],
-    "description": "Philip Khoury (born 1990) is an Australian pastry chef who specialises in plant-based desserts. From 2018 to 2025, he was Head Pastry Chef at Harrods in London. His debut book A New Way to Bake (2023) won a Fortnum & Mason Food and Drink Award, among other accolades.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Philip Khoury (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Philip_Khoury_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Pastries.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Philip Khoury (chef), https://en.wikipedia.org/wiki/Philip_Khoury_(chef)"
   },
   {
     "id": "benoit-blin",
@@ -549670,47 +549468,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Nam kaeng hua chai thao, https://en.wikipedia.org/wiki/Nam_kaeng_hua_chai_thao"
-  },
-  {
-    "id": "the-campbell-playhouse-tv-series",
-    "name": "The Campbell Playhouse (TV series)",
-    "name_variations": [],
-    "description": "The Campbell Playhouse (also known as Campbell Soundstage, TV Soundstage, and Campbell Summer Soundstage [summer hiatus only, see below]) is an American drama anthology television series that, in its various forms, originally aired on NBC from June 6, 1952, to September 3, 1954. The series was sponsored by the Campbell Soup Company.",
-    "cuisine": "American",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Campbell Playhouse (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Campbell_Playhouse_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "The Campbell Playhouse (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q18389374",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soups.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: The Campbell Playhouse (TV series), https://en.wikipedia.org/wiki/The_Campbell_Playhouse_(TV_series)"
   },
   {
     "id": "chueo-tang",
@@ -600402,36 +600159,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Crepe Runner, https://en.wikipedia.org/wiki/Crepe_Runner"
-  },
-  {
-    "id": "henry-low-chef",
-    "name": "Henry Low (chef)",
-    "name_variations": [],
-    "description": "Henry Low was a Chinese American chef at the Port Arthur Restaurant in New York City during the 1920s and 1930s, and has been credited as a possible inventor of the egg roll.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Henry Low (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Henry_Low_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Henry Low (chef), https://en.wikipedia.org/wiki/Henry_Low_(chef)"
   },
   {
     "id": "ditch-witch-food-truck",
@@ -656819,36 +656546,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Boca Burger, https://en.wikipedia.org/wiki/Boca_Burger"
-  },
-  {
-    "id": "gardenburger",
-    "name": "Gardenburger",
-    "name_variations": [],
-    "description": "Gardenburger is the brand name of a veggie burger sold in the United States. It was developed in the early 1980s by Paul Wenner, the owner of the Gardenhouse, a vegetarian restaurant in Gresham, Oregon. It is currently owned by Kellanova.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gardenburger",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gardenburger",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat substitutes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Gardenburger, https://en.wikipedia.org/wiki/Gardenburger"
   },
   {
     "id": "mock-duck",
@@ -815244,36 +814941,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fungicultura, https://es.wikipedia.org/wiki/Fungicultura"
-  },
-  {
-    "id": "guerrilla-gardening",
-    "name": "Guerrilla gardening",
-    "name_variations": [],
-    "description": "Guerrilla gardening (en inglés: jardinería de guerrilla) es el nombre de un movimiento cuyo objetivo es repensar la relación con la naturaleza en el entorno urbano. Consiste en acciones directas de jardinería realizadas por voluntarios en espacios públicos degradados o parcelas abandonadas, que va de plantar flores silvestres a crear huertos improvisados, convirtiendo así la jardinería en una acción política y ecológica.​​ Muchos de estos jardineros llevan a cabo su...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Guerrilla gardening",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Guerrilla_gardening",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Guerrilla gardening, https://es.wikipedia.org/wiki/Guerrilla_gardening"
   },
   {
     "id": "aragackij-syr",
@@ -981839,36 +981506,6 @@
     "authenticity_basis": "Wikipedia: Thai Dang, https://en.wikipedia.org/wiki/Thai_Dang"
   },
   {
-    "id": "nguyen-thi-thanh-chef",
-    "name": "Nguyễn Thị Thanh (chef)",
-    "name_variations": [],
-    "description": "Nguyễn Thị Thanh (1967 – 19 May 2025), notably known as Lunch Lady, was a Vietnamese chef and restaurateur, and the founder of the Lunch Lady food stall in Ho Chi Minh City, Vietnam. Nguyễn's restaurant rose to prominence following a feature in Anthony Bourdain's No Reservations television show in 2008.",
-    "cuisine": "Vietnamese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Nguyễn Thị Thanh (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Thanh_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Vietnamese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nguyễn Thị Thanh (chef), https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Thanh_(chef)"
-  },
-  {
     "id": "uyen-luu",
     "name": "Uyen Luu",
     "name_variations": [],
@@ -981927,36 +981564,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Curcuma sixsensesensis, https://en.wikipedia.org/wiki/Curcuma_sixsensesensis"
-  },
-  {
-    "id": "david-thompson-chef",
-    "name": "David Thompson (chef)",
-    "name_variations": [],
-    "description": "David Thompson (born 29 March 1960 in Sydney, Australia) is an Australian chef, restaurateur and cookery writer, known for his expertise in Thai cuisine. His restaurant Nahm, opened in London in 2001, was the first Thai restaurant to receive a Michelin star. Nahm Bangkok remained on the World's 50 Best Restaurants list for seven consecutive years. The British food writer Grace Dent wrote that Thompson \"changed the face of Thai food in the UK\".",
-    "cuisine": "Thai",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "David Thompson (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/David_Thompson_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Thai cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: David Thompson (chef), https://en.wikipedia.org/wiki/David_Thompson_(chef)"
   },
   {
     "id": "hook-and-ladder-house-no-5-detroit-fire-department-repair-shop",
@@ -982647,36 +982254,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Austin Bush, https://en.wikipedia.org/wiki/Austin_Bush"
-  },
-  {
-    "id": "luke-farrell-chef",
-    "name": "Luke Farrell (chef)",
-    "name_variations": [],
-    "description": "Luke Farrell is a British chef and restaurateur. Farrell operates four restaurants in London specializing in Southeast Asian cuisines, including Plaza Khao Gaeng and Speedboat Bar (Thai), Viet Populaire (Vietnamese), and Bebek!Bebek! (Indonesian). Plaza Khao Gaeng is inspired by the traditional rice-curry shops of Southern Thailand. Speedboat Bar serves dishes from Bangkok's Chinatown. Farrell also operates three tropical greenhouses growing speciality Asian produce and...",
-    "cuisine": "Thai",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Luke Farrell (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Luke_Farrell_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Thai cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Luke Farrell (chef), https://en.wikipedia.org/wiki/Luke_Farrell_(chef)"
   },
   {
     "id": "pichaya-soontornyanakij",
@@ -993719,36 +993296,6 @@
     "authenticity_basis": "Wikipedia: Svagdricka, https://en.wikipedia.org/wiki/Svagdricka"
   },
   {
-    "id": "magnus-nilsson-chef",
-    "name": "Magnus Nilsson (chef)",
-    "name_variations": [],
-    "description": "Magnus Nilsson (born 28 November 1983) is a Swedish chef who was head chef at the restaurant Fäviken in Sweden until it closed in December 2019. He had previously worked at L'Astrance and L'Arpège in France, before moving onto Fäviken in 2008, which was ranked the 57th best restaurant in the world and won two Michelin stars in 2016.",
-    "cuisine": "Swedish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Magnus Nilsson (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Magnus_Nilsson_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Swedish cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Magnus Nilsson (chef), https://en.wikipedia.org/wiki/Magnus_Nilsson_(chef)"
-  },
-  {
     "id": "mikael-jonsson",
     "name": "Mikael Jonsson",
     "name_variations": [],
@@ -999123,36 +998670,6 @@
     "authenticity_basis": "Wikipedia: Healthy Cravings, https://en.wikipedia.org/wiki/Healthy_Cravings"
   },
   {
-    "id": "word-of-mouth-tv-program",
-    "name": "Word of Mouth (TV program)",
-    "name_variations": [],
-    "description": "Word of Mouth is a Philippine television cooking show broadcast by Q. Hosted by Sandy Daza and Patty Loanzon, it premiered in 2009.",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Word of Mouth (TV program)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Word_of_Mouth_(TV_program)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Filipino cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Word of Mouth (TV program), https://en.wikipedia.org/wiki/Word_of_Mouth_(TV_program)"
-  },
-  {
     "id": "dumaguete-academy-for-culinary-arts",
     "name": "Dumaguete Academy for Culinary Arts",
     "name_variations": [],
@@ -999181,36 +998698,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Dumaguete Academy for Culinary Arts, https://en.wikipedia.org/wiki/Dumaguete_Academy_for_Culinary_Arts"
-  },
-  {
-    "id": "quickfire-tv-program",
-    "name": "Quickfire (TV program)",
-    "name_variations": [],
-    "description": "Quickfire: 10-Minute Kitchen Wonders is a Philippine television cooking show television program broadcast by Q and GMA News TV. Hosted by Rosebud Benitez, it premiered on May 5, 2008. The show concluded on June 29, 2012.",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Quickfire (TV program)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Quickfire_(TV_program)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Filipino cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Quickfire (TV program), https://en.wikipedia.org/wiki/Quickfire_(TV_program)"
   },
   {
     "id": "idol-sa-kusina",
@@ -999931,36 +999418,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cuisine of Karachi, https://en.wikipedia.org/wiki/Cuisine_of_Karachi"
-  },
-  {
-    "id": "mehboob-khan-chef",
-    "name": "Mehboob Khan (chef)",
-    "name_variations": [],
-    "description": "Mehboob Khan better known as Chef Mehboob is a Pakistani chef, a television personality and a cooking expert. He is known for his cooking shows Zauq Zindagi and Good Healthy Life on ARY Zauq. He is also an author of cookbook Food for Life. He served as a Judge in cooking competition MasterChef Pakistan.",
-    "cuisine": "Pakistani",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mehboob Khan (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mehboob_Khan_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Pakistani cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mehboob Khan (chef), https://en.wikipedia.org/wiki/Mehboob_Khan_(chef)"
   },
   {
     "id": "sikander-rizvi",
@@ -1002543,36 +1002000,6 @@
     "authenticity_basis": "Wikipedia: Serpa cheese, https://en.wikipedia.org/wiki/Serpa_cheese"
   },
   {
-    "id": "nuno-mendes-chef",
-    "name": "Nuno Mendes (chef)",
-    "name_variations": [],
-    "description": "Nuno Mendes (born 1973) is a London-based Portuguese chef, former executive chef at Chiltern Firehouse, London.",
-    "cuisine": "Portuguese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Nuno Mendes (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Nuno_Mendes_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Portuguese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nuno Mendes (chef), https://en.wikipedia.org/wiki/Nuno_Mendes_(chef)"
-  },
-  {
     "id": "jose-avillez",
     "name": "José Avillez",
     "name_variations": [],
@@ -1004493,36 +1003920,6 @@
     "authenticity_basis": "Wikipedia: Benjamin Parth, https://en.wikipedia.org/wiki/Benjamin_Parth"
   },
   {
-    "id": "arno-schmidt-chef",
-    "name": "Arno Schmidt (chef)",
-    "name_variations": [],
-    "description": "Arno Schmidt (born c. 1931) is an Austrian chef and food critic and writer.",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Arno Schmidt (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Arno_Schmidt_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Austrian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Arno Schmidt (chef), https://en.wikipedia.org/wiki/Arno_Schmidt_(chef)"
-  },
-  {
     "id": "nora-pouillon",
     "name": "Nora Pouillon",
     "name_variations": [],
@@ -1004643,36 +1004040,6 @@
     "authenticity_basis": "Wikipedia: Goldener Adler, https://en.wikipedia.org/wiki/Goldener_Adler"
   },
   {
-    "id": "hotel-stein",
-    "name": "Hotel Stein",
-    "name_variations": [],
-    "description": "Hotel Stein is the oldest hotel in Salzburg, Austria founded in 1399. In 2001 the businessman Haythem Al Wazzan bought the hotel and made the complete renovation. Salzburg architects Michael Strobl and Christian Prasser planned the general renovation made in 2016 and in 2017 the hotel reopened as a 4-star one.",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hotel Stein",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hotel_Stein",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Austrian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hotel Stein, https://en.wikipedia.org/wiki/Hotel_Stein"
-  },
-  {
     "id": "schremser",
     "name": "Schremser",
     "name_variations": [],
@@ -1004731,36 +1004098,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Moserhof, https://en.wikipedia.org/wiki/Moserhof"
-  },
-  {
-    "id": "hotel-krone",
-    "name": "Hotel Krone",
-    "name_variations": [],
-    "description": "Hotel Krone is a traditional hotel in Matrei am Brenner, Austria founded in 1447. The hotel building has a more than 1000 years history and always was in family ownership.",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hotel Krone",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hotel_Krone",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Austrian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hotel Krone, https://en.wikipedia.org/wiki/Hotel_Krone"
   },
   {
     "id": "kasestrasse-bregenzerwald",
@@ -1005451,36 +1004788,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Casa Zoraya, https://en.wikipedia.org/wiki/Casa_Zoraya"
-  },
-  {
-    "id": "pablo-alarcon-actor",
-    "name": "Pablo Alarcón (actor)",
-    "name_variations": [],
-    "description": "Rodolfo Francisco Marabotto (born September 9, 1945), better known as Pablo Alarcón, is an Argentine actor. In 1990 he performed in the Off-Off-Broadway production Amazonia.",
-    "cuisine": "Argentine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pablo Alarcón (actor)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pablo_Alarc%C3%B3n_(actor)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Argentine cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pablo Alarcón (actor), https://en.wikipedia.org/wiki/Pablo_Alarc%C3%B3n_(actor)"
   },
   {
     "id": "argentine-wine",
@@ -1006861,36 +1006168,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kweilin Street Night Market, https://en.wikipedia.org/wiki/Kweilin_Street_Night_Market"
-  },
-  {
-    "id": "magic-chef-tv-series",
-    "name": "Magic Chef (TV series)",
-    "name_variations": [],
-    "description": "Magic Chef is a 2005 Hong Kong comedy-drama television series co-produced and distributed by Universe Entertainment and starring Gallen Lo, Francis Ng and Dicky Cheung as three brothers who work together to revive their family business of selling Wonton noodles after being framed by a rival.",
-    "cuisine": "Cantonese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Magic Chef (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Magic_Chef_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Cantonese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Magic Chef (TV series), https://en.wikipedia.org/wiki/Magic_Chef_(TV_series)"
   },
   {
     "id": "tacho",
@@ -1036209,36 +1035486,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pepe Rodríguez (cocinero), https://es.wikipedia.org/wiki/Pepe_Rodr%C3%ADguez_(cocinero)"
-  },
-  {
-    "id": "este-hotel-es-un-infierno",
-    "name": "Este hotel es un infierno",
-    "name_variations": [],
-    "description": "Este hotel es un infierno fue un programa de televisión español de telerrealidad presentado por el empresario español Kike Sarasola, emitido los lunes a las 21:45 en DKiss, (anteriormente en DMAX). El espacio es una adaptación del programa homónimo angloparlante, Hotel hell, presentado por el británico Gordon Ramsay, con versión para el Reino Unido originalmente y Estados Unidos de América.​",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Este hotel es un infierno",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Este_hotel_es_un_infierno",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Este hotel es un infierno, https://es.wikipedia.org/wiki/Este_hotel_es_un_infierno"
   },
   {
     "id": "campero-malagueno",
@@ -1081526,36 +1080773,6 @@
     "authenticity_basis": "Wikipedia: Chinese Food in Minutes, https://en.wikipedia.org/wiki/Chinese_Food_in_Minutes"
   },
   {
-    "id": "peter-chang-chef",
-    "name": "Peter Chang (chef)",
-    "name_variations": [],
-    "description": "Peter Chang (simplified Chinese: 张鹏亮; traditional Chinese: 張鵬亮) is a Chinese chef specializing in Sichuan cuisine who is known for his restaurants in Virginia and other states in the Southeastern United States.",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Peter Chang (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Peter_Chang_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Chinese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Peter Chang (chef), https://en.wikipedia.org/wiki/Peter_Chang_(chef)"
-  },
-  {
     "id": "velveting",
     "name": "Velveting",
     "name_variations": [],
@@ -1085306,36 +1084523,6 @@
     "authenticity_basis": "Wikipedia: Kunal Kapur, https://en.wikipedia.org/wiki/Kunal_Kapur"
   },
   {
-    "id": "vivek-singh-chef",
-    "name": "Vivek Singh (chef)",
-    "name_variations": [],
-    "description": "Vivek Singh (born 6 May 1971) is an Indian celebrity chef and restaurateur. He is the CEO and Executive Chef of five London-based restaurants specializing in modern Indian cuisine. Singh makes regular appearances on BBC's Saturday Kitchen, and has been featured on Madhur Jaffrey's Curry Nation, At Home with Rachel Allen, My Kitchen Rules UK and various NDTV Good Times programs.",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vivek Singh (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vivek_Singh_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Indian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vivek Singh (chef), https://en.wikipedia.org/wiki/Vivek_Singh_(chef)"
-  },
-  {
     "id": "amrita-raichand",
     "name": "Amrita Raichand",
     "name_variations": [],
@@ -1088066,36 +1087253,6 @@
     "authenticity_basis": "Wikipedia: Amit Puri, https://en.wikipedia.org/wiki/Amit_Puri"
   },
   {
-    "id": "raghavan-iyer-chef",
-    "name": "Raghavan Iyer (chef)",
-    "name_variations": [],
-    "description": "Raghavan Ramachandran Iyer (April 21, 1961 – March 31, 2023) was an Indian-born American chef and author. His series of cookbooks and guides to Indian cooking, beginning with Betty Crocker's Indian Home Cooking in 2001, introduced many Americans to the cuisine. He earned praise for accessibility and controversy for straying from tradition for his embrace of simplified ingredients such as curry powder.",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Raghavan Iyer (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Raghavan_Iyer_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Indian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Raghavan Iyer (chef), https://en.wikipedia.org/wiki/Raghavan_Iyer_(chef)"
-  },
-  {
     "id": "lata-tondon",
     "name": "Lata Tondon",
     "name_variations": [],
@@ -1089384,36 +1088541,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Jeeravan Masala, https://en.wikipedia.org/wiki/Jeeravan_Masala"
-  },
-  {
-    "id": "vijay-kumar-chef",
-    "name": "Vijay Kumar (chef)",
-    "name_variations": [],
-    "description": "Vijay Kumar (circa 1981) is an Indian chef based in New York City. Kumar is a James Beard Award winner and was named the Best Chef for New York State in 2025. Kumar is known for his Tamil cuisine. His restaurant Semma has one Michelin star.",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vijay Kumar (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vijay_Kumar_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Indian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vijay Kumar (chef), https://en.wikipedia.org/wiki/Vijay_Kumar_(chef)"
   },
   {
     "id": "chintan-pandya",
@@ -1093134,36 +1092261,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Nouveau, https://en.wikipedia.org/wiki/Nouveau"
-  },
-  {
-    "id": "laurent-gras-chef",
-    "name": "Laurent Gras (chef)",
-    "name_variations": [],
-    "description": "Laurent Gras (born May 3, 1965, in Antibes, France) is a French-born chef currently living and working in the United States.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Laurent Gras (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Laurent_Gras_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Laurent Gras (chef), https://en.wikipedia.org/wiki/Laurent_Gras_(chef)"
   },
   {
     "id": "paul-haeberlin",
@@ -1096946,36 +1096043,6 @@
     "authenticity_basis": "Wikipedia: Christian Constant, https://en.wikipedia.org/wiki/Christian_Constant"
   },
   {
-    "id": "guy-martin-chef",
-    "name": "Guy Martin (chef)",
-    "name_variations": [],
-    "description": "Guy Martin (born 3 February 1957) is a French chef who earned three stars from the Guide Michelin. He is currently working the restaurant Le Grand Véfour in Paris.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Guy Martin (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Guy_Martin_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Guy Martin (chef), https://en.wikipedia.org/wiki/Guy_Martin_(chef)"
-  },
-  {
     "id": "bottega-louie",
     "name": "Bottega Louie",
     "name_variations": [],
@@ -1097154,36 +1096221,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Jean Baptiste Molinari, https://en.wikipedia.org/wiki/Jean_Baptiste_Molinari"
-  },
-  {
-    "id": "hotel-de-france-le-mans-la-chartre-sur-le-loir",
-    "name": "Hotel de France (Le Mans / La Chartre sur le Loir)",
-    "name_variations": [],
-    "description": "The Hotel de France is a historic hotel in the centre of the town of La Chartre Sur Le Loir. The 22 room hotel, with its Art Deco facade, is located at 20, Place de la République, 27 miles south of Le Mans. It is famous for its long association with the drivers, teams and cars of the Le Mans 24 Hours race.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hotel de France (Le Mans / La Chartre sur le Loir)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hotel_de_France_(Le_Mans_/_La_Chartre_sur_le_Loir)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hotel de France (Le Mans / La Chartre sur le Loir), https://en.wikipedia.org/wiki/Hotel_de_France_(Le_Mans_/_La_Chartre_sur_le_Loir)"
   },
   {
     "id": "philippe-legendre",
@@ -1098536,36 +1097573,6 @@
     "authenticity_basis": "Wikipedia: Ancienne Douane, Colmar, https://en.wikipedia.org/wiki/Ancienne_Douane,_Colmar"
   },
   {
-    "id": "emile-bernard-chef",
-    "name": "Émile Bernard (chef)",
-    "name_variations": [],
-    "description": "Émile Bernard (5 April 1826 – 31 August 1897) was a French chef best known as joint author of a recipe book, La Cuisine Classique, which became a classic of French cuisine.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Émile Bernard (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/%C3%89mile_Bernard_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Émile Bernard (chef), https://en.wikipedia.org/wiki/%C3%89mile_Bernard_(chef)"
-  },
-  {
     "id": "bruno-goussault",
     "name": "Bruno Goussault",
     "name_variations": [],
@@ -1099796,36 +1098803,6 @@
     "authenticity_basis": "Wikipedia: Champagne Mailly, https://en.wikipedia.org/wiki/Champagne_Mailly"
   },
   {
-    "id": "corey-lee-chef",
-    "name": "Corey Lee (chef)",
-    "name_variations": [],
-    "description": "Corey Lee (born 1977) is a Korean-American chef and restaurateur based in San Francisco. In 2014, his flagship restaurant, Benu, became the first in San Francisco to receive three Stars from the Michelin Guide, making Lee the first Korean chef to garner that accolade. In 2019, Benu made its debut on The World's 50 Best Restaurants. Lee is also a two-time James Beard Award winner and a goodwill ambassador to Seoul.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Corey Lee (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Corey_Lee_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Corey Lee (chef), https://en.wikipedia.org/wiki/Corey_Lee_(chef)"
-  },
-  {
     "id": "claire-vallee",
     "name": "Claire Vallée",
     "name_variations": [],
@@ -1099854,36 +1098831,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Claire Vallée, https://en.wikipedia.org/wiki/Claire_Vall%C3%A9e"
-  },
-  {
-    "id": "phil-howard-chef",
-    "name": "Phil Howard (chef)",
-    "name_variations": [],
-    "description": "Philip Howard (born 1966) is a South African-British chef, chef patron, and restaurateur. He gained cooking skills while working under Marco Pierre White at Harveys and Simon Hopkinson at Bibendum. Howard and White's then-business partner Nigel Platts-Martin opened London restaurant The Square in December 1991, despite both of their inexperience in operating a restaurant at the time. While operating The Square, which moved from St James's to Mayfair in 1997, Howard had...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Phil Howard (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Phil_Howard_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Phil Howard (chef), https://en.wikipedia.org/wiki/Phil_Howard_(chef)"
   },
   {
     "id": "bernard-pacaud",
@@ -1100816,36 +1099763,6 @@
     "authenticity_basis": "Wikipedia: Cuisine and specialties of Nord-Pas-de-Calais, https://en.wikipedia.org/wiki/Cuisine_and_specialties_of_Nord-Pas-de-Calais"
   },
   {
-    "id": "andre-noel-chef",
-    "name": "André Noël (chef)",
-    "name_variations": [],
-    "description": "André Noël, born in Périgueux in 1726 and died in Berlin on May 4, 1801, was a French chef in the service of King Frederick II of Prussia. He created famous dishes for the royal table, such as a \"bombe de Sardanapale\", but is also credited with making a pheasant pâté that La Mettrie is said to have enjoyed to the point of dying of indigestion. In 1772, King Frederick II dedicated a long poem to him. After his death, he appeared in several novels.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "André Noël (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_No%C3%ABl_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: André Noël (chef), https://en.wikipedia.org/wiki/Andr%C3%A9_No%C3%ABl_(chef)"
-  },
-  {
     "id": "bar-chelou",
     "name": "Bar Chelou",
     "name_variations": [],
@@ -1101354,36 +1100271,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Florimont (grand cru), https://en.wikipedia.org/wiki/Florimont_(grand_cru)"
-  },
-  {
-    "id": "cesar-ramirez-chef",
-    "name": "César Ramírez (chef)",
-    "name_variations": [],
-    "description": "César Ramírez, is a Mexican chef and restaurateur at César, a Michelin-starred French restaurant in New York City.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "César Ramírez (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Ram%C3%ADrez_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: César Ramírez (chef), https://en.wikipedia.org/wiki/C%C3%A9sar_Ram%C3%ADrez_(chef)"
   },
   {
     "id": "christian-etchebest",
@@ -1102016,36 +1100903,6 @@
     "authenticity_basis": "Wikipedia: Jules Maincave, https://en.wikipedia.org/wiki/Jules_Maincave"
   },
   {
-    "id": "michel-dumas-chef",
-    "name": "Michel Dumas (chef)",
-    "name_variations": [],
-    "description": "Michel Dumas (French: [miʃˈɛl dymˈa]; 6 May 1954 – 20 November 2026) was a French chef and videoblogger. Originally from France, he emigrated to Canada in 1976 and became executive chef at the Windsor Hotel in Montreal. He then became a chef at the headquarters of Ubisoft, where he was possibly the inspiration for the character \"Michel\" in the video game Crazy Frog Racer 2. He then began uploading YouTube videos related to his cooking, becoming a popular topic of...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Michel Dumas (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Michel_Dumas_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Michel Dumas (chef), https://en.wikipedia.org/wiki/Michel_Dumas_(chef)"
-  },
-  {
     "id": "clementine",
     "name": "Clementine",
     "name_variations": [],
@@ -1102374,36 +1101231,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Spaghetti Warehouse, https://en.wikipedia.org/wiki/Spaghetti_Warehouse"
-  },
-  {
-    "id": "heinz-winkler-chef",
-    "name": "Heinz Winkler (chef)",
-    "name_variations": [],
-    "description": "Heinz Winkler (17 July 1949 – 28 October 2022) was an Italian-German three-Michelin star chef. Heinz Winkler was the youngest ever chef to receive three Michelin stars, when, in 1981, he was 32 years old. He also was the first Italian chef to receive three Michelin stars. He specialized in cooking wild game. He received the Federal Cross of Merit in 2001. Winkler died on 28 October 2022, at the age of 73.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Heinz Winkler (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Heinz_Winkler_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Heinz Winkler (chef), https://en.wikipedia.org/wiki/Heinz_Winkler_(chef)"
   },
   {
     "id": "european-edible-dormouse",
@@ -1103636,36 +1102463,6 @@
     "authenticity_basis": "Wikipedia: Frittola (meat dish), https://en.wikipedia.org/wiki/Frittola_(meat_dish)"
   },
   {
-    "id": "fabio-viviani-chef",
-    "name": "Fabio Viviani (chef)",
-    "name_variations": [],
-    "description": "Fabio Viviani (born October 10, 1978, in Florence, Italy) is a chef, restaurateur, and cookbook writer who has appeared on reality television. He also sells a range of wines. In 2005 he moved from Florence to Southern California. In 2008 he appeared on the reality television competition series Top Chef, where he was voted the \"fan favorite\"; since then, he has had a second career as a television host, on-air personality, and product pitchman.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fabio Viviani (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Fabio_Viviani_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fabio Viviani (chef), https://en.wikipedia.org/wiki/Fabio_Viviani_(chef)"
-  },
-  {
     "id": "francesco-bellissimo",
     "name": "Francesco Bellissimo",
     "name_variations": [],
@@ -1103726,36 +1102523,6 @@
     "authenticity_basis": "Wikipedia: Benny the Chef, https://en.wikipedia.org/wiki/Benny_the_Chef"
   },
   {
-    "id": "francesco-leonardi-chef",
-    "name": "Francesco Leonardi (chef)",
-    "name_variations": [],
-    "description": "Francesco Leonardi was an Italian chef and food author, born in Rome, and active in the 18th century in several European countries. He concluded his career as chef of Empress Catherine II of Russia. Back in Rome, he wrote the cookbook L'Apicio moderno, (\"Modern Apicius\") in six volumes, first edited in 1790. In the book's introduction, Leonardi sketches the first historic survey of the Italian cuisine, from the Roman age through the golden age of the Renaissance until the...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Francesco Leonardi (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Francesco_Leonardi_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Francesco Leonardi (chef), https://en.wikipedia.org/wiki/Francesco_Leonardi_(chef)"
-  },
-  {
     "id": "orjuwan",
     "name": "Orjuwan",
     "name_variations": [],
@@ -1103784,36 +1102551,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Orjuwan, https://en.wikipedia.org/wiki/Orjuwan"
-  },
-  {
-    "id": "jody-williams-chef",
-    "name": "Jody Williams (chef)",
-    "name_variations": [],
-    "description": "Jody Williams (born c. 1963 in California) is an American chef and television personality.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jody Williams (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jody_Williams_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jody Williams (chef), https://en.wikipedia.org/wiki/Jody_Williams_(chef)"
   },
   {
     "id": "south-tyrolean-apple",
@@ -1104144,36 +1102881,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gina Keatley, https://en.wikipedia.org/wiki/Gina_Keatley"
-  },
-  {
-    "id": "grand-hotel-quisisana",
-    "name": "Grand Hotel Quisisana",
-    "name_variations": [],
-    "description": "The Grand Hotel Quisisana is the largest hotel on the island of Capri. It is located in the old town of Capri, opposite to the Hotel Residenza Capri and the Villa Sanfelice, to the south of the Piazza Umberto I. It was founded as a sanatorium in 1845 by the British doctor George Sidney Clark, who turned it into the Grand Hotel Quisisana in 1861. \"Qui si sana\" means \"here one heals\" in Italian. The hotel contains 148 rooms. It has eight conference rooms, one of which can...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Grand Hotel Quisisana",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Grand_Hotel_Quisisana",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grand Hotel Quisisana, https://en.wikipedia.org/wiki/Grand_Hotel_Quisisana"
   },
   {
     "id": "black-smith",
@@ -1104596,36 +1103303,6 @@
     "authenticity_basis": "Wikipedia: Annurca, https://en.wikipedia.org/wiki/Annurca"
   },
   {
-    "id": "sam-kim-chef",
-    "name": "Sam Kim (chef)",
-    "name_variations": [],
-    "description": "Kim Hee-Tae (Korean: 김희태; born May 8, 1977), better known by his English-language name Sam Kim (샘 킴) is a South Korean chef and television personality. He was a cast member in the variety show Real Men and Please Take Care of My Refrigerator. He also hosted Sam and Raymon Cooking Time from 2011 to 2012.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sam Kim (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sam_Kim_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sam Kim (chef), https://en.wikipedia.org/wiki/Sam_Kim_(chef)"
-  },
-  {
     "id": "tuma-cheese",
     "name": "Tuma (cheese)",
     "name_variations": [],
@@ -1104866,36 +1103543,6 @@
     "authenticity_basis": "Wikipedia: Margarita Forés, https://en.wikipedia.org/wiki/Margarita_For%C3%A9s"
   },
   {
-    "id": "stefano-callegari-chef",
-    "name": "Stefano Callegari (chef)",
-    "name_variations": [],
-    "description": "Stefano Callegari (born December 25, 1968) is an Italian chef and the inventor of the Trapizzino, a popular street food. Before inventing the Trapizzino, Stefano worked as a flight attendant for 15 years before returning to Rome to pursue his passion for pizza.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Stefano Callegari (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Stefano_Callegari_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Stefano Callegari (chef), https://en.wikipedia.org/wiki/Stefano_Callegari_(chef)"
-  },
-  {
     "id": "orso-grigio",
     "name": "Orso Grigio",
     "name_variations": [],
@@ -1104924,36 +1103571,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Orso Grigio, https://en.wikipedia.org/wiki/Orso_Grigio"
-  },
-  {
-    "id": "hotel-lilie",
-    "name": "Hotel Lilie",
-    "name_variations": [],
-    "description": "Hotel Lilie is a traditional inn located in historical center of Sterzing, South Tyrol, Italy, the first written record about it is from 1461. The hotel worked as an inn since its origin and today it is one of the most beautiful buildings of the Late Middle Ages and is protected by the state as a treasure of fine arts.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hotel Lilie",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hotel_Lilie",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hotel Lilie, https://en.wikipedia.org/wiki/Hotel_Lilie"
   },
   {
     "id": "gaetano-medini",
@@ -1105374,36 +1103991,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gabriele Bertaccini, https://en.wikipedia.org/wiki/Gabriele_Bertaccini"
-  },
-  {
-    "id": "giuseppe-cipriani-chef",
-    "name": "Giuseppe Cipriani (chef)",
-    "name_variations": [],
-    "description": "Giuseppe Cipriani (1900–1980) was an Italian chef who founded Harry's Bar in Venice in 1931. He created the Bellini cocktail and the raw beef dish carpaccio. In 1956, he founded the Belmond Hotel Cipriani in Venice. In 2023, it was named the best hotel in the world by La Liste.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Giuseppe Cipriani (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Giuseppe_Cipriani_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Giuseppe Cipriani (chef), https://en.wikipedia.org/wiki/Giuseppe_Cipriani_(chef)"
   },
   {
     "id": "ralph-perrazzo",
@@ -1108378,36 +1106965,6 @@
     "authenticity_basis": "Wikipedia: Lancashire Tea, https://en.wikipedia.org/wiki/Lancashire_Tea"
   },
   {
-    "id": "the-best-tv-series",
-    "name": "The Best (TV series)",
-    "name_variations": [],
-    "description": "The Best is a British programme which aired for ten episodes between April and July 2002 on BBC Two. The series starred British cooks Silvana Franco and Paul Merrett and Australian Ben O'Donoghue, who participated in a friendly competition to create the best dish for each of two given categories per half-hour episode. Judging was performed by a rotating panel of three judges, who were not told who created which dish. The series aired on BBC Two every Tuesday night at...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Best (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Best_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: The Best (TV series), https://en.wikipedia.org/wiki/The_Best_(TV_series)"
-  },
-  {
     "id": "shetland-sheep",
     "name": "Shetland sheep",
     "name_variations": [],
@@ -1108646,36 +1107203,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Food Poker, https://en.wikipedia.org/wiki/Food_Poker"
-  },
-  {
-    "id": "taste-tv-series",
-    "name": "Taste (TV series)",
-    "name_variations": [],
-    "description": "Taste was a cookery television programme which first aired in the United Kingdom on Sky One in 2005. The show has had sixty-five (65) 1 hour-long episodes (45 minutes without adverts) since October 2005, and was presented by Beverley Turner, together with accompanying guest chefs. It was subsequently repeated on Sky Two. In the early hours of weekday mornings it was repeated on Sky Three, all recipes on the show could be found on the show's website. Chefs appearing on the...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Taste (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Taste_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Taste (TV series), https://en.wikipedia.org/wiki/Taste_(TV_series)"
   },
   {
     "id": "nambarrie",
@@ -1110356,36 +1108883,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cook Me the Money, https://en.wikipedia.org/wiki/Cook_Me_the_Money"
-  },
-  {
-    "id": "food-glorious-food-tv-series",
-    "name": "Food Glorious Food (TV series)",
-    "name_variations": [],
-    "description": "Food Glorious Food is a British cooking competition show that aired on ITV from 27 February to 24 April 2013, hosted by Carol Vorderman with judges Tom Parker Bowles, Loyd Grossman, Anne Harrison, Stacie Stewart and Andi Oliver who was a guest judge for the Harrogate heats. The competition, in which anyone of any age could enter, searched the country looking for the best home cooked dish, with the winner receiving £20,000 and their dish made and sold by Marks & Spencer....",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Food Glorious Food (TV series)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Food_Glorious_Food_(TV_series)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Food Glorious Food (TV series), https://en.wikipedia.org/wiki/Food_Glorious_Food_(TV_series)"
   },
   {
     "id": "great-british-chefs",
@@ -1116088,36 +1114585,6 @@
     "authenticity_basis": "Wikipedia: Julia Komp, https://en.wikipedia.org/wiki/Julia_Komp"
   },
   {
-    "id": "heinz-beck-chef",
-    "name": "Heinz Beck (chef)",
-    "name_variations": [],
-    "description": "Heinz Beck (Friedrichshafen, 3 November 1963) is a German-born, three Michelin-starred chef, and a founder of The Order of the Knights of Italian Cuisine.",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Heinz Beck (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Heinz_Beck_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category German cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Heinz Beck (chef), https://en.wikipedia.org/wiki/Heinz_Beck_(chef)"
-  },
-  {
     "id": "berlin-villa-d-este",
     "name": "Berlin Villa d'Este",
     "name_variations": [],
@@ -1118248,36 +1116715,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Annapurna Cafe, https://en.wikipedia.org/wiki/Annapurna_Cafe"
-  },
-  {
-    "id": "hajime-sato-chef",
-    "name": "Hajime Sato (chef)",
-    "name_variations": [],
-    "description": "Hajime Sato (born circa 1970) is a Japanese American chef. Sato was awarded the James Beard Foundation Award for Best Chef in the Great Lakes region in 2024. He is known for advocating for sustainable sushi.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hajime Sato (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hajime_Sato_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Sushi.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hajime Sato (chef), https://en.wikipedia.org/wiki/Hajime_Sato_(chef)"
   },
   {
     "id": "gateau-au-fromage",
@@ -1160642,36 +1159079,6 @@
     "authenticity_basis": "Wikipedia: Jeno's Pizza (Colombia), https://es.wikipedia.org/wiki/Jeno%27s_Pizza_(Colombia)"
   },
   {
-    "id": "juan-manuel-barrientos-chef",
-    "name": "Juan Manuel Barrientos (chef)",
-    "name_variations": [],
-    "description": "Juan Manuel Barrientos Valencia (Medellín, 16 de junio de 1983) es un chef colombiano y empresario. Creador y fundador de la cadena de restaurantes El Cielo. Es uno de los 50 mejores chefs de Latinoamérica;​ ha sido nombrado Chef Revelación Mundial​ y su empresa ha sido reconocida a nivel académico por las mejores universidades del mundo.​ Juanma revolucionó la cocina tradicional natal al unir sus innovaciones culinarias con las raíces ancestrales de la cocina colombiana,...",
-    "cuisine": "Colombian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Juan Manuel Barrientos (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Juan_Manuel_Barrientos_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Colombia.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Juan Manuel Barrientos (chef), https://es.wikipedia.org/wiki/Juan_Manuel_Barrientos_(chef)"
-  },
-  {
     "id": "jorge-rausch",
     "name": "Jorge Rausch",
     "name_variations": [],
@@ -1163044,36 +1161451,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: NotCo, https://es.wikipedia.org/wiki/NotCo"
-  },
-  {
-    "id": "rodolfo-guzman-chef",
-    "name": "Rodolfo Guzmán (Chef)",
-    "name_variations": [],
-    "description": "Rodolfo Santiago Guzmán Zamarin (Chile, 27 de diciembre de 1978) es un jefe de cocina, y propietario del restaurante “Boragó”, en Santiago, Chile. Es impulsor y promotor de la gastronomía Chilena. Se le atribuye la incorporación de la despensa endémica​ del territorio chileno en la cocina.",
-    "cuisine": "Chilean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Rodolfo Guzmán (Chef)",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Rodolfo_Guzm%C3%A1n_(Chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Chile.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rodolfo Guzmán (Chef), https://es.wikipedia.org/wiki/Rodolfo_Guzm%C3%A1n_(Chef)"
   },
   {
     "id": "fruna",
@@ -1196170,36 +1194547,6 @@
     "authenticity_basis": "Wikipedia: Donna Hay, https://en.wikipedia.org/wiki/Donna_Hay"
   },
   {
-    "id": "australian-hotels-association",
-    "name": "Australian Hotels Association",
-    "name_variations": [],
-    "description": "The Australian Hotels Association (AHA) is a federation of not-for-profit employer associations in the hotel and hospitality industry, registered under the Fair Work Act and respective State Laws. The AHA's role is to further and protect the interests of its members throughout Australia which are employers and can be owners, operators or lessees of hotels, bars and other hospitality businesses. The areas of focus include accommodation, food, beverages, entertainment,...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Australian Hotels Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Australian_Hotels_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Australian Hotels Association, https://en.wikipedia.org/wiki/Australian_Hotels_Association"
-  },
-  {
     "id": "the-english-and-australian-cookery-book",
     "name": "The English and Australian Cookery Book",
     "name_variations": [],
@@ -1199740,66 +1198087,6 @@
     "authenticity_basis": "Wikipedia: Clematicissus opaca, https://en.wikipedia.org/wiki/Clematicissus_opaca"
   },
   {
-    "id": "peter-gilmore-chef",
-    "name": "Peter Gilmore (chef)",
-    "name_variations": [],
-    "description": "Peter Gilmore (born 18 May 1968) is an Australian chef. He was executive chef of the Quay restaurant for 11 years, closing the doors in February 2026. Quay was included in The World's 50 Best Restaurants since 2009, . Gilmore was also Executive Chef at Bennelong, at the Sydney Opera House. Gilmore is now developing a new venture in Southern Tasmania from his farm at Flowerpot. Gilmore is also a recurring guest on Masterchef Australia, where his signature dessert the \"Snow...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Peter Gilmore (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Peter_Gilmore_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Peter Gilmore (chef), https://en.wikipedia.org/wiki/Peter_Gilmore_(chef)"
-  },
-  {
-    "id": "george-hill-chef",
-    "name": "George Hill (chef)",
-    "name_variations": [],
-    "description": "George Everard Hill (born 20 May 1942) is an Australian chef, educator, and author. Hill is one of seven living Black Hat Chefs in Australia and is a \"2004 Pioneer\" amongst Les Toques Blanches (lit. \"The White Hats\") Executive Chefs of Australia.",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "George Hill (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/George_Hill_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: George Hill (chef), https://en.wikipedia.org/wiki/George_Hill_(chef)"
-  },
-  {
     "id": "fads-fun-sticks",
     "name": "FADS Fun Sticks",
     "name_variations": [],
@@ -1200338,36 +1198625,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Australian Distilled Spirits Awards, https://en.wikipedia.org/wiki/Australian_Distilled_Spirits_Awards"
-  },
-  {
-    "id": "dan-hunter-chef",
-    "name": "Dan Hunter (chef)",
-    "name_variations": [],
-    "description": "Dan Hunter is an Australian chef. He owns and operates Brae restaurant in Birregurra, Victoria, which was ranked 44 in The World's 50 Best Restaurants, 2017. Hunter started his career as a dishwasher, and worked in Australia and Britain before getting a job at Mugaritz restaurant in Spain where he was chef de cuisine. He returned to Australia and worked for six years as head chef of the Royal Mail Restaurant in Dunkeld, Victoria, before starting Brae in 2013. Hunter has...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dan Hunter (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dan_Hunter_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dan Hunter (chef), https://en.wikipedia.org/wiki/Dan_Hunter_(chef)"
   },
   {
     "id": "the-margaret-fulton-cookbook",
@@ -1202082,36 +1200339,6 @@
     "authenticity_basis": "Wikipedia: Newfoundland Screech, https://en.wikipedia.org/wiki/Newfoundland_Screech"
   },
   {
-    "id": "jamie-kennedy-chef",
-    "name": "Jamie Kennedy (chef)",
-    "name_variations": [],
-    "description": "Jamie Kennedy (born Henry James Kennedy) is a Canadian chef. Kennedy is the proprietor of Jamie Kennedy Kitchens based in Toronto, Ontario. He was previously the owner and operator of Gilead Café from 2008 to the cafe's closure in March 2015. Kennedy's cafe was notable for its Wine Bar menu of small tapas-like dishes and dessert items, suitable for sharing and sampling, and a seating area where diners could observe and talk to the chef and sous chefs preparing plates for...",
-    "cuisine": "Canadian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jamie Kennedy (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jamie_Kennedy_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Canadian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jamie Kennedy (chef), https://en.wikipedia.org/wiki/Jamie_Kennedy_(chef)"
-  },
-  {
     "id": "miss-vickie-s",
     "name": "Miss Vickie's",
     "name_variations": [],
@@ -1202320,36 +1200547,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Glenora Distillers, https://en.wikipedia.org/wiki/Glenora_Distillers"
-  },
-  {
-    "id": "patrick-lin-chef",
-    "name": "Patrick Lin (chef)",
-    "name_variations": [],
-    "description": "Patrick Lin, born in Hong Kong, is Senior Executive Chef for Metropolitan Hotels, overseeing the company's five restaurants in Toronto: Senses Restaurant and Bakery Lai Wah Heen Lai Toh Heen Hemispheres Bistro Diva at the Met",
-    "cuisine": "Canadian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Patrick Lin (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Patrick_Lin_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Canadian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Patrick Lin (chef), https://en.wikipedia.org/wiki/Patrick_Lin_(chef)"
   },
   {
     "id": "cellared-in-canada",
@@ -1228341,36 +1226538,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tapado esmeraldeño, https://es.wikipedia.org/wiki/Tapado_esmeralde%C3%B1o"
-  },
-  {
-    "id": "carlo-colombara-chef",
-    "name": "Carlo Colombara (chef)",
-    "name_variations": [],
-    "description": "Carlo Colombara (Novara, Italia, 25 de marzo de 1938-Guayaquil, Ecuador, 28 de marzo de 2020) fue un chef italiano radicado en Ecuador, que fue pionero de la comida italiana en Guayaquil.​",
-    "cuisine": "Ecuadorian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Carlo Colombara (chef)",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Carlo_Colombara_(chef)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Ecuador.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Carlo Colombara (chef), https://es.wikipedia.org/wiki/Carlo_Colombara_(chef)"
   },
   {
     "id": "cangrejada",
