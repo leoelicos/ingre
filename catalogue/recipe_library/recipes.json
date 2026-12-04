@@ -1805,8 +1805,8 @@
     ],
     "source_notes": "Wikipedia supports the name and Spanish/Hispanic American usage with ground meat base, often tomato sauce or soup. Rice more characteristic of Mexican soup version.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: meatballs.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball. Score set to 2: the opened page is 'Meatball', which is not an article about Albondigas."
   },
   {
     "id": "ale",
@@ -4065,94 +4065,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: chimichurri.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado"
-  },
-  {
-    "id": "avgolemono-soup",
-    "name": "Avgolemono soup",
-    "name_variations": [],
-    "description": "Avgolemono soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Greek",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "chicken-broth"
-      },
-      {
-        "ingredient_id": "egg"
-      },
-      {
-        "ingredient_id": "lemon"
-      },
-      {
-        "ingredient_id": "rice"
-      },
-      {
-        "ingredient_id": "egg-yolk"
-      },
-      {
-        "ingredient_id": "lemon-juice"
-      },
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "orzo"
-      },
-      {
-        "ingredient_id": "pastina"
-      },
-      {
-        "ingredient_id": "tapioca"
-      }
-    ],
-    "optional_ingredients": [
-      {
-        "ingredient_id": "meat"
-      },
-      {
-        "ingredient_id": "vegetables"
-      },
-      {
-        "ingredient_id": "lamb"
-      },
-      {
-        "ingredient_id": "fish"
-      }
-    ],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "egg",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Avgolemono soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Avgolemono soup."
-      },
-      {
-        "title": "Avgolemono",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Avgolemono",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Infobox type is sauce and soup; main ingredients are eggs, lemon juice, and broth. As a soup it usually starts with chicken broth, though lamb, fish, or vegetable broths are also used, and rice, orzo, pastina, or tapioca are typically cooked in before egg and lemon. It is often served with meat and vegetables from the broth, and may use whole eggs or yolks only. The page says it is often considered Greek but originally Sephardic Jewish. Salt, pepper, sugar, water, and neutral oil are not named."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes avgolemono soup as Greek egg, lemon, and broth, usually with chicken broth and rice or pasta, and notes a Sephardic origin.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: liaison.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Avgolemono, https://en.wikipedia.org/wiki/Avgolemono"
   },
   {
     "id": "avocado-maki",
@@ -8574,13 +8486,15 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The Spanish page says bolón de verde is an Ecuadorian dish and one of the most popular ways to eat green plantain for breakfast on the Ecuadorian coast. The infobox ingredients are green plantain, lard, salt, and cheese or chicharrón. Green plantains are fried, or boiled in the sierra and roasted in Manabí, then mashed and mixed with salt and cheese or chicharrón and shaped into a ball. Varieties use ripe or pintón plantain, and cheese, chicharrón, or both. Photo captions show fried egg, beef steak, and coffee as accompaniments; those are not listed as ingredients.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tacacho, https://en.wikipedia.org/wiki/Tacacho Wikipedia: Bolón de verde ecuatoriano, https://es.wikipedia.org/wiki/Bol%C3%B3n_de_verde_ecuatoriano"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tacacho, https://en.wikipedia.org/wiki/Tacacho Wikipedia: Bolón de verde ecuatoriano, https://es.wikipedia.org/wiki/Bol%C3%B3n_de_verde_ecuatoriano. Score set to 2: the opened page is 'Tacacho', which is not an article about Bolón de verde."
   },
   {
     "id": "borscht",
     "name": "Borscht",
-    "name_variations": [],
+    "name_variations": [
+      "Borscht soup"
+    ],
     "description": "Borscht — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Unspecified",
     "category": "soup",
@@ -8721,54 +8635,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Borscht, https://en.wikipedia.org/wiki/Borscht"
-  },
-  {
-    "id": "borscht-soup",
-    "name": "Borscht soup",
-    "name_variations": [],
-    "description": "Borscht soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Borscht soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Borscht soup."
-      },
-      {
-        "title": "Borscht soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "bouillabaisse",
@@ -11108,8 +10974,8 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The Calamari page redirects to Squid as food. Cuisine is null: the page covers many cuisines, and it calls fried squid a Mediterranean dish without assigning one national cuisine. Category is null; North American fried squid is often an appetizer, which is not the whole page. The only ingredients recorded are those of that fried calamari description: squid, batter, salt and lemon on the side, and oil for the fried rings named later for the same style. Other regional sauces and stuffings were not merged. Article year unstated.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food. Score set to 2: the opened page is 'Squid as food', which is not an article about Calamari."
   },
   {
     "id": "california-maki",
@@ -15769,8 +15635,8 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The page about this dish is Chivito (sandwich), not the Asado page that the bare name redirects to. It calls chivito the national dish of Uruguay and a sandwich. The lead's sandwich contents are core. Bacon and eggs are commonly also included, so they are optional, as are the fries and the other ingredients the page lists after that. Black or green olives are the olive alternatives. Panceta is only the Canadian variation. No article year is printed.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado Wikipedia: Chivito (sandwich), https://en.wikipedia.org/wiki/Chivito_(sandwich)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado Wikipedia: Chivito (sandwich), https://en.wikipedia.org/wiki/Chivito_(sandwich). Score set to 2: the opened page is 'Asado', which is not an article about Chivito."
   },
   {
     "id": "chocolate-ice-cream",
@@ -16387,7 +16253,9 @@
   {
     "id": "clam-chowder",
     "name": "Clam chowder",
-    "name_variations": [],
+    "name_variations": [
+      "Clam chowder soup"
+    ],
     "description": "Clam chowder — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "American",
     "category": "soup",
@@ -16513,56 +16381,6 @@
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Clam chowder, https://en.wikipedia.org/wiki/Clam_chowder",
     "restaurant_score": 1,
     "restaurant_basis": "Searched 2026-11-30. Neptune's Net, Malibu. Menu lists New England clam chowder. https://neptunesnet.com/menu/"
-  },
-  {
-    "id": "clam-chowder-soup",
-    "name": "Clam chowder soup",
-    "name_variations": [],
-    "description": "Clam chowder soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "American",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "clams"
-      },
-      {
-        "ingredient_id": "potato"
-      },
-      {
-        "ingredient_id": "cream"
-      },
-      {
-        "ingredient_id": "celery"
-      },
-      {
-        "ingredient_id": "onion"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "shellfish",
-      "dairy",
-      "celery"
-    ],
-    "sources": [
-      {
-        "title": "Clam chowder soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Clam chowder soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "clotted-cream",
@@ -21537,8 +21355,8 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. There is no standalone Elote article. The exact name redirects to the Elote section of Corn on the cob, and only that section was used. Cuisine left null: the section names Mexico, most of Central America, El Salvador, and US border states. The parent infobox course was not applied, so category is null. Corn is the ear itself. Seasonings and toppings are introduced with such as, or as the elotes locos and street or grilled variants, so they are optional_add rather than one required set. Salt and water are named (boiling water, salt, salt water) and are pantry_add. Pericón is the page's name for Santa Maria herb. Chile powder was recorded once as chili powder. Peruvian choclo con queso and other non-elote corn preparations on the same article were not added. Article year unstated.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob#Elote"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob#Elote. Score set to 2: the opened page is 'Corn on the cob', which is not an article about Elote."
   },
   {
     "id": "empanada",
@@ -22355,8 +22173,8 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine French is only the heading of the preparation used here. The article is not only French; Cretan, Maltese, and other recipes on the same page were not added. Garlic butter is the usual cooking medium named first; chicken stock and wine are the stated alternatives, and garlic, thyme, parsley, and pine nuts are the page's additional examples, so those are optional_add. No bread, salt, or oil is named in that paragraph. Article year unstated.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Snails as food, https://en.wikipedia.org/wiki/Snails_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Snails as food, https://en.wikipedia.org/wiki/Snails_as_food. Score set to 2: the opened page is 'Snails as food', which is not an article about Escargots."
   },
   {
     "id": "escargots-de-bourgogne",
@@ -23024,8 +22842,8 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Taco, https://en.wikipedia.org/wiki/Taco"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Taco, https://en.wikipedia.org/wiki/Taco. Score set to 2: the opened page is 'Taco', which is not an article about Fish tacos."
   },
   {
     "id": "flan",
@@ -23516,8 +23334,8 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Mediterranean is the label on the calamari fritti sentence. Category left null: snack, street food, or starter is only the British service note. Core is squid and batter. Salt and lemon are how it is served, so salt is pantry_add and lemon is optional_add. Mayonnaise and aioli belong to the Spanish rabas sentence and were not added. The page says deep-fried but does not name the frying fat, so no oil was added. No quantities.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food. Score set to 2: the opened page is 'Squid as food', which is not an article about Fried calamari."
   },
   {
     "id": "fried-chicken",
@@ -24869,8 +24687,8 @@
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Shrimp and prawn as food, https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Shrimp and prawn as food, https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food. Score set to 2: the opened page is 'Shrimp and prawn as food', which is not an article about Garlic Shrimp."
   },
   {
     "id": "garlic-naan",
@@ -24976,7 +24794,9 @@
   {
     "id": "gazpacho",
     "name": "Gazpacho",
-    "name_variations": [],
+    "name_variations": [
+      "Gazpacho soup"
+    ],
     "description": "Gazpacho — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Spanish",
     "category": "soup",
@@ -25041,63 +24861,6 @@
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gazpacho an Andalusian cold soup and lists main ingredients as water, olive oil, vinegar, garlic, tomato, cucumber, and unnamed other vegetables. Those named items are the only ones recorded. The page also says it is eaten in Spain and Portugal. Cuisine is recorded as Spanish from the Andalusian and Spanish wording. No article publication year is printed.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gazpacho, https://en.wikipedia.org/wiki/Gazpacho"
-  },
-  {
-    "id": "gazpacho-soup",
-    "name": "Gazpacho soup",
-    "name_variations": [],
-    "description": "Gazpacho soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Spanish",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "tomato"
-      },
-      {
-        "ingredient_id": "cucumber"
-      },
-      {
-        "ingredient_id": "bell-pepper"
-      },
-      {
-        "ingredient_id": "onion"
-      },
-      {
-        "ingredient_id": "garlic"
-      },
-      {
-        "ingredient_id": "olive-oil"
-      },
-      {
-        "ingredient_id": "vinegar"
-      },
-      {
-        "ingredient_id": "bread"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Gazpacho",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gazpacho",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Gazpacho soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gazpacho, https://en.wikipedia.org/wiki/Gazpacho"
@@ -27656,135 +27419,6 @@
     "authenticity_basis": "Wikipedia: Har gow, https://en.wikipedia.org/wiki/Har_gow"
   },
   {
-    "id": "harira-soup",
-    "name": "Harira soup",
-    "name_variations": [],
-    "description": "Harira soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Moroccan",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      },
-      {
-        "ingredient_id": "flour"
-      },
-      {
-        "ingredient_id": "tomato"
-      },
-      {
-        "ingredient_id": "lentils"
-      },
-      {
-        "ingredient_id": "chickpeas"
-      },
-      {
-        "ingredient_id": "fava-beans"
-      },
-      {
-        "ingredient_id": "onion"
-      },
-      {
-        "ingredient_id": "rice"
-      },
-      {
-        "ingredient_id": "vermicelli"
-      },
-      {
-        "ingredient_id": "beef"
-      },
-      {
-        "ingredient_id": "lamb"
-      },
-      {
-        "ingredient_id": "chicken"
-      },
-      {
-        "ingredient_id": "olive-oil"
-      },
-      {
-        "ingredient_id": "cinnamon"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "cilantro"
-      },
-      {
-        "ingredient_id": "parsley"
-      }
-    ],
-    "optional_ingredients": [
-      {
-        "ingredient_id": "tomato-paste"
-      },
-      {
-        "ingredient_id": "turmeric"
-      },
-      {
-        "ingredient_id": "saffron"
-      },
-      {
-        "ingredient_id": "lemon-juice"
-      },
-      {
-        "ingredient_id": "egg"
-      }
-    ],
-    "pantry_ingredients": [
-      {
-        "ingredient_id": "water"
-      }
-    ],
-    "known_swaps": [],
-    "allergens": [
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Harira soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Harira soup."
-      },
-      {
-        "title": "Harira soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      },
-      {
-        "title": "Harira",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Harira",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Opened page. Calls harira a traditional North African soup of Morocco and Algeria, best-known as Moroccan harira, and part of Maghrebi cuisine. Infobox main ingredients: flour, tomatoes, lentils, chickpeas, onions, rice or vermicelli, meat (beef, lamb, or chicken), olive oil. The Moroccan base is also described with tadouira of flour and water, sometimes canned tomato paste, tomato concentrate, fava beans, stock seasoned with cinnamon, ginger, turmeric or saffron, and cilantro and parsley. Lemon juice can be added at serving. Egg is also mentioned as added in Maghrebi cuisine."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The page calls it a soup and says the best-known version is Moroccan, so cuisine is Moroccan and category is soup; it also names Algeria and Maghrebi cuisine. Article year unstated. Rice or vermicelli, and beef or lamb or chicken, are alternatives on the page, not a required combination. Water is named only as part of tadouira (flour and water). Tomato paste is 'sometimes.' Turmeric or saffron are coloring alternatives to the cinnamon and ginger seasoning. Lemon juice is 'can also be added.'",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Harira, https://en.wikipedia.org/wiki/Harira"
-  },
-  {
     "id": "hawaiian-pizza",
     "name": "Hawaiian pizza",
     "name_variations": [],
@@ -28093,125 +27727,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hornado, https://en.wikipedia.org/wiki/Hornado"
-  },
-  {
-    "id": "hot-and-sour-soup",
-    "name": "Hot and sour soup",
-    "name_variations": [],
-    "description": "Hot and sour soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Chinese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      },
-      {
-        "ingredient_id": "day-lily-buds"
-      },
-      {
-        "ingredient_id": "wood-ear-fungus"
-      },
-      {
-        "ingredient_id": "bamboo-shoots"
-      },
-      {
-        "ingredient_id": "tofu"
-      },
-      {
-        "ingredient_id": "white-pepper"
-      },
-      {
-        "ingredient_id": "zhenjiang-vinegar"
-      }
-    ],
-    "optional_ingredients": [
-      {
-        "ingredient_id": "pork-blood"
-      },
-      {
-        "ingredient_id": "carrot"
-      },
-      {
-        "ingredient_id": "pork"
-      },
-      {
-        "ingredient_id": "egg"
-      },
-      {
-        "ingredient_id": "cornstarch"
-      },
-      {
-        "ingredient_id": "toasted-sesame-oil"
-      },
-      {
-        "ingredient_id": "cloud-ear-mushroom"
-      },
-      {
-        "ingredient_id": "button-mushroom"
-      },
-      {
-        "ingredient_id": "shiitake-mushroom"
-      },
-      {
-        "ingredient_id": "straw-mushroom"
-      },
-      {
-        "ingredient_id": "tofu-skin"
-      },
-      {
-        "ingredient_id": "chicken-broth"
-      },
-      {
-        "ingredient_id": "pork-broth"
-      }
-    ],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "soy"
-    ],
-    "sources": [
-      {
-        "title": "Hot and sour soup",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hot_and_sour_soup",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "title": "Hot and sour soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      },
-      {
-        "title": "Hot and sour soup",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hot_and_sour_soup",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Opened page. Says hot and sour soup is a variant of Henan hulatang (pepper hot soup) and a flexible soup. The Chinese version often contains day lily buds, wood ear fungus, bamboo shoots, and tofu, in a broth sometimes flavored with pork blood, sometimes with carrots and pieces of pork, made hot with white pepper and sour with Zhenjiang vinegar. The American Chinese version's basic ingredients are listed separately: bamboo shoots, toasted sesame oil, wood ear, cloud ear, day lily buds, vinegar, egg, cornstarch, and white pepper, and it may use chicken, pork, or meat-free broth."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Cuisine Chinese because the page says it originated in Henan cuisine in China; it also says a Beijing claim and that a Sichuan origin is a myth. Category soup. Core_add is the Chinese version the page describes, including white pepper and Zhenjiang vinegar as the hot and sour agents. Pork blood, carrot, and pork are 'sometimes.' American Chinese extras (egg, cornstarch, sesame oil, other mushrooms, tofu skin, alternate broths) are optional_add because the page lists them for that version of the same named soup. Japanese, Indian, Pakistani, Cambodian, Thai (including tom yum), Philippine, and Vietnamese sour soups are discussed on the page as other dishes and were not copied into the ingredient lists. Article year unstated.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hot and sour soup, https://en.wikipedia.org/wiki/Hot_and_sour_soup"
   },
   {
     "id": "hot-dog",
@@ -32561,7 +32076,9 @@
   {
     "id": "laksa",
     "name": "Laksa",
-    "name_variations": [],
+    "name_variations": [
+      "Laksa soup"
+    ],
     "description": "Laksa — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Malaysian",
     "category": "main",
@@ -32658,54 +32175,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Laksa, https://en.wikipedia.org/wiki/Laksa"
-  },
-  {
-    "id": "laksa-soup",
-    "name": "Laksa soup",
-    "name_variations": [],
-    "description": "Laksa soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Malaysian",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Laksa soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Laksa soup."
-      },
-      {
-        "title": "Laksa soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "lamb-chop-kebab",
@@ -35381,56 +34850,6 @@
     "authenticity_basis": "Wikipedia: Manhattan, https://en.wikipedia.org/wiki/Manhattan Wikipedia: Manhattan (cocktail), https://en.wikipedia.org/wiki/Manhattan_(cocktail)"
   },
   {
-    "id": "manhattan-clam-chowder-soup",
-    "name": "Manhattan clam chowder soup",
-    "name_variations": [],
-    "description": "Manhattan clam chowder soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "American",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "clams"
-      },
-      {
-        "ingredient_id": "potato"
-      },
-      {
-        "ingredient_id": "cream"
-      },
-      {
-        "ingredient_id": "celery"
-      },
-      {
-        "ingredient_id": "onion"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "shellfish",
-      "dairy",
-      "celery"
-    ],
-    "sources": [
-      {
-        "title": "Manhattan clam chowder soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Manhattan clam chowder soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "manicotti",
     "name": "Manicotti",
     "name_variations": [],
@@ -37535,54 +36954,6 @@
     "authenticity_basis": "Wikipedia: Milkshake, https://en.wikipedia.org/wiki/Milkshake"
   },
   {
-    "id": "minestrone-soup",
-    "name": "Minestrone soup",
-    "name_variations": [],
-    "description": "Minestrone soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Italian",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Minestrone",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Minestrone",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Minestrone soup."
-      },
-      {
-        "title": "Minestrone soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Minestrone, https://en.wikipedia.org/wiki/Minestrone"
-  },
-  {
     "id": "mint-chocolate-chip",
     "name": "Mint chocolate chip",
     "name_variations": [],
@@ -37648,7 +37019,9 @@
   {
     "id": "miso-ramen",
     "name": "Miso ramen",
-    "name_variations": [],
+    "name_variations": [
+      "Miso ramen soup"
+    ],
     "description": "Traditional Noodle Dish From Sapporo, Japan",
     "cuisine": "Japanese",
     "category": "main",
@@ -37734,59 +37107,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: 味噌ラーメン, https://ja.wikipedia.org/wiki/味噌ラーメン Wikidata: https://www.wikidata.org/wiki/Q11242256 TasteAtlas: https://www.tasteatlas.com/miso-ramen"
-  },
-  {
-    "id": "miso-ramen-soup",
-    "name": "Miso ramen soup",
-    "name_variations": [],
-    "description": "Miso ramen soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "noodles"
-      },
-      {
-        "ingredient_id": "miso"
-      },
-      {
-        "ingredient_id": "chashu"
-      },
-      {
-        "ingredient_id": "soft-egg"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "scallion"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "soy",
-      "egg"
-    ],
-    "sources": [
-      {
-        "title": "Miso ramen soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Miso ramen soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "miso-soup",
@@ -39846,56 +39166,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Negroni, https://en.wikipedia.org/wiki/Negroni International Bartenders Association: https://iba-world.com/iba-official-cocktail/negroni/"
-  },
-  {
-    "id": "new-england-clam-chowder-soup",
-    "name": "New England clam chowder soup",
-    "name_variations": [],
-    "description": "New England clam chowder soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "American",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "clams"
-      },
-      {
-        "ingredient_id": "potato"
-      },
-      {
-        "ingredient_id": "cream"
-      },
-      {
-        "ingredient_id": "celery"
-      },
-      {
-        "ingredient_id": "onion"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "shellfish",
-      "dairy",
-      "celery"
-    ],
-    "sources": [
-      {
-        "title": "New England clam chowder soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: New England clam chowder soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "new-york-cheesecake",
@@ -48994,7 +48264,9 @@
   {
     "id": "ramen",
     "name": "Ramen",
-    "name_variations": [],
+    "name_variations": [
+      "Ramen soup"
+    ],
     "description": "Japanese staple",
     "cuisine": "Japanese",
     "category": "main",
@@ -49088,58 +48360,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ramen, https://en.wikipedia.org/wiki/Ramen"
-  },
-  {
-    "id": "ramen-soup",
-    "name": "Ramen soup",
-    "name_variations": [],
-    "description": "Ramen soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "noodles"
-      },
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "chashu"
-      },
-      {
-        "ingredient_id": "soft-egg"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "scallion"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "egg"
-    ],
-    "sources": [
-      {
-        "title": "Ramen soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Ramen soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "rasgulla",
@@ -52294,7 +51514,9 @@
   {
     "id": "salmorejo",
     "name": "Salmorejo",
-    "name_variations": [],
+    "name_variations": [
+      "Salmorejo soup"
+    ],
     "description": "Salmorejo — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Andalusian",
     "category": "appetizer",
@@ -52360,54 +51582,6 @@
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Salmorejo, https://en.wikipedia.org/wiki/Salmorejo"
-  },
-  {
-    "id": "salmorejo-soup",
-    "name": "Salmorejo soup",
-    "name_variations": [],
-    "description": "Salmorejo soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Salmorejo soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Salmorejo soup."
-      },
-      {
-        "title": "Salmorejo soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "saltena",
@@ -55823,7 +54997,9 @@
   {
     "id": "shoyu-ramen",
     "name": "Shoyu ramen",
-    "name_variations": [],
+    "name_variations": [
+      "Shoyu ramen soup"
+    ],
     "description": "Japanese noodle dish",
     "cuisine": "Japanese",
     "category": "main",
@@ -55948,58 +55124,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: 醤油ラーメン, https://ja.wikipedia.org/wiki/%E9%86%A4%E6%B2%B9%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3 Wikidata: https://www.wikidata.org/wiki/Q11252514 TasteAtlas: https://www.tasteatlas.com/shoyu-ramen"
-  },
-  {
-    "id": "shoyu-ramen-soup",
-    "name": "Shoyu ramen soup",
-    "name_variations": [],
-    "description": "Shoyu ramen soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "noodles"
-      },
-      {
-        "ingredient_id": "shoyu"
-      },
-      {
-        "ingredient_id": "chashu"
-      },
-      {
-        "ingredient_id": "soft-egg"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "scallion"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "egg"
-    ],
-    "sources": [
-      {
-        "title": "Shoyu ramen soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Shoyu ramen soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "shrimp-cocktail",
@@ -56729,7 +55853,9 @@
   {
     "id": "soba",
     "name": "Soba",
-    "name_variations": [],
+    "name_variations": [
+      "Soba soup"
+    ],
     "description": "Soba — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -56826,54 +55952,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Soba, https://en.wikipedia.org/wiki/Soba"
-  },
-  {
-    "id": "soba-soup",
-    "name": "Soba soup",
-    "name_variations": [],
-    "description": "Soba soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Soba soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Soba soup."
-      },
-      {
-        "title": "Soba soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "soju",
@@ -57558,54 +56636,6 @@
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Soto ayam, https://en.wikipedia.org/wiki/Soto_ayam"
-  },
-  {
-    "id": "soto-soup",
-    "name": "Soto soup",
-    "name_variations": [],
-    "description": "Soto soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Indonesian",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Soto soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Soto soup."
-      },
-      {
-        "title": "Soto soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "souffle-au-fromage",
@@ -63656,57 +62686,6 @@
     "authenticity_basis": "Wikipedia: Tom yum kung, https://en.wikipedia.org/wiki/Tom_yum_kung Wikipedia: Tom yum, https://en.wikipedia.org/wiki/Tom_yum"
   },
   {
-    "id": "tom-yum-soup",
-    "name": "Tom yum soup",
-    "name_variations": [],
-    "description": "Tom yum soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Thai",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "lemongrass"
-      },
-      {
-        "ingredient_id": "galangal"
-      },
-      {
-        "ingredient_id": "lime-leaf"
-      },
-      {
-        "ingredient_id": "chili"
-      },
-      {
-        "ingredient_id": "fish-sauce"
-      },
-      {
-        "ingredient_id": "lime"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish"
-    ],
-    "sources": [
-      {
-        "title": "Tom yum soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tom yum soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: broth.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "tomato-soup",
     "name": "Tomato soup",
     "name_variations": [],
@@ -63864,7 +62843,9 @@
   {
     "id": "tonkotsu-ramen",
     "name": "Tonkotsu ramen",
-    "name_variations": [],
+    "name_variations": [
+      "Tonkotsu ramen soup"
+    ],
     "description": "Tonkotsu ramen — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -63967,58 +62948,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: tonkotsu.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tonkotsu ramen, https://en.wikipedia.org/wiki/Tonkotsu_ramen"
-  },
-  {
-    "id": "tonkotsu-ramen-soup",
-    "name": "Tonkotsu ramen soup",
-    "name_variations": [],
-    "description": "Tonkotsu ramen soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "noodles"
-      },
-      {
-        "ingredient_id": "pork-bones"
-      },
-      {
-        "ingredient_id": "chashu"
-      },
-      {
-        "ingredient_id": "soft-egg"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "scallion"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "egg"
-    ],
-    "sources": [
-      {
-        "title": "Tonkotsu ramen soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tonkotsu ramen soup."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: tonkotsu.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "tortilla-de-patatas",
@@ -65510,7 +64439,9 @@
   {
     "id": "udon",
     "name": "Udon",
-    "name_variations": [],
+    "name_variations": [
+      "Udon soup"
+    ],
     "description": "Udon — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -65698,54 +64629,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Udon, https://en.wikipedia.org/wiki/Udon"
-  },
-  {
-    "id": "udon-soup",
-    "name": "Udon soup",
-    "name_variations": [],
-    "description": "Udon soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Udon soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Udon soup."
-      },
-      {
-        "title": "Udon soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "ugali",
@@ -68451,54 +67334,6 @@
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Wiener schnitzel, https://en.wikipedia.org/wiki/Wiener_schnitzel"
-  },
-  {
-    "id": "wonton-soup",
-    "name": "Wonton soup",
-    "name_variations": [],
-    "description": "Wonton soup — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Chinese",
-    "category": "soup",
-    "core_ingredients": [
-      {
-        "ingredient_id": "broth"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Wonton",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wonton",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Wonton soup."
-      },
-      {
-        "title": "Wonton soup",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt",
-        "publication": "traditional_world_recipes_with_ingredients.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wonton, https://en.wikipedia.org/wiki/Wonton"
   },
   {
     "id": "xiaolongbao",
@@ -89051,8 +87886,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liver as food, https://en.wikipedia.org/wiki/Liver_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Liver as food, https://en.wikipedia.org/wiki/Liver_as_food. Score set to 2: the opened page is 'Liver as food', which is not an article about Liver soup."
   },
   {
     "id": "lotus-seed",
@@ -100083,8 +98918,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball. Score set to 2: the opened page is 'Meatball', which is not an article about Almondigas."
   },
   {
     "id": "arroz-valenciana",
@@ -103946,7 +102781,9 @@
   {
     "id": "tom-yum",
     "name": "Tom yum",
-    "name_variations": [],
+    "name_variations": [
+      "Tom yum soup"
+    ],
     "description": "Tom yum or tom yam (UK: , US: ; Thai: ต้มยำ, RTGS: tom yam [tôm jām] ) is a family of hot and sour Thai soups. The name tom yam is composed of two words in the Thai language: tom refers to the boiling process, while yam means \"mixed\". Historian Giles Milton contends that the origins of tom yum can be traced back to India, where there is a variation of hot and sour shrimp soup known as sour prawn soup. In Thailand, tom yam is available in various types, with the most...",
     "cuisine": "Thai",
     "category": "Unspecified",
@@ -105641,7 +104478,9 @@
   {
     "id": "afang",
     "name": "Afang",
-    "name_variations": [],
+    "name_variations": [
+      "Afang soup"
+    ],
     "description": "A vegetable soup which has its origin from the Efik people in the southeast of Nigeria",
     "cuisine": "African",
     "category": "Unspecified",
@@ -106672,47 +105511,6 @@
     "authenticity_basis": "Wikipedia: Ekwang, https://en.wikipedia.org/wiki/Ekwang"
   },
   {
-    "id": "eru-soup",
-    "name": "Eru soup",
-    "name_variations": [],
-    "description": "A stew made with finely sliced Gnetum africanum (eru) leaves cooked with waterleaf and red palm oil. Usually eaten with waterfufu, a type of fufu made from fermented cassava",
-    "cuisine": "African",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "List of African dishes",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/List_of_African_dishes",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of African dishes."
-      },
-      {
-        "kind": "citation",
-        "title": "Eru Soup",
-        "author": "",
-        "year": "",
-        "url": "https://www.tasteatlas.com/eru-soup",
-        "publication": "TasteAtlas",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "TasteAtlas page for this dish. Page title: Eru Soup | Traditional Vegetable Soup From Southwest Region, Cameroon | TasteAtlas. Page not copied. No ingredients invented."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia list: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes TasteAtlas: https://www.tasteatlas.com/eru-soup"
-  },
-  {
     "id": "ewa-agoyin",
     "name": "Ewa Agoyin",
     "name_variations": [],
@@ -107105,7 +105903,9 @@
   {
     "id": "harira",
     "name": "Harira",
-    "name_variations": [],
+    "name_variations": [
+      "Harira soup"
+    ],
     "description": "A traditional Algerian and Moroccan soup of Maghreb",
     "cuisine": "African",
     "category": "Unspecified",
@@ -119134,7 +117934,9 @@
   {
     "id": "wonton",
     "name": "Wonton",
-    "name_variations": [],
+    "name_variations": [
+      "Wonton soup"
+    ],
     "description": "A wonton (traditional Chinese: 餛飩; simplified Chinese: 馄饨; pinyin: húntun; Jyutping: wan4 tan1) is a type of Chinese dumpling commonly found across regional styles of Chinese cuisine. It is also spelled wantan or wuntun, a transliteration from Cantonese wan4 tan1 (雲吞/云吞), and wenden from Shanghainese hhun den (餛飩/馄饨). Even though there are many different styles of wonton served throughout China, Cantonese wontons are the most popular in the West due to the predominance of...",
     "cuisine": "Chinese",
     "category": "Unspecified",
@@ -130598,8 +129400,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of French dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Snails as food, https://en.wikipedia.org/wiki/Snails_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Snails as food, https://en.wikipedia.org/wiki/Snails_as_food. Score set to 2: the opened page is 'Snails as food', which is not an article about Escargot."
   },
   {
     "id": "frog-legs",
@@ -137935,8 +136737,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food. Score set to 2: the opened page is 'Squid as food', which is not an article about Fried squid."
   },
   {
     "id": "sea-fig",
@@ -138967,7 +137769,9 @@
   {
     "id": "avgolemono",
     "name": "Avgolemono",
-    "name_variations": [],
+    "name_variations": [
+      "Avgolemono soup"
+    ],
     "description": "A family of sauces and soups thickened with a mixture of egg yolk and lemon juice",
     "cuisine": "Greek",
     "category": "Unspecified",
@@ -162904,7 +161708,9 @@
   {
     "id": "soto",
     "name": "Soto",
-    "name_variations": [],
+    "name_variations": [
+      "Soto soup"
+    ],
     "description": "A soup of chicken or beef. Many variants of soto has developed across Indonesia. Many types of soto have the colour of yellow because turmeric is added as one of the ingredients",
     "cuisine": "Indonesian",
     "category": "Unspecified",
@@ -179643,7 +178449,9 @@
   {
     "id": "minestrone",
     "name": "Minestrone",
-    "name_variations": [],
+    "name_variations": [
+      "Minestrone soup"
+    ],
     "description": "(or )",
     "cuisine": "Italian",
     "category": "Unspecified",
@@ -199319,36 +198127,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Jamaican dishes and foods, https://en.wikipedia.org/wiki/List_of_Jamaican_dishes_and_foods"
-  },
-  {
-    "id": "devon-house",
-    "name": "Devon House",
-    "name_variations": [],
-    "description": "ice cream, available in a variety of flavours, but popular flavours include grape nut, rum and raisin, cookie & cream, coffee, pistachio, stout etc",
-    "cuisine": "Jamaican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Devon House",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Devon_House",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jamaican dishes and foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jamaican dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Devon House, https://en.wikipedia.org/wiki/Devon_House"
   },
   {
     "id": "gizzada",
@@ -385126,7 +383904,9 @@
   {
     "id": "manhattan-clam-chowder",
     "name": "Manhattan clam chowder",
-    "name_variations": [],
+    "name_variations": [
+      "Manhattan clam chowder soup"
+    ],
     "description": "United States (Rhode Island)",
     "cuisine": "Unspecified",
     "category": "soup",
@@ -385336,7 +384116,9 @@
   {
     "id": "new-england-clam-chowder",
     "name": "New England clam chowder",
-    "name_variations": [],
+    "name_variations": [
+      "New England clam chowder soup"
+    ],
     "description": "Bacon, mirepoix, clam juice and heavy cream, with other ingredients such as potatoes and chopped clams",
     "cuisine": "Unspecified",
     "category": "soup",
@@ -390869,8 +389651,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of street foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Taco, https://en.wikipedia.org/wiki/Taco"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Taco, https://en.wikipedia.org/wiki/Taco. Score set to 2: the opened page is 'Taco', which is not an article about Fish taco."
   },
   {
     "id": "french-tacos",
@@ -396453,7 +395235,9 @@
   {
     "id": "eru",
     "name": "Eru",
-    "name_variations": [],
+    "name_variations": [
+      "Eru soup"
+    ],
     "description": "A specialty of the Bayangi people, of the Manyu region in southwestern Cameroon, prepared using finely shredded leaves of the eru",
     "cuisine": "Unspecified",
     "category": "soup",
@@ -396850,47 +395634,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bey's soup, https://en.wikipedia.org/wiki/Bey%27s_soup"
-  },
-  {
-    "id": "beyran-soup",
-    "name": "Beyran soup",
-    "name_variations": [],
-    "description": "Beyran, also known as Beyran soup, is a Turkish soup originating in Gaziantep, Turkey, where it's commonly served for breakfast. It is made from lamb neck and lamb cheek. Other ingredients that compose the soup include rice, garlic, butter, oil, water, salt, pepper paste, black pepper, and Aleppo pepper flakes.",
-    "cuisine": "Turkish",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Beyran soup",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Beyran_soup",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Beyran soup",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q26806341",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Soups. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Beyran soup, https://en.wikipedia.org/wiki/Beyran_soup"
   },
   {
     "id": "bouillon-broth",
@@ -419230,36 +417973,6 @@
     "authenticity_basis": "Wikipedia: Pig wing, https://en.wikipedia.org/wiki/Pig_wing"
   },
   {
-    "id": "pig-s-ear-as-food",
-    "name": "Pig's ear as food",
-    "name_variations": [],
-    "description": "Pig's ear, as food for human consumption, is the cooked ear of pig. It is found in several cuisines around the world.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pig's ear as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pig%27s_ear_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Pork dishes. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pig's ear as food, https://en.wikipedia.org/wiki/Pig%27s_ear_as_food"
-  },
-  {
     "id": "pig-s-trotters-a-la-sainte-menehould",
     "name": "Pig's trotters à la Sainte-Menehould",
     "name_variations": [],
@@ -433790,47 +432503,6 @@
     "authenticity_basis": "Wikipedia: Penis as food, https://en.wikipedia.org/wiki/Penis_as_food"
   },
   {
-    "id": "afang-soup",
-    "name": "Afang soup",
-    "name_variations": [],
-    "description": "Afang soup is a vegetable soup made by the Ibibio people of Akwa Ibom State, Nigeria. The soup is also common to the Efik people of Cross River State. The Ibibio people of Akwa Ibom adopted this soup as part of their cultural identity. It is served at home and, sometimes at ceremonies like weddings, birthdays, burials, and festivals, mostly in the southern part of Nigeria. Afang soup is nutritious and its preparation cost is adaptable based on family needs.",
-    "cuisine": "African people",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Afang soup",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Afang_soup",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Afang soup",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q30599785",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Vegetable soups. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Afang soup, https://en.wikipedia.org/wiki/Afang_soup"
-  },
-  {
     "id": "chamthong",
     "name": "Chamthong",
     "name_variations": [],
@@ -435889,36 +434561,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Caesar Cardini, https://en.wikipedia.org/wiki/Caesar_Cardini"
-  },
-  {
-    "id": "t-marzetti-company",
-    "name": "T. Marzetti Company",
-    "name_variations": [],
-    "description": "The T. Marzetti Company is the Specialty Food Group of the Lancaster Colony Corporation. T. Marzetti produces numerous salad dressings, fruit and vegetable dips, frozen baked goods, and specialty brand items. It is one of the largest food and beverage companies based in Central Ohio. Headquartered in Westerville, Ohio, the T. Marzetti Company was founded by Teresa Marzetti.",
-    "cuisine": "Unspecified",
-    "category": "salad",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "T. Marzetti Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/T._Marzetti_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Caesar salad. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: T. Marzetti Company, https://en.wikipedia.org/wiki/T._Marzetti_Company"
   },
   {
     "id": "whitefish-salad",
@@ -445380,36 +444022,6 @@
     "authenticity_basis": "Wikipedia: Walker's Shortbread, https://en.wikipedia.org/wiki/Walker%27s_Shortbread"
   },
   {
-    "id": "bremner-biscuit-company",
-    "name": "Bremner Biscuit Company",
-    "name_variations": [],
-    "description": "The Bremner Biscuit Company was founded by David F. Bremner in Chicago, Illinois. Bremner first introduced his brands of bread to the fire victims of the Great Chicago Fire. Although the Bremner Wafer wasn't invented until 1902, David Bremner's company was modestly successful prior to its invention. When his sons took over the business circa 1905 they developed the Bremner Wafer. The company remained in Chicago until 1984, when they moved to Denver, where it remains...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bremner Biscuit Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bremner_Biscuit_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Crackers (food). Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bremner Biscuit Company, https://en.wikipedia.org/wiki/Bremner_Biscuit_Company"
-  },
-  {
     "id": "cream-cracker",
     "name": "Cream cracker",
     "name_variations": [],
@@ -446142,36 +444754,6 @@
     "authenticity_basis": "Wikipedia: Quaking pudding, https://en.wikipedia.org/wiki/Quaking_pudding"
   },
   {
-    "id": "three-ways-house-hotel",
-    "name": "Three Ways House Hotel",
-    "name_variations": [],
-    "description": "Three Ways House Hotel is a hotel in Mickleton, Gloucestershire, England. Built in 1871 as a house for a doctor, the now hotel features a weekly dining event, called the Pudding Club, that celebrates British desserts.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Three Ways House Hotel",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Three_Ways_House_Hotel",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:British puddings. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Three Ways House Hotel, https://en.wikipedia.org/wiki/Three_Ways_House_Hotel"
-  },
-  {
     "id": "black-sesame-rice-cake",
     "name": "Black sesame rice cake",
     "name_variations": [],
@@ -446888,36 +445470,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Halal cart, https://en.wikipedia.org/wiki/Halal_cart"
-  },
-  {
-    "id": "harry-s-cafe-de-wheels",
-    "name": "Harry's Cafe de Wheels",
-    "name_variations": [],
-    "description": "Harry's Cafe de Wheels is an iconic pie cart located on Cowper Wharf Road in Woolloomooloo, Sydney, Australia, near the Finger Wharf and Fleet Base East. They are best known for their dish \"Tiger Pie\", an Australian meat pie topped with mashed potato, mushy peas and gravy; it was named after the pie cart's founder Harry \"Tiger\" Edwards. Other Harry's Cafe de Wheels operate in Baulkham Hills, Liverpool, Newcastle (using a converted Sydney R-Class Tram), Parramatta,...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Harry's Cafe de Wheels",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Harry%27s_Cafe_de_Wheels",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Food trucks. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Harry's Cafe de Wheels, https://en.wikipedia.org/wiki/Harry%27s_Cafe_de_Wheels"
   },
   {
     "id": "ice-cream-cart",
@@ -448219,36 +446771,6 @@
     "authenticity_basis": "Wikipedia: Rip Van Wafels, https://en.wikipedia.org/wiki/Rip_Van_Wafels"
   },
   {
-    "id": "roscoe-s-house-of-chicken-n-waffles",
-    "name": "Roscoe's House of Chicken 'N Waffles",
-    "name_variations": [],
-    "description": "Roscoe's House of Chicken 'N Waffles is an American soul food restaurant chain that operates seven locations in the Los Angeles metropolitan area. It was founded by Herb Hudson in 1975. The Los Angeles Times has referred to Roscoe's as \"such an L.A. institution that people don't even question the strange combo anymore\". The New York Times refers to it as a \"beloved soul food chain.\" The original location in Long Beach, California, remains open. On March 29, 2016, Roscoe's...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Roscoe's House of Chicken 'N Waffles",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Roscoe%27s_House_of_Chicken_%27N_Waffles",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Waffles. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Roscoe's House of Chicken 'N Waffles, https://en.wikipedia.org/wiki/Roscoe%27s_House_of_Chicken_%27N_Waffles"
-  },
-  {
     "id": "sunbeam-cg",
     "name": "Sunbeam CG",
     "name_variations": [],
@@ -448337,36 +446859,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Waffle Day, https://en.wikipedia.org/wiki/Waffle_Day"
-  },
-  {
-    "id": "waffle-house",
-    "name": "Waffle House",
-    "name_variations": [],
-    "description": "Waffle House, Inc. is an American restaurant chain with over 2,000 locations in 25 states in the United States. The bulk of the locations are in the Midwest and the South, where the chain is a regional cultural icon. The menu consists mainly of Southern breakfast food. Waffle House is headquartered in Norcross, Georgia, in the Atlanta metropolitan area.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Waffle House",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Waffle_House",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Waffles. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Waffle House, https://en.wikipedia.org/wiki/Waffle_House"
   },
   {
     "id": "waffle-iron",
@@ -458028,36 +456520,6 @@
     "authenticity_basis": "Wikipedia: Okolehao, https://en.wikipedia.org/wiki/Okolehao"
   },
   {
-    "id": "p-ballantine-and-sons-brewing-company",
-    "name": "P. Ballantine and Sons Brewing Company",
-    "name_variations": [],
-    "description": "P. Ballantine & Sons Brewing Company is a beer brand that was founded in 1845 in Newark, New Jersey. At its peak in the mid-20th century, it was the third-largest brewer in the United States, trailing only Anheuser-Busch and Schlitz. The brand is currently owned and operated by Pabst Brewing Company. Throughout history, it is best known for its Ballantine XXX Ale.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "P. Ballantine and Sons Brewing Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/P._Ballantine_and_Sons_Brewing_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Liqueurs.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: P. Ballantine and Sons Brewing Company, https://en.wikipedia.org/wiki/P._Ballantine_and_Sons_Brewing_Company"
-  },
-  {
     "id": "parfait-d-amour",
     "name": "Parfait d'amour",
     "name_variations": [],
@@ -460901,36 +459363,6 @@
     "authenticity_basis": "Wikipedia: Citra, https://en.wikipedia.org/wiki/Citra"
   },
   {
-    "id": "citrus-products-company",
-    "name": "Citrus Products Company",
-    "name_variations": [],
-    "description": "Citrus Products Company was an independent beverage company known for production of the Orange soft drink Kist, as well as a line of ice cream products. It was formed in 1919. By 1923, the Beverage Journal reported on how the company had \"substantially emphasized\" new sales methods, bringing national attention to the company.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Citrus Products Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Citrus_Products_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Soft drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Citrus Products Company, https://en.wikipedia.org/wiki/Citrus_Products_Company"
-  },
-  {
     "id": "clearly-canadian",
     "name": "Clearly Canadian",
     "name_variations": [],
@@ -461270,36 +459702,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Doodh soda, https://en.wikipedia.org/wiki/Doodh_soda"
-  },
-  {
-    "id": "double-cola-company",
-    "name": "Double Cola Company",
-    "name_variations": [],
-    "description": "The Double Cola Company is a manufacturer of soft drinks based in Chattanooga, Tennessee, United States. Their primary product, Double-Cola, is predominantly distributed east of the Mississippi River in the US. It is also available in select international markets.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Double Cola Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Double_Cola_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Soft drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Double Cola Company, https://en.wikipedia.org/wiki/Double_Cola_Company"
   },
   {
     "id": "double-seven-soft-drink",
@@ -464059,36 +462461,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Purdey's, https://en.wikipedia.org/wiki/Purdey%27s"
-  },
-  {
-    "id": "pure-spring-company",
-    "name": "Pure Spring Company",
-    "name_variations": [],
-    "description": "The Pure Spring Company Ltd. was an Ottawa, Ontario-based bottler of soft drinks. Pure Spring products included Pure Spring Ginger Ale, Minted Grape, Swiss Cream Soda, Honee Orange, Grand Slam, root beer, and Gini, a mix. Its products were distributed from Alberta to the Maritimes, making Pure Spring the largest independent soft drink firm in Canada. Pure Spring was also a local bottler for RC Cola. Pure Spring Ginger Ale had the highest per capita sales of any ginger ale...",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pure Spring Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pure_Spring_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Soft drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pure Spring Company, https://en.wikipedia.org/wiki/Pure_Spring_Company"
   },
   {
     "id": "quatro",
@@ -469438,36 +467810,6 @@
     "authenticity_basis": "Wikipedia: Druckers Vienna Patisserie, https://en.wikipedia.org/wiki/Druckers_Vienna_Patisserie"
   },
   {
-    "id": "duck-as-food",
-    "name": "Duck as food",
-    "name_variations": [],
-    "description": "In cooking and gastronomy, duck or duckling is the meat of any of several species of bird in the family Anatidae, found in both fresh and salt water. It is found in domestic and wild forms and is a very calorie dense food, containing high fat, protein, and iron. Duck has been hunted in the wild for thousands of years, and has been domesticated and bred for more than two thousand years, resulting in several breeds with varying characteristics. Duck is eaten in many...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Duck as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Duck_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Duck as food, https://en.wikipedia.org/wiki/Duck_as_food"
-  },
-  {
     "id": "duck-a-l-orange",
     "name": "Duck à l'orange",
     "name_variations": [],
@@ -469989,36 +468331,6 @@
     "authenticity_basis": "Wikipedia: Genevoise sauce, https://en.wikipedia.org/wiki/Genevoise_sauce"
   },
   {
-    "id": "goose-as-food",
-    "name": "Goose as food",
-    "name_variations": [],
-    "description": "In cooking and gastronomy, goose is the meat of several species of bird in the family Anatidae, which also includes ducks and swans. The family has a cosmopolitan distribution, and various wild species and domesticated breeds are used culinarily in multiple cuisines. There is evidence as early as 2500 BC of deliberate fattening of domesticated geese in Egypt. The meat, liver and other organs, fat, blood, and eggs are used in various cuisines. Methods of cooking include...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Goose as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Goose_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Goose as food, https://en.wikipedia.org/wiki/Goose_as_food"
-  },
-  {
     "id": "jules-gouffe",
     "name": "Jules Gouffé",
     "name_variations": [],
@@ -470197,36 +468509,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lardon, https://en.wikipedia.org/wiki/Lardon"
-  },
-  {
-    "id": "lebon-patisserie-and-cafe",
-    "name": "Lebon Patisserie & Café",
-    "name_variations": [],
-    "description": "The Lebon Patisserie & Café (Turkish: Lebon Pastanesi, Beyoğlu) was a historic pastry shop and café in the Beyoğlu district of Istanbul. Originally opened in 1810, it went out of business in the 1960s. Two entrepreneurs named, Şakir Ekinci and Abdurrahman Cengiz, revived the business and name in the 1990s. This second Lebon closed at the end of October 2022 because of an increase in rent.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lebon Patisserie & Café",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lebon_Patisserie_%26_Caf%C3%A9",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lebon Patisserie & Café, https://en.wikipedia.org/wiki/Lebon_Patisserie_%26_Caf%C3%A9"
   },
   {
     "id": "liver-and-onions",
@@ -470979,36 +469261,6 @@
     "authenticity_basis": "Wikipedia: Provence Honey, https://en.wikipedia.org/wiki/Provence_Honey"
   },
   {
-    "id": "quail-as-food",
-    "name": "Quail as food",
-    "name_variations": [],
-    "description": "Both Old World and New World quail include edible species. The common quail used to be much favoured in French cooking, but quail for the table are now more likely to be domesticated Japanese quail. The common quail is also part of Polish, Maltese, Italian, Mexican, Spanish, Egyptian and Indian cuisines. Quail are commonly eaten complete with the bones, since these are easily chewed and the small size of the bird makes it inconvenient to remove them. Quails were...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Quail as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Quail_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Quail as food, https://en.wikipedia.org/wiki/Quail_as_food"
-  },
-  {
     "id": "quatre-epices",
     "name": "Quatre épices",
     "name_variations": [],
@@ -471408,66 +469660,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sel gris, https://en.wikipedia.org/wiki/Sel_gris"
-  },
-  {
-    "id": "snails-as-food",
-    "name": "Snails as food",
-    "name_variations": [],
-    "description": "Snails are eaten by humans in many areas such as Africa, Southeast Asia and Mediterranean Europe, while in other cultures, snails are seen as a taboo food. Borrowed from the French word for 'snail', the term escargot is what English speakers use to specifically denote edible land snails. Snails as a food date back to ancient times, with numerous cultures worldwide having traditions and practices that attest to their consumption. In the modern era snails are farmed, an...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Snails as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Snails_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Snails as food, https://en.wikipedia.org/wiki/Snails_as_food"
-  },
-  {
-    "id": "squid-as-food",
-    "name": "Squid as food",
-    "name_variations": [],
-    "description": "Squid is eaten in many cuisines; in English, the culinary name calamari is often used for squid dishes. There are many ways to prepare and cook squid. Fried squid is common in the Mediterranean. In Britain, it can be found in Mediterranean \"calamari\" or Asian \"salt and pepper fried squid\" forms in various establishments, often served as a bar snack, street food, or starter. In other Anglophone or Commonwealth countries, such as New Zealand, Australia, the United States,...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Squid as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Squid_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food"
   },
   {
     "id": "subric",
@@ -473176,8 +471368,8 @@
     ],
     "source_notes": "Bare expansion from opened category Category:Spanish cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Squid as food, https://en.wikipedia.org/wiki/Squid_as_food. Score set to 2: the opened page is 'Squid as food', which is not an article about Calamares."
   },
   {
     "id": "calasparra-rice",
@@ -474680,36 +472872,6 @@
     "authenticity_basis": "Wikipedia: Prego (Portuguese sandwich), https://en.wikipedia.org/wiki/Prego_(Portuguese_sandwich)"
   },
   {
-    "id": "sardines-as-food",
-    "name": "Sardines as food",
-    "name_variations": [],
-    "description": "Sardines (also known as pilchards) are a nutrient-rich, small, oily fish widely consumed by humans and as forage fish by larger fish species, seabirds and marine mammals. Sardines are a source of omega-3 fatty acids. Sardines can be canned, pickled, smoked, or eaten fresh. The term sardine was first used in English during the early 15th century, and may come from the Mediterranean island of Sardinia, around which sardines were once abundant. The terms sardine and pilchard...",
-    "cuisine": "Portuguese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sardines as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sardines_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Portuguese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Portuguese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sardines as food, https://en.wikipedia.org/wiki/Sardines_as_food"
-  },
-  {
     "id": "agriculture-in-germany",
     "name": "Agriculture in Germany",
     "name_variations": [],
@@ -474978,36 +473140,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Easter bread, https://en.wikipedia.org/wiki/Easter_bread"
-  },
-  {
-    "id": "eel-as-food",
-    "name": "Eel as food",
-    "name_variations": [],
-    "description": "Eels are elongated fish, ranging in length from five centimetres (2 in) to four metres (13 ft), and are used in various cuisines around the world. Japan consumes more than 70 percent of the global eel catch. Eel blood is poisonous to humans and other mammals, but both cooking and the digestive process destroy the toxic protein. The flesh itself is oily.",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Eel as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Eel_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:German cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:German cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eel as food, https://en.wikipedia.org/wiki/Eel_as_food"
   },
   {
     "id": "flammekueche",
@@ -475308,36 +473440,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Leibniz-Keks, https://en.wikipedia.org/wiki/Leibniz-Keks"
-  },
-  {
-    "id": "liver-as-food",
-    "name": "Liver as food",
-    "name_variations": [],
-    "description": "The liver of mammals, fowl, and fish is commonly eaten as food by humans (see offal). Pork, lamb, veal, beef, chicken, goose, and cod livers are widely available from butchers and supermarkets while stingray and burbot livers are common in some European countries.",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liver as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Liver_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:German cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:German cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liver as food, https://en.wikipedia.org/wiki/Liver_as_food"
   },
   {
     "id": "ratskeller",
@@ -482540,36 +480642,6 @@
     "authenticity_basis": "Wikipedia: Mastic (plant resin), https://en.wikipedia.org/wiki/Mastic_(plant_resin)"
   },
   {
-    "id": "octopus-as-food",
-    "name": "Octopus as food",
-    "name_variations": [],
-    "description": "People of several cultures eat octopus. The arms and sometimes other body parts are prepared in various ways, often varying by species and/or geography. Octopuses are sometimes eaten or prepared alive, a practice that is controversial due to scientific evidence that octopuses experience pain.",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Octopus as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Octopus_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Greek cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Greek cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Octopus as food, https://en.wikipedia.org/wiki/Octopus_as_food"
-  },
-  {
     "id": "okra-stew",
     "name": "Okra stew",
     "name_variations": [],
@@ -484520,36 +482592,6 @@
     "authenticity_basis": "Wikipedia: Brännvin, https://en.wikipedia.org/wiki/Br%C3%A4nnvin"
   },
   {
-    "id": "crayfish-as-food",
-    "name": "Crayfish as food",
-    "name_variations": [],
-    "description": "Crayfish are eaten all over the world. Like other edible large crustaceans, like lobsters, only a portion of the body of a crayfish is eaten. In most prepared dishes, such as soups, bisques and étouffées, only the tail section is served. At crawfish boils or other meals where the entire body of the crayfish is presented, other parts, such as the claw meat, may be eaten. Claws of larger boiled crayfish are often pulled apart to access the meat, as seasoning and flavor can...",
-    "cuisine": "Swedish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Crayfish as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Crayfish_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Swedish cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Swedish cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crayfish as food, https://en.wikipedia.org/wiki/Crayfish_as_food"
-  },
-  {
     "id": "gottebord",
     "name": "Gottebord",
     "name_variations": [],
@@ -485026,8 +483068,8 @@
     ],
     "source_notes": "Bare expansion from opened category Category:Swedish cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball. Score set to 2: the opened page is 'Meatball', which is not an article about Swedish meatball."
   },
   {
     "id": "tjalknol",
@@ -489260,36 +487302,6 @@
     "authenticity_basis": "Wikipedia: A Bite of China, https://en.wikipedia.org/wiki/A_Bite_of_China"
   },
   {
-    "id": "blood-as-food",
-    "name": "Blood as food",
-    "name_variations": [],
-    "description": "Blood is used as food in many religions and cultures, often in combination with meat. The blood may be in the form of blood sausage or other solidified form, as a thickener for sauces, a cured salted form for times of food scarcity, or in a blood soup. This is a product from domesticated animals, obtained at a place and time where the blood can run into a container and be swiftly consumed or processed. In many cultures, the animal is slaughtered. In some cultures and...",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Blood as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Blood_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Chinese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Chinese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Blood as food, https://en.wikipedia.org/wiki/Blood_as_food"
-  },
-  {
     "id": "british-and-canadian-school-building",
     "name": "British and Canadian School Building",
     "name_variations": [],
@@ -489862,7 +487874,9 @@
   {
     "id": "hot-and-sour",
     "name": "Hot and sour",
-    "name_variations": [],
+    "name_variations": [
+      "Hot and sour soup"
+    ],
     "description": "Hot and sour (Chinese: 酸辣; pinyin: suānlà; lit. 'sour and spicy') is a flavor combination in some Asian cuisines, especially Chinese cuisine. Notable examples include: Hot and sour noodles Hot and sour soup Hot and sour wontons",
     "cuisine": "Chinese",
     "category": "Unspecified",
@@ -492200,36 +490214,6 @@
     "authenticity_basis": "Wikipedia: San Choy Bow, https://en.wikipedia.org/wiki/San_Choy_Bow"
   },
   {
-    "id": "sea-cucumbers-as-food",
-    "name": "Sea cucumbers as food",
-    "name_variations": [],
-    "description": "Sea cucumbers are benthic echinoderms of the class Holothuroidea that are consumed as seafood, in fresh or dried form, in various Asian and Oceanian cuisines. In some cultural contexts, they are thought to have medicinal value. Sea cucumbers and the food product are commonly known as bêche-de-mer in French, from Portuguese bicho do mar (lit. 'sea animal'), espardenya in Catalan, trepang (or trīpang) in Indonesian, namako in Japanese, balatan in Tagalog, loli in Hawaiian,...",
-    "cuisine": "Cantonese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sea cucumbers as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sea_cucumbers_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Cantonese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Cantonese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sea cucumbers as food, https://en.wikipedia.org/wiki/Sea_cucumbers_as_food"
-  },
-  {
     "id": "shahe-fen",
     "name": "Shahe fen",
     "name_variations": [],
@@ -492438,36 +490422,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Swiss wing, https://en.wikipedia.org/wiki/Swiss_wing"
-  },
-  {
-    "id": "tendon-as-food",
-    "name": "Tendon as food",
-    "name_variations": [],
-    "description": "The tendons of certain animals (particularly beef tendon) are used as an ingredient in some Asian cuisines, including the Filipino, Chinese, Japanese, Korean, Indonesian, Thai, Laotian, Cambodian and Vietnamese. Tendon is tough and fibrous, but becomes soft after a long period of cooking. In some cases it may be boiled for as long as eight hours, while in other dishes it is prepared by deep frying. It contains large amounts of collagen, and after boiling or stewing, it is...",
-    "cuisine": "Cantonese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tendon as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tendon_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Cantonese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Cantonese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tendon as food, https://en.wikipedia.org/wiki/Tendon_as_food"
   },
   {
     "id": "tofu-skin-roll",
@@ -503328,36 +501282,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bánh tráng trộn, https://en.wikipedia.org/wiki/B%C3%A1nh_tr%C3%A1ng_tr%E1%BB%99n"
-  },
-  {
-    "id": "bier-hoi-brewing-company",
-    "name": "Bier Hoi Brewing Company",
-    "name_variations": [],
-    "description": "Bier Hoi Brewing Company is a beer and wine company based in Vietnam. It mainly produces lager-style beer in Vietnam for export to foreign markets, notably Australia. The company first produced beer for the Woolworths Group in 330 mL cans (4.3% ABV). It currently produces 500 mL \"Tall Boy\" cans (4.5% ABV) for the Coles Group.",
-    "cuisine": "Vietnamese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bier Hoi Brewing Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bier_Hoi_Brewing_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Vietnamese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Vietnamese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bier Hoi Brewing Company, https://en.wikipedia.org/wiki/Bier_Hoi_Brewing_Company"
   },
   {
     "id": "cha-ruoi",
@@ -518242,36 +516166,6 @@
     "authenticity_basis": "Wikipedia: Tomato compote, https://en.wikipedia.org/wiki/Tomato_compote"
   },
   {
-    "id": "turkey-as-food",
-    "name": "Turkey as food",
-    "name_variations": [],
-    "description": "Turkey meat, commonly referred to simply as turkey, is the meat from turkeys, typically domesticated ones, but also wild turkeys. It is a popular poultry dish, especially in North America and the United Kingdom, where it is traditionally consumed as part of culturally significant events such as Thanksgiving and Christmas as well as in standard cuisine.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Turkey as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Turkey_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:American cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:American cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Turkey as food, https://en.wikipedia.org/wiki/Turkey_as_food"
-  },
-  {
     "id": "vienna-sausage",
     "name": "Vienna sausage",
     "name_variations": [],
@@ -527815,36 +525709,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fray Bentos (food brand), https://en.wikipedia.org/wiki/Fray_Bentos_(food_brand)"
-  },
-  {
-    "id": "liebig-s-extract-of-meat-company",
-    "name": "Liebig's Extract of Meat Company",
-    "name_variations": [],
-    "description": "Liebig's Extract of Meat Company, established in the United Kingdom, was the producer of LEMCO brand Liebig's Extract of Meat and the originator of Oxo meat extracts and Oxo beef stock cubes. It was named after Justus Freiherr von Liebig, the 19th-century German organic chemist who developed and promoted a method for industrial production of beef extract.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liebig's Extract of Meat Company",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Liebig%27s_Extract_of_Meat_Company",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Meat processing in the United Kingdom."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Meat processing in the United Kingdom.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liebig's Extract of Meat Company, https://en.wikipedia.org/wiki/Liebig%27s_Extract_of_Meat_Company"
   },
   {
     "id": "livestock-and-meat-commission-for-northern-ireland",
@@ -600179,36 +598043,6 @@
     "authenticity_basis": "Wikipedia: Lobster Newberg, https://en.wikipedia.org/wiki/Lobster_Newberg"
   },
   {
-    "id": "fish-heads-as-food",
-    "name": "Fish heads as food",
-    "name_variations": [],
-    "description": "Fish heads, either separated or still attached to the rest of the fish, are sometimes used in culinary dishes, or boiled for fish stock.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fish heads as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Fish_heads_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Seafood dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Fish heads as food, https://en.wikipedia.org/wiki/Fish_heads_as_food"
-  },
-  {
     "id": "portunus-trituberculatus",
     "name": "Portunus trituberculatus",
     "name_variations": [],
@@ -600883,96 +598717,6 @@
     "authenticity_basis": "Wikipedia: Nakji-bokkeum, https://en.wikipedia.org/wiki/Nakji-bokkeum"
   },
   {
-    "id": "herring-as-food",
-    "name": "Herring as food",
-    "name_variations": [],
-    "description": "Herring are forage fish in the wild, mostly belonging to the family Clupeidae. They are an important food for humans. Herring often move in large schools around fishing banks and near the coast. The most abundant and commercially important species belong to the genus Clupea, found particularly in shallow, temperate waters of the North Pacific and North Atlantic Oceans, including the Baltic Sea, as well as off the west coast of South America. Three species of Clupea are...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Herring as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Herring_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Seafood dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Herring as food, https://en.wikipedia.org/wiki/Herring_as_food"
-  },
-  {
-    "id": "salmon-as-food",
-    "name": "Salmon as food",
-    "name_variations": [],
-    "description": "Salmon is a common food fish classified as an oily fish with a rich content of protein and omega-3 fatty acids. Norway is a major producer of farmed and wild salmon, accounting for more than 50% of global salmon production. Farmed and wild salmon differ only slightly in terms of food quality and safety, with farmed salmon having lower content of environmental contaminants, and wild salmon having higher content of omega-3 fatty acids.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Salmon as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Salmon_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Seafood dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Salmon as food, https://en.wikipedia.org/wiki/Salmon_as_food"
-  },
-  {
-    "id": "cod-as-food",
-    "name": "Cod as food",
-    "name_variations": [],
-    "description": "Cod and other cod-like fish have been widely used as food through history. Other cod-like fish come from the same family (Gadidae) that cod belong to, such as haddock, pollock, and whiting.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cod as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cod_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Seafood dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cod as food, https://en.wikipedia.org/wiki/Cod_as_food"
-  },
-  {
     "id": "mytilus-unguiculatus",
     "name": "Mytilus unguiculatus",
     "name_variations": [],
@@ -601304,36 +599048,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Osam-bulgogi, https://en.wikipedia.org/wiki/Osam-bulgogi"
-  },
-  {
-    "id": "alaska-pollock-as-food",
-    "name": "Alaska pollock as food",
-    "name_variations": [],
-    "description": "Alaska pollock (Gadus chalcogrammus), a species of cod (Gadus) found in the North Pacific Ocean, is used as food globally. Compared with common pollock, Alaska pollock is milder in taste, whiter in color, and lower in oil content. Alaska pollock fillets are commonly packaged into block molds that are deep frozen and used throughout Europe and North America as raw material for high quality breaded and battered fish products. Portions cut from frozen Alaska pollock fillet...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Alaska pollock as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Alaska_pollock_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Seafood dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Alaska pollock as food, https://en.wikipedia.org/wiki/Alaska_pollock_as_food"
   },
   {
     "id": "linagpang",
@@ -603618,36 +601332,6 @@
     "authenticity_basis": "Wikipedia: Chick-fil-A, https://en.wikipedia.org/wiki/Chick-fil-A"
   },
   {
-    "id": "intestines-as-food",
-    "name": "Intestines as food",
-    "name_variations": [],
-    "description": "Animal intestines are eaten as offal in various cuisines. They are consumed both as the casing for stuffed food and as a main ingredient. Depending on preparation and cut, intestines can range in texture from very tender and gelatinous, to springy.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Intestines as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Intestines_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Intestines as food, https://en.wikipedia.org/wiki/Intestines_as_food"
-  },
-  {
     "id": "makiyakinabe",
     "name": "Makiyakinabe",
     "name_variations": [],
@@ -605146,36 +602830,6 @@
     "authenticity_basis": "Wikipedia: Chicken Maryland, https://en.wikipedia.org/wiki/Chicken_Maryland"
   },
   {
-    "id": "testicles-as-food",
-    "name": "Testicles as food",
-    "name_variations": [],
-    "description": "The testicles of calves, lambs, roosters, turkeys, and other animals are eaten in many parts of the world, often under euphemistic culinary names. Testicles are a by-product of the castration of young animals raised for meat, so they were originally a late-spring seasonal specialty, though nowadays they are generally available year-round.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Testicles as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Testicles_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Testicles as food, https://en.wikipedia.org/wiki/Testicles_as_food"
-  },
-  {
     "id": "charcoal-lighter-fluid",
     "name": "Charcoal lighter fluid",
     "name_variations": [],
@@ -606333,36 +603987,6 @@
     "authenticity_basis": "Wikipedia: Pyeonyuk, https://en.wikipedia.org/wiki/Pyeonyuk"
   },
   {
-    "id": "brain-as-food",
-    "name": "Brain as food",
-    "name_variations": [],
-    "description": "The brain, like most other internal organs, or offal, can serve as nourishment. Brains used for nourishment include those of pigs, squirrels, rabbits, horses, cattle, monkeys, chickens, camels, fish, lamb, and goats. In many cultures, different types of brain are considered a delicacy.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Brain as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Brain_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Brain as food, https://en.wikipedia.org/wiki/Brain_as_food"
-  },
-  {
     "id": "north-carolina-barbecue-society",
     "name": "North Carolina Barbecue Society",
     "name_variations": [],
@@ -606857,36 +604481,6 @@
     "authenticity_basis": "Wikipedia: Corn roaster, https://en.wikipedia.org/wiki/Corn_roaster"
   },
   {
-    "id": "lungs-as-food",
-    "name": "Lungs as food",
-    "name_variations": [],
-    "description": "Lungs (colloquially lights) of game or livestock are a variety of offal used in cooking and butchery. Lungs are rarely used in English-speaking culinary traditions, with the exception of the Scottish national dish haggis, and English and Welsh faggots. In Malaysia, slices of beef lung (paru, literally \"lung\" in Malay) are coated in flour and turmeric powder, deep-fried, and sold in packets at street markets. These are a very popular snack eaten with chilli sauce and a...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lungs as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lungs_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Lungs as food, https://en.wikipedia.org/wiki/Lungs_as_food"
-  },
-  {
     "id": "pit-barbecue",
     "name": "Pit barbecue",
     "name_variations": [],
@@ -607136,36 +604730,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kansas City Barbeque Society, https://en.wikipedia.org/wiki/Kansas_City_Barbeque_Society"
-  },
-  {
-    "id": "kidneys-as-food",
-    "name": "Kidneys as food",
-    "name_variations": [],
-    "description": "The kidneys of animals are a commonly consumed offal. The kidneys can be grilled, sautéed, roasted or braised. They can be used in cooking meat casseroles, stews or pies. Typically used in cooking are beef, veal, lamb and pork kidneys. Chicken kidneys are used in cooking, too, but fowl kidneys are very small and generally not collected to be used in food separately. Veal kidneys are preferred among cooks. The kidneys of small animals are grilled or fried, and the kidneys...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kidneys as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kidneys_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kidneys as food, https://en.wikipedia.org/wiki/Kidneys_as_food"
   },
   {
     "id": "yuhwang-ori",
@@ -608402,36 +605966,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: A Hereford Beefstouw, https://en.wikipedia.org/wiki/A_Hereford_Beefstouw"
-  },
-  {
-    "id": "bone-marrow-as-food",
-    "name": "Bone marrow as food",
-    "name_variations": [],
-    "description": "Humans consume the bone marrow of animals as a food source. It is found in the long bones of animals and comes in two types: yellow and red marrow. Red marrow contains more nutrients than yellow marrow. Marrow can be found in bone-in cuts of meat from butchers or supermarkets.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bone marrow as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bone_marrow_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bone marrow as food, https://en.wikipedia.org/wiki/Bone_marrow_as_food"
   },
   {
     "id": "ribera-steakhouse",
@@ -612587,36 +610121,6 @@
     "authenticity_basis": "Wikipedia: Sang amb ceba, https://en.wikipedia.org/wiki/Sang_amb_ceba"
   },
   {
-    "id": "penis-as-food",
-    "name": "Penis as food",
-    "name_variations": [],
-    "description": "Penis or pizzle is a type of offal. In many cultures, it is a taboo food. Penis is eaten in some cultures or traditional medicine systems as a purported health food: it may be seen as an aphrodisiac, a cure for sexual dysfunction, a hangover cure, and more. Penis is often paired with testicles as food.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Penis as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Penis_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Penis as food, https://en.wikipedia.org/wiki/Penis_as_food"
-  },
-  {
     "id": "bhuna",
     "name": "Bhuna",
     "name_variations": [],
@@ -612915,36 +610419,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Chitlins, https://en.wikipedia.org/wiki/Chitlins"
-  },
-  {
-    "id": "eyes-as-food",
-    "name": "Eyes as food",
-    "name_variations": [],
-    "description": "The eye – particularly the mammalian eye or fish eye and similar structures – is a cut of offal that is sometimes eaten by humans. Seeing the most prevalence in Asian cuisines, eyeballs are a taboo food in the Anglosphere. Prepared eyeballs have a gelatinous texture, and may have a harder center depending on species.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Eyes as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Eyes_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Eyes as food, https://en.wikipedia.org/wiki/Eyes_as_food"
   },
   {
     "id": "pickled-meat-snack",
@@ -702238,36 +699712,6 @@
     "authenticity_basis": "Wikipedia: Chả lụa, https://en.wikipedia.org/wiki/Ch%E1%BA%A3_l%E1%BB%A5a"
   },
   {
-    "id": "chicken-as-food",
-    "name": "Chicken as food",
-    "name_variations": [],
-    "description": "Chicken is the most common type of poultry and the second most consumed meat in the world, after pork. Owing to the relative ease and low cost of raising chickens—in comparison to mammals such as cattle or pigs—chicken meat (commonly called just \"chicken\") and chicken eggs have become prevalent in numerous cuisines. Chicken can be prepared in a vast range of ways, including baking, grilling, barbecuing, frying, boiling, and roasting. Since the latter half of the 20th...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chicken as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chicken_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chicken as food, https://en.wikipedia.org/wiki/Chicken_as_food"
-  },
-  {
     "id": "fillet-of-beef-prince-albert",
     "name": "Fillet of Beef Prince Albert",
     "name_variations": [],
@@ -704857,36 +702301,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bokkeum, https://en.wikipedia.org/wiki/Bokkeum"
-  },
-  {
-    "id": "eggs-as-food",
-    "name": "Eggs as food",
-    "name_variations": [],
-    "description": "Humans and other hominids have consumed eggs for millions of years. The most widely consumed eggs are those of fowl, especially chickens. People in Southeast Asia began harvesting chicken eggs for food around 1500 BCE. Eggs of other birds, such as ducks and ostriches, are eaten regularly but much less commonly than those of chickens. People may also eat the eggs of reptiles, amphibians, and fish. Fish eggs consumed as food are known as roe or caviar. Hens and other...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Eggs as food",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Eggs_as_food",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Eggs as food, https://en.wikipedia.org/wiki/Eggs_as_food"
   },
   {
     "id": "lunumiris",
@@ -1104142,36 +1101556,6 @@
     "authenticity_basis": "Wikipedia: Notoya, https://en.wikipedia.org/wiki/Notoya"
   },
   {
-    "id": "saku-hotel",
-    "name": "Saku Hotel",
-    "name_variations": [],
-    "description": "Saku Hotel (佐久ホテル in Japanese) is a traditional onsen ryokan in Saku city, Nagano Prefecture, Japan and provides a natural hot spring baths.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Saku Hotel",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Saku_Hotel",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Japanese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Saku Hotel, https://en.wikipedia.org/wiki/Saku_Hotel"
-  },
-  {
     "id": "owariya",
     "name": "Owariya",
     "name_variations": [],
@@ -1141400,36 +1138784,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Zum Stachel, https://en.wikipedia.org/wiki/Zum_Stachel"
-  },
-  {
-    "id": "barbarossa-hotel",
-    "name": "Barbarossa Hotel",
-    "name_variations": [],
-    "description": "Barbarossa Hotel is the oldest hotel in Konstanz, Germany located on the historic Obermarkt square, where two old taverns, \"Haus zum Egli\" and \"Haus zum Kemlin\", were first documented in 1419. The later hotel name was after the Emperor Frederick Barbarossa, who concluded the Peace of Constance. In 19th century the hotel walls were decorated with paintings and today visitors can use the restaurant with seats also outside on the square.",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Barbarossa Hotel",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Barbarossa_Hotel",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category German cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbarossa Hotel, https://en.wikipedia.org/wiki/Barbarossa_Hotel"
   },
   {
     "id": "bratwurst-roslein",
@@ -1215848,7 +1213202,9 @@
   {
     "id": "beyran",
     "name": "Beyran",
-    "name_variations": [],
+    "name_variations": [
+      "Beyran soup"
+    ],
     "description": "Beyran, auch bekannt als Beyran-Suppe, ist eine türkische Suppe, die aus der südöstlichen Region der Türkei stammt, insbesondere aus der Gegend von Gaziantep, wo sie häufig zum Frühstück serviert wird. Sie wird aus Lammhals und Lammbacke hergestellt. Weitere Zutaten, die die Suppe ausmachen, sind Reis, Knoblauch, Butter, Öl, Wasser, Salz, Paprikamark, schwarzer Pfeffer und Aleppo-Pfeffer-Flocken.",
     "cuisine": "German",
     "category": "soup",
