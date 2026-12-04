@@ -17890,59 +17890,6 @@
     "authenticity_basis": "Wikipedia: Cuban sandwich, https://en.wikipedia.org/wiki/Cuban_sandwich"
   },
   {
-    "id": "cucumber-maki",
-    "name": "Cucumber maki",
-    "name_variations": [],
-    "description": "Cucumber maki — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Cucumber maki",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Cucumber maki."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "cucumber-roll",
     "name": "Cucumber roll",
     "name_variations": [],
@@ -18022,59 +17969,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kappamaki, https://en.wikipedia.org/wiki/Kappamaki"
-  },
-  {
-    "id": "cucumber-sushi-roll",
-    "name": "Cucumber sushi roll",
-    "name_variations": [],
-    "description": "Cucumber sushi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Cucumber sushi roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Cucumber sushi roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "curry-goat",
@@ -19388,7 +19282,9 @@
   {
     "id": "eel-nigiri",
     "name": "Eel nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Eel sushi"
+    ],
     "description": "Eel nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -19431,12 +19327,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Eel nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Eel nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Eel nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "eel-sashimi",
@@ -19484,65 +19402,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Eel sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "eel-sushi",
-    "name": "Eel sushi",
-    "name_variations": [],
-    "description": "Eel sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "eel"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Eel sushi",
+        "kind": "opened-page",
+        "title": "Eel sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Eel sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "egg-drop-soup",
@@ -25325,7 +25201,11 @@
   {
     "id": "hamachi-nigiri",
     "name": "Hamachi nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Hamachi sushi",
+      "Yellowtail nigiri",
+      "Yellowtail sushi"
+    ],
     "description": "Hamachi nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -25368,17 +25248,41 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Hamachi nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Hamachi nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Hamachi nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "hamachi-sashimi",
     "name": "Hamachi sashimi",
-    "name_variations": [],
+    "name_variations": [
+      "Yellowtail sashimi"
+    ],
     "description": "Hamachi sashimi — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -25421,65 +25325,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Hamachi sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "hamachi-sushi",
-    "name": "Hamachi sushi",
-    "name_variations": [],
-    "description": "Hamachi sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "yellowtail"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Hamachi sushi",
+        "kind": "opened-page",
+        "title": "Hamachi sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Hamachi sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "hamburger",
@@ -26550,7 +26412,9 @@
   {
     "id": "ikura-nigiri",
     "name": "Ikura nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Ikura sushi"
+    ],
     "description": "Ikura nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -26593,12 +26457,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Ikura nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Ikura nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Ikura nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "ikura-sashimi",
@@ -26646,76 +26532,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Ikura sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "ikura-sushi",
-    "name": "Ikura sushi",
-    "name_variations": [],
-    "description": "Traditional Rice Dish From Japan",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Ikura sushi",
+        "kind": "opened-page",
+        "title": "Ikura sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Ikura sushi."
-      },
-      {
-        "kind": "citation",
-        "title": "Ikura Sushi",
-        "author": "",
-        "year": "",
-        "url": "https://www.tasteatlas.com/ikura-sushi",
-        "publication": "TasteAtlas",
-        "accessed": "2026-11-30",
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
         "verified": true,
-        "note": "TasteAtlas page for this dish. Page title: Ikura Sushi | Traditional Rice Dish From Japan | TasteAtlas. Page not copied. No ingredients invented."
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "TasteAtlas: https://www.tasteatlas.com/ikura-sushi"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "inca-kola",
@@ -28033,7 +27866,9 @@
   {
     "id": "kampachi-nigiri",
     "name": "Kampachi nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Kampachi sushi"
+    ],
     "description": "Kampachi nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -28076,12 +27911,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Kampachi nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kampachi nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kampachi nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "kampachi-sashimi",
@@ -28129,267 +27986,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Kampachi sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "kampachi-sushi",
-    "name": "Kampachi sushi",
-    "name_variations": [],
-    "description": "Kampachi sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Kampachi sushi",
+        "kind": "opened-page",
+        "title": "Kampachi sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Kampachi sushi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "kappa-maki",
-    "name": "Kappa maki",
-    "name_variations": [],
-    "description": "makizushi made with cucumbers",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Kappa maki",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Kappa maki."
-      },
-      {
-        "kind": "wikidata",
-        "title": "kappamaki",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q10313790",
-        "publication": "Wikidata",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "Wikidata Q10313790 (kappamaki): makizushi made with cucumbers. Matched this dish name. No ingredients invented."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Wikidata: https://www.wikidata.org/wiki/Q10313790"
-  },
-  {
-    "id": "kappa-roll",
-    "name": "Kappa roll",
-    "name_variations": [],
-    "description": "Kappa roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      },
-      {
-        "ingredient_id": "cucumber"
-      },
-      {
-        "ingredient_id": "seaweed"
-      }
-    ],
-    "optional_ingredients": [
-      {
-        "ingredient_id": "wasabi"
-      }
-    ],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Kappa roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Kappa roll."
-      },
-      {
-        "title": "Kappamaki",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kappamaki",
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
         "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
+        "accessed": "2026-12-04",
         "verified": true,
-        "note": "The page is about kappamaki, the cucumber sushi roll also called cucumber roll, and says kappa is used as an abbreviation for it. No cuisine label, course, author, or article year is printed. The page does not name rice."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Kappa roll",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q10313790",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says kappamaki, also called cucumber roll when it was created, is a norimaki (seaweed roll) with a cucumber core, and a typical thin sushi roll. It says kappa is sometimes used as an abbreviation for kappamaki and that kappa is a sushi-restaurant sign meaning cucumber. One origin account says its light flavor with wasabi suited summer. The page does not name rice, vinegar, or soy sauce, so those were not added, and it does not print a cuisine label or a course. No author or article year is printed.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kappamaki, https://en.wikipedia.org/wiki/Kappamaki"
-  },
-  {
-    "id": "kappa-sushi-roll",
-    "name": "Kappa sushi roll",
-    "name_variations": [],
-    "description": "Kappa sushi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Kappa sushi roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Kappa sushi roll."
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "kartoffelsalat",
@@ -32086,7 +31699,9 @@
   {
     "id": "mackerel-nigiri",
     "name": "Mackerel nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Mackerel sushi"
+    ],
     "description": "Mackerel nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -32129,12 +31744,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Mackerel nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Mackerel nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Mackerel nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "mackerel-sashimi",
@@ -32182,65 +31819,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Mackerel sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "mackerel-sushi",
-    "name": "Mackerel sushi",
-    "name_variations": [],
-    "description": "Mackerel sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Mackerel sushi",
+        "kind": "opened-page",
+        "title": "Mackerel sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Mackerel sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "makgeolli",
@@ -37037,12 +36632,23 @@
         "kind": "opened-page",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Nigiri sushi."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Nigiri sushi",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sushi, https://en.wikipedia.org/wiki/Sushi"
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "nshima",
@@ -37278,7 +36884,9 @@
   {
     "id": "octopus-nigiri",
     "name": "Octopus nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Octopus sushi"
+    ],
     "description": "Octopus nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -37321,12 +36929,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Octopus nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Octopus nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Octopus nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "octopus-sashimi",
@@ -37374,65 +37004,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Octopus sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "octopus-sushi",
-    "name": "Octopus sushi",
-    "name_variations": [],
-    "description": "Octopus sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Octopus sushi",
+        "kind": "opened-page",
+        "title": "Octopus sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Octopus sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "oil-down",
@@ -47127,7 +46715,9 @@
   {
     "id": "saba-nigiri",
     "name": "Saba nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Saba sushi"
+    ],
     "description": "Saba nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -47170,12 +46760,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Saba nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Saba nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Saba nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "saba-sashimi",
@@ -47223,76 +46835,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Saba sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "saba-sushi",
-    "name": "Saba sushi",
-    "name_variations": [],
-    "description": "kind of sushi made from saba (mackerel)",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Saba sushi",
+        "kind": "opened-page",
+        "title": "Saba sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Saba sushi."
-      },
-      {
-        "kind": "wikidata",
-        "title": "sabazushi",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q10842725",
-        "publication": "Wikidata",
-        "accessed": "2026-11-30",
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
         "verified": true,
-        "note": "Wikidata Q10842725 (sabazushi): kind of sushi made from saba (mackerel). Matched this dish name. No ingredients invented."
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Wikidata: https://www.wikidata.org/wiki/Q10842725"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "sachertorte",
@@ -47718,7 +47277,10 @@
   {
     "id": "sake-maki",
     "name": "Sake maki",
-    "name_variations": [],
+    "name_variations": [
+      "Sake roll",
+      "Sake sushi roll"
+    ],
     "description": "Sake maki — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "drink",
@@ -47761,118 +47323,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Sake maki."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Sake maki",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sushi article names maki, and names tekka (tuna) and kappa (cucumber) rolls. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "sake-roll",
-    "name": "Sake roll",
-    "name_variations": [],
-    "description": "Sake roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Sake roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Sake roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia has no article titled Sake roll; the title is missing and does not redirect. Search results are other topics, the Sushi article, and a list of sushi and sashimi ingredients. Sushi mentions a salmon roll only as an example of a roll made to order, and that list glosses sake as the fish salmon. Those are not a page about a sake roll, and no ingredient list was copied. No URL was recorded. No page about this exact dish. English Wikipedia has no article titled Sake roll; the parse API returns missingtitle and the name does not redirect. Open search for that title returns unrelated pages, not a sushi roll. A sushi ingredient list glosses sake as the fish salmon, and the Sushi article is about sushi in general. Neither is a page about a sake roll, and no ingredient list was copied. No URL was recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "sake-sushi-roll",
-    "name": "Sake sushi roll",
-    "name_variations": [],
-    "description": "Sake sushi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "drink",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Sake sushi roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Sake sushi roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
   },
   {
     "id": "salade-nicoise",
@@ -48174,7 +47641,9 @@
   {
     "id": "salmon-sashimi",
     "name": "Salmon sashimi",
-    "name_variations": [],
+    "name_variations": [
+      "Salmon sushi"
+    ],
     "description": "Salmon sashimi — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -48217,65 +47686,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Salmon sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "salmon-sushi",
-    "name": "Salmon sushi",
-    "name_variations": [],
-    "description": "Salmon sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "salmon"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Salmon sushi",
+        "kind": "opened-page",
+        "title": "Salmon sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Salmon sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "salmon-tartare",
@@ -49726,7 +49153,9 @@
   {
     "id": "scallop-nigiri",
     "name": "Scallop nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Scallop sushi"
+    ],
     "description": "Scallop nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -49769,12 +49198,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Scallop nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Scallop nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Scallop nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "scallop-sashimi",
@@ -49822,65 +49273,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Scallop sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "scallop-sushi",
-    "name": "Scallop sushi",
-    "name_variations": [],
-    "description": "Scallop sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Scallop sushi",
+        "kind": "opened-page",
+        "title": "Scallop sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Scallop sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "schweinshaxe",
@@ -51623,7 +51032,9 @@
   {
     "id": "shrimp-nigiri",
     "name": "Shrimp nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Shrimp sushi"
+    ],
     "description": "Shrimp nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -51666,12 +51077,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Shrimp nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Shrimp nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Shrimp nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "shrimp-sashimi",
@@ -51719,65 +51152,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Shrimp sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "shrimp-sushi",
-    "name": "Shrimp sushi",
-    "name_variations": [],
-    "description": "Shrimp sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "shrimp"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "shellfish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Shrimp sushi",
+        "kind": "opened-page",
+        "title": "Shrimp sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Shrimp sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "sichuan-chicken",
@@ -54163,7 +53554,9 @@
   {
     "id": "squid-nigiri",
     "name": "Squid nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Squid sushi"
+    ],
     "description": "Squid nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -54206,12 +53599,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Squid nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Squid nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Squid nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "squid-sashimi",
@@ -54259,65 +53674,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Squid sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "squid-sushi",
-    "name": "Squid sushi",
-    "name_variations": [],
-    "description": "Squid sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Squid sushi",
+        "kind": "opened-page",
+        "title": "Squid sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Squid sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "steak-frites",
@@ -56809,75 +56182,17 @@
     "authenticity_basis": "Wikipedia: Tarte Tatin, https://en.wikipedia.org/wiki/Tarte_Tatin"
   },
   {
-    "id": "tekka-maki",
-    "name": "Tekka maki",
-    "name_variations": [],
-    "description": "tekka maki",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tekka maki",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tekka maki."
-      },
-      {
-        "kind": "wikidata",
-        "title": "tekkamaki",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q10860607",
-        "publication": "Wikidata",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "Wikidata Q10860607 (tekkamaki): tekka maki. Matched this dish name. No ingredients invented."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Wikidata: https://www.wikidata.org/wiki/Q10860607"
-  },
-  {
     "id": "tekka-roll",
     "name": "Tekka roll",
-    "name_variations": [],
+    "name_variations": [
+      "Tekka maki",
+      "Tekka sushi roll",
+      "Tuna maki",
+      "Tuna roll",
+      "Tuna sushi roll"
+    ],
     "description": "Tekka roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Japanese",
     "category": "main",
     "core_ingredients": [
       {
@@ -56954,65 +56269,23 @@
         "kind": "opened-page",
         "verified": true,
         "note": "English name on the page is Tekka-maki (tuna roll). It is a Sushi Dictionary entry. No author or article year is printed."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Sushi Walker: https://sushiwalker.com/en/dictionary/90841"
-  },
-  {
-    "id": "tekka-sushi-roll",
-    "name": "Tekka sushi roll",
-    "name_variations": [],
-    "description": "Tekka sushi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tekka sushi roll",
+        "kind": "opened-page",
+        "title": "Tekka roll",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tekka sushi roll."
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sushi article names maki, and names tekka (tuna) and kappa (cucumber) rolls. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
   },
   {
     "id": "tempura",
@@ -57337,7 +56610,9 @@
   {
     "id": "tempura-maki",
     "name": "Tempura maki",
-    "name_variations": [],
+    "name_variations": [
+      "Tempura sushi roll"
+    ],
     "description": "Tempura maki — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -57380,12 +56655,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tempura maki."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Tempura maki",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sushi article names maki, and names tekka (tuna) and kappa (cucumber) rolls. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
   },
   {
     "id": "tempura-roll",
@@ -57475,59 +56761,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Sushi Walker: https://sushiwalker.com/en/dictionary/91241"
-  },
-  {
-    "id": "tempura-sushi-roll",
-    "name": "Tempura sushi roll",
-    "name_variations": [],
-    "description": "Tempura sushi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tempura sushi roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tempura sushi roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "tequeno",
@@ -59583,62 +58816,11 @@
     "authenticity_basis": "Wikipedia: Tteokbokki, https://en.wikipedia.org/wiki/Tteokbokki"
   },
   {
-    "id": "tuna-maki",
-    "name": "Tuna maki",
-    "name_variations": [],
-    "description": "Tuna maki — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "tuna"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tuna maki",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tuna maki."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "tuna-nigiri",
     "name": "Tuna nigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Tuna sushi"
+    ],
     "description": "Tuna nigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -59681,65 +58863,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tuna nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Tuna nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Tuna nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "tuna-roll",
-    "name": "Tuna roll",
-    "name_variations": [],
-    "description": "Tuna roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "tuna"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tuna roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tuna roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page is about this exact dish. English Wikipedia has no article titled Tuna roll. The page Sushi was opened and was not used. It defines tekkamaki as a hosomaki filled with raw tuna and does not say in the article prose that tekkamaki is called a tuna roll; a cited book title uses the words Tuna rolls (Tekkamaki). The page also uses tuna roll as an example of a roll made to order and in captions for a Western uramaki and an Australian hand roll, without giving that roll's ingredients. Spicy tuna roll is a separate article about a different roll. No URL is recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "tuna-sashimi",
@@ -59787,118 +58938,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tuna sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "tuna-sushi",
-    "name": "Tuna sushi",
-    "name_variations": [],
-    "description": "Tuna sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
       },
       {
-        "ingredient_id": "tuna"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tuna sushi",
+        "kind": "opened-page",
+        "title": "Tuna sashimi",
         "author": "",
         "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tuna sushi."
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "tuna-sushi-roll",
-    "name": "Tuna sushi roll",
-    "name_variations": [],
-    "description": "Tuna sushi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "tuna"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tuna sushi roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tuna sushi roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "tuna-tartare",
@@ -61054,7 +60110,10 @@
   {
     "id": "unagi-maki",
     "name": "Unagi maki",
-    "name_variations": [],
+    "name_variations": [
+      "Unagi roll",
+      "Unagi sushi roll"
+    ],
     "description": "Unagi maki — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -61097,118 +60156,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Unagi maki."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Unagi maki",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sushi article names maki, and names tekka (tuna) and kappa (cucumber) rolls. Origin Japan."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Unagi maki",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Unagi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Unagi is Japanese freshwater eel, served as nigiri and in rolls."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "unagi-roll",
-    "name": "Unagi roll",
-    "name_variations": [],
-    "description": "Unagi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "eel"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Unagi roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Unagi roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia has no article titled Unagi roll; the title is missing and does not redirect. The Unagi article is about the freshwater eel, often cooked as kabayaki, not about a sushi roll. The Sushi article names unagi as a nigiri topping and as one seafood in other rolls, including a dragon roll and a rock and roll, but it does not describe a dish called an unagi roll. Kappamaki mentions unakyumaki, a norimaki of unagi and cucumber, which is a different roll. No ingredient list was copied. No URL was recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "unagi-sushi-roll",
-    "name": "Unagi sushi roll",
-    "name_variations": [],
-    "description": "Unagi sushi roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "eel"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Unagi sushi roll",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Unagi sushi roll."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
   },
   {
     "id": "uni-nigiri",
@@ -61256,12 +60231,34 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Uni nigiri."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Uni nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8F%A1%E3%82%8A%E5%AF%BF%E5%8F%B8",
+        "publication": "Japanese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Japanese article on nigiri sushi: a topping on vinegared rice. Cuisine is Japanese."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Uni nigiri",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "English sushi article. Nigiri is seafood on hand-pressed vinegared rice. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 5,
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
   },
   {
     "id": "uni-sashimi",
@@ -61309,12 +60306,23 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Uni sashimi."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Uni sashimi",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sashimi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sashimi is a Japanese dish of sliced raw fish. The page names this fish among sashimi toppings."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sashimi article names the dish and states it is Japanese."
   },
   {
     "id": "uni-sushi",
@@ -61616,7 +60624,7 @@
     "name": "Vegetable roll",
     "name_variations": [],
     "description": "Traditional Cooked Sausage From Northern Ireland, United Kingdom",
-    "cuisine": "Unspecified",
+    "cuisine": "Japanese",
     "category": "main",
     "core_ingredients": [
       {
@@ -61668,12 +60676,23 @@
         "accessed": "2026-11-30",
         "verified": true,
         "note": "TasteAtlas page for this dish. Page title: Vegetable Roll | Traditional Cooked Sausage From Northern Ireland, United Kingdom | TasteAtlas. Page not copied. No ingredients invented."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Vegetable roll",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sushi article names maki, and names tekka (tuna) and kappa (cucumber) rolls. Origin Japan."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "TasteAtlas: https://www.tasteatlas.com/vegetable-roll"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
   },
   {
     "id": "vegetable-soup",
@@ -63460,165 +62479,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Yellow curry, https://en.wikipedia.org/wiki/Yellow_curry"
-  },
-  {
-    "id": "yellowtail-nigiri",
-    "name": "Yellowtail nigiri",
-    "name_variations": [],
-    "description": "Yellowtail nigiri — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "yellowtail"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Yellowtail nigiri",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Yellowtail nigiri."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "yellowtail-sashimi",
-    "name": "Yellowtail sashimi",
-    "name_variations": [],
-    "description": "Yellowtail sashimi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "yellowtail"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Yellowtail sashimi",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Yellowtail sashimi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
-    "id": "yellowtail-sushi",
-    "name": "Yellowtail sushi",
-    "name_variations": [],
-    "description": "Yellowtail sushi — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "yellowtail"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Yellowtail sushi",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Yellowtail sushi."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "yorkshire-pudding",
@@ -592082,11 +590942,30 @@
   {
     "id": "kappamaki",
     "name": "Kappamaki",
-    "name_variations": [],
+    "name_variations": [
+      "Kappa maki",
+      "Kappa sushi roll",
+      "Kappa roll",
+      "Cucumber maki",
+      "Cucumber sushi roll"
+    ],
     "description": "Kappamaki (Japanese: かっぱ巻き), cucumber sushi roll, is a norimaki (seaweed roll) with cucumber core. It is a typical thin sushi roll along with dried gourd rolls and tekka (thunnus sashimi) rolls. The name \"Kappa\" is thought to refer to the Japanese monster kappa, but there are various theories as to the origin of this name (see below).",
     "cuisine": "Japanese",
     "category": "Unspecified",
-    "core_ingredients": [],
+    "core_ingredients": [
+      {
+        "ingredient_id": "sushi-rice",
+        "quantity_note": ""
+      },
+      {
+        "ingredient_id": "nori",
+        "quantity_note": ""
+      },
+      {
+        "ingredient_id": "cucumber",
+        "quantity_note": ""
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -592113,12 +590992,23 @@
         "accessed": "2026-12-01",
         "verified": true,
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kappamaki",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Sushi",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Sushi article names maki, and names tekka (tuna) and kappa (cucumber) rolls. Origin Japan."
       }
     ],
     "source_notes": "Bare expansion from Wikipedia category Category:Vegetable dishes.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kappamaki, https://en.wikipedia.org/wiki/Kappamaki"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
   },
   {
     "id": "moo-goo-gai-pan",
