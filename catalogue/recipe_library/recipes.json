@@ -8868,7 +8868,9 @@
   {
     "id": "bruschetta",
     "name": "Bruschetta",
-    "name_variations": [],
+    "name_variations": [
+      "Bruschetta al pomodoro"
+    ],
     "description": "Bruschetta — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Italian",
     "category": "appetizer",
@@ -8948,47 +8950,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bruschetta, https://en.wikipedia.org/wiki/Bruschetta"
-  },
-  {
-    "id": "bruschetta-al-pomodoro",
-    "name": "Bruschetta al pomodoro",
-    "name_variations": [],
-    "description": "Traditional Appetizer From Italy, Western Europe",
-    "cuisine": "Italian",
-    "category": "main",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Bruschetta al pomodoro",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Bruschetta al pomodoro."
-      },
-      {
-        "kind": "citation",
-        "title": "Bruschetta al Pomodoro",
-        "author": "",
-        "year": "",
-        "url": "https://www.tasteatlas.com/bruschetta-al-pomodoro",
-        "publication": "TasteAtlas",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "TasteAtlas page for this dish. Page title: Bruschetta al Pomodoro | Traditional Appetizer From Italy, Western Europe | TasteAtlas. Page not copied. No ingredients invented."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "TasteAtlas: https://www.tasteatlas.com/bruschetta-al-pomodoro"
   },
   {
     "id": "bubble-and-squeak",
@@ -23615,51 +23576,6 @@
     "authenticity_basis": "Wikipedia: Gin and tonic, https://en.wikipedia.org/wiki/Gin_and_tonic"
   },
   {
-    "id": "ginger-beef",
-    "name": "Ginger Beef",
-    "name_variations": [],
-    "description": "Traditional Beef Dish From Calgary, Canada",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "beef"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Ginger Beef",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Ginger Beef."
-      },
-      {
-        "kind": "citation",
-        "title": "Ginger Beef",
-        "author": "",
-        "year": "",
-        "url": "https://www.tasteatlas.com/ginger-beef",
-        "publication": "TasteAtlas",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "TasteAtlas page for this dish. Page title: Ginger Beef | Traditional Beef Dish From Calgary, Canada | TasteAtlas. Page not copied. No ingredients invented."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "TasteAtlas: https://www.tasteatlas.com/ginger-beef"
-  },
-  {
     "id": "ginger-chicken",
     "name": "Ginger Chicken",
     "name_variations": [],
@@ -23820,59 +23736,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Ginger Fish, https://en.wikipedia.org/wiki/Ginger_Fish"
-  },
-  {
-    "id": "gnocchi-al-pesto",
-    "name": "Gnocchi al pesto",
-    "name_variations": [],
-    "description": "Gnocchi al pesto — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Italian",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "basil"
-      },
-      {
-        "ingredient_id": "pine-nuts"
-      },
-      {
-        "ingredient_id": "parmesan"
-      },
-      {
-        "ingredient_id": "garlic"
-      },
-      {
-        "ingredient_id": "olive-oil"
-      },
-      {
-        "ingredient_id": "pasta"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "nuts",
-      "dairy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Gnocchi al pesto",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Gnocchi al pesto."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: pesto.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "goi-cuon",
@@ -29889,53 +29752,6 @@
     "authenticity_basis": "Wikipedia: Laksa, https://en.wikipedia.org/wiki/Laksa"
   },
   {
-    "id": "lamb-chop-kebab",
-    "name": "Lamb chop kebab",
-    "name_variations": [],
-    "description": "Lamb chop kebab — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Turkish",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "lamb"
-      },
-      {
-        "ingredient_id": "pita"
-      },
-      {
-        "ingredient_id": "garlic-yogurt-or-tahini"
-      },
-      {
-        "ingredient_id": "salad"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "dairy",
-      "sesame"
-    ],
-    "sources": [
-      {
-        "title": "Lamb chop kebab",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Lamb chop kebab."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "lamb-kebab",
     "name": "Lamb kebab",
     "name_variations": [],
@@ -29983,58 +29799,11 @@
     "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
-    "id": "lamb-korma",
-    "name": "Lamb korma",
-    "name_variations": [],
-    "description": "Lamb korma — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Indian",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "lamb"
-      },
-      {
-        "ingredient_id": "yogurt"
-      },
-      {
-        "ingredient_id": "cream"
-      },
-      {
-        "ingredient_id": "almond"
-      },
-      {
-        "ingredient_id": "cardamom"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "dairy",
-      "nuts"
-    ],
-    "sources": [
-      {
-        "title": "Lamb korma",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Lamb korma."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: korma.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "lanzhou-beef-noodles",
     "name": "Lanzhou beef noodles",
-    "name_variations": [],
+    "name_variations": [
+      "Lanzhou noodles"
+    ],
     "description": "Lanzhou beef noodles — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Hui Muslim",
     "category": "soup",
@@ -30123,56 +29892,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lanzhou beef noodles, https://en.wikipedia.org/wiki/Lanzhou_beef_noodles"
-  },
-  {
-    "id": "lanzhou-noodles",
-    "name": "Lanzhou noodles",
-    "name_variations": [],
-    "description": "Lanzhou noodles — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "noodles"
-      },
-      {
-        "ingredient_id": "broth-or-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Lanzhou noodles",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Lanzhou noodles."
-      },
-      {
-        "title": "Lanzhou noodles",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_cheffy.txt",
-        "publication": "traditional_world_recipes_cheffy.txt",
-        "accessed": "2026-11-17",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "This file supplied the ingredient list (2 specific ingredients)."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page titled Lanzhou noodles was found. Lanzhou lamian redirects to Lanzhou beef noodles, but that article says the Lanzhou lamian commonly found outside Lanzhou is not the same dish, so it was not used for this name. No URL is recorded. No English Wikipedia page is titled Lanzhou noodles. The title Lanzhou lamian redirects to Lanzhou beef noodles. That article was opened and was not used: it is about Lanzhou beef noodles, a beef noodle soup, and it says the Lanzhou lamian commonly found outside Lanzhou is a different dish, a halal-style lamian from Hualong, Qinghai, marketed under the Lanzhou name. No URL is recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "larb",
@@ -32660,47 +32379,6 @@
     "authenticity_basis": "Wikipedia: Pizza marinara, https://en.wikipedia.org/wiki/Pizza_marinara"
   },
   {
-    "id": "marinated-olives",
-    "name": "Marinated olives",
-    "name_variations": [],
-    "description": "Marinated olives — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Marinated olives",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Marinated olives."
-      },
-      {
-        "kind": "wikidata",
-        "title": "marinated olives",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q3350633",
-        "publication": "Wikidata",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "Wikidata Q3350633. Matched this dish name. No ingredients invented."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No English Wikipedia page is titled Marinated olives. Nearby pages are not about this dish: Olive and Fermentation and curing of olives are about curing table olives, Kalamata olive is one variety, and Olive all'ascolana is fried meat-stuffed olives. None was used. No URL is recorded.",
-    "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Wikidata: https://www.wikidata.org/wiki/Q3350633"
-  },
-  {
     "id": "martini",
     "name": "Martini",
     "name_variations": [],
@@ -33315,59 +32993,6 @@
     "authenticity_basis": "Wikipedia: Mate, https://en.wikipedia.org/wiki/Mate Wikipedia: Mate (drink), https://en.wikipedia.org/wiki/Mate_(drink)"
   },
   {
-    "id": "meat-lovers-pizza",
-    "name": "Meat lovers pizza",
-    "name_variations": [],
-    "description": "Meat lovers pizza — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Italian",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "flour"
-      },
-      {
-        "ingredient_id": "yeast"
-      },
-      {
-        "ingredient_id": "tomato"
-      },
-      {
-        "ingredient_id": "mozzarella"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [
-      {
-        "ingredient_id": "water"
-      },
-      {
-        "ingredient_id": "salt"
-      }
-    ],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "dairy"
-    ],
-    "sources": [
-      {
-        "title": "Meat lovers pizza",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Meat lovers pizza."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia has no page titled Meat lovers pizza or Meat lover's pizza, and List of pizza varieties by country does not name it. Search hits are last meals, a television episode, and pizza-chain pages, not an article about this pizza. No URL was recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "melon-and-prosciutto",
     "name": "Melon and prosciutto",
     "name_variations": [],
@@ -33574,7 +33199,9 @@
   {
     "id": "meze",
     "name": "Meze",
-    "name_variations": [],
+    "name_variations": [
+      "Meze platter"
+    ],
     "description": "Meze — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Turkish",
     "category": "main",
@@ -33622,45 +33249,6 @@
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Meze, https://en.wikipedia.org/wiki/Meze"
-  },
-  {
-    "id": "meze-platter",
-    "name": "Meze platter",
-    "name_variations": [],
-    "description": "Meze platter — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "espresso"
-      },
-      {
-        "ingredient_id": "milk"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "dairy"
-    ],
-    "sources": [
-      {
-        "title": "Meze platter",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Meze platter."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia has no page titled Meze platter or Mezze platter. The Meze article is about a class of small dishes in several cuisines; a caption calls one Jordanian plate a meze platter, and other articles only mention a mezze platter in passing. Those are not a page about this dish, and no ingredient list was copied. No URL was recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "michelada",
@@ -37371,7 +36959,9 @@
   {
     "id": "olive",
     "name": "Olive",
-    "name_variations": [],
+    "name_variations": [
+      "Marinated olives"
+    ],
     "description": "Olive — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Unspecified",
     "category": "main",
@@ -38293,7 +37883,9 @@
   {
     "id": "pad-kra-pao",
     "name": "Pad kra pao",
-    "name_variations": [],
+    "name_variations": [
+      "Thai basil chicken"
+    ],
     "description": "Pad kra pao — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Thai",
     "category": "main",
@@ -43633,70 +43225,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Melon with ham, https://en.wikipedia.org/wiki/Melon_with_ham"
-  },
-  {
-    "id": "prosciutto-pizza",
-    "name": "Prosciutto pizza",
-    "name_variations": [],
-    "description": "Traditional Pizza From Italy, Western Europe",
-    "cuisine": "Italian",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "flour"
-      },
-      {
-        "ingredient_id": "yeast"
-      },
-      {
-        "ingredient_id": "tomato"
-      },
-      {
-        "ingredient_id": "mozzarella"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [
-      {
-        "ingredient_id": "water"
-      },
-      {
-        "ingredient_id": "salt"
-      }
-    ],
-    "known_swaps": [],
-    "allergens": [
-      "gluten",
-      "dairy"
-    ],
-    "sources": [
-      {
-        "title": "Prosciutto pizza",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Prosciutto pizza."
-      },
-      {
-        "kind": "citation",
-        "title": "Pizza Prosciutto",
-        "author": "",
-        "year": "",
-        "url": "https://www.tasteatlas.com/pizza-prosciutto",
-        "publication": "TasteAtlas",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "TasteAtlas page for this dish. Page title: Pizza Prosciutto | Traditional Pizza From Italy, Western Europe | TasteAtlas. Page not copied. No ingredients invented."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia has no page titled Prosciutto pizza or Pizza al prosciutto. Italian Wikipedia has no page titled Pizza al prosciutto, Pizza prosciutto, Pizza al prosciutto crudo, or Pizza con prosciutto. Pages found in search were other dishes that use prosciutto, including pizza quattro stagioni, pizza capricciosa, and recipes that add figs, peppers, arugula, or a stromboli filling. No URL was recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
-    "authenticity_score": 1,
-    "authenticity_basis": "TasteAtlas: https://www.tasteatlas.com/pizza-prosciutto"
   },
   {
     "id": "prosecco",
@@ -55488,65 +55016,6 @@
     "authenticity_basis": "Wikipedia: Tabbouleh, https://en.wikipedia.org/wiki/Tabbouleh"
   },
   {
-    "id": "tagliatelle-ai-funghi",
-    "name": "Tagliatelle ai funghi",
-    "name_variations": [],
-    "description": "Traditional Pasta From Italy, Western Europe",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "pasta"
-      },
-      {
-        "ingredient_id": "tomato"
-      },
-      {
-        "ingredient_id": "garlic"
-      },
-      {
-        "ingredient_id": "olive-oil"
-      },
-      {
-        "ingredient_id": "basil"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Tagliatelle ai funghi",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Tagliatelle ai funghi."
-      },
-      {
-        "kind": "citation",
-        "title": "Tagliatelle ai Funghi",
-        "author": "",
-        "year": "",
-        "url": "https://www.tasteatlas.com/tagliatelle-ai-funghi",
-        "publication": "TasteAtlas",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "TasteAtlas page for this dish. Page title: Tagliatelle ai Funghi | Traditional Pasta From Italy, Western Europe | TasteAtlas. Page not copied. No ingredients invented."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "TasteAtlas: https://www.tasteatlas.com/tagliatelle-ai-funghi"
-  },
-  {
     "id": "tagliatelle-bolognese",
     "name": "Tagliatelle bolognese",
     "name_variations": [],
@@ -57051,43 +56520,6 @@
     "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
-    "id": "thai-basil-chicken",
-    "name": "Thai basil chicken",
-    "name_variations": [],
-    "description": "Thai basil chicken — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "chicken"
-      },
-      {
-        "ingredient_id": "cooking-fat"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Thai basil chicken",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Thai basil chicken."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
-  },
-  {
     "id": "thai-iced-tea",
     "name": "Thai iced tea",
     "name_variations": [],
@@ -57182,59 +56614,6 @@
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Thai tea, https://en.wikipedia.org/wiki/Thai_tea"
-  },
-  {
-    "id": "thai-spring-rolls",
-    "name": "Thai spring rolls",
-    "name_variations": [],
-    "description": "Thai spring rolls — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "sushi-rice"
-      },
-      {
-        "ingredient_id": "fish"
-      },
-      {
-        "ingredient_id": "nori"
-      },
-      {
-        "ingredient_id": "wasabi"
-      },
-      {
-        "ingredient_id": "ginger"
-      },
-      {
-        "ingredient_id": "soy-sauce"
-      }
-    ],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [
-      "fish",
-      "soy",
-      "gluten"
-    ],
-    "sources": [
-      {
-        "title": "Thai spring rolls",
-        "author": "",
-        "year": "",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_sources.txt",
-        "publication": "traditional_world_recipes_with_sources.txt",
-        "accessed": "2026-11-25",
-        "kind": "project-catalogue",
-        "verified": false,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Thai spring rolls."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page is about this exact dish. English Wikipedia has no article titled Thai spring rolls. The page Spring roll was opened and was not used: its place of origin lists China, Thailand, and Vietnam together, and its Southeast Asia section says the roll is called popiah in Malaysia, Singapore, and Thailand while describing lumpia fillings, not a dish named Thai spring rolls. No URL is recorded.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Catalogue line only. No page opened."
   },
   {
     "id": "thieboudienne",
@@ -139780,7 +139159,9 @@
   {
     "id": "korma",
     "name": "Korma",
-    "name_variations": [],
+    "name_variations": [
+      "Lamb korma"
+    ],
     "description": "Korma, kurma, qorma or qurma (Urdu: قورمہ; Hindi: क़ोरमा; Bengali: কোরমা; Persian: قرمه; Kashmiri: قۄرمہٕ) is a curry dish originating in the Indian subcontinent influenced by Mughlai cuisine, versions of which later were modified to Anglo-Indian and then to British tastes. It consists of meat or vegetables braised with yogurt, water or stock, and spices to produce a thick sauce or gravy. The flavours of kormas are less intense than those of other Indian meat-containing...",
     "cuisine": "Indian",
     "category": "soup",
@@ -171490,7 +170871,9 @@
   {
     "id": "gnocchi",
     "name": "Gnocchi",
-    "name_variations": [],
+    "name_variations": [
+      "Gnocchi al pesto"
+    ],
     "description": "Gnocchi are a varied family of pasta-like dumplings in Italian cuisine. They are made of small rolls of dough, such as those composed of a simple combination of wheat flour, potato, egg, and salt. Variations of the dish supplement the simple recipe with flavour additives, such as semolina flour, cheese, breadcrumbs, cornmeal or similar ingredients, and possibly including herbs, vegetables, and other ingredients. Base ingredients may be substituted with alternatives, such...",
     "cuisine": "Italian",
     "category": "Unspecified",
@@ -172562,7 +171945,9 @@
   {
     "id": "tagliatelle",
     "name": "Tagliatelle",
-    "name_variations": [],
+    "name_variations": [
+      "Tagliatelle ai funghi"
+    ],
     "description": "Tagliatelle (Italian: [taʎʎaˈtɛlle] ; from the Italian word tagliare, meaning 'to cut') are a traditional type of pasta from the Italian regions of Emilia-Romagna and Marche. Individual pieces of tagliatelle are long, flat ribbons that are similar in shape to fettuccine and are traditionally about 6 mm (1⁄4 in) wide. Tagliatelle can be served with a variety of sauces, though the classic is a meat sauce or Bolognese sauce. Tagliatelle are traditionally made with egg pasta....",
     "cuisine": "Italian",
     "category": "Unspecified",
@@ -255036,7 +254421,8 @@
     "id": "spring-roll",
     "name": "Spring roll",
     "name_variations": [
-      "Spring rolls"
+      "Spring rolls",
+      "Thai spring rolls"
     ],
     "description": "Hakka Sino-Mauritian version of the spring roll",
     "cuisine": "Sino-Mauritian",
