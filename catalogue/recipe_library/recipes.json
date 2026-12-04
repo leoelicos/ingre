@@ -36957,124 +36957,6 @@
     "authenticity_basis": "Wikipedia: Old-fashioned, https://en.wikipedia.org/wiki/Old-fashioned Wikipedia: Old fashioned (cocktail), https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)"
   },
   {
-    "id": "olive",
-    "name": "Olive",
-    "name_variations": [
-      "Marinated olives"
-    ],
-    "description": "Olive — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "olive"
-      }
-    ],
-    "optional_ingredients": [
-      {
-        "ingredient_id": "lye"
-      },
-      {
-        "ingredient_id": "brine"
-      },
-      {
-        "ingredient_id": "salt"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Olive",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "title": "Olive",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Short description is fruit of a cultivated plant, and the article is about the cultivated olive. The lead and the Table olives section describe the fruit as eaten, so it was counted. Table olive redirects here. Middle Eastern and Mediterranean cuisines are both named, so cuisine is null. No course, author, or article year is printed. Nutrition percentages were not copied."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Olive, https://en.wikipedia.org/wiki/Olive"
-  },
-  {
-    "id": "olives",
-    "name": "Olives",
-    "name_variations": [],
-    "description": "Olives — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
-    "category": "main",
-    "core_ingredients": [
-      {
-        "ingredient_id": "olive"
-      }
-    ],
-    "optional_ingredients": [
-      {
-        "ingredient_id": "lye"
-      },
-      {
-        "ingredient_id": "brine"
-      },
-      {
-        "ingredient_id": "salt"
-      },
-      {
-        "ingredient_id": "herbs"
-      }
-    ],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "title": "Olive",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Olives."
-      },
-      {
-        "title": "Olive",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "The title Olives redirects to Olive. The page describes table olives as the fruit cured and eaten, not only the tree. Middle Eastern and Mediterranean cuisines are both named. No course, author, or article year is printed. Nutrition percentages were not copied."
-      }
-    ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
-    "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Olive, https://en.wikipedia.org/wiki/Olive"
-  },
-  {
     "id": "olivier-salad",
     "name": "Olivier salad",
     "name_variations": [],
@@ -183609,36 +183491,6 @@
     "authenticity_basis": "Wikipedia: Ristretto, https://en.wikipedia.org/wiki/Ristretto"
   },
   {
-    "id": "italian-olive-oil",
-    "name": "Italian olive oil",
-    "name_variations": [],
-    "description": "",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "List of Italian foods and drinks",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/List_of_Italian_foods_and_drinks",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia list: List of Italian foods and drinks, https://en.wikipedia.org/wiki/List_of_Italian_foods_and_drinks"
-  },
-  {
     "id": "calabrian-chili-oil",
     "name": "Calabrian chili oil",
     "name_variations": [],
@@ -183997,36 +183849,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: San Marzano tomato, https://en.wikipedia.org/wiki/San_Marzano_tomato"
-  },
-  {
-    "id": "extra-virgin-olive-oil",
-    "name": "Extra virgin olive oil",
-    "name_variations": [],
-    "description": "Olive oil is a vegetable oil obtained by pressing whole olives (the fruit of Olea europaea, a traditional tree crop of the Mediterranean Basin) and extracting the oil. It is commonly used in cooking for frying foods, as a condiment, or as a salad dressing. It can also be found in some cosmetics, pharmaceuticals, soaps, and fuels for traditional oil lamps. It also has additional uses in some religions. The olive is one of three core food plants in Mediterranean cuisine,...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Olive oil",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive_oil",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Olive oil, https://en.wikipedia.org/wiki/Olive_oil"
   },
   {
     "id": "anchovies",
@@ -272286,36 +272108,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Oatcake, https://en.wikipedia.org/wiki/Oatcake"
-  },
-  {
-    "id": "olive-oil",
-    "name": "olive oil",
-    "name_variations": [],
-    "description": "Olive oil is a vegetable oil obtained by pressing whole olives (the fruit of Olea europaea, a traditional tree crop of the Mediterranean Basin) and extracting the oil. It is commonly used in cooking for frying foods, as a condiment, or as a salad dressing. It can also be found in some cosmetics, pharmaceuticals, soaps, and fuels for traditional oil lamps. It also has additional uses in some religions. The olive is one of three core food plants in Mediterranean cuisine,...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Olive oil",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive_oil",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of ancient dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of ancient dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Olive oil, https://en.wikipedia.org/wiki/Olive_oil"
   },
   {
     "id": "bronze-age",
@@ -459756,36 +459548,6 @@
     "authenticity_basis": "Wikipedia: Military chocolate (Switzerland), https://en.wikipedia.org/wiki/Military_chocolate_(Switzerland)"
   },
   {
-    "id": "olive-production-in-switzerland",
-    "name": "Olive production in Switzerland",
-    "name_variations": [],
-    "description": "There is a long history of olive cultivation and olive oil production in southern Switzerland. Ticino is the main production region, with the Grisons being the only other production area in the country. However, olive production is economically marginal, as Switzerland lies at the northern limit of the cultivation area.",
-    "cuisine": "Swiss",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Olive production in Switzerland",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive_production_in_Switzerland",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Swiss cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Swiss cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Olive production in Switzerland, https://en.wikipedia.org/wiki/Olive_production_in_Switzerland"
-  },
-  {
     "id": "rheintaler-ribelmais",
     "name": "Rheintaler Ribelmais",
     "name_variations": [],
@@ -460806,36 +460568,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Krinos Foods Canada, https://en.wikipedia.org/wiki/Krinos_Foods_Canada"
-  },
-  {
-    "id": "lambda-olive-oil",
-    "name": "Lambda (olive oil)",
-    "name_variations": [],
-    "description": "Lambda (stylized λ /lambda/) is a Greek luxury olive oil brand, produced by Speiron company, founded in 2007 by Greek entrepreneur Giorgos Kolliopoulos. It is branded as the first luxury olive oil in the world. Its brand name originates from the Greek word λάδι (ladi) which means oil in Greek.",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lambda (olive oil)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lambda_(olive_oil)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Greek cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Greek cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lambda (olive oil), https://en.wikipedia.org/wiki/Lambda_(olive_oil)"
   },
   {
     "id": "lathyrus-clymenum",
@@ -535470,36 +535202,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cheryl Koh, https://en.wikipedia.org/wiki/Cheryl_Koh"
-  },
-  {
-    "id": "ghaya-oliveira",
-    "name": "Ghaya Oliveira",
-    "name_variations": [],
-    "description": "Ghaya Oliveira is a Tunisian-born chef who works at the New York City-based restaurant Daniel as pastry chef. She was named the Outstanding Pastry Chef at the James Beard Foundation Awards in 2017.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ghaya Oliveira",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ghaya_Oliveira",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Pastries.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ghaya Oliveira, https://en.wikipedia.org/wiki/Ghaya_Oliveira"
   },
   {
     "id": "gaston-lenotre",
@@ -707230,36 +706932,6 @@
     "authenticity_basis": "Wikipedia: 1800 Tequila, https://en.wikipedia.org/wiki/1800_Tequila"
   },
   {
-    "id": "three-olives-vodka",
-    "name": "Three Olives Vodka",
-    "name_variations": [],
-    "description": "Three Olives Vodka is a brand of vodka originally produced and distilled in the United Kingdom. The brand is owned and distributed by Proximo Spirits of Jersey City, New Jersey. As of the new 2023 reformulation and rebranding, Three Olives Vodka is now produced in the United States of America. Other material changes include that Three Olives Vodka is distilled five times and its unflavored expression is made with three ingredients - water, grain and yeast.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Three Olives Vodka",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Three_Olives_Vodka",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Three Olives Vodka, https://en.wikipedia.org/wiki/Three_Olives_Vodka"
-  },
-  {
     "id": "hangar-1-vodka",
     "name": "Hangar 1 Vodka",
     "name_variations": [],
@@ -745465,36 +745137,6 @@
     "authenticity_basis": "Wikipedia: Kanelbulle, https://fr.wikipedia.org/wiki/Kanelbulle"
   },
   {
-    "id": "huile-d-olive-de-nice",
-    "name": "Huile d'olive de Nice",
-    "name_variations": [],
-    "description": "L’huile d'olive de Nice est protégée par une appellation d'origine contrôlée (AOC) depuis un décret pris par l'INAO le 26 novembre 2004 et paru au Journal officiel le 28 novembre 2004.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Huile d'olive de Nice",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Nice",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huile d'olive de Nice, https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Nice"
-  },
-  {
     "id": "gros-souper",
     "name": "Gros souper",
     "name_variations": [],
@@ -746093,36 +745735,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Frite Ras, https://fr.wikipedia.org/wiki/Frite_Ras"
-  },
-  {
-    "id": "huile-d-olive-de-provence-aoc",
-    "name": "Huile d'olive de Provence AOC",
-    "name_variations": [],
-    "description": "L’huile d'olive de Provence est protégée par une appellation d'origine contrôlée (AOC) à la suite d'une enquête diligentée par l'INAO, dont les conclusions ont été déposées auprès de la commission le 26 octobre 2006 et la signature du décret parut au Journal officiel le 14 mars 2007. Le 21 février 2020, l'appellation obtient la reconnaissance européenne d'appellation d'origine protégée (AOP), à la suite de la publication du règlement d'exécution (UE) 2020/236 de la...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Huile d'olive de Provence AOC",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Provence_AOC",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huile d'olive de Provence AOC, https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Provence_AOC"
   },
   {
     "id": "jean-paul-jeunet",
@@ -746826,36 +746438,6 @@
     "authenticity_basis": "Wikipedia: Moules à la provençale, https://fr.wikipedia.org/wiki/Moules_%C3%A0_la_proven%C3%A7ale"
   },
   {
-    "id": "huile-d-olive-de-haute-provence",
-    "name": "Huile d'olive de Haute-Provence",
-    "name_variations": [],
-    "description": "L'Huile d'olive de Haute-Provence est protégée par une AOC depuis le décret signé le 13 décembre 1999.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Huile d'olive de Haute-Provence",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Haute-Provence",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huile d'olive de Haute-Provence, https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Haute-Provence"
-  },
-  {
     "id": "halles-de-tours",
     "name": "Halles de Tours",
     "name_variations": [],
@@ -746884,36 +746466,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Halles de Tours, https://fr.wikipedia.org/wiki/Halles_de_Tours"
-  },
-  {
-    "id": "huile-d-olive-d-aix-en-provence",
-    "name": "Huile d'olive d'Aix-en-Provence",
-    "name_variations": [],
-    "description": "L'huile d'olive d'Aix-en-Provence est une huile d'olive dont l'appellation d'origine est préservée par une AOC depuis le 13 décembre 1999, puis par une AOP depuis le 7 octobre 2014.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Huile d'olive d'Aix-en-Provence",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_d%27Aix-en-Provence",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huile d'olive d'Aix-en-Provence, https://fr.wikipedia.org/wiki/Huile_d%27olive_d%27Aix-en-Provence"
   },
   {
     "id": "ble-meunier-d-apt",
@@ -748946,36 +748498,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: St Môret, https://fr.wikipedia.org/wiki/St_M%C3%B4ret"
-  },
-  {
-    "id": "huile-d-olive-de-nyons",
-    "name": "Huile d'olive de Nyons",
-    "name_variations": [],
-    "description": "L'huile d'olive de Nyons est protégée par une appellation d'origine protégée (AOP) depuis un décret pris par l'INAO le 12 juin 1996. Elle est produite dans les environs de Nyons, dans le sud du département de la Drôme et le nord du Vaucluse.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Huile d'olive de Nyons",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Nyons",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huile d'olive de Nyons, https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Nyons"
   },
   {
     "id": "roigebrageldi",
@@ -753809,36 +753331,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Farine de châtaigne corse, https://fr.wikipedia.org/wiki/Farine_de_ch%C3%A2taigne_corse"
-  },
-  {
-    "id": "huile-d-olive-de-corse",
-    "name": "Huile d'olive de Corse",
-    "name_variations": [],
-    "description": "L'huile d'olive de Corse est protégée par une appellation d'origine contrôlée (AOC) à la suite d'une enquête diligentée par l'INAO, en 2004, et par une appellation d'origine protégée (AOP), au niveau européen depuis 2011. Elle est produite dans les départements de Haute-Corse et de Corse-du-Sud, couvre 2 100 hectares et concerne 297 communes de l'île. La récolte \"à l'Ancienne\", l'entretien des vieux vergers et le pressage des olives en Corse sont inscrits à l'inventaire...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Huile d'olive de Corse",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Corse",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huile d'olive de Corse, https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Corse"
   },
   {
     "id": "petit-epeautre-de-haute-provence",
@@ -759575,36 +759067,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Auguste Escoffier, Le guide culinaire : aide-mémoire de cuisine pratique (1903), https://archive.org/details/bnf-bpt6k65768837 Wikipedia: Tomates farcies, https://fr.wikipedia.org/wiki/Tomates_farcies"
-  },
-  {
-    "id": "aliments-marines-a-l-huile-d-olive",
-    "name": "Aliments marinés à l'huile d'olive",
-    "name_variations": [],
-    "description": "Les aliments marinés à l’huile d’olive sont une méthode ancestrale traditionnelle de préparation et de conservation des aliments à l'huile d'olive, spécialité culinaire des cuisines du bassin méditerranéen, en particulier des cuisines provençale, provençale méditerranéenne, régime méditerranéen et du paradoxe français.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Aliments marinés à l'huile d'olive",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Aliments_marin%C3%A9s_%C3%A0_l%27huile_d%27olive",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aliments marinés à l'huile d'olive, https://fr.wikipedia.org/wiki/Aliments_marin%C3%A9s_%C3%A0_l%27huile_d%27olive"
   },
   {
     "id": "popelin-patisserie",
@@ -1101206,36 +1100668,6 @@
     "authenticity_basis": "Wikipedia: Tuber canaliculatum, https://en.wikipedia.org/wiki/Tuber_canaliculatum"
   },
   {
-    "id": "michel-oliver",
-    "name": "Michel Oliver",
-    "name_variations": [],
-    "description": "Michel Oliver (born November 2, 1932) is a French chef. Oliver is the son of Raymond Oliver. Michel Oliver is best known for presenting the cooking television show, La vérité est au fond de la marmite.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Michel Oliver",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Michel_Oliver",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Michel Oliver, https://en.wikipedia.org/wiki/Michel_Oliver"
-  },
-  {
     "id": "pistacia-vera",
     "name": "Pistacia Vera",
     "name_variations": [],
@@ -1102646,36 +1102078,6 @@
     "authenticity_basis": "Wikipedia: Clementine, https://en.wikipedia.org/wiki/Clementine"
   },
   {
-    "id": "jamie-oliver",
-    "name": "Jamie Oliver",
-    "name_variations": [],
-    "description": "James Trevor Oliver (born 27 May 1975) is an English celebrity chef, restaurateur and writer. Known for his casual approach to cuisine, Oliver has fronted many television shows, opened numerous restaurants, developed a wide range of food products, and written best-selling cookbooks. Oliver rose to prominence with the BBC Two series The Naked Chef (1999–2001). In 2005, Oliver started a campaign, Feed Me Better, to introduce schoolchildren to healthier foods, which was...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jamie Oliver",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jamie_Oliver",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jamie Oliver, https://en.wikipedia.org/wiki/Jamie_Oliver"
-  },
-  {
     "id": "carbonara-en",
     "name": "Carbonara",
     "name_variations": [],
@@ -1102734,36 +1102136,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Boletus edulis, https://en.wikipedia.org/wiki/Boletus_edulis"
-  },
-  {
-    "id": "olive-garden",
-    "name": "Olive Garden",
-    "name_variations": [],
-    "description": "Darden Concepts, Inc., doing business as Olive Garden, is an American casual dining restaurant chain specializing in Italian-American cuisine. It is a unit of Darden Restaurants, Inc., which is headquartered in Orange County, Florida. As of 2022, Olive Garden restaurants accounted for $4.5 billion of the $9.63 billion revenue of Darden.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Olive Garden",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olive_Garden",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Olive Garden, https://en.wikipedia.org/wiki/Olive_Garden"
   },
   {
     "id": "mario-batali",
@@ -1105766,36 +1105138,6 @@
     "authenticity_basis": "Wikipedia: Spaghettim, https://en.wikipedia.org/wiki/Spaghettim"
   },
   {
-    "id": "terra-d-otranto-extra-virgin-olive-oil",
-    "name": "Terra d'Otranto (extra-virgin olive oil)",
-    "name_variations": [],
-    "description": "Terra d'Otranto is an extra-virgin olive oil produced primarily with the olive cultivars Cellina di Nardò and Ogliarola which is recognised as a PDO product. Its name is linked with the historical region of Terra d'Otranto which included almost all the municipalities of the current provinces of Taranto, Brindisi and Lecce.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Terra d'Otranto (extra-virgin olive oil)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Terra_d%27Otranto_(extra-virgin_olive_oil)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Terra d'Otranto (extra-virgin olive oil), https://en.wikipedia.org/wiki/Terra_d%27Otranto_(extra-virgin_olive_oil)"
-  },
-  {
     "id": "fabio-trabocchi",
     "name": "Fabio Trabocchi",
     "name_variations": [],
@@ -1107086,36 +1106428,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Old ale, https://en.wikipedia.org/wiki/Old_ale"
-  },
-  {
-    "id": "oliver-s-twist",
-    "name": "Oliver's Twist",
-    "name_variations": [],
-    "description": "Oliver's Twist is a 2002 television series featuring chef Jamie Oliver. The name of the program is a play on the title of Charles Dickens' novel Oliver Twist. Following the popularity of his first TV series, The Naked Chef, Oliver began producing Oliver's Twist to be aired outside the UK. The show became a success — being aired in over 70 countries — and helped establish Oliver's global popularity.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Oliver's Twist",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Oliver%27s_Twist",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oliver's Twist, https://en.wikipedia.org/wiki/Oliver%27s_Twist"
   },
   {
     "id": "herdwick",
@@ -1117828,36 +1117140,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gargee'an, https://en.wikipedia.org/wiki/Gargee%27an"
-  },
-  {
-    "id": "unfiltered-olive-oil",
-    "name": "Unfiltered olive oil",
-    "name_variations": [],
-    "description": "Unfiltered olive oil (also known as cloudy olive oil, veiled olive oil, or olio nuovo) is an intermediate product of olive oil extraction. It is actually the initial cloudy juice of the olive drupes soon after crushing, separation and decanting and before final filtration. The oil is either filtered or stored in tanks to settle for weeks or months to allow sediments to be separated from the oil; this is known as racking. Once opened, unfiltered olive oil has a shorter...",
-    "cuisine": "Middle Eastern",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Unfiltered olive oil",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Unfiltered_olive_oil",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Middle Eastern cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Unfiltered olive oil, https://en.wikipedia.org/wiki/Unfiltered_olive_oil"
   },
   {
     "id": "shirini",
