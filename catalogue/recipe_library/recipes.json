@@ -108983,36 +108983,6 @@
     "authenticity_basis": "Wikipedia: Double steaming, https://en.wikipedia.org/wiki/Double_steaming"
   },
   {
-    "id": "red-cooking",
-    "name": "Red cooking",
-    "name_variations": [],
-    "description": "Red cooking, also called Chinese stewing, red stewing, red braising, or flavor potting, is a slow braising Chinese cooking technique that imparts a reddish-brown coloration to the prepared food. Red cooking likely originated in Jiangsu province. While the technique is used all over China, it is most strongly associated with the Jiangnan region. There are two types of red cooking: Hongshao (traditional Chinese: 紅燒; simplified Chinese: 红烧; pinyin: hóngshāo): can be done in...",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Red cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Red_cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Red cooking, https://en.wikipedia.org/wiki/Red_cooking"
-  },
-  {
     "id": "stir-frying",
     "name": "Stir frying",
     "name_variations": [],
@@ -372367,36 +372337,6 @@
     "authenticity_basis": "Wikipedia: Stuffed leaves, https://en.wikipedia.org/wiki/Stuffed_leaves"
   },
   {
-    "id": "list-of-baozi",
-    "name": "List of baozi",
-    "name_variations": [],
-    "description": "",
-    "cuisine": "stuffed",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "List of stuffed dishes",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/List_of_stuffed_dishes",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of stuffed dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of stuffed dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia list: List of stuffed dishes, https://en.wikipedia.org/wiki/List_of_stuffed_dishes"
-  },
-  {
     "id": "buttered-pineapple-bun",
     "name": "Buttered pineapple bun",
     "name_variations": [],
@@ -446875,36 +446815,6 @@
     "authenticity_basis": "Wikipedia: French mother sauces, https://en.wikipedia.org/wiki/French_mother_sauces"
   },
   {
-    "id": "french-provincial-cooking",
-    "name": "French Provincial Cooking",
-    "name_variations": [],
-    "description": "French Provincial Cooking is a 1960 cookery book by Elizabeth David. It was first published in London by Michael Joseph.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "French Provincial Cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/French_Provincial_Cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: French Provincial Cooking, https://en.wikipedia.org/wiki/French_Provincial_Cooking"
-  },
-  {
     "id": "fricandeau",
     "name": "Fricandeau",
     "name_variations": [],
@@ -448956,36 +448866,6 @@
     "authenticity_basis": "Wikipedia: Cherry tomato, https://en.wikipedia.org/wiki/Cherry_tomato"
   },
   {
-    "id": "chocolate-in-savory-cooking",
-    "name": "Chocolate in savory cooking",
-    "name_variations": [],
-    "description": "Despite being more common in sweet foods, chocolate has been used as an ingredient in savory cooking for over a thousand years. Historically in the Americas, chocolate has been inconsistently included in savory cooking; it was used by the Mayans as early as 400 CE and essentially prohibited by the Aztecs. Throughout the 17th and 18th centuries, chocolate featured extensively in European cuisine, particularly in Northern Italy. Preparations included lasagna, fried liver...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chocolate in savory cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chocolate_in_savory_cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Italian cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chocolate in savory cooking, https://en.wikipedia.org/wiki/Chocolate_in_savory_cooking"
-  },
-  {
     "id": "carlo-cracco",
     "name": "Carlo Cracco",
     "name_variations": [],
@@ -449194,36 +449074,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Friggitello, https://en.wikipedia.org/wiki/Friggitello"
-  },
-  {
-    "id": "futurist-cooking",
-    "name": "Futurist cooking",
-    "name_variations": [],
-    "description": "Futurist meals comprised a cuisine and style of dining advocated by some members of the Futurist movement, particularly in Italy. These meals were first proposed in Filippo Tommaso Marinetti and Luigi Colombo (Fillìa)'s Manifesto of Futurist Cooking, published in Turin's Gazzetta del Popolo on December 28, 1930. In 1932, Marinetti and Fillìa expanded upon these concepts in The Futurist Cookbook.",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Futurist cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Futurist_cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Italian cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Italian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Futurist cooking, https://en.wikipedia.org/wiki/Futurist_cooking"
   },
   {
     "id": "grated-cheese",
@@ -478318,36 +478168,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Punjabi bhathi, https://en.wikipedia.org/wiki/Punjabi_bhathi"
-  },
-  {
-    "id": "punjabi-tandoori-cooking",
-    "name": "Punjabi tandoori cooking",
-    "name_variations": [],
-    "description": "Punjabi tandoori cooking is done in a clay oven known as the tandoor, which originated from the Punjab region in Pakistan and northwestern India and is used to cook Punjabi food. Traditionally, households in Punjab have tandoors to make roti, naan, and tandoori chicken. Communal tandoors are also traditional in the rural areas of Punjab.",
-    "cuisine": "Punjabi",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Punjabi tandoori cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Punjabi_tandoori_cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Punjabi cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Punjabi cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Punjabi tandoori cooking, https://en.wikipedia.org/wiki/Punjabi_tandoori_cooking"
   },
   {
     "id": "street-food-of-thailand",
@@ -664150,47 +663970,6 @@
     "authenticity_basis": "Wikipedia: Soul Food Junkies, https://en.wikipedia.org/wiki/Soul_Food_Junkies"
   },
   {
-    "id": "vibration-cooking",
-    "name": "Vibration Cooking",
-    "name_variations": [],
-    "description": "Vibration Cooking: Or, the Travel Notes of a Geechee Girl is the 1970 debut book by Vertamae Smart-Grosvenor and combines recipes with storytelling. It was published by Doubleday. A second edition was published in 1986, and a third edition was published in 1992. The University of Georgia published another edition in 2011. Smart-Grosvenor went on to publish more cookbooks after Vibration Cooking. Vibration Cooking raised awareness about Gullah culture. Scholar Anne E....",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vibration Cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vibration_Cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Vibration Cooking",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q19720618",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soul food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Vibration Cooking, https://en.wikipedia.org/wiki/Vibration_Cooking"
-  },
-  {
     "id": "michael-w-twitty",
     "name": "Michael W. Twitty",
     "name_variations": [],
@@ -680283,36 +680062,6 @@
     "authenticity_basis": "Wikipedia: Štruklji, https://en.wikipedia.org/wiki/%C5%A0truklji"
   },
   {
-    "id": "thalassery-cuisine",
-    "name": "Thalassery cuisine",
-    "name_variations": [],
-    "description": "Thalassery cuisine refers to the distinct cuisine from Thalassery city of northern Kerala, which has incorporated Indian, Persian, Arabian and European styles of cooking as a result of its long history as a maritime trading post. Thalassery is known for its Thalassery biryani (in local dialect, biri-yaa-ni). Unlike other biryani dishes, Thalassery biryani is made using kaima (also known as jeerakasala), an Indian aromatic rice, instead of the usual basmati rice....",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Thalassery cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Thalassery_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Thalassery cuisine, https://en.wikipedia.org/wiki/Thalassery_cuisine. Score set to 2: the opened page is 'Thalassery cuisine', a cuisine overview, not an article about Thalassery cuisine."
-  },
-  {
     "id": "cholera-food",
     "name": "Cholera",
     "name_variations": [
@@ -685783,47 +685532,6 @@
     "authenticity_basis": "Wikipedia: Estufao, https://en.wikipedia.org/wiki/Estufao"
   },
   {
-    "id": "guoba-cuisine",
-    "name": "Guoba cuisine",
-    "name_variations": [],
-    "description": "Guoba cuisine (in Tianjin dialect/kɑ21 bɑ1 ʦʰaɪ̯53/, homophony in Mandarin sounds like \"Gaba cuisine\") is a typical breakfast in Tianjin, China. Although its origin is unknown, it is thought to have a history spanning over 300 years. Guoba cuisine is known for its pleasantly-salty taste. It was divided into two varieties, vegetarian and meat, but only the vegetarian version is still popular. Dafulai Guoba Cuisine is the most iconic and long-lasting brand of Guoba dishes...",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Guoba cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Guoba_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Guoba cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q7202578",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Guoba cuisine, https://en.wikipedia.org/wiki/Guoba_cuisine. Score set to 2: the opened page is 'Guoba cuisine', a cuisine overview, not an article about Guoba cuisine."
-  },
-  {
     "id": "vieta-dish",
     "name": "Vieta",
     "name_variations": [
@@ -686078,36 +685786,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Conecuh Sausage, https://en.wikipedia.org/wiki/Conecuh_Sausage"
-  },
-  {
-    "id": "gorontalese-cuisine",
-    "name": "Gorontalese cuisine",
-    "name_variations": [],
-    "description": "Gorontalese cuisine or Gorontalo cuisine is the traditional cuisine of the Gorontalese People of the Gorontalo Peninsula, North Sulawesi island, Indonesia. It is also known as Hulontalo cuisine by perantauan (migrating) Gorontalo people, after \"Hulontalo\", the name for Gorontalo in the Gorontalo language. Gorontalese cuisine is known for its fresh seafood, and liberal use of spices and herbs. The strategic location of Gorontalo, with the Celebes Sea and Pacific Ocean to...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gorontalese cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gorontalese_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Gorontalese cuisine, https://en.wikipedia.org/wiki/Gorontalese_cuisine. Score set to 2: the opened page is 'Gorontalese cuisine', a cuisine overview, not an article about Gorontalese cuisine."
   },
   {
     "id": "jambon-sec-des-ardennes",
@@ -686871,47 +686549,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Monroe Sausage, https://en.wikipedia.org/wiki/Monroe_Sausage"
-  },
-  {
-    "id": "sausages-in-italian-cuisine",
-    "name": "Sausages in Italian cuisine",
-    "name_variations": [],
-    "description": "A wide variety of sausages (Italian: salsiccia, Italian: [salˈsittʃa]; pl.: salsicce) are made in Italy, having evolved through the centuries into many regional varieties. The sausages will typically be either a type of fresh sausage (Italian: salsiccia fresca), or a type of dried sausage (Italian: salsiccia secca). There are also some types of sausages that can be either used fresh or cured, such as Tuscan sausages (Italian: salsicce toscane).",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sausages in Italian cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sausages_in_Italian_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Sausages in Italian cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q7221222",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Sausages in Italian cuisine, https://en.wikipedia.org/wiki/Sausages_in_Italian_cuisine. Score set to 2: the opened page is 'Sausages in Italian cuisine', a cuisine overview, not an article about Sausages in Italian cuisine."
   },
   {
     "id": "big-arch-hamburger",
@@ -759637,36 +759274,6 @@
     "authenticity_basis": "Wikipedia: Pied de cochon grillé, https://fr.wikipedia.org/wiki/Pied_de_cochon_grill%C3%A9"
   },
   {
-    "id": "grand-dictionnaire-de-cuisine",
-    "name": "Grand dictionnaire de cuisine",
-    "name_variations": [],
-    "description": "Le Grand dictionnaire de cuisine, d'Alexandre Dumas (père), est un dictionnaire culinaire monumental « à la gloire de la bonne chère » de l'histoire de la cuisine française, édité en 1873 par Alphonse Lemerre.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Grand dictionnaire de cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Grand_dictionnaire_de_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Grand dictionnaire de cuisine, https://fr.wikipedia.org/wiki/Grand_dictionnaire_de_cuisine. Score set to 2: the opened page is 'Grand dictionnaire de cuisine', a cuisine overview, not an article about Grand dictionnaire de cuisine."
-  },
-  {
     "id": "citron-de-menton",
     "name": "Citron de Menton",
     "name_variations": [],
@@ -782975,47 +782582,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Hora del té, https://es.wikipedia.org/wiki/Hora_del_t%C3%A9"
-  },
-  {
-    "id": "nouvelle-cuisine",
-    "name": "Nouvelle cuisine",
-    "name_variations": [],
-    "description": "La Nouvelle cuisine es un acercamiento a la cocina y la presentación de alimentos en la cocina francesa. En contraste con la cocina clásica, una forma más antigua de la alta cocina, la nouvelle cuisine se caracteriza por platos más ligeros, más delicados y un mayor énfasis en la presentación. Fue popularizado en la década de 1960 por los críticos de alimentos Henri Gault, que inventó la frase, y sus colegas André Gayot y Christian Millau en una nueva guía de restaurantes,...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Nouvelle cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Nouvelle_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Nouvelle cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q664910",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Nouvelle cuisine, https://es.wikipedia.org/wiki/Nouvelle_cuisine. Score set to 2: the opened page is 'Nouvelle cuisine', a cuisine overview, not an article about Nouvelle cuisine."
   },
   {
     "id": "recepcionista",
@@ -806423,36 +805989,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Garde manger, https://es.wikipedia.org/wiki/Garde_manger"
-  },
-  {
-    "id": "brigade-de-cuisine",
-    "name": "Brigade de cuisine",
-    "name_variations": [],
-    "description": "Se denomina brigade de cuisine (brigada de cocina) a una organización de las tareas jerárquicas en una cocina, por regla general de grandes cocinas como las de los restaurantes y hoteles con el objeto de poder proporcionar una gran cantidad y diversidad de platos. El concepto fue desarrollado por primera vez por Georges Auguste Escoffier.​ Esta estructura jerárquica en equipo delega responsabilidades a diferentes individuos de tal forma que se especializan en diversas tareas…",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Brigade de cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Brigade_de_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Brigade de cuisine, https://es.wikipedia.org/wiki/Brigade_de_cuisine. Score set to 2: the opened page is 'Brigade de cuisine', a cuisine overview, not an article about Brigade de cuisine."
   },
   {
     "id": "menu-degustacion",
@@ -864649,36 +864185,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Mumbar, https://es.wikipedia.org/wiki/Mumbar"
-  },
-  {
-    "id": "show-cooking",
-    "name": "Show cooking",
-    "name_variations": [],
-    "description": "Una demostración culinaria,​ show cooking o showcooking (en inglés cooking show) es una modalidad de cocina que consiste en la preparación de platos frente a los comensales. Originariamente el término surgió con la preparación de recetas en un plató de televisión con una intención meramente lúdica. El programa de cocina de Karlos Arguiñano o MasterChef son dos ejemplos de esta actividad en España. El concepto acoge más escenarios, realizándose en restaurantes y eventos...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Show cooking",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Show_cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Show cooking, https://es.wikipedia.org/wiki/Show_cooking"
   },
   {
     "id": "papara-comida",
@@ -1058703,36 +1058209,6 @@
     "authenticity_basis": "Wikipedia: Eurial, https://de.wikipedia.org/wiki/Eurial"
   },
   {
-    "id": "liste-der-franzosischen-aop-kase",
-    "name": "Liste der französischen AOP-Käse",
-    "name_variations": [],
-    "description": "Die Liste der französischen AOP-Käse listet Käsesorten auf, die das Appellation d’Origine Protégée-Schutzsiegel (AOP), früher Appellation d’Origine Contrôlée (AOC), deutsch: geschützte Ursprungsbezeichnung (g.U.) erhalten haben.",
-    "cuisine": "German",
-    "category": "cheese",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liste der französischen AOP-Käse",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Liste_der_franz%C3%B6sischen_AOP-K%C3%A4se",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Käse.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Liste der französischen AOP-Käse, https://de.wikipedia.org/wiki/Liste_der_franz%C3%B6sischen_AOP-K%C3%A4se. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
     "id": "fromagerie-de-l-ermitage",
     "name": "Fromagerie de l’Ermitage",
     "name_variations": [],
@@ -1058851,36 +1058327,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Käseschnitte, https://de.wikipedia.org/wiki/K%C3%A4seschnitte"
-  },
-  {
-    "id": "liste-belgischer-kase",
-    "name": "Liste belgischer Käse",
-    "name_variations": [],
-    "description": "Die Liste enthält Käsesorten aus Belgien und Käsemarken belgischer Hersteller.",
-    "cuisine": "German",
-    "category": "cheese",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liste belgischer Käse",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Liste_belgischer_K%C3%A4se",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Käse.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Liste belgischer Käse, https://de.wikipedia.org/wiki/Liste_belgischer_K%C3%A4se. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
   },
   {
     "id": "tyrolichus-casei",
@@ -1087745,36 +1087191,6 @@
     "authenticity_basis": "Wikipedia: Alain Ducasse, https://en.wikipedia.org/wiki/Alain_Ducasse"
   },
   {
-    "id": "mastering-the-art-of-french-cooking",
-    "name": "Mastering the Art of French Cooking",
-    "name_variations": [],
-    "description": "Mastering the Art of French Cooking is a two-volume French cookbook written by Simone Beck and Louisette Bertholle, both from France, and Julia Child, from the United States. The book was written for the American market and published by Knopf in 1961 (Volume 1) and 1970 (Volume 2). The success of Volume 1 resulted in Julia Child being given her own television show, The French Chef, one of the first cooking programs on American television. Historian David Strauss claimed...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mastering the Art of French Cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mastering_the_Art_of_French_Cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mastering the Art of French Cooking, https://en.wikipedia.org/wiki/Mastering_the_Art_of_French_Cooking"
-  },
-  {
     "id": "bugey-wine",
     "name": "Bugey wine",
     "name_variations": [],
@@ -1107695,36 +1107111,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sunset (apple), https://en.wikipedia.org/wiki/Sunset_(apple)"
-  },
-  {
-    "id": "gordon-ramsay-s-home-cooking",
-    "name": "Gordon Ramsay's Home Cooking",
-    "name_variations": [],
-    "description": "Gordon Ramsay's Home Cooking is a British television programme which British chef, Gordon Ramsay, \"teaches viewers how to cook simple, tasty, amazing food every day\". It aired for a single season of 20 episodes on Channel 4 in October and November 2013. Unlike Gordon Ramsay's Ultimate Cookery Course, the show's name implies his family getting involved, such as his wife Tana and daughter Tilly.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gordon Ramsay's Home Cooking",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gordon_Ramsay%27s_Home_Cooking",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gordon Ramsay's Home Cooking, https://en.wikipedia.org/wiki/Gordon_Ramsay%27s_Home_Cooking"
   },
   {
     "id": "who-s-doing-the-dishes",
@@ -1180185,66 +1179571,6 @@
     "authenticity_basis": "Wikipedia: Tiroler Grauvieh, https://de.wikipedia.org/wiki/Tiroler_Grauvieh"
   },
   {
-    "id": "liste-der-genussregionen-osterreichs",
-    "name": "Liste der Genussregionen Österreichs",
-    "name_variations": [],
-    "description": "In dieser Liste sind alle Genussregionen Österreichs angeführt. Dementsprechend sind sowohl die geographischen Regionen sowie die der Region zugeordneten Traditionellen Lebensmittel dargestellt. Sämtliche Traditionellen Lebensmittel sind in der Liste der Traditionellen Lebensmittel zu finden.",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liste der Genussregionen Österreichs",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Liste_der_Genussregionen_%C3%96sterreichs",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Liste der Genussregionen Österreichs, https://de.wikipedia.org/wiki/Liste_der_Genussregionen_%C3%96sterreichs. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
-    "id": "liste-der-traditionellen-osterreichischen-lebensmittel",
-    "name": "Liste der Traditionellen österreichischen Lebensmittel",
-    "name_variations": [],
-    "description": "Die Liste der Traditionellen Lebensmittel enthält jene Lebensmittel oder Grundstoffe, die im Register der Traditionellen Lebensmittel des österreichischen Bundesministeriums für Landwirtschaft, Regionen und Tourismus eingetragen sind. Nicht alle eingetragenen Lebensmittel gelten bundesweit als traditionell. Daher wurden sie bundesländerweise erfasst. Die Eintragung in einem bestimmten Bundesland sagt nur etwas über den Ursprung, jedoch nichts über eine aktuelle...",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liste der Traditionellen österreichischen Lebensmittel",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Liste_der_Traditionellen_%C3%B6sterreichischen_Lebensmittel",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Liste der Traditionellen österreichischen Lebensmittel, https://de.wikipedia.org/wiki/Liste_der_Traditionellen_%C3%B6sterreichischen_Lebensmittel. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
     "id": "kaiserteil",
     "name": "Kaiserteil",
     "name_variations": [],
@@ -1217814,36 +1217140,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Khanom jeen, https://fr.wikipedia.org/wiki/Khanom_jeen"
-  },
-  {
-    "id": "liste-d-ingredients-de-la-cuisine-thailandaise",
-    "name": "Liste d'ingrédients de la cuisine thaïlandaise",
-    "name_variations": [],
-    "description": "La cuisine thaïlandaise, bien que semblable en certains points avec celle de ses voisins chinois, indiens et birmans, se démarque par des saveurs et ingrédients originaux : curry thaï, menthe, citronnelle, coriandre, basilic rouge, galanga, les feuilles de kaffir. Pimentée à l'excès pour le palais occidental et presque toujours accompagnée de nuoc mam (nam pla), elle rencontre un succès international croissant. Voici donc une liste des ingrédients utilisés en cuisine...",
-    "cuisine": "Thai",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liste d'ingrédients de la cuisine thaïlandaise",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Liste_d%27ingr%C3%A9dients_de_la_cuisine_tha%C3%AFlandaise",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine thaïlandaise.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Liste d'ingrédients de la cuisine thaïlandaise, https://fr.wikipedia.org/wiki/Liste_d%27ingr%C3%A9dients_de_la_cuisine_tha%C3%AFlandaise. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
   },
   {
     "id": "kaya-nourriture",
@@ -1313071,36 +1312367,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gasthaus „Großes Weinstuben“, https://de.wikipedia.org/wiki/Gasthaus_%E2%80%9EGro%C3%9Fes_Weinstuben%E2%80%9C"
-  },
-  {
-    "id": "liste-historischer-gasthauser-in-radebeul",
-    "name": "Liste historischer Gasthäuser in Radebeul",
-    "name_variations": [],
-    "description": "Die Liste historischer Gasthäuser in Radebeul gibt eine Übersicht über historisch bedeutsame Gasthäuser, Gaststätten sowie Hotels auf dem Gebiet der sächsischen Stadt Radebeul. Aufgeführt sind noch bestehende Betriebe oder deren Gebäude, die entweder unter Denkmalschutz stehen oder standen oder die durch historische Erwähnung der letzten Jahrhunderte aus der noch größeren Menge solcher Gebäude beziehungsweise Betriebe hervortreten. Die davon inzwischen abgegangenen...",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liste historischer Gasthäuser in Radebeul",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Liste_historischer_Gasth%C3%A4user_in_Radebeul",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Sächsische Küche.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Liste historischer Gasthäuser in Radebeul, https://de.wikipedia.org/wiki/Liste_historischer_Gasth%C3%A4user_in_Radebeul. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
   },
   {
     "id": "alte-apotheke-kotzschenbroda",
