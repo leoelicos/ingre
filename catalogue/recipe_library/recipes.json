@@ -184685,36 +184685,6 @@
     "authenticity_basis": "Wikipedia: Hard dough bread, https://en.wikipedia.org/wiki/Hard_dough_bread"
   },
   {
-    "id": "jamaican-festival",
-    "name": "Jamaican festival",
-    "name_variations": [],
-    "description": "similar to a hushpuppy",
-    "cuisine": "Jamaican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Festival (food)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Festival_(food)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jamaican dishes and foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jamaican dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Festival (food), https://en.wikipedia.org/wiki/Festival_(food)"
-  },
-  {
     "id": "jamaican-patty",
     "name": "Jamaican patty",
     "name_variations": [],
@@ -256352,47 +256322,6 @@
     "authenticity_basis": "Wikipedia: Khanom Si Thuai, https://en.wikipedia.org/wiki/Khanom_Si_Thuai"
   },
   {
-    "id": "museum-thailand",
-    "name": "Museum Thailand",
-    "name_variations": [],
-    "description": "\"4 cups\" dessert traditionally served at weddings",
-    "cuisine": "Thai",
-    "category": "snack",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "List of Thai desserts and snacks",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/List_of_Thai_desserts_and_snacks",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Thai desserts and snacks."
-      },
-      {
-        "kind": "citation",
-        "title": "ขนมสี่ถ้วย: กินสี่ถ้วย : ประเพณีแต่งงานแบบโบราณของชาวสุโขทัย",
-        "author": "",
-        "year": "",
-        "url": "https://www.museumthailand.com/th/3570/storytelling/%E0%B8%82%E0%B8%99%E0%B8%A1%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%96%E0%B9%89%E0%B8%A7%E0%B8%A2/",
-        "publication": "museumthailand.com",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Thai desserts and snacks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia list: List of Thai desserts and snacks, https://en.wikipedia.org/wiki/List_of_Thai_desserts_and_snacks museumthailand.com: https://www.museumthailand.com/th/3570/storytelling/%E0%B8%82%E0%B8%99%E0%B8%A1%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%96%E0%B9%89%E0%B8%A7%E0%B8%A2/. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
     "id": "silpa-magazine",
     "name": "Silpa Magazine",
     "name_variations": [],
@@ -317414,36 +317343,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Greenwood, https://en.wikipedia.org/wiki/Greenwood"
-  },
-  {
-    "id": "american-association-of-cereal-chemists",
-    "name": "American Association of Cereal Chemists",
-    "name_variations": [],
-    "description": "Cereals & Grains Association (formerly AACC International, formerly the American Association of Cereal Chemists) is a non-profit professional organization of members who are specialists in the use of cereal grains in foods. Founded in 1916, they are headquartered in Eagan, Minnesota.",
-    "cuisine": "flat",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cereals & Grains Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cereals_%26_Grains_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of flatbreads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of flatbreads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cereals & Grains Association, https://en.wikipedia.org/wiki/Cereals_%26_Grains_Association"
   },
   {
     "id": "agricultural-academy",
@@ -382505,36 +382404,6 @@
     "authenticity_basis": "Wikipedia: Graham cracker crust, https://en.wikipedia.org/wiki/Graham_cracker_crust"
   },
   {
-    "id": "the-great-aussie-pie-competition",
-    "name": "The Great Aussie Pie Competition",
-    "name_variations": [],
-    "description": "The Great Aussie Pie Competition is an Australian food competition held annually by the Aussie Pie Council, the Great Aussie Pie Contest began in 1989 to find commercially produced meat pie produced in Australia, to promote higher quality pie production, and to attempt to increase media attention upon the foodstuff, with the meat pie often dwarfed by the omnipresent advertising of fast food chains. The contest attracts various pie-makers from all over Australia; the pies...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Great Aussie Pie Competition",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Great_Aussie_Pie_Competition",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Pies. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: The Great Aussie Pie Competition, https://en.wikipedia.org/wiki/The_Great_Aussie_Pie_Competition"
-  },
-  {
     "id": "lobiani",
     "name": "Lobiani",
     "name_variations": [],
@@ -382743,36 +382612,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sing a Song of Sixpence, https://en.wikipedia.org/wiki/Sing_a_Song_of_Sixpence"
-  },
-  {
-    "id": "world-pie-eating-championship",
-    "name": "World Pie Eating Championship",
-    "name_variations": [],
-    "description": "The World Pie Eating Championship is an annual contest usually held at Harry's Bar on Wallgate in Wigan, Greater Manchester, England. The competition has been held since 1992.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "World Pie Eating Championship",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/World_Pie_Eating_Championship",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Pies. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: World Pie Eating Championship, https://en.wikipedia.org/wiki/World_Pie_Eating_Championship"
   },
   {
     "id": "zhizhig-galnash",
@@ -403978,36 +403817,6 @@
     "authenticity_basis": "Wikipedia: Bonab kababi, https://en.wikipedia.org/wiki/Bonab_kababi"
   },
   {
-    "id": "british-kebab-awards",
-    "name": "British Kebab Awards",
-    "name_variations": [],
-    "description": "The British Kebab Awards (colloquially known as the 'kebabbies') are an annual event to celebrate local kebab restaurants across the UK. The awards were founded by Ibrahim Dogus, an entrepreneur, restaurateur and founder of the Centre for Turkey Studies (CEFTUS), in 2013. Since their creation, the awards have attracted politicians from different political parties to network and present awards, including Labour leader Jeremy Corbyn and Sadiq Khan in 2016. The awards are...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "British Kebab Awards",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/British_Kebab_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Kebabs. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: British Kebab Awards, https://en.wikipedia.org/wiki/British_Kebab_Awards"
-  },
-  {
     "id": "cokertme-kebab",
     "name": "Çökertme kebabı",
     "name_variations": [],
@@ -424906,36 +424715,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: French fry vending machine, https://en.wikipedia.org/wiki/French_fry_vending_machine"
-  },
-  {
-    "id": "frietmuseum",
-    "name": "Frietmuseum",
-    "name_variations": [],
-    "description": "The Frietmuseum (Fries museum) is a museum in Bruges, Belgium, which is devoted to the history of potatoes and the production of Belgian fries. It describes itself as \"the first and only museum dedicated to potato fries\".",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Frietmuseum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Frietmuseum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French fries. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Frietmuseum, https://en.wikipedia.org/wiki/Frietmuseum"
   },
   {
     "id": "friterie",
@@ -451152,36 +450931,6 @@
     "authenticity_basis": "Wikipedia: Tomate frito, https://en.wikipedia.org/wiki/Tomate_frito"
   },
   {
-    "id": "jean-anderson-cookbook-author",
-    "name": "Jean Anderson (cookbook author)",
-    "name_variations": [],
-    "description": "Helen Jean Anderson (October 12, 1929 – January 24, 2023) was an American cookbook author and editor.",
-    "cuisine": "Portuguese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jean Anderson (cookbook author)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jean_Anderson_(cookbook_author)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Portuguese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Portuguese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jean Anderson (cookbook author), https://en.wikipedia.org/wiki/Jean_Anderson_(cookbook_author)"
-  },
-  {
     "id": "barrancos-ham",
     "name": "Barrancos ham",
     "name_variations": [],
@@ -452386,36 +452135,6 @@
     "authenticity_basis": "Wikipedia: Curry, https://en.wikipedia.org/wiki/Curry"
   },
   {
-    "id": "curry-awards",
-    "name": "Curry Awards",
-    "name_variations": [],
-    "description": "The Curry Awards is an award given to curry restaurants in the United Kingdom, which have achieved \"total excellence\" in all departments by The Curry Club in association with its publication, The Good Curry Guide. The Good Curry Guide Awards ceremony was established in May 1991 by Pat Chapman and was the first awards ceremony of any restaurant sector. The awards and the associated guide books continued until 2013.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Curry Awards",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Curry_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:British cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Curry Awards, https://en.wikipedia.org/wiki/Curry_Awards"
-  },
-  {
     "id": "curry-mile",
     "name": "Curry Mile",
     "name_variations": [],
@@ -452474,36 +452193,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Domestic turkey, https://en.wikipedia.org/wiki/Domestic_turkey"
-  },
-  {
-    "id": "glenfiddich-food-and-drink-awards",
-    "name": "Glenfiddich Food and Drink Awards",
-    "name_variations": [],
-    "description": "The Glenfiddich Food and Drink Awards were intended to recognize achievements in writing, publishing and broadcasting on the subjects of food and drink. The awards had been sponsored since 1972 by William Grant & Sons, a family-owned Scottish distiller that produces Glenfiddich, a Speyside single malt Scotch whisky. In total 12 awards were made annually. In 2008, Glenfiddich discontinued the Food and Drink Awards, reviewing their \"strategy, scope and potential application...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Glenfiddich Food and Drink Awards",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Glenfiddich_Food_and_Drink_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:British cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Glenfiddich Food and Drink Awards, https://en.wikipedia.org/wiki/Glenfiddich_Food_and_Drink_Awards"
   },
   {
     "id": "go-to-work-on-an-egg",
@@ -454460,36 +454149,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Wigg, https://en.wikipedia.org/wiki/Wigg"
-  },
-  {
-    "id": "world-black-pudding-throwing-championships",
-    "name": "World Black Pudding Throwing Championships",
-    "name_variations": [],
-    "description": "The World Black Pudding Throwing Championships are held annually in Ramsbottom, Greater Manchester, England, outside The Oaks (formerly the Royal Oak) pub on Bridge Street on the second Sunday of September. In the event, a stack of Yorkshire puddings are placed on a 20-foot (6.1 m) plinth, and competitors must knock down as many as they can by hurling three black puddings at them. Although the popular title for this competition uses the word throwing, the local organizers...",
-    "cuisine": "English",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "World Black Pudding Throwing Championships",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/World_Black_Pudding_Throwing_Championships",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:English cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:English cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: World Black Pudding Throwing Championships, https://en.wikipedia.org/wiki/World_Black_Pudding_Throwing_Championships"
   },
   {
     "id": "ballymaloe-cookery-school",
@@ -458514,36 +458173,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Powidl, https://en.wikipedia.org/wiki/Powidl"
-  },
-  {
-    "id": "prato-cookbook",
-    "name": "Prato (cookbook)",
-    "name_variations": [],
-    "description": "Prato is the common name for a traditional Austrian cookbook first published in 1858 by Katharina Prato (1818–97, born Polt) as The South German Cuisine. It became popular under the name The Large Prato (Die grosse Prato) and appeared in 80 editions as well as several translations until 1957. The 76th and 77th editions were 1048 pages whereas the original 1858 edition was only 348 pages. In 1931 V. Leitmaier, the granddaughter of the author, published a shortened version...",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Prato (cookbook)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Prato_(cookbook)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Austrian cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Austrian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Prato (cookbook), https://en.wikipedia.org/wiki/Prato_(cookbook)"
   },
   {
     "id": "verhackert",
@@ -462776,36 +462405,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kulish, https://en.wikipedia.org/wiki/Kulish"
-  },
-  {
-    "id": "museum-of-salo",
-    "name": "Museum of Salo",
-    "name_variations": [],
-    "description": "The Museum of Salo is a museum dedicated to salo (cured pork fat) in Lviv, Ukraine by Liberty Avenue, 6/8. It is associated with a restaurant, where the dishes are based on salo. It capitalizes on the popular ethnic stereotype that Ukrainians are extremely fond of salo to the extent that it is considered a \"national dish\". The museum and restaurant were founded by German entrepreneur and designer Boris Berger of Jewish Ukrainian origin and local sculptor Myroslav...",
-    "cuisine": "Ukrainian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum of Salo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_of_Salo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Ukrainian cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Ukrainian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Museum of Salo, https://en.wikipedia.org/wiki/Museum_of_Salo"
   },
   {
     "id": "nalysnyky",
@@ -470670,36 +470269,6 @@
     "authenticity_basis": "Wikipedia: Jibu-ni, https://en.wikipedia.org/wiki/Jibu-ni"
   },
   {
-    "id": "just-one-cookbook",
-    "name": "Just One Cookbook",
-    "name_variations": [],
-    "description": "Just One Cookbook (JOC) is a Japanese recipe blog written in English and created by Namiko (Nami) Hirasawa Chen (Japanese: 平澤菜美子, Hirasawa Namiko). Chen is a home cook who began the food blog in 2011 as a way to share recipes for simple Japanese dishes in English with friends and to preserve family recipes for her children.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Just One Cookbook",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Just_One_Cookbook",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Japanese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Japanese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Just One Cookbook, https://en.wikipedia.org/wiki/Just_One_Cookbook"
-  },
-  {
     "id": "kanpyo",
     "name": "Kanpyō",
     "name_variations": [],
@@ -475258,36 +474827,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hendua, https://en.wikipedia.org/wiki/Hendua"
-  },
-  {
-    "id": "indian-cookbooks",
-    "name": "Indian cookbooks",
-    "name_variations": [],
-    "description": "Indian cookbooks are cookbooks written in India, or about Indian cooking. Indian cooking varies regionally and has evolved over the centuries due to various influences. Vegetarianism has made a significant impact on Indian cooking and spices play a major role as well.",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Indian cookbooks",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Indian_cookbooks",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Indian cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Indian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Indian cookbooks, https://en.wikipedia.org/wiki/Indian_cookbooks"
   },
   {
     "id": "indian-wine",
@@ -486216,36 +485755,6 @@
     "authenticity_basis": "Wikipedia: Israeli couscous, https://en.wikipedia.org/wiki/Israeli_couscous"
   },
   {
-    "id": "jerusalem-a-cookbook",
-    "name": "Jerusalem: A Cookbook",
-    "name_variations": [],
-    "description": "Jerusalem: A Cookbook is a 2012 cookbook by Jewish-Israeli Yotam Ottolenghi and Palestinian Sami Tamimi about food in Jerusalem. The book explores cuisine and traditions in the authors' shared hometown.",
-    "cuisine": "Israeli",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jerusalem: A Cookbook",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jerusalem:_A_Cookbook",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Israeli cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Israeli cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jerusalem: A Cookbook, https://en.wikipedia.org/wiki/Jerusalem:_A_Cookbook"
-  },
-  {
     "id": "khubeza-patties",
     "name": "Khubeza patties",
     "name_variations": [],
@@ -493424,36 +492933,6 @@
     "authenticity_basis": "Wikipedia: Love, Loss, and What We Ate, https://en.wikipedia.org/wiki/Love,_Loss,_and_What_We_Ate"
   },
   {
-    "id": "the-official-stardew-valley-cookbook",
-    "name": "The Official Stardew Valley Cookbook",
-    "name_variations": [],
-    "description": "The Official Stardew Valley Cookbook is a cookbook written by Eric \"ConcernedApe\" Barone and Ryan Novak and published by Random House Worlds on May 14, 2024. The book is based on dishes from Barone's 2016 video game Stardew Valley.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Official Stardew Valley Cookbook",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Official_Stardew_Valley_Cookbook",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:American cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:American cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: The Official Stardew Valley Cookbook, https://en.wikipedia.org/wiki/The_Official_Stardew_Valley_Cookbook"
-  },
-  {
     "id": "oysters-kirkpatrick",
     "name": "Oysters Kirkpatrick",
     "name_variations": [],
@@ -499223,36 +498702,6 @@
     "authenticity_basis": "Wikipedia: Pizzaiolo, https://en.wikipedia.org/wiki/Pizzaiolo"
   },
   {
-    "id": "world-pizza-championship",
-    "name": "World Pizza Championship",
-    "name_variations": [],
-    "description": "The World Pizza Championship is an event held annually to determine the world's best pizza makers. It began in 1991 and is organised by the magazine Pizza e Pasta Italiana and PizzaNew. In 2008, over 20 countries competed Pizzas are judged by preparation, taste, bake and presentation. Pizza competitions include those for the fastest pizza maker, freestyle acrobatics and the largest dough stretch. Salsomaggiore Terme (Parma), Italy, is the site of the championships,...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "World Pizza Championship",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/World_Pizza_Championship",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Pizza."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Pizza.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: World Pizza Championship, https://en.wikipedia.org/wiki/World_Pizza_Championship"
-  },
-  {
     "id": "carrozza-sandwich",
     "name": "Carrozza",
     "name_variations": [
@@ -503014,66 +502463,6 @@
     "authenticity_basis": "Wikipedia: Accles & Shelvoke, https://en.wikipedia.org/wiki/Accles_%26_Shelvoke"
   },
   {
-    "id": "belfast-journeymen-butchers-association",
-    "name": "Belfast Journeymen Butchers' Association",
-    "name_variations": [],
-    "description": "The Belfast Journeymen Butchers' Association was a trade union in the United Kingdom. The union was established in 1891 and grew to a peak membership of 190 in 1910. It merged with the Amalgamated Transport and General Workers' Union (ATGWU) in 1937.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Belfast Journeymen Butchers' Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Belfast_Journeymen_Butchers%27_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Meat processing in the United Kingdom."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Meat processing in the United Kingdom.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Belfast Journeymen Butchers' Association, https://en.wikipedia.org/wiki/Belfast_Journeymen_Butchers%27_Association"
-  },
-  {
-    "id": "british-meat-processors-association",
-    "name": "British Meat Processors Association",
-    "name_variations": [],
-    "description": "The British Meat Processors Association (BMPA) is a trade association that represents the meat processing industry in the UK.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "British Meat Processors Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/British_Meat_Processors_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Meat processing in the United Kingdom."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Meat processing in the United Kingdom.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: British Meat Processors Association, https://en.wikipedia.org/wiki/British_Meat_Processors_Association"
-  },
-  {
     "id": "british-poultry-council",
     "name": "British Poultry Council",
     "name_variations": [],
@@ -503194,96 +502583,6 @@
     "authenticity_basis": "Wikipedia: Meat Research Institute, https://en.wikipedia.org/wiki/Meat_Research_Institute"
   },
   {
-    "id": "melton-mowbray-pork-pie-association",
-    "name": "Melton Mowbray Pork Pie Association",
-    "name_variations": [],
-    "description": "The Melton Mowbray Pork Pie Association is a group of pork pie manufacturers in the Melton Mowbray area of England, United Kingdom. The association was set up in 1998 with the aim of helping to protect the Melton Mowbray pork pie recipe.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Melton Mowbray Pork Pie Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Melton_Mowbray_Pork_Pie_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Meat processing in the United Kingdom."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Meat processing in the United Kingdom.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Melton Mowbray Pork Pie Association, https://en.wikipedia.org/wiki/Melton_Mowbray_Pork_Pie_Association"
-  },
-  {
-    "id": "national-beef-association",
-    "name": "National Beef Association",
-    "name_variations": [],
-    "description": "The National Beef Association is an organization that represents the beef cattle industry in the United Kingdom.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "National Beef Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/National_Beef_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Meat processing in the United Kingdom."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Meat processing in the United Kingdom.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: National Beef Association, https://en.wikipedia.org/wiki/National_Beef_Association"
-  },
-  {
-    "id": "north-of-ireland-operative-butchers-and-allied-workers-association",
-    "name": "North of Ireland Operative Butchers' and Allied Workers' Association",
-    "name_variations": [],
-    "description": "The North of Ireland Operative Butchers' and Allied Workers' Association was a trade union in the United Kingdom. It merged with the Transport and General Workers' Union in 1965.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "North of Ireland Operative Butchers' and Allied Workers' Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/North_of_Ireland_Operative_Butchers%27_and_Allied_Workers%27_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Meat processing in the United Kingdom."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Meat processing in the United Kingdom.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: North of Ireland Operative Butchers' and Allied Workers' Association, https://en.wikipedia.org/wiki/North_of_Ireland_Operative_Butchers%27_and_Allied_Workers%27_Association"
-  },
-  {
     "id": "gala-pie",
     "name": "Gala pie",
     "name_variations": [],
@@ -503372,36 +502671,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: British Rail sandwich, https://en.wikipedia.org/wiki/British_Rail_sandwich"
-  },
-  {
-    "id": "british-sandwich-and-food-to-go-association",
-    "name": "British Sandwich & Food to Go Association",
-    "name_variations": [],
-    "description": "The British Sandwich & Food to Go Association (BSA) was founded in January 1990 and is based in Chepstow, Wales. The aim of the organization is to improve the sandwich industry by setting standards and rewarding excellent sandwich manufacturers and retailers in the annual Sammies. The BSA is run non-commercially on behalf of its members by J&M Group, Ltd. This same group also runs various other organisations similar to the BSA such as the Pizza Pasta & Italian Food...",
-    "cuisine": "British",
-    "category": "sandwich",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "British Sandwich & Food to Go Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/British_Sandwich_%26_Food_to_Go_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:British sandwiches."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:British sandwiches.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: British Sandwich & Food to Go Association, https://en.wikipedia.org/wiki/British_Sandwich_%26_Food_to_Go_Association"
   },
   {
     "id": "christmas-sandwich",
@@ -543009,36 +542278,6 @@
     "authenticity_basis": "Wikipedia: Beer ice cream, https://en.wikipedia.org/wiki/Beer_ice_cream"
   },
   {
-    "id": "museum-of-ice-cream",
-    "name": "Museum of Ice Cream",
-    "name_variations": [],
-    "description": "Museum of Ice Cream (MoIC) is an immersive or experiential museum brand, sometimes referred to as a selfie museum. It operates in several cities across the United States and also has a location in Singapore, which opened in August 2021. Its locations and exhibits are aimed at providing fun and immersive experiences. All MoIC exhibits are presented with experimental design and color tones, with many exhibits color drenching in a vibrant color such as pink. In early 2026,...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum of Ice Cream",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_of_Ice_Cream",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Ice cream.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museum of Ice Cream, https://en.wikipedia.org/wiki/Museum_of_Ice_Cream"
-  },
-  {
     "id": "the-ice-cream-show",
     "name": "The Ice Cream Show",
     "name_variations": [],
@@ -545581,36 +544820,6 @@
     "authenticity_basis": "Wikipedia: Doughnut shop, https://en.wikipedia.org/wiki/Doughnut_shop"
   },
   {
-    "id": "national-dunking-association",
-    "name": "National Dunking Association",
-    "name_variations": [],
-    "description": "The National Dunking Association was a membership-based organization started by the Doughnut Corporation of America. It was established in the 1930s to help popularize doughnuts in North America. At its peak, the association claimed millions of members across more than 300 chapters. Members included famous actors, athletes, political figures, and people of all ages.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "National Dunking Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/National_Dunking_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Doughnuts.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: National Dunking Association, https://en.wikipedia.org/wiki/National_Dunking_Association"
-  },
-  {
     "id": "daylight-donuts",
     "name": "Daylight Donuts",
     "name_variations": [],
@@ -545669,36 +544878,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Federal Donuts, https://en.wikipedia.org/wiki/Federal_Donuts"
-  },
-  {
-    "id": "olympic-hot-doughnuts",
-    "name": "Olympic Hot Doughnuts",
-    "name_variations": [],
-    "description": "Olympic Hot Doughnuts was a local business operating in Footscray, Victoria, Australia. It sold hot jam doughnuts outside of the Footscray Railway Station on Irving Street. The business operated outside of the station from 1979 until its closure in early 2017.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Olympic Hot Doughnuts",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Olympic_Hot_Doughnuts",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Doughnuts.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Olympic Hot Doughnuts, https://en.wikipedia.org/wiki/Olympic_Hot_Doughnuts"
   },
   {
     "id": "southern-maid-donuts",
@@ -547297,36 +546476,6 @@
     "authenticity_basis": "Wikipedia: Ulava charu, https://en.wikipedia.org/wiki/Ulava_charu"
   },
   {
-    "id": "cupnoodles-museum-osaka-ikeda",
-    "name": "CupNoodles Museum Osaka Ikeda",
-    "name_variations": [],
-    "description": "CupNoodles Museum Osaka Ikeda (カップヌードルミュージアム 大阪池田) is a museum dedicated to instant noodles and Cup Noodles, as well as its creator and founder, Momofuku Ando. The museum is located in Ikeda in Osaka, and is located within walking distance of Ikeda Station on the Hankyu-Takarazuka Line. Admission is free. There is also a CupNoodles Museum located in Yokohama, which features four stories of exhibitions and attractions. This location includes various exhibits to display the...",
-    "cuisine": "Unspecified",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "CupNoodles Museum Osaka Ikeda",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/CupNoodles_Museum_Osaka_Ikeda",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soups.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: CupNoodles Museum Osaka Ikeda, https://en.wikipedia.org/wiki/CupNoodles_Museum_Osaka_Ikeda"
-  },
-  {
     "id": "pachi-pulusu",
     "name": "Pachi pulusu",
     "name_variations": [],
@@ -548417,36 +547566,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Abunuabunu, https://en.wikipedia.org/wiki/Abunuabunu"
-  },
-  {
-    "id": "cupnoodles-museum-yokohama",
-    "name": "CupNoodles Museum Yokohama",
-    "name_variations": [],
-    "description": "CupNoodles Museum Yokohama (カップヌードルミュージアム 横浜) is a museum dedicated to instant noodles and Cup Noodles, as well as its creator and founder, Momofuku Ando. Located at Yokohama, the museum features four stories of exhibitions and attractions. This location includes various exhibits to display the history of instant ramen and Momofuku Ando's story. There is a workshop where you can create your own one-of-a-kind Cup Noodles.",
-    "cuisine": "Unspecified",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "CupNoodles Museum Yokohama",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/CupNoodles_Museum_Yokohama",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soups.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: CupNoodles Museum Yokohama, https://en.wikipedia.org/wiki/CupNoodles_Museum_Yokohama"
   },
   {
     "id": "keng-no-mai",
@@ -553004,36 +552123,6 @@
     "authenticity_basis": "Wikipedia: Kubdari, https://en.wikipedia.org/wiki/Kubdari"
   },
   {
-    "id": "living-museum-of-gingerbread",
-    "name": "Living Museum of Gingerbread",
-    "name_variations": [],
-    "description": "Żywe Muzeum Piernika (English: Living Museum of Gingerbread) is a hands-on experience tourist attraction located in medieval old town of Toruń, Poland, that is famous for its gingerbread. Visitors take part in an interactive show through which they are taught how to make a traditional gingerbread. The show consist of two parts – first visitors are shown how the dough was made in Middle Ages. Having prepared dough, everyone then makes their own gingerbread using...",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Living Museum of Gingerbread",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Living_Museum_of_Gingerbread",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Living Museum of Gingerbread, https://en.wikipedia.org/wiki/Living_Museum_of_Gingerbread"
-  },
-  {
     "id": "yehuda-matzos",
     "name": "Yehuda Matzos",
     "name_variations": [],
@@ -553547,36 +552636,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bagel Bakers Local 338, https://en.wikipedia.org/wiki/Bagel_Bakers_Local_338"
-  },
-  {
-    "id": "european-bread-museum",
-    "name": "European Bread Museum",
-    "name_variations": [],
-    "description": "The European Bread Museum (German: Europäisches Brotmuseum), in Ebergötzen in South Lower Saxony, Germany, is a rurally located museum dedicated to the historical development of breadmaking and related subjects in Europe.",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "European Bread Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/European_Bread_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: European Bread Museum, https://en.wikipedia.org/wiki/European_Bread_Museum"
   },
   {
     "id": "youtazi",
@@ -556038,36 +555097,6 @@
     "authenticity_basis": "Wikipedia: Tortilla machine, https://en.wikipedia.org/wiki/Tortilla_machine"
   },
   {
-    "id": "aghdam-bread-museum",
-    "name": "Aghdam Bread Museum",
-    "name_variations": [],
-    "description": "Aghdam Bread Museum was a designated museum of bread and bakery products, agricultural implements and their history, located in the city of Aghdam. The museum opened and received its first visitors on 25 November 1983. It had about 2800 exhibits and was protected by state as a cultural monument. The \"Sunbul\" Cafe operated on the adjacent territory of the museum.",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Aghdam Bread Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aghdam_Bread_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Aghdam Bread Museum, https://en.wikipedia.org/wiki/Aghdam_Bread_Museum"
-  },
-  {
     "id": "poulsbo-bread",
     "name": "Poulsbo Bread",
     "name_variations": [],
@@ -557717,36 +556746,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Butifarra (sandwich), https://en.wikipedia.org/wiki/Butifarra_(sandwich)"
-  },
-  {
-    "id": "museum-of-torun-gingerbread",
-    "name": "Museum of Toruń Gingerbread",
-    "name_variations": [],
-    "description": "The Museum of Toruń Gingerbread (Polish: Muzeum Toruńskiego Piernika) is a museum dedicated to Toruń gingerbread. It claims to be the largest gingerbread museum in Europe. Opened in 2015, it is a branch of the District Museum in Toruń and was created with the cooperation with Kopernik, the oldest Polish confectionery company. Kopernik traces it roots to a gingerbread workshop established in 1763 by Johann Weese. The museum is located in the former factory building, built...",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum of Toruń Gingerbread",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_of_Toru%C5%84_Gingerbread",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museum of Toruń Gingerbread, https://en.wikipedia.org/wiki/Museum_of_Toru%C5%84_Gingerbread"
   },
   {
     "id": "pan-sobao",
@@ -566901,36 +565900,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Lao Gan Ma, https://en.wikipedia.org/wiki/Lao_Gan_Ma"
-  },
-  {
-    "id": "soy-sauce-brewing-museum",
-    "name": "Soy Sauce Brewing Museum",
-    "name_variations": [],
-    "description": "The Soy Sauce Brewing Museum (traditional Chinese: 黑金釀造館; simplified Chinese: 黑金酿造馆; pinyin: Hēijīn Niàngzào Guǎn) is a museum in Douliu City, Yunlin County, Taiwan.",
-    "cuisine": "Unspecified",
-    "category": "sauce",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Soy Sauce Brewing Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Soy_Sauce_Brewing_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sauces.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Soy Sauce Brewing Museum, https://en.wikipedia.org/wiki/Soy_Sauce_Brewing_Museum"
   },
   {
     "id": "peppercorn-sauce",
@@ -588619,36 +587588,6 @@
     "authenticity_basis": "Wikipedia: Llajua, https://en.wikipedia.org/wiki/Llajua"
   },
   {
-    "id": "museum-kimchikan",
-    "name": "Museum Kimchikan",
-    "name_variations": [],
-    "description": "Museum Kimchikan (Korean: 뮤지엄 김치간), formerly Kimchi Field Museum, is a food museum in Insa-dong, Jongno District, Seoul, South Korea. It originally opened in 1986 as the first such museum in Korea, and has since moved locations twice. It focuses on kimchi: one of the staples of Korean cuisine.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum Kimchikan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_Kimchikan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Vegetable dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museum Kimchikan, https://en.wikipedia.org/wiki/Museum_Kimchikan"
-  },
-  {
     "id": "spc-australia",
     "name": "SPC Australia",
     "name_variations": [],
@@ -591837,36 +590776,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Aïoli garni, https://en.wikipedia.org/wiki/A%C3%AFoli_garni"
-  },
-  {
-    "id": "baked-bean-museum-of-excellence",
-    "name": "Baked Bean Museum of Excellence",
-    "name_variations": [],
-    "description": "The Baked Bean Museum of Excellence was a private museum located in Port Talbot, Wales, United Kingdom. The Baked Bean Museum Of Excellence closed in 2023.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Baked Bean Museum of Excellence",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Baked_Bean_Museum_of_Excellence",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Vegetable dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Baked Bean Museum of Excellence, https://en.wikipedia.org/wiki/Baked_Bean_Museum_of_Excellence"
   },
   {
     "id": "poqui-poqui",
@@ -599213,36 +598122,6 @@
     "authenticity_basis": "Wikipedia: Chef Jeremiah, https://en.wikipedia.org/wiki/Chef_Jeremiah"
   },
   {
-    "id": "philadelphia-mobile-food-association",
-    "name": "Philadelphia Mobile Food Association",
-    "name_variations": [],
-    "description": "The Philadelphia Mobile Food Association is a trade association representing local mobile food vending businesses in Philadelphia.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Philadelphia Mobile Food Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Philadelphia_Mobile_Food_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Street food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Philadelphia Mobile Food Association, https://en.wikipedia.org/wiki/Philadelphia_Mobile_Food_Association"
-  },
-  {
     "id": "the-halal-guys",
     "name": "The Halal Guys",
     "name_variations": [],
@@ -599721,36 +598600,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Gus and Yiayia's, https://en.wikipedia.org/wiki/Gus_and_Yiayia%27s"
-  },
-  {
-    "id": "new-york-food-truck-association",
-    "name": "New York Food Truck Association",
-    "name_variations": [],
-    "description": "NYFTA, or the New York Food Truck Association, is a trade association representing local mobile food vending businesses in New York, United States.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "New York Food Truck Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/New_York_Food_Truck_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Street food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: New York Food Truck Association, https://en.wikipedia.org/wiki/New_York_Food_Truck_Association"
   },
   {
     "id": "el-gallo-taqueria",
@@ -601794,36 +600643,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Yuki Chizui, https://en.wikipedia.org/wiki/Yuki_Chizui"
-  },
-  {
-    "id": "shin-yokohama-ramen-museum",
-    "name": "Shin-Yokohama Ramen Museum",
-    "name_variations": [],
-    "description": "The Shin-Yokohama Ramen Museum (新横浜ラーメン博物館, Shin-Yokohama Rāmen Hakubutsukan) contains ground-floor exhibits on the history of ramen, and a ramen-themed food court on its basement levels. The museum opened in 1994, and is located in the Shin-Yokohama district of Kōhoku-ku, Yokohama, Japan. The museum's ground level provides a detailed history of ramen, contains exhibits of vintage ramen paraphernalia, displays the variety of noodles, soups, toppings and bowls used across...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Shin-Yokohama Ramen Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Shin-Yokohama_Ramen_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Ramen.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Shin-Yokohama Ramen Museum, https://en.wikipedia.org/wiki/Shin-Yokohama_Ramen_Museum"
   },
   {
     "id": "ajisen-ramen",
@@ -615028,36 +613847,6 @@
     "authenticity_basis": "Wikipedia: Strolghino, https://en.wikipedia.org/wiki/Strolghino"
   },
   {
-    "id": "international-vinegar-museum",
-    "name": "International Vinegar Museum",
-    "name_variations": [],
-    "description": "The International Vinegar Museum is located at 500 Main Street in Roslyn, South Dakota, United States. The museum is located in the former Roslyn Auditorium, a Depression-era brick building built in 1936 with funding from the Works Progress Administration. The building was listed on the National Register of Historic Places in 2001. The museum opened in 1999 and bills itself as the first museum dedicated to the subject of vinegar, with exhibits in its manufacture and use.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "International Vinegar Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/International_Vinegar_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fermented foods.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: International Vinegar Museum, https://en.wikipedia.org/wiki/International_Vinegar_Museum"
-  },
-  {
     "id": "jun",
     "name": "Jun",
     "name_variations": [],
@@ -615855,36 +614644,6 @@
     "authenticity_basis": "Wikipedia: Fermented meat, https://en.wikipedia.org/wiki/Fermented_meat"
   },
   {
-    "id": "zhenjiang-vinegar-culture-museum",
-    "name": "Zhenjiang Vinegar Culture Museum",
-    "name_variations": [],
-    "description": "Zhenjiang Vinegar Culture Museum (Chinese: 中国镇江醋文化博物馆) is a museum dedicated to vinegar in Yicheng Subdistrict, Dantu District, Zhenjiang, Jiangsu, China. It is located in Zhenjiang, a city famous for its Zhenjiang vinegar. It is an AAAA Tourist attraction. The museum documents the history of vinegar production, contains a recreation of an ancient vinegar workshop, and also documents the modern vinegar production process.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Zhenjiang Vinegar Culture Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Zhenjiang_Vinegar_Culture_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fermented foods.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Zhenjiang Vinegar Culture Museum, https://en.wikipedia.org/wiki/Zhenjiang_Vinegar_Culture_Museum"
-  },
-  {
     "id": "byais",
     "name": "Byais",
     "name_variations": [],
@@ -616396,36 +615155,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Obushera, https://en.wikipedia.org/wiki/Obushera"
-  },
-  {
-    "id": "tteok-museum",
-    "name": "Tteok Museum",
-    "name_variations": [],
-    "description": "Tteok Museum is a museum located in Waryong-dong, Jongno District, Seoul, South Korea. Founded by Yoon Sookja, the chief director of the Institute of Traditional Korean Food (한국전통음식연구소), it opened in December, 2002. The museum specializes in Korean cutlery with approximately 2,000 old Korean kitchen utensils from ancient maetdol (맷돌, grinding stones) to early 20th century kitchenwares on display and exhibits 50 of Korea's nearly 200 types of tteok (Korean rice cake).",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tteok Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tteok_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Rice cakes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Tteok Museum, https://en.wikipedia.org/wiki/Tteok_Museum"
   },
   {
     "id": "baekseolgi",
@@ -630181,36 +628910,6 @@
     "authenticity_basis": "Wikipedia: Firefly Tonics, https://en.wikipedia.org/wiki/Firefly_Tonics"
   },
   {
-    "id": "museum-of-drinking-water",
-    "name": "Museum of Drinking Water",
-    "name_variations": [],
-    "description": "The Museum of Drinking Water (traditional Chinese: 臺北水道水源地; simplified Chinese: 台北水道水源地; pinyin: Táiběi Shuǐdào Shuǐyuándì) is a museum about drinking water in Zhongzheng District, Taipei, Taiwan. The museum is located at Taipei Water Park.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum of Drinking Water",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_of_Drinking_Water",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museum of Drinking Water, https://en.wikipedia.org/wiki/Museum_of_Drinking_Water"
-  },
-  {
     "id": "delvotest",
     "name": "Delvotest",
     "name_variations": [],
@@ -630894,36 +629593,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Morinaga Milk arsenic poisoning incident, https://en.wikipedia.org/wiki/Morinaga_Milk_arsenic_poisoning_incident"
-  },
-  {
-    "id": "international-fruit-and-vegetable-juice-association",
-    "name": "International Fruit and Vegetable Juice Association",
-    "name_variations": [],
-    "description": "The International Fruit and Vegetable Juice Association (IFU) represents the worldwide juice sector interests as the registered non-governmental organization (NGO) at Codex Alimentarius. It also represents the sector with World Health Organization (WHO), World Trade Organization (WTO), World Customs Organization (WCO) and any other relevant governmental or intergovernmental organisation.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "International Fruit and Vegetable Juice Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/International_Fruit_and_Vegetable_Juice_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: International Fruit and Vegetable Juice Association, https://en.wikipedia.org/wiki/International_Fruit_and_Vegetable_Juice_Association"
   },
   {
     "id": "supligen",
@@ -643315,36 +641984,6 @@
     "authenticity_basis": "Wikipedia: Northern Neck Ginger Ale, https://en.wikipedia.org/wiki/Northern_Neck_Ginger_Ale"
   },
   {
-    "id": "museum-of-root-beer",
-    "name": "Museum of Root Beer",
-    "name_variations": [],
-    "description": "The Museum of Root Beer is a museum in Wisconsin Dells, Wisconsin that is dedicated to history and memorabilia related to root beer. The museum features root beer taste tests, sorted by taste and brand, as well as supporting independent root beer breweries. It also features root beer merchandise.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum of Root Beer",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_of_Root_Beer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soft drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museum of Root Beer, https://en.wikipedia.org/wiki/Museum_of_Root_Beer"
-  },
-  {
     "id": "sweet-lightning",
     "name": "Sweet Lightning",
     "name_variations": [],
@@ -646950,36 +645589,6 @@
     "authenticity_basis": "Wikipedia: Cashew butter, https://en.wikipedia.org/wiki/Cashew_butter"
   },
   {
-    "id": "honey-museum",
-    "name": "Honey Museum",
-    "name_variations": [],
-    "description": "The Honey Museum (traditional Chinese: 蜜蜂故事館; simplified Chinese: 蜜蜂故事馆; pinyin: Mìfēng Gùshì Guǎn) is a museum about honey and bees in Gukeng Township, Yunlin County, Taiwan.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Honey Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Honey_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Spreads (food).",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Honey Museum, https://en.wikipedia.org/wiki/Honey_Museum"
-  },
-  {
     "id": "samson-s-riddle",
     "name": "Samson's riddle",
     "name_variations": [],
@@ -648642,36 +647251,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Zatarain's, https://en.wikipedia.org/wiki/Zatarain%27s"
-  },
-  {
-    "id": "national-mustard-museum",
-    "name": "National Mustard Museum",
-    "name_variations": [],
-    "description": "The National Mustard Museum (formerly the Mount Horeb Mustard Museum) is a museum in Middleton, Wisconsin. It boasts a large display of prepared mustards. It is often featured in lists of unusual museums in the United States. The museum was conceived and founded by Barry Levenson, former Assistant Attorney General of Wisconsin. It centers on a mustard collection he began in 1986 while despondent over the failure of his favorite baseball team, the Boston Red Sox, to win...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "National Mustard Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/National_Mustard_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Condiments.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: National Mustard Museum, https://en.wikipedia.org/wiki/National_Mustard_Museum"
   },
   {
     "id": "idli-podi",
@@ -657096,36 +655675,6 @@
     "authenticity_basis": "Wikipedia: Orphan's Christmas, https://en.wikipedia.org/wiki/Orphan%27s_Christmas"
   },
   {
-    "id": "corn-refiners-association",
-    "name": "Corn Refiners Association",
-    "name_variations": [],
-    "description": "The Corn Refiners Association (CRA) is a trade association based in Washington, D.C. It represents the corn refining industry in the United States. Corn refining encompasses the production of corn starch, corn oil, and high-fructose corn syrup (HFCS).",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Corn Refiners Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Corn_Refiners_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Christmas food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Corn Refiners Association, https://en.wikipedia.org/wiki/Corn_Refiners_Association"
-  },
-  {
     "id": "potatiskorv",
     "name": "Potatiskorv",
     "name_variations": [],
@@ -657244,36 +655793,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Almond present, https://en.wikipedia.org/wiki/Almond_present"
-  },
-  {
-    "id": "cider-museum",
-    "name": "Cider Museum",
-    "name_variations": [],
-    "description": "The Cider Museum (Spanish: Museo de la Sidra) is located in the Plaza del Príncipe de Asturias in Nava, Asturias, Spain. Opened in 1996 by Prince Philip, it is a themed museum that showcases Asturian national drink, cider. The museum is a member of the Ethnographic Museums Network of Asturias. Interactive exhibits cover the entire process of cider creation, from growing apples, through pressing, fermenting, bottling, to consumption of this alcoholic beverage. There is an...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cider Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cider_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Christmas food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cider Museum, https://en.wikipedia.org/wiki/Cider_Museum"
   },
   {
     "id": "cider-bill-of-1763",
@@ -657686,36 +656205,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc., https://en.wikipedia.org/wiki/J._E._M._Ag_Supply,_Inc._v._Pioneer_Hi-Bred_International,_Inc."
-  },
-  {
-    "id": "museum-of-cider",
-    "name": "Museum of Cider",
-    "name_variations": [],
-    "description": "The Museum of Cider, formerly the Cider Museum, is a museum in Hereford, England, about the history of cider. The museum was set up as a Trust in the 1970s by Bertram Bulmer, Norman Weston and the Director of Long Ashton Research Station, John Hudson. They realised that unless a collection was started, then much of the story of cider making would be lost. Initially, the aim was to represent the international history of cider-making, but the majority of the collections...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum of Cider",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_of_Cider",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Christmas food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museum of Cider, https://en.wikipedia.org/wiki/Museum_of_Cider"
   },
   {
     "id": "corn-silk",
@@ -659479,36 +657968,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Tuwon masara, https://en.wikipedia.org/wiki/Tuwon_masara"
-  },
-  {
-    "id": "world-porridge-making-championship",
-    "name": "World Porridge Making Championship",
-    "name_variations": [],
-    "description": "The World Porridge Making Championship has been running since 1994, giving a main prize of the \"Golden Spurtle\" trophy and the title \"World Porridge Making Champion\" for the best traditional porridge made with only oatmeal, water and salt. A prize is also awarded for the best \"Speciality\" porridge, which is also made with oatmeal but to which contenders can add their own ingredients. The competition takes place at the village hall in Carrbridge, in the Cairngorms National...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "World Porridge Making Championship",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/World_Porridge_Making_Championship",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Porridges.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: World Porridge Making Championship, https://en.wikipedia.org/wiki/World_Porridge_Making_Championship"
   },
   {
     "id": "kayu-ura",
@@ -664585,36 +663044,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Mezzani (pasta), https://en.wikipedia.org/wiki/Mezzani_(pasta)"
-  },
-  {
-    "id": "museum-of-pasta",
-    "name": "Museum of Pasta",
-    "name_variations": [],
-    "description": "The Museum of Pasta (in Italian Museo della pasta) is an Italian ethnographic museum dedicated to pasta. It is located in Corte di Giarola, between Collecchio and Ozzano Taro, in the Province of Parma, a region historically dedicated to the production and processing of pasta. The museum shares space with the Museum of Tomato (in Italian Museo del pomodoro).",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museum of Pasta",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Museum_of_Pasta",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Pasta.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museum of Pasta, https://en.wikipedia.org/wiki/Museum_of_Pasta"
   },
   {
     "id": "fileja",
@@ -670329,7 +668758,10 @@
   {
     "id": "festival-food",
     "name": "Festival (food)",
-    "name_variations": [],
+    "name_variations": [
+      "Jamaican festival",
+      "Festival (fritura jamaicana)"
+    ],
     "description": "Festival or Jamaican festival is a type of deep-fried bread, typical of Jamaican cuisine, Despite its slightly sweet taste, it is served as a side dish with escovitch fish, seafood or jerk chicken, as well as a breakfast item and street food.",
     "cuisine": "Jamaican",
     "category": "Unspecified",
@@ -815438,36 +813870,6 @@
     "authenticity_basis": "Wikipedia: Brazo de gitano, https://es.wikipedia.org/wiki/Brazo_de_gitano"
   },
   {
-    "id": "gourmand-world-cookbook-awards",
-    "name": "Gourmand World Cookbook Awards",
-    "name_variations": [],
-    "description": "Gourmand World Cookbook Awards (en español: Premio Mundial Libro de Cocina Gourmand) conocidos como Premio Gourmand,​ es un premio anual a los mejores libros de cocina y del vino. Fundados en 1995 por Edouard Cointreau.​ En 2008, libros de 102 países compitieron en esta competición gratuita y abierta a todo el mundo. El 1 de julio de 2009, Gourmand entregará sus premios en La Comédie Française, el famoso teatro de Molière en París​",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gourmand World Cookbook Awards",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Gourmand_World_Cookbook_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Gourmand World Cookbook Awards, https://es.wikipedia.org/wiki/Gourmand_World_Cookbook_Awards"
-  },
-  {
     "id": "fisiologia-del-gusto",
     "name": "Fisiología del gusto",
     "name_variations": [],
@@ -825121,36 +823523,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cuexcomate (alfarería), https://es.wikipedia.org/wiki/Cuexcomate_(alfarer%C3%ADa)"
-  },
-  {
-    "id": "superior-taste-award",
-    "name": "Superior Taste Award",
-    "name_variations": [],
-    "description": "El Superior Taste Award (Premio al sabor superior) es un premio otorgado anualmente, el cual reconoce alimentos y bebidas de excelente sabor y calidad. Este premio es otorgado por el International Taste & Quality Institute(iTQi), ubicado en Bruselas, Bélgica. El premio es utilizado como punto de referencia para los directores de calidad, y como una poderosa herramienta para los departamentos de ventas y marketing. Es a menudo considerado como la \"Guía Michelin\" de los...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Superior Taste Award",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Superior_Taste_Award",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Superior Taste Award, https://es.wikipedia.org/wiki/Superior_Taste_Award"
   },
   {
     "id": "teliszalami",
@@ -898805,47 +897177,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Adobo mexicano, https://es.wikipedia.org/wiki/Adobo_mexicano"
-  },
-  {
-    "id": "festival-fritura-jamaicana",
-    "name": "Festival (fritura jamaicana)",
-    "name_variations": [],
-    "description": "El festival es un dumpling frito típico de la cocina jamaicana. A pesar de su sabor ligeramente dulce, se sirve como guarnición para multitud de platos como pescado frito o en escabeche, o pollo al jerk.​​​​ Se compone de una masa elaborada con harina de trigo o harina para pan , harina de maíz, levadura en polvo, sal, leche en polvo o leche evaporada, azúcar y agua, luego se fríe en aceite de cocina y se sirve caliente.",
-    "cuisine": "Jamaican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Festival (fritura jamaicana)",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Festival_(fritura_jamaicana)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Festival (fritura jamaicana)",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q59208435",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Festival (fritura jamaicana), https://es.wikipedia.org/wiki/Festival_(fritura_jamaicana)"
   },
   {
     "id": "salsa-pickapeppa",
@@ -988614,36 +986945,6 @@
     "authenticity_basis": "Wikipedia: Najat Kaanache, https://en.wikipedia.org/wiki/Najat_Kaanache"
   },
   {
-    "id": "association-solidarite-feminine",
-    "name": "Association Solidarité Féminine",
-    "name_variations": [],
-    "description": "Association Solidarité Féminine (ASF) is a non-profit organization founded by rights activist Aïcha Chenna in Casablanca, Morocco in 1985. The association helps single mothers gain work experience by training them at the association's restaurant, patisserie, and hammam.",
-    "cuisine": "Moroccan",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Association Solidarité Féminine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Association_Solidarit%C3%A9_F%C3%A9minine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Moroccan cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Association Solidarité Féminine, https://en.wikipedia.org/wiki/Association_Solidarit%C3%A9_F%C3%A9minine"
-  },
-  {
     "id": "fatema-hal",
     "name": "Fatéma Hal",
     "name_variations": [],
@@ -991552,36 +989853,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Maria Curman, https://en.wikipedia.org/wiki/Maria_Curman"
-  },
-  {
-    "id": "margareta-elzberg-s-cookbook",
-    "name": "Margareta Elzberg's cookbook",
-    "name_variations": [],
-    "description": "Margareta (Maria) Elzberg was a Swedish domestic servant or housekeeper who published the early Swedish cookbook: An Attempt at a Reliable Book on Food Preparation (Swedish: Försök Til en Pålitelig Matrednings-Bok) in 1751. The full title page reads (translated): \"An Attempt at a Reliable Book on Food Preparation, or Detailed description how to prepared foods of all kinds with everything needed for the purpose such as what is required for the finest kitchens, including...",
-    "cuisine": "Swedish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Margareta Elzberg's cookbook",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Margareta_Elzberg%27s_cookbook",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Swedish cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Margareta Elzberg's cookbook, https://en.wikipedia.org/wiki/Margareta_Elzberg%27s_cookbook"
   },
   {
     "id": "emma-bengtsson",
@@ -1007680,36 +1005951,6 @@
     "authenticity_basis": "Wikipedia: Robert Kaufelt, https://en.wikipedia.org/wiki/Robert_Kaufelt"
   },
   {
-    "id": "bogatepe-cheese-museum",
-    "name": "Boğatepe Cheese Museum",
-    "name_variations": [],
-    "description": "Boğatepe Cheese Museum (Turkish: Boğatepe Peynir Müzesi) is a museum in Turkey. The museum is in Boğatepe (former Zavot) village in Kars Province at 40°48′N 42°54′E close to Turkish state highway D.060. The museum is an abandoned dairy building. It was restored and established as a museum in 2010 . The village is specialized in cheese production. Kasseri, Gruyère and Chechil are among the many cheese types produced in Boğatepe. However, the European Union standards limit...",
-    "cuisine": "Unspecified",
-    "category": "cheese",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Boğatepe Cheese Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bo%C4%9Fatepe_Cheese_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Cheese.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Boğatepe Cheese Museum, https://en.wikipedia.org/wiki/Bo%C4%9Fatepe_Cheese_Museum"
-  },
-  {
     "id": "cheese-in-kenya",
     "name": "Cheese in Kenya",
     "name_variations": [],
@@ -1019880,36 +1018121,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Miel fou, https://fr.wikipedia.org/wiki/Miel_fou"
-  },
-  {
-    "id": "festival-repas",
-    "name": "Festival (repas)",
-    "name_variations": [],
-    "description": "Le festival ou festival jamaïcain est un type de pain frit typique de la cuisine jamaïcaine. Malgré son goût légèrement sucré, il est servi comme accompagnement du poisson escabèche, de fruits de mer ou de poulet à la jerk, comme déjeuner ou comme nourriture de rue.",
-    "cuisine": "French",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Festival (repas)",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Festival_(repas)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from fr.wikipedia category Dessert.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Festival (repas), https://fr.wikipedia.org/wiki/Festival_(repas)"
   },
   {
     "id": "miel-de-jujubier",
@@ -1059021,36 +1057232,6 @@
     "authenticity_basis": "Wikipedia: Käsetoast, https://de.wikipedia.org/wiki/K%C3%A4setoast"
   },
   {
-    "id": "world-cheese-awards",
-    "name": "World Cheese Awards",
-    "name_variations": [],
-    "description": "Die World Cheese Awards sind eine jährliche Preisverleihung für Käse, die seit 1988 von dem britischen Gourmet-Verlag The Guild of Fine Food veranstaltet wird. Sie gelten als weltgrößte Veranstaltung zum Thema Käse und international anerkanntes Gourmet-Event. Die Käse werden in den Kategorien Aussehen, Körper und Textur, Aroma sowie Geschmack und Mundgefühl bewertet. Zunächst werden die Preiskategorien Bronze, Silber, Gold und Super Gold von einer rund 250-köpfigen...",
-    "cuisine": "German",
-    "category": "cheese",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "World Cheese Awards",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/World_Cheese_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Käse.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: World Cheese Awards, https://de.wikipedia.org/wiki/World_Cheese_Awards"
-  },
-  {
     "id": "maria-reymer",
     "name": "Maria Reymer",
     "name_variations": [],
@@ -1072519,36 +1070700,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pacific rudderfish, https://en.wikipedia.org/wiki/Pacific_rudderfish"
-  },
-  {
-    "id": "yokohama-curry-museum",
-    "name": "Yokohama Curry Museum",
-    "name_variations": [],
-    "description": "The Yokohama Curry Museum (横濱カレーミュージアム, Yokohama Karē Myūjiamu) was a restaurant and historic museum of curry in the Isezakichō district of the port city of Yokohama, Japan, between 2001 and 2007. Different types of curry were available from a selection or restaurants, ranging from a full meal to a quick taste option. The museum included a recreation of Yokohama's port in the late 19th century. Exhibits lined the walls and part of the central area built in the form of a...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yokohama Curry Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Yokohama_Curry_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Japanese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yokohama Curry Museum, https://en.wikipedia.org/wiki/Yokohama_Curry_Museum"
   },
   {
     "id": "iyokan",
@@ -1104443,36 +1102594,6 @@
     "authenticity_basis": "Wikipedia: Cuisine of Saint Helena, https://en.wikipedia.org/wiki/Cuisine_of_Saint_Helena"
   },
   {
-    "id": "brewing-industry-research-foundation",
-    "name": "Brewing Industry Research Foundation",
-    "name_variations": [],
-    "description": "The Campden Brewing Division BRI (formerly known as the Brewing Industry Research Foundation) is a beverage research organisation. It is a subsidiary of Campden BRI, a UK-based research association serving all sectors of the food and drink industry. Between 1951 and 2024, the Brewing Division was primarily based next to the M23 at Nutfield. Much of its activities are presently located in Chipping Campden, Gloucestershire. Orginally established in 1946 at the direction of...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Brewing Industry Research Foundation",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Brewing_Industry_Research_Foundation",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Brewing Industry Research Foundation, https://en.wikipedia.org/wiki/Brewing_Industry_Research_Foundation"
-  },
-  {
     "id": "jubilee-chicken",
     "name": "Jubilee chicken",
     "name_variations": [],
@@ -1104591,96 +1102712,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Food and Drink, https://en.wikipedia.org/wiki/Food_and_Drink"
-  },
-  {
-    "id": "the-hairy-bikers-cookbook",
-    "name": "The Hairy Bikers' Cookbook",
-    "name_variations": [],
-    "description": "The Hairy Bikers' Cookbook (renamed The Hairy Bikers Ride Again for the third series and The Hairy Bakers for the fourth series) is a BBC television cookery and travel programme, that ran for four series and a Christmas special. It is presented by The Hairy Bikers; Dave Myers and Si King, both of whom are from northern England, as they travel around the world on their motorbikes tasting the local cuisine, and experimenting with making it themselves. They also talk about...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Hairy Bikers' Cookbook",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Hairy_Bikers%27_Cookbook",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: The Hairy Bikers' Cookbook, https://en.wikipedia.org/wiki/The_Hairy_Bikers%27_Cookbook"
-  },
-  {
-    "id": "association-of-small-direct-wine-merchants",
-    "name": "Association of Small Direct Wine Merchants",
-    "name_variations": [],
-    "description": "The Association of Small Direct Wine Merchants (ASDW) is a United Kingdom non-profit trade association that was founded in 2003 to assist United Kingdom small wine merchants. ASDW typically aides importers, to support members in their fight against measures in the United Kingdom Licensing Act 2003. It has around 24 members. The ASDW is affiliated to the Wine and Spirit Trade Association and members of ASDW are also members of the WSTA. ASDW publishes GrapesTALK, an online...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Association of Small Direct Wine Merchants",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Association_of_Small_Direct_Wine_Merchants",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Association of Small Direct Wine Merchants, https://en.wikipedia.org/wiki/Association_of_Small_Direct_Wine_Merchants"
-  },
-  {
-    "id": "wine-and-spirit-trade-association",
-    "name": "Wine and Spirit Trade Association",
-    "name_variations": [],
-    "description": "The Wine and Spirit Trade Association (WSTA) is a British trade association for the wine and spirits industry, representing over 300 companies producing, importing and selling wines and spirits in the United Kingdom. WSTA members range from major retailers, brand owners and wholesalers to fine wine and spirit specialists, logistics and bottling companies.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Wine and Spirit Trade Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wine_and_Spirit_Trade_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wine and Spirit Trade Association, https://en.wikipedia.org/wiki/Wine_and_Spirit_Trade_Association"
   },
   {
     "id": "167-regiment-rlc",
@@ -1105131,36 +1103162,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: No. 605 Squadron RAuxAF, https://en.wikipedia.org/wiki/No._605_Squadron_RAuxAF"
-  },
-  {
-    "id": "british-beer-and-pub-association",
-    "name": "British Beer & Pub Association",
-    "name_variations": [],
-    "description": "The British Beer & Pub Association represents about 90% of UK brewing (by volume) and the ownership of around 20,000 of the nation's pubs.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "British Beer & Pub Association",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/British_Beer_%26_Pub_Association",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: British Beer & Pub Association, https://en.wikipedia.org/wiki/British_Beer_%26_Pub_Association"
   },
   {
     "id": "local-food-hero",
@@ -1106063,36 +1104064,6 @@
     "authenticity_basis": "Wikipedia: Redstreak, https://en.wikipedia.org/wiki/Redstreak"
   },
   {
-    "id": "the-british-curry-awards",
-    "name": "The British Curry Awards",
-    "name_variations": [],
-    "description": "The British Curry Awards was an awards dinner, held annually from 2015 to 2022, and dedicated to the British curry industry. It was established in 2005 by Enam Ali Each individual award is split for geographic purposes – regional splits of Scotland, North West, North East, Midlands, Wales, South East, South West, London Central and City, and London Suburbs – and expertise. The awards themselves are in association with JustEat.com, an online food delivery service.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The British Curry Awards",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_British_Curry_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: The British Curry Awards, https://en.wikipedia.org/wiki/The_British_Curry_Awards"
-  },
-  {
     "id": "upton-pyne-apple",
     "name": "Upton Pyne apple",
     "name_variations": [],
@@ -1106121,36 +1104092,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Upton Pyne apple, https://en.wikipedia.org/wiki/Upton_Pyne_apple"
-  },
-  {
-    "id": "nantwich-museum",
-    "name": "Nantwich Museum",
-    "name_variations": [],
-    "description": "Nantwich Museum is a local museum in the town of Nantwich, Cheshire, northwest England, founded in 1980. The museum is housed in the former public library, dating from 1888. Collections focus on Cheshire's role in the English Civil War, and the area's history of salt production and cheese-making, as well as the manufacture of shoes, clothing and clocks.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Nantwich Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Nantwich_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nantwich Museum, https://en.wikipedia.org/wiki/Nantwich_Museum"
   },
   {
     "id": "heston-s-feasts",
@@ -1107231,36 +1105172,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Josephine Terry's Kitchen, https://en.wikipedia.org/wiki/Josephine_Terry%27s_Kitchen"
-  },
-  {
-    "id": "foundations-of-cookery",
-    "name": "Foundations of Cookery",
-    "name_variations": [],
-    "description": "Foundations of Cookery is a British television series which aired in 1939 on the BBC. The 15-minute series provided cooking advice. Marcel Boulestin was the host. The episode telecast 24 February aired at 9:25PM, preceded by news and followed by a cartoon, on a schedule which also included a show about fashion called Vanity Fair, a music programme called Music Makers and an episode of Telecrime. (see page 17) None of the episodes still exist, as they aired live, and...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Foundations of Cookery",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Foundations_of_Cookery",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Foundations of Cookery, https://en.wikipedia.org/wiki/Foundations_of_Cookery"
   },
   {
     "id": "jamie-s-comfort-food",
@@ -1110471,36 +1108382,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: German wine auctions, https://en.wikipedia.org/wiki/German_wine_auctions"
-  },
-  {
-    "id": "sapporo-beer-museum",
-    "name": "Sapporo Beer Museum",
-    "name_variations": [],
-    "description": "The Sapporo Beer Museum (サッポロビール博物館, Sapporo Bīru Hakubutsukan) is a museum located in the Sapporo Garden Park in Higashi-ku, Sapporo, Hokkaidō, Japan. Registered as one of the Hokkaidō Heritage sites in 2004, the museum is the only beer museum in Japan. The red-brick building was erected originally as a factory of the Sapporo Sugar Company in 1890, and later opened as a museum in July 1987. The building also houses the Sapporo Beer Garden in the south wing.",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sapporo Beer Museum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sapporo_Beer_Museum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category German cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sapporo Beer Museum, https://en.wikipedia.org/wiki/Sapporo_Beer_Museum"
   },
   {
     "id": "friedman-paul-erhardt",
@@ -1113983,36 +1111864,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fat Pasha, https://en.wikipedia.org/wiki/Fat_Pasha"
-  },
-  {
-    "id": "kitab-al-tabikh-10th-century-cookbook",
-    "name": "Kitāb al-Ṭabīkh (10th-century cookbook)",
-    "name_variations": [],
-    "description": "The Kitāb al-Ṭabīkh (Arabic: كتاب الطبيخ, lit. 'Book of Dishes') is the oldest surviving Arabic cookbook, having been written by Ibn Sayyar al-Warraq in the 10th century.",
-    "cuisine": "Middle Eastern",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kitāb al-Ṭabīkh (10th-century cookbook)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kit%C4%81b_al-%E1%B9%ACab%C4%ABkh_(10th-century_cookbook)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Middle Eastern cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kitāb al-Ṭabīkh (10th-century cookbook), https://en.wikipedia.org/wiki/Kit%C4%81b_al-%E1%B9%ACab%C4%ABkh_(10th-century_cookbook)"
   },
   {
     "id": "alligator-pepper",
@@ -1119001,36 +1116852,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gâteau à étages, https://fr.wikipedia.org/wiki/G%C3%A2teau_%C3%A0_%C3%A9tages"
-  },
-  {
-    "id": "association-amicale-des-amateurs-d-andouillette-authentique",
-    "name": "Association amicale des amateurs d'andouillette authentique",
-    "name_variations": [],
-    "description": "L’Association amicale des amateurs d'andouillette authentique (A.A.A.A.A.), couramment surnommée 5 A, regroupe des professionnels des métiers de bouche et de l'univers de la table (fabricants, restaurateurs, gastronomes connaisseurs de la charcuterie, critiques et chroniqueurs gastronomiques, en activité ou retraités). Strictement dépourvue de tout but lucratif, cette amicale honore l'andouillette, habituellement considérée comme traditionnelle par le Code des usages de...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Association amicale des amateurs d'andouillette authentique",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Association_amicale_des_amateurs_d%27andouillette_authentique",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from fr.wikipedia category Charcuterie.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Association amicale des amateurs d'andouillette authentique, https://fr.wikipedia.org/wiki/Association_amicale_des_amateurs_d%27andouillette_authentique"
   },
   {
     "id": "pate-gaumais",
@@ -1129999,36 +1127820,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Glarner alpkäse, https://fr.wikipedia.org/wiki/Glarner_alpk%C3%A4se"
-  },
-  {
-    "id": "international-cheese-awards",
-    "name": "International Cheese Awards",
-    "name_variations": [],
-    "description": "Le International Cheese Awards (ICA) est une exposition et une compétition de fromages tenue chaque année dans le domaine de Dorfold à Acton, près de Nantwich au Royaume-Uni. Il s'agit du principal évènement du Royaume-Uni centré sur le fromage et est l'un des principaux de ce genre au monde. Organisé depuis 1897, l'évènement s'agrandit chaque année et accueille environ 3 700 compétiteurs du monde entier dans près de 260 catégories. L'ICA dure deux jours. Le premier jour...",
-    "cuisine": "French",
-    "category": "cheese",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "International Cheese Awards",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/International_Cheese_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from fr.wikipedia category Fromage.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: International Cheese Awards, https://fr.wikipedia.org/wiki/International_Cheese_Awards"
   },
   {
     "id": "belper-murggel",
@@ -1141733,36 +1139524,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cuisine régionale japonaise, https://fr.wikipedia.org/wiki/Cuisine_r%C3%A9gionale_japonaise"
-  },
-  {
-    "id": "association-sake-sommelier",
-    "name": "Association saké sommelier",
-    "name_variations": [],
-    "description": "The Sake Sommelier Association (SSA), (l'Association Saké Sommelier en français) est un partenariat global d’éducateurs qui accréditent et offrent des cours sur le saké japonais. Fondée en 2000 à Londres par le sommelier Xavier Chapelou et Kumiko Ohta experte en saké, l'association est la première organisation à se spécialiser dans l’éducation et la promotion du saké.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Association saké sommelier",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Association_sak%C3%A9_sommelier",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Association saké sommelier, https://fr.wikipedia.org/wiki/Association_sak%C3%A9_sommelier"
   },
   {
     "id": "saibashi",
@@ -1176151,36 +1173912,6 @@
     "authenticity_basis": "Wikipedia: Schichtsalat, https://de.wikipedia.org/wiki/Schichtsalat"
   },
   {
-    "id": "thuringer-klo-museum",
-    "name": "Thüringer Kloßmuseum",
-    "name_variations": [],
-    "description": "Das Thüringer Kloßmuseum – Eigenbezeichnung inzwischen Thüringer Kloß-Welt – ist ein den Thüringer Klößen gewidmetes Regionalmuseum in Heichelheim nahe Weimar in Thüringen. Träger ist die ABLIG Feinfrost GmbH Heichelheim, Geschäftsführer ist Fritjof Hahn.",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Thüringer Kloßmuseum",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Th%C3%BCringer_Klo%C3%9Fmuseum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thüringer Kloßmuseum, https://de.wikipedia.org/wiki/Th%C3%BCringer_Klo%C3%9Fmuseum"
-  },
-  {
     "id": "kalbsbries-rumohr",
     "name": "Kalbsbries Rumohr",
     "name_variations": [],
@@ -1184069,36 +1181800,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Schkedei marak, https://de.wikipedia.org/wiki/Schkedei_marak"
-  },
-  {
-    "id": "suppenmuseum",
-    "name": "Suppenmuseum",
-    "name_variations": [],
-    "description": "Das Suppenmuseum befindet sich in Neudorf, einem Ortsteil der Gemeinde Sehmatal im oberen Erzgebirge. Es ist das erste seiner Art in Deutschland.",
-    "cuisine": "German",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Suppenmuseum",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Suppenmuseum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from de.wikipedia category Suppe.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Suppenmuseum, https://de.wikipedia.org/wiki/Suppenmuseum"
   },
   {
     "id": "gemusesuppe",
@@ -1192295,36 +1189996,6 @@
     "authenticity_basis": "Wikipedia: Peppermint Crisp, https://en.wikipedia.org/wiki/Peppermint_Crisp"
   },
   {
-    "id": "alcohol-and-drug-foundation",
-    "name": "Alcohol and Drug Foundation",
-    "name_variations": [],
-    "description": "The Alcohol and Drug Foundation, created in 1959 as the Alcoholism Foundation of Victoria and formerly called the Australian Drug Foundation and the Alcohol and Drug Foundation of Victoria is a non-government, not-for-profit organisation based in Melbourne, Australia. The Alcohol and Drug Foundation's work is inclusive of both legal and illegal drugs on a national level and focuses on primary and secondary prevention. The Alcohol and Drug Foundation is made up of several...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Alcohol and Drug Foundation",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Alcohol_and_Drug_Foundation",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Alcohol and Drug Foundation, https://en.wikipedia.org/wiki/Alcohol_and_Drug_Foundation"
-  },
-  {
     "id": "pier-to-pub",
     "name": "Pier to Pub",
     "name_variations": [],
@@ -1196225,66 +1193896,6 @@
     "authenticity_basis": "Wikipedia: Bega Group, https://en.wikipedia.org/wiki/Bega_Group"
   },
   {
-    "id": "australian-distilled-spirits-awards",
-    "name": "Australian Distilled Spirits Awards",
-    "name_variations": [],
-    "description": "Australian Distilled Spirits Awards (ADSA) is an annual competition that commenced in 2015. The ADSA is managed by the Royal Agricultural Society of Victoria (RASV) in conjunction with the Australian Distillers Association. Judging of the awards is conducted at Melbourne Showgrounds, with the Awards presentation dinner held in March in Melbourne, Australia. In 2017, the ADSA introduced two new trophies to reflect evolving production techniques, Champion Aromatic Bitters...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Australian Distilled Spirits Awards",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Australian_Distilled_Spirits_Awards",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Australian Distilled Spirits Awards, https://en.wikipedia.org/wiki/Australian_Distilled_Spirits_Awards"
-  },
-  {
-    "id": "the-margaret-fulton-cookbook",
-    "name": "The Margaret Fulton Cookbook",
-    "name_variations": [],
-    "description": "The Margaret Fulton Cookbook is a cookbook by Australian cook and writer Margaret Fulton. It was first published by Paul Hamlyn in 1968. It was an instant success. In its first year of publication, more than 200,000 copies were sold. By 1978 it had sold \"more than two-thirds of a million copies\". It was Fulton's first published book; one and a half million copies of the book have been sold. A new updated version was published in 2018 to celebrate the 50th Anniversary of...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Margaret Fulton Cookbook",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Margaret_Fulton_Cookbook",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: The Margaret Fulton Cookbook, https://en.wikipedia.org/wiki/The_Margaret_Fulton_Cookbook"
-  },
-  {
     "id": "cuisine-of-norfolk-island",
     "name": "Cuisine of Norfolk Island",
     "name_variations": [],
@@ -1196583,36 +1194194,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Philip E. Muskett, https://en.wikipedia.org/wiki/Philip_E._Muskett"
-  },
-  {
-    "id": "foundation-for-alcohol-research-and-education",
-    "name": "Foundation for Alcohol Research and Education",
-    "name_variations": [],
-    "description": "The Foundation for Alcohol Research and Education (FARE), formerly the Alcohol Education & Rehabilitation Foundation (AERF), is an independent, not-for-profit, Australian health organisation based in Canberra. Established on 17 October 2001 by the Australian Parliament under the Alcohol Education and Rehabilitation Account Act 2001 with a A$115 million grant, the Alcohol Education & Rehabilitation Foundation was set up to distribute funding for programs and research with...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Foundation for Alcohol Research and Education",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Foundation_for_Alcohol_Research_and_Education",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Foundation for Alcohol Research and Education, https://en.wikipedia.org/wiki/Foundation_for_Alcohol_Research_and_Education"
   },
   {
     "id": "ipomoea-calobra",
@@ -1198357,36 +1195938,6 @@
     "authenticity_basis": "Wikipedia: Luke Hayes-Alexander, https://en.wikipedia.org/wiki/Luke_Hayes-Alexander"
   },
   {
-    "id": "fat-cookbook",
-    "name": "Fat (cookbook)",
-    "name_variations": [],
-    "description": "Fat: An Appreciation of a Misunderstood Ingredient, with Recipes is a cookbook written by Canadian author Jennifer McLagan. In Fat, McLagan discusses the history of the shift from diets that were high in animal fat to low-fat foods, which has not resulted in an appreciable increase in overall health. The trend to lower fat foods is a result of studies conducted in the 1940s, which McLagan disputes. Included in Fat are instructions for fat rendering, recipes for its use,...",
-    "cuisine": "Canadian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fat (cookbook)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Fat_(cookbook)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Canadian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fat (cookbook), https://en.wikipedia.org/wiki/Fat_(cookbook)"
-  },
-  {
     "id": "martin-picard",
     "name": "Martin Picard",
     "name_variations": [],
@@ -1198865,36 +1196416,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lenore Newman, https://en.wikipedia.org/wiki/Lenore_Newman"
-  },
-  {
-    "id": "matty-matheson-a-cookbook",
-    "name": "Matty Matheson: A Cookbook",
-    "name_variations": [],
-    "description": "Matty Matheson: A Cookbook is a 2018 cookbook by Canadian chef Matty Matheson. It was named a New York Times Bestseller.",
-    "cuisine": "Canadian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Matty Matheson: A Cookbook",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Matty_Matheson:_A_Cookbook",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Canadian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Matty Matheson: A Cookbook, https://en.wikipedia.org/wiki/Matty_Matheson:_A_Cookbook"
   },
   {
     "id": "tubby-schmalz",
@@ -1321341,36 +1318862,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Inez Cook, https://en.wikipedia.org/wiki/Inez_Cook"
-  },
-  {
-    "id": "turtle-island-cookbook",
-    "name": "Turtle Island (cookbook)",
-    "name_variations": [],
-    "description": "Turtle Island: Foods and Traditions of the Indigenous Peoples of North America is a cookbook by Sean Sherman, published by Clarkson Potter in 2025.",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Turtle Island (cookbook)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Turtle_Island_(cookbook)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Native American cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Turtle Island (cookbook), https://en.wikipedia.org/wiki/Turtle_Island_(cookbook)"
   },
   {
     "id": "iroquois-white-corn-project",
