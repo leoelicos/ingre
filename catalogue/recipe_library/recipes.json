@@ -73495,36 +73495,6 @@
     "authenticity_basis": "Wikipedia: St. Louis–style pizza, https://en.wikipedia.org/wiki/St._Louis%E2%80%93style_pizza"
   },
   {
-    "id": "history-of-the-hamburger-in-the-united-states",
-    "name": "History of the hamburger in the United States",
-    "name_variations": [],
-    "description": "A hamburger is a specific type of burger. It is a sandwich that consists of a cooked ground beef meat patty, placed between halves of a sliced bun. Hamburgers are often served with various condiments, such as dill relish (condiment), mayonnaise, and other options including lettuce, tomato, onion, pickles, and cheese.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "History of the hamburger in the United States",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/History_of_the_hamburger_in_the_United_States",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: History of the hamburger in the United States, https://en.wikipedia.org/wiki/History_of_the_hamburger_in_the_United_States"
-  },
-  {
     "id": "thanksgiving-dinner",
     "name": "Thanksgiving dinner",
     "name_variations": [],
@@ -86491,8 +86461,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chilean cuisine, https://en.wikipedia.org/wiki/Chilean_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Chilean cuisine, https://en.wikipedia.org/wiki/Chilean_cuisine. Score set to 2: the opened page is 'Chilean cuisine', a cuisine overview, not an article about Ponche a la romana."
   },
   {
     "id": "natilla",
@@ -103794,8 +103764,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Armenian cuisine, https://en.wikipedia.org/wiki/Armenian_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Armenian cuisine, https://en.wikipedia.org/wiki/Armenian_cuisine. Score set to 2: the opened page is 'Armenian cuisine', a cuisine overview, not an article about Cigarette cookies."
   },
   {
     "id": "nshablit",
@@ -115242,8 +115212,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Ethiopian and Eritrean dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ethiopian cuisine, https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Ethiopian cuisine, https://en.wikipedia.org/wiki/Ethiopian_cuisine. Score set to 2: the opened page is 'Ethiopian cuisine', a cuisine overview, not an article about Tibs.",
     "restaurant_score": 1,
     "restaurant_basis": "Public menu 2026-11-30. Addis lists tibs. https://addisrva.com/richmond-shockoe-bottom-churchhill-addis-ethiopian-restaurant-food-menu"
   },
@@ -136260,8 +136230,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Indian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bengali cuisine, https://en.wikipedia.org/wiki/Bengali_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Bengali cuisine, https://en.wikipedia.org/wiki/Bengali_cuisine. Score set to 2: the opened page is 'Bengali cuisine', a cuisine overview, not an article about Chicken rezala."
   },
   {
     "id": "chicken-tikka",
@@ -170982,8 +170952,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tuscan cuisine, https://en.wikipedia.org/wiki/Tuscan_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tuscan cuisine, https://en.wikipedia.org/wiki/Tuscan_cuisine. Score set to 2: the opened page is 'Tuscan cuisine', a cuisine overview, not an article about Schiacciata."
   },
   {
     "id": "testaroli",
@@ -177857,8 +177827,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sausages in Italian cuisine, https://en.wikipedia.org/wiki/Sausages_in_Italian_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Sausages in Italian cuisine, https://en.wikipedia.org/wiki/Sausages_in_Italian_cuisine. Score set to 2: the opened page is 'Sausages in Italian cuisine', a cuisine overview, not an article about Salsiccia."
   },
   {
     "id": "salsiccia-cruda",
@@ -211086,8 +211056,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of Mappila dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thalassery cuisine, https://en.wikipedia.org/wiki/Thalassery_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Thalassery cuisine, https://en.wikipedia.org/wiki/Thalassery_cuisine. Score set to 2: the opened page is 'Thalassery cuisine', a cuisine overview, not an article about Thalassery biryani."
   },
   {
     "id": "pathiri",
@@ -283807,8 +283777,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of breakfast foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Venezuelan cuisine, https://en.wikipedia.org/wiki/Venezuelan_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Venezuelan cuisine, https://en.wikipedia.org/wiki/Venezuelan_cuisine. Score set to 2: the opened page is 'Venezuelan cuisine', a cuisine overview, not an article about Pisca Andina."
   },
   {
     "id": "poached-egg",
@@ -312117,8 +312087,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of dishes from the Caucasus. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ossetian cuisine, https://en.wikipedia.org/wiki/Ossetian_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Ossetian cuisine, https://en.wikipedia.org/wiki/Ossetian_cuisine. Score set to 2: the opened page is 'Ossetian cuisine', a cuisine overview, not an article about Ossetian pies."
   },
   {
     "id": "qutab",
@@ -326802,8 +326772,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of lamb dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Turkish cuisine, https://en.wikipedia.org/wiki/Turkish_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Turkish cuisine, https://en.wikipedia.org/wiki/Turkish_cuisine. Score set to 2: the opened page is 'Turkish cuisine', a cuisine overview, not an article about Corn poppy with lamb."
   },
   {
     "id": "dalcha",
@@ -330481,8 +330451,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of meat dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Nicaraguan cuisine, https://en.wikipedia.org/wiki/Nicaraguan_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Nicaraguan cuisine, https://en.wikipedia.org/wiki/Nicaraguan_cuisine. Score set to 2: the opened page is 'Nicaraguan cuisine', a cuisine overview, not an article about Carne pinchada."
   },
   {
     "id": "carne-pizzaiola",
@@ -331494,8 +331464,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of meat dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Vietnamese cuisine, https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Vietnamese cuisine, https://en.wikipedia.org/wiki/Vietnamese_cuisine. Score set to 2: the opened page is 'Vietnamese cuisine', a cuisine overview, not an article about Nem nguội."
   },
   {
     "id": "pachola",
@@ -340113,8 +340083,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of pasta dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Peruvian cuisine, https://en.wikipedia.org/wiki/Peruvian_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Peruvian cuisine, https://en.wikipedia.org/wiki/Peruvian_cuisine. Score set to 2: the opened page is 'Peruvian cuisine', a cuisine overview, not an article about Tallarines verdes."
   },
   {
     "id": "tarako-spaghetti",
@@ -369545,8 +369515,8 @@
     ],
     "source_notes": "Bare expansion. Source opened: List of soups. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Hungarian cuisine, https://en.wikipedia.org/wiki/Hungarian_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Hungarian cuisine, https://en.wikipedia.org/wiki/Hungarian_cuisine. Score set to 2: the opened page is 'Hungarian cuisine', a cuisine overview, not an article about Wine soup."
   },
   {
     "id": "zalewajka",
@@ -380428,47 +380398,6 @@
     "authenticity_basis": "Wikipedia: Kangaroo steamer, https://en.wikipedia.org/wiki/Kangaroo_steamer"
   },
   {
-    "id": "kho-cooking-technique",
-    "name": "Kho (cooking technique)",
-    "name_variations": [],
-    "description": "Kho (Vietnamese: [xɔ˧], chữ Nôm: 𤋹,𪹜, meaning \"to simmer\", \"to braise\", or \"to stew\") is a traditional Vietnamese cooking technique where a protein source, such as beef, pork, poultry, fish, shrimp, or fried tofu, is marinated in fish sauce or soy sauce and spices, such as pepper, garlic, shallot, and ginger, then simmered on medium-low heat in a mixture of nước màu (caramel sauce) and water or a water substitute, such as coconut juice. The resulting kho dish is sweet,...",
-    "cuisine": "Vietnamese",
-    "category": "stew",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kho (cooking technique)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kho_(cooking_technique)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Kho (cooking technique)",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q564509",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Stews. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kho (cooking technique), https://en.wikipedia.org/wiki/Kho_(cooking_technique)"
-  },
-  {
     "id": "kolkas",
     "name": "Kolkas",
     "name_variations": [],
@@ -386204,36 +386133,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cake dress, https://en.wikipedia.org/wiki/Cake_dress"
-  },
-  {
-    "id": "cake-mixing-techniques",
-    "name": "Cake mixing techniques",
-    "name_variations": [],
-    "description": "There are several common cake mixing techniques.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cake mixing techniques",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cake_mixing_techniques",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Cakes. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cake mixing techniques, https://en.wikipedia.org/wiki/Cake_mixing_techniques"
   },
   {
     "id": "cake-number",
@@ -392955,36 +392854,6 @@
     "authenticity_basis": "Wikipedia: Chopin alveograph, https://en.wikipedia.org/wiki/Chopin_alveograph"
   },
   {
-    "id": "chorleywood-bread-process",
-    "name": "Chorleywood bread process",
-    "name_variations": [],
-    "description": "The Chorleywood bread process (CBP) is a method of efficient dough production to make yeasted bread quickly, producing a soft, fluffy loaf. Compared to traditional bread-making processes, CBP uses more yeast, various food additives, and high-speed mixing to allow the dough to be made with lower-protein wheat, and produces bread in a shorter time. It was developed by Bill Collins, George Elton and Norman Chamberlain of the British Baking Industries Research Association at...",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chorleywood bread process",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chorleywood_bread_process",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Breads. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chorleywood bread process, https://en.wikipedia.org/wiki/Chorleywood_bread_process"
-  },
-  {
     "id": "cocket-bread",
     "name": "Cocket bread",
     "name_variations": [],
@@ -393627,36 +393496,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pre-ferment, https://en.wikipedia.org/wiki/Pre-ferment"
-  },
-  {
-    "id": "proofing-baking-technique",
-    "name": "Proofing (baking technique)",
-    "name_variations": [],
-    "description": "Proofing (North American) or proving (British and Australasia) is a step in the preparation of yeast bread and other baked goods in which the dough is allowed to rest and rise a final time before baking. During this rest period, yeast ferments the dough and produces gases, thereby leavening the dough. In contrast, proofing or blooming yeast (as opposed to proofing the dough) may refer to the process of first suspending yeast in warm water, a necessary hydration step when...",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Proofing (baking technique)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Proofing_(baking_technique)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Breads. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Proofing (baking technique), https://en.wikipedia.org/wiki/Proofing_(baking_technique)"
   },
   {
     "id": "prosphora",
@@ -460259,36 +460098,6 @@
     "authenticity_basis": "Wikipedia: Drabbelkoek, https://en.wikipedia.org/wiki/Drabbelkoek"
   },
   {
-    "id": "dutch-process-cocoa",
-    "name": "Dutch process cocoa",
-    "name_variations": [],
-    "description": "Dutch processed cocoa, Dutched cocoa, or alkalized cocoa, is made from cocoa that has been treated with an alkalizing agent to reduce the natural acidity of cocoa, making it less bitter and darker compared to natural cocoa extracted with the Broma process. Alkalizing agents employed vary, but include potassium carbonate, sodium carbonate, and sodium hydroxide. Dutching greatly reduces the levels of certain phytochemicals in cocoa. It forms the basis for much of modern...",
-    "cuisine": "Dutch",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dutch process cocoa",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dutch_process_cocoa",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Dutch cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Dutch cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dutch process cocoa, https://en.wikipedia.org/wiki/Dutch_process_cocoa"
-  },
-  {
     "id": "filet-americain",
     "name": "Filet américain",
     "name_variations": [],
@@ -468989,8 +468798,8 @@
     ],
     "source_notes": "Bare expansion from opened category Category:Armenian cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Armenian cuisine, https://en.wikipedia.org/wiki/Armenian_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Armenian cuisine, https://en.wikipedia.org/wiki/Armenian_cuisine. Score set to 2: the opened page is 'Armenian cuisine', a cuisine overview, not an article about Bazrkani."
   },
   {
     "id": "bottled-water-in-armenia",
@@ -469531,36 +469340,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Celtuce, https://en.wikipedia.org/wiki/Celtuce"
-  },
-  {
-    "id": "chinese-cooking-techniques",
-    "name": "Chinese cooking techniques",
-    "name_variations": [],
-    "description": "Chinese cooking techniques (Chinese: 中餐烹調法) are a set of methods and techniques traditionally used in Chinese cuisine. The cooking techniques can either be grouped into ones that use a single cooking method or a combination of wet and dry cooking methods.",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chinese cooking techniques",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chinese_cooking_techniques",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Chinese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Chinese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chinese cooking techniques, https://en.wikipedia.org/wiki/Chinese_cooking_techniques"
   },
   {
     "id": "chinese-food-therapy",
@@ -471423,36 +471202,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Xifengjiu, https://en.wikipedia.org/wiki/Xifengjiu"
-  },
-  {
-    "id": "xuzhou-s-diet",
-    "name": "Xuzhou's Diet",
-    "name_variations": [],
-    "description": "The local cuisine in Xuzhou is a blend of many of the flavours of northern and southern China, as a result of the location of Xuzhou. It is known for a number of dishes, including various dog meat dishes. Xuzhou's cuisine tends to be high in fat and salt. Restaurants use a lot of oil and salt in their cooking, including vegetable dishes and soups. Meat is often very fatty, and it tends to be chopped up with the bones still in it. In the history of Jiangsu diet culture,...",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Xuzhou cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Xuzhou_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Chinese cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Chinese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Xuzhou cuisine, https://en.wikipedia.org/wiki/Xuzhou_cuisine"
   },
   {
     "id": "yanbangcai",
@@ -473731,8 +473480,8 @@
     ],
     "source_notes": "Bare expansion from opened category Category:Japanese cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Japanese Chinese cuisine, https://en.wikipedia.org/wiki/Japanese_Chinese_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Japanese Chinese cuisine, https://en.wikipedia.org/wiki/Japanese_Chinese_cuisine. Score set to 2: the opened page is 'Japanese Chinese cuisine', a cuisine overview, not an article about Chūka."
   },
   {
     "id": "conveyor-belt-sushi",
@@ -502556,36 +502305,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pasta by Design, https://en.wikipedia.org/wiki/Pasta_by_Design"
-  },
-  {
-    "id": "pasta-processing",
-    "name": "Pasta processing",
-    "name_variations": [],
-    "description": "Pasta processing is the process in which wheat semolina or flour is mixed with water and the dough is extruded to a specific shape, dried and packaged. Durum wheat semolina or flour, common farina or flour, or combination of both is mixed with water and eggs (for egg noodles) and other optional ingredients (such as spinach, tomato, herbs, etc.). Usually 25–30 kg of water is added per 100 kg of semolina. The amounts are measured by computerized dispensers. The mixture is...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pasta processing",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pasta_processing",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Pasta."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Pasta.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pasta processing, https://en.wikipedia.org/wiki/Pasta_processing"
   },
   {
     "id": "sfoglia",
@@ -670418,8 +670137,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox prepared food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Tapa (Filipino cuisine), https://en.wikipedia.org/wiki/Tapa_(Filipino_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tapa (Filipino cuisine), https://en.wikipedia.org/wiki/Tapa_(Filipino_cuisine). Score set to 2: the opened page is 'Tapa (Filipino cuisine)', a cuisine overview, not an article about Tapa (Filipino cuisine)."
   },
   {
     "id": "banana-boat-food",
@@ -674924,8 +674643,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox prepared food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Embutido (Filipino cuisine), https://en.wikipedia.org/wiki/Embutido_(Filipino_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Embutido (Filipino cuisine), https://en.wikipedia.org/wiki/Embutido_(Filipino_cuisine). Score set to 2: the opened page is 'Embutido (Filipino cuisine)', a cuisine overview, not an article about Embutido (Filipino cuisine)."
   },
   {
     "id": "morcon-filipino-cuisine",
@@ -674954,8 +674673,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox prepared food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Morcón (Filipino cuisine), https://en.wikipedia.org/wiki/Morc%C3%B3n_(Filipino_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Morcón (Filipino cuisine), https://en.wikipedia.org/wiki/Morc%C3%B3n_(Filipino_cuisine). Score set to 2: the opened page is 'Morcón (Filipino cuisine)', a cuisine overview, not an article about Morcón (Filipino cuisine)."
   },
   {
     "id": "monay-bread",
@@ -675880,8 +675599,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox prepared food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Picada (Rioplatense cuisine), https://en.wikipedia.org/wiki/Picada_(Rioplatense_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Picada (Rioplatense cuisine), https://en.wikipedia.org/wiki/Picada_(Rioplatense_cuisine). Score set to 2: the opened page is 'Picada (Rioplatense cuisine)', a cuisine overview, not an article about Picada (Rioplatense cuisine)."
   },
   {
     "id": "yaroa",
@@ -676011,8 +675730,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox prepared food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pan de coco (Honduran cuisine), https://en.wikipedia.org/wiki/Pan_de_coco_(Honduran_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pan de coco (Honduran cuisine), https://en.wikipedia.org/wiki/Pan_de_coco_(Honduran_cuisine). Score set to 2: the opened page is 'Pan de coco (Honduran cuisine)', a cuisine overview, not an article about Pan de coco (Honduran cuisine)."
   },
   {
     "id": "embroidered-peppers",
@@ -676413,8 +676132,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox prepared food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: A la chorrillana (Peruvian cuisine), https://en.wikipedia.org/wiki/A_la_chorrillana_(Peruvian_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: A la chorrillana (Peruvian cuisine), https://en.wikipedia.org/wiki/A_la_chorrillana_(Peruvian_cuisine). Score set to 2: the opened page is 'A la chorrillana (Peruvian cuisine)', a cuisine overview, not an article about A la chorrillana (Peruvian cuisine)."
   },
   {
     "id": "dairy-product",
@@ -682302,8 +682021,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Flan (British cuisine), https://en.wikipedia.org/wiki/Flan_(British_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Flan (British cuisine), https://en.wikipedia.org/wiki/Flan_(British_cuisine). Score set to 2: the opened page is 'Flan (British cuisine)', a cuisine overview, not an article about Flan (British cuisine)."
   },
   {
     "id": "morogo",
@@ -684435,8 +684154,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Thalassery cuisine, https://en.wikipedia.org/wiki/Thalassery_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Thalassery cuisine, https://en.wikipedia.org/wiki/Thalassery_cuisine. Score set to 2: the opened page is 'Thalassery cuisine', a cuisine overview, not an article about Thalassery cuisine."
   },
   {
     "id": "cholera-food",
@@ -686485,8 +686204,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Roscas (Filipino cuisine), https://en.wikipedia.org/wiki/Roscas_(Filipino_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Roscas (Filipino cuisine), https://en.wikipedia.org/wiki/Roscas_(Filipino_cuisine). Score set to 2: the opened page is 'Roscas (Filipino cuisine)', a cuisine overview, not an article about Roscas (Filipino cuisine)."
   },
   {
     "id": "editan-soup",
@@ -688597,8 +688316,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: British Chinese cuisine, https://en.wikipedia.org/wiki/British_Chinese_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: British Chinese cuisine, https://en.wikipedia.org/wiki/British_Chinese_cuisine. Score set to 2: the opened page is 'British Chinese cuisine', a cuisine overview, not an article about British Chinese cuisine."
   },
   {
     "id": "agbeli-kaklo",
@@ -689976,8 +689695,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Guoba cuisine, https://en.wikipedia.org/wiki/Guoba_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Guoba cuisine, https://en.wikipedia.org/wiki/Guoba_cuisine. Score set to 2: the opened page is 'Guoba cuisine', a cuisine overview, not an article about Guoba cuisine."
   },
   {
     "id": "vieta-dish",
@@ -690060,8 +689779,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bourek (Algerian cuisine), https://en.wikipedia.org/wiki/Bourek_(Algerian_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Bourek (Algerian cuisine), https://en.wikipedia.org/wiki/Bourek_(Algerian_cuisine). Score set to 2: the opened page is 'Bourek (Algerian cuisine)', a cuisine overview, not an article about Bourek (Algerian cuisine)."
   },
   {
     "id": "algerian-kardoun",
@@ -690262,8 +689981,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Gorontalese cuisine, https://en.wikipedia.org/wiki/Gorontalese_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Gorontalese cuisine, https://en.wikipedia.org/wiki/Gorontalese_cuisine. Score set to 2: the opened page is 'Gorontalese cuisine', a cuisine overview, not an article about Gorontalese cuisine."
   },
   {
     "id": "jambon-sec-des-ardennes",
@@ -691066,8 +690785,8 @@
     ],
     "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sausages in Italian cuisine, https://en.wikipedia.org/wiki/Sausages_in_Italian_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Sausages in Italian cuisine, https://en.wikipedia.org/wiki/Sausages_in_Italian_cuisine. Score set to 2: the opened page is 'Sausages in Italian cuisine', a cuisine overview, not an article about Sausages in Italian cuisine."
   },
   {
     "id": "big-arch-hamburger",
@@ -737199,8 +736918,8 @@
     ],
     "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kalou (ustensile de cuisine), https://fr.wikipedia.org/wiki/Kalou_(ustensile_de_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Kalou (ustensile de cuisine), https://fr.wikipedia.org/wiki/Kalou_(ustensile_de_cuisine). Score set to 2: the opened page is 'Kalou (ustensile de cuisine)', a cuisine overview, not an article about Kalou (ustensile de cuisine)."
   },
   {
     "id": "carry",
@@ -764059,8 +763778,8 @@
     ],
     "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grand dictionnaire de cuisine, https://fr.wikipedia.org/wiki/Grand_dictionnaire_de_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Grand dictionnaire de cuisine, https://fr.wikipedia.org/wiki/Grand_dictionnaire_de_cuisine. Score set to 2: the opened page is 'Grand dictionnaire de cuisine', a cuisine overview, not an article about Grand dictionnaire de cuisine."
   },
   {
     "id": "citron-de-menton",
@@ -787410,8 +787129,8 @@
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Nouvelle cuisine, https://es.wikipedia.org/wiki/Nouvelle_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Nouvelle cuisine, https://es.wikipedia.org/wiki/Nouvelle_cuisine. Score set to 2: the opened page is 'Nouvelle cuisine', a cuisine overview, not an article about Nouvelle cuisine."
   },
   {
     "id": "recepcionista",
@@ -810847,8 +810566,8 @@
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Brigade de cuisine, https://es.wikipedia.org/wiki/Brigade_de_cuisine"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Brigade de cuisine, https://es.wikipedia.org/wiki/Brigade_de_cuisine. Score set to 2: the opened page is 'Brigade de cuisine', a cuisine overview, not an article about Brigade de cuisine."
   },
   {
     "id": "menu-degustacion",
@@ -987650,8 +987369,8 @@
     ],
     "source_notes": "Bare expansion from en.wikipedia category Mexican cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Arroz negro (Mexican cuisine), https://en.wikipedia.org/wiki/Arroz_negro_(Mexican_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Arroz negro (Mexican cuisine), https://en.wikipedia.org/wiki/Arroz_negro_(Mexican_cuisine). Score set to 2: the opened page is 'Arroz negro (Mexican cuisine)', a cuisine overview, not an article about Arroz negro (Mexican cuisine)."
   },
   {
     "id": "mon-cheri",
@@ -987710,8 +987429,8 @@
     ],
     "source_notes": "Bare expansion from en.wikipedia category Mexican cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Doblada (Mexican cuisine), https://en.wikipedia.org/wiki/Doblada_(Mexican_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Doblada (Mexican cuisine), https://en.wikipedia.org/wiki/Doblada_(Mexican_cuisine). Score set to 2: the opened page is 'Doblada (Mexican cuisine)', a cuisine overview, not an article about Doblada (Mexican cuisine)."
   },
   {
     "id": "piedra-mexican-cuisine",
@@ -987740,8 +987459,8 @@
     ],
     "source_notes": "Bare expansion from en.wikipedia category Mexican cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Piedra (Mexican cuisine), https://en.wikipedia.org/wiki/Piedra_(Mexican_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Piedra (Mexican cuisine), https://en.wikipedia.org/wiki/Piedra_(Mexican_cuisine). Score set to 2: the opened page is 'Piedra (Mexican cuisine)', a cuisine overview, not an article about Piedra (Mexican cuisine)."
   },
   {
     "id": "the-cuisines-of-mexico",
@@ -1224848,8 +1224567,8 @@
     ],
     "source_notes": "Bare expansion from fr.wikipedia category Cuisine mexicaine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Molinillo (ustensile de cuisine), https://fr.wikipedia.org/wiki/Molinillo_(ustensile_de_cuisine)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Molinillo (ustensile de cuisine), https://fr.wikipedia.org/wiki/Molinillo_(ustensile_de_cuisine). Score set to 2: the opened page is 'Molinillo (ustensile de cuisine)', a cuisine overview, not an article about Molinillo (ustensile de cuisine)."
   },
   {
     "id": "corico-nourriture-mexicaine",
