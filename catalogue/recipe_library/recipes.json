@@ -37765,9 +37765,7 @@
   {
     "id": "pad-kra-pao",
     "name": "Pad kra pao",
-    "name_variations": [
-      "Thai basil chicken"
-    ],
+    "name_variations": [],
     "description": "Pad kra pao — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Thai",
     "category": "main",
@@ -37883,7 +37881,7 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Phat kaphrao, https://en.wikipedia.org/wiki/Phat_kaphrao"
+    "authenticity_basis": "Wikipedia: Phat kaphrao, https://en.wikipedia.org/wiki/Phat_kaphrao. Thai basil (horapha) is not the herb in this dish. Pad kra pao uses holy basil (kaphrao). A dish made with Thai basil is not this one."
   },
   {
     "id": "pad-see-ew",
