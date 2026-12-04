@@ -68401,36 +68401,6 @@
     "authenticity_basis": "Wikipedia: Roast turkey, https://en.wikipedia.org/wiki/Roast_turkey"
   },
   {
-    "id": "chili",
-    "name": "Chili",
-    "name_variations": [],
-    "description": "Chili or chilli may refer to:",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chili",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chili",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chili, https://en.wikipedia.org/wiki/Chili"
-  },
-  {
     "id": "corn-chowder",
     "name": "Corn chowder",
     "name_variations": [],
@@ -80222,36 +80192,6 @@
     "authenticity_basis": "Wikipedia: Sichuanese, https://en.wikipedia.org/wiki/Sichuanese"
   },
   {
-    "id": "banana",
-    "name": "banana",
-    "name_variations": [],
-    "description": "A banana is an elongated, edible fruit that is botanically a berry produced by several kinds of large treelike herbaceous flowering plants in the genus Musa. In some countries, cooking bananas are called plantains, distinguishing them from dessert bananas. The fruit is variable in size, color and firmness, but is usually elongated and curved, with soft flesh rich in starch covered with a peel, which may have a variety of colors when ripe. It grows upward in clusters near...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Banana",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Banana",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Banana, https://en.wikipedia.org/wiki/Banana"
-  },
-  {
     "id": "shell-ginger",
     "name": "shell ginger",
     "name_variations": [],
@@ -85014,36 +84954,6 @@
     "authenticity_basis": "Wikipedia: Brown sauce, https://en.wikipedia.org/wiki/Brown_sauce"
   },
   {
-    "id": "potato",
-    "name": "potato",
-    "name_variations": [],
-    "description": "Brunede kartofler – caramelised es",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Potato",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Potato",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Potato, https://en.wikipedia.org/wiki/Potato"
-  },
-  {
     "id": "christmas-beer",
     "name": "Christmas beer",
     "name_variations": [],
@@ -86372,38 +86282,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Quince cheese, https://en.wikipedia.org/wiki/Quince_cheese"
-  },
-  {
-    "id": "almond",
-    "name": "Almond",
-    "name_variations": [
-      "Almonds"
-    ],
-    "description": "The almond (Prunus amygdalus, syn. Prunus dulcis (Mill.) D.A.Webb, nom. illeg. non Prunus dulcis Rouchy) is a species of tree from the genus Prunus. Along with the peach, it is classified in the subgenus Amygdalus, distinguished from the other subgenera by corrugations on the woody shell (endocarp) surrounding the seed. The fruit of the almond is a drupe, consisting of an outer hull and a hard shell with the seed, which is not a true nut. Shelling almonds refers to...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Almond",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Almond",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Almond, https://en.wikipedia.org/wiki/Almond"
   },
   {
     "id": "raisin",
@@ -89385,38 +89263,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kūčiukai, https://en.wikipedia.org/wiki/K%C5%AB%C4%8Diukai"
-  },
-  {
-    "id": "mushroom",
-    "name": "mushroom",
-    "name_variations": [
-      "mushrooms"
-    ],
-    "description": "Herring with s (silkė su grybais)",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mushroom",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mushroom",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mushroom, https://en.wikipedia.org/wiki/Mushroom"
   },
   {
     "id": "cranberry",
@@ -101312,36 +101158,6 @@
     "authenticity_basis": "Wikipedia: Sorrentinos, https://en.wikipedia.org/wiki/Sorrentinos"
   },
   {
-    "id": "milk",
-    "name": "milk",
-    "name_variations": [],
-    "description": "A rice pudding dessert made to Spanish and Portuguese recipes; popular flavourings include anise seed, star anise, and raisins. Dulce de leche is sometimes added",
-    "cuisine": "Argentine",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Milk",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Milk",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Milk, https://en.wikipedia.org/wiki/Milk"
-  },
-  {
     "id": "chocotorta",
     "name": "Chocotorta",
     "name_variations": [],
@@ -101945,36 +101761,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bagharj, https://en.wikipedia.org/wiki/Bagharj"
-  },
-  {
-    "id": "cinnamon",
-    "name": "cinnamon",
-    "name_variations": [],
-    "description": "Barurik",
-    "cuisine": "Armenian",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cinnamon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cinnamon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cinnamon, https://en.wikipedia.org/wiki/Cinnamon"
   },
   {
     "id": "ttu-lavash",
@@ -117463,36 +117249,6 @@
     "authenticity_basis": "Wikipedia: Matelote, https://en.wikipedia.org/wiki/Matelote"
   },
   {
-    "id": "garlic",
-    "name": "garlic",
-    "name_variations": [],
-    "description": "Garlic (Allium sativum) is a species of bulbous flowering plants in the genus Allium. Its close relatives include the onion, shallot, leek, chives, Welsh onion, and Chinese onion. Garlic is native to Central Asia, northeastern Iran and the foothills of Himalayas. It has naturalized in many other parts of the world, including Mediterranean Europe and China. There are two subspecies and hundreds of varieties of garlic. Garlic has been used for thousands of years as a...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Garlic",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Garlic",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of French dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of French dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Garlic, https://en.wikipedia.org/wiki/Garlic"
-  },
-  {
     "id": "cream",
     "name": "cream",
     "name_variations": [],
@@ -119980,36 +119736,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tarragon, https://en.wikipedia.org/wiki/Tarragon"
-  },
-  {
-    "id": "thyme",
-    "name": "Thyme",
-    "name_variations": [],
-    "description": "Thyme () is a culinary herb consisting of the dried aerial parts of some members of the genus Thymus of flowering plants in the mint family Lamiaceae. Thymes are native to Mediterranean countries in North Africa, Levant and Southern Europe. Thymes have culinary, medicinal, and ornamental uses. The species most commonly cultivated and used for culinary purposes is Thymus vulgaris, native to Southeast Europe.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Thyme",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Thyme",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of French dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of French dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thyme, https://en.wikipedia.org/wiki/Thyme"
   },
   {
     "id": "aachener-printe",
@@ -126970,36 +126696,6 @@
     "authenticity_basis": "Wikipedia list: List of Greek dishes, https://en.wikipedia.org/wiki/List_of_Greek_dishes TasteAtlas: https://www.tasteatlas.com/kolokythoanthoi"
   },
   {
-    "id": "zucchini",
-    "name": "zucchini",
-    "name_variations": [],
-    "description": "Kolokythakia Tiganitá (κολοκυθάκια τηγανιτά)",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Zucchini",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Zucchini",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Greek dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Zucchini, https://en.wikipedia.org/wiki/Zucchini"
-  },
-  {
     "id": "loutza",
     "name": "Loutza",
     "name_variations": [],
@@ -127612,38 +127308,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Greek dishes, https://en.wikipedia.org/wiki/List_of_Greek_dishes TasteAtlas: https://www.tasteatlas.com/kotosoupa"
-  },
-  {
-    "id": "carrot",
-    "name": "carrot",
-    "name_variations": [
-      "Carrots"
-    ],
-    "description": "Hortosoupa (χορτόσουπα)",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Carrot",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Carrot",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Greek dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Carrot, https://en.wikipedia.org/wiki/Carrot"
   },
   {
     "id": "kinteata",
@@ -138825,38 +138489,6 @@
     "authenticity_basis": "Wikipedia: Romanization, https://en.wikipedia.org/wiki/Romanization"
   },
   {
-    "id": "lentil",
-    "name": "lentil",
-    "name_variations": [
-      "Lentils"
-    ],
-    "description": "The lentil (Vicia lens or Lens culinaris) is an annual legume grown for its lens-shaped edible seeds or pulses, also called lentils. It is about 40 cm (16 in) tall, and the seeds grow in pods, usually with two seeds in each. Lentil seeds are used around the world for culinary purposes, most commonly in stews or soups. In cuisines of the Indian subcontinent, where lentils (also called masoor) are a staple, split lentils (often with their hulls removed) known as dal are...",
-    "cuisine": "Indian",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lentil",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lentil",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian soups and stews."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indian soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lentil, https://en.wikipedia.org/wiki/Lentil"
-  },
-  {
     "id": "pigeon-peas",
     "name": "pigeon peas",
     "name_variations": [],
@@ -139307,98 +138939,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Indian subcontinent, https://en.wikipedia.org/wiki/Indian_subcontinent"
-  },
-  {
-    "id": "tomato",
-    "name": "tomato",
-    "name_variations": [],
-    "description": "The tomato (US: , UK: ; Solanum lycopersicum) is a plant whose fruit is an edible berry that is eaten as a vegetable. The tomato is a member of the nightshade family that includes tobacco, potato, and chili peppers. It originated from western South America, and may have been domesticated there, in Mexico, or in Central America. The Spanish introduced tomatoes to Eurasia in the Columbian exchange in the 16th century. Tomato plants are vines, largely annual, and vulnerable...",
-    "cuisine": "Indian",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tomato",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tomato",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian soups and stews."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indian soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tomato, https://en.wikipedia.org/wiki/Tomato"
-  },
-  {
-    "id": "ginger",
-    "name": "ginger",
-    "name_variations": [],
-    "description": "Ginger (Zingiber officinale) is a flowering plant whose rhizome, ginger root or ginger, is widely used as a spice and a folk medicine. It is an herbaceous perennial that grows annual pseudostems (false stems made of the rolled bases of leaves) about one meter tall, bearing narrow leaf blades. The inflorescences bear flowers having pale yellow petals with purple edges, and arise directly from the rhizome on separate shoots. Ginger is in the family Zingiberaceae, which also...",
-    "cuisine": "Indian",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ginger",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ginger",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian soups and stews."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indian soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ginger, https://en.wikipedia.org/wiki/Ginger"
-  },
-  {
-    "id": "onion",
-    "name": "onion",
-    "name_variations": [
-      "onions"
-    ],
-    "description": "The onion (Allium cepa L.Tooltip Carl Linnaeus, from Latin cepa), also known as the bulb onion or common onion, is a vegetable that is the most widely cultivated species of the genus Allium. The shallot is a botanical variety of the onion which was classified as a separate species until 2011. The onion's close relatives include garlic, scallion, leek, and chives. The genus contains several other species cultivated for food, such as the Japanese bunching onion Allium...",
-    "cuisine": "Indian",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Onion",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Onion",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian soups and stews."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indian soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Onion, https://en.wikipedia.org/wiki/Onion"
   },
   {
     "id": "cilantro",
@@ -143736,36 +143276,6 @@
     "authenticity_basis": "Wikipedia: Coriander, https://en.wikipedia.org/wiki/Coriander"
   },
   {
-    "id": "cumin",
-    "name": "Cumin",
-    "name_variations": [],
-    "description": "seeds (Jinten)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cumin",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cumin",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cumin, https://en.wikipedia.org/wiki/Cumin"
-  },
-  {
     "id": "fenugreek",
     "name": "Fenugreek",
     "name_variations": [],
@@ -143884,38 +143394,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Garcinia atroviridis, https://en.wikipedia.org/wiki/Garcinia_atroviridis"
-  },
-  {
-    "id": "shallot",
-    "name": "Shallot",
-    "name_variations": [
-      "Shallots"
-    ],
-    "description": "(Bawang merah)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Shallot",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Shallot",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shallot, https://en.wikipedia.org/wiki/Shallot"
   },
   {
     "id": "kaempferia-galanga",
@@ -144216,66 +143694,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pandan, https://en.wikipedia.org/wiki/Pandan"
-  },
-  {
-    "id": "basil",
-    "name": "Basil",
-    "name_variations": [],
-    "description": "Lemon (kemangi)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Basil",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Basil",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Basil, https://en.wikipedia.org/wiki/Basil"
-  },
-  {
-    "id": "celery",
-    "name": "Celery",
-    "name_variations": [],
-    "description": "leaves (daun seledri)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Celery",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Celery",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Celery, https://en.wikipedia.org/wiki/Celery"
   },
   {
     "id": "okra",
@@ -155837,36 +155255,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kalimantan, https://en.wikipedia.org/wiki/Kalimantan"
-  },
-  {
-    "id": "sugar",
-    "name": "sugar",
-    "name_variations": [],
-    "description": "Teh manis panas",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sugar",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sugar",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sugar, https://en.wikipedia.org/wiki/Sugar"
   },
   {
     "id": "teh-poci",
@@ -183939,66 +183327,6 @@
     "authenticity_basis": "Wikipedia: Balsamic vinegar, https://en.wikipedia.org/wiki/Balsamic_vinegar"
   },
   {
-    "id": "broccoli",
-    "name": "Broccoli",
-    "name_variations": [],
-    "description": "Broccoli (Brassica oleracea var. italica) is an edible green plant in the cabbage family (family Brassicaceae, genus Brassica) whose large flowering head, stalk and small associated leaves are eaten as a vegetable. Broccoli is classified in the Italica cultivar group of the species Brassica oleracea. Broccoli has large flower heads, or florets, usually dark green, arranged in a tree-like structure branching out from a thick stalk, which is usually light green. Leaves...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Broccoli",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Broccoli",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Broccoli, https://en.wikipedia.org/wiki/Broccoli"
-  },
-  {
-    "id": "butter",
-    "name": "Butter",
-    "name_variations": [],
-    "description": "Butter is a dairy product made from the fat and protein components of churned cream. It is a semi-solid emulsion at room temperature, consisting of approximately 81% butterfat. It is used at room temperature as a spread, melted as a condiment, and used as a fat in baking, sauce-making, pan frying, and other cooking procedures. Most frequently made from cow's milk, butter can also be manufactured from the milk of other mammals, including sheep, goats, buffalo, and yaks. It...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Butter",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Butter",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Butter, https://en.wikipedia.org/wiki/Butter"
-  },
-  {
     "id": "capers",
     "name": "Capers",
     "name_variations": [
@@ -184029,36 +183357,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Caper, https://en.wikipedia.org/wiki/Caper"
-  },
-  {
-    "id": "cauliflower",
-    "name": "Cauliflower",
-    "name_variations": [],
-    "description": "Cauliflower (Brassica oleracea var. botrytis) is a vegetable belonging to the species Brassica oleracea in the family Brassicaceae (the mustard or cabbage family). It is one of several cultivated forms of the species, along with cabbage, broccoli, Brussels sprouts, kale, kohlrabi, and others. The edible portion of the plant is its dense head of undeveloped flower buds known as the \"curd\". The head is usually white but may also be green, orange, or purple. Several...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cauliflower",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cauliflower",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cauliflower, https://en.wikipedia.org/wiki/Cauliflower"
   },
   {
     "id": "cucumber",
@@ -184239,66 +183537,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lard, https://en.wikipedia.org/wiki/Lard"
-  },
-  {
-    "id": "lemon",
-    "name": "Lemon",
-    "name_variations": [],
-    "description": "The lemon (Citrus × limon) is a species of small evergreen tree in the Citrus genus of the flowering plant family Rutaceae. A true lemon is a hybrid of the citron and the bitter orange. Its origins are uncertain, but some evidence suggests lemons originated during the 1st millennium BC in what is now northeastern India. Some other citrus fruits are called lemon. The yellow fruit of the lemon tree is used throughout the world, primarily for its juice. The pulp and rind are...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lemon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lemon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lemon, https://en.wikipedia.org/wiki/Lemon"
-  },
-  {
-    "id": "honey",
-    "name": "Honey",
-    "name_variations": [],
-    "description": "Honey is a sweet and viscous foodstuff made by several species of bees, the best-known of which are honey bees. Honey is made and stored to nourish bee colonies. Bees produce honey by gathering and then refining the sugary secretions of plants (primarily floral nectar) or the secretions of other insects, like the honeydew of aphids. This refinement takes place both within individual bees, through regurgitation and enzymatic activity, and during storage in the hive,...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Honey",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Honey",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Honey, https://en.wikipedia.org/wiki/Honey"
   },
   {
     "id": "hazelnuts",
@@ -184573,66 +183811,6 @@
     "authenticity_basis": "Wikipedia: Rocket, https://en.wikipedia.org/wiki/Rocket"
   },
   {
-    "id": "spinach",
-    "name": "Spinach",
-    "name_variations": [],
-    "description": "Spinach (Spinacia oleracea) is a leafy green flowering plant native to Central and Western Asia. It is of the order Caryophyllales, family Amaranthaceae, subfamily Chenopodioideae. Its leaves are a common vegetable consumed either fresh, cooked or after storage (using preservation techniques like canning, freezing, or dehydration). The taste differs considerably between cooked and raw: the high oxalate content may be reduced by blanching. It is an annual plant (rarely...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Spinach",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Spinach",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Spinach, https://en.wikipedia.org/wiki/Spinach"
-  },
-  {
-    "id": "pumpkin",
-    "name": "Pumpkin",
-    "name_variations": [],
-    "description": "A pumpkin is a cultivated winter squash in the genus Cucurbita. The term is most commonly applied to round, orange-colored squash varieties but It may be used in reference to multiple species of Cucurbita. \"Pumpkin\" is sometimes used interchangeably with \"squash\" or \"winter squash\", and is commonly used for some cultivars of Cucurbita argyrosperma, Cucurbita ficifolia, Cucurbita maxima, Cucurbita moschata, and Cucurbita pepo. C. pepo pumpkins are among the oldest known...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pumpkin",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pumpkin",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pumpkin, https://en.wikipedia.org/wiki/Pumpkin"
-  },
-  {
     "id": "courgette",
     "name": "Courgette",
     "name_variations": [
@@ -184873,66 +184051,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Juniper, https://en.wikipedia.org/wiki/Juniper"
-  },
-  {
-    "id": "oregano",
-    "name": "Oregano",
-    "name_variations": [],
-    "description": "Oregano (US: , UK: ; Origanum vulgare), sometimes called wild marjoram, is a species of flowering plant in the mint family, Lamiaceae. It is native to the Mediterranean region but widely naturalised elsewhere in the temperate Northern Hemisphere, particularly the United States and Mexico. Oregano is a woody perennial plant, growing up to 90 cm (35 in) tall, with opposite leaves 1–4 cm (0.5–1.5 in) long covered with trichome. Young stems are typically square and hairy and...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Oregano",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Oregano",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oregano, https://en.wikipedia.org/wiki/Oregano"
-  },
-  {
-    "id": "parsley",
-    "name": "Parsley",
-    "name_variations": [],
-    "description": "Parsley, or garden parsley (Petroselinum crispum), is a species of flowering plant in the family Apiaceae that is native to Greece, the Balkans, Algeria and Morocco. It has been introduced and naturalized in Europe and elsewhere in the world with suitable climates, and is widely cultivated as a herb and a vegetable. It is believed to have been originally grown in Sardinia, and was cultivated around the 3rd century BC. Linnaeus stated its wild habitat to be Sardinia, from...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Parsley",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Parsley",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Parsley, https://en.wikipedia.org/wiki/Parsley"
   },
   {
     "id": "saffron",
@@ -193972,36 +193090,6 @@
     "authenticity_basis": "Wikipedia: Japan, https://en.wikipedia.org/wiki/Japan"
   },
   {
-    "id": "vinegar",
-    "name": "vinegar",
-    "name_variations": [],
-    "description": "Vinegar (from Old French vyn egre 'sour wine') is an odorous aqueous solution of diluted acetic acid and trace compounds that may include flavorings or naturally occurring organic compounds. Vinegar typically contains from 4% to 18% acetic acid by volume. Usually, the acetic acid is produced by a double fermentation – converting simple sugars to ethanol using yeast, and then converting ethanol to acetic acid using acetic acid bacteria. Many types of vinegar are made,...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vinegar",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vinegar",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vinegar, https://en.wikipedia.org/wiki/Vinegar"
-  },
-  {
     "id": "mirin",
     "name": "mirin",
     "name_variations": [],
@@ -196051,38 +195139,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Allium chinense, https://en.wikipedia.org/wiki/Allium_chinense"
-  },
-  {
-    "id": "scallion",
-    "name": "scallion",
-    "name_variations": [
-      "scallions"
-    ],
-    "description": "Scallions (also known as green onions and spring onions) are edible vegetables of various species in the genus Allium. Scallions generally have a milder taste than most onions. Green onions/scallions have a long, delicate green stem that is white near the root. They have no bulb and a mild, sweet onion flavour. Their close relatives include garlic, shallots, leeks, chives, and Chinese onions. The leaves are eaten both raw and cooked. Scallions produce hollow, tubular,...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Scallion",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Scallion",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Scallion, https://en.wikipedia.org/wiki/Scallion"
   },
   {
     "id": "sesame-seeds",
@@ -223019,66 +222075,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tyttebærsyltetøy, https://no.wikipedia.org/wiki/Tytteb%C3%A6rsyltet%C3%B8y"
-  },
-  {
-    "id": "cabbage",
-    "name": "cabbage",
-    "name_variations": [],
-    "description": "Cabbage, comprising several cultivars of Brassica oleracea, is a leafy green, red (purple), or white (pale green) biennial plant grown as an annual vegetable crop for its dense-leaved heads. It is descended from the wild cabbage (B. oleracea var. oleracea), and belongs to the \"cole crops\" or brassicas, meaning it is closely related to broccoli and cauliflower (var. botrytis); Brussels sprouts (var. gemmifera); and Savoy cabbage (var. sabauda). A cabbage generally weighs...",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cabbage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cabbage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cabbage, https://en.wikipedia.org/wiki/Cabbage"
-  },
-  {
-    "id": "radish",
-    "name": "radish",
-    "name_variations": [],
-    "description": "The radish (Raphanus sativus or Raphanus raphanistrum subsp. sativus) is a flowering plant in the mustard family, Brassicaceae. Its large taproot is commonly used as a root vegetable, although the entire plant is edible and its leaves are sometimes used as a leaf vegetable. Domesticated in Asia, radishes are grown and consumed globally. The radish is sometimes considered to form a species complex with the wild radish and instead treated as the subspecies Raphanus...",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Radish",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Radish",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Radish, https://en.wikipedia.org/wiki/Radish"
   },
   {
     "id": "parsnip",
@@ -282868,36 +281864,6 @@
     "authenticity_basis": "Wikipedia: Dutch baby pancake, https://en.wikipedia.org/wiki/Dutch_baby_pancake"
   },
   {
-    "id": "egg",
-    "name": "Egg",
-    "name_variations": [],
-    "description": "dishes",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Egg",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Egg",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of brunch foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of brunch foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Egg, https://en.wikipedia.org/wiki/Egg"
-  },
-  {
     "id": "eggs-bourguignon-oeufs-en-meurette",
     "name": "Eggs bourguignon (Oeufs en meurette)",
     "name_variations": [],
@@ -310350,68 +309316,6 @@
     "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball"
   },
   {
-    "id": "chickpea",
-    "name": "chickpea",
-    "name_variations": [
-      "Chickpeas"
-    ],
-    "description": "The chickpea or chick pea (Cicer arietinum) is an annual legume of the family Fabaceae, subfamily Faboideae, cultivated for its edible seeds. Its different types are variously known as gram, Bengal gram, chana, garbanzo, garbanzo bean, or Egyptian pea. It is one of the earliest cultivated legumes, the oldest archaeological evidence of which was found in Syria. Chickpeas are high in protein. The chickpea is a key ingredient in Mediterranean and Middle Eastern cuisines,...",
-    "cuisine": "Caucasus",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chickpea",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chickpea",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of dishes from the Caucasus."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of dishes from the Caucasus. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chickpea, https://en.wikipedia.org/wiki/Chickpea"
-  },
-  {
-    "id": "flour",
-    "name": "flour",
-    "name_variations": [],
-    "description": "Flour is a powder used to make many different foods, including baked goods, as well as thickening dishes. It is made by grinding grains, beans, nuts, seeds, roots, or vegetables using a mill. Cereal flour, particularly wheat flour, is the main ingredient of bread, which is a staple food for many cultures. Archaeologists have found evidence of humans making cereal flour over 32,000 years ago. Other cereal flours include corn flour, which has been important in Mesoamerican...",
-    "cuisine": "Caucasus",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Flour",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Flour",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of dishes from the Caucasus."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of dishes from the Caucasus. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Flour, https://en.wikipedia.org/wiki/Flour"
-  },
-  {
     "id": "currants",
     "name": "currants",
     "name_variations": [],
@@ -319500,36 +318404,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Nixtamalization, https://en.wikipedia.org/wiki/Nixtamalization"
-  },
-  {
-    "id": "wheat",
-    "name": "Wheat",
-    "name_variations": [],
-    "description": "Wheat is a group of wild and domesticated grasses of the genus Triticum (). As cereals, they are cultivated for their grains, which are staple foods around the world. Well-known wheat species and hybrids include the most widely grown common wheat (T. aestivum), spelt, durum, emmer, einkorn, and Khorasan or Kamut. The archaeological record suggests that wheat was first cultivated in the regions of the Fertile Crescent around 9600 BC. Wheat is grown on a larger area of land...",
-    "cuisine": "flat",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Wheat",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wheat",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of flatbreads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of flatbreads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wheat, https://en.wikipedia.org/wiki/Wheat"
   },
   {
     "id": "improving-agents",
@@ -422001,36 +420875,6 @@
     "authenticity_basis": "Wikipedia: The Australian Women's Weekly Children's Birthday Cake Book, https://en.wikipedia.org/wiki/The_Australian_Women%27s_Weekly_Children%27s_Birthday_Cake_Book"
   },
   {
-    "id": "the-bakery-song",
-    "name": "The Bakery (song)",
-    "name_variations": [],
-    "description": "\"The Bakery\" is a song by American singer-songwriter Melanie Martinez from her fourth extended play (EP), After School (2020)—the deluxe edition of her second studio album, K-12 (2019). It was released as the lead single from After School on September 25, 2020. It was written by Martinez and its producer Slatkin. The song was accompanied by a music video.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "The Bakery (song)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/The_Bakery_(song)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Works about cakes. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: The Bakery (song), https://en.wikipedia.org/wiki/The_Bakery_(song)"
-  },
-  {
     "id": "cake-melanie-martinez-song",
     "name": "Cake (Melanie Martinez song)",
     "name_variations": [],
@@ -422059,36 +420903,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cry Baby (Melanie Martinez album), https://en.wikipedia.org/wiki/Cry_Baby_(Melanie_Martinez_album)"
-  },
-  {
-    "id": "the-cake-song",
-    "name": "The Cake (song)",
-    "name_variations": [],
-    "description": "Rotten Apple is the second studio album by American rapper Lloyd Banks, released October 10, 2006 via G-Unit and Interscope. The title of the album is a play on the New York City nickname, \"The Big Apple\". 50 Cent's song \"Rotten Apple\" is on his mixtape Guess Who's Back? (2002) and should not be confused with Banks' song of the same name on this album. Rotten Apple Entertainment is also the name of Banks' former label owned by 50 Cent in the past. The album cover also...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Rotten Apple (album)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Rotten_Apple_(album)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Works about cakes. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Rotten Apple (album), https://en.wikipedia.org/wiki/Rotten_Apple_(album)"
   },
   {
     "id": "cake-by-the-ocean",
@@ -422645,36 +421459,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: C Is for Cookie, https://en.wikipedia.org/wiki/C_Is_for_Cookie"
-  },
-  {
-    "id": "cookie-novel",
-    "name": "Cookie (novel)",
-    "name_variations": [],
-    "description": "Cookie is a children's novel written by English author Jacqueline Wilson, published in October 2008 by Doubleday. It is illustrated by Nick Sharratt. The book was released on 9 October 2008. The book was age-banded (as \"9+\") by the publisher, despite Wilson's opposition to the practice.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cookie (novel)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cookie_(novel)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Cookies in popular culture. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cookie (novel), https://en.wikipedia.org/wiki/Cookie_(novel)"
   },
   {
     "id": "cookie-bear-new-zealand",
@@ -433152,36 +431936,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sports drink, https://en.wikipedia.org/wiki/Sports_drink"
-  },
-  {
-    "id": "squash",
-    "name": "Squash",
-    "name_variations": [],
-    "description": "Squash most often refers to: Squash (sport), the high-speed racquet sport also known as squash racquets Squash, the fruit of vines of the genus Cucurbita Squash may also refer to:",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Squash",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Squash",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Non-alcoholic drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Squash, https://en.wikipedia.org/wiki/Squash"
   },
   {
     "id": "staminade",
@@ -448871,36 +447625,6 @@
     "authenticity_basis": "Wikipedia: Ortolan bunting, https://en.wikipedia.org/wiki/Ortolan_bunting"
   },
   {
-    "id": "paprika",
-    "name": "Paprika",
-    "name_variations": [],
-    "description": "Paprika is a spice made from dried and ground red peppers, Capsicum annuum. It is traditionally made from Capsicum annuum varietals in the Longum group, and while it can have varying levels of heat, the peppers used tend to be milder and have thinner flesh than those used to produce chili powder. Sweet paprika is made from dried peppers that are low in capsaicin, which are ground up to bring out a mild heat and naturally occurring sugars. Paprika, like all capsicum...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Paprika",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Paprika",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:French cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Paprika, https://en.wikipedia.org/wiki/Paprika"
-  },
-  {
     "id": "henri-paul-pellaprat",
     "name": "Henri-Paul Pellaprat",
     "name_variations": [],
@@ -457658,38 +456382,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Glamorgan sausage, https://en.wikipedia.org/wiki/Glamorgan_sausage"
-  },
-  {
-    "id": "leek",
-    "name": "Leek",
-    "name_variations": [
-      "Leeks"
-    ],
-    "description": "A leek is a biennial vegetable, a cultivar of Allium ampeloprasum, the broadleaf wild leek (syn. Allium porrum). The edible part of the plant is a bundle of leaf sheaths that is sometimes colloquially called a \"stem\" or \"stalk\". The genus Allium also contains the onion, garlic, shallot, scallion, chives, and Chinese onion. Three closely related vegetables—elephant garlic, kurrat and Persian leek or tareh—are also cultivars of A. ampeloprasum, although different in their...",
-    "cuisine": "Welsh",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Leek",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Leek",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Welsh cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Welsh cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Leek, https://en.wikipedia.org/wiki/Leek"
   },
   {
     "id": "lobsgows",
@@ -478906,36 +477598,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Thecha, https://en.wikipedia.org/wiki/Thecha"
-  },
-  {
-    "id": "tiffin-book",
-    "name": "Tiffin (book)",
-    "name_variations": [],
-    "description": "Tiffin: 500 Authentic Recipes Celebrating India's Regional Cuisine is a cookbook written by Sonal Ved and published by Roli Books in 2018. The book consists of recipes from Indian cuisine and is divided regionally.",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tiffin (book)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tiffin_(book)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Indian cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Indian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tiffin (book), https://en.wikipedia.org/wiki/Tiffin_(book)"
   },
   {
     "id": "tilkor-tarua",
@@ -542315,36 +540977,6 @@
     "authenticity_basis": "Wikipedia: Morelli's, https://en.wikipedia.org/wiki/Morelli%27s"
   },
   {
-    "id": "ice-cream-truck-song",
-    "name": "Ice Cream Truck (song)",
-    "name_variations": [],
-    "description": "\"Ice Cream Truck\" is a song by American rapper Cazwell. The song has been described as a light, easy and '80s-sounding hip-hop song that uses a xylophone to emulate a jingle played on an ice cream truck. The single was released in August 2010, and is a track on the deluxe edition of Cazwell's second album Watch My Mouth. \"Ice Cream Truck\" was written and produced by Cazwell and Chris Bracco, originally for the 2010 film Spork, which was written and directed by J.B. Ghuman...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ice Cream Truck (song)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ice_Cream_Truck_(song)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Ice cream.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ice Cream Truck (song), https://en.wikipedia.org/wiki/Ice_Cream_Truck_(song)"
-  },
-  {
     "id": "mr-whippy-united-kingdom",
     "name": "Mr. Whippy (United Kingdom)",
     "name_variations": [],
@@ -558238,36 +556870,6 @@
     "authenticity_basis": "Wikipedia: Pone, https://en.wikipedia.org/wiki/Pone"
   },
   {
-    "id": "toast-song",
-    "name": "Toast (song)",
-    "name_variations": [],
-    "description": "\"Toast\" is a song by Streetband, known for their lead singer Paul Young, released as a single from their debut album London in October 1978.",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Toast (song)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Toast_(song)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Toast (song), https://en.wikipedia.org/wiki/Toast_(song)"
-  },
-  {
     "id": "matzo-lasagna",
     "name": "Matzo lasagna",
     "name_variations": [],
@@ -558588,36 +557190,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fatira, https://en.wikipedia.org/wiki/Fatira"
-  },
-  {
-    "id": "bublichki-song",
-    "name": "Bublichki (song)",
-    "name_variations": [],
-    "description": "Bublichki (Russian: бублички, \"hot buns\" or \"bagels\"; sometimes transliterated as Bublitchki) is a Russian-language song from the New Economic Policy (NEP) era of the Soviet Union, written by Yakov Yadov. Тhe song's depiction of the harsh reality of life under the NEP resulted in it being banned until the late 1980s. Despite state repression, the song remained popular underground.",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bublichki (song)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bublichki_(song)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bublichki (song), https://en.wikipedia.org/wiki/Bublichki_(song)"
   },
   {
     "id": "marquesote",
@@ -561658,36 +560230,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Milio's Sandwiches, https://en.wikipedia.org/wiki/Milio%27s_Sandwiches"
-  },
-  {
-    "id": "cheeseburger-in-paradise-song",
-    "name": "Cheeseburger in Paradise (song)",
-    "name_variations": [],
-    "description": "\"Cheeseburger in Paradise\" is a song written and performed by the American singer Jimmy Buffett. It appeared on his 1978 album Son of a Son of a Sailor and was released as a single, reaching No. 32 on the Billboard Hot 100. \"Cheeseburger in Paradise\" became one of Buffett's signature songs, and was selected as the first track on his greatest hits album Songs You Know by Heart.",
-    "cuisine": "Unspecified",
-    "category": "sandwich",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cheeseburger in Paradise (song)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cheeseburger_in_Paradise_(song)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sandwiches.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cheeseburger in Paradise (song), https://en.wikipedia.org/wiki/Cheeseburger_in_Paradise_(song)"
   },
   {
     "id": "jersey-mike-s-subs",
@@ -621321,36 +619863,6 @@
     "authenticity_basis": "Wikipedia: Sourz, https://en.wikipedia.org/wiki/Sourz"
   },
   {
-    "id": "x-rated-fusion",
-    "name": "X-Rated Fusion",
-    "name_variations": [],
-    "description": "X-Rated Fusion Liqueur is a French vodka and fruit based liqueur, made by the Campari Group. It has a declared alcohol content of 17% alcohol by volume. First introduced into the U.S. in 2005, X-Rated Fusion Liqueur has subsequently been launched in Japan by Suntory, Canada, and several other countries in Europe and Asia. In September 2006, X-Rated Fusion Liqueur was named Best New Spirit of the Year by over 250 US retailers for Market Watch Leaders.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "X-Rated Fusion",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/X-Rated_Fusion",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Liqueurs.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: X-Rated Fusion, https://en.wikipedia.org/wiki/X-Rated_Fusion"
-  },
-  {
     "id": "irish-mist",
     "name": "Irish Mist",
     "name_variations": [],
@@ -650651,36 +649163,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Crosse & Blackwell, https://en.wikipedia.org/wiki/Crosse_%26_Blackwell"
-  },
-  {
-    "id": "salt",
-    "name": "Salt",
-    "name_variations": [],
-    "description": "Salt is a mineral composed primarily of sodium chloride (NaCl). When used in food, especially in granulated form, it is more formally called table salt. In the form of a natural crystalline mineral, salt is also known as rock salt or halite. Salt is essential for life in general (being the source of the essential dietary minerals sodium and chlorine), and saltiness is one of the basic human tastes. Salt is one of the oldest and most ubiquitous food seasonings, and is...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Salt",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Salt",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Condiments.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Salt, https://en.wikipedia.org/wiki/Salt"
   },
   {
     "id": "salt-cellar",
@@ -685961,36 +684443,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Ayigbe biscuit, https://en.wikipedia.org/wiki/Ayigbe_biscuit"
-  },
-  {
-    "id": "british-chinese-cuisine",
-    "name": "British Chinese cuisine",
-    "name_variations": [],
-    "description": "British Chinese cuisine is a style of Chinese cuisine developed by British Chinese people in the United Kingdom, typically adapted to British tastes but increasingly inspired by authentic Cantonese dishes. It is considered a major part of British cuisine. It often consists of Sichuan cuisine and Cantonese cuisine with chips and curry sauce available, which are not known for being traditionally Chinese but are food staples in the UK.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "British Chinese cuisine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/British_Chinese_cuisine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: British Chinese cuisine, https://en.wikipedia.org/wiki/British_Chinese_cuisine. Score set to 2: the opened page is 'British Chinese cuisine', a cuisine overview, not an article about British Chinese cuisine."
   },
   {
     "id": "agbeli-kaklo",
@@ -916186,36 +914638,6 @@
     "authenticity_basis": "Wikipedia: Museo del Pulque y las Pulquerías, https://es.wikipedia.org/wiki/Museo_del_Pulque_y_las_Pulquer%C3%ADas"
   },
   {
-    "id": "modern-farmer-magazine",
-    "name": "Modern Farmer (magazine)",
-    "name_variations": [],
-    "description": "Modern Farmer es una revista trimestral estadounidense dedicada a la agricultura y la alimentación, fundada en abril de 2013.​​ La revista es única en el sentido de que trata de tener lectores rurales y urbanos por igual,​ y de \"atraer a la persona que quiere romantizar la agricultura y a la persona que está hasta las rodillas de excrementos de pavo\", según The New York Times.​ En 2014, la publicación ganó el National Magazine Awards por la Sección de Revistas.​ La...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Modern Farmer (magazine)",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Modern_Farmer_(magazine)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Modern Farmer (magazine), https://es.wikipedia.org/wiki/Modern_Farmer_(magazine)"
-  },
-  {
     "id": "obz-biz-zejt",
     "name": "Ħobż biż-żejt",
     "name_variations": [],
@@ -994828,36 +993250,6 @@
     "authenticity_basis": "Wikipedia: Guss' Pickles, https://en.wikipedia.org/wiki/Guss%27_Pickles"
   },
   {
-    "id": "paul-shapiro-author",
-    "name": "Paul Shapiro (author)",
-    "name_variations": [],
-    "description": "Paul Shapiro (born July 3, 1979) is an American animal welfare writer who authored the 2018 book Clean Meat: How Growing Meat Without Animals Will Revolutionize Dinner and the World. His novel The Trial of Humanity is scheduled for publication in 2027. He is also the CEO and co-founder of BMC Ingredients (formerly The Better Meat Co.) and the host of the Business for Good Podcast. He has delivered five TEDx talks relating to sustainable food and animal welfare. Prior to...",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Paul Shapiro (author)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Paul_Shapiro_(author)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Paul Shapiro (author), https://en.wikipedia.org/wiki/Paul_Shapiro_(author)"
-  },
-  {
     "id": "david-rosen-rabbi",
     "name": "David Rosen (rabbi)",
     "name_variations": [],
@@ -1006408,36 +1004800,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Casein, https://en.wikipedia.org/wiki/Casein"
-  },
-  {
-    "id": "james-mcintyre-poet",
-    "name": "James McIntyre (poet)",
-    "name_variations": [],
-    "description": "James McIntyre (baptised 25 May 1828 – 31 March 1906) was a Scottish poet who emigrated to Upper Canada in 1851. He is sometimes called \"The Cheese Poet\", as cheese was a recurring theme in many of his poems.",
-    "cuisine": "Unspecified",
-    "category": "cheese",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "James McIntyre (poet)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/James_McIntyre_(poet)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Cheese.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: James McIntyre (poet), https://en.wikipedia.org/wiki/James_McIntyre_(poet)"
   },
   {
     "id": "lappi-cheese",
@@ -1114855,36 +1113217,6 @@
     "authenticity_basis": "Wikipedia: Broyhan House, https://en.wikipedia.org/wiki/Broyhan_House"
   },
   {
-    "id": "julie-elias-author",
-    "name": "Julie Elias (author)",
-    "name_variations": [],
-    "description": "Julie Elias (born 6 June 1866 in Berlin as Julie Levi; died spring 1945 in Lillehammer in occupied Norway) was a German fashion journalist and author of cookbooks, which also dealt with Jewish cuisine. She was worldly, highly educated, and during her lifetime known beyond the borders of Germany as a culinary salonnière and successful writer. In 1938, persecuted as a Jew, she had to flee Germany. After the destruction of European Jewry in the Holocaust, there were hardly...",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Julie Elias (author)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Julie_Elias_(author)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category German cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Julie Elias (author), https://en.wikipedia.org/wiki/Julie_Elias_(author)"
-  },
-  {
     "id": "kaffee-burger",
     "name": "Kaffee Burger",
     "name_variations": [],
@@ -1115153,36 +1113485,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Camel, https://en.wikipedia.org/wiki/Camel"
-  },
-  {
-    "id": "eggplant",
-    "name": "Eggplant",
-    "name_variations": [],
-    "description": "Solanum melongena is a plant species in the nightshade family Solanaceae, grown worldwide for its edible fruit, typically used as a vegetable in cooking. It is known by a number of names, including eggplant, aubergine, and brinjal. Most commonly purple, the spongy, absorbent fruit is used in several cuisines. It is a berry by botanical definition. As a member of the genus Solanum, it is related to the tomato, chili pepper, and potato, although those are of the Americas...",
-    "cuisine": "Middle Eastern",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Eggplant",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Eggplant",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Middle Eastern cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eggplant, https://en.wikipedia.org/wiki/Eggplant"
   },
   {
     "id": "jujube",
@@ -1200247,36 +1198549,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Butternut squash, https://en.wikipedia.org/wiki/Butternut_squash"
-  },
-  {
-    "id": "timothy-taylor-writer",
-    "name": "Timothy Taylor (writer)",
-    "name_variations": [],
-    "description": "Timothy Taylor (born 1963) is a Canadian novelist, short story writer, journalist, and professor of creative writing.",
-    "cuisine": "Canadian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Timothy Taylor (writer)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Timothy_Taylor_(writer)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Canadian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Timothy Taylor (writer), https://en.wikipedia.org/wiki/Timothy_Taylor_(writer)"
   },
   {
     "id": "canadian-wine",
