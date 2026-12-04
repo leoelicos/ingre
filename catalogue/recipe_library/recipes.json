@@ -291126,36 +291126,6 @@
     "authenticity_basis": "Wikipedia: My-T-Fine, https://en.wikipedia.org/wiki/My-T-Fine"
   },
   {
-    "id": "pots-and-co",
-    "name": "Pots & Co",
-    "name_variations": [],
-    "description": "Pots & Co is a British company that manufactures desserts sold in glass pots. It was founded in 2012 and offers its products in a variety of supermarkets and airlines. It has international operations in the United States, France, the Netherlands, Switzerland, Belgium, and Australia.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pots & Co",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pots_%26_Co",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pots & Co, https://en.wikipedia.org/wiki/Pots_%26_Co"
-  },
-  {
     "id": "yogo",
     "name": "YoGo",
     "name_variations": [],
@@ -441752,36 +441722,6 @@
     "authenticity_basis": "Wikipedia: Soda gun, https://en.wikipedia.org/wiki/Soda_gun"
   },
   {
-    "id": "s-dring-and-co",
-    "name": "Sødring & Co.",
-    "name_variations": [],
-    "description": "Sødring & Co. was a Danish manufacturer of artificial mineral water and soft drinks based in Copenhagen, Denmark. The company was initially based in Rabeshave in Christianshavn, then at Kompagnistræde 20 from 1860 and finally at Østerbrogade 48 (now No. 70) in Østerbro from 1886. A branch in Aalborg was established in 1870 and from 1926 continued as an independent company under the name Sødring & Co.'sEftf.. The remainder of the company was in 1929 acquired by Rosenborg...",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sødring & Co.",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/S%C3%B8dring_%26_Co.",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Soft drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sødring & Co., https://en.wikipedia.org/wiki/S%C3%B8dring_%26_Co."
-  },
-  {
     "id": "solo-norwegian-soft-drink",
     "name": "Solo (Norwegian soft drink)",
     "name_variations": [],
@@ -514190,36 +514130,6 @@
     "authenticity_basis": "Wikipedia: Toxic Waste (candy), https://en.wikipedia.org/wiki/Toxic_Waste_(candy)"
   },
   {
-    "id": "morozoff-ltd",
-    "name": "Morozoff Ltd.",
-    "name_variations": [],
-    "description": "Morozoff Limited (モロゾフ株式会社, Morozofu Kabushiki Gaisha) is a confectionery and cake company headquartered in Kobe, Japan. Since its founding in 1931 by Fyodor Dmitriyevich Morozov, a white emigre from Russia, Morozoff has grown and now has 952 restaurants and cafes across Japan. Morozoff is also well known in Japan as the company that first introduced Valentine's Day to the nation. In 1936 it ran an advertisement in the Japan Advertiser (a publication catering to...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Morozoff Ltd.",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Morozoff_Ltd.",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Morozoff Ltd., https://en.wikipedia.org/wiki/Morozoff_Ltd."
-  },
-  {
     "id": "bonice",
     "name": "Bonice",
     "name_variations": [],
@@ -514458,36 +514368,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Red Ripperz, https://en.wikipedia.org/wiki/Red_Ripperz"
-  },
-  {
-    "id": "aplets-and-cotlets",
-    "name": "Aplets & Cotlets",
-    "name_variations": [],
-    "description": "Aplets & Cotlets is a confection similar to Turkish delight, associated with the U.S. state of Washington. The candy was first developed in 1918 by apple farmers as a way to dispose of surplus crops. A 2009 effort to legally designate Aplets & Cotlets as Washington's official candy failed due to provincial competition between legislators from the state's two geo-cultural regions.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Aplets & Cotlets",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aplets_%26_Cotlets",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Aplets & Cotlets, https://en.wikipedia.org/wiki/Aplets_%26_Cotlets"
   },
   {
     "id": "mary-jane-candy",
@@ -526970,36 +526850,6 @@
     "authenticity_basis": "Wikipedia: William Westerfeld, https://en.wikipedia.org/wiki/William_Westerfeld"
   },
   {
-    "id": "carambar-and-co",
-    "name": "Carambar & Co",
-    "name_variations": [],
-    "description": "Carambar & Co, or CPK (Carambar Poulain Krema), is a French confectionery company founded in 2016. It brings together confectionery brands such as Carambar, Terry's, Lutti, Kréma, La Pie qui Chante, Malabar, Vichy Pastilles, Suchard chocolates, and Poulain chocolate. Carambar & Co has been owned by Ferrero SpA since October 2025 and is run as a separate subsidiary.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Carambar & Co",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Carambar_%26_Co",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Carambar & Co, https://en.wikipedia.org/wiki/Carambar_%26_Co"
-  },
-  {
     "id": "paul-furst",
     "name": "Paul Fürst",
     "name_variations": [],
@@ -537273,36 +537123,6 @@
     "authenticity_basis": "Wikipedia: Isaly's, https://en.wikipedia.org/wiki/Isaly%27s"
   },
   {
-    "id": "frosty-treats-inc-v-sony-computer-entertainment-america-inc",
-    "name": "Frosty Treats, Inc. v. Sony Computer Entertainment America, Inc.",
-    "name_variations": [],
-    "description": "Frosty Treats, Inc. v. Sony Computer Entertainment America, Inc., 426 F.3d 1001 (8th Cir. 2005), is a trademark case in which the United States Court of Appeals for the Eighth Circuit held that the name of the largest novelty ice cream truck franchise in the United States was neither distinctive nor famous enough to receive protection against being used in a violent video game.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Frosty Treats, Inc. v. Sony Computer Entertainment America, Inc.",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Frosty_Treats,_Inc._v._Sony_Computer_Entertainment_America,_Inc.",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Ice cream.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Frosty Treats, Inc. v. Sony Computer Entertainment America, Inc., https://en.wikipedia.org/wiki/Frosty_Treats,_Inc._v._Sony_Computer_Entertainment_America,_Inc."
-  },
-  {
     "id": "yukimi-daifuku",
     "name": "Yukimi Daifuku",
     "name_variations": [],
@@ -541646,36 +541466,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Blue Seal, https://en.wikipedia.org/wiki/Blue_Seal"
-  },
-  {
-    "id": "antonelli-bros-ltd",
-    "name": "Antonelli Bros Ltd",
-    "name_variations": [],
-    "description": "Antonelli Bros Ltd are a manufacturer of ice cream cones and wafers, based in Eccles, Greater Manchester.",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Antonelli Bros Ltd",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Antonelli_Bros_Ltd",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Ice cream.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Antonelli Bros Ltd, https://en.wikipedia.org/wiki/Antonelli_Bros_Ltd"
   },
   {
     "id": "cool-a-coo",
@@ -550942,36 +550732,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Wetzel's Pretzels, https://en.wikipedia.org/wiki/Wetzel%27s_Pretzels"
-  },
-  {
-    "id": "henry-s-levy-and-sons",
-    "name": "Henry S. Levy and Sons",
-    "name_variations": [],
-    "description": "Henry S. Levy and Sons, popularly known as Levy's, was a bakery based in Brooklyn, New York, most famous for its Jewish rye bread. It is best known for its advertising campaign \"You Don't Have to Be Jewish to Love Levy's\", which columnist Walter Winchell referred to as \"the commercial [sic] with a sensayuma\" (sense of humor).",
-    "cuisine": "Unspecified",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Henry S. Levy and Sons",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Henry_S._Levy_and_Sons",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Henry S. Levy and Sons, https://en.wikipedia.org/wiki/Henry_S._Levy_and_Sons"
   },
   {
     "id": "pepperidge-farm",
@@ -578505,36 +578265,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Barrel barbecue, https://en.wikipedia.org/wiki/Barrel_barbecue"
-  },
-  {
-    "id": "weber-inc",
-    "name": "Weber Inc.",
-    "name_variations": [],
-    "description": "Weber Inc. is an American manufacturer of charcoal, gas, and electric outdoor grills with related accessories. It also owns restaurants and publishes cookbooks. The company was family owned until it sold a majority stake to BDT Capital Partners in 2010. In 2021, it became a publicly traded company until it was taken private by BDT Capital Partners which purchased all remaining out-standing stock in 2023.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Weber Inc.",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Weber_Inc.",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Weber Inc., https://en.wikipedia.org/wiki/Weber_Inc."
   },
   {
     "id": "pink-lady-cocktail",
@@ -612843,36 +612573,6 @@
     "authenticity_basis": "Wikipedia: Fermented sausage, https://en.wikipedia.org/wiki/Fermented_sausage"
   },
   {
-    "id": "hill-evans-and-co",
-    "name": "Hill, Evans & Co",
-    "name_variations": [],
-    "description": "Hill, Evans & Co Ltd were vinegar manufacturers based in Worcester, England. Founded in 1830 and at one time the world's largest producer of vinegar, the works closed in 1965.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hill, Evans & Co",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hill,_Evans_%26_Co",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fermented foods.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Hill, Evans & Co, https://en.wikipedia.org/wiki/Hill,_Evans_%26_Co"
-  },
-  {
     "id": "nihamanchi",
     "name": "Nihamanchi",
     "name_variations": [],
@@ -621129,36 +620829,6 @@
     "authenticity_basis": "Wikipedia: Phenolic content in tea, https://en.wikipedia.org/wiki/Phenolic_content_in_tea"
   },
   {
-    "id": "runa-llc",
-    "name": "Runa LLC",
-    "name_variations": [],
-    "description": "Runa LLC is a privately held organic Amazonian beverage company that processes and sells guayusa. The company is based in Brooklyn, New York, with offices in Quito and Archidona, Ecuador. It was founded in 2008 by two Brown University graduates, Daniel MacCombie and Tyler Gage. The company operates the world's only guayusa processing facility, which is located in Archidona. Runa began selling bagged guayusa on the East Coast in October 2010 in natural food stores and...",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Runa LLC",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Runa_LLC",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Hot drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Runa LLC, https://en.wikipedia.org/wiki/Runa_LLC"
-  },
-  {
     "id": "cold-brew-coffee",
     "name": "Cold brew coffee",
     "name_variations": [],
@@ -628965,36 +628635,6 @@
     "authenticity_basis": "Wikipedia: M7 Japan, https://en.wikipedia.org/wiki/M7_Japan"
   },
   {
-    "id": "morinaga-milk-arsenic-poisoning-incident",
-    "name": "Morinaga Milk arsenic poisoning incident",
-    "name_variations": [],
-    "description": "The Morinaga Milk arsenic poisoning incident occurred in 1955 in Japan and is believed to have resulted in the deaths of over 100 infants. The incident occurred when arsenic was inadvertently added to dried milk via the use of an industrial grade monosodium phosphate additive. This incident also led to negative health effects for thousands of other infants and individuals, which has had lingering health effects.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Morinaga Milk arsenic poisoning incident",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Morinaga_Milk_arsenic_poisoning_incident",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Morinaga Milk arsenic poisoning incident, https://en.wikipedia.org/wiki/Morinaga_Milk_arsenic_poisoning_incident"
-  },
-  {
     "id": "supligen",
     "name": "Supligen",
     "name_variations": [],
@@ -636553,36 +636193,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Diet Coke Plus, https://en.wikipedia.org/wiki/Diet_Coke_Plus"
-  },
-  {
-    "id": "maine-soft-drinks-ltd",
-    "name": "Maine Soft Drinks Ltd",
-    "name_variations": [],
-    "description": "Glaret Maine Soft Drinks Ltd. is a company based in Ballymoney, County Antrim, Northern Ireland, which sells soft drinks, cordials and aerated waters. During the early 21st-century recession, it remained in Ballymoney while several other companies with large numbers of employees disappeared. The company was founded by John Harkness in 1949, and is named after the River Maine.",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Maine Soft Drinks Ltd",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Maine_Soft_Drinks_Ltd",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soft drinks.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Maine Soft Drinks Ltd, https://en.wikipedia.org/wiki/Maine_Soft_Drinks_Ltd"
   },
   {
     "id": "dr-nut",
@@ -649037,36 +648647,6 @@
     "authenticity_basis": "Wikipedia: Yacón syrup, https://en.wikipedia.org/wiki/Yac%C3%B3n_syrup"
   },
   {
-    "id": "f-whitlock-and-sons-ltd",
-    "name": "F. Whitlock & Sons Ltd",
-    "name_variations": [],
-    "description": "F. Whitlock and Sons Ltd was a New Zealand-based company, well known for producing a popular range of Whitlock's pickles and sauces onwards from 1877.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "F. Whitlock & Sons Ltd",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/F._Whitlock_%26_Sons_Ltd",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Condiments.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: F. Whitlock & Sons Ltd, https://en.wikipedia.org/wiki/F._Whitlock_%26_Sons_Ltd"
-  },
-  {
     "id": "homepride",
     "name": "Homepride",
     "name_variations": [],
@@ -649755,36 +649335,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Syrup of Maidenhair, https://en.wikipedia.org/wiki/Syrup_of_Maidenhair"
-  },
-  {
-    "id": "naturally-fresh-inc",
-    "name": "Naturally Fresh, Inc.",
-    "name_variations": [],
-    "description": "Naturally Fresh, Inc. is a producer of dressings, sauces, marinades, dips, oils, and vinegar. The company also manufactures dressings, sauces and dips for a number of different restaurants and institutions, including Hooters. It is currently one of the largest manufacturers of sauces and salad dressings in the United States.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Naturally Fresh, Inc.",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Naturally_Fresh,_Inc.",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Condiments.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Naturally Fresh, Inc., https://en.wikipedia.org/wiki/Naturally_Fresh,_Inc."
   },
   {
     "id": "inamona",
@@ -655515,36 +655065,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cider in the United Kingdom, https://en.wikipedia.org/wiki/Cider_in_the_United_Kingdom"
-  },
-  {
-    "id": "j-e-m-ag-supply-inc-v-pioneer-hi-bred-international-inc",
-    "name": "J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc.",
-    "name_variations": [],
-    "description": "J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc., 534 U.S. 124 (2001), was a decision of the United States Supreme Court holding for the first time that utility patents may be issued for crops and other flowering (sexually reproducing) plants under 35 U.S.C. § 101. The Supreme Court rejected the argument that the exclusive ways to protect these plants are under the Plant Variety Protection Act (PVPA), 7 U.S.C. § 2321, and the Plant Patent Act of 1930 (PPA),...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc.",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/J._E._M._Ag_Supply,_Inc._v._Pioneer_Hi-Bred_International,_Inc.",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Christmas food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc., https://en.wikipedia.org/wiki/J._E._M._Ag_Supply,_Inc._v._Pioneer_Hi-Bred_International,_Inc."
   },
   {
     "id": "corn-silk",
@@ -745717,36 +745237,6 @@
     "authenticity_basis": "Wikipedia: Marché aux truffes de Richerenches, https://fr.wikipedia.org/wiki/March%C3%A9_aux_truffes_de_Richerenches"
   },
   {
-    "id": "oliviers-and-co",
-    "name": "Oliviers & Co",
-    "name_variations": [],
-    "description": "Oliviers & Co est une entreprise française spécialisée dans la sélection et la distribution d’huiles d’olive et de produits d’épicerie fine d’inspiration méditerranéenne. Fondée en 1996, la société a développé un réseau de boutiques. Son siège social est situé à Paris, tandis que son site de production se trouve à Mane, dans les Alpes-de-Haute-Provence.",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Oliviers & Co",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Oliviers_%26_Co",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oliviers & Co, https://fr.wikipedia.org/wiki/Oliviers_%26_Co"
-  },
-  {
     "id": "fourme",
     "name": "Fourme",
     "name_variations": [],
@@ -808281,36 +807771,6 @@
     "authenticity_basis": "Wikipedia: Papel aluminio, https://es.wikipedia.org/wiki/Papel_aluminio"
   },
   {
-    "id": "indice-de-masa-corporal",
-    "name": "Índice de masa corporal",
-    "name_variations": [],
-    "description": "El índice de masa corporal (IMC) es una razón matemática que asocia la masa (peso) y la talla de un individuo, ideada por el estadístico belga Adolphe Quetelet, por lo que también se conoce como índice de Quetelet. El IMC también puede calcularse a partir de tablas​ o gráficas que muestran el IMC en función de la masa y la altura usando líneas de contorno para distintas categorías.​ El IMC es un criterio ampliamente aceptado pero no es exacto. Clasifica a las personas en...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Índice de masa corporal",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/%C3%8Dndice_de_masa_corporal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Índice de masa corporal, https://es.wikipedia.org/wiki/%C3%8Dndice_de_masa_corporal"
-  },
-  {
     "id": "centros-de-acopio",
     "name": "Centros de acopio",
     "name_variations": [],
@@ -819186,47 +818646,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sundae (embutido), https://es.wikipedia.org/wiki/Sundae_(embutido)"
-  },
-  {
-    "id": "food-inc",
-    "name": "Food, Inc.",
-    "name_variations": [],
-    "description": "Food, Inc. es un documental estadounidense de 2008 dirigido por el cineasta ganador de un Emmy Robert Kenner.​ El filme está ligeramente basado en el superventas de no ficción del 2001 Fast Food Nation, de Eric Schlosser, y The Omnivore's Dilemma de Michael Pollan.[cita requerida]",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Food, Inc.",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Food,_Inc.",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Food, Inc.",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q1300148",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Food, Inc., https://es.wikipedia.org/wiki/Food,_Inc."
   },
   {
     "id": "el-almuerzo-velazquez",
@@ -840673,36 +840092,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pizza estilo Detroit, https://es.wikipedia.org/wiki/Pizza_estilo_Detroit"
-  },
-  {
-    "id": "indice-de-volumen-corporal",
-    "name": "Índice de volumen corporal",
-    "name_variations": [],
-    "description": "El Índice de Volumen Corporal (Body Volume Index en inglés) ha sido propuesto como una alternativa al Índice de masa corporal (IMC), que se utiliza como un indicador de obesidad en las personas. Mientras que el IMC se basa en la medida de la masa total del individuo, no teniendo en cuenta su localización, el IVC contempla la relación entre la masa y su distribución volumétrica en el cuerpo humano. Al respecto, algunos estudios recientes enfatizan las limitaciones de...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Índice de volumen corporal",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/%C3%8Dndice_de_volumen_corporal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Índice de volumen corporal, https://es.wikipedia.org/wiki/%C3%8Dndice_de_volumen_corporal"
   },
   {
     "id": "mostarda-vicentina",
@@ -864281,36 +863670,6 @@
     "authenticity_basis": "Wikipedia: Día Mundial de la Leche Escolar, https://es.wikipedia.org/wiki/D%C3%ADa_Mundial_de_la_Leche_Escolar"
   },
   {
-    "id": "agricultura-del-palo-incendiario",
-    "name": "Agricultura del palo incendiario",
-    "name_variations": [],
-    "description": "La Agricultura del palo incendiario (del inglés fire-stick farming) era una técnica propia de los aborígenes australianos para quemar áreas forestales (bush) y utilizar el suelo para la recolección o para facilitar la caza. A modo de antorcha, utilizaban palos ardientes para quemar la maleza. A largo plazo, tuvo consecuencias desastrosas para la ecología australiana; las selvas tropicales quedaron reducidas a pequeñas áreas de la Gran Cordillera Divisoria, dando paso a...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Agricultura del palo incendiario",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Agricultura_del_palo_incendiario",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Agricultura del palo incendiario, https://es.wikipedia.org/wiki/Agricultura_del_palo_incendiario"
-  },
-  {
     "id": "historia-de-la-agricultura",
     "name": "Historia de la agricultura",
     "name_variations": [],
@@ -880122,36 +879481,6 @@
     "authenticity_basis": "Wikipedia: Gofre relleno lilés, https://es.wikipedia.org/wiki/Gofre_relleno_lil%C3%A9s"
   },
   {
-    "id": "porcentaje-de-grasa-corporal",
-    "name": "Porcentaje de grasa corporal",
-    "name_variations": [],
-    "description": "El porcentaje de grasa corporal (BFP, por sus siglas en inglés) de un ser humano u otro ser vivo es la masa total de grasa dividida por la masa corporal total, multiplicada por 100. La grasa corporal se clasifica en dos tipos: la grasa corporal esencial, necesaria para las funciones fisiológicas y reproductivas, y la grasa de almacenamiento, que se acumula en el tejido adiposo y cumple funciones de protección visceral y reserva energética.​ El porcentaje de grasa esencial...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Porcentaje de grasa corporal",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Porcentaje_de_grasa_corporal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Porcentaje de grasa corporal, https://es.wikipedia.org/wiki/Porcentaje_de_grasa_corporal"
-  },
-  {
     "id": "the-grange",
     "name": "The Grange",
     "name_variations": [],
@@ -888528,36 +887857,6 @@
     "authenticity_basis": "Wikipedia: Bebida de avena, https://es.wikipedia.org/wiki/Bebida_de_avena"
   },
   {
-    "id": "indice-de-adiposidad-corporal",
-    "name": "Índice de adiposidad corporal",
-    "name_variations": [],
-    "description": "El índice de adiposidad corporal (IAC) es un método para estimar la cantidad de grasa corporal en humanos. El IAC se calcula sin utilizar el peso corporal, a diferencia del índice de masa corporal (IMC). En cambio, usa el tamaño de las caderas en comparación con la altura de la persona. Según estudios de población, el IAC es aproximadamente igual al porcentaje de grasa corporal para hombres y mujeres adultos de diferentes etnias.​",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Índice de adiposidad corporal",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/%C3%8Dndice_de_adiposidad_corporal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Índice de adiposidad corporal, https://es.wikipedia.org/wiki/%C3%8Dndice_de_adiposidad_corporal"
-  },
-  {
     "id": "dando-gracias-rockwell",
     "name": "Dando gracias (Rockwell)",
     "name_variations": [],
@@ -895876,36 +895175,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Mextlapique, https://es.wikipedia.org/wiki/Mextlapique"
-  },
-  {
-    "id": "positividad-corporal",
-    "name": "Positividad corporal",
-    "name_variations": [],
-    "description": "Positividad corporal, también conocido por su nombre en inglés body positivity, es un movimiento social inicialmente creado para empoderar a todo tipo de personas, a la vez que desafiar y cuestionar las maneras en que la sociedad presenta y observa el cuerpo humano. El movimiento defiende la aceptación de todos los cuerpos independientemente de su grado de discapacidad, tamaño, género, raza, o aspecto.​ El movimiento, que estuvo en auge cuando el único posible control contra…",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Positividad corporal",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Positividad_corporal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Positividad corporal, https://es.wikipedia.org/wiki/Positividad_corporal"
   },
   {
     "id": "horno-tostador",
@@ -908728,36 +907997,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pan de Arani, https://es.wikipedia.org/wiki/Pan_de_Arani"
-  },
-  {
-    "id": "masa-corporal-magra",
-    "name": "Masa corporal magra",
-    "name_variations": [],
-    "description": "La masa corporal magra (LBM, del inglés Lean Body Mass), a veces combinada con la masa libre de grasa, es un componente de la composición corporal. La masa corporal magra se refiere a la masa del cuerpo libre de tejido adiposo, por lo tanto, es la suma del peso de los huesos, la piel, los músculos y los órganos, excepto la grasa.​ Si el peso se mantiene estable, entonces la masa corporal magra disminuirá en proporción directa al aumento de la grasa. El cálculo de la masa...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Masa corporal magra",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Masa_corporal_magra",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Masa corporal magra, https://es.wikipedia.org/wiki/Masa_corporal_magra"
   },
   {
     "id": "brea-de-pino",
@@ -995878,36 +995117,6 @@
     "authenticity_basis": "Wikipedia: Djondjon, https://en.wikipedia.org/wiki/Djondjon"
   },
   {
-    "id": "grays-and-co-ltd",
-    "name": "Grays & Co Ltd",
-    "name_variations": [],
-    "description": "Grays & Co Ltd (now Terra Brands) is a Mauritian Investment Company founded in 1931, with registered offices at Beau Plan Business Park, Pamplemousses, Mauritius, where its activities are based. The company is a fully owned subsidiary of Terra Mauricia Ltd (Terra ex Harel Freres) founded in 1838. The company is the leader in the production of spirits derived from sugarcane in Mauritius. Their New Grove rums and extra neutral spirit are manufactured by their sister...",
-    "cuisine": "Caribbean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Grays & Co Ltd",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Grays_%26_Co_Ltd",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Caribbean cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grays & Co Ltd, https://en.wikipedia.org/wiki/Grays_%26_Co_Ltd"
-  },
-  {
     "id": "taste-the-islands",
     "name": "Taste the Islands",
     "name_variations": [],
@@ -1028014,36 +1027223,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: MasterChef (programa de televisión español), https://es.wikipedia.org/wiki/MasterChef_(programa_de_televisi%C3%B3n_espa%C3%B1ol)"
-  },
-  {
-    "id": "kaiku-corporacion-alimentaria",
-    "name": "Kaiku Corporación Alimentaria",
-    "name_variations": [],
-    "description": "Kaiku Corporación Alimentaria es una empresa de origen español pero propiedad suiza​ que elabora y comercializa productos lácteos. Constituida en 2004, su origen está vinculado al desarrollo del sector lácteo en el País Vasco y Navarra promovido por las cooperativas Gurelesa (Guipúzcoa), Copeleche (Navarra), Beyena (Vizcaya) y las empresas Inlena (Navarra) y Celasa (Álava) desde la década de 1950. Desde abril de 2015, la empresa es propiedad del grupo empresarial suizo...",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kaiku Corporación Alimentaria",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Kaiku_Corporaci%C3%B3n_Alimentaria",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kaiku Corporación Alimentaria, https://es.wikipedia.org/wiki/Kaiku_Corporaci%C3%B3n_Alimentaria"
   },
   {
     "id": "llaollao",
@@ -1101593,36 +1100772,6 @@
     "authenticity_basis": "Wikipedia: Great Food Live, https://en.wikipedia.org/wiki/Great_Food_Live"
   },
   {
-    "id": "army-catering-corps",
-    "name": "Army Catering Corps",
-    "name_variations": [],
-    "description": "The Army Catering Corps (ACC) was a corps of the British Army responsible for the feeding of all Army units. It was formed in 1941 and amalgamated into the Royal Logistic Corps in 1993.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Army Catering Corps",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Army_Catering_Corps",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Army Catering Corps, https://en.wikipedia.org/wiki/Army_Catering_Corps"
-  },
-  {
     "id": "cuisine-of-saint-helena",
     "name": "Cuisine of Saint Helena",
     "name_variations": [],
@@ -1106751,36 +1105900,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: E. Pellicci, https://en.wikipedia.org/wiki/E._Pellicci"
-  },
-  {
-    "id": "abel-and-cole",
-    "name": "Abel & Cole",
-    "name_variations": [],
-    "description": "Abel & Cole is a British organic food vegetable box delivery company.",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Abel & Cole",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Abel_%26_Cole",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Abel & Cole, https://en.wikipedia.org/wiki/Abel_%26_Cole"
   },
   {
     "id": "a-cook-on-the-wild-side",
@@ -1189745,36 +1188864,6 @@
     "authenticity_basis": "Wikipedia: Alpinia caerulea, https://en.wikipedia.org/wiki/Alpinia_caerulea"
   },
   {
-    "id": "trachymene-incisa",
-    "name": "Trachymene incisa",
-    "name_variations": [],
-    "description": "Trachymene incisa, the wild parsnip, is a perennial herb native to eastern Australia growing in sclerophyll forest and cleared areas, with a preferences for sandy soils and rock crevices. Wild parsnip is 80 cm high with thick perennial rootstock and is sparsely hairy to almost hairless. The leaves mostly emerge from the base of the plant, and are deeply 3–5-lobed to dissected, 1.4–6.5 cm long and 1.5–8 cm wide, with petioles to 13 cm long. Flowers are produced in umbels....",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Trachymene incisa",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Trachymene_incisa",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Trachymene incisa, https://en.wikipedia.org/wiki/Trachymene_incisa"
-  },
-  {
     "id": "eustrephus",
     "name": "Eustrephus",
     "name_variations": [],
@@ -1193733,36 +1192822,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Dan Churchill, https://en.wikipedia.org/wiki/Dan_Churchill"
-  },
-  {
-    "id": "lackersteen-and-co",
-    "name": "Lackersteen & Co",
-    "name_variations": [],
-    "description": "Lackersteen & Co was a condiment importer in Sydney in 1857, and later became a jam and condiment manufacturer. When it was established by Augustus A. Lackersteen, the company initially simply imported curries, chutneys and preserves. It went bankrupt in 1870. It was later run by Lackersteen's son, Augustus Lacy Clive, and then changed focus from importing to production, they created tomato sauce, chutneys and preserves from local produce. Products including marmalade...",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lackersteen & Co",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lackersteen_%26_Co",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lackersteen & Co, https://en.wikipedia.org/wiki/Lackersteen_%26_Co"
   },
   {
     "id": "heliodendron-basalticum",
@@ -1310871,36 +1309930,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Puget Sound salmon recovery, https://en.wikipedia.org/wiki/Puget_Sound_salmon_recovery"
-  },
-  {
-    "id": "passiflora-incarnata",
-    "name": "Passiflora incarnata",
-    "name_variations": [],
-    "description": "Passiflora incarnata, commonly known as maypop, purple passionflower, true passionflower, wild apricot, and wild passion vine, is a fast-growing perennial vine with climbing or trailing stems. A member of the passionflower genus Passiflora, the maypop has large, intricate flowers with prominent styles and stamens. One of the hardiest species of passionflower, it is both found as a wildflower in the southern United States and in cultivation for its edible fruit and...",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Passiflora incarnata",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Passiflora_incarnata",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Native American cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Passiflora incarnata, https://en.wikipedia.org/wiki/Passiflora_incarnata"
   },
   {
     "id": "allium-canadense",
