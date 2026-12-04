@@ -8,6 +8,7 @@ Strongly vetted common-knowledge restaurant dishes, documented as a reference li
 - id: string (primary, e.g. "spag-bol")
 - name: string (max 255) — canonical name
 - name_variations: string[] — other names for this same dish, including spellings. Not separate recipes.
+- name_line: string — one factual line on the name, for under the title. Written only when a source states it. Empty when the name's origin is not stated. No myth, no guess.
 - family: string — dishes that are the same bowl, or the obvious sibling (beef pho and chicken pho). Absent when the dish stands alone.
 - description: string — short note
 - cuisine: string

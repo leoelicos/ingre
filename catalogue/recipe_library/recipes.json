@@ -6574,7 +6574,8 @@
     "authenticity_score": 5,
     "authenticity_basis": "Auguste Escoffier, Le guide culinaire : aide-mémoire de cuisine pratique (1903), https://archive.org/details/bnf-bpt6k65768837 Wikipedia: Steak tartare, https://en.wikipedia.org/wiki/Steak_tartare",
     "restaurant_score": 1,
-    "restaurant_basis": "Searched 2026-11-30. La Poule au Pot, Paris. Menu lists tartare de boeuf prepared at the table. https://www.thefork.com/restaurant/la-poule-au-pot-r398725/menu"
+    "restaurant_basis": "Searched 2026-11-30. La Poule au Pot, Paris. Menu lists tartare de boeuf prepared at the table. https://www.thefork.com/restaurant/la-poule-au-pot-r398725/menu",
+    "name_line": "Originally steak served with tartar sauce. The name is not from a people, and the saddle story is a myth."
   },
   {
     "id": "beer",
@@ -8975,7 +8976,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. Cuisine Italian and course antipasto are stated, so category is appetizer. Catalogue core was toasted-bread, tomato and basil. This page's main ingredients are bread, garlic, olive oil and salt. Toasted-bread was left in place and bread was not added a second time; the page says grilled bread. Tomato is a common topping and an infobox variation, not a main ingredient; it was already core and was not removed. Basil is not on this page. Garlic and olive oil were added as core. Salt is in the lead definition and is pantry. Cheese, and Campania anchovy with butter, are toppings. Beans, cured meat and vegetables are named and have no single specific ids, so they were not added.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bruschetta, https://en.wikipedia.org/wiki/Bruschetta"
+    "authenticity_basis": "Wikipedia: Bruschetta, https://en.wikipedia.org/wiki/Bruschetta",
+    "name_line": "From the Romanesco word for toasting bread over coals. Bread, garlic, and oil, often with tomato."
   },
   {
     "id": "bubble-and-squeak",
@@ -23725,7 +23727,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 5,
-    "authenticity_basis": "Chinese Wikipedia article on 薑母鴨. A Taiwanese and Fujian winter dish of duck with mature ginger."
+    "authenticity_basis": "Chinese Wikipedia article on 薑母鴨. A Taiwanese and Fujian winter dish of duck with mature ginger.",
+    "name_line": "薑母鴨. Duck simmered with mature ginger, a winter dish in Taiwan and Fujian."
   },
   {
     "id": "ginger-fish",
@@ -36226,7 +36229,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 5,
-    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese."
+    "authenticity_basis": "Japanese Wikipedia article on nigiri sushi names the form and that it is Japanese.",
+    "name_line": "Nigiri means to grip. A topping pressed onto a small mound of vinegared rice."
   },
   {
     "id": "nshima",
@@ -37871,7 +37875,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Phat kaphrao, https://en.wikipedia.org/wiki/Phat_kaphrao. Thai basil (horapha) is not the herb in this dish. Pad kra pao uses holy basil (kaphrao). A dish made with Thai basil is not this one."
+    "authenticity_basis": "Wikipedia: Phat kaphrao, https://en.wikipedia.org/wiki/Phat_kaphrao. Thai basil (horapha) is not the herb in this dish. Pad kra pao uses holy basil (kaphrao). A dish made with Thai basil is not this one.",
+    "name_line": "Stir-fried holy basil. Kra pao is the Thai name for holy basil, not the sweeter Thai basil."
   },
   {
     "id": "pad-see-ew",
@@ -40650,7 +40655,8 @@
     "authenticity_basis": "Wikipedia tiếng Việt: Phở, https://vi.wikipedia.org/wiki/Ph%E1%BB%9F. Traditional Vietnamese dish, beef or chicken. A national source, not a French text.",
     "restaurant_score": 1,
     "restaurant_basis": "Searched 2026-11-30. Phở Gia Truyền Bát Đàn, Hanoi. National Geographic names it as a Hanoi pho shop. https://www.nationalgeographic.com/travel/article/pho-soup-history-vietnam",
-    "family": "pho"
+    "family": "pho",
+    "name_line": "A Vietnamese beef noodle soup. The origin of the name is disputed, so it is left at the dish."
   },
   {
     "id": "picanha",
@@ -48053,7 +48059,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sashimi, https://en.wikipedia.org/wiki/Sashimi"
+    "authenticity_basis": "Wikipedia: Sashimi, https://en.wikipedia.org/wiki/Sashimi",
+    "name_line": "The name means pierced body, from the way the fish is sliced."
   },
   {
     "id": "satay",
@@ -50045,7 +50052,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shish kebab, https://en.wikipedia.org/wiki/Shish_kebab. Lamb kebab folded in. The kebab page names lamb as the traditional meat."
+    "authenticity_basis": "Wikipedia: Shish kebab, https://en.wikipedia.org/wiki/Shish_kebab. Lamb kebab folded in. The kebab page names lamb as the traditional meat.",
+    "name_line": "Shish is the skewer. Grilled cubes of meat, traditionally lamb."
   },
   {
     "id": "shochu",
@@ -53300,7 +53308,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Steak tartare, https://en.wikipedia.org/wiki/Steak_tartare"
+    "authenticity_basis": "Wikipedia: Steak tartare, https://en.wikipedia.org/wiki/Steak_tartare",
+    "name_line": "Originally steak served with tartar sauce. The name is not from a people, and the saddle story is a myth."
   },
   {
     "id": "sticky-toffee-pudding",
@@ -55416,7 +55425,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tartare, https://en.wikipedia.org/wiki/Tartare"
+    "authenticity_basis": "Wikipedia: Tartare, https://en.wikipedia.org/wiki/Tartare",
+    "name_line": "Originally steak served with tartar sauce. The name is not from a people, and the saddle story is a myth."
   },
   {
     "id": "tarte-tatin",
@@ -55637,7 +55647,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan.",
+    "name_line": "A thin tuna roll. Tekka means iron-fire, from the red of the tuna."
   },
   {
     "id": "tempura",
@@ -58241,7 +58252,8 @@
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page is about this exact dish. English Wikipedia has no article titled Tuna tartare. The page Tartare was opened and was not used: it is a general preparation, and tuna tartare appears only in a list with salmon, sea bass, scallop, and shrimp. The seasonings on that page are for tartare in general, not for tuna. The page Steak tartare was opened and was not used: it is raw minced beef, and it mentions tuna tartare only as another dish to which the name is sometimes applied, naming a Paris restaurant and giving no ingredients. No URL is recorded.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Named on the steak tartare page as a 1975 restaurant dish from Le Duc, Paris. Not a classical text."
+    "authenticity_basis": "Named on the steak tartare page as a 1975 restaurant dish from Le Duc, Paris. Not a classical text.",
+    "name_line": "Named after steak tartare, the French plate it was modelled on. The name comes from the sauce, not from a people."
   },
   {
     "id": "turkish-baklava",
@@ -191050,7 +191062,8 @@
     "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Unagi, https://en.wikipedia.org/wiki/Unagi"
+    "authenticity_basis": "Wikipedia: Unagi, https://en.wikipedia.org/wiki/Unagi",
+    "name_line": "The Japanese name for freshwater eel, usually grilled."
   },
   {
     "id": "kabayaki",
@@ -325259,7 +325272,8 @@
     "source_notes": "Bare expansion. Source opened: List of legume dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia chili con carne article names the dish, a Mexican origin, and Texas. Cuisine left blank because the page names more than one place."
+    "authenticity_basis": "Wikipedia chili con carne article names the dish, a Mexican origin, and Texas. Cuisine left blank because the page names more than one place.",
+    "name_line": "Spanish for chili with meat. A stew of beef and chili peppers."
   },
   {
     "id": "cocido-lebaniego",
@@ -586529,7 +586543,8 @@
     "source_notes": "Bare expansion from Wikipedia category Category:Vegetable dishes.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
+    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan.",
+    "name_line": "A thin cucumber roll, named for the kappa, a folklore figure said to like cucumber."
   },
   {
     "id": "moo-goo-gai-pan",
