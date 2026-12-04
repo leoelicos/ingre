@@ -23628,7 +23628,7 @@
     "name": "Ginger Duck",
     "name_variations": [],
     "description": "duck dish originated from Quanzhou and surroundings",
-    "cuisine": "Unspecified",
+    "cuisine": "Taiwanese",
     "category": "main",
     "core_ingredients": [
       {
@@ -23683,12 +23683,23 @@
         "accessed": "2026-11-30",
         "verified": true,
         "note": "TasteAtlas page for this dish. Page title: Jiāngmǔ yā | Traditional Meat Soup From Fujian, China | TasteAtlas. Page not copied. No ingredients invented."
+      },
+      {
+        "kind": "opened-page",
+        "title": "薑母鴨",
+        "author": "",
+        "year": "",
+        "url": "https://zh.wikipedia.org/wiki/%E8%96%91%E6%AF%8D%E9%B4%A8",
+        "publication": "Chinese Wikipedia",
+        "accessed": "2026-12-04",
+        "verified": true,
+        "note": "Taiwanese and Fujian ginger duck. Duck simmered with mature ginger and rice wine."
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 1,
-    "authenticity_basis": "Wikidata: https://www.wikidata.org/wiki/Q17035821 TasteAtlas: https://www.tasteatlas.com/ginger-duck"
+    "authenticity_score": 5,
+    "authenticity_basis": "Chinese Wikipedia article on 薑母鴨. A Taiwanese and Fujian winter dish of duck with mature ginger."
   },
   {
     "id": "ginger-fish",
@@ -89042,36 +89053,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: French fries, https://en.wikipedia.org/wiki/French_fries"
-  },
-  {
-    "id": "kfc",
-    "name": "KFC",
-    "name_variations": [],
-    "description": "fried chicken – turkey as a dish is virtually unknown in Japan and the popularity of KFC's fried chicken at Christmas is such that orders are placed as much as two months in advance",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "KFC",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/KFC",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: KFC, https://en.wikipedia.org/wiki/KFC"
   },
   {
     "id": "nabemono",
@@ -344744,36 +344725,6 @@
     "authenticity_basis": "Wikipedia: Kanika, https://en.wikipedia.org/wiki/Kanika"
   },
   {
-    "id": "kfc-rice",
-    "name": "KFC rice",
-    "name_variations": [],
-    "description": "KFC rice—also known as devil cooked rice, devil's takikomi gohan (Japanese: 悪魔の炊き込みご飯, romanized: Akuma no takikomi gohan), Kentucky takikomi gohan (Japanese: ケンタッキー炊き込みご飯, romanized: Kentakkii takikomi gohan), and KFC takikomi gohan (Japanese: KFC炊き込みご飯, romanized: KFC takikomi gohan)—is a variation of takikomi gohan using fried chicken. It is prepared in a rice cooker. The rice is often mixed with chicken stock and soy sauce before adding the fried chicken. Per its...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "KFC rice",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/KFC_rice",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of rice dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of rice dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: KFC rice, https://en.wikipedia.org/wiki/KFC_rice"
-  },
-  {
     "id": "lentil-rice",
     "name": "Lentil rice",
     "name_variations": [],
@@ -378298,36 +378249,6 @@
     "authenticity_basis": "Wikipedia: Lasary, https://en.wikipedia.org/wiki/Lasary"
   },
   {
-    "id": "mcdonald-s-fruit-and-walnut-salad",
-    "name": "McDonald's Fruit and Walnut Salad",
-    "name_variations": [],
-    "description": "McDonald's is the world's second largest fast food restaurant chain. It was founded in 1940 in San Bernardino, California, and later incorporated in Des Plaines, Illinois, in 1955. Since then, McDonald's has become a globally recognized brand known for selling a wide range of convenience food items at thousands of locations worldwide. During the period when the company was operated by Richard and Maurice McDonald, the menu was limited to a small number of core items...",
-    "cuisine": "Unspecified",
-    "category": "salad",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "List of McDonald's products",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/List_of_McDonald%27s_products",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Salads. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia list: List of McDonald's products, https://en.wikipedia.org/wiki/List_of_McDonald%27s_products"
-  },
-  {
     "id": "saengchae",
     "name": "Saengchae",
     "name_variations": [],
@@ -398131,36 +398052,6 @@
     "authenticity_basis": "Wikipedia: Bún kèn, https://en.wikipedia.org/wiki/B%C3%BAn_k%C3%A8n"
   },
   {
-    "id": "burger-king-fish-sandwiches",
-    "name": "Burger King fish sandwiches",
-    "name_variations": [],
-    "description": "International fast-food restaurant chain Burger King and its Australian franchise Hungry Jack's have had a variety of fish sandwiches in their product portfolio since 1975. The Whaler sandwich was the first iteration, designed to compete with rival burger-chain McDonald's Filet-O-Fish sandwich. With the addition of the company's Specialty Sandwich line in 1978, the sandwich was reformulated as the Long Fish sandwich. With the discontinuation of the Specialty Sandwich...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King fish sandwiches",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_fish_sandwiches",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Fish dishes. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King fish sandwiches, https://en.wikipedia.org/wiki/Burger_King_fish_sandwiches"
-  },
-  {
     "id": "cabbie-claw",
     "name": "Cabbie claw",
     "name_variations": [],
@@ -406776,36 +406667,6 @@
     "authenticity_basis": "Wikipedia: Agnes Marshall, https://en.wikipedia.org/wiki/Agnes_Marshall"
   },
   {
-    "id": "mcdonald-s-ice-cream-machine",
-    "name": "McDonald's ice cream machine",
-    "name_variations": [],
-    "description": "The McDonald's fast food chain has used multiple ice cream machines at its various locations, but the chain has primarily operated those made by the Taylor Company. In 1956, Ray Kroc, who would soon become the founding owner-operator of the McDonald's franchise business, made a handshake agreement with the Taylor Company to supply milkshake machines for the fast food chain as its exclusive supplier. The two companies have continued to cooperate to the present day. The...",
-    "cuisine": "Unspecified",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "McDonald's ice cream machine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/McDonald%27s_ice_cream_machine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Ice cream. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: McDonald's ice cream machine, https://en.wikipedia.org/wiki/McDonald%27s_ice_cream_machine"
-  },
-  {
     "id": "harry-l-norris",
     "name": "Harry L. Norris",
     "name_variations": [],
@@ -412591,47 +412452,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Vaca atolada, https://en.wikipedia.org/wiki/Vaca_atolada"
-  },
-  {
-    "id": "burger-king-breakfast-sandwiches",
-    "name": "Burger King breakfast sandwiches",
-    "name_variations": [],
-    "description": "International fast-food restaurant chain Burger King and its Australian franchise Hungry Jack's have had a variety of breakfast sandwiches in their product portfolio since 1978. The Croissan'wich was the first major breakfast sandwich product introduced by the company. The company sells slightly different versions of breakfast sandwich between international markets, using local breakfast traditions and tastes to cater to those regions. To promote continuing interest in...",
-    "cuisine": "American",
-    "category": "sandwich",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King breakfast sandwiches",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_breakfast_sandwiches",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Burger King breakfast sandwiches",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q3359766",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Breakfast sandwiches. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King breakfast sandwiches, https://en.wikipedia.org/wiki/Burger_King_breakfast_sandwiches"
   },
   {
     "id": "horseshoe-sandwich",
@@ -424786,36 +424606,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Loaded fries, https://en.wikipedia.org/wiki/Loaded_fries"
-  },
-  {
-    "id": "mcdonald-s-french-fries",
-    "name": "McDonald's French fries",
-    "name_variations": [],
-    "description": "McDonald's French fries, marketed as World Famous Fries in America, are a French fries product at McDonald's restaurants.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "McDonald's French fries",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/McDonald%27s_French_fries",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:French fries. Cuisine set only when that category name states it.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: McDonald's French fries, https://en.wikipedia.org/wiki/McDonald%27s_French_fries"
   },
   {
     "id": "potato-corner",
@@ -559471,36 +559261,6 @@
     "authenticity_basis": "Wikipedia: Jerry's Subs & Pizza, https://en.wikipedia.org/wiki/Jerry%27s_Subs_%26_Pizza"
   },
   {
-    "id": "burger-king-premium-burgers",
-    "name": "Burger King premium burgers",
-    "name_variations": [],
-    "description": "As far back as the 1970s, international fast food restaurant chain Burger King has attempted to introduce a premium line of burgers. These sandwiches are part of a system which eventually became known as the barbell strategy; a plan designed to expand Burger King's menu with both more sophisticated, adult-oriented fare along with products that are more value-oriented. This program is intended to bring in a larger, more affluent adult audience who will be willing to spend...",
-    "cuisine": "Unspecified",
-    "category": "sandwich",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King premium burgers",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_premium_burgers",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sandwiches.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King premium burgers, https://en.wikipedia.org/wiki/Burger_King_premium_burgers"
-  },
-  {
     "id": "maine-italian-sandwich",
     "name": "Maine Italian sandwich",
     "name_variations": [],
@@ -560239,36 +559999,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Big John Steak & Onion, https://en.wikipedia.org/wiki/Big_John_Steak_%26_Onion"
-  },
-  {
-    "id": "burger-king-grilled-chicken-sandwiches",
-    "name": "Burger King grilled chicken sandwiches",
-    "name_variations": [],
-    "description": "The fast-food restaurant chain Burger King was the first major fast food chain to introduce a grilled chicken burger to the marketplace, in 1990, six months before Wendy's and four years before McDonald's. Since then, Burger King, and its Australian franchise Hungry Jack's have offered a variety of grilled chicken burgers, as have Wendy's and McDonald's. Their first grilled chicken burger, the BK Broiler, was one of the most successful product introductions in the fast...",
-    "cuisine": "Unspecified",
-    "category": "sandwich",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King grilled chicken sandwiches",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_grilled_chicken_sandwiches",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sandwiches.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King grilled chicken sandwiches, https://en.wikipedia.org/wiki/Burger_King_grilled_chicken_sandwiches"
   },
   {
     "id": "flip-burger-boutique",
@@ -561148,36 +560878,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: 66 Scenes from America, https://en.wikipedia.org/wiki/66_Scenes_from_America"
-  },
-  {
-    "id": "kfc-snacker",
-    "name": "KFC Snacker",
-    "name_variations": [],
-    "description": "The KFC Snacker was a popular menu item from KFC during the early 2000s, but was discontinued around 2013–14. It was a battered fried chicken sandwich that featured a fried chicken cutlet with shredded lettuce and pepper mayonnaise (Originally Made with KFC ZINGER Sauce), with a sesame seed bun. The sandwich was noted to be affordable. Because of the affordability, many consumers started to buy it. The sandwich featured the Colonel's 11 herbs and spices, making it a...",
-    "cuisine": "Unspecified",
-    "category": "sandwich",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "KFC Snacker",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/KFC_Snacker",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sandwiches.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: KFC Snacker, https://en.wikipedia.org/wiki/KFC_Snacker"
   },
   {
     "id": "mcspicy",
@@ -581503,36 +581203,6 @@
     "authenticity_basis": "Wikipedia: Gepuk, https://en.wikipedia.org/wiki/Gepuk"
   },
   {
-    "id": "kfc-original-recipe",
-    "name": "KFC Original Recipe",
-    "name_variations": [],
-    "description": "The KFC Original Recipe is a secret mix of ingredients that fast food restaurant chain KFC uses to produce fried chicken. The Claudia Sanders Dinner House is the only other restaurant that serves an authorized version of the recipe. By the very late 1930s, Harland Sanders' gas station in Corbin, Kentucky was so well known for its fried chicken that Sanders decided to remove the gas pumps and build a restaurant and motel in their place. While perfecting his secret recipe...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "KFC Original Recipe",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/KFC_Original_Recipe",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: KFC Original Recipe, https://en.wikipedia.org/wiki/KFC_Original_Recipe"
-  },
-  {
     "id": "ukodo",
     "name": "Ukodo",
     "name_variations": [],
@@ -594216,36 +593886,6 @@
     "authenticity_basis": "Wikipedia: Fast Food Nation, https://en.wikipedia.org/wiki/Fast_Food_Nation"
   },
   {
-    "id": "mcdonaldization",
-    "name": "McDonaldization",
-    "name_variations": [],
-    "description": "McDonaldization is the process of a society adopting the characteristics of a fast-food restaurant. The McWord concept was first proposed by sociologist George Ritzer in his 1983 article in the Journal of American Culture and developed in his 1993 book The McDonaldization of Society. McDonaldization is a reconceptualization of rationalization and scientific management. Where Max Weber used the model of the bureaucracy to represent the direction of this changing society,...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "McDonaldization",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/McDonaldization",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: McDonaldization, https://en.wikipedia.org/wiki/McDonaldization"
-  },
-  {
     "id": "mcjob",
     "name": "McJob",
     "name_variations": [],
@@ -594448,36 +594088,6 @@
     "authenticity_basis": "Wikipedia: Automat, https://en.wikipedia.org/wiki/Automat"
   },
   {
-    "id": "taco-bell-chihuahua",
-    "name": "Taco Bell chihuahua",
-    "name_variations": [],
-    "description": "Gidget (February 7, 1994 – July 21, 2009), nicknamed the Taco Bell Chihuahua, was an advertising figure and mascot for Taco Bell from August 1997 to July 2000. The character she played was developed by TBWA. The Chihuahua is a breed commonly associated with Mexico.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Taco Bell chihuahua",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Taco_Bell_chihuahua",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Taco Bell chihuahua, https://en.wikipedia.org/wiki/Taco_Bell_chihuahua"
-  },
-  {
     "id": "the-noid",
     "name": "The Noid",
     "name_variations": [],
@@ -594596,36 +594206,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Street food, https://en.wikipedia.org/wiki/Street_food"
-  },
-  {
-    "id": "burger-king-mascot",
-    "name": "Burger King (mascot)",
-    "name_variations": [],
-    "description": "The Burger King is a king character that was used as the primary mascot for the fast-food restaurant chain of the same name. The first iteration of the Burger King was part of a sign at the first Burger King restaurant in Miami, Florida, in 1955. Later signs showed the King sitting on a \"burger throne\" as well as atop the BK sign while holding a beverage. In the early 1970s, Burger King started using a small, animated version of the King in its children's advertising,...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King (mascot)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_(mascot)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King (mascot), https://en.wikipedia.org/wiki/Burger_King_(mascot)"
   },
   {
     "id": "the-great-root-bear",
@@ -595258,36 +594838,6 @@
     "authenticity_basis": "Wikipedia: Maxime, McDuff & McDo, https://en.wikipedia.org/wiki/Maxime,_McDuff_%26_McDo"
   },
   {
-    "id": "burger-king-specialty-sandwiches",
-    "name": "Burger King Specialty Sandwiches",
-    "name_variations": [],
-    "description": "The Burger King Specialty Sandwiches are a line of sandwiches developed by the international fast-food restaurant chain Burger King in 1978 and introduced in 1979 as part of a new product line designed to expand Burger King's menu with more sophisticated, adult oriented fare beyond hamburgers. Additionally, the new line was intended to differentiate the company from other fast food hamburger restaurants at the time. Since the line's introduction, the other sandwiches have...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King Specialty Sandwiches",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_Specialty_Sandwiches",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King Specialty Sandwiches, https://en.wikipedia.org/wiki/Burger_King_Specialty_Sandwiches"
-  },
-  {
     "id": "kids-meal",
     "name": "Kids' meal",
     "name_variations": [],
@@ -595408,36 +594958,6 @@
     "authenticity_basis": "Wikipedia: Telepizza, https://en.wikipedia.org/wiki/Telepizza"
   },
   {
-    "id": "burger-king-products",
-    "name": "Burger King products",
-    "name_variations": [],
-    "description": "When the predecessor of international fast food restaurant chain Burger King (BK) first opened in 1953, its menu predominantly consisted of hamburgers, French fries, soft drinks, milkshakes, and desserts. After being acquired by its Miami, Florida franchisees and renamed in 1954, BK began expanding its menu by adding the Whopper sandwich in 1957, and has since added non-beef items such as chicken, fish, and vegetarian offerings, including salads and meatless sandwiches....",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King products",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_products",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King products, https://en.wikipedia.org/wiki/Burger_King_products"
-  },
-  {
     "id": "the-hundred-year-lie",
     "name": "The Hundred Year Lie",
     "name_variations": [],
@@ -595526,36 +595046,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: My Secret Life on the McJob, https://en.wikipedia.org/wiki/My_Secret_Life_on_the_McJob"
-  },
-  {
-    "id": "ronald-mcdonald",
-    "name": "Ronald McDonald",
-    "name_variations": [],
-    "description": "Ronald McDonald is a clown character used as the primary mascot of the McDonald's fast-food restaurant chain. He inhabits the fictional world of McDonaldland, with his friends Mayor McCheese, the Hamburglar, Grimace, Birdie the Early Bird, and The Fry Kids. Many people work full-time making appearances as Ronald, visiting children in hospitals and attending regular events. At the character's height, there may have been as many as 300 full-time Ronald McDonalds at...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ronald McDonald",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ronald_McDonald",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ronald McDonald, https://en.wikipedia.org/wiki/Ronald_McDonald"
   },
   {
     "id": "big-classic",
@@ -595796,36 +595286,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: 1912 New York City waiters' strike, https://en.wikipedia.org/wiki/1912_New_York_City_waiters%27_strike"
-  },
-  {
-    "id": "burger-king-sliders",
-    "name": "Burger King sliders",
-    "name_variations": [],
-    "description": "Burger King sliders, comprising several varieties of mini-sandwiches, are a series of sandwiches that have been sold by international fast-food restaurant chain Burger King since the 1980s. Burger Bundles was the first iteration, a set of three small hamburgers or cheeseburgers. These sandwiches were eventually replaced with a reformulated product called Burger Buddies that was sold in pairs. After a change in management in 2004, Burger Buddies were re-released as BK...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King sliders",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Burger_King_sliders",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King sliders, https://en.wikipedia.org/wiki/Burger_King_sliders"
   },
   {
     "id": "colonel-sanders",
@@ -596900,36 +596360,6 @@
     "authenticity_basis": "Wikipedia: Dahibara Aloodum, https://en.wikipedia.org/wiki/Dahibara_Aloodum"
   },
   {
-    "id": "mcdonald-s-pakistan",
-    "name": "McDonald's Pakistan",
-    "name_variations": [],
-    "description": "McDonald's Pakistan is the Pakistani franchise of the international fast food chain, McDonald's, owned and operated by SIZA Foods. Its first restaurant was established in Lahore, followed by a second restaurant a week later in Karachi, in September 1998. McDonald's Pakistan currently operates 83 outlets across 24 major cities nationwide, serving millions of customers. Its franchise locations include Karachi, Lahore, Peshawar, Islamabad, Rawalpindi, Gujranwala, Faisalabad,...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "McDonald's Pakistan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/McDonald%27s_Pakistan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: McDonald's Pakistan, https://en.wikipedia.org/wiki/McDonald%27s_Pakistan"
-  },
-  {
     "id": "curry-up-now",
     "name": "Curry Up Now",
     "name_variations": [],
@@ -596988,36 +596418,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: The Chop Bar, https://en.wikipedia.org/wiki/The_Chop_Bar"
-  },
-  {
-    "id": "kfc-pakistan",
-    "name": "KFC Pakistan",
-    "name_variations": [],
-    "description": "KFC Pakistan is the Pakistani franchise of KFC which operates 150+ locations across Pakistan with 10,000 employees. Its first restaurant was established in Gulshan-e-Iqbal, Karachi in 1997.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "KFC Pakistan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/KFC_Pakistan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fast food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: KFC Pakistan, https://en.wikipedia.org/wiki/KFC_Pakistan"
   },
   {
     "id": "pollo-brujo",
@@ -654985,36 +654385,6 @@
     "authenticity_basis": "Wikipedia: Corn construction, https://en.wikipedia.org/wiki/Corn_construction"
   },
   {
-    "id": "snap-dragon-game",
-    "name": "Snap-dragon (game)",
-    "name_variations": [],
-    "description": "Snap-dragon (also known as Flap-dragon, Snapdragon, or Flapdragon) was a parlour game popular from about the 16th century. It was played during the winter, particularly on Christmas Eve. Brandy was heated and placed in a wide shallow bowl; raisins were placed in the brandy, which was then set alight. Typically, lights were extinguished or dimmed to increase the eerie effect of the blue flames playing across the liquor. The game is described in Samuel Johnson's Dictionary...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Snap-dragon (game)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Snap-dragon_(game)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Christmas food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Snap-dragon (game), https://en.wikipedia.org/wiki/Snap-dragon_(game)"
-  },
-  {
     "id": "green-corn-ceremony",
     "name": "Green Corn Ceremony",
     "name_variations": [],
@@ -656085,36 +655455,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Son ar chistr, https://en.wikipedia.org/wiki/Son_ar_chistr"
-  },
-  {
-    "id": "kfc-in-japan",
-    "name": "KFC in Japan",
-    "name_variations": [],
-    "description": "KFC (an initialism for Kentucky Fried Chicken) is a fast food restaurant chain that specializes in fried chicken and is headquartered in Louisville, Kentucky, United States. It is the world's second largest restaurant chain (as measured by sales) after McDonald's, with 18,875 outlets in 118 countries and territories as of December 2013. Japan is the third-largest market for KFC after China and the United States with 1,165 outlets as of December 2014. In Japan, 70 percent...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "KFC in Japan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/KFC_in_Japan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Christmas food.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: KFC in Japan, https://en.wikipedia.org/wiki/KFC_in_Japan"
   },
   {
     "id": "marzipan-pig",
@@ -764017,36 +763357,6 @@
     "authenticity_basis": "Wikipedia: Universidad de Valladolid, https://es.wikipedia.org/wiki/Universidad_de_Valladolid"
   },
   {
-    "id": "mcdonald-s",
-    "name": "McDonald's",
-    "name_variations": [],
-    "description": "McDonald's es una franquicia de restaurantes de comida rápida estadounidense con sede en Chicago, Illinois.​ Sus principales productos son las hamburguesas, las patatas fritas, los menús para el desayuno y los refrescos. También se encuentra una oferta disponible de batidos, helados como McFlurry, postres y ensaladas de fruta o de verdura (así como otros productos exclusivos dependiendo del país).​ Atiende aproximadamente a 69 millones de clientes por día,​ en más de 43...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "McDonald's",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/McDonald%27s",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: McDonald's, https://es.wikipedia.org/wiki/McDonald%27s"
-  },
-  {
     "id": "fiesta-nacional-de-la-leche",
     "name": "Fiesta Nacional de la Leche",
     "name_variations": [],
@@ -767969,36 +767279,6 @@
     "authenticity_basis": "Wikipedia: Olíbano, https://es.wikipedia.org/wiki/Ol%C3%ADbano"
   },
   {
-    "id": "burger-king",
-    "name": "Burger King",
-    "name_variations": [],
-    "description": "Burger King Corporation, también conocida como BK, es una cadena de restaurantes de comida rápida estadounidense especializada en la elaboración de hamburguesas con sede central en Miami, Florida, y subsidiaria de Restaurant Brands International, un holding canadiense con sede en Toronto al que también pertenece Popeyes.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Burger King",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Burger_King",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Burger King, https://es.wikipedia.org/wiki/Burger_King"
-  },
-  {
     "id": "comer-beber-amar",
     "name": "Comer, beber, amar",
     "name_variations": [],
@@ -770812,36 +770092,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bitartrato de potasio, https://es.wikipedia.org/wiki/Bitartrato_de_potasio"
-  },
-  {
-    "id": "starbucks",
-    "name": "Starbucks",
-    "name_variations": [],
-    "description": "Starbucks Corporation, más conocida como Starbucks, es una cadena multinacional estadounidense de cafeterías y roastery reserves con sede en Seattle, Washington. Fue fundada en 1971 por Jerry Baldwin, Zev Siegl y Gordon Bowker en el Pike Place Market de Seattle, inicialmente como mayorista de granos de café. Starbucks evolucionó hasta convertirse en una cafetería que sirve bebidas a base de expreso bajo la propiedad de Howard Schultz, quien se desempeñó como director...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Starbucks",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Starbucks",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Starbucks, https://es.wikipedia.org/wiki/Starbucks"
   },
   {
     "id": "cacaolat",
@@ -778726,47 +777976,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fertilizante, https://es.wikipedia.org/wiki/Fertilizante"
-  },
-  {
-    "id": "mcdonald-s-video-game",
-    "name": "McDonald's Video Game",
-    "name_variations": [],
-    "description": "McDonald's Video Game es un videojuego en línea que critica el estilo de vida de la empresa McDonald's y sus relacionados. El juego es producido por la desarrolladora italiana Molleindustria.​ Es un videojuego de estrategia del género tycoon, en el que el jugador es el director de McDonald's y tiene que controlar todo el proceso productivo y evitar que la empresa entre en quiebra. Para ello dispone de múltiples opciones como cultivar soja transgénica, alimentar a las...",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "McDonald's Video Game",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/McDonald%27s_Video_Game",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "McDonald's Video Game",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q2878962",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: McDonald's Video Game, https://es.wikipedia.org/wiki/McDonald%27s_Video_Game"
   },
   {
     "id": "sibucan",
@@ -816683,36 +815892,6 @@
     "authenticity_basis": "Wikipedia: Nectarívoro, https://es.wikipedia.org/wiki/Nectar%C3%ADvoro"
   },
   {
-    "id": "museo-mcdonald-s",
-    "name": "Museo McDonald's",
-    "name_variations": [],
-    "description": "El McDonald's Museum (o también museo McDonald's) es un restaurante ubicado en la localidad estadounidense de Des Plaines (Illinois) abierto por Ray Kroc en el año 1955.​ La compañía McDonald's por regla general se refiere a este restaurante como The Original McDonald's, a pesar de no ser el primero, sino el noveno de la serie. El primer restaurante fue inaugurado por los hermanos Dick y Mac McDonald en San Bernardino (California) en el año 1949.​ Sin embargo, se...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Museo McDonald's",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Museo_McDonald%27s",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Museo McDonald's, https://es.wikipedia.org/wiki/Museo_McDonald%27s"
-  },
-  {
     "id": "malaxacion",
     "name": "Malaxación",
     "name_variations": [],
@@ -816801,36 +815980,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Harry's Bar (Venecia), https://es.wikipedia.org/wiki/Harry%27s_Bar_(Venecia)"
-  },
-  {
-    "id": "subway",
-    "name": "Subway",
-    "name_variations": [],
-    "description": "Subway IP Inc. (estilizado como SUBWAY) es una cadena de restaurantes de comida rápida estadounidense especializada en la elaboración de sándwich submarino y bocadillos, ensaladas, pizza por ración y sus características galletas. Su sede central se encuentra en Milford, Connecticut. Se encuentra en la tercera posición a nivel de negocios, por detrás de McDonald's y KFC (según datos de Forbes, de abril de 2013).​ Cuenta con más de 44 852 establecimientos repartidos por 112...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Subway",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Subway",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Subway, https://es.wikipedia.org/wiki/Subway"
   },
   {
     "id": "troje",
@@ -894961,36 +894110,6 @@
     "authenticity_basis": "Wikipedia: Sciurilli, https://es.wikipedia.org/wiki/Sciurilli"
   },
   {
-    "id": "nuggets-de-burger-king",
-    "name": "Nuggets de Burger King",
-    "name_variations": [],
-    "description": "La cadena de restaurantes de comida rápida Burger King incluye nuggets de pollo en su menú. Fueron introducidos en 1985, con el auge de los productos de pollo en respuesta a la popularidad del producto de su competencia McDonald´s, los McNuggets de pollo.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Nuggets de Burger King",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Nuggets_de_Burger_King",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Nuggets de Burger King, https://es.wikipedia.org/wiki/Nuggets_de_Burger_King"
-  },
-  {
     "id": "hot-dog-de-sonora",
     "name": "Hot dog de Sonora",
     "name_variations": [],
@@ -923732,36 +922851,6 @@
     "authenticity_basis": "Wikipedia: Chawan, https://es.wikipedia.org/wiki/Chawan"
   },
   {
-    "id": "sandwiches-especiales-de-burger-king",
-    "name": "Sándwiches especiales de Burger King",
-    "name_variations": [],
-    "description": "A mediados de la década de 1970, Burger King tenía problemas con sus operaciones, franquicias e imagen. En 1978, Donald N. Smith fue contratado de McDonald's para ayudar a reestructurar las operaciones corporativas de Burger King con el fin de competir mejor con su antigua empresa y con Wendy's, una cadena entonces emergente. Como parte de una revisión operativa que bautizó como «Operación Fénix», Smith reorganizó las operaciones corporativas de Burger King e inició un...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sándwiches especiales de Burger King",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/S%C3%A1ndwiches_especiales_de_Burger_King",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved from the page body. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sándwiches especiales de Burger King, https://es.wikipedia.org/wiki/S%C3%A1ndwiches_especiales_de_Burger_King"
-  },
-  {
     "id": "curado-utensilios",
     "name": "Curado (utensilios)",
     "name_variations": [],
@@ -930558,36 +929647,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Rivoire & Carret, https://es.wikipedia.org/wiki/Rivoire_%26_Carret"
-  },
-  {
-    "id": "sandwiches-de-pollo-a-la-parrilla-de-burger-king",
-    "name": "Sándwiches de pollo a la parrilla de Burger King",
-    "name_variations": [],
-    "description": "Los sándwiches de pollo a la parrilla de Burger King son una serie de sándwiches de pollo que la cadena de restaurantes de comida rápida Burger King vende desde 1990. La cadena lanzó su primer sándwich de pollo a la parrilla ese año, varios meses antes que Wendy's y cuatro años antes que McDonald's. Desde entonces, Burger King y su franquicia australiana, Hungry Jack's, han ofrecido diversos sándwiches de pollo a la parrilla, al igual que Wendy's y McDonald's. Su primer...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sándwiches de pollo a la parrilla de Burger King",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/S%C3%A1ndwiches_de_pollo_a_la_parrilla_de_Burger_King",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sándwiches de pollo a la parrilla de Burger King, https://es.wikipedia.org/wiki/S%C3%A1ndwiches_de_pollo_a_la_parrilla_de_Burger_King"
   },
   {
     "id": "nabe-ni-tama-o-ukenagara",
