@@ -21885,7 +21885,9 @@
   {
     "id": "gulab-jamun",
     "name": "Gulab jamun",
-    "name_variations": [],
+    "name_variations": [
+      "Gulab Jaman"
+    ],
     "description": "Gulab jamun — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Indian",
     "category": "dessert",
@@ -21956,10 +21958,10 @@
         "note": "The page calls gulab jamun a sweet dessert that originated in the Indian subcontinent. It says the sweets are made mainly from milk solids, khoa or khoya, kneaded with maida, fried, and soaked in a light sugar syrup flavored with green cardamom and rose water, kewra, or saffron. It says newer recipes often use dried or powdered milk instead of khoya. A homemade sentence names khoya, a pinch of flour it calls optional, baking powder, and ghee."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gulab jamun a dessert from the Indian subcontinent, made mainly from khoya kneaded with flour, fried, and soaked in sugar syrup flavored with green cardamom and rose water, kewra, or saffron. Powdered milk is the page's stated substitute for khoya. Baking powder, ghee, and the pinch of flour called optional belong to the homemade sentence; flour is still recorded because the general method says the solids are kneaded with maida. Rose water, kewra, and saffron are the syrup flavorings the page lists as alternatives after cardamom. No article publication year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gulab jamun a dessert from the Indian subcontinent, made mainly from khoya kneaded with flour, fried, and soaked in sugar syrup flavored with green cardamom and rose water, kewra, or saffron. Powdered milk is the page's stated substitute for khoya. Baking powder, ghee, and the pinch of flour called optional belong to the homemade sentence; flour is still recorded because the general method says the solids are kneaded with maida. Rose water, kewra, and saffron are the syrup flavorings the page lists as alternatives after cardamom. No article publication year is printed. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun. The dish's own page was opened. It names India, Bangladesh, Nepal, Pakistan and Burma and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Indian. The page names several countries. Folded in Gulab Jaman (gulab-jaman) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dumplings.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun. The dish's own page was opened. It names India, Bangladesh, Nepal, Pakistan and Burma and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "gumbo",
@@ -50502,7 +50504,9 @@
   {
     "id": "tres-leches-cake",
     "name": "Tres leches cake",
-    "name_variations": [],
+    "name_variations": [
+      "Pastel de tres leches"
+    ],
     "description": "Tres leches cake — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Latin American",
     "category": "dessert",
@@ -50598,10 +50602,10 @@
         "note": "Short description is Latin American sponge cake. Alternate names include pastel de tres leches, torta de tres leches, and bizcocho de tres leches. Type is Sponge cake. Place of origin is Latin America. Main ingredients are cake base, evaporated milk, condensed milk, and heavy cream. No course field. No author or article year is printed. Historical dates were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tres leches cake, https://en.wikipedia.org/wiki/Tres_leches_cake. The dish's own page was opened. It calls it a Latin American sponge cake, a region of many countries, so the score is 3. The record's cuisine field is not stated alone by this page. The folded record pastel de tres leches was marked Mexican. The page does not state Mexican. Folded in Pastel de tres leches (pastel-de-tres-leches) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tres leches cake, https://en.wikipedia.org/wiki/Tres_leches_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Tres leches cake, https://en.wikipedia.org/wiki/Tres_leches_cake. The dish's own page was opened. It calls it a Latin American sponge cake, a region of many countries, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "trifle",
@@ -58454,10 +58458,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shaved ice, https://en.wikipedia.org/wiki/Shaved_ice. The dish's own page was opened. It says the dessert is eaten worldwide and names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked American. The page does not state American.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shaved ice, https://en.wikipedia.org/wiki/Shaved_ice"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Shaved ice, https://en.wikipedia.org/wiki/Shaved_ice. The dish's own page was opened. It says the dessert is eaten worldwide and names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "shoofly-pie",
@@ -59446,36 +59450,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Colby, https://en.wikipedia.org/wiki/Colby"
-  },
-  {
-    "id": "sour-cream",
-    "name": "Sour cream",
-    "name_variations": [],
-    "description": "Sour cream (sometimes known as soured cream in British English) is a dairy product obtained by fermenting regular cream with certain kinds of lactic acid bacteria. The bacterial culture, which is introduced either deliberately or naturally, sours and thickens the cream. Its name comes from the production of lactic acid by bacterial fermentation, which is called souring.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sour cream",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sour_cream",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sour cream, https://en.wikipedia.org/wiki/Sour_cream"
   },
   {
     "id": "cream-cheese",
@@ -75896,36 +75870,6 @@
     "authenticity_basis": "Wikipedia: Brown sauce, https://en.wikipedia.org/wiki/Brown_sauce"
   },
   {
-    "id": "christmas-beer",
-    "name": "Christmas beer",
-    "name_variations": [],
-    "description": "Julebryg",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Seasonal beer",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Seasonal_beer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Seasonal beer, a general article on seasonal beers. It is not an article about this dish.",
-    "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Seasonal beer, a general article on seasonal beers. It is not an article about this dish."
-  },
-  {
     "id": "risalamande",
     "name": "Risalamande",
     "name_variations": [],
@@ -80098,7 +80042,9 @@
   {
     "id": "marzipan",
     "name": "Marzipan",
-    "name_variations": [],
+    "name_variations": [
+      "Marsipan"
+    ],
     "description": "almond cakes",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -80120,10 +80066,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan. The dish's own page was opened. It names many countries, including Germany, Finland and Mexico and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The folded record marsipan was marked Norwegian. The page does not state Norwegian. Folded in Marsipan (marsipan) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan"
+    "authenticity_basis": "Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan. The dish's own page was opened. It names many countries, including Germany, Finland and Mexico and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "sugar-cane",
@@ -80579,36 +80525,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
-  },
-  {
-    "id": "risgr-t",
-    "name": "Risgrøt",
-    "name_variations": [],
-    "description": "Christmas rice porridge with an almond hidden inside",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Rice pudding",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Rice_pudding",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Rice pudding, https://en.wikipedia.org/wiki/Rice_pudding"
   },
   {
     "id": "julebrus",
@@ -83097,7 +83013,9 @@
   {
     "id": "roscon-de-reyes",
     "name": "roscón de Reyes",
-    "name_variations": [],
+    "name_variations": [
+      "Rosca de reyes"
+    ],
     "description": "A king cake, also known as a three kings cake or a baby cake, is a cake associated in many countries with the Epiphany, the celebration of the Twelfth Night after Christmas. Traditionally made with brioche dough, in most cases a fève (lit. 'fava bean'), such as a figurine representing Christ as a child, was hidden inside. After the cake is cut, whoever finds the fève in their slice wins a prize.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -83117,12 +83035,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Roscón de Reyes",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Rosc%C3%B3n_de_Reyes",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Spanish Wikipedia: Roscón de Reyes, https://es.wikipedia.org/wiki/Rosc%C3%B3n_de_Reyes. The dish's own page was opened. It names Spain and several Latin American countries, so no single cuisine is stated and the score is 3. The folded record rosca de reyes was marked Mexican. The page does not state Mexican alone. Folded in Rosca de reyes (rosca-de-reyes) on 2026-12-05: the Spanish page Roscón de Reyes says the bread is called rosca de Reyes in some Latin American countries.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: King cake, https://en.wikipedia.org/wiki/King_cake"
+    "authenticity_basis": "Spanish Wikipedia: Roscón de Reyes, https://es.wikipedia.org/wiki/Rosc%C3%B3n_de_Reyes. The dish's own page was opened. It names Spain and several Latin American countries, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "tortell",
@@ -85749,36 +85678,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chakhchoukha, https://en.wikipedia.org/wiki/Chakhchoukha"
-  },
-  {
-    "id": "chermoula",
-    "name": "Chermoula",
-    "name_variations": [],
-    "description": "A marinade of oil, lemon juice, pickled lemons, herbs, garlic, cumin, and salt, most often used to flavor seafood",
-    "cuisine": "African",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chermoula",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chermoula",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chermoula, https://en.wikipedia.org/wiki/Chermoula"
   },
   {
     "id": "cocada-amarela",
@@ -88688,36 +88587,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tabil, https://en.wikipedia.org/wiki/Tabil"
-  },
-  {
-    "id": "tahini",
-    "name": "Tahini",
-    "name_variations": [],
-    "description": "A paste made from ground, hulled sesame seeds used in North African, Greek, Turkish and Middle Eastern cuisine. Tahini is made from sesame seeds that are soaked in water and then crushed to separate the bran from the kernels. The crushed seeds are soaked in salt water,",
-    "cuisine": "African",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tahini",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tahini",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tahini, https://en.wikipedia.org/wiki/Tahini"
   },
   {
     "id": "tomato-bredie",
@@ -92410,36 +92279,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Arabu, https://en.wikipedia.org/wiki/Arabu"
-  },
-  {
-    "id": "jerky",
-    "name": "jerky",
-    "name_variations": [],
-    "description": "Jerky is lean trimmed meat strips which are dehydrated to prevent spoilage and seasoned to varying degrees. Normally, this drying includes the addition of salt to prevent microbial growth through osmosis. The word \"jerky\" derives from the Quechua word ch'arki which means \"dried, salted meat\". Modern manufactured jerky is often marinated, prepared with a seasoned spice rub or liquid, or smoked with low heat (usually under 70 °C or 160 °F). Store-bought jerky commonly...",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jerky",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jerky",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jerky, https://en.wikipedia.org/wiki/Jerky"
   },
   {
     "id": "coconut-milk",
@@ -100731,7 +100570,9 @@
   {
     "id": "vispipuuro",
     "name": "Vispipuuro",
-    "name_variations": [],
+    "name_variations": [
+      "Russedessert"
+    ],
     "description": "Sweet pink dessert porridge with lingonberries or other berries, served with milk and sugar",
     "cuisine": "Finnish",
     "category": "dessert",
@@ -100753,10 +100594,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Finnish desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Finnish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Finnish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Vispipuuro, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Vispipuuro, https://en.wikipedia.org/wiki/Vispipuuro. The dish's own page was opened. It names Finland, Norway, Sweden, Latvia and Estonia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Russedessert (russedessert) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vispipuuro, https://en.wikipedia.org/wiki/Vispipuuro"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Vispipuuro, https://en.wikipedia.org/wiki/Vispipuuro. The dish's own page was opened. It names Finland, Norway, Sweden, Latvia and Estonia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Finnish for whipped porridge."
   },
   {
     "id": "terva-leijona",
@@ -105615,36 +105457,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pear, https://en.wikipedia.org/wiki/Pear"
-  },
-  {
-    "id": "raspberry",
-    "name": "Raspberry",
-    "name_variations": [],
-    "description": "The raspberry is the edible fruit of several plant species in the genus Rubus of the rose family, most of which are in the subgenus Idaeobatus, and these plants themselves. Raspberries are perennial with woody stems. World production of raspberries in 2023 was 940,979 tonnes, led by Russia with 23% of the total. Raspberries are cultivated across northern Europe and North America and are consumed in various ways, including as whole fruit and in preserves, cakes, pastries,...",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Raspberry",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Raspberry",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of French dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of French dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Raspberry, https://en.wikipedia.org/wiki/Raspberry"
   },
   {
     "id": "redcurrant",
@@ -119028,7 +118840,9 @@
   {
     "id": "makki-ki-roti",
     "name": "Makki ki roti",
-    "name_variations": [],
+    "name_variations": [
+      "Makai ko roti"
+    ],
     "description": "Makki ki roti is a flat unleavened bread made from corn meal (maize flour). Like most rotis in the Indian subcontinent, it is baked on a tava. It is primarily eaten in the Punjab region of India and Pakistan and in Jammu, Himachal Pradesh, Haryana, Rajasthan, Uttar Pradesh, and Uttarakhand in North India; Gujarat and Maharashtra in Western India; and also in Nepal.",
     "cuisine": "Indian",
     "category": "Unspecified",
@@ -119050,10 +118864,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Makki ki roti, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Makki ki roti, https://en.wikipedia.org/wiki/Makki_ki_roti. The dish's own page was opened. It names India, Pakistan and Nepal and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Indian. The page names India, Pakistan and Nepal. Folded in Makai ko roti (makai-ko-roti) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Makki ki roti, https://en.wikipedia.org/wiki/Makki_ki_roti"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Makki ki roti, https://en.wikipedia.org/wiki/Makki_ki_roti. The dish's own page was opened. It names India, Pakistan and Nepal and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Literally flatbread of maize. Makki is from the Sanskrit markaka, roti from the Sanskrit rotika."
   },
   {
     "id": "matar-paneer",
@@ -119311,7 +119126,9 @@
   {
     "id": "phirni",
     "name": "Phirni",
-    "name_variations": [],
+    "name_variations": [
+      "Firni"
+    ],
     "description": "Vegetarian",
     "cuisine": "Indian",
     "category": "Unspecified",
@@ -119333,10 +119150,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Phirni, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Phirni, https://en.wikipedia.org/wiki/Phirni. The dish's own page was opened. It names the Indian subcontinent, the Middle East, Iran and Afghanistan and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Indian. The page names several countries and regions. Folded in Firni (firni) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Phirni, https://en.wikipedia.org/wiki/Phirni"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Phirni, https://en.wikipedia.org/wiki/Phirni. The dish's own page was opened. It names the Indian subcontinent, the Middle East, Iran and Afghanistan and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "From the Persian firni, rice pudding."
   },
   {
     "id": "pinni",
@@ -161697,36 +161515,6 @@
     "authenticity_basis": "Wikipedia: Ackee, https://en.wikipedia.org/wiki/Ackee"
   },
   {
-    "id": "dried-and-salted-cod",
-    "name": "dried and salted cod",
-    "name_variations": [],
-    "description": "Dried and salted cod, sometimes referred to as salt cod or saltfish or salt dolly, is cod which has been preserved by drying after salting. Cod which has been dried without the addition of salt is stockfish. Salt cod was long a major export of the North Atlantic region, and has become an ingredient of many cuisines around the Atlantic and in the Mediterranean. Dried and salted cod has been produced for over 500 years in Newfoundland, Iceland, and the Faroe Islands. It is...",
-    "cuisine": "Jamaican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dried and salted cod",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dried_and_salted_cod",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jamaican dishes and foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jamaican dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dried and salted cod, https://en.wikipedia.org/wiki/Dried_and_salted_cod"
-  },
-  {
     "id": "national-dish",
     "name": "national dish",
     "name_variations": [],
@@ -177034,7 +176822,8 @@
     "id": "murtabak",
     "name": "Murtabak",
     "name_variations": [
-      "Martabak"
+      "Martabak",
+      "Mutabbaq"
     ],
     "description": "Derived from Middle East and also from Indian cuisine",
     "cuisine": "Malaysian",
@@ -177057,10 +176846,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Murtabak, https://en.wikipedia.org/wiki/Murtabak. The dish's own page was opened. It names the Arabian Peninsula, the Indian subcontinent and Southeast Asia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Martabak (martabak) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Murtabak, https://en.wikipedia.org/wiki/Murtabak. The dish's own page was opened. It names the Arabian Peninsula, the Indian subcontinent and Southeast Asia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Martabak (martabak) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Murtabak, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Murtabak, https://en.wikipedia.org/wiki/Murtabak. The dish's own page was opened. It names the Arabian Peninsula, the Indian subcontinent and Southeast Asia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Malaysian. The page names many countries. Folded in Mutabbaq (mutabbaq) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Murtabak, https://en.wikipedia.org/wiki/Murtabak. The dish's own page was opened. It names the Arabian Peninsula, the Indian subcontinent and Southeast Asia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Murtabak, https://en.wikipedia.org/wiki/Murtabak. The dish's own page was opened. It names the Arabian Peninsula, the Indian subcontinent and Southeast Asia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "From the Arabic mutabbaq, folded."
   },
   {
     "id": "ramly-burger",
@@ -184605,10 +184395,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Marzipan, an article on the almond confection that names Mexican mazapán only in a section, and says it is typically made from peanuts. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Marzipan, an article on the almond confection that names Mexican mazapán only in a section, and says it is typically made from peanuts. It is not an article about this dish."
   },
   {
     "id": "nicuatole",
@@ -184733,36 +184523,6 @@
     "authenticity_basis": "Wikipedia: Pan de muerto, https://en.wikipedia.org/wiki/Pan_de_muerto"
   },
   {
-    "id": "pastel-de-tres-leches",
-    "name": "Pastel de tres leches",
-    "name_variations": [],
-    "description": "(Three Milk Cake)",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tres leches cake",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tres_leches_cake",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tres leches cake, https://en.wikipedia.org/wiki/Tres_leches_cake"
-  },
-  {
     "id": "platanos-fritos",
     "name": "Plátanos Fritos",
     "name_variations": [],
@@ -184858,40 +184618,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Shaved ice, a general article on shaved ice desserts worldwide. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shaved ice, https://en.wikipedia.org/wiki/Shaved_ice"
-  },
-  {
-    "id": "rosca-de-reyes",
-    "name": "Rosca de reyes",
-    "name_variations": [],
-    "description": "A king cake, also known as a three kings cake or a baby cake, is a cake associated in many countries with the Epiphany, the celebration of the Twelfth Night after Christmas. Traditionally made with brioche dough, in most cases a fève (lit. 'fava bean'), such as a figurine representing Christ as a child, was hidden inside. After the cake is cut, whoever finds the fève in their slice wins a prize.",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "King cake",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/King_cake",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: King cake, https://en.wikipedia.org/wiki/King_cake"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Shaved ice, a general article on shaved ice desserts worldwide. It is not an article about this dish."
   },
   {
     "id": "rollo-de-guayaba-con-cajeta-o-jamoncillo",
@@ -185098,36 +184828,6 @@
     "authenticity_basis": "Wikipedia list: List of Mexican dishes, https://en.wikipedia.org/wiki/List_of_Mexican_dishes"
   },
   {
-    "id": "aguas-frescas",
-    "name": "Aguas frescas",
-    "name_variations": [],
-    "description": "Aguas frescas (English: cool waters, lit. 'fresh waters') or frescos or aguas, are light traditionally non-alcoholic beverages made from one or more fruits, cereals, flowers, or seeds blended with sugar and water. The drinks are ladled from the jars into glasses. They are popular in many Latin American countries, as well as parts of the United States such as the Southwest and heavy-Latino population cities, such as Los Angeles and San Antonio. Some of the more common...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Agua fresca",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Agua_fresca",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Agua fresca, https://en.wikipedia.org/wiki/Agua_fresca"
-  },
-  {
     "id": "cafe-de-olla",
     "name": "Café de olla",
     "name_variations": [],
@@ -185160,7 +184860,9 @@
   {
     "id": "chamoyada",
     "name": "Chamoyada",
-    "name_variations": [],
+    "name_variations": [
+      "Mangonada"
+    ],
     "description": "Chamoyada is a sweet and spicy type of shaved ice, or raspado, drink prepared with fruit and flavored with chamoy. It is a part of Mexican cuisine, and is also common in regions of the United States with significant Mexican-American populations. The drink is most commonly prepared with mango sorbet or mango-flavored shaved ice, and thus is sometimes also called a mangonada or chamango. It may also be made with fresh mango or mango purée. The drink is essentially a...",
     "cuisine": "Mexican",
     "category": "Unspecified",
@@ -185182,7 +184884,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Mangonada (mangonada) on 2026-12-05: the page says chamoyada made with mango is sometimes called a mangonada.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chamoyada, https://en.wikipedia.org/wiki/Chamoyada"
@@ -185216,36 +184918,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Mexican dishes, https://en.wikipedia.org/wiki/List_of_Mexican_dishes"
-  },
-  {
-    "id": "jamaica-drink",
-    "name": "Jamaica (drink)",
-    "name_variations": [],
-    "description": "Hibiscus tea (served hot), or roselle juice (served cold), is an infusion made from the crimson or deep magenta-colored sepals or calyces of the roselle flower (Sabdariffa gossypiifolia). It is consumed both hot and cold and has a tart, strong cranberry-like flavor. The plant is native to and domesticated in West Africa for its edible seeds and later for leaf and calyx production (for drinks and sauces).",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hibiscus tea",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hibiscus_tea",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hibiscus tea, https://en.wikipedia.org/wiki/Hibiscus_tea"
   },
   {
     "id": "jarritos",
@@ -185308,36 +184980,6 @@
     "authenticity_basis": "Wikipedia list: List of Mexican dishes, https://en.wikipedia.org/wiki/List_of_Mexican_dishes"
   },
   {
-    "id": "lechuguilla",
-    "name": "Lechuguilla",
-    "name_variations": [],
-    "description": "Agave lechuguilla (common name in Chihuahua: lechuguilla, meaning \"small lettuce\") is an Agave species found only in the Chihuahuan Desert. The plant flowers once in its life and then dies.",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Agave lechuguilla",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Agave_lechuguilla",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Agave lechuguilla, https://en.wikipedia.org/wiki/Agave_lechuguilla"
-  },
-  {
     "id": "licuado",
     "name": "Licuado",
     "name_variations": [],
@@ -185366,36 +185008,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Licuado, https://en.wikipedia.org/wiki/Licuado"
-  },
-  {
-    "id": "mangonada",
-    "name": "Mangonada",
-    "name_variations": [],
-    "description": "Chamoyada is a sweet and spicy type of shaved ice, or raspado, drink prepared with fruit and flavored with chamoy. It is a part of Mexican cuisine, and is also common in regions of the United States with significant Mexican-American populations. The drink is most commonly prepared with mango sorbet or mango-flavored shaved ice, and thus is sometimes also called a mangonada or chamango. It may also be made with fresh mango or mango purée. The drink is essentially a...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chamoyada",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chamoyada",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chamoyada, https://en.wikipedia.org/wiki/Chamoyada"
   },
   {
     "id": "mexican-coke",
@@ -186279,66 +185891,6 @@
     "authenticity_basis": "Wikipedia: Zaalouk, https://en.wikipedia.org/wiki/Zaalouk"
   },
   {
-    "id": "charmoula",
-    "name": "Charmoula",
-    "name_variations": [],
-    "description": "A marinade to flavor fish or seafood, but it can be used on other meats or vegetables. Chermoula is often made of a mixture of herbs, oil, lemon juice, pickled lemons, garlic, cumin, and salt. It may also include onion, fresh coriander, ground chili peppers, black pepper, or",
-    "cuisine": "Moroccan",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chermoula",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chermoula",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Moroccan dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Moroccan dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chermoula, https://en.wikipedia.org/wiki/Chermoula"
-  },
-  {
-    "id": "pickled-lemons",
-    "name": "Pickled lemons",
-    "name_variations": [],
-    "description": "Pickled lemons",
-    "cuisine": "Moroccan",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Preserved lemon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Preserved_lemon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Moroccan dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Moroccan dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Preserved lemon, https://en.wikipedia.org/wiki/Preserved_lemon"
-  },
-  {
     "id": "faqqas",
     "name": "Faqqas",
     "name_variations": [],
@@ -186367,36 +185919,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Moroccan dishes, https://en.wikipedia.org/wiki/List_of_Moroccan_dishes"
-  },
-  {
-    "id": "ghoriba",
-    "name": "Ghoriba",
-    "name_variations": [],
-    "description": "Biscuits flavored with aniseed and sesame seeds, or almonds and raisins",
-    "cuisine": "Moroccan",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ghorayeba",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ghorayeba",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Moroccan dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Moroccan dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ghorayeba, https://en.wikipedia.org/wiki/Ghorayeba"
   },
   {
     "id": "keneffa",
@@ -186517,36 +186039,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Moroccan dishes, https://en.wikipedia.org/wiki/List_of_Moroccan_dishes"
-  },
-  {
-    "id": "chebakia",
-    "name": "Chebakia",
-    "name_variations": [],
-    "description": "Fried dough \"rose\" dipped in honey and sesame seeds",
-    "cuisine": "Moroccan",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Shebakia",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Shebakia",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Moroccan dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Moroccan dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shebakia, https://en.wikipedia.org/wiki/Shebakia"
   },
   {
     "id": "seffa",
@@ -186753,10 +186245,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Moroccan dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Moroccan dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Moroccan dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Beetroot, an article on the root vegetable. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Beetroot, https://en.wikipedia.org/wiki/Beetroot"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Beetroot, an article on the root vegetable. It is not an article about this dish."
   },
   {
     "id": "maghrebi-mint-tea",
@@ -186819,36 +186311,6 @@
     "authenticity_basis": "Wikipedia list: List of Nepalese dishes, https://en.wikipedia.org/wiki/List_of_Nepalese_dishes"
   },
   {
-    "id": "achaar",
-    "name": "Achaar",
-    "name_variations": [],
-    "description": "South Asian pickles, known as achar among other names, are pickled and often highly spiced condiments made from a variety of vegetables and fruits preserved in brine, vinegar, edible oils, and South Asian spices. The pickles are popular across South Asia, with many regional variants. They have accompanied many main dishes since the Columbian exchange in 1492, which brought chili peppers to India. Earlier South Asian cuisines used black pepper and long pepper for pungency....",
-    "cuisine": "Nepalese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "South Asian pickle",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/South_Asian_pickle",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: South Asian pickle, https://en.wikipedia.org/wiki/South_Asian_pickle"
-  },
-  {
     "id": "chiura",
     "name": "Chiura",
     "name_variations": [],
@@ -186907,36 +186369,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Nepalese dishes, https://en.wikipedia.org/wiki/List_of_Nepalese_dishes"
-  },
-  {
-    "id": "buffalo-curd",
-    "name": "Buffalo curd",
-    "name_variations": [],
-    "description": "curd dairy product prepared from buffalo milk",
-    "cuisine": "Nepalese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dahi (curd)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dahi_(curd)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dahi (curd), https://en.wikipedia.org/wiki/Dahi_(curd)"
   },
   {
     "id": "bhakkha",
@@ -187057,36 +186489,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chaku, https://en.wikipedia.org/wiki/Chaku"
-  },
-  {
-    "id": "chatamari",
-    "name": "Chatamari",
-    "name_variations": [],
-    "description": "Chatānmari (Nepali: चतांमरि, romanized: catā̃mari, Nepal Bhasa: चतांमरि) is a Nepalese rice crepe, which is a part of Newa cuisine of the Kathmandu Valley in Nepal. It is generally eaten during festivals and other special occasions.",
-    "cuisine": "Nepalese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chataamari",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chataamari",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chataamari, https://en.wikipedia.org/wiki/Chataamari"
   },
   {
     "id": "chhurpi",
@@ -187723,66 +187125,6 @@
     "authenticity_basis": "Wikipedia: Laping, https://en.wikipedia.org/wiki/Laping"
   },
   {
-    "id": "makai-ko-roti",
-    "name": "Makai ko roti",
-    "name_variations": [],
-    "description": "Makki ki roti is a flat unleavened bread made from corn meal (maize flour). Like most rotis in the Indian subcontinent, it is baked on a tava. It is primarily eaten in the Punjab region of India and Pakistan and in Jammu, Himachal Pradesh, Haryana, Rajasthan, Uttar Pradesh, and Uttarakhand in North India; Gujarat and Maharashtra in Western India; and also in Nepal.",
-    "cuisine": "Nepalese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Makki ki roti",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Makki_ki_roti",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Makki ki roti on en Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Makki ki roti, https://en.wikipedia.org/wiki/Makki_ki_roti"
-  },
-  {
-    "id": "masyaura",
-    "name": "Masyaura",
-    "name_variations": [],
-    "description": "Masaura, or masyaura (Nepali: मस्यौरा), are fermented, sun-dried vegetable balls made with a combination of one or several minced vegetables, together with black lentils. They originate in Nepal and are made by the Nepali diaspora throughout the world. The choice of vegetables is mostly taro, yam, and colocasia leaf. As finding fresh vegetables was difficult in earlier times, masaura became an alternative source of nutrition. Masaura is fried in oil and made into a curry.",
-    "cuisine": "Nepalese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Masaura",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Masaura",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Masaura, https://en.wikipedia.org/wiki/Masaura"
-  },
-  {
     "id": "momo-dumpling",
     "name": "Momo (dumpling)",
     "name_variations": [],
@@ -188289,40 +187631,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Bharatpur, Nepal, an article on a city. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bharatpur, Nepal, https://en.wikipedia.org/wiki/Bharatpur,_Nepal"
-  },
-  {
-    "id": "tarasari",
-    "name": "Tarasari",
-    "name_variations": [],
-    "description": "Mimosa Sugar Balls, also known as Prasad Dana, Gol Dana, Nakul Dana, Makaiya Laddu or Tarasari, is a small pea–sized sweet food made up of sugar. It is believed to have originated around the 1860s at the Bhairavsthan Temple in Palpa, Nepal. It is especially used in Hinduism religious ritual as an offering for the deities. It is popularly used as an offering in temples in Nepal and India. It is generally sold in small packets. It is firstly offered to the deities alongside...",
-    "cuisine": "Nepalese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mimosa Sugar Balls",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mimosa_Sugar_Balls",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mimosa Sugar Balls, https://en.wikipedia.org/wiki/Mimosa_Sugar_Balls"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Bharatpur, Nepal, an article on a city. It is not an article about this dish."
   },
   {
     "id": "taruwa",
@@ -188728,7 +188040,9 @@
   {
     "id": "chataamari",
     "name": "Chataamari",
-    "name_variations": [],
+    "name_variations": [
+      "Chatamari"
+    ],
     "description": "Chatānmari (Nepali: चतांमरि, romanized: catā̃mari, Nepal Bhasa: चतांमरि) is a Nepalese rice crepe, which is a part of Newa cuisine of the Kathmandu Valley in Nepal. It is generally eaten during festivals and other special occasions.",
     "cuisine": "Nepalese",
     "category": "Unspecified",
@@ -188750,7 +188064,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Chatamari (chatamari) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chataamari, https://en.wikipedia.org/wiki/Chataamari"
@@ -188964,36 +188278,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Yomari, https://en.wikipedia.org/wiki/Yomari"
-  },
-  {
-    "id": "alu-tama",
-    "name": "Alu tama",
-    "name_variations": [],
-    "description": "Aloo tama (Nepali: आलू तामा) or aloo bodi tama (Nepali: आलू बोडी तामा) is a Nepali soup dish made of fermented bamboo shoots, potatoes and black-eyed peas.",
-    "cuisine": "Nepalese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Aloo tama",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aloo_tama",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aloo tama, https://en.wikipedia.org/wiki/Aloo_tama"
   },
   {
     "id": "pau-kwa",
@@ -190090,36 +189374,6 @@
     "authenticity_basis": "Wikipedia: Nordland, https://en.wikipedia.org/wiki/Nordland"
   },
   {
-    "id": "brunost",
-    "name": "brunost",
-    "name_variations": [],
-    "description": "Brunost (lit. 'brown cheese') is a common Norwegian name for mysost (lit. 'whey cheese'; Danish: myseost; Swedish: mesost; Finnish: mesjuusto; Icelandic: mysuostur), a family of soft cheese-related foods made with whey, milk, and/or cream. The characteristic brown color and sweet taste result from milk sugars being caramelized after boiling. The term brunost is often used to refer to fløtemysost or Gudbrandsdalsost ('Gudbrandsdal cheese'), which are the most popular...",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Brunost",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Brunost",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Brunost, https://en.wikipedia.org/wiki/Brunost"
-  },
-  {
     "id": "nordlandslefse",
     "name": "Nordlandslefse",
     "name_variations": [],
@@ -190423,36 +189677,6 @@
     "authenticity_basis": "Wikipedia: Skjenning, https://en.wikipedia.org/wiki/Skjenning"
   },
   {
-    "id": "sm-rbr-d",
-    "name": "Smørbrød",
-    "name_variations": [],
-    "description": "a traditional open-faced sandwich that usually consists of a piece of buttered bread topped with commercial or homemade cold cuts, pieces of meat or fish, cheese or spreads, and garnishes",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Smørrebrød",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Smørrebrød, https://en.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d"
-  },
-  {
     "id": "rekesm-rbr-d",
     "name": "Rekesmørbrød",
     "name_variations": [],
@@ -190726,36 +189950,6 @@
     "authenticity_basis": "Wikipedia: Fenalår, https://en.wikipedia.org/wiki/Fenal%C3%A5r"
   },
   {
-    "id": "finnbiff",
-    "name": "Finnbiff",
-    "name_variations": [],
-    "description": "steak or the back of reindeer, sliced thinly (usually while the meat is still frozen so that it is easier to cut through), fried in fat (traditionally in reindeer fat, but butter and oil are more common nowadays), and spiced with black pepper and salt. Finally, some water,",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sautéed reindeer",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sautéed reindeer, https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer"
-  },
-  {
     "id": "fleskasos",
     "name": "Fleskasos",
     "name_variations": [],
@@ -190991,12 +190185,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kjøttkake",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Kj%C3%B8ttkake",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Kjøttkaker, https://no.wikipedia.org/wiki/Kj%C3%B8ttkaker. The dish's own page in its own language was opened. It does not name a country. The page names no country, so the cuisine field is not confirmed by it. The previously cited page, Meatball, is a general article, not this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Kjøttkaker, https://no.wikipedia.org/wiki/Kj%C3%B8ttkaker. The dish's own page in its own language was opened. It does not name a country."
   },
   {
     "id": "lammestek",
@@ -191051,12 +190256,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Lapskaus",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Lapskaus",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Lapskaus, https://no.wikipedia.org/wiki/Lapskaus. The dish's own page in its own language was opened. The Norwegian page names Norwegian, Danish, Swedish and German forms, not one country alone, so the cuisine field is not confirmed by it. The previously cited page, Lobscouse, is the Age of Sail mariner's dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lobscouse, https://en.wikipedia.org/wiki/Lobscouse"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Lapskaus, https://no.wikipedia.org/wiki/Lapskaus. The dish's own page in its own language was opened."
   },
   {
     "id": "leverkake",
@@ -191122,12 +190338,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Leverpostei",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Leverpostei",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Leverpostei, https://no.wikipedia.org/wiki/Leverpostei. The dish's own page in its own language was opened. The Norwegian page names Denmark, Norway and Sweden, not one country alone, so the cuisine field is not confirmed by it.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liver pâté, https://en.wikipedia.org/wiki/Liver_p%C3%A2t%C3%A9"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Leverpostei, https://no.wikipedia.org/wiki/Leverpostei. The dish's own page in its own language was opened."
   },
   {
     "id": "l-vbiff",
@@ -191867,36 +191094,6 @@
     "authenticity_basis": "Wikipedia list: List of Norwegian dishes, https://en.wikipedia.org/wiki/List_of_Norwegian_dishes meny.no: https://meny.no/oppskrifter/Polser/stekte-kjottpolser-med-rotgronnsaker/. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
   },
   {
-    "id": "stekt-flesk",
-    "name": "Stekt flesk",
-    "name_variations": [],
-    "description": "og (Roast pork and melted fat dip) – a traditional dish, with lightly salted pork flank steak, which is sliced, but cured pork and bacon are also used. Roast pork can consist of sliced lightly salted side pork or cured pork (which is cooked out) and is fried and served",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Stegt flæsk",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Stegt_fl%C3%A6sk",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Stegt flæsk, https://en.wikipedia.org/wiki/Stegt_fl%C3%A6sk"
-  },
-  {
     "id": "supanesoppa",
     "name": "Supanesoppa",
     "name_variations": [],
@@ -192200,36 +191397,6 @@
     "authenticity_basis": "Wikipedia: Fishan, https://en.wikipedia.org/wiki/Fishan"
   },
   {
-    "id": "fiskebolle",
-    "name": "Fiskebolle",
-    "name_variations": [],
-    "description": "/blandaball – fish balls made using wheat and potato flour, milk, fish broth, salt and seasonings. When canned, they are packed in fish broth. Haddock is commonly used. They are commonly served with potatoes, carrots or cauliflower or broccoli in a white sauce. The sauce is",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fiskeboller",
-        "author": "",
-        "year": "",
-        "url": "https://no.wikipedia.org/wiki/Fiskeboller",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Fiskebolle on no Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fiskeboller, https://no.wikipedia.org/wiki/Fiskeboller"
-  },
-  {
     "id": "fiskegrateng",
     "name": "Fiskegrateng",
     "name_variations": [],
@@ -192295,10 +191462,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Fiskekake on no Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Fiskekaker, https://no.wikipedia.org/wiki/Fiskekaker. The dish's own page in its own language was opened. The Norwegian page names Norway, Denmark, Sweden and Germany, not one country alone, so the cuisine field is not confirmed by it.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fiskekaker, https://no.wikipedia.org/wiki/Fiskekaker"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Fiskekaker, https://no.wikipedia.org/wiki/Fiskekaker. The dish's own page in its own language was opened."
   },
   {
     "id": "fiskesuppe",
@@ -192430,36 +191597,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Norwegian dishes, https://en.wikipedia.org/wiki/List_of_Norwegian_dishes snl.no: http://snl.no/kj%C3%B8tt. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
-    "id": "klippfisk",
-    "name": "Klippfisk",
-    "name_variations": [],
-    "description": "cod which has been preserved by drying after salting",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dried and salted cod",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dried_and_salted_cod",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dried and salted cod, https://en.wikipedia.org/wiki/Dried_and_salted_cod"
   },
   {
     "id": "nordm-re",
@@ -192989,12 +192126,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Ertesuppe",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Ertesuppe",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Ertesuppe, https://no.wikipedia.org/wiki/Ertesuppe. The dish's own page in its own language was opened. It does not name a country. The page names no country, so the cuisine field is not confirmed by it. The previously cited page, Dante Klein, is a person.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dante Klein, https://en.wikipedia.org/wiki/Dante_Klein"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Ertesuppe, https://no.wikipedia.org/wiki/Ertesuppe. The dish's own page in its own language was opened. It does not name a country."
   },
   {
     "id": "fruktsuppe",
@@ -193141,7 +192289,9 @@
   {
     "id": "risengrynsgr-t",
     "name": "Risengrynsgrøt",
-    "name_variations": [],
+    "name_variations": [
+      "Risgrøt"
+    ],
     "description": "a hot dish made from rice and milk, served with butter, sugar and cinnamon around Christmastime",
     "cuisine": "Norwegian",
     "category": "Unspecified",
@@ -193161,12 +192311,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Risengrynsgrøt",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Risengrynsgr%C3%B8t",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Risengrynsgrøt, https://no.wikipedia.org/wiki/Risengrynsgr%C3%B8t. The dish's own page in its own language was opened. The Norwegian page names Denmark, Norway and Sweden, not one country alone, so the cuisine field is not confirmed by it. The previously cited page, Rice pudding, is a general article. Folded in Risgrøt (risgr-t) on 2026-12-05: the Norwegian page says risengrynsgrøt is often just called risgrøt.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rice pudding, https://en.wikipedia.org/wiki/Rice_pudding"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Risengrynsgrøt, https://no.wikipedia.org/wiki/Risengrynsgr%C3%B8t. The dish's own page in its own language was opened."
   },
   {
     "id": "rislapp",
@@ -193554,66 +192715,6 @@
     "authenticity_basis": "Wikipedia: Fløtemysost, https://en.wikipedia.org/wiki/Fl%C3%B8temysost"
   },
   {
-    "id": "gudbrandsdalsost",
-    "name": "Gudbrandsdalsost",
-    "name_variations": [],
-    "description": "a type of brunost consisting of goat milk added to fløtemysost",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Brunost",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Brunost",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Brunost, https://en.wikipedia.org/wiki/Brunost"
-  },
-  {
-    "id": "geitost",
-    "name": "Geitost",
-    "name_variations": [],
-    "description": "cheese made from whey, milk and cream from goat",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Brunost",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Brunost",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Brunost, https://en.wikipedia.org/wiki/Brunost"
-  },
-  {
     "id": "ekte-geitost",
     "name": "Ekte geitost",
     "name_variations": [],
@@ -193642,36 +192743,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Norwegian dishes, https://en.wikipedia.org/wiki/List_of_Norwegian_dishes"
-  },
-  {
-    "id": "heidalsost",
-    "name": "Heidalsost",
-    "name_variations": [],
-    "description": "a dark brown brunost from Heidal with a decorative pattern molded on the cheese block",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Heidal cheese",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Heidal_cheese",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Heidal cheese, https://en.wikipedia.org/wiki/Heidal_cheese"
   },
   {
     "id": "primost",
@@ -193822,36 +192893,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pultost, https://en.wikipedia.org/wiki/Pultost"
-  },
-  {
-    "id": "r-mme",
-    "name": "Rømme",
-    "name_variations": [],
-    "description": "Norwegian sour cream made from cream or a mixture of whole milk and cream that has been soured. The sour cream is acidified with the help of a bacterial culture, either natural or with added lactic acid culture. Sour cream has a thick consistency and a sour smell, widely used",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sour cream",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sour_cream",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sour cream, https://en.wikipedia.org/wiki/Sour_cream"
   },
   {
     "id": "r-mmekolle",
@@ -194400,36 +193441,6 @@
     "authenticity_basis": "Wikipedia: Hjemmebrent, https://no.wikipedia.org/wiki/Hjemmebrent"
   },
   {
-    "id": "jule-l",
-    "name": "Juleøl",
-    "name_variations": [],
-    "description": "seasonal beer brewed for consumption at Christmas. They are usually strong and spiced with a variety of ingredients including cinnamon, orange peel, cloves and vanilla",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Seasonal beer",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Seasonal_beer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Seasonal beer, https://en.wikipedia.org/wiki/Seasonal_beer"
-  },
-  {
     "id": "karsk",
     "name": "Karsk",
     "name_variations": [],
@@ -194458,36 +193469,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Karsk, https://en.wikipedia.org/wiki/Karsk"
-  },
-  {
-    "id": "mj-d",
-    "name": "Mjød",
-    "name_variations": [],
-    "description": "an alcoholic beverage made by fermenting honey mixed with water, and sometimes with added ingredients such as fruits, spices, grains, or hops",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mead",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mead",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mead, https://en.wikipedia.org/wiki/Mead"
   },
   {
     "id": "most",
@@ -194649,126 +193630,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Norwegian dishes, https://en.wikipedia.org/wiki/List_of_Norwegian_dishes norsktradisjonsmat.no: https://norsktradisjonsmat.no/oppskrift/olost/. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
-    "id": "berries",
-    "name": "Berries",
-    "name_variations": [],
-    "description": "A berry is a small, pulpy, and often edible fruit. Typically, berries are juicy, rounded, brightly colored, sweet, sour or tart, and do not have a stone or pit although many pips or seeds may be present.‍ Common examples of berries in the culinary sense are strawberries, raspberries, blueberries, blackberries, white currants, blackcurrants, and redcurrants.‍ In Britain, soft fruit is a horticultural term for such fruits.‍ The common usage of the term \"berry\" is different...",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Berry",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Berry",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Berry, https://en.wikipedia.org/wiki/Berry"
-  },
-  {
-    "id": "bilberries",
-    "name": "bilberries",
-    "name_variations": [],
-    "description": "Bilberry (), also known as European blueberry, is a Eurasian low-growing shrub in the genus Vaccinium of the flowering plant family Ericaceae. Vaccinium myrtillus L. is the species most commonly called bilberry, but other closely related Vaccinium species may also have this name. Bilberries, which are native to Europe, are different from North American blueberries, although the species are closely related and belong to the same genus, Vaccinium; they produce edible, dark...",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bilberry",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bilberry",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bilberry, https://en.wikipedia.org/wiki/Bilberry"
-  },
-  {
-    "id": "lingonberries",
-    "name": "lingonberries",
-    "name_variations": [],
-    "description": "Vaccinium vitis-idaea is a small evergreen shrub in the heath family Ericaceae. It is known colloquially as the lingonberry, partridgeberry, foxberry, mountain cranberry, or cowberry. It is native to the boreal forest and Arctic tundra throughout the Northern Hemisphere. The edible berries are commercially cultivated in the United States and the Netherlands. They are also picked in the wild and used in various cuisines.",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vaccinium vitis-idaea",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vaccinium vitis-idaea, https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea"
-  },
-  {
-    "id": "raspberries",
-    "name": "raspberries",
-    "name_variations": [],
-    "description": "The raspberry is the edible fruit of several plant species in the genus Rubus of the rose family, most of which are in the subgenus Idaeobatus, and these plants themselves. Raspberries are perennial with woody stems. World production of raspberries in 2023 was 940,979 tonnes, led by Russia with 23% of the total. Raspberries are cultivated across northern Europe and North America and are consumed in various ways, including as whole fruit and in preserves, cakes, pastries,...",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Raspberry",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Raspberry",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Raspberry, https://en.wikipedia.org/wiki/Raspberry"
   },
   {
     "id": "rhubarb",
@@ -195001,36 +193862,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Eggedosis, https://no.wikipedia.org/wiki/Eggedosis"
-  },
-  {
-    "id": "fattigmann",
-    "name": "Fattigmann",
-    "name_variations": [],
-    "description": "a Christmas pastry made with eggs, sugar, cream, wheat flour, cardamom and cognac. The ingredients are baked into an elastic dough, which is rolled, cut and folded, and finally deep-fried",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Klenät",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Klen%C3%A4t",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Klenät, https://en.wikipedia.org/wiki/Klen%C3%A4t"
   },
   {
     "id": "finskepinner",
@@ -195276,42 +194107,24 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jodenkoek, https://en.wikipedia.org/wiki/Jodenkoek"
-  },
-  {
-    "id": "kalvedans",
-    "name": "Kalvedans",
-    "name_variations": [],
-    "description": "a classical Scandinavian dessert, made from unpasteurized colostrum milk, the first milk produced by a cow after giving birth",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
+      },
       {
         "kind": "opened-page",
-        "title": "Kalvdans",
+        "title": "Jødekake",
         "author": "",
         "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kalvdans",
+        "url": "https://no.wikipedia.org/wiki/J%C3%B8dekake",
         "publication": "Wikipedia",
-        "accessed": "2026-11-29",
+        "accessed": "2026-12-05",
         "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Kalvdans on en Wikipedia."
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Jodenkoek, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Jødekake, https://no.wikipedia.org/wiki/J%C3%B8dekake. The dish's own page in its own language was opened. The Norwegian page names Scandinavian cooking, Denmark and Norway, not one country alone, so the cuisine field is not confirmed by it.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kalvdans, https://en.wikipedia.org/wiki/Kalvdans"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Jødekake, https://no.wikipedia.org/wiki/J%C3%B8dekake. The dish's own page in its own language was opened.",
+    "name_line": "Norwegian for Jew cakes. The page ties them to Sephardic Jews who reached northern Europe in the 1600s and 1700s."
   },
   {
     "id": "kanelbolle",
@@ -195394,36 +194207,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Norwegian dishes, https://en.wikipedia.org/wiki/List_of_Norwegian_dishes melk.no: https://www.melk.no/Oppskrifter/Bakst/Kringler/Klippekrans-med-kanel. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
-    "id": "kransekake",
-    "name": "Kransekake",
-    "name_variations": [],
-    "description": "a traditional Danish and Norwegian confection, often eaten on special occasions. It is often prepared for Constitution Day celebrations, Christmas, weddings, and baptisms",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kransekage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kransekage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kransekage, https://en.wikipedia.org/wiki/Kransekage"
   },
   {
     "id": "kransekakestenger",
@@ -195538,36 +194321,6 @@
     "authenticity_basis": "Wikipedia list: List of Norwegian dishes, https://en.wikipedia.org/wiki/List_of_Norwegian_dishes godt.no: https://www.godt.no/oppskrift/8653/krydderkake-med-sjokoladekrem. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
   },
   {
-    "id": "kv-fjordkake",
-    "name": "Kvæfjordkake",
-    "name_variations": [],
-    "description": "a sponge cake baked with meringue, vanilla cream and almonds. Often seen at birthdays and family celebrations",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kvæfjord cake",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kv%C3%A6fjord_cake",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kvæfjord cake, https://en.wikipedia.org/wiki/Kv%C3%A6fjord_cake"
-  },
-  {
     "id": "krumkake",
     "name": "Krumkake",
     "name_variations": [],
@@ -195596,36 +194349,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Krumkake, https://en.wikipedia.org/wiki/Krumkake"
-  },
-  {
-    "id": "marsipan",
-    "name": "Marsipan",
-    "name_variations": [],
-    "description": "a confection consisting primarily of sugar, honey, and almond meal (ground almonds), sometimes augmented with almond oil or extract",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Marzipan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Marzipan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan"
   },
   {
     "id": "marsipangris",
@@ -196048,40 +194771,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Rosette (fritter), a general article on rosette fritters in many cultures that does not name rosettbakkelse. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rosette (fritter), https://en.wikipedia.org/wiki/Rosette_(fritter)"
-  },
-  {
-    "id": "russedessert",
-    "name": "Russedessert",
-    "name_variations": [],
-    "description": "a sweet, wheat semolina (manna) dessert porridge made with berries, usually lingonberries. The dessert is usually served with milk and optionally sugar. Other berries and fruit that can be used are redcurrants, cranberries, apricots, gooseberries and strawberries",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vispipuuro",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vispipuuro",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vispipuuro, https://en.wikipedia.org/wiki/Vispipuuro"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Rosette (fritter), a general article on rosette fritters in many cultures that does not name rosettbakkelse. It is not an article about this dish."
   },
   {
     "id": "r-mmebr-d",
@@ -196286,36 +194979,6 @@
     "authenticity_basis": "Wikipedia: Serinakaker, https://en.wikipedia.org/wiki/Serinakaker"
   },
   {
-    "id": "skolebr-d",
-    "name": "Skolebrød",
-    "name_variations": [],
-    "description": "a type of sweet roll made from yeasted dough filled with custard and decorated with icing dipped in grated coconut",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "School bread",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/School_bread",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Norwegian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: School bread, https://en.wikipedia.org/wiki/School_bread"
-  },
-  {
     "id": "solbolle",
     "name": "Solbolle",
     "name_variations": [],
@@ -196340,10 +195003,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Solbolle on no Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Norwegian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Solboller, https://no.wikipedia.org/wiki/Solboller. The dish's own page in its own language says the buns are eaten in northern Norway to celebrate the sun's return.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Solboller, https://no.wikipedia.org/wiki/Solboller"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Solboller, https://no.wikipedia.org/wiki/Solboller. The dish's own page in its own language says the buns are eaten in northern Norway to celebrate the sun's return."
   },
   {
     "id": "m-rketidsbolle",
@@ -196744,10 +195407,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Pakistani soups and stews."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Pakistani soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Pakistani soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Paya (food), an article on paya, the trotter stew, that does not describe siri paya. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Paya (food), https://en.wikipedia.org/wiki/Paya_(food)"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Paya (food), an article on paya, the trotter stew, that does not describe siri paya. It is not an article about this dish."
   },
   {
     "id": "delicacy",
@@ -196868,66 +195531,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lab-e-Shireen, https://en.wikipedia.org/wiki/Lab-e-Shireen"
-  },
-  {
-    "id": "firni",
-    "name": "Firni",
-    "name_variations": [],
-    "description": "Milk and rice flour based dessert",
-    "cuisine": "Pakistani",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Phirni",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Phirni",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Pakistani sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Pakistani sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Phirni, https://en.wikipedia.org/wiki/Phirni"
-  },
-  {
-    "id": "gulab-jaman",
-    "name": "Gulab Jaman",
-    "name_variations": [],
-    "description": "It is a milk-solid sweet or a type of mithai mainly made from milk solids, traditionally khoya. It is also officially declared the national dessert of Pakistan by the Government of Pakistan",
-    "cuisine": "Pakistani",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gulab jamun",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gulab_jamun",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Gulab jamun on en Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Pakistani sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun"
   },
   {
     "id": "shikanjabeen",
@@ -197287,10 +195890,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Palestinian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Palestinian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Palestinian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Qada (Islamic term), an article on an Islamic legal term. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Qada (Islamic term), https://en.wikipedia.org/wiki/Qada_(Islamic_term)"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Qada (Islamic term), an article on an Islamic legal term. It is not an article about this dish."
   },
   {
     "id": "tatbeeleh-khadra",
@@ -197321,36 +195924,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Palestinian dishes, https://en.wikipedia.org/wiki/List_of_Palestinian_dishes"
-  },
-  {
-    "id": "tahini-sauce",
-    "name": "Tahini sauce",
-    "name_variations": [],
-    "description": "a sauce of tahini, lemons, parsley and garlic",
-    "cuisine": "Palestinian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tahini",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tahini",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Palestinian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Palestinian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tahini, https://en.wikipedia.org/wiki/Tahini"
   },
   {
     "id": "sahlab",
@@ -197392,36 +195965,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Palestinian dishes, https://en.wikipedia.org/wiki/List_of_Palestinian_dishes bbc.com: https://www.bbc.com/travel/article/20221212-sahlab-the-middle-easts-answer-to-the-latte. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
-    "id": "awameh",
-    "name": "Awameh",
-    "name_variations": [],
-    "description": "( )—Arabic for \"swimmer\", a Levantine pastry similar to doughnut holes, made of deep-fried dough, soaked in sugar syrup or honey",
-    "cuisine": "Palestinian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lokma",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lokma",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Palestinian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Palestinian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lokma, https://en.wikipedia.org/wiki/Lokma"
   },
   {
     "id": "muhallebi",
@@ -197615,36 +196158,6 @@
     "authenticity_basis": "Wikipedia list: List of Palestinian dishes, https://en.wikipedia.org/wiki/List_of_Palestinian_dishes aa.com.tr: https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%AD%D9%84%D9%88%D9%89-%D8%A7%D9%84%D9%85%D8%B4%D8%A8%D9%83-%D8%B1%D9%85%D8%B2-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A-%D8%A8%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1/3001832. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
   },
   {
-    "id": "mutabbaq",
-    "name": "Mutabbaq",
-    "name_variations": [],
-    "description": "( )-a pan fried pastry made by enveloping a cheese or nut filling with thin phyllo dough",
-    "cuisine": "Palestinian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Murtabak",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Murtabak",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Palestinian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Palestinian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Murtabak, https://en.wikipedia.org/wiki/Murtabak"
-  },
-  {
     "id": "tamriyeh",
     "name": "Tamriyeh",
     "name_variations": [],
@@ -197806,36 +196319,6 @@
     "authenticity_basis": "Wikipedia list: List of Peruvian dishes, https://en.wikipedia.org/wiki/List_of_Peruvian_dishes comeperuano.pe: https://www.comeperuano.pe/receta-adobo-de-chancho/. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
   },
   {
-    "id": "aguadito",
-    "name": "Aguadito",
-    "name_variations": [],
-    "description": "Aguadito de pollo, also referred to as aguadito, is a traditional chicken soup in Peruvian cuisine consisting of chicken, cilantro and vegetables. The dish is prepared using large chunks of chicken and additional ingredients like chicken hearts, livers and gizzards. Other ingredients used can include potatoes, corn, peas, other vegetables, rice, noodles, red pepper and various spices. It typically has a pronounced green coloration due to a significant amount of cilantro...",
-    "cuisine": "Peruvian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Aguadito de pollo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aguadito_de_pollo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aguadito de pollo, https://en.wikipedia.org/wiki/Aguadito_de_pollo"
-  },
-  {
     "id": "aguadito-de-mariscos",
     "name": "Aguadito de mariscos",
     "name_variations": [],
@@ -197961,7 +196444,9 @@
   {
     "id": "aguadito-de-pollo",
     "name": "Aguadito de pollo",
-    "name_variations": [],
+    "name_variations": [
+      "Aguadito"
+    ],
     "description": "a traditional chicken soup in Peruvian cuisine consisting of chicken, cilantro, vegetables and spices",
     "cuisine": "Peruvian",
     "category": "Unspecified",
@@ -197983,7 +196468,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Aguadito (aguadito) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Aguadito de pollo, https://en.wikipedia.org/wiki/Aguadito_de_pollo"
@@ -198437,12 +196922,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Cancha serrana",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Cancha_serrana",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Spanish Wikipedia: Cancha serrana, https://es.wikipedia.org/wiki/Cancha_serrana. The dish's own page in its own language was opened. The Spanish page names Andean cooking in several South American countries, including Peru, Bolivia and Ecuador, not one country alone, so the cuisine field is not confirmed by it. The previously cited page, Corn nut, is about the snack food in general.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Corn nut, https://en.wikipedia.org/wiki/Corn_nut"
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Cancha serrana, https://es.wikipedia.org/wiki/Cancha_serrana. The dish's own page in its own language was opened."
   },
   {
     "id": "carapulcra-iquena",
@@ -198527,12 +197023,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Cau cau",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Cau_cau",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Spanish Wikipedia: Cau cau, https://es.wikipedia.org/wiki/Cau_cau. The dish's own page in its own language calls it a stew of Peruvian cooking. The previously cited page, Caucau River, is a river in Chile.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Caucau River, https://en.wikipedia.org/wiki/Caucau_River"
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Cau cau, https://es.wikipedia.org/wiki/Cau_cau. The dish's own page in its own language calls it a stew of Peruvian cooking."
   },
   {
     "id": "causa-rellena",
@@ -198694,36 +197201,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chanfainita, https://es.wikipedia.org/wiki/Chanfainita"
-  },
-  {
-    "id": "charqui",
-    "name": "Charqui",
-    "name_variations": [],
-    "description": "Dry salty pork meat",
-    "cuisine": "Peruvian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jerky",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jerky",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jerky, https://en.wikipedia.org/wiki/Jerky"
   },
   {
     "id": "chicharron-colorado",
@@ -227708,7 +226185,11 @@
   {
     "id": "sauteed-reindeer",
     "name": "Sautéed reindeer",
-    "name_variations": [],
+    "name_variations": [
+      "Finnbiff",
+      "Poronkäristys",
+      "Renskav"
+    ],
     "description": "Sautéed reindeer (Finnish: poronkäristys [ˈporoŋˌkæristys], Swedish: renskav, Norwegian: finnbiff, Northern Sami: báistebiđus; Russian: тушёная оленина; Yakut: олень эт тушёнка) is perhaps the best known traditional meal from Sápmi in Finland, Sweden, Norway and Russia and Sakha. Usually steak or the back of the reindeer is used. It is sliced thinly (usually while the meat is still frozen so that it is easier to cut through), fried in fat (traditionally in reindeer fat,...",
     "cuisine": "Sámi",
     "category": "Unspecified",
@@ -227730,10 +226211,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Sámi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Sámi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Sámi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sautéed reindeer, https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer. The dish's own page was opened. It names Sápmi in Finland, Sweden, Norway and Russia, and Sakha, so the score is 3. The record's cuisine field is not stated alone by this page. The Norwegian page Finnbiff says finnbiff is really an ingredient, strips of reindeer meat, used in several dishes. The English page treats it as the dish. Folded in Finnbiff (finnbiff) on 2026-12-05: the same dish on the same page. Folded in Poronkäristys (poronkaristys) on 2026-12-05: the same dish on the same page. Folded in Renskav (renskav) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sautéed reindeer, https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sautéed reindeer, https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer. The dish's own page was opened. It names Sápmi in Finland, Sweden, Norway and Russia, and Sakha, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "smoked",
@@ -245208,7 +243689,9 @@
   {
     "id": "stegt-fl-sk",
     "name": "Stegt Flæsk",
-    "name_variations": [],
+    "name_variations": [
+      "Stekt flesk"
+    ],
     "description": "A dish from Denmark of thick slices of bacon often eaten with potatoes and parsley sauce \"med persillesovs.\"",
     "cuisine": "Danish",
     "category": "Unspecified",
@@ -245239,12 +243722,23 @@
         "accessed": "2026-12-01",
         "verified": true,
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Stekt flesk",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Stekt_flesk",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of bacon dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of bacon dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Norwegian Wikipedia: Stekt flesk, https://no.wikipedia.org/wiki/Stekt_flesk. The page calls it a traditional Danish dish, voted Denmark's national dish in 2014. The English page says the dish is from Scandinavia. The folded record stekt flesk was marked Norwegian. Folded in Stekt flesk (stekt-flesk) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Stegt flæsk, https://en.wikipedia.org/wiki/Stegt_fl%C3%A6sk"
+    "authenticity_score": 4,
+    "authenticity_basis": "Norwegian Wikipedia: Stekt flesk, https://no.wikipedia.org/wiki/Stekt_flesk. The page calls it a traditional Danish dish, voted Denmark's national dish in 2014."
   },
   {
     "id": "tatws-pum-munud",
@@ -270596,7 +269090,9 @@
   {
     "id": "awwamaat",
     "name": "Awwamaat",
-    "name_variations": [],
+    "name_variations": [
+      "Awameh"
+    ],
     "description": "Lokma (derived from the 13th century Arab dessert luqmat al-qādi) is a dessert made of leavened and deep-fried dough balls, soaked in syrup or honey, and sometimes coated with cinnamon or other ingredients. The dish was described as early as the 13th century by al-Baghdadi as luqmat al-qādi (لُقْمَةُ ٱلْقَاضِيِ), \"judge's morsels\".",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -270618,10 +269114,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lokma, https://en.wikipedia.org/wiki/Lokma. The dish's own page was opened. The opened page is Lokma, the shared article for these fried dough balls. It names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Awameh (awameh) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Lokma, https://en.wikipedia.org/wiki/Lokma"
+    "authenticity_basis": "Wikipedia: Lokma, https://en.wikipedia.org/wiki/Lokma. The dish's own page was opened. The opened page is Lokma, the shared article for these fried dough balls. It names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "bamiyeh",
@@ -271168,7 +269664,8 @@
     "id": "klenat",
     "name": "Klenät",
     "name_variations": [
-      "Kleina"
+      "Kleina",
+      "Fattigmann"
     ],
     "description": "Klenät, kleinur, klena, klejne, kleina, kleyna, and fattigmann are all names for angel wings, a fried pastry common in the Nordic countries as well as the rest of Europe and the United States. In nearby countries (such as Lithuania, is found under the name žagarėliai or in Latvia under the name žagariņi or zaķauši depends on region) and Eastern European countries (such as Romania under the name of minciunele or Poland under the name ‘’faworki ‘’ or Russia, under the name...",
     "cuisine": "Unspecified",
@@ -271189,12 +269686,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of desserts."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Fattigmann",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Fattigmann",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Klenät, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Klenät, https://en.wikipedia.org/wiki/Klen%C3%A4t. The dish's own page was opened. It names the Nordic countries and the rest of Europe and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kleina (kleina) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Klenät, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Klenät, https://en.wikipedia.org/wiki/Klen%C3%A4t. The dish's own page was opened. It names the Nordic countries and the rest of Europe and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kleina (kleina) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Klenät, https://en.wikipedia.org/wiki/Klen%C3%A4t. The dish's own page was opened. It names the Nordic countries, the rest of Europe and the United States, so the score is 3. The record's cuisine field is not stated alone by this page. The Norwegian page Fattigmann says the name refers to ingredients so costly the baker was left poor. Folded in Fattigmann (fattigmann) on 2026-12-05: the page lists fattigmann as a name for this pastry. The Norwegian page Fattigmann was also opened.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Klenät, https://en.wikipedia.org/wiki/Klen%C3%A4t. The dish's own page was opened. It names the Nordic countries and the rest of Europe and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "authenticity_basis": "Wikipedia: Klenät, https://en.wikipedia.org/wiki/Klen%C3%A4t. The dish's own page was opened. It names the Nordic countries, the rest of Europe and the United States, so the score is 3. The record's cuisine field is not stated alone by this page.",
     "name_line": "From the Low German Kleinet, a little object or present."
   },
   {
@@ -297655,36 +296163,6 @@
     "authenticity_basis": "Wikipedia list: List of lemon dishes and drinks, https://en.wikipedia.org/wiki/List_of_lemon_dishes_and_drinks huffingtonpost.com: http://www.huffingtonpost.com/2011/10/27/lemon-chiffon-cake_n_1056788.html"
   },
   {
-    "id": "lemon-pickle",
-    "name": "Lemon pickle",
-    "name_variations": [],
-    "description": "Lemon pickle is made primarily from lemon along with spices in India",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Preserved lemon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Preserved_lemon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of lemon dishes and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of lemon dishes and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Preserved lemon, https://en.wikipedia.org/wiki/Preserved_lemon"
-  },
-  {
     "id": "kabkabou",
     "name": "Kabkabou",
     "name_variations": [],
@@ -297713,36 +296191,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kabkabou, https://en.wikipedia.org/wiki/Kabkabou"
-  },
-  {
-    "id": "preserved-lemon",
-    "name": "Preserved lemon",
-    "name_variations": [],
-    "description": "condiment consisting of quartered, halved, or whole lemons that are pickled in a brine of water, lemon juice, and salt. Sometimes spices are added",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Preserved lemon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Preserved_lemon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of lemon dishes and drinks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of lemon dishes and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Preserved lemon, https://en.wikipedia.org/wiki/Preserved_lemon"
   },
   {
     "id": "sauce-vierge",
@@ -300339,36 +298787,6 @@
     "authenticity_basis": "Wikipedia: Pljeskavica, https://en.wikipedia.org/wiki/Pljeskavica"
   },
   {
-    "id": "poronkaristys",
-    "name": "Poronkäristys",
-    "name_variations": [],
-    "description": "Sautéed reindeer (Finnish: poronkäristys [ˈporoŋˌkæristys], Swedish: renskav, Norwegian: finnbiff, Northern Sami: báistebiđus; Russian: тушёная оленина; Yakut: олень эт тушёнка) is perhaps the best known traditional meal from Sápmi in Finland, Sweden, Norway and Russia and Sakha. Usually steak or the back of the reindeer is used. It is sliced thinly (usually while the meat is still frozen so that it is easier to cut through), fried in fat (traditionally in reindeer fat,...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sautéed reindeer",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of meat dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of meat dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sautéed reindeer, https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer"
-  },
-  {
     "id": "potjevleesch",
     "name": "Potjevleesch",
     "name_variations": [],
@@ -300547,36 +298965,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Ražnjići, https://en.wikipedia.org/wiki/Ra%C5%BEnji%C4%87i"
-  },
-  {
-    "id": "renskav",
-    "name": "Renskav",
-    "name_variations": [],
-    "description": "Sautéed reindeer (Finnish: poronkäristys [ˈporoŋˌkæristys], Swedish: renskav, Norwegian: finnbiff, Northern Sami: báistebiđus; Russian: тушёная оленина; Yakut: олень эт тушёнка) is perhaps the best known traditional meal from Sápmi in Finland, Sweden, Norway and Russia and Sakha. Usually steak or the back of the reindeer is used. It is sliced thinly (usually while the meat is still frozen so that it is easier to cut through), fried in fat (traditionally in reindeer fat,...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sautéed reindeer",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of meat dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of meat dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sautéed reindeer, https://en.wikipedia.org/wiki/Saut%C3%A9ed_reindeer"
   },
   {
     "id": "riz-gras",
@@ -326272,7 +324660,9 @@
   {
     "id": "sm-rrebr-d",
     "name": "Smørrebrød",
-    "name_variations": [],
+    "name_variations": [
+      "Smørbrød"
+    ],
     "description": "Open-faced, buttered dark rye bread with cold cuts, pieces of meat or fish, cheese, or spreads",
     "cuisine": "Danish",
     "category": "sandwich",
@@ -326305,10 +324695,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of sandwiches. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of sandwiches. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Smørrebrød, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Smørrebrød, https://en.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d. The dish's own page was opened. It names the cuisines of Denmark, Norway and Sweden, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Smørbrød (sm-rbr-d) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Smørrebrød, https://en.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d"
+    "authenticity_basis": "Wikipedia: Smørrebrød, https://en.wikipedia.org/wiki/Sm%C3%B8rrebr%C3%B8d. The dish's own page was opened. It names the cuisines of Denmark, Norway and Sweden, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Danish, originally smør og brød, butter and bread."
   },
   {
     "id": "sol-over-gudhjem",
@@ -335133,9 +333524,11 @@
   {
     "id": "aloo-tama",
     "name": "Aloo tama",
-    "name_variations": [],
+    "name_variations": [
+      "Alu tama"
+    ],
     "description": "Fermented bamboo shoots, potato, and black-eyed peas in a broth",
-    "cuisine": "Unspecified",
+    "cuisine": "Nepalese",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -335155,10 +333548,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of soups. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of soups. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Aloo tama, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Aloo tama, https://en.wikipedia.org/wiki/Aloo_tama. The dish's own page calls it a Nepali soup dish. Folded in Alu tama (alu-tama) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Aloo tama, https://en.wikipedia.org/wiki/Aloo_tama"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Aloo tama, https://en.wikipedia.org/wiki/Aloo_tama. The dish's own page calls it a Nepali soup dish.",
+    "name_line": "Literally potato and tama soup. Tama is fermented bamboo shoot."
   },
   {
     "id": "anal-k-zl-soup",
@@ -364159,7 +362553,9 @@
   {
     "id": "school-bread",
     "name": "School bread",
-    "name_variations": [],
+    "name_variations": [
+      "Skolebrød"
+    ],
     "description": "A school bread or school bun (Norwegian: skolebrød in northern and eastern Norway, skolebolle in western Norway or porke and tolvøres in southern Norway) is a Norwegian sweet roll made from yeasted dough filled with custard and decorated with icing dipped in grated coconut. It was usually put in school lunches as a dessert or sold at bake sales, hence the name. In Arctic Norway, a similar roll without icing and coconut (known as a solbolle) is eaten to celebrate the...",
     "cuisine": "Norwegian",
     "category": "bread",
@@ -364190,12 +362586,24 @@
         "accessed": "2026-12-01",
         "verified": true,
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Skolebrød",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Skolebr%C3%B8d",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Sweet breads. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Sweet breads. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: School bread, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 5. Norwegian Wikipedia: Skolebrød, https://no.wikipedia.org/wiki/Skolebr%C3%B8d. The dish's own page in its own language calls it a typically Norwegian bake. Folded in Skolebrød (skolebr-d) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: School bread, https://en.wikipedia.org/wiki/School_bread"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Skolebrød, https://no.wikipedia.org/wiki/Skolebr%C3%B8d. The dish's own page in its own language calls it a typically Norwegian bake.",
+    "name_line": "Usually put in school lunches or sold at bake sales, hence the name."
   },
   {
     "id": "soboro-ppang",
@@ -376645,7 +375053,9 @@
     "id": "hibiscus-tea",
     "name": "Hibiscus tea",
     "name_variations": [
-      "Sorrel (drink)"
+      "Sorrel (drink)",
+      "Agua de Jamaica",
+      "Jamaica (drink)"
     ],
     "description": "Hibiscus tea (served hot), or roselle juice (served cold), is an infusion made from the crimson or deep magenta-colored sepals or calyces of the roselle flower (Sabdariffa gossypiifolia). It is consumed both hot and cold and has a tart, strong cranberry-like flavor. The plant is native to and domesticated in West Africa for its edible seeds and later for leaf and calyx production (for drinks and sauces).",
     "cuisine": "Unspecified",
@@ -376668,10 +375078,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:National dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05. Wikipedia: Hibiscus tea, https://en.wikipedia.org/wiki/Hibiscus_tea. The dish's own page was opened. It describes the drink in many countries and no single cuisine, so the score is 3. Folded in Sorrel (drink) (sorrel-drink) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion from opened category Category:National dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05. Wikipedia: Hibiscus tea, https://en.wikipedia.org/wiki/Hibiscus_tea. The dish's own page was opened. It describes the drink in many countries and no single cuisine, so the score is 3. Folded in Sorrel (drink) (sorrel-drink) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Hibiscus tea, https://en.wikipedia.org/wiki/Hibiscus_tea. The dish's own page was opened. It says the drink is consumed in many parts of the world and names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Jamaica (drink) (jamaica-drink) on 2026-12-05: the Spanish page Agua de Jamaica gives agua de Jamaica and té de hibisco as names for the same infusion.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Hibiscus tea, https://en.wikipedia.org/wiki/Hibiscus_tea. The dish's own page was opened. It describes the drink in many countries and no single cuisine, so the score is 3."
+    "authenticity_basis": "Wikipedia: Hibiscus tea, https://en.wikipedia.org/wiki/Hibiscus_tea. The dish's own page was opened. It says the drink is consumed in many parts of the world and names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "kacamak",
@@ -391052,7 +389462,9 @@
   {
     "id": "kransekage",
     "name": "Kransekage",
-    "name_variations": [],
+    "name_variations": [
+      "Kransekake"
+    ],
     "description": "Kransekage (Danish: [ˈkʁ̥ɑnsəˌkʰæːjə]), kransekake (Norwegian) or kransakaka (Icelandic) is a traditional Danish and Norwegian confection, often eaten on special occasions in Scandinavia. In English, the name means 'wreath cake'. In Norway it is alternatively referred to as tårnkake (English: 'tower cake') and often prepared for Constitution Day celebrations, Christmas, weddings, and baptisms. In Denmark it is typically eaten as part of New Year celebrations, while a...",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -391074,10 +389486,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Christmas cakes. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Christmas cakes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Kransekage, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kransekage, https://en.wikipedia.org/wiki/Kransekage. The dish's own page was opened. It calls it a Danish and Norwegian confection, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kransekake (kransekake) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kransekage, https://en.wikipedia.org/wiki/Kransekage"
+    "authenticity_basis": "Wikipedia: Kransekage, https://en.wikipedia.org/wiki/Kransekage. The dish's own page was opened. It calls it a Danish and Norwegian confection, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Wreath cake."
   },
   {
     "id": "love-cake",
@@ -391906,7 +390319,9 @@
   {
     "id": "kv-fjord-cake",
     "name": "Kvæfjord cake",
-    "name_variations": [],
+    "name_variations": [
+      "Kvæfjordkake"
+    ],
     "description": "Kvæfjord cake (Norwegian: Kvæfjordkake), or Verdens beste (lit. 'the world's best'), is a sponge cake baked with meringue, vanilla cream, and almonds. The cake is named for Kvæfjord Municipality in Troms county, Norway. In September 2002, the cake was named Norway's national cake by listeners of Nitimen, a Norwegian entertainment show. Other participants included marzipan cake, carrot cake, kransekake, and chocolate cake. In Sweden and Finland, the cake is known as Brita...",
     "cuisine": "Norwegian",
     "category": "dessert",
@@ -391937,12 +390352,24 @@
         "accessed": "2026-12-01",
         "verified": true,
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kvæfjordkake",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Kv%C3%A6fjordkake",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Sponge cakes. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Sponge cakes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Kvæfjord cake, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 5. Norwegian Wikipedia: Kvæfjordkake, https://no.wikipedia.org/wiki/Kv%C3%A6fjordkake. The dish's own page in its own language was opened. It names the cake for Kvæfjord, Norway, and notes Swedish and Finnish names. Folded in Kvæfjordkake (kv-fjordkake) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kvæfjord cake, https://en.wikipedia.org/wiki/Kv%C3%A6fjord_cake"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Kvæfjordkake, https://no.wikipedia.org/wiki/Kv%C3%A6fjordkake. The dish's own page in its own language was opened. It names the cake for Kvæfjord, Norway, and notes Swedish and Finnish names.",
+    "name_line": "Named for Kvæfjord Municipality in Troms, Norway."
   },
   {
     "id": "meter-cake",
@@ -392632,7 +391059,9 @@
   {
     "id": "ghorayeba",
     "name": "Ghorayeba",
-    "name_variations": [],
+    "name_variations": [
+      "Ghoriba"
+    ],
     "description": "Ghorayeba(h) are shortbread-type biscuits, usually made with ground almonds. Versions are found in most Arab, Balkan and Ottoman cuisines, with various forms and recipes. They are similar to polvorones from Andalusia. In the Maghreb and Egypt, they are often served with Libyan tea, Arabic coffee, or Maghrebi mint tea.",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -392654,10 +391083,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Almond cookies. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Almond cookies. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Ghorayeba, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ghorayeba, https://en.wikipedia.org/wiki/Ghorayeba. The dish's own page was opened. It says versions are found in most Arab, Balkan and Ottoman cuisines, so the score is 3. The record's cuisine field is not stated alone by this page. The folded record ghoriba was marked Moroccan. The page does not state Moroccan alone. Folded in Ghoriba (ghoriba) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ghorayeba, https://en.wikipedia.org/wiki/Ghorayeba"
+    "authenticity_basis": "Wikipedia: Ghorayeba, https://en.wikipedia.org/wiki/Ghorayeba. The dish's own page was opened. It says versions are found in most Arab, Balkan and Ottoman cuisines, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "kavala-almond-cookies",
@@ -398151,7 +396581,9 @@
   {
     "id": "mimosa-sugar-balls",
     "name": "Mimosa Sugar Balls",
-    "name_variations": [],
+    "name_variations": [
+      "Tarasari"
+    ],
     "description": "Mimosa Sugar Balls, also known as Prasad Dana, Gol Dana, Nakul Dana, Makaiya Laddu or Tarasari, is a small pea–sized sweet food made up of sugar. It is believed to have originated around the 1860s at the Bhairavsthan Temple in Palpa, Nepal. It is especially used in Hinduism religious ritual as an offering for the deities. It is popularly used as an offering in temples in Nepal and India. It is generally sold in small packets. It is firstly offered to the deities alongside...",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -398173,10 +396605,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Confectionery. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Confectionery. Cuisine set only when that category name states it. Rechecked 2026-12-05. Wikipedia: Mimosa Sugar Balls, https://en.wikipedia.org/wiki/Mimosa_Sugar_Balls. The dish's own page was opened. It names Nepal and India, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Tarasari (tarasari) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mimosa Sugar Balls, https://en.wikipedia.org/wiki/Mimosa_Sugar_Balls"
+    "authenticity_basis": "Wikipedia: Mimosa Sugar Balls, https://en.wikipedia.org/wiki/Mimosa_Sugar_Balls. The dish's own page was opened. It names Nepal and India, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "panning",
@@ -400241,7 +398673,9 @@
   {
     "id": "agua-fresca",
     "name": "Agua fresca",
-    "name_variations": [],
+    "name_variations": [
+      "Aguas frescas"
+    ],
     "description": "Aguas frescas (English: cool waters, lit. 'fresh waters') or frescos or aguas, are light traditionally non-alcoholic beverages made from one or more fruits, cereals, flowers, or seeds blended with sugar and water. The drinks are ladled from the jars into glasses. They are popular in many Latin American countries, as well as parts of the United States such as the Southwest and heavy-Latino population cities, such as Los Angeles and San Antonio. Some of the more common...",
     "cuisine": "Unspecified",
     "category": "drink",
@@ -400263,10 +398697,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Opened category: Category:Non-alcoholic drinks.",
+    "source_notes": "Bare expansion. Opened category: Category:Non-alcoholic drinks. Name line from the etymology on Wikipedia: Agua fresca, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Agua fresca, https://en.wikipedia.org/wiki/Agua_fresca. The dish's own page was opened. It says the drinks are popular in many Latin American countries and parts of the United States, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Aguas frescas (aguas-frescas) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Agua fresca, https://en.wikipedia.org/wiki/Agua_fresca"
+    "authenticity_basis": "Wikipedia: Agua fresca, https://en.wikipedia.org/wiki/Agua_fresca. The dish's own page was opened. It says the drinks are popular in many Latin American countries and parts of the United States, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Spanish for fresh waters."
   },
   {
     "id": "aguapanela",
@@ -423968,36 +422403,6 @@
     "authenticity_basis": "Wikipedia: Marrow (vegetable), https://en.wikipedia.org/wiki/Marrow_(vegetable)"
   },
   {
-    "id": "mead",
-    "name": "Mead",
-    "name_variations": [],
-    "description": "Mead (, MEED), also called honey wine, and hydromel (particularly when low in alcohol content), is an alcoholic beverage made by fermenting honey mixed with water, and sometimes with added ingredients such as fruits, spices, grains, or hops. The alcoholic content ranges from about 3.5% ABV to more than 20%. Possibly the oldest alcoholic drink, mead is defined by the fact that most of its fermentable sugar comes from honey. It may be still, carbonated, or naturally...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mead",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mead",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:British cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:British cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mead, https://en.wikipedia.org/wiki/Mead"
-  },
-  {
     "id": "meal-deal",
     "name": "Meal deal",
     "name_variations": [],
@@ -432350,10 +430755,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Swedish cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Swedish cuisine.",
+    "source_notes": "Bare expansion from opened category Category:Swedish cuisine. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Liver pâté, https://en.wikipedia.org/wiki/Liver_p%C3%A2t%C3%A9. The dish's own page was opened. It says the spread is popular in Northern and Eastern Europe, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Swedish. The page does not state Swedish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liver pâté, https://en.wikipedia.org/wiki/Liver_p%C3%A2t%C3%A9"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Liver pâté, https://en.wikipedia.org/wiki/Liver_p%C3%A2t%C3%A9. The dish's own page was opened. It says the spread is popular in Northern and Eastern Europe, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "nordic-bread-culture",
@@ -433014,36 +431419,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Grandiosa, https://en.wikipedia.org/wiki/Grandiosa"
-  },
-  {
-    "id": "heidal-cheese",
-    "name": "Heidal cheese",
-    "name_variations": [],
-    "description": "Heidal cheese (Norwegian: heidalsost or simply heidal) is a Norwegian brunost. The cheese is named after the parish of Heidal in the northern part of the Gudbrand Valley. It is dark brown. Heidal cheese is a molded cheese that was first produced at one of the many farms in Heidal. The cheese is currently produced by the Tine company and by the local Heidal Cheese Factory in Heidal.",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Heidal cheese",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Heidal_cheese",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Norwegian cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Norwegian cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Heidal cheese, https://en.wikipedia.org/wiki/Heidal_cheese"
   },
   {
     "id": "kvikk-lunsj",
@@ -458415,7 +456790,9 @@
   {
     "id": "shebakia",
     "name": "Shebakia",
-    "name_variations": [],
+    "name_variations": [
+      "Chebakia"
+    ],
     "description": "Shebakia (Arabic: شباكية) or chebakia, also known as griwech or griouech, is a Maghrebi sweet pastry made of strips of dough rolled to resemble a rose, deep-fried until golden, then coated with a syrup made of honey and orange blossom water and sprinkled with sesame. It is typically consumed during Ramadan and religious celebrations. Chebakia is from the Ottoman desserts culture. Chebakia is made using yeast spiced with anise, cinnamon, and saffron. The dough is made from...",
     "cuisine": "Moroccan",
     "category": "Unspecified",
@@ -458437,10 +456814,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Moroccan cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Moroccan cuisine.",
+    "source_notes": "Bare expansion from opened category Category:Moroccan cuisine. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shebakia, https://en.wikipedia.org/wiki/Shebakia. The dish's own page was opened. It calls it a Maghrebi pastry, a region of several countries, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Moroccan. The page calls it Maghrebi, not Moroccan alone. Folded in Chebakia (chebakia) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shebakia, https://en.wikipedia.org/wiki/Shebakia"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Shebakia, https://en.wikipedia.org/wiki/Shebakia. The dish's own page was opened. It calls it a Maghrebi pastry, a region of several countries, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "tahricht",
@@ -458799,10 +457176,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Tunisian cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Tunisian cuisine.",
+    "source_notes": "Bare expansion from opened category Category:Tunisian cuisine. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rosette (fritter), https://en.wikipedia.org/wiki/Rosette_(fritter). The dish's own page was opened. It says rosettes are found in many cultures, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Tunisian. The page does not state Tunisian.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rosette (fritter), https://en.wikipedia.org/wiki/Rosette_(fritter)"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Rosette (fritter), https://en.wikipedia.org/wiki/Rosette_(fritter). The dish's own page was opened. It says rosettes are found in many cultures, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "tabouna-bread",
@@ -473665,36 +472042,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pathia, https://en.wikipedia.org/wiki/Pathia"
-  },
-  {
-    "id": "south-asian-pickle",
-    "name": "South Asian pickle",
-    "name_variations": [],
-    "description": "South Asian pickles, known as achar among other names, are pickled and often highly spiced condiments made from a variety of vegetables and fruits preserved in brine, vinegar, edible oils, and South Asian spices. The pickles are popular across South Asia, with many regional variants. They have accompanied many main dishes since the Columbian exchange in 1492, which brought chili peppers to India. Earlier South Asian cuisines used black pepper and long pepper for pungency....",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "South Asian pickle",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/South_Asian_pickle",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Curry in the United Kingdom."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Curry in the United Kingdom.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: South Asian pickle, https://en.wikipedia.org/wiki/South_Asian_pickle"
   },
   {
     "id": "veeraswamy",
@@ -489640,7 +487987,9 @@
   {
     "id": "kalvdans",
     "name": "Kalvdans",
-    "name_variations": [],
+    "name_variations": [
+      "Kalvedans"
+    ],
     "description": "Kalvdans (lit. 'calf dance') is a classical Scandinavian dessert. It is made from unpasteurized colostrum milk, the first milk produced by a cow after giving birth. Kalvdans has a long tradition in Swedish cuisine. It is mentioned in the encyclopedia Project af swensk grammatica from 1682. The encyclopedia mentions kalvost (lit. 'calf-cheese') as an alternative name. The name kalvdans refers to the jiggly pudding-like consistency of the dessert. Swedish emigrants brought...",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -489660,12 +488009,24 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kalvedans",
+        "author": "",
+        "year": "",
+        "url": "https://no.wikipedia.org/wiki/Kalvedans",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Desserts. Name line from the etymology on Wikipedia: Kalvdans, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kalvdans, https://en.wikipedia.org/wiki/Kalvdans. The dish's own page was opened. It calls it a Scandinavian dessert with a long Swedish tradition, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kalvedans (kalvedans) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kalvdans, https://en.wikipedia.org/wiki/Kalvdans"
+    "authenticity_basis": "Wikipedia: Kalvdans, https://en.wikipedia.org/wiki/Kalvdans. The dish's own page was opened. It calls it a Scandinavian dessert with a long Swedish tradition, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Swedish for calf dance, for its jiggly, pudding-like consistency."
   },
   {
     "id": "winter-s",
@@ -560131,9 +558492,11 @@
   {
     "id": "masaura",
     "name": "Masaura",
-    "name_variations": [],
+    "name_variations": [
+      "Masyaura"
+    ],
     "description": "Masaura, or masyaura (Nepali: मस्यौरा), are fermented, sun-dried vegetable balls made with a combination of one or several minced vegetables, together with black lentils. They originate in Nepal and are made by the Nepali diaspora throughout the world. The choice of vegetables is mostly taro, yam, and colocasia leaf. As finding fresh vegetables was difficult in earlier times, masaura became an alternative source of nutrition. Masaura is fried in oil and made into a curry.",
-    "cuisine": "Unspecified",
+    "cuisine": "Nepalese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -560153,10 +558516,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Vegetable dishes.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Vegetable dishes. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Masaura, https://en.wikipedia.org/wiki/Masaura. The dish's own page says masaura originate in Nepal. Folded in Masyaura (masyaura) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Masaura, https://en.wikipedia.org/wiki/Masaura"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Masaura, https://en.wikipedia.org/wiki/Masaura. The dish's own page says masaura originate in Nepal."
   },
   {
     "id": "tamate-ka-kut",
@@ -644611,10 +642974,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
+    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Name line from the etymology on Wikipedia: Paya (food), opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Paya (food), https://en.wikipedia.org/wiki/Paya_(food)"
+    "authenticity_basis": "Wikipedia: Paya (food), https://en.wikipedia.org/wiki/Paya_(food)",
+    "name_line": "Hindi and Urdu for leg or feet."
   },
   {
     "id": "clabber-food",
@@ -1039082,36 +1037446,6 @@
     "authenticity_basis": "Wikipedia: Amsterdamse korstjes, https://nl.wikipedia.org/wiki/Amsterdamse_korstjes"
   },
   {
-    "id": "vaccinium-vitis-idaea",
-    "name": "Vaccinium vitis-idaea",
-    "name_variations": [],
-    "description": "Vaccinium vitis-idaea is a small evergreen shrub in the heath family Ericaceae. It is known colloquially as the lingonberry, partridgeberry, foxberry, mountain cranberry, or cowberry. It is native to the boreal forest and Arctic tundra throughout the Northern Hemisphere. The edible berries are commercially cultivated in the United States and the Netherlands. They are also picked in the wild and used in various cuisines.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vaccinium vitis-idaea",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Japanese cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vaccinium vitis-idaea, https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea"
-  },
-  {
     "id": "yoshinoya",
     "name": "Yoshinoya",
     "name_variations": [],
@@ -1226881,7 +1225215,9 @@
   {
     "id": "fiskeboller",
     "name": "Fiskeboller",
-    "name_variations": [],
+    "name_variations": [
+      "Fiskebolle"
+    ],
     "description": "Fiskeboller er en vanlig matrett i Norge. Fiskebollene inneholder oppmalt fisk, og vanligvis melk, potetmel og salt. De serveres gjerne med hvit saus, det er også vanlig å bruke karri på, eller lage karrisaus. Det er vanligst å servere fiskebollene med poteter, og kanskje grønnsaker som raspede gulrøtter. Butterdeigskjell kan også serveres sammen med fiskebolleretten. Små fiskeboller (suppeboller) er også vanlige i fiskesuppe. Fiskeboller spises også på Færøyene, hvor de...",
     "cuisine": "Norwegian",
     "category": "Unspecified",
@@ -1226903,10 +1225239,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from no.wikipedia category Norsk mat.",
+    "source_notes": "Bare expansion from no.wikipedia category Norsk mat. Rechecked 2026-12-05: score 4 to 5. Norwegian Wikipedia: Fiskeboller, https://no.wikipedia.org/wiki/Fiskeboller. The dish's own page in its own language was opened. The Norwegian page names Norway and the Faroe Islands, not one country alone, so the cuisine field is not confirmed by it. Folded in Fiskebolle (fiskebolle) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fiskeboller, https://no.wikipedia.org/wiki/Fiskeboller"
+    "authenticity_score": 5,
+    "authenticity_basis": "Norwegian Wikipedia: Fiskeboller, https://no.wikipedia.org/wiki/Fiskeboller. The dish's own page in its own language was opened."
   },
   {
     "id": "sylte-palegg",
