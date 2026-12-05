@@ -5202,7 +5202,8 @@
     "name_variations": [
       "Nikuman",
       "Bakpao",
-      "Bakpau"
+      "Bakpau",
+      "bao"
     ],
     "description": "Baozi — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Chinese",
@@ -5253,20 +5254,9 @@
         "kind": "project-catalogue",
         "verified": false,
         "note": "This file supplied the ingredient list (1 specific ingredients)."
-      },
-      {
-        "title": "Baozi",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Baozi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "The lead calls baozi a yeast-leavened filled bun in various Chinese cuisines, most often made from wheat flour and steamed, with meat or vegetarian fillings, and a variation of mantou from Northern China. The infobox course is breakfast and snack, and the type is filled steamed bread. No salt, pepper, sugar, water, or oil is named for the general bun."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia defines baozi as a Chinese yeast-leavened filled steamed bun, usually wheat flour, with many meat or vegetarian fillings rather than one standard filling. Folded in Nikuman (nikuman) on 2026-12-05: the same dish on the same page. Folded in Bakpao (bakpao) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia defines baozi as a Chinese yeast-leavened filled steamed bun, usually wheat flour, with many meat or vegetarian fillings rather than one standard filling. Folded in Nikuman (nikuman) on 2026-12-05: the same dish on the same page. Folded in Bakpao (bakpao) on 2026-12-05: the same dish on the same page. Folded in bao (bao) on 2026-12-05: Wikipedia: Baozi gives bao as its short name. The cited Bao page was a disambiguation page and was not carried over.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Baozi, https://en.wikipedia.org/wiki/Baozi"
@@ -33599,7 +33589,8 @@
     "name": "Pilaf",
     "name_variations": [
       "Polow",
-      "Plov"
+      "Plov",
+      "Pulao"
     ],
     "description": "Pilaf — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Unspecified",
@@ -33664,20 +33655,9 @@
         "kind": "opened-page",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "title": "Pilaf",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pilaf",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Infobox course is main. Place of origin is West Asia and South Asia, and the lead lists many associated cuisines, so cuisine is null. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Pilaf, https://en.wikipedia.org/wiki/Pilaf. The dish's own page was opened. It describes the dish across many regions and no single cuisine, so the score is 3. Folded in Polow (polow) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Pilaf, https://en.wikipedia.org/wiki/Pilaf. The dish's own page was opened. Its lead names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Plov (plov) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Pilaf, opened 2026-12-05.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Pilaf, https://en.wikipedia.org/wiki/Pilaf. The dish's own page was opened. It describes the dish across many regions and no single cuisine, so the score is 3. Folded in Polow (polow) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Pilaf, https://en.wikipedia.org/wiki/Pilaf. The dish's own page was opened. Its lead names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Plov (plov) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Pilaf, opened 2026-12-05. Folded in Pulao (pulao) on 2026-12-05: the Pulao disambiguation page points to Pilaf for the rice dish. That disambiguation source was not carried over.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pilaf, https://en.wikipedia.org/wiki/Pilaf. The dish's own page was opened. Its lead names no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
@@ -59716,7 +59696,7 @@
       "Baba au rhum"
     ],
     "description": "A rum baba or baba au rhum is a small yeast cake saturated in syrup made with alcohol, usually rum, and sometimes filled with whipped cream or pastry cream. It is most typically made in individual servings (about a 5 cm tall, slightly tapered cylinder) but sometimes can be made in larger forms similar to those used for Bundt cakes. The dough for baba is enriched with eggs, milk and butter.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59747,10 +59727,10 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Baba au rhum (baba-au-rhum) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Baba au rhum (baba-au-rhum) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "restaurant_score": 1,
     "restaurant_basis": "Searched 2026-11-30. Maison du Cassoulet, Toulouse. Dessert menu lists baba au rhum. https://fr.restaurantguru.com/Maison-du-Cassolette-Toulouse/menu"
   },
@@ -59759,7 +59739,7 @@
     "name": "Saffron bun",
     "name_variations": [],
     "description": "A saffron bun, Cornish tea treat bun or revel bun is a rich, spiced yeast-leavened sweet bun that is flavoured with saffron and contains dried fruit including currants and raisins similar to a teacake. The main ingredients are plain flour, butter, yeast, caster sugar, currants and sultanas. Larger versions baked in a loaf tin are known as saffron cake. Similar buns are Swedish lussebulle or lussekatt and Norwegian lussekatt.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59790,17 +59770,17 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun, which says: it gives Cornish and Scandinavian names and no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun. The dish's own page was opened. It gives Cornish and Scandinavian names and no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun. The dish's own page was opened. It gives Cornish and Scandinavian names and no single country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "soul-cake",
     "name": "Soul cake",
     "name_variations": [],
     "description": "A soul cake, also known as a soulmass-cake, is a small round cake with sweet spices, which resembles a shortbread biscuit. It is traditionally made for Halloween, All Saints' Day, and All Souls' Day to commemorate the dead in many Christian traditions. The cakes, often simply referred to as souls, are given out to soulers (mainly consisting of children and the poor) who go from door to door during the days of Allhallowtide, singing and saying prayers \"for the souls of the...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59820,17 +59800,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake, which says: it ties it to many Christian traditions and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake. The dish's own page was opened. It ties it to many Christian traditions and names no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake. The dish's own page was opened. It ties it to many Christian traditions and names no single country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "teacake",
     "name": "Teacake",
     "name_variations": [],
     "description": "Teacake is a term used for a variety of baked goods made across the globe. In the UK, a teacake is generally a light yeast-based sweet bun containing dried mixed fruit, typically served toasted and buttered. In the USA, teacakes can be cookies or small cakes. In Sweden, they are soft, round, flat wheat breads made with milk and a little sugar, and used to make buttered ham or cheese sandwiches. In India and Australia, a teacake is more like an American butter cake. Tea...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59850,10 +59830,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake, which says: it describes different baked goods in the UK, the USA and Sweden; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake. The dish's own page was opened. It describes different baked goods in the UK, the USA and Sweden, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake. The dish's own page was opened. It describes different baked goods in the UK, the USA and Sweden, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "sally-lunn-bun",
@@ -60030,10 +60010,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Banoffee pie, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Banoffee pie, https://en.wikipedia.org/wiki/Banoffee_pie"
+    "authenticity_basis": "Wikipedia: Banoffee pie, https://en.wikipedia.org/wiki/Banoffee_pie",
+    "name_line": "A portmanteau of banana and toffee."
   },
   {
     "id": "blackberry-cobbler",
@@ -60100,7 +60081,7 @@
     "name": "Carrot cake",
     "name_variations": [],
     "description": "Carrot cake is a cake that contains carrots mixed into the spiced batter, often topped with a rich cream cheese frosting. Carrot cake uses neutral oils like vegetable oil or canola oil instead of butter to keep it moist even when refrigerated.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60120,17 +60101,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "cherries-jubilee",
     "name": "Cherries jubilee",
     "name_variations": [],
     "description": "Cherries jubilee is a dessert dish made with cherries and liqueur (typically kirschwasser), which are flambéed tableside, and commonly served as a sauce over vanilla ice cream. The recipe is generally credited to Auguste Escoffier, who prepared the dish for one of Queen Victoria's Jubilee celebrations, widely thought to be the Diamond Jubilee in 1897.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60150,17 +60131,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee, which says: it credits the French chef Escoffier and Queen Victoria and names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee. The dish's own page was opened. It credits the French chef Escoffier and Queen Victoria and names no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee. The dish's own page was opened. It credits the French chef Escoffier and Queen Victoria and names no country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "chestnut-pudding",
     "name": "Chestnut pudding",
     "name_variations": [],
     "description": "Chestnut pudding is a traditional pudding found in European cuisine. It's similar to mont blanc, but simpler, without meringue. The amount of sugar in the recipe varies, with some versions described as more of a \"savory custard\". This can be made a dessert by increasing the sugar. Historic recipes from the 17th to early 20th century include sherry, Marsala or other wines. An 18th-century recipe from The Compleat Housewife is flavored with orange blossom water, rose water...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60180,10 +60161,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding, which says: it calls it a pudding of European cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding. The dish's own page was opened. It calls it a pudding of European cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding. The dish's own page was opened. It calls it a pudding of European cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "christmas-pudding",
@@ -60250,7 +60231,7 @@
     "name": "Crumble",
     "name_variations": [],
     "description": "A crumble (British English) or crisp (American English) is a baked fruit dessert with a streusel like topping, made with flour, sugar and fat (normally butter). They were simple dishes until after World War II, when they started to appear with recipes containing the addition of oats, nuts or coconut. With the popular fillings of apple and rhubarb for sweet dessert varieties, there are savoury fillings which contain meat, cheese or vegetables. As a dessert, crumbles and...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60270,17 +60251,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble, which says: it gives British and American names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble. The dish's own page was opened. It gives British and American names and no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble. The dish's own page was opened. It gives British and American names and no country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "custard-tart",
     "name": "Custard tart",
     "name_variations": [],
     "description": "Custard tarts or flan pâtissier/parisien are a baked tart consisting of an outer pastry crust filled with custard.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60300,10 +60281,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "ecclefechan-tart",
@@ -60330,10 +60311,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Ecclefechan tart, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ecclefechan tart, https://en.wikipedia.org/wiki/Ecclefechan_tart"
+    "authenticity_basis": "Wikipedia: Ecclefechan tart, https://en.wikipedia.org/wiki/Ecclefechan_tart",
+    "name_line": "Named after the village of Ecclefechan in Dumfries and Galloway, Scotland."
   },
   {
     "id": "eton-mess",
@@ -60390,10 +60372,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Eve's pudding, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eve's pudding, https://en.wikipedia.org/wiki/Eve%27s_pudding"
+    "authenticity_basis": "Wikipedia: Eve's pudding, https://en.wikipedia.org/wiki/Eve%27s_pudding",
+    "name_line": "Named after the Eve apple traditionally used."
   },
   {
     "id": "english-cake",
@@ -60430,7 +60413,7 @@
     "name": "Flapjack",
     "name_variations": [],
     "description": "Flapjack may refer to:",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60450,10 +60433,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Flapjack, a disambiguation page that names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Flapjack, https://en.wikipedia.org/wiki/Flapjack. The dish is named only on a list page, not in an article of its own.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Flapjack, https://en.wikipedia.org/wiki/Flapjack"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Flapjack, https://en.wikipedia.org/wiki/Flapjack. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "flummery",
@@ -60510,10 +60493,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Fruit fool, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fruit fool, https://en.wikipedia.org/wiki/Fruit_fool"
+    "authenticity_basis": "Wikipedia: Fruit fool, https://en.wikipedia.org/wiki/Fruit_fool",
+    "name_line": "Why it is called a fool is unclear."
   },
   {
     "id": "gypsy-tart",
@@ -60550,7 +60534,7 @@
     "name": "Knickerbocker glory",
     "name_variations": [],
     "description": "A knickerbocker glory is a layered ice cream sundae that is served in a large tall conical glass, and to be eaten with a distinctive long spoon, particularly in Great Britain and Ireland. The knickerbocker glory, first described in the 1920s, may contain ice cream, cream, fruit, and meringue. Layers of these different sweet tastes are alternated in a tall glass and topped with different kinds of syrup, chocolate, nuts, whipped cream and often a cherry. The existence of...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60570,10 +60554,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory, which says: it names Great Britain and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory. The dish's own page was opened. It names Great Britain and Ireland, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory. The dish's own page was opened. It names Great Britain and Ireland, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "manchester-tart",
@@ -60733,7 +60717,7 @@
     "name": "Shortcake",
     "name_variations": [],
     "description": "Shortcake generally refers to a dessert with a crumbly scone-like texture. There are multiple variations of shortcake, most of which are served with fruit and cream. One of the most popular is strawberry shortcake, which is typically served with whipped cream. Other variations common in the UK are blackberry and clotted cream shortcake and lemon berry shortcake, which is served with lemon curd in place of cream. Shortcake is also the name of a popular biscuit available in...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60753,10 +60737,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "shrewsbury-cake",
@@ -60783,17 +60767,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Shrewsbury cake, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shrewsbury cake, https://en.wikipedia.org/wiki/Shrewsbury_cake"
+    "authenticity_basis": "Wikipedia: Shrewsbury cake, https://en.wikipedia.org/wiki/Shrewsbury_cake",
+    "name_line": "Named after Shrewsbury, the county town of Shropshire."
   },
   {
     "id": "spoom",
     "name": "Spoom",
     "name_variations": [],
     "description": "Spoom is a type of frothy sorbet made with a lighter sugar syrup than that required for a true sorbet. As it begins to set, it is mixed with half its volume of Italian meringue. Like sorbet, it is made from fruit juice, wine, sherry or port and served in a tall glass (with a few tablespoons of champagne spooned over it). The name comes from the Italian word spuma, meaning 'foam'. In Italy, spumoni is a light frothy ice cream made with egg whites, a flavouring and whipped...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60813,10 +60798,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Spoom, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
+    "name_line": "From the Italian spuma, foam."
   },
   {
     "id": "spotted-dick",
@@ -60843,10 +60829,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Spotted dick, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Spotted dick, https://en.wikipedia.org/wiki/Spotted_dick"
+    "authenticity_basis": "Wikipedia: Spotted dick, https://en.wikipedia.org/wiki/Spotted_dick",
+    "name_line": "Spotted refers to the dried fruit. Dick refers to pudding."
   },
   {
     "id": "syllabub",
@@ -60967,36 +60954,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Treacle tart, https://en.wikipedia.org/wiki/Treacle_tart"
-  },
-  {
-    "id": "tea",
-    "name": "Tea",
-    "name_variations": [],
-    "description": "Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis, an evergreen shrub native to East Asia that originated in the borderlands of southwestern China, northeast India and northern Myanmar. Tea has a stimulant effect in humans, primarily due to its caffeine content. After plain drinking water, tea is the most widely consumed beverage in the world. There are many varieties of tea according to...",
-    "cuisine": "British",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tea",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tea",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tea, https://en.wikipedia.org/wiki/Tea"
   },
   {
     "id": "victoria-sponge",
@@ -61227,36 +61184,6 @@
     "authenticity_basis": "Wikipedia: Chorley cake, https://en.wikipedia.org/wiki/Chorley_cake"
   },
   {
-    "id": "colin-the-caterpillar",
-    "name": "Colin the Caterpillar",
-    "name_variations": [],
-    "description": "Colin the Caterpillar is a chocolate roll cake sold by the major British multinational retailer Marks & Spencer. More than 15 million Colin the Caterpillar cakes have been sold since it was introduced in 1990.",
-    "cuisine": "British",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Colin the Caterpillar",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Colin_the_Caterpillar",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Colin the Caterpillar, https://en.wikipedia.org/wiki/Colin_the_Caterpillar"
-  },
-  {
     "id": "date-and-walnut-loaf",
     "name": "Date and walnut loaf",
     "name_variations": [],
@@ -61311,10 +61238,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Eccles cake, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eccles cake, https://en.wikipedia.org/wiki/Eccles_cake"
+    "authenticity_basis": "Wikipedia: Eccles cake, https://en.wikipedia.org/wiki/Eccles_cake",
+    "name_line": "Named after the town of Eccles, historically in Lancashire."
   },
   {
     "id": "madeira-cake",
@@ -61351,7 +61279,7 @@
     "name": "Malt loaf",
     "name_variations": [],
     "description": "Malt loaf is a type of sweet leavened bread made with malt extract as a primary ingredient. It has a chewy texture and often contains raisins. It is usually eaten sliced and spread with butter for tea. Malt flour is sometimes used to supplement the flavour.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61371,10 +61299,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "pink-wafer",
@@ -61441,7 +61369,7 @@
     "name": "Simnel cake",
     "name_variations": [],
     "description": "Simnel cake is a fruitcake associated with Lent and Easter and widely eaten in the United Kingdom, Ireland and countries with patterns of migration from them. It is distinguished by layers of almond paste or marzipan, typically one in the middle and one on top, and a set of eleven balls made of the same paste. It was originally made for the fourth Sunday in Lent, also known as Laetare Sunday, the Refreshment Sunday of Lent (when the 40-day fast would be relaxed),...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61461,10 +61389,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake, which says: it names the United Kingdom and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake. The dish's own page was opened. It names the United Kingdom and Ireland, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake. The dish's own page was opened. It names the United Kingdom and Ireland, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "strawberry-shortcake-dessert",
@@ -61473,7 +61401,7 @@
       "Strawberry shortcake (dessert)"
     ],
     "description": "Strawberry shortcake is an American dessert made with strawberries that have been sliced or macerated, sweetened cream or whipped cream, and either shortcake or sponge cake.",
-    "cuisine": "British",
+    "cuisine": "American",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61493,10 +61421,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Strawberry shortcake (dessert), https://en.wikipedia.org/wiki/Strawberry_shortcake_(dessert). The dish's own page calls it an American dessert. The stored cuisine was British.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Strawberry shortcake (dessert), https://en.wikipedia.org/wiki/Strawberry_shortcake_(dessert)"
+    "authenticity_basis": "Wikipedia: Strawberry shortcake (dessert), https://en.wikipedia.org/wiki/Strawberry_shortcake_(dessert). The dish's own page calls it an American dessert. The stored cuisine was British."
   },
   {
     "id": "tottenham-cake",
@@ -61593,7 +61521,7 @@
     "name": "Figgy pudding",
     "name_variations": [],
     "description": "Figgy pudding or fig pudding is any of many medieval Christmas dishes, usually sweet or savoury cakes containing honey, fruits and nuts. In later times, rum or other distilled alcohol was often added to enrich the fruitiness of the flavour.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61613,10 +61541,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding, which says: it calls it any of many medieval Christmas dishes and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding. The dish's own page was opened. It calls it any of many medieval Christmas dishes and names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding. The dish's own page was opened. It calls it any of many medieval Christmas dishes and names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "jam-roly-poly",
@@ -61803,7 +61731,7 @@
     "name": "Abernethy biscuit",
     "name_variations": [],
     "description": "The Abernethy biscuit is a type of \"digestive biscuit\", a baked good originally designed to be eaten as a support to proper digestion.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61823,10 +61751,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "black-bun",
@@ -62048,36 +61976,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut"
-  },
-  {
-    "id": "penguin",
-    "name": "Penguin",
-    "name_variations": [],
-    "description": "Penguins are a group of flightless semi-aquatic sea birds which live almost exclusively in the Southern Hemisphere. Only one species, the Galapagos penguin, lives at, and slightly north of, the equator. Highly adapted for life in the ocean water, penguins have countershaded dark and white plumage and flippers for swimming. Most penguins feed on krill, fish, squid and other forms of sea life which they catch with their bills and swallow whole while swimming. A penguin has...",
-    "cuisine": "British",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Penguin",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Penguin",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Penguin, https://en.wikipedia.org/wiki/Penguin"
   },
   {
     "id": "tipsy-laird",
@@ -62314,10 +62212,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Chao hongguo, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chao hongguo, https://en.wikipedia.org/wiki/Chao_hongguo"
+    "authenticity_basis": "Wikipedia: Chao hongguo, https://en.wikipedia.org/wiki/Chao_hongguo",
+    "name_line": "Literally stir-fried red fruit."
   },
   {
     "id": "ching-bo-leung",
@@ -62346,100 +62245,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sâm bổ lượng (sam-bo-luong) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sâm bổ lượng (sam-bo-luong) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Ching bo leung, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ching bo leung, https://en.wikipedia.org/wiki/Ching_bo_leung"
-  },
-  {
-    "id": "tongsui",
-    "name": "tongsui",
-    "name_variations": [],
-    "description": "Tong sui (Chinese: 糖水; lit. 'sugar water') or tim tong is a general term for any sweet soup served as a dessert typically at the end of a meal in Chinese cuisine. Tong sui originated in the Lingnan region of China, including Guangdong, Guangxi, Hainan, Hong Kong, Macau, and some parts of other provinces in China. Therefore, in the narrow sense, the term tong sui is used to refer to soupy desserts from Lingnan, while occasionally it is also used in the broad sense,...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tong sui",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tong_sui",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tong sui, https://en.wikipedia.org/wiki/Tong_sui"
-  },
-  {
-    "id": "hainan",
-    "name": "Hainan",
-    "name_variations": [],
-    "description": "Hainan is an island and the southernmost province of China, consisting of the eponymous Hainan Island and various smaller islands in the South China Sea under the province's administration. Its name literally means \"South of the Sea\". The province has a land area of 33,920 square kilometers (13,100 sq mi), of which Hainan Island is 32,900 square kilometers (12,700 mi2) and the rest is over 200 islands scattered across three archipelagos: Zhongsha, Xisha and Nansha. It was...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hainan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hainan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hainan, https://en.wikipedia.org/wiki/Hainan"
-  },
-  {
-    "id": "guangxi",
-    "name": "Guangxi",
-    "name_variations": [],
-    "description": "Guangxi, officially the Guangxi Zhuang Autonomous Region (GZAR), is an autonomous region of the People's Republic of China, located in South China and bordering Vietnam (Tuyên Quang, Cao Bằng, Lạng Sơn provinces, and Quảng Ninh City) and the Gulf of Tonkin. Formerly a province, Guangxi became an autonomous region in 1958. Its current capital is Nanning. Guangxi's location, in mountainous terrain in the far south of China, has placed it on the frontier of Chinese...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Guangxi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Guangxi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Guangxi, https://en.wikipedia.org/wiki/Guangxi"
+    "authenticity_basis": "Wikipedia: Ching bo leung, https://en.wikipedia.org/wiki/Ching_bo_leung",
+    "name_line": "Literally refreshing, nourishing, cool."
   },
   {
     "id": "chongyang-cake",
@@ -62478,7 +62288,7 @@
       "rice cakes"
     ],
     "description": "A rice cake may be any kind of food item made from rice that has been shaped, condensed, or otherwise combined into a single object. A wide variety of rice cakes exist in many different cultures in which rice is eaten. Common variations include cakes made with rice flour, those made from ground rice, and those made from whole grains of rice compressed together or combined with some other binding substance.",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62498,10 +62308,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake, which says: it says rice cakes exist in many different cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake. The dish's own page was opened. It says rice cakes exist in many different cultures, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake. The dish's own page was opened. It says rice cakes exist in many different cultures, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "chongyang-day",
@@ -62538,7 +62348,7 @@
     "name": "Ciba",
     "name_variations": [],
     "description": "糍粑 -- rice cakes made by mashing steamed glutinous rice common in southwestern China, with many variations",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62558,17 +62368,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Ciba, a disambiguation page that names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Ciba, https://en.wikipedia.org/wiki/Ciba. The dish is named only on a list page, not in an article of its own.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ciba, https://en.wikipedia.org/wiki/Ciba"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Ciba, https://en.wikipedia.org/wiki/Ciba. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "coconut-bar",
     "name": "Coconut bar",
     "name_variations": [],
     "description": "椰汁糕 -- cold curds of coconut milk",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62588,10 +62398,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar, which says: it names Hong Kong, Taiwan and Southern China; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar. The dish's own page was opened. It names Hong Kong, Taiwan and Southern China, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar. The dish's own page was opened. It names Hong Kong, Taiwan and Southern China, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "crystal-cake",
@@ -62744,66 +62554,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ear-hole fried cake, https://en.wikipedia.org/wiki/Ear-hole_fried_cake"
-  },
-  {
-    "id": "red-bean-paste",
-    "name": "red bean paste",
-    "name_variations": [],
-    "description": "Red bean paste (traditional Chinese: 豆沙/紅豆沙; simplified Chinese: 豆沙/红豆沙; Japanese: あんこ or 小豆餡; Korean: 팥소) or red bean jam, also called adzuki bean paste or anko (a Japanese word), is a paste made of red beans (also called \"adzuki beans\"), used in East Asian cuisine. The paste is prepared by boiling the beans, then mashing or grinding them. The paste can be sweetened or left as it is. The color is usually dark red, which comes from the husk of the beans. In Korean...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Red bean paste",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Red_bean_paste",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Red bean paste, https://en.wikipedia.org/wiki/Red_bean_paste"
-  },
-  {
-    "id": "hutong",
-    "name": "hutong",
-    "name_variations": [],
-    "description": "Hutong (simplified Chinese: 胡同; traditional Chinese: 衚衕 or 胡同; pinyin: hútòng) are a type of narrow street or alley commonly associated with northern Chinese cities, especially Beijing. In Beijing, hutongs are alleys formed by lines of siheyuan, traditional courtyard residences. Many neighbourhoods were formed by joining one siheyuan to another to form a hutong, and then joining one hutong to another. The word hutong is also used to refer to such neighbourhoods. Since the...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hutong",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hutong",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hutong, https://en.wikipedia.org/wiki/Hutong"
   },
   {
     "id": "egg-custard-tart",
@@ -63229,10 +62979,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Kaikouxiao, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kaikouxiao, https://en.wikipedia.org/wiki/Kaikouxiao"
+    "authenticity_basis": "Wikipedia: Kaikouxiao, https://en.wikipedia.org/wiki/Kaikouxiao",
+    "name_line": "Literally open mouth laughing."
   },
   {
     "id": "lotus-seed-bun",
@@ -63265,66 +63016,6 @@
     "authenticity_basis": "Wikipedia: Lotus seed bun, https://en.wikipedia.org/wiki/Lotus_seed_bun"
   },
   {
-    "id": "bao",
-    "name": "bao",
-    "name_variations": [],
-    "description": "Bao or BAO may refer to:",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bao",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bao",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bao, https://en.wikipedia.org/wiki/Bao"
-  },
-  {
-    "id": "lotus-seed-paste",
-    "name": "lotus seed paste",
-    "name_variations": [],
-    "description": "Lotus seed paste is a Chinese dessert ingredient made from dried lotus seeds. It is traditionally considered a luxurious ingredient.",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lotus seed paste",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lotus_seed_paste",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lotus seed paste, https://en.wikipedia.org/wiki/Lotus_seed_paste"
-  },
-  {
     "id": "ludagun",
     "name": "Lüdagun",
     "name_variations": [],
@@ -63349,10 +63040,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lüdagun, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lüdagun, https://en.wikipedia.org/wiki/L%C3%BCdagun"
+    "authenticity_basis": "Wikipedia: Lüdagun, https://en.wikipedia.org/wiki/L%C3%BCdagun",
+    "name_line": "Literally rolling donkey."
   },
   {
     "id": "mango-pomelo-sago",
@@ -63383,66 +63075,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mango pomelo sago, https://en.wikipedia.org/wiki/Mango_pomelo_sago"
-  },
-  {
-    "id": "sago",
-    "name": "sago",
-    "name_variations": [],
-    "description": "Sago ( or /sɐ'go/) is a starch extracted from the soft, spongy core tissue of several tropical palm species, especially Metroxylon sagu. For centuries, it has been an important traditional staple food among many indigenous communities across the islands of Southeast Asia and the Melanesian region, including Malaysia, Indonesia, and Papua New Guinea. In different regions, sago is also known by local names such as saksak (Papua New Guinea), rabia (Maluku Islands), and sagu...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sago",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sago",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sago, https://en.wikipedia.org/wiki/Sago"
-  },
-  {
-    "id": "pomelo",
-    "name": "pomelo",
-    "name_variations": [],
-    "description": "The pomelo ( POM-il-oh, PUM-; or pummelo, Citrus maxima), also known as a shaddock, is the largest citrus fruit. It is an ancestor of several cultivated citrus species, including the bitter orange and the grapefruit. It is a natural, non-hybrid citrus fruit, native to Southeast Asia. Similar in taste to a sweet grapefruit, the pomelo is commonly eaten and used for festive occasions throughout Southeast and East Asia. As with the grapefruit, phytochemicals in the pomelo...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pomelo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pomelo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pomelo, https://en.wikipedia.org/wiki/Pomelo"
   },
   {
     "id": "mango-pudding",
@@ -63529,10 +63161,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Misandao, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Misandao, https://en.wikipedia.org/wiki/Misandao"
+    "authenticity_basis": "Wikipedia: Misandao, https://en.wikipedia.org/wiki/Misandao",
+    "name_line": "Literally three cuts of honey."
   },
   {
     "id": "mooncake",
@@ -63725,7 +63358,7 @@
     "name": "Pineapple cake",
     "name_variations": [],
     "description": "凤梨酥-- a traditional Taiwanese sweet pastry containing a rich, jammy pineapple filling encased in a crumbly, buttery crust",
-    "cuisine": "Chinese",
+    "cuisine": "Taiwanese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -63756,10 +63389,10 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pineapple cake, https://en.wikipedia.org/wiki/Pineapple_cake. The dish's own page calls it a Taiwanese sweet traditional pastry. The stored cuisine was Chinese.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pineapple cake, https://en.wikipedia.org/wiki/Pineapple_cake"
+    "authenticity_basis": "Wikipedia: Pineapple cake, https://en.wikipedia.org/wiki/Pineapple_cake. The dish's own page calls it a Taiwanese sweet traditional pastry. The stored cuisine was Chinese."
   },
   {
     "id": "qingtuan",
@@ -63790,36 +63423,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Qingtuan, https://en.wikipedia.org/wiki/Qingtuan"
-  },
-  {
-    "id": "chinese-mugwort",
-    "name": "Chinese mugwort",
-    "name_variations": [],
-    "description": "Chinese mugwort is a common name for several plants and may refer to: Artemisia argyi Artemisia verlotiorum",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chinese mugwort",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chinese_mugwort",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chinese mugwort, https://en.wikipedia.org/wiki/Chinese_mugwort"
   },
   {
     "id": "red-bean-cake",
@@ -63927,7 +63530,7 @@
     "name": "Sago pudding",
     "name_variations": [],
     "description": "西米布甸",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -63947,10 +63550,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding, which says: it says it is made in many cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding. The dish's own page was opened. It says it is made in many cultures, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding. The dish's own page was opened. It says it is made in many cultures, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "shanzhagao",
@@ -64007,40 +63610,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Song gao, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Song gao, https://en.wikipedia.org/wiki/Song_gao"
-  },
-  {
-    "id": "sugar-painting",
-    "name": "Sugar painting",
-    "name_variations": [],
-    "description": "糖画-- folk handicraft food made by drawing various patterns on a flat surface using melted sugar syrup as raw material",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sugar painting",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sugar_painting",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sugar painting, https://en.wikipedia.org/wiki/Sugar_painting"
+    "authenticity_basis": "Wikipedia: Song gao, https://en.wikipedia.org/wiki/Song_gao",
+    "name_line": "Literally loose cake."
   },
   {
     "id": "sweet-potato-soup",
@@ -64103,36 +63677,6 @@
     "authenticity_basis": "Wikipedia: Sweetheart cake, https://en.wikipedia.org/wiki/Sweetheart_cake"
   },
   {
-    "id": "pastry",
-    "name": "pastry",
-    "name_variations": [],
-    "description": "Pastry is various unleavened doughs, often enriched with fat or eggs. The dough may be called pastry dough. Common pastry dishes include börek, pies, tarts, and turnovers. In North America, the term pastry is used for sweet baked goods made with dough. However, it is generally used colloquially to describe all sweet baked or fried goods. This usage is a modern term, as historically, as per The American Heritage Dictionary, the term was similar to that used in British and...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pastry",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pastry",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pastry, https://en.wikipedia.org/wiki/Pastry"
-  },
-  {
     "id": "tanghulu",
     "name": "Tanghulu",
     "name_variations": [],
@@ -64157,10 +63701,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tanghulu, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tanghulu, https://en.wikipedia.org/wiki/Tanghulu"
+    "authenticity_basis": "Wikipedia: Tanghulu, https://en.wikipedia.org/wiki/Tanghulu",
+    "name_line": "Named for its calabash-like shape."
   },
   {
     "id": "taro-puree",
@@ -64199,7 +63744,7 @@
     "name": "Taro pastry",
     "name_variations": [],
     "description": "芋头酥-- a type of baked pastry with taro paste filling and a flaky pastry outer layer",
-    "cuisine": "Chinese",
+    "cuisine": "Taiwanese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -64219,10 +63764,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Taro pastry, https://en.wikipedia.org/wiki/Taro_pastry. The dish's own page calls it a Taiwanese shortbread snack first made in Taichung. The stored cuisine was Chinese.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Taro pastry, https://en.wikipedia.org/wiki/Taro_pastry"
+    "authenticity_basis": "Wikipedia: Taro pastry, https://en.wikipedia.org/wiki/Taro_pastry. The dish's own page calls it a Taiwanese shortbread snack first made in Taichung. The stored cuisine was Chinese."
   },
   {
     "id": "taro-cake",
@@ -64257,7 +63802,9 @@
   {
     "id": "tong-sui",
     "name": "Tong sui",
-    "name_variations": [],
+    "name_variations": [
+      "tongsui"
+    ],
     "description": "糖水 -- a class of soup/liquid-based desserts that are served either cold or hot",
     "cuisine": "Chinese",
     "category": "dessert",
@@ -64279,10 +63826,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tong sui, opened 2026-12-05. Folded in tongsui (tongsui) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tong sui, https://en.wikipedia.org/wiki/Tong_sui"
+    "authenticity_basis": "Wikipedia: Tong sui, https://en.wikipedia.org/wiki/Tong_sui",
+    "name_line": "Literally sugar water."
   },
   {
     "id": "water-chestnut-cake",
@@ -64369,132 +63917,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Xigua lao, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Xigua lao, https://en.wikipedia.org/wiki/Xigua_lao"
-  },
-  {
-    "id": "apricot",
-    "name": "apricot",
-    "name_variations": [
-      "Apricots"
-    ],
-    "description": "杏仁茶 -- a thickened starchy sweet soup with almond-like fragrance and various sweet toppings (Peking style) or a sweet beverage made from kernel milk (Cantonese style)",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Apricot",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Apricot",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Apricot, https://en.wikipedia.org/wiki/Apricot"
-  },
-  {
-    "id": "bai",
-    "name": "Bai",
-    "name_variations": [],
-    "description": "乳扇 -- a treat with variants being a dessert; dairy sheets made by drying milk",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bai",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bai",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bai, https://en.wikipedia.org/wiki/Bai"
-  },
-  {
-    "id": "sichuanese",
-    "name": "Sichuanese",
-    "name_variations": [],
-    "description": "Sichuanese, Szechuanese or Szechwanese may refer to something of, from, or related to the Chinese province and region of Sichuan (Szechwan/Szechuan) (historically and culturally including Chongqing), especially: Sichuanese people, a subgroup of the Han Chinese Sichuanese culture or Ba–Shu culture Sichuanese cuisine Sichuanese embroidery Ba–Shu Chinese (Old Sichuanese), an extinct language in the Sinitic (Chinese) language family Sichuanese language, a branch of Southwest...",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sichuanese",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sichuanese",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sichuanese, https://en.wikipedia.org/wiki/Sichuanese"
-  },
-  {
-    "id": "palm-grass",
-    "name": "palm grass",
-    "name_variations": [],
-    "description": "Palm grass is a common name for several plants and may refer to: Curculigo capitulata Setaria palmifolia",
-    "cuisine": "Chinese",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Palm grass",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Palm_grass",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Palm grass, https://en.wikipedia.org/wiki/Palm_grass"
+    "authenticity_basis": "Wikipedia: Xigua lao, https://en.wikipedia.org/wiki/Xigua_lao",
+    "name_line": "Literally watermelon jelly."
   },
   {
     "id": "zongzi",
@@ -64533,7 +63960,7 @@
     "name": "Bak kut teh",
     "name_variations": [],
     "description": "Bak kut teh (also spelt bah kut teh and abbreviated BKT; Chinese: 肉骨茶; Pe̍h-ōe-jī: Bah-kut-tê) is a pork rib dish cooked in broth popularly served in Malaysia and Singapore where there is a predominant Hoklo and Teochew community. The name literally translates from Hokkien as \"meat bone tea\", and it usually consists of pork ribs simmered in a broth of herbs and spices (including star anise, cinnamon, cloves, dong quai, fennel seeds and garlic) for hours. The dish does not...",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -64553,10 +63980,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bak kut teh, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh, which says: it names Malaysia and Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh. The dish's own page was opened. It names Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh. The dish's own page was opened. It names Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
+    "name_line": "Hokkien for meat bone tea."
   },
   {
     "id": "banmian",
@@ -64595,7 +64023,7 @@
     "name": "Beef noodle soup",
     "name_variations": [],
     "description": "Beef noodle soup is a noodle soup made of stewed or braised beef, beef broth, vegetables and noodles. One of the oldest beef noodle soups is the Lanzhou niuroumian (蘭州牛肉麵), or Lanzhou beef noodle soup, which was created by the Hui people of northwest China during the Tang dynasty. There are numerous beef noodle soups available in China with a higher variety in the west than the east. Another common variety is the red-braised beef noodle soup (紅燒牛肉麵) from Taiwan, which was...",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -64615,10 +64043,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup, which says: it names Chinese, Taiwanese and Vietnamese versions; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup. The dish's own page was opened. It names Chinese, Taiwanese and Vietnamese versions, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup. The dish's own page was opened. It names Chinese, Taiwanese and Vietnamese versions, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "buddha-jumps-over-the-wall",
@@ -64645,10 +64073,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Buddha Jumps Over the Wall, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Buddha Jumps Over the Wall, https://en.wikipedia.org/wiki/Buddha_Jumps_Over_the_Wall"
+    "authenticity_basis": "Wikipedia: Buddha Jumps Over the Wall, https://en.wikipedia.org/wiki/Buddha_Jumps_Over_the_Wall",
+    "name_line": "An allusion to the dish tempting even vegetarian Buddhist monks over their temple walls."
   },
   {
     "id": "cantonese-seafood-soup",
@@ -64756,7 +64185,7 @@
     "name": "Corn crab soup",
     "name_variations": [],
     "description": "Corn crab soup is a dish found in Chinese cuisine, American Chinese cuisine, and Canadian Chinese cuisine. The soup is similar to cream of corn soup with egg white and crab meat or imitation crab meat added.",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -64776,10 +64205,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup, which says: it names Chinese, American Chinese and Canadian Chinese cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup. The dish's own page was opened. It names Chinese, American Chinese and Canadian Chinese cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup. The dish's own page was opened. It names Chinese, American Chinese and Canadian Chinese cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "crossing-the-bridge-noodles",
@@ -64966,7 +64395,7 @@
     "name": "Lettuce soup",
     "name_variations": [],
     "description": "Lettuce soup is a soup prepared with lettuce as a primary ingredient. It may be prepared with additional ingredients, and some lettuce soups may use several cultivars of lettuce in their preparation. It is a part of French cuisine and Chinese cuisine. Cream of lettuce soup is a type of lettuce soup prepared using milk or cream. The soup may be served with toast or rolls as a side dish or with the soup atop them. It may be served as an appetizer, a side dish or as a main...",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -64986,10 +64415,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup, which says: it names French and Chinese cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup. The dish's own page was opened. It names French and Chinese cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup. The dish's own page was opened. It names French and Chinese cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "liver-soup",
@@ -65022,36 +64451,6 @@
     "authenticity_basis": "Wikipedia: Liver as food, https://en.wikipedia.org/wiki/Liver_as_food. Score set to 2: the opened page is 'Liver as food', which is not an article about Liver soup."
   },
   {
-    "id": "lotus-seed",
-    "name": "Lotus seed",
-    "name_variations": [],
-    "description": "and pork tripe soup",
-    "cuisine": "Chinese",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lotus seed",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lotus_seed",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lotus seed, https://en.wikipedia.org/wiki/Lotus_seed"
-  },
-  {
     "id": "lung-fung-soup",
     "name": "Lung fung soup",
     "name_variations": [],
@@ -65076,10 +64475,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lung fung soup, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lung fung soup, https://en.wikipedia.org/wiki/Lung_fung_soup"
+    "authenticity_basis": "Wikipedia: Lung fung soup, https://en.wikipedia.org/wiki/Lung_fung_soup",
+    "name_line": "Lung means dragon. Fung means phoenix."
   },
   {
     "id": "noodle-soup",
@@ -65088,7 +64488,7 @@
       "noodle soups"
     ],
     "description": "Noodle soup refers to a variety of soups with noodles and other ingredients served in a light broth. Noodle soup is a common dish across East Asia, Southeast Asia and the Himalayan states of South Asia. Various types of noodles can be used. The oldest known record of noodles dates back to the Han dynasty of China and describes a noodle soup dish called tang bing. Archaeological evidence for noodles in China goes back thousands of years earlier, but it is unknown whether...",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65108,17 +64508,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup, which says: it names East Asia, Southeast Asia and the Himalayan states of South Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup. The dish's own page was opened. It names East Asia, Southeast Asia and the Himalayan states of South Asia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup. The dish's own page was opened. It names East Asia, Southeast Asia and the Himalayan states of South Asia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "nam-ngiao",
     "name": "Nam ngiao",
     "name_variations": [],
     "description": "Nam ngiao (Thai: น้ำเงี้ยว, pronounced [ná(ː)m ŋía̯w]) or nam ngio (Thai: น้ำงิ้ว, pronounced [ná(ː)m ŋíw]) is a noodle soup or curry of the cuisine of the Tai Yai people who live in the northeast of Myanmar, the southwest of Yunnan province, China, and in northern Thailand, mainly in Mae Hong Son Province. The dish has become famous in the northern Thai cuisine. Nam ngiao has a characteristic spicy and tangy flavor.",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65138,10 +64538,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Nam ngiao, https://en.wikipedia.org/wiki/Nam_ngiao, which says: it places it in the cuisine of the Tai Yai people of Myanmar, Yunnan in China, and northern Thailand; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Nam ngiao, https://en.wikipedia.org/wiki/Nam_ngiao. The dish's own page was opened. It places it in the cuisine of the Tai Yai people of Myanmar, Yunnan in China, and northern Thailand, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nam ngiao, https://en.wikipedia.org/wiki/Nam_ngiao"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Nam ngiao, https://en.wikipedia.org/wiki/Nam_ngiao. The dish's own page was opened. It places it in the cuisine of the Tai Yai people of Myanmar, Yunnan in China, and northern Thailand, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "nangchang-jar-soup",
@@ -65178,7 +64578,7 @@
     "name": "Oxtail soup",
     "name_variations": [],
     "description": "Oxtail soup is made with oxtail, a cheap cut of beef. In English usage the term \"ox\" reflects the social divide in England after the Norman Conquest: beef (boeuf) referred to the superior cuts served to the Anglo-Norman ruling class; the less favoured parts of the animal were referred to with the Saxon prefix \"ox\". The soup has been adopted in French cuisine, and there are examples from several other parts of the world. Being made with tough meat, oxtail soup requires...",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65198,10 +64598,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Oxtail soup, https://en.wikipedia.org/wiki/Oxtail_soup, which says: its lead names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Oxtail soup, https://en.wikipedia.org/wiki/Oxtail_soup. The dish's own page was opened. Its lead names no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oxtail soup, https://en.wikipedia.org/wiki/Oxtail_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Oxtail soup, https://en.wikipedia.org/wiki/Oxtail_soup. The dish's own page was opened. Its lead names no single country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "patriotic-soup",
@@ -65228,17 +64628,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Patriotic soup, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Patriotic soup, https://en.wikipedia.org/wiki/Patriotic_soup"
+    "authenticity_basis": "Wikipedia: Patriotic soup, https://en.wikipedia.org/wiki/Patriotic_soup",
+    "name_line": "Literally protect the country dish."
   },
   {
     "id": "pig-s-organ-soup",
     "name": "Pig's organ soup",
     "name_variations": [],
     "description": "Pig's organ soup (simplified Chinese: 猪杂汤; traditional Chinese: 豬雜湯; pinyin: zhū zá tāng; Pe̍h-ōe-jī: ti-cha̍p-thng, tu-cha̍p-thng) or chheng-thng (清湯), is a Malaysian and Singaporean soup that is made from pork offal. The dish is a clear soup, served with other optional side dishes as well as rice. It is mainly popular in Malaysia and Singapore. An Indonesian variation of the dish, called \"song sui\", originated from Bangka Island and is popular among Chinese Indonesians...",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65258,10 +64659,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Pig's organ soup, https://en.wikipedia.org/wiki/Pig's_organ_soup, which says: it calls it a Malaysian and Singaporean soup; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pig's organ soup, https://en.wikipedia.org/wiki/Pig's_organ_soup. The dish's own page was opened. It calls it a Malaysian and Singaporean soup, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pig's organ soup, https://en.wikipedia.org/wiki/Pig%27s_organ_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Pig's organ soup, https://en.wikipedia.org/wiki/Pig's_organ_soup. The dish's own page was opened. It calls it a Malaysian and Singaporean soup, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "pigeon-soup",
@@ -65298,7 +64699,7 @@
     "name": "Pork blood soup",
     "name_variations": [],
     "description": "Pork blood soup is a soup that uses pork blood as its primary ingredient. Additional ingredients may include barley and herbs such as marjoram, as well as other foods and seasonings. Some versions are prepared with coagulated pork blood and other coagulated pork offal, such as intestine, liver and heart.",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65318,17 +64719,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Pork blood soup, https://en.wikipedia.org/wiki/Pork_blood_soup, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pork blood soup, https://en.wikipedia.org/wiki/Pork_blood_soup. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pork blood soup, https://en.wikipedia.org/wiki/Pork_blood_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Pork blood soup, https://en.wikipedia.org/wiki/Pork_blood_soup. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "shark-fin-soup",
     "name": "Shark fin soup",
     "name_variations": [],
     "description": "Shark fin soup is a soup or stewed dish served in parts of China, Taiwan, and Southeast Asia. The shark fins provide texture, while the taste comes from the other ingredients. As one of the four sea delicacies, it is commonly served at special occasions such as weddings and banquets, or as a luxury item. It has been condemned by the Humane Society International, which states that approximately 72 million sharks are killed each year for their fins. Currently, international...",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65348,10 +64749,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Shark fin soup, https://en.wikipedia.org/wiki/Shark_fin_soup, which says: it names China, Taiwan and Southeast Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shark fin soup, https://en.wikipedia.org/wiki/Shark_fin_soup. The dish's own page was opened. It names China, Taiwan and Southeast Asia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shark fin soup, https://en.wikipedia.org/wiki/Shark_fin_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Shark fin soup, https://en.wikipedia.org/wiki/Shark_fin_soup. The dish's own page was opened. It names China, Taiwan and Southeast Asia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "silkie-soup",
@@ -65448,7 +64849,7 @@
     "name": "Turtle soup",
     "name_variations": [],
     "description": "In countries such as Singapore with large Chinese populations, turtle soup is a Chinese delicacy",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65468,10 +64869,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Turtle soup, https://en.wikipedia.org/wiki/Turtle_soup, which says: it says several versions exist in different cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Turtle soup, https://en.wikipedia.org/wiki/Turtle_soup. The dish's own page was opened. It says several versions exist in different cultures, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Turtle soup, https://en.wikipedia.org/wiki/Turtle_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Turtle soup, https://en.wikipedia.org/wiki/Turtle_soup. The dish's own page was opened. It says several versions exist in different cultures, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "winter-melon-spare-rib-soup",
@@ -65775,10 +65176,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Trinxat, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Trinxat, https://en.wikipedia.org/wiki/Trinxat"
+    "authenticity_basis": "Wikipedia: Trinxat, https://en.wikipedia.org/wiki/Trinxat",
+    "name_line": "From the Catalan trinxar. The name means mashed or chopped."
   },
   {
     "id": "puaa-umu",
@@ -65818,7 +65220,7 @@
       "Torró"
     ],
     "description": "Turrón (Spanish: [tuˈron]), torró (Catalan: [tuˈro] / Valencian: [toˈro]) or torrone (Italian: [torˈroːne]) is a Mediterranean nougat confection, typically made of honey, sugar, and egg white, with toasted almonds or other nuts, and usually shaped either into a rectangular tablet or a round cake. Turrón is usually eaten as a dessert food around Christmas in Spain and Italy. In Malta, it is sold in street stalls as qubbajd during the parish patron saint feast of the...",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65849,17 +65251,17 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Torrone (torrone) on 2026-12-05: the same dish on the same page. Folded in Torró (torro) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Torrone (torrone) on 2026-12-05: the same dish on the same page. Folded in Torró (torro) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Spanish not supported by Wikipedia: Turrón, https://en.wikipedia.org/wiki/Turr%C3%B3n, which says: it calls it a Mediterranean nougat and gives Spanish, Catalan and Italian names; blanked. Rechecked 2026-12-05. Wikipedia: Turrón, https://en.wikipedia.org/wiki/Turr%C3%B3n. The dish's own page was opened. It calls it a Mediterranean nougat and gives Spanish, Catalan and Italian names, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Turrón, https://en.wikipedia.org/wiki/Turr%C3%B3n"
+    "authenticity_basis": "Wikipedia: Turrón, https://en.wikipedia.org/wiki/Turr%C3%B3n. The dish's own page was opened. It calls it a Mediterranean nougat and gives Spanish, Catalan and Italian names, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "pan-dulce",
     "name": "Pan dulce",
     "name_variations": [],
     "description": "Pan dulce (Latin American Spanish pronunciation: [ˌpan ˈdulse]; lit. 'sweet bread') is the general name for a variety of Mexican baked goods. They are inexpensive treats and are consumed at breakfast, merienda, or dinner. These baked goods oftentimes are created with intent to derive meaning from people, animals, and objects. The baked goods originated in Mexico following the introduction of wheat during the Spanish conquest of the Americas and developed into many...",
-    "cuisine": "Unspecified",
+    "cuisine": "Mexican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -65879,40 +65281,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pan dulce, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pan dulce, https://en.wikipedia.org/wiki/Pan_dulce. The dish's own page calls it the general name for a variety of Mexican baked goods.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pan dulce, https://en.wikipedia.org/wiki/Pan_dulce"
-  },
-  {
-    "id": "calf",
-    "name": "calf",
-    "name_variations": [],
-    "description": "Calf (pl.: calves) most often refers to: Calf (animal), the young of domestic cattle Calf (leg), in humans (and other primates), the back portion of the lower leg Calf or calves may also refer to:",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Calf",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Calf",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Calf, https://en.wikipedia.org/wiki/Calf"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Pan dulce, https://en.wikipedia.org/wiki/Pan_dulce. The dish's own page calls it the general name for a variety of Mexican baked goods.",
+    "name_line": "Spanish for sweet bread."
   },
   {
     "id": "suckling-pig",
@@ -65943,66 +65316,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Suckling pig, https://en.wikipedia.org/wiki/Suckling_pig"
-  },
-  {
-    "id": "cider",
-    "name": "Cider",
-    "name_variations": [],
-    "description": "Cider ( SY-dər) is an alcoholic beverage made from the fermented juice of apples. The juice of most varieties of apple (including crab apples) can be used to make cider, but cider apples are most desirable. The addition of sugar or extra fruit before a second fermentation increases the ethanol content of the resulting beverage. Cider is widely available in Britain, particularly in the West Country, and Ireland. Together, they have the world's highest per capita...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cider",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cider",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cider, https://en.wikipedia.org/wiki/Cider"
-  },
-  {
-    "id": "sparkling-wine",
-    "name": "sparkling wine",
-    "name_variations": [],
-    "description": "Sparkling wine is a wine with significant levels of carbon dioxide in it, making it fizzy, unlike a still wine. While it is common to refer to this as champagne, European Union countries legally reserve that word for products exclusively produced in the Champagne region of France. Sparkling wine is usually either white or rosé, but there are examples of red sparkling wines such as the Italian Brachetto, Bonarda and Lambrusco, and the Australian sparkling Shiraz. The...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sparkling wine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sparkling_wine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sparkling wine, https://en.wikipedia.org/wiki/Sparkling_wine"
   },
   {
     "id": "budin",
@@ -66089,40 +65402,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pionono, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pionono, https://en.wikipedia.org/wiki/Pionono"
-  },
-  {
-    "id": "matambre",
-    "name": "Matambre",
-    "name_variations": [],
-    "description": "Matambre is the name of a very thin cut of beef in Argentina, Uruguay, Rio Grande do Sul and also Paraguay. It is a rose-colored muscle taken between the skin and the ribs of the steer, a sort of flank steak. It is not the cut known normally in the U.S. as flank steak. Some people refer to it as the \"fly shaker\", because it is the muscle used by the animal to twitch to repel flies and other flying insects.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Matambre",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Matambre",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Matambre, https://en.wikipedia.org/wiki/Matambre"
+    "authenticity_basis": "Wikipedia: Pionono, https://en.wikipedia.org/wiki/Pionono",
+    "name_line": "Named after Pope Pius IX, Pío Nono in Italian."
   },
   {
     "id": "lengua",
@@ -66149,42 +65433,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Lengua, https://en.wikipedia.org/wiki/Lengua. The dish is named only on a list page, not in an article of its own.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Lengua, https://en.wikipedia.org/wiki/Lengua"
-  },
-  {
-    "id": "dried-fruit",
-    "name": "dried fruit",
-    "name_variations": [
-      "dried fruits"
-    ],
-    "description": "Dried fruit is fruit from which the majority of the original water content has been removed prior to cooking or being eaten on its own. Drying may occur either naturally, by sun, through the use of industrial dehydrators, or by freeze drying. Dried fruit has a long tradition of use dating to the fourth millennium BC in Mesopotamia, and is valued for its sweet taste, nutritional content, and long shelf life. In the 21st century, dried fruit consumption is widespread...",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dried fruit",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dried_fruit",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Dried fruit, https://en.wikipedia.org/wiki/Dried_fruit"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Lengua, https://en.wikipedia.org/wiki/Lengua. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "comfit",
@@ -66217,66 +65469,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Comfit, https://en.wikipedia.org/wiki/Comfit"
-  },
-  {
-    "id": "ham",
-    "name": "ham",
-    "name_variations": [],
-    "description": "Cold and cold turkey",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ham",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ham",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ham, https://en.wikipedia.org/wiki/Ham"
-  },
-  {
-    "id": "seafood",
-    "name": "Seafood",
-    "name_variations": [],
-    "description": "and salads",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Seafood",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Seafood",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Seafood, https://en.wikipedia.org/wiki/Seafood"
   },
   {
     "id": "roast-chicken",
@@ -66375,7 +65567,7 @@
     "name": "Custard",
     "name_variations": [],
     "description": "Custard is a variety of culinary preparations based on milk, cheese, or cream cooked with egg or egg yolk to thicken it. Sometimes flour, corn starch, or gelatin are used to thicken the preparation. Depending on the recipe, sweet custard may vary in consistency from crème anglaise, a thin pouring sauce, to crème pâtissière, a thick pastry cream, used to fill éclairs. The most common sweet custards are used in custard desserts or dessert sauces and typically flavoured with...",
-    "cuisine": "Ukrainian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -66406,10 +65598,10 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Ukrainian not supported by Wikipedia: Custard, https://en.wikipedia.org/wiki/Custard, which says: its lead names no country; blanked. Rechecked 2026-12-05. Wikipedia: Custard, https://en.wikipedia.org/wiki/Custard. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Custard, https://en.wikipedia.org/wiki/Custard"
+    "authenticity_basis": "Wikipedia: Custard, https://en.wikipedia.org/wiki/Custard. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "rum-ball",
@@ -66450,7 +65642,7 @@
       "Candy canes"
     ],
     "description": "A candy cane is a cane-shaped stick candy often associated with Christmastide as well as Saint Nicholas Day. The canes are typically white with red stripes and flavoured with peppermint, but the canes also come in a variety of other flavours and colours.",
-    "cuisine": "German",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -66481,10 +65673,10 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine German not supported by Wikipedia: Candy cane, https://en.wikipedia.org/wiki/Candy_cane, which says: its lead names no country; blanked. Rechecked 2026-12-05. Wikipedia: Candy cane, https://en.wikipedia.org/wiki/Candy_cane. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Candy cane, https://en.wikipedia.org/wiki/Candy_cane"
+    "authenticity_basis": "Wikipedia: Candy cane, https://en.wikipedia.org/wiki/Candy_cane. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "eggnog",
@@ -66517,43 +65709,13 @@
     "authenticity_basis": "Wikipedia: Eggnog, https://en.wikipedia.org/wiki/Eggnog"
   },
   {
-    "id": "bock",
-    "name": "Bock",
-    "name_variations": [],
-    "description": "Bock (German: [bɔk] ) is a strong German beer, usually a dark lager.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bock",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bock",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bock, https://en.wikipedia.org/wiki/Bock"
-  },
-  {
     "id": "christmas-carp",
     "name": "Christmas carp",
     "name_variations": [
       "Weihnachtskarpfen"
     ],
     "description": "Christmas carp (German: Weihnachtskarpfen) is a traditional dish for Christmas Eve in Central Europe. The fish is traditionally kept in a bathtub before preparation to remove muddy flavours and is commonly fried or served in dishes like gefilte fish. In some regions, leftover bones are placed in fruit trees for spring growth and its scales are carried for good luck. Some beliefs link its head to Christ's torture instruments and protection against witches.",
-    "cuisine": "German",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -66573,17 +65735,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Weihnachtskarpfen (weihnachtskarpfen) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Weihnachtskarpfen (weihnachtskarpfen) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine German not supported by Wikipedia: Christmas carp, https://en.wikipedia.org/wiki/Christmas_carp, which says: it calls it a traditional Christmas Eve dish in Central Europe; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Christmas carp, https://en.wikipedia.org/wiki/Christmas_carp. The dish's own page was opened. It calls it a traditional Christmas Eve dish in Central Europe, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Christmas carp, https://en.wikipedia.org/wiki/Christmas_carp"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Christmas carp, https://en.wikipedia.org/wiki/Christmas_carp. The dish's own page was opened. It calls it a traditional Christmas Eve dish in Central Europe, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "kaiserschmarrn",
     "name": "Kaiserschmarrn",
     "name_variations": [],
     "description": "Kaiserschmarrn (German pronunciation: [ˈkaɪzɐˌʃmaʁn] ) or Kaiserschmarren (German: [ˈkaɪzɐˌʃmaʁən] ; 'Emperor's Mess') is a lightly sweetened pancake that takes its name from the Austrian emperor Franz Joseph I, who was fond of this fluffy shredded pancake. It is served as a dessert or as a light lunch. Kaiserschmarrn is a popular meal or dessert in Austria, Bavaria, and many parts of the former Austro-Hungarian empire, e.g. northern Italy, Hungary, Slovakia, Czech...",
-    "cuisine": "Austrian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -66614,10 +65776,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Kaiserschmarrn, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Austrian not supported by Wikipedia: Kaiserschmarrn, https://en.wikipedia.org/wiki/Kaiserschmarrn, which says: it names the Austrian emperor Franz Joseph I for the name, and the page names several countries; blanked. Rechecked 2026-12-05. Wikipedia: Kaiserschmarrn, https://en.wikipedia.org/wiki/Kaiserschmarrn. The dish's own page was opened. It names the Austrian emperor Franz Joseph I for the name, and the page names several countries, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kaiserschmarrn, https://en.wikipedia.org/wiki/Kaiserschmarrn"
+    "authenticity_basis": "Wikipedia: Kaiserschmarrn, https://en.wikipedia.org/wiki/Kaiserschmarrn. The dish's own page was opened. It names the Austrian emperor Franz Joseph I for the name, and the page names several countries, so no single cuisine is stated and the score is 3.",
+    "name_line": "Emperor's mess. It takes its name from the Austrian emperor Franz Joseph I."
   },
   {
     "id": "knodel",
@@ -66688,40 +65851,11 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Linzertorte, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Linzertorte, https://en.wikipedia.org/wiki/Linzertorte. The dish's own page calls it a traditional Austrian pastry named after Linz.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Linzertorte, https://en.wikipedia.org/wiki/Linzertorte"
-  },
-  {
-    "id": "red-cabbage",
-    "name": "Red cabbage",
-    "name_variations": [],
-    "description": "The red cabbage (purple-leaved varieties of Brassica oleracea Capitata Group) is a kind of cabbage, also known as Blaukraut after preparation. Its leaves are coloured dark red/purple. However, the plant changes its colour according to the pH value of the soil due to a pigment belonging to anthocyanins. In acidic soils, the leaves grow more reddish; in neutral soils, they will grow more purple, while an alkaline soil will produce rather greenish-yellow coloured cabbages....",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Red cabbage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Red_cabbage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Red cabbage, https://en.wikipedia.org/wiki/Red_cabbage"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Linzertorte, https://en.wikipedia.org/wiki/Linzertorte. The dish's own page calls it a traditional Austrian pastry named after Linz.",
+    "name_line": "Named after the city of Linz, Austria."
   },
   {
     "id": "vanillekipferl",
@@ -66841,36 +65975,6 @@
     "name_line": "From the Persian nān-i khaṭāʾī, bread of Cathay."
   },
   {
-    "id": "pulao",
-    "name": "Pulao",
-    "name_variations": [],
-    "description": "Pulao may refer to: Pilaf, a popular rice dish consumed mainly in Central Asia, South Asia and the Middle East Pulao (dragon), a small dragon that appears as a decoration on Chinese bells",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pulao",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pulao",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pulao, https://en.wikipedia.org/wiki/Pulao"
-  },
-  {
     "id": "musallam",
     "name": "Musallam",
     "name_variations": [],
@@ -66905,7 +66009,7 @@
     "name": "Nakshi Pitha",
     "name_variations": [],
     "description": "Nakshi Pitha (Bengali: নকশি পিঠা, lit. 'Designed cake') or Pakkon Pitha is a type of pitha made from rice flour. It is originally from Bangladesh. Various designs are made on the body of this pitha.",
-    "cuisine": "Unspecified",
+    "cuisine": "Bangladeshi",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -66925,10 +66029,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Nakshi Pitha, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Nakshi Pitha, https://en.wikipedia.org/wiki/Nakshi_Pitha. The dish's own page says it is originally from Bangladesh.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Nakshi Pitha, https://en.wikipedia.org/wiki/Nakshi_Pitha"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Nakshi Pitha, https://en.wikipedia.org/wiki/Nakshi_Pitha. The dish's own page says it is originally from Bangladesh.",
+    "name_line": "Bengali for designed cake."
   },
   {
     "id": "bhapa-pitha",
