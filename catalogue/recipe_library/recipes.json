@@ -64616,7 +64616,8 @@
     "id": "yong-tau-foo",
     "name": "Yong Tau Foo",
     "name_variations": [
-      "Stuffed tofu"
+      "Stuffed tofu",
+      "Yong tau fu"
     ],
     "description": "Yong tau foo (simplified Chinese: 酿豆腐; traditional Chinese: 釀豆腐; also spelled yong tao foo, yong tau fu, yong tau hu or yong tofu; ก๋วยเตี๋ยวแคะ in Thailand) is a Hakka Chinese dish consisting primarily of tofu filled with ground meat mixture or fish paste. Variations on this dish feature vegetables and mushrooms, rather than tofu, stuffed with ground meat or fish paste. Yong tau foo is eaten in numerous ways, either dry with a sauce or served as a soup dish. It is...",
     "cuisine": "Chinese",
@@ -64637,9 +64638,20 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Yong tau fu",
+        "author": "",
+        "year": "",
+        "url": "https://id.wikipedia.org/wiki/Yong_tau_fu",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-29",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Yong tau fu on id Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Stuffed tofu (stuffed-tofu) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Stuffed tofu (stuffed-tofu) on 2026-12-05: the same dish on the same page. Folded in Yong tau fu (yong-tau-fu) on 2026-12-05: Indonesian Wikipedia: Yong tau fu is the article on the same Hakka stuffed tofu dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Yong tau foo, https://en.wikipedia.org/wiki/Yong_tau_foo"
@@ -105735,7 +105747,7 @@
     "name": "Kue kochi",
     "name_variations": [],
     "description": "A cake dumpling made from glutinous rice flour, and stuffed with coconut fillings with palm sugar",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -105755,10 +105767,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Kue kochi, https://en.wikipedia.org/wiki/Kue_kochi, which says: it calls it a Maritime Southeast Asian kuih of Javanese, Malay and Peranakan cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kue kochi, https://en.wikipedia.org/wiki/Kue_kochi. The dish's own page was opened. It calls it a Maritime Southeast Asian kuih of Javanese, Malay and Peranakan cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kue kochi, https://en.wikipedia.org/wiki/Kue_kochi"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Kue kochi, https://en.wikipedia.org/wiki/Kue_kochi. The dish's own page was opened. It calls it a Maritime Southeast Asian kuih of Javanese, Malay and Peranakan cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "kue-lapis",
@@ -105767,7 +105779,7 @@
       "Kueh lapis"
     ],
     "description": "A traditional snack of colourful layered soft rice flour pudding",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -105787,10 +105799,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Kueh lapis (kueh-lapis) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Kueh lapis (kueh-lapis) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Kue lapis, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Kue lapis, https://en.wikipedia.org/wiki/Kue_lapis, which says: it calls it a Southeast Asian dessert found in Indonesia, Malaysia, Singapore and Brunei; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kue lapis, https://en.wikipedia.org/wiki/Kue_lapis. The dish's own page was opened. It calls it a Southeast Asian dessert found in Indonesia, Malaysia, Singapore and Brunei, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kue lapis, https://en.wikipedia.org/wiki/Kue_lapis"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Kue lapis, https://en.wikipedia.org/wiki/Kue_lapis. The dish's own page was opened. It calls it a Southeast Asian dessert found in Indonesia, Malaysia, Singapore and Brunei, so no single cuisine is stated and the score is 3.",
+    "name_line": "Layered cake."
   },
   {
     "id": "kue-mangkok",
@@ -105817,17 +105830,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kue mangkok, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kue mangkok, https://en.wikipedia.org/wiki/Kue_mangkok"
+    "authenticity_basis": "Wikipedia: Kue mangkok, https://en.wikipedia.org/wiki/Kue_mangkok",
+    "name_line": "Bowl or cup cake."
   },
   {
     "id": "kue-putu",
     "name": "Kue putu",
     "name_variations": [],
     "description": "Similar to klepon, except that it's cylindrical in shape whilst klepon is spherical",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -105847,10 +105861,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kue putu, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Kue putu, https://en.wikipedia.org/wiki/Kue_putu, which says: it calls it an Indonesian, Malaysian and Filipino rice cake; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kue putu, https://en.wikipedia.org/wiki/Kue_putu. The dish's own page was opened. It calls it an Indonesian, Malaysian and Filipino rice cake, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kue putu, https://en.wikipedia.org/wiki/Kue_putu"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Kue putu, https://en.wikipedia.org/wiki/Kue_putu. The dish's own page was opened. It calls it an Indonesian, Malaysian and Filipino rice cake, so no single cuisine is stated and the score is 3.",
+    "name_line": "Putu bambu, for the bamboo tubes it is steamed in. Putu is believed to come from the Tamil puttu."
   },
   {
     "id": "kue-putu-mangkok",
@@ -105937,10 +105952,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Laksamana mengamuk, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Laksamana mengamuk, https://en.wikipedia.org/wiki/Laksamana_mengamuk. The dish's own page calls it a traditional iced drink of the Malay community of Riau, Indonesia.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Laksamana mengamuk, https://en.wikipedia.org/wiki/Laksamana_mengamuk"
+    "authenticity_basis": "Wikipedia: Laksamana mengamuk, https://en.wikipedia.org/wiki/Laksamana_mengamuk. The dish's own page calls it a traditional iced drink of the Malay community of Riau, Indonesia.",
+    "name_line": "Raging admiral."
   },
   {
     "id": "lapis-legit",
@@ -105980,10 +105996,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Spekkoek (spekkoek) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Spekkoek (spekkoek) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Lapis legit, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Lapis legit, https://en.wikipedia.org/wiki/Lapis_legit. The dish's own page calls it a type of Indonesian layer cake.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lapis legit, https://en.wikipedia.org/wiki/Lapis_legit"
+    "authenticity_basis": "Wikipedia: Lapis legit, https://en.wikipedia.org/wiki/Lapis_legit. The dish's own page calls it a type of Indonesian layer cake.",
+    "name_line": "Dense layer cake. The Dutch name spekkoek, bacon cake, is from its dark and light layers."
   },
   {
     "id": "madumongso",
@@ -106040,10 +106057,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Meuseukat, https://en.wikipedia.org/wiki/Meuseukat. The dish's own page calls it a cake of Acehnese cuisine.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Meuseukat, https://en.wikipedia.org/wiki/Meuseukat"
+    "authenticity_basis": "Wikipedia: Meuseukat, https://en.wikipedia.org/wiki/Meuseukat. The dish's own page calls it a cake of Acehnese cuisine."
   },
   {
     "id": "nagasari",
@@ -106070,17 +106087,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nagasari, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nagasari, https://en.wikipedia.org/wiki/Nagasari"
+    "authenticity_basis": "Wikipedia: Nagasari, https://en.wikipedia.org/wiki/Nagasari",
+    "name_line": "Literally the seed of the dragon, or the beautiful dragon: naga, from Sanskrit, and sari, seed or beautiful."
   },
   {
     "id": "nata-de-coco",
     "name": "Nata de coco",
     "name_variations": [],
     "description": "A jelly-like food produced by the fermentation of coconut water, which gels through the production of microbial cellulose by Komagataeibacter xylinus",
-    "cuisine": "Indonesian",
+    "cuisine": "Filipino",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -106100,10 +106118,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nata de coco, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Nata de coco, https://en.wikipedia.org/wiki/Nata_de_coco. The dish's own page calls it a jelly-like food from the Philippines. The stored cuisine was Indonesian.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nata de coco, https://en.wikipedia.org/wiki/Nata_de_coco"
+    "authenticity_basis": "Wikipedia: Nata de coco, https://en.wikipedia.org/wiki/Nata_de_coco. The dish's own page calls it a jelly-like food from the Philippines. The stored cuisine was Indonesian.",
+    "name_line": "Spanish for cream of coconut."
   },
   {
     "id": "ombusombus",
@@ -106140,7 +106159,7 @@
     "name": "Onde-onde",
     "name_variations": [],
     "description": "Glutinous rice cake balls, filled with sweet green beans paste, and rolled in sesame seed and then fried",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -106160,17 +106179,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Onde-onde, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Onde-onde, https://en.wikipedia.org/wiki/Onde-onde. The dish is named only on a list page, not in an article of its own. The page Onde-onde is a disambiguation page; it has no article on this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Onde-onde, https://en.wikipedia.org/wiki/Onde-onde"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Onde-onde, https://en.wikipedia.org/wiki/Onde-onde. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "puding-sagu",
     "name": "Puding sagu",
     "name_variations": [],
     "description": "A sweet pudding made by boiling sago with either water or milk and adding sugar and sometimes additional flavourings",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -106190,10 +106209,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Puding sagu on id Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Indonesian Wikipedia: Puding sagu, which says it is made in various cultures; blanked. Rechecked 2026-12-05: score 4 to 5. Indonesian Wikipedia: Puding sagu, https://id.wikipedia.org/wiki/Puding_sagu. The dish's own page in its own language describes the sweet sago pudding made in many cultures.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Puding sagu, https://id.wikipedia.org/wiki/Puding_sagu"
+    "authenticity_score": 5,
+    "authenticity_basis": "Indonesian Wikipedia: Puding sagu, https://id.wikipedia.org/wiki/Puding_sagu. The dish's own page in its own language describes the sweet sago pudding made in many cultures."
   },
   {
     "id": "roti-bolen",
@@ -106280,10 +106299,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Roti gambang, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Roti gambang, https://en.wikipedia.org/wiki/Roti_gambang"
+    "authenticity_basis": "Wikipedia: Roti gambang, https://en.wikipedia.org/wiki/Roti_gambang",
+    "name_line": "Named for its likeness to the bars of the gambang, a Betawi xylophone-like instrument."
   },
   {
     "id": "serabi",
@@ -106310,17 +106330,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Serabi, https://en.wikipedia.org/wiki/Serabi. The dish's own page calls it a traditional Bali–Java snack.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Serabi, https://en.wikipedia.org/wiki/Serabi"
+    "authenticity_basis": "Wikipedia: Serabi, https://en.wikipedia.org/wiki/Serabi. The dish's own page calls it a traditional Bali–Java snack."
   },
   {
     "id": "seri-muka",
     "name": "Seri muka",
     "name_variations": [],
     "description": "A two-layered dessert with steamed glutinous rice forming the bottom half and a green custard layer made with pandan juice",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -106340,10 +106360,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Seri muka, https://en.wikipedia.org/wiki/Seri_muka, which says: it says it is originally a Banjarese dessert and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Seri muka, https://en.wikipedia.org/wiki/Seri_muka. The dish's own page was opened. It says it is originally a Banjarese dessert and names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Seri muka, https://en.wikipedia.org/wiki/Seri_muka"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Seri muka, https://en.wikipedia.org/wiki/Seri_muka. The dish's own page was opened. It says it is originally a Banjarese dessert and names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "spekulaas",
@@ -106432,10 +106452,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tapai, https://en.wikipedia.org/wiki/Tapai. The dish's own page was opened. It says it is found throughout much of Southeast Asia and parts of East Asia, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Indonesian and the folded record khao mak Thai. The page states neither alone. Folded in Khao mak (khao-mak) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Indonesian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tapai, https://en.wikipedia.org/wiki/Tapai. The dish's own page was opened. It says it is found throughout much of Southeast Asia and parts of East Asia, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Indonesian and the folded record khao mak Thai. The page states neither alone. Folded in Khao mak (khao-mak) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Indonesian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Name line from the etymology on Wikipedia: Tapai, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Tapai, https://en.wikipedia.org/wiki/Tapai. The dish's own page was opened. It says it is found throughout much of Southeast Asia and parts of East Asia, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Tapai, https://en.wikipedia.org/wiki/Tapai. The dish's own page was opened. It says it is found throughout much of Southeast Asia and parts of East Asia, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "From the Proto-Malayo-Polynesian *tapay, fermented food."
   },
   {
     "id": "timphan",
@@ -106498,41 +106519,11 @@
     "authenticity_basis": "Wikipedia: Ting-ting jahe, https://en.wikipedia.org/wiki/Ting-ting_jahe"
   },
   {
-    "id": "vla",
-    "name": "Vla",
-    "name_variations": [],
-    "description": "A dairy product made from fresh milk, derived from Dutch cuisine. Vla is made with eggs, sugar and fresh milk, although some industrial producers use cornstarch rather than eggs today. Vla is available in many different flavors of which vanilla is most popular. Other flavors",
-    "cuisine": "Indonesian",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vla",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vla",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vla, https://en.wikipedia.org/wiki/Vla"
-  },
-  {
     "id": "wajik",
     "name": "Wajik",
     "name_variations": [],
     "description": "A diamond-shaped compressed sweet glutinous rice cake",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -106552,1073 +106543,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Wajik, https://en.wikipedia.org/wiki/Wajik, which says: it calls it an Indonesian kue and a kuih of Brunei, Singapore and Malaysia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Wajik, https://en.wikipedia.org/wiki/Wajik. The dish's own page was opened. It calls it an Indonesian kue and a kuih of Brunei, Singapore and Malaysia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wajik, https://en.wikipedia.org/wiki/Wajik"
-  },
-  {
-    "id": "anise",
-    "name": "Anise",
-    "name_variations": [],
-    "description": "(Adas Manis)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Anise",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Anise",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Anise, https://en.wikipedia.org/wiki/Anise"
-  },
-  {
-    "id": "averrhoa-bilimbi",
-    "name": "Averrhoa bilimbi",
-    "name_variations": [],
-    "description": "Asam sunti (dried fruit of )",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Averrhoa bilimbi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Averrhoa_bilimbi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Averrhoa bilimbi, https://en.wikipedia.org/wiki/Averrhoa_bilimbi"
-  },
-  {
-    "id": "cardamom",
-    "name": "Cardamom",
-    "name_variations": [],
-    "description": "(Kapulaga)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cardamom",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cardamom",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cardamom, https://en.wikipedia.org/wiki/Cardamom"
-  },
-  {
-    "id": "clove",
-    "name": "Clove",
-    "name_variations": [
-      "Cloves"
-    ],
-    "description": "(Cengkeh)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Clove",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Clove",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Clove, https://en.wikipedia.org/wiki/Clove"
-  },
-  {
-    "id": "coriander",
-    "name": "Coriander",
-    "name_variations": [],
-    "description": "seeds (Ketumbar)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Coriander",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Coriander",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coriander, https://en.wikipedia.org/wiki/Coriander"
-  },
-  {
-    "id": "fenugreek",
-    "name": "Fenugreek",
-    "name_variations": [],
-    "description": "(Klabet)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fenugreek",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Fenugreek",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fenugreek, https://en.wikipedia.org/wiki/Fenugreek"
-  },
-  {
-    "id": "galangal",
-    "name": "Galangal",
-    "name_variations": [],
-    "description": "(Lengkuas)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Galangal",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Galangal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Galangal, https://en.wikipedia.org/wiki/Galangal"
-  },
-  {
-    "id": "garcinia-atroviridis",
-    "name": "Garcinia atroviridis",
-    "name_variations": [],
-    "description": "(Asam Gelugur)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Garcinia atroviridis",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Garcinia_atroviridis",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Garcinia atroviridis, https://en.wikipedia.org/wiki/Garcinia_atroviridis"
-  },
-  {
-    "id": "kaempferia-galanga",
-    "name": "Kaempferia galanga",
-    "name_variations": [],
-    "description": "(Kencur)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kaempferia galanga",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kaempferia_galanga",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kaempferia galanga, https://en.wikipedia.org/wiki/Kaempferia_galanga"
-  },
-  {
-    "id": "nutmeg",
-    "name": "Nutmeg",
-    "name_variations": [],
-    "description": "(Pala)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Nutmeg",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Nutmeg",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nutmeg, https://en.wikipedia.org/wiki/Nutmeg"
-  },
-  {
-    "id": "zingiber-zerumbet",
-    "name": "Zingiber zerumbet",
-    "name_variations": [],
-    "description": "(Lempuyang)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Zingiber zerumbet",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Zingiber_zerumbet",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Zingiber zerumbet, https://en.wikipedia.org/wiki/Zingiber_zerumbet"
-  },
-  {
-    "id": "kaffir-lime",
-    "name": "Kaffir lime",
-    "name_variations": [],
-    "description": "Leaves (daun jeruk purut)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kaffir lime",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kaffir_lime",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kaffir lime, https://en.wikipedia.org/wiki/Kaffir_lime"
-  },
-  {
-    "id": "pandan",
-    "name": "Pandan",
-    "name_variations": [],
-    "description": "(Pandanus amaryllifolius, a variety of Pandanus, used to add a distinct aroma to some dishes and desserts)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pandan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pandan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pandan, https://en.wikipedia.org/wiki/Pandan"
-  },
-  {
-    "id": "okra",
-    "name": "Okra",
-    "name_variations": [],
-    "description": "(okra)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Okra",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Okra",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Okra, https://en.wikipedia.org/wiki/Okra"
-  },
-  {
-    "id": "rattan",
-    "name": "Rattan",
-    "name_variations": [],
-    "description": "Young stem tips (Pucuk rotan muda (Pakkat))",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Rattan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Rattan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rattan, https://en.wikipedia.org/wiki/Rattan"
-  },
-  {
-    "id": "baccaurea-racemosa",
-    "name": "Baccaurea racemosa",
-    "name_variations": [],
-    "description": "Menteng",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Baccaurea racemosa",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Baccaurea_racemosa",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Baccaurea racemosa, https://en.wikipedia.org/wiki/Baccaurea_racemosa"
-  },
-  {
-    "id": "bouea-macrophylla",
-    "name": "Bouea macrophylla",
-    "name_variations": [],
-    "description": "Gandaria",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bouea macrophylla",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bouea_macrophylla",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bouea macrophylla, https://en.wikipedia.org/wiki/Bouea_macrophylla"
-  },
-  {
-    "id": "breadfruit",
-    "name": "Breadfruit",
-    "name_variations": [],
-    "description": "Buah roti",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Breadfruit",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Breadfruit",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Breadfruit, https://en.wikipedia.org/wiki/Breadfruit"
-  },
-  {
-    "id": "coconut",
-    "name": "Coconut",
-    "name_variations": [
-      "coconuts"
-    ],
-    "description": "Kelapa",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Coconut",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Coconut",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coconut, https://en.wikipedia.org/wiki/Coconut"
-  },
-  {
-    "id": "dragon-fruit",
-    "name": "Dragon fruit",
-    "name_variations": [],
-    "description": "Buah naga",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dragon fruit",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dragon_fruit",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dragon fruit, https://en.wikipedia.org/wiki/Dragon_fruit"
-  },
-  {
-    "id": "gnetum-gnemon",
-    "name": "Gnetum gnemon",
-    "name_variations": [],
-    "description": "Melinjo",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gnetum gnemon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gnetum_gnemon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gnetum gnemon, https://en.wikipedia.org/wiki/Gnetum_gnemon"
-  },
-  {
-    "id": "jackfruit",
-    "name": "Jackfruit",
-    "name_variations": [],
-    "description": "Nangka",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jackfruit",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jackfruit",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jackfruit, https://en.wikipedia.org/wiki/Jackfruit"
-  },
-  {
-    "id": "lime",
-    "name": "Lime",
-    "name_variations": [],
-    "description": "Jeruk Nipis",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lime",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lime",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lime, https://en.wikipedia.org/wiki/Lime"
-  },
-  {
-    "id": "longan",
-    "name": "Longan",
-    "name_variations": [],
-    "description": "Kelengkeng",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Longan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Longan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Longan, https://en.wikipedia.org/wiki/Longan"
-  },
-  {
-    "id": "lychee",
-    "name": "Lychee",
-    "name_variations": [],
-    "description": "Leci",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lychee",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lychee",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lychee, https://en.wikipedia.org/wiki/Lychee"
-  },
-  {
-    "id": "mangosteen",
-    "name": "Mangosteen",
-    "name_variations": [],
-    "description": "Manggis",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mangosteen",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mangosteen",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mangosteen, https://en.wikipedia.org/wiki/Mangosteen"
-  },
-  {
-    "id": "papaya",
-    "name": "Papaya",
-    "name_variations": [],
-    "description": "Pepaya",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Papaya",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Papaya",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Papaya, https://en.wikipedia.org/wiki/Papaya"
-  },
-  {
-    "id": "persimmon",
-    "name": "Persimmon",
-    "name_variations": [
-      "persimmons"
-    ],
-    "description": "Kesemek",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Persimmon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Persimmon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Persimmon, https://en.wikipedia.org/wiki/Persimmon"
-  },
-  {
-    "id": "pineapple",
-    "name": "Pineapple",
-    "name_variations": [],
-    "description": "Nanas",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pineapple",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pineapple",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pineapple, https://en.wikipedia.org/wiki/Pineapple"
-  },
-  {
-    "id": "pometia-pinnata",
-    "name": "Pometia pinnata",
-    "name_variations": [],
-    "description": "Matoa",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pometia pinnata",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pometia_pinnata",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pometia pinnata, https://en.wikipedia.org/wiki/Pometia_pinnata"
-  },
-  {
-    "id": "rambutan",
-    "name": "Rambutan",
-    "name_variations": [],
-    "description": "Rambutan (; Nephelium lappaceum) is a medium-sized tropical tree in the family Sapindaceae, and the edible fruit of this tree. The fruit is sweet, with a hairy leathery rind and a single seed. The rambutan is native to Southeast Asia; its centre of diversity is in Indonesia.",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Rambutan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Rambutan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rambutan, https://en.wikipedia.org/wiki/Rambutan"
-  },
-  {
-    "id": "soursop",
-    "name": "Soursop",
-    "name_variations": [],
-    "description": "Sirsak",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Soursop",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Soursop",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Soursop, https://en.wikipedia.org/wiki/Soursop"
-  },
-  {
-    "id": "spondias-dulcis",
-    "name": "Spondias dulcis",
-    "name_variations": [],
-    "description": "Kedondong",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Spondias dulcis",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Spondias_dulcis",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Spondias dulcis, https://en.wikipedia.org/wiki/Spondias_dulcis"
-  },
-  {
-    "id": "syzygium-malaccense",
-    "name": "Syzygium malaccense",
-    "name_variations": [],
-    "description": "Jambu Bol",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Syzygium malaccense",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Syzygium_malaccense",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Syzygium malaccense, https://en.wikipedia.org/wiki/Syzygium_malaccense"
-  },
-  {
-    "id": "watermelon",
-    "name": "Watermelon",
-    "name_variations": [],
-    "description": "Semangka",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Watermelon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Watermelon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Watermelon, https://en.wikipedia.org/wiki/Watermelon"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Wajik, https://en.wikipedia.org/wiki/Wajik. The dish's own page was opened. It calls it an Indonesian kue and a kuih of Brunei, Singapore and Malaysia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "burasa",
     "name": "Burasa",
     "name_variations": [],
     "description": "Rice and coconut milk cake wrapped in banana leaves",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -107638,47 +106573,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Burasa, https://en.wikipedia.org/wiki/Burasa, which says: it calls it a Bugis rice dumpling and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Burasa, https://en.wikipedia.org/wiki/Burasa. The dish's own page was opened. It calls it a Bugis rice dumpling and names no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Burasa, https://en.wikipedia.org/wiki/Burasa"
-  },
-  {
-    "id": "ketan",
-    "name": "Ketan",
-    "name_variations": [],
-    "description": "It is made from sticky rice",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ketan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ketan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ketan, https://en.wikipedia.org/wiki/Ketan"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Burasa, https://en.wikipedia.org/wiki/Burasa. The dish's own page was opened. It calls it a Bugis rice dumpling and names no single country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "ketupat",
     "name": "Ketupat",
     "name_variations": [],
     "description": "It is made from rice packed inside a diamond-shaped container of woven palm leaf pouch",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -107698,17 +106603,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Ketupat, https://en.wikipedia.org/wiki/Ketupat, which says: it says it is found across Southeast Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ketupat, https://en.wikipedia.org/wiki/Ketupat. The dish's own page was opened. It says it is found across Southeast Asia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ketupat, https://en.wikipedia.org/wiki/Ketupat"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ketupat, https://en.wikipedia.org/wiki/Ketupat. The dish's own page was opened. It says it is found across Southeast Asia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "lemang",
     "name": "Lemang",
     "name_variations": [],
     "description": "A traditional Malay food made of glutinous rice, coconut milk and salt, cooked in a hollowed bamboo stick lined with banana leaves in order to prevent the rice from sticking to the bamboo",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -107728,10 +106633,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Lemang, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Lemang, https://en.wikipedia.org/wiki/Lemang, which says: it calls it a Malay and Minangkabau food of Southeast Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Lemang, https://en.wikipedia.org/wiki/Lemang. The dish's own page was opened. It calls it a Malay and Minangkabau food of Southeast Asia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lemang, https://en.wikipedia.org/wiki/Lemang"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Lemang, https://en.wikipedia.org/wiki/Lemang. The dish's own page was opened. It calls it a Malay and Minangkabau food of Southeast Asia, so no single cuisine is stated and the score is 3.",
+    "name_line": "From the Proto-Malayo-Polynesian ləməŋ, to cook in a tube of green bamboo."
   },
   {
     "id": "lontong",
@@ -107758,10 +106664,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lontong, https://en.wikipedia.org/wiki/Lontong. The dish's own page calls it an Indonesian dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lontong, https://en.wikipedia.org/wiki/Lontong"
+    "authenticity_basis": "Wikipedia: Lontong, https://en.wikipedia.org/wiki/Lontong. The dish's own page calls it an Indonesian dish."
   },
   {
     "id": "nasi-gurih",
@@ -107788,10 +106694,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi gurih, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi gurih, https://en.wikipedia.org/wiki/Nasi_gurih"
+    "authenticity_basis": "Wikipedia: Nasi gurih, https://en.wikipedia.org/wiki/Nasi_gurih",
+    "name_line": "Succulent rice."
   },
   {
     "id": "nasi-jagung",
@@ -107974,36 +106881,6 @@
     "authenticity_basis": "Wikipedia: Kalio, https://en.wikipedia.org/wiki/Kalio"
   },
   {
-    "id": "kari-ayam",
-    "name": "Kari ayam",
-    "name_variations": [],
-    "description": "A type of curry dish cooked using chicken and spices",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kari ayam",
-        "author": "",
-        "year": "",
-        "url": "https://id.wikipedia.org/wiki/Kari_ayam",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Kari ayam on id Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kari ayam, https://id.wikipedia.org/wiki/Kari_ayam"
-  },
-  {
     "id": "kari-domba",
     "name": "Kari domba",
     "name_variations": [],
@@ -108032,36 +106909,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Mutton curry, an article on mutton curry that does not name kari domba. It is not an article about this dish."
-  },
-  {
-    "id": "kari-kepala-ikan",
-    "name": "Kari kepala ikan",
-    "name_variations": [],
-    "description": "A type of curry dish cooked using head of a red snapper, influenced by Indian and Peranakan cuisine",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kari kepala ikan",
-        "author": "",
-        "year": "",
-        "url": "https://id.wikipedia.org/wiki/Kari_kepala_ikan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Kari kepala ikan on id Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kari kepala ikan, https://id.wikipedia.org/wiki/Kari_kepala_ikan"
   },
   {
     "id": "kari-rajungan",
@@ -108124,36 +106971,6 @@
     "authenticity_basis": "Wikipedia list: List of Indonesian dishes, https://en.wikipedia.org/wiki/List_of_Indonesian_dishes"
   },
   {
-    "id": "aceh",
-    "name": "Aceh",
-    "name_variations": [],
-    "description": "A shark gulai cooked using herbs and spices that are very distinctive, such as temurui leaves and kaffir lime leaves",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Aceh",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aceh",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aceh, https://en.wikipedia.org/wiki/Aceh"
-  },
-  {
     "id": "opor-ayam",
     "name": "Opor ayam",
     "name_variations": [],
@@ -108184,36 +107001,6 @@
     "authenticity_basis": "Wikipedia: Opor ayam, https://en.wikipedia.org/wiki/Opor_ayam"
   },
   {
-    "id": "tempoyak",
-    "name": "Tempoyak",
-    "name_variations": [],
-    "description": "Catfish served in sweet and spicy fermented durian curry",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tempoyak",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tempoyak",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tempoyak, https://en.wikipedia.org/wiki/Tempoyak"
-  },
-  {
     "id": "arsik",
     "name": "Arsik",
     "name_variations": [],
@@ -108238,17 +107025,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Arsik, https://en.wikipedia.org/wiki/Arsik. The dish's own page calls it an Indonesian spicy fish dish of the Batak Toba and Mandailing people.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Arsik, https://en.wikipedia.org/wiki/Arsik"
+    "authenticity_basis": "Wikipedia: Arsik, https://en.wikipedia.org/wiki/Arsik. The dish's own page calls it an Indonesian spicy fish dish of the Batak Toba and Mandailing people."
   },
   {
     "id": "ayam-bakar",
     "name": "Ayam bakar",
     "name_variations": [],
     "description": "Charcoal-grilled spiced chicken",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -108268,10 +107055,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ayam bakar, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Ayam bakar, https://en.wikipedia.org/wiki/Ayam_bakar, which says: it calls it an Indonesian and Malay dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ayam bakar, https://en.wikipedia.org/wiki/Ayam_bakar. The dish's own page was opened. It calls it an Indonesian and Malay dish, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam bakar, https://en.wikipedia.org/wiki/Ayam_bakar"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ayam bakar, https://en.wikipedia.org/wiki/Ayam_bakar. The dish's own page was opened. It calls it an Indonesian and Malay dish, so no single cuisine is stated and the score is 3.",
+    "name_line": "Grilled chicken, in Indonesian and Malay."
   },
   {
     "id": "ayam-bumbu-rujak",
@@ -108328,17 +107116,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ayam geprek, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ayam geprek, https://en.wikipedia.org/wiki/Ayam_geprek. The dish's own page calls it Indonesian crispy battered fried chicken.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam geprek, https://en.wikipedia.org/wiki/Ayam_geprek"
+    "authenticity_basis": "Wikipedia: Ayam geprek, https://en.wikipedia.org/wiki/Ayam_geprek. The dish's own page calls it Indonesian crispy battered fried chicken.",
+    "name_line": "Crushed chicken: geprek is Javanese for crushed or smashed."
   },
   {
     "id": "ayam-goreng",
     "name": "Ayam goreng",
     "name_variations": [],
     "description": "Spiced chicken fried in coconut oil",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -108358,10 +107147,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ayam goreng, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Ayam goreng, https://en.wikipedia.org/wiki/Ayam_goreng, which says: it calls it an Indonesian and Malay dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ayam goreng, https://en.wikipedia.org/wiki/Ayam_goreng. The dish's own page was opened. It calls it an Indonesian and Malay dish, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam goreng, https://en.wikipedia.org/wiki/Ayam_goreng"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ayam goreng, https://en.wikipedia.org/wiki/Ayam_goreng. The dish's own page was opened. It calls it an Indonesian and Malay dish, so no single cuisine is stated and the score is 3.",
+    "name_line": "Fried chicken, in Indonesian and Malay."
   },
   {
     "id": "ayam-goreng-kalasan",
@@ -108418,10 +107208,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Ayam kecap, https://en.wikipedia.org/wiki/Ayam_kecap. The dish's own page calls it an Indonesian Javanese chicken dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam kecap, https://en.wikipedia.org/wiki/Ayam_kecap"
+    "authenticity_basis": "Wikipedia: Ayam kecap, https://en.wikipedia.org/wiki/Ayam_kecap. The dish's own page calls it an Indonesian Javanese chicken dish."
   },
   {
     "id": "ayam-kodok",
@@ -108448,10 +107238,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ayam kodok, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ayam kodok, https://en.wikipedia.org/wiki/Ayam_kodok. The dish's own page calls it an Indonesian stuffed and roasted chicken.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam kodok, https://en.wikipedia.org/wiki/Ayam_kodok"
+    "authenticity_basis": "Wikipedia: Ayam kodok, https://en.wikipedia.org/wiki/Ayam_kodok. The dish's own page calls it an Indonesian stuffed and roasted chicken.",
+    "name_line": "Frog chicken."
   },
   {
     "id": "ayam-pansuh",
@@ -108460,7 +107251,7 @@
       "Manok pansoh"
     ],
     "description": "A chicken meat cooked in bamboo stalk, filled with water (which will later be the soup), seasonings and covered with tapioca leaves from the cassava plant",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -108480,10 +107271,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Manok pansoh (manok-pansoh) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Manok pansoh (manok-pansoh) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Ayam pansuh, https://en.wikipedia.org/wiki/Ayam_pansuh, which says: it names West Kalimantan, Indonesia and Sarawak, Malaysia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ayam pansuh, https://en.wikipedia.org/wiki/Ayam_pansuh. The dish's own page was opened. It names West Kalimantan, Indonesia and Sarawak, Malaysia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam pansuh, https://en.wikipedia.org/wiki/Ayam_pansuh"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ayam pansuh, https://en.wikipedia.org/wiki/Ayam_pansuh. The dish's own page was opened. It names West Kalimantan, Indonesia and Sarawak, Malaysia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "ayam-penyet",
@@ -108510,10 +107301,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ayam penyet, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ayam penyet, https://en.wikipedia.org/wiki/Ayam_penyet. The dish's own page calls it an Indonesian, East Javanese, fried chicken dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam penyet, https://en.wikipedia.org/wiki/Ayam_penyet"
+    "authenticity_basis": "Wikipedia: Ayam penyet, https://en.wikipedia.org/wiki/Ayam_penyet. The dish's own page calls it an Indonesian, East Javanese, fried chicken dish.",
+    "name_line": "Squeezed chicken: penyet is Javanese for squeezed or pressed."
   },
   {
     "id": "ayam-pop",
@@ -108540,10 +107332,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ayam pop, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam pop, https://en.wikipedia.org/wiki/Ayam_pop"
+    "authenticity_basis": "Wikipedia: Ayam pop, https://en.wikipedia.org/wiki/Ayam_pop",
+    "name_line": "Named after pop music, dominant in the 1970s when the dish was named."
   },
   {
     "id": "ayam-taliwang",
@@ -108671,10 +107464,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Babi kecap, https://en.wikipedia.org/wiki/Babi_kecap. The dish's own page calls it an Indonesian braised pork.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Babi kecap, https://en.wikipedia.org/wiki/Babi_kecap"
+    "authenticity_basis": "Wikipedia: Babi kecap, https://en.wikipedia.org/wiki/Babi_kecap. The dish's own page calls it an Indonesian braised pork."
   },
   {
     "id": "babi-panggang",
@@ -108701,40 +107494,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Babi panggang, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Babi panggang, https://en.wikipedia.org/wiki/Babi_panggang"
-  },
-  {
-    "id": "sambal",
-    "name": "sambal",
-    "name_variations": [],
-    "description": "Nationwide, especially popular in East Java and Bali",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sambal",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sambal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sambal, https://en.wikipedia.org/wiki/Sambal"
+    "authenticity_basis": "Wikipedia: Babi panggang, https://en.wikipedia.org/wiki/Babi_panggang",
+    "name_line": "Babi is pig or pork; panggang is grilled or roasted."
   },
   {
     "id": "betutu",
@@ -108765,36 +107529,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Betutu, https://en.wikipedia.org/wiki/Betutu"
-  },
-  {
-    "id": "sweet-soy-sauce",
-    "name": "sweet soy sauce",
-    "name_variations": [],
-    "description": "Bistik jawa",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sweet soy sauce",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sweet_soy_sauce",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sweet soy sauce, https://en.wikipedia.org/wiki/Sweet_soy_sauce"
   },
   {
     "id": "bola-ikan",
@@ -108977,66 +107711,6 @@
     "authenticity_basis": "Wikipedia: Cakalang fufu, https://en.wikipedia.org/wiki/Cakalang_fufu"
   },
   {
-    "id": "cincalok",
-    "name": "Cincalok",
-    "name_variations": [],
-    "description": "Fermented small shrimps or krill",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cincalok",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cincalok",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cincalok, https://en.wikipedia.org/wiki/Cincalok"
-  },
-  {
-    "id": "cumi-asin",
-    "name": "Cumi asin",
-    "name_variations": [],
-    "description": "Firefly squid seasoned with salt",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cumi asin",
-        "author": "",
-        "year": "",
-        "url": "https://id.wikipedia.org/wiki/Cumi_asin",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Cumi asin on id Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cumi asin, https://id.wikipedia.org/wiki/Cumi_asin"
-  },
-  {
     "id": "cumi-balado",
     "name": "Cumi balado",
     "name_variations": [],
@@ -109091,10 +107765,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dengke mas naniura, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dengke mas naniura, https://en.wikipedia.org/wiki/Dengke_mas_naniura"
+    "authenticity_basis": "Wikipedia: Dengke mas naniura, https://en.wikipedia.org/wiki/Dengke_mas_naniura",
+    "name_line": "Pickled fish, in Toba Batak."
   },
   {
     "id": "haisom-cah-jamur",
@@ -109151,17 +107826,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Iga penyet, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Iga penyet, https://en.wikipedia.org/wiki/Iga_penyet"
+    "authenticity_basis": "Wikipedia: Iga penyet, https://en.wikipedia.org/wiki/Iga_penyet",
+    "name_line": "Iga is ribs; penyet is Javanese for to squeeze, as the meat is pressed against a mortar of sambal."
   },
   {
     "id": "ikan-bakar",
     "name": "Ikan bakar",
     "name_variations": [],
     "description": "Charcoal-grilled spiced fish/seafood",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -109181,17 +107857,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ikan bakar, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Ikan bakar, https://en.wikipedia.org/wiki/Ikan_bakar, which says: it calls it a Malay dish and gives Malay and Indonesian names; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ikan bakar, https://en.wikipedia.org/wiki/Ikan_bakar. The dish's own page was opened. It calls it a Malay dish and gives Malay and Indonesian names, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ikan bakar, https://en.wikipedia.org/wiki/Ikan_bakar"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ikan bakar, https://en.wikipedia.org/wiki/Ikan_bakar. The dish's own page was opened. It calls it a Malay dish and gives Malay and Indonesian names, so no single cuisine is stated and the score is 3.",
+    "name_line": "Grilled fish, in Malay and Indonesian."
   },
   {
     "id": "ikan-goreng",
     "name": "Ikan goreng",
     "name_variations": [],
     "description": "Spiced fish/seafood deep fried in coconut oil",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -109211,40 +107888,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ikan goreng, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Ikan goreng, https://en.wikipedia.org/wiki/Ikan_goreng, which says: it gives Indonesian and Malay names and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ikan goreng, https://en.wikipedia.org/wiki/Ikan_goreng. The dish's own page was opened. It gives Indonesian and Malay names and names no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ikan goreng, https://en.wikipedia.org/wiki/Ikan_goreng"
-  },
-  {
-    "id": "woku",
-    "name": "Woku",
-    "name_variations": [],
-    "description": "Spicy and sour fish dish",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Woku",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Woku",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Woku, https://en.wikipedia.org/wiki/Woku"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ikan goreng, https://en.wikipedia.org/wiki/Ikan_goreng. The dish's own page was opened. It gives Indonesian and Malay names and names no single country, so no single cuisine is stated and the score is 3.",
+    "name_line": "Fried fish, in Indonesian and Malay."
   },
   {
     "id": "krechek",
@@ -109275,36 +107923,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Krechek, https://en.wikipedia.org/wiki/Krechek"
-  },
-  {
-    "id": "shrimp-paste",
-    "name": "shrimp paste",
-    "name_variations": [],
-    "description": "Meat dish (usually Mutton)",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Shrimp paste",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Shrimp_paste",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shrimp paste, https://en.wikipedia.org/wiki/Shrimp_paste"
   },
   {
     "id": "na-tinombur",
@@ -109341,7 +107959,7 @@
     "name": "Paniki",
     "name_variations": [],
     "description": "Bat cooked in Minahasan-style",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -109361,17 +107979,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Paniki, a disambiguation page whose food entry redirects to the general article Bat as food; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Paniki, https://en.wikipedia.org/wiki/Paniki. The cited page is a disambiguation page; its food entry, Paniki (food), redirects to Bat as food, a general article. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Paniki, https://en.wikipedia.org/wiki/Paniki"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Paniki, https://en.wikipedia.org/wiki/Paniki. The cited page is a disambiguation page; its food entry, Paniki (food), redirects to Bat as food, a general article. It is not an article about this dish."
   },
   {
     "id": "pannenkoek",
     "name": "Pannenkoek",
     "name_variations": [],
     "description": "A Dutch-influenced pancake with larger diameter and thinner",
-    "cuisine": "Indonesian",
+    "cuisine": "Dutch",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -109391,10 +108009,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pannenkoek, https://en.wikipedia.org/wiki/Pannenkoek. The dish's own page says it has origins in the Netherlands. The stored cuisine was Indonesian.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pannenkoek, https://en.wikipedia.org/wiki/Pannenkoek"
+    "authenticity_basis": "Wikipedia: Pannenkoek, https://en.wikipedia.org/wiki/Pannenkoek. The dish's own page says it has origins in the Netherlands. The stored cuisine was Indonesian."
   },
   {
     "id": "pecel-lele",
@@ -109513,10 +108131,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Begedil (begedil) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Begedil (begedil) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Perkedel, https://en.wikipedia.org/wiki/Perkedel. The dish's own page says they come from Javanese cuisine in Indonesia.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Perkedel, https://en.wikipedia.org/wiki/Perkedel"
+    "authenticity_basis": "Wikipedia: Perkedel, https://en.wikipedia.org/wiki/Perkedel. The dish's own page says they come from Javanese cuisine in Indonesia."
   },
   {
     "id": "perkedel-jagung",
@@ -109577,36 +108195,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Indonesian dishes, https://en.wikipedia.org/wiki/List_of_Indonesian_dishes"
-  },
-  {
-    "id": "puyunghai",
-    "name": "Puyunghai",
-    "name_variations": [],
-    "description": "An omelette which is usually made from the mixture of vegetables such as carrots, bean sprouts, and cabbages, mixed with meats such as crab meat, shrimp, or minced chicken. The dish is served in sweet and sour sauce with peas",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Puyunghai",
-        "author": "",
-        "year": "",
-        "url": "https://id.wikipedia.org/wiki/Puyunghai",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Puyunghai on id Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Puyunghai, https://id.wikipedia.org/wiki/Puyunghai"
   },
   {
     "id": "rintek-wuuk",
@@ -109783,10 +108371,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sate lilit, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sate lilit, https://en.wikipedia.org/wiki/Sate_lilit"
+    "authenticity_basis": "Wikipedia: Sate lilit, https://en.wikipedia.org/wiki/Sate_lilit",
+    "name_line": "Lilit means to wrap around: the meat is wrapped around the stick rather than skewered."
   },
   {
     "id": "sate-madura",
@@ -109864,7 +108453,7 @@
     "name": "Sate taichan",
     "name_variations": [],
     "description": "A spicy chicken satay in hot sambal sauce, served with lontong",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -109884,10 +108473,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Sate taichan, https://en.wikipedia.org/wiki/Sate_taichan, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sate taichan, https://en.wikipedia.org/wiki/Sate_taichan. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sate taichan, https://en.wikipedia.org/wiki/Sate_taichan"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sate taichan, https://en.wikipedia.org/wiki/Sate_taichan. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "sate-udang",
@@ -109985,10 +108574,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Se'i, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Se'i, https://en.wikipedia.org/wiki/Se%27i"
+    "authenticity_basis": "Wikipedia: Se'i, https://en.wikipedia.org/wiki/Se%27i",
+    "name_line": "Smoked meat, in the language of Rote Island."
   },
   {
     "id": "selat-solo",
@@ -110045,10 +108635,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Swikee, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Swikee, https://en.wikipedia.org/wiki/Swikee. The dish's own page calls it a Chinese Indonesian frog leg dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Swikee, https://en.wikipedia.org/wiki/Swikee"
+    "authenticity_basis": "Wikipedia: Swikee, https://en.wikipedia.org/wiki/Swikee. The dish's own page calls it a Chinese Indonesian frog leg dish.",
+    "name_line": "From the Hokkien súi-ke, water chicken, probably a euphemism for frogs."
   },
   {
     "id": "tauge-ayam",
@@ -110081,36 +108672,6 @@
     "authenticity_basis": "Wikipedia list: List of Indonesian dishes, https://en.wikipedia.org/wiki/List_of_Indonesian_dishes"
   },
   {
-    "id": "telur-asin",
-    "name": "Telur asin",
-    "name_variations": [],
-    "description": "Salted duck egg",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Telur asin",
-        "author": "",
-        "year": "",
-        "url": "https://id.wikipedia.org/wiki/Telur_asin",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Telur asin on id Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Telur asin, https://id.wikipedia.org/wiki/Telur_asin"
-  },
-  {
     "id": "telur-pindang",
     "name": "Telur pindang",
     "name_variations": [],
@@ -110135,10 +108696,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Telur pindang, https://en.wikipedia.org/wiki/Telur_pindang. The dish's own page says they originate from the Javanese cuisine of Indonesia.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Telur pindang, https://en.wikipedia.org/wiki/Telur_pindang"
+    "authenticity_basis": "Wikipedia: Telur pindang, https://en.wikipedia.org/wiki/Telur_pindang. The dish's own page says they originate from the Javanese cuisine of Indonesia."
   },
   {
     "id": "tinorangsak",
@@ -110238,40 +108799,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mun tahu, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mun tahu, https://en.wikipedia.org/wiki/Mun_tahu. The dish's own page calls it a Chinese Indonesian dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mun tahu, https://en.wikipedia.org/wiki/Mun_tahu"
-  },
-  {
-    "id": "oncom",
-    "name": "Oncom",
-    "name_variations": [],
-    "description": "Fermented beans using Neurospora intermedia mould",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Oncom",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Oncom",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oncom, https://en.wikipedia.org/wiki/Oncom"
+    "authenticity_basis": "Wikipedia: Mun tahu, https://en.wikipedia.org/wiki/Mun_tahu. The dish's own page calls it a Chinese Indonesian dish.",
+    "name_line": "Braised tofu: mun is braised, and tahu is Indonesian for tofu."
   },
   {
     "id": "sapo-tahu",
@@ -110298,40 +108830,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sapo tahu, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Sapo tahu, https://en.wikipedia.org/wiki/Sapo_tahu. The dish's own page calls it a Chinese Indonesian tofu dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sapo tahu, https://en.wikipedia.org/wiki/Sapo_tahu"
-  },
-  {
-    "id": "tahu",
-    "name": "Tahu",
-    "name_variations": [],
-    "description": "Chinese origin, basically a soy milk cheese. It can be fried, stir fried, stewed, as soup ingredient, even also for sweets",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tahu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tahu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tahu, https://en.wikipedia.org/wiki/Tahu"
+    "authenticity_basis": "Wikipedia: Sapo tahu, https://en.wikipedia.org/wiki/Sapo_tahu. The dish's own page calls it a Chinese Indonesian tofu dish.",
+    "name_line": "Claypot tofu: sapo is from the Chinese for a clay cooking pot, and tahu is tofu."
   },
   {
     "id": "tahu-campur",
@@ -110358,17 +108861,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Tahu campur, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tahu campur, https://en.wikipedia.org/wiki/Tahu_campur"
+    "authenticity_basis": "Wikipedia: Tahu campur, https://en.wikipedia.org/wiki/Tahu_campur",
+    "name_line": "Mixed tofu, in Javanese."
   },
   {
     "id": "tahu-goreng",
     "name": "Tahu goreng",
     "name_variations": [],
     "description": "Soy food, tofu dish",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -110388,10 +108892,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Tahu goreng, https://en.wikipedia.org/wiki/Tahu_goreng, which says: it names the cuisines of Indonesia, Brunei, Malaysia and Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tahu goreng, https://en.wikipedia.org/wiki/Tahu_goreng. The dish's own page was opened. It names the cuisines of Indonesia, Brunei, Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tahu goreng, https://en.wikipedia.org/wiki/Tahu_goreng"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Tahu goreng, https://en.wikipedia.org/wiki/Tahu_goreng. The dish's own page was opened. It names the cuisines of Indonesia, Brunei, Malaysia and Singapore, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "tahu-sumedang",
@@ -110418,100 +108922,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Tahu sumedang, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tahu sumedang, https://en.wikipedia.org/wiki/Tahu_sumedang"
-  },
-  {
-    "id": "tauco",
-    "name": "tauco",
-    "name_variations": [],
-    "description": "Soy food, tofu dish",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tauco",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tauco",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tauco, https://en.wikipedia.org/wiki/Tauco"
-  },
-  {
-    "id": "tempeh",
-    "name": "Tempeh",
-    "name_variations": [],
-    "description": "Can be cooked into various dishes; such as tempe bacem, tempe goreng, tempe orek, tumis tempe",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tempeh",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tempeh",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tempeh, https://en.wikipedia.org/wiki/Tempeh"
-  },
-  {
-    "id": "yong-tau-fu",
-    "name": "Yong tau fu",
-    "name_variations": [],
-    "description": "A tofu dish that consisting primarily of tofu filled with ground meat mixture or fish paste",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yong tau fu",
-        "author": "",
-        "year": "",
-        "url": "https://id.wikipedia.org/wiki/Yong_tau_fu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Yong tau fu on id Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yong tau fu, https://id.wikipedia.org/wiki/Yong_tau_fu"
+    "authenticity_basis": "Wikipedia: Tahu sumedang, https://en.wikipedia.org/wiki/Tahu_sumedang",
+    "name_line": "Sumedang tofu, after the city in West Java where it originated."
   },
   {
     "id": "cha-sio",
@@ -110574,36 +108989,6 @@
     "authenticity_basis": "Wikipedia: Dendeng, https://en.wikipedia.org/wiki/Dendeng"
   },
   {
-    "id": "pekasam",
-    "name": "Pekasam",
-    "name_variations": [],
-    "description": "A freshwater fish that fermented until it tastes sour, then seasoned with chili and sugar",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pekasam",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pekasam",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pekasam, https://en.wikipedia.org/wiki/Pekasam"
-  },
-  {
     "id": "serundeng",
     "name": "Serundeng",
     "name_variations": [
@@ -110636,41 +109021,11 @@
     "authenticity_basis": "Wikipedia: Serundeng, https://en.wikipedia.org/wiki/Serundeng"
   },
   {
-    "id": "islamic-new-year",
-    "name": "Islamic New Year",
-    "name_variations": [],
-    "description": "Grain porridge",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Islamic New Year",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Islamic_New_Year",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Islamic New Year, https://en.wikipedia.org/wiki/Islamic_New_Year"
-  },
-  {
     "id": "bubur-ayam",
     "name": "Bubur ayam",
     "name_variations": [],
     "description": "Rice porridge served with soy sauce, spices, fried shallots, shredded chicken meat, beans, cakwee, krupuk, and sambal",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -110690,17 +109045,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bubur ayam, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Bubur ayam, https://en.wikipedia.org/wiki/Bubur_ayam, which says: it calls it an Indonesian and Malay version of chicken congee; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bubur ayam, https://en.wikipedia.org/wiki/Bubur_ayam. The dish's own page was opened. It calls it an Indonesian and Malay version of chicken congee, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bubur ayam, https://en.wikipedia.org/wiki/Bubur_ayam"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Bubur ayam, https://en.wikipedia.org/wiki/Bubur_ayam. The dish's own page was opened. It calls it an Indonesian and Malay version of chicken congee, so no single cuisine is stated and the score is 3.",
+    "name_line": "Chicken congee, in Indonesian and Malay."
   },
   {
     "id": "bubur-pedas",
     "name": "Bubur pedas",
     "name_variations": [],
     "description": "Type of porridge made from finely ground sauteed rice and grated coconut. It is popular during Ramadan",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -110720,10 +109076,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Bubur pedas, https://en.wikipedia.org/wiki/Bubur_pedas, which says: it names Sambas, Indonesia and Sarawak, Malaysia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bubur pedas, https://en.wikipedia.org/wiki/Bubur_pedas. The dish's own page was opened. It names Sambas, Indonesia and Sarawak, Malaysia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bubur pedas, https://en.wikipedia.org/wiki/Bubur_pedas"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Bubur pedas, https://en.wikipedia.org/wiki/Bubur_pedas. The dish's own page was opened. It names Sambas, Indonesia and Sarawak, Malaysia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "tinutuan",
@@ -110780,10 +109136,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Docang, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Docang, https://en.wikipedia.org/wiki/Docang"
+    "authenticity_basis": "Wikipedia: Docang, https://en.wikipedia.org/wiki/Docang",
+    "name_line": "The origin of the name is uncertain."
   },
   {
     "id": "ketupat-sayur",
@@ -110881,10 +109238,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Lontong balap, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lontong balap, https://en.wikipedia.org/wiki/Lontong_balap"
+    "authenticity_basis": "Wikipedia: Lontong balap, https://en.wikipedia.org/wiki/Lontong_balap",
+    "name_line": "Racing rice cake."
   },
   {
     "id": "lontong-cap-go-meh",
@@ -110911,10 +109269,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lontong cap go meh, https://en.wikipedia.org/wiki/Lontong_cap_go_meh. The dish's own page calls it a Chinese Indonesian take on Javanese dishes.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lontong cap go meh, https://en.wikipedia.org/wiki/Lontong_cap_go_meh"
+    "authenticity_basis": "Wikipedia: Lontong cap go meh, https://en.wikipedia.org/wiki/Lontong_cap_go_meh. The dish's own page calls it a Chinese Indonesian take on Javanese dishes."
   },
   {
     "id": "lontong-sayur",
@@ -110941,10 +109299,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Lontong sayur, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lontong sayur, https://en.wikipedia.org/wiki/Lontong_sayur"
+    "authenticity_basis": "Wikipedia: Lontong sayur, https://en.wikipedia.org/wiki/Lontong_sayur",
+    "name_line": "Vegetable rice cake."
   },
   {
     "id": "nasi-ambeng",
@@ -110971,10 +109330,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Nasi ambeng, https://en.wikipedia.org/wiki/Nasi_ambeng. The dish's own page calls it an Indonesian (Javanese) fragrant rice dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi ambeng, https://en.wikipedia.org/wiki/Nasi_ambeng"
+    "authenticity_basis": "Wikipedia: Nasi ambeng, https://en.wikipedia.org/wiki/Nasi_ambeng. The dish's own page calls it an Indonesian (Javanese) fragrant rice dish."
   },
   {
     "id": "nasi-ayam",
@@ -111172,7 +109531,7 @@
     "name": "Nasi dagang",
     "name_variations": [],
     "description": "A rice dish consisting of rice steamed in coconut milk, fish curry and extra ingredients such as fried shaved coconut, hard-boiled eggs and vegetable pickles",
-    "cuisine": "Indonesian",
+    "cuisine": "Malaysian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -111192,10 +109551,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi dagang, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Nasi dagang, https://en.wikipedia.org/wiki/Nasi_dagang. The dish's own page calls it a Malaysian dish. The stored cuisine was Indonesian.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi dagang, https://en.wikipedia.org/wiki/Nasi_dagang"
+    "authenticity_basis": "Wikipedia: Nasi dagang, https://en.wikipedia.org/wiki/Nasi_dagang. The dish's own page calls it a Malaysian dish. The stored cuisine was Indonesian.",
+    "name_line": "Trader's rice."
   },
   {
     "id": "nasi-gandul",
@@ -111222,10 +109582,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi gandul, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi gandul, https://en.wikipedia.org/wiki/Nasi_gandul"
+    "authenticity_basis": "Wikipedia: Nasi gandul, https://en.wikipedia.org/wiki/Nasi_gandul",
+    "name_line": "Gandul is Javanese for hanging, from the balancing rods vendors carried it on."
   },
   {
     "id": "nasi-goreng-jawa",
@@ -111252,10 +109613,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi goreng jawa, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi goreng jawa, https://en.wikipedia.org/wiki/Nasi_goreng_jawa"
+    "authenticity_basis": "Wikipedia: Nasi goreng jawa, https://en.wikipedia.org/wiki/Nasi_goreng_jawa",
+    "name_line": "Javanese fried rice: nasi is cooked rice, goreng fried, Jawa Java."
   },
   {
     "id": "nasi-goreng-kambing",
@@ -111292,7 +109654,7 @@
     "name": "Nasi goreng pattaya",
     "name_variations": [],
     "description": "A type of fried rice that made by covering or wrapping chicken fried rice, in fried egg. It is often served with chili sauce and cucumber",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -111312,10 +109674,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi goreng pattaya, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Nasi goreng pattaya, https://en.wikipedia.org/wiki/Nasi_goreng_pattaya, which says: it calls it a Southeast Asian fried rice dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Nasi goreng pattaya, https://en.wikipedia.org/wiki/Nasi_goreng_pattaya. The dish's own page was opened. It calls it a Southeast Asian fried rice dish, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi goreng pattaya, https://en.wikipedia.org/wiki/Nasi_goreng_pattaya"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Nasi goreng pattaya, https://en.wikipedia.org/wiki/Nasi_goreng_pattaya. The dish's own page was opened. It calls it a Southeast Asian fried rice dish, so no single cuisine is stated and the score is 3.",
+    "name_line": "Believed to come from Pattaya, the Thai beach resort, though the dish is more common in Malaysia."
   },
   {
     "id": "nasi-jamblang",
@@ -111432,10 +109795,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi kari, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Nasi kari, https://en.wikipedia.org/wiki/Nasi_kari. The dish's own page calls it an Indian Indonesian rice dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi kari, https://en.wikipedia.org/wiki/Nasi_kari"
+    "authenticity_basis": "Wikipedia: Nasi kari, https://en.wikipedia.org/wiki/Nasi_kari. The dish's own page calls it an Indian Indonesian rice dish.",
+    "name_line": "Curry rice."
   },
   {
     "id": "nasi-kebuli",
@@ -111462,10 +109826,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Nasi kebuli, https://en.wikipedia.org/wiki/Nasi_kebuli. The dish's own page calls it an Indonesian variation of pilaf.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi kebuli, https://en.wikipedia.org/wiki/Nasi_kebuli"
+    "authenticity_basis": "Wikipedia: Nasi kebuli, https://en.wikipedia.org/wiki/Nasi_kebuli. The dish's own page calls it an Indonesian variation of pilaf."
   },
   {
     "id": "nasi-kucing",
@@ -111492,10 +109856,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi kucing, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi kucing, https://en.wikipedia.org/wiki/Nasi_kucing"
+    "authenticity_basis": "Wikipedia: Nasi kucing, https://en.wikipedia.org/wiki/Nasi_kucing",
+    "name_line": "Cat rice, for its small portion, the size the Javanese would give a pet cat."
   },
   {
     "id": "nasi-kuning",
@@ -111522,10 +109887,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi kuning, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Nasi kuning, https://en.wikipedia.org/wiki/Nasi_kuning. The dish's own page calls it an Indonesian fragrant rice dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi kuning, https://en.wikipedia.org/wiki/Nasi_kuning"
+    "authenticity_basis": "Wikipedia: Nasi kuning, https://en.wikipedia.org/wiki/Nasi_kuning. The dish's own page calls it an Indonesian fragrant rice dish.",
+    "name_line": "Yellow rice."
   },
   {
     "id": "nasi-liwet",
@@ -111592,7 +109958,7 @@
     "name": "Nasi minyak",
     "name_variations": [],
     "description": "A cooked rice with ghee and spices",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -111612,10 +109978,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi minyak, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Nasi minyak, https://en.wikipedia.org/wiki/Nasi_minyak, which says: it calls it an Indonesian and Malay dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Nasi minyak, https://en.wikipedia.org/wiki/Nasi_minyak. The dish's own page was opened. It calls it an Indonesian and Malay dish, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi minyak, https://en.wikipedia.org/wiki/Nasi_minyak"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Nasi minyak, https://en.wikipedia.org/wiki/Nasi_minyak. The dish's own page was opened. It calls it an Indonesian and Malay dish, so no single cuisine is stated and the score is 3.",
+    "name_line": "Oily rice, in Malay: nasi is rice and minyak is oil."
   },
   {
     "id": "nasi-padang",
@@ -111642,10 +110009,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi padang, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Nasi padang, https://en.wikipedia.org/wiki/Nasi_padang. The dish's own page says it originates from West Sumatra, Indonesia.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi padang, https://en.wikipedia.org/wiki/Nasi_padang"
+    "authenticity_basis": "Wikipedia: Nasi padang, https://en.wikipedia.org/wiki/Nasi_padang. The dish's own page says it originates from West Sumatra, Indonesia.",
+    "name_line": "Named after the city of Padang, capital of West Sumatra."
   },
   {
     "id": "nasi-pecel",
@@ -111702,10 +110070,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi tempong, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi tempong, https://en.wikipedia.org/wiki/Nasi_tempong"
+    "authenticity_basis": "Wikipedia: Nasi tempong, https://en.wikipedia.org/wiki/Nasi_tempong",
+    "name_line": "Tempong is an Osing word meaning to be slapped."
   },
   {
     "id": "nasi-tim",
@@ -111732,10 +110101,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nasi tim, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Nasi tim, https://en.wikipedia.org/wiki/Nasi_tim. The dish's own page calls it a Chinese Indonesian steamed chicken rice.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi tim, https://en.wikipedia.org/wiki/Nasi_tim"
+    "authenticity_basis": "Wikipedia: Nasi tim, https://en.wikipedia.org/wiki/Nasi_tim. The dish's own page calls it a Chinese Indonesian steamed chicken rice.",
+    "name_line": "Nasi is cooked rice and tim means steam."
   },
   {
     "id": "nasi-timbel",
@@ -111802,7 +110172,7 @@
     "name": "Nasi ulam",
     "name_variations": [],
     "description": "Steamed rice mixed with kuah semur (sweet soy sauce soup), serundeng (coconut granules) and peanut granules, sliced cucumber and bean sprouts; served with variety of vegetables and meat of choice toppings, such as dendeng daging (beef jerky), omelette, anchovy, fried tempeh",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -111822,10 +110192,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Nasi ulam, https://en.wikipedia.org/wiki/Nasi_ulam, which says: it names Betawi, Malay and Peranakan cuisines; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Nasi ulam, https://en.wikipedia.org/wiki/Nasi_ulam. The dish's own page was opened. It names Betawi, Malay and Peranakan cuisines, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi ulam, https://en.wikipedia.org/wiki/Nasi_ulam"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Nasi ulam, https://en.wikipedia.org/wiki/Nasi_ulam. The dish's own page was opened. It names Betawi, Malay and Peranakan cuisines, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "rijsttafel",
@@ -111834,7 +110204,7 @@
       "Indonesian rice table"
     ],
     "description": "Rice accompanied by side dishes served in small portions",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -111854,10 +110224,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Indonesian rice table (indonesian-rice-table) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Indonesian rice table (indonesian-rice-table) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Rijsttafel, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Rijsttafel, https://en.wikipedia.org/wiki/Rijsttafel, which says: it calls it an Indonesian meal adapted by the Dutch; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rijsttafel, https://en.wikipedia.org/wiki/Rijsttafel. The dish's own page was opened. It calls it an Indonesian meal adapted by the Dutch, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rijsttafel, https://en.wikipedia.org/wiki/Rijsttafel"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Rijsttafel, https://en.wikipedia.org/wiki/Rijsttafel. The dish's own page was opened. It calls it an Indonesian meal adapted by the Dutch, so no single cuisine is stated and the score is 3.",
+    "name_line": "Rice table."
   },
   {
     "id": "tumpeng",
@@ -111884,10 +110255,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tumpeng, https://en.wikipedia.org/wiki/Tumpeng. The dish's own page calls it an Indonesian cone-shaped rice dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tumpeng, https://en.wikipedia.org/wiki/Tumpeng"
+    "authenticity_basis": "Wikipedia: Tumpeng, https://en.wikipedia.org/wiki/Tumpeng. The dish's own page calls it an Indonesian cone-shaped rice dish."
   },
   {
     "id": "uli-bakar",
@@ -111920,41 +110291,11 @@
     "authenticity_basis": "Wikipedia list: List of Indonesian dishes, https://en.wikipedia.org/wiki/List_of_Indonesian_dishes"
   },
   {
-    "id": "bakmi",
-    "name": "Bakmi",
-    "name_variations": [],
-    "description": "Bakmi is normally boiled for serving. When bakmi is intended for use in soup, it is usually boiled separately from the broth. The noodles are usually mixed with either pork fat, chicken fat, or beef fat",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bakmi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bakmi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bakmi, https://en.wikipedia.org/wiki/Bakmi"
-  },
-  {
     "id": "bihun-goreng",
     "name": "Bihun goreng",
     "name_variations": [],
     "description": "Fried thin rice noodles with spices and chili darkened with kecap manis",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -111974,10 +110315,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Bihun goreng, https://en.wikipedia.org/wiki/Bihun_goreng, which says: it gives Indonesian and Malay names and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bihun goreng, https://en.wikipedia.org/wiki/Bihun_goreng. The dish's own page was opened. It gives Indonesian and Malay names and names no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bihun goreng, https://en.wikipedia.org/wiki/Bihun_goreng"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Bihun goreng, https://en.wikipedia.org/wiki/Bihun_goreng. The dish's own page was opened. It gives Indonesian and Malay names and names no single country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "i-fu-mi",
@@ -112034,10 +110375,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kwetiau ayam, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kwetiau ayam, https://en.wikipedia.org/wiki/Kwetiau_ayam. The dish's own page calls it a Chinese Indonesian dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kwetiau ayam, https://en.wikipedia.org/wiki/Kwetiau_ayam"
+    "authenticity_basis": "Wikipedia: Kwetiau ayam, https://en.wikipedia.org/wiki/Kwetiau_ayam. The dish's own page calls it a Chinese Indonesian dish.",
+    "name_line": "Indonesian for chicken kway teow."
   },
   {
     "id": "kwetiau-goreng",
@@ -112064,10 +110406,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kwetiau goreng, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kwetiau goreng, https://en.wikipedia.org/wiki/Kwetiau_goreng. The dish's own page calls it an Indonesian style of stir-fried flat rice noodles.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kwetiau goreng, https://en.wikipedia.org/wiki/Kwetiau_goreng"
+    "authenticity_basis": "Wikipedia: Kwetiau goreng, https://en.wikipedia.org/wiki/Kwetiau_goreng. The dish's own page calls it an Indonesian style of stir-fried flat rice noodles.",
+    "name_line": "Fried kway teow."
   },
   {
     "id": "kwetiau-siram-sapi",
@@ -112124,17 +110467,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lakso, https://en.wikipedia.org/wiki/Lakso. The dish's own page calls it a spicy Indonesian noodle dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lakso, https://en.wikipedia.org/wiki/Lakso"
+    "authenticity_basis": "Wikipedia: Lakso, https://en.wikipedia.org/wiki/Lakso. The dish's own page calls it a spicy Indonesian noodle dish."
   },
   {
     "id": "mi-goreng",
     "name": "Mi goreng",
     "name_variations": [],
     "description": "(Fried Noodles) served with eggs, sometimes chicken, beef or seafood, with assorted vegetables such as thinly sliced carrots, (bok choi) or Chinese cabbage",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -112154,10 +110497,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Mi goreng, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Mi goreng, https://en.wikipedia.org/wiki/Mi_goreng. The dish is named only on a list page, not in an article of its own. The page Mi goreng is a disambiguation page; it has no article on this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mi goreng, https://en.wikipedia.org/wiki/Mi_goreng"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Mi goreng, https://en.wikipedia.org/wiki/Mi_goreng. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "mi-jawa",
@@ -112224,7 +110567,7 @@
     "name": "Mi kuah",
     "name_variations": [],
     "description": "Boiled noodle soup",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -112244,10 +110587,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Mi kuah on id Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Mi kuah, https://id.wikipedia.org/wiki/Mi_kuah, which says: it describes noodle soups as a staple across East and Southeast Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mi kuah, https://id.wikipedia.org/wiki/Mi_kuah. The dish's own page was opened. It describes noodle soups as a staple across East and Southeast Asia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mi kuah, https://id.wikipedia.org/wiki/Mi_kuah"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Mi kuah, https://id.wikipedia.org/wiki/Mi_kuah. The dish's own page was opened. It describes noodle soups as a staple across East and Southeast Asia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "soto-mi",
@@ -112276,10 +110619,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Mee soto (mee-soto) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Mee soto (mee-soto) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Soto mi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Soto mi, https://en.wikipedia.org/wiki/Soto_mi. The dish's own page calls it a spicy Indonesian noodle soup.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Soto mi, https://en.wikipedia.org/wiki/Soto_mi"
+    "authenticity_basis": "Wikipedia: Soto mi, https://en.wikipedia.org/wiki/Soto_mi. The dish's own page calls it a spicy Indonesian noodle soup.",
+    "name_line": "Mie is noodle, and soto is Indonesian soup."
   },
   {
     "id": "asam-pedas",
@@ -112319,7 +110663,7 @@
     "name": "Ayam buah keluak",
     "name_variations": [],
     "description": "A chicken rib stew cooked with the nuts from the Pangium edule. For this recipe, the contents of the buah keluak is dug out and sauteed with aromatics and seasonings, before it is stuffed back into the nuts and braised with the chicken rib pieces",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "stew",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -112339,40 +110683,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Ayam buah keluak, https://en.wikipedia.org/wiki/Ayam_buah_keluak, which says: it calls it a Peranakan dish and names no single country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ayam buah keluak, https://en.wikipedia.org/wiki/Ayam_buah_keluak. The dish's own page was opened. It calls it a Peranakan dish and names no single country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ayam buah keluak, https://en.wikipedia.org/wiki/Ayam_buah_keluak"
-  },
-  {
-    "id": "bakso-ikan",
-    "name": "Bakso ikan",
-    "name_variations": [],
-    "description": "Small balls that were made from fish",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bakso ikan",
-        "author": "",
-        "year": "",
-        "url": "https://id.wikipedia.org/wiki/Bakso_ikan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Bakso ikan on id Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bakso ikan, https://id.wikipedia.org/wiki/Bakso_ikan"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ayam buah keluak, https://en.wikipedia.org/wiki/Ayam_buah_keluak. The dish's own page was opened. It calls it a Peranakan dish and names no single country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "bakwan-malang",
@@ -112500,10 +110814,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Coto Makassar, https://en.wikipedia.org/wiki/Coto_Makassar. The dish's own page calls it an Indonesian traditional soup from Makassar.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coto makassar, https://en.wikipedia.org/wiki/Coto_makassar"
+    "authenticity_basis": "Wikipedia: Coto Makassar, https://en.wikipedia.org/wiki/Coto_Makassar. The dish's own page calls it an Indonesian traditional soup from Makassar."
   },
   {
     "id": "empal-gentong",
@@ -112641,7 +110955,7 @@
     "name": "Marak",
     "name_variations": [],
     "description": "Goat meat dish with pumpkin and chicken meat. This dish was result of Arab–Indonesian acculturation",
-    "cuisine": "Indonesian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -112661,10 +110975,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Marak, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Marak, https://en.wikipedia.org/wiki/Marak. The dish is named only on a list page, not in an article of its own. The page Marak is a disambiguation page; it has no article on this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Marak, https://en.wikipedia.org/wiki/Marak"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Marak, https://en.wikipedia.org/wiki/Marak. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "pallubasa",
@@ -112695,36 +111009,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pallubasa, https://en.wikipedia.org/wiki/Pallubasa"
-  },
-  {
-    "id": "pindang",
-    "name": "Pindang",
-    "name_variations": [],
-    "description": "Fish boiled in salt and sour-tasting spices, usually tamarind",
-    "cuisine": "Indonesian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pindang",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pindang",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pindang, https://en.wikipedia.org/wiki/Pindang"
   },
   {
     "id": "rawon",
@@ -112781,17 +111065,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Saksang, https://en.wikipedia.org/wiki/Saksang. The dish's own page calls it an Indonesian dish from the Batak people.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Saksang, https://en.wikipedia.org/wiki/Saksang"
+    "authenticity_basis": "Wikipedia: Saksang, https://en.wikipedia.org/wiki/Saksang. The dish's own page calls it an Indonesian dish from the Batak people."
   },
   {
     "id": "saltah",
     "name": "Saltah",
     "name_variations": [],
     "description": "Dish with the base is a brown meat stew called maraq, a dollop of fenugreek froth, and sahawiq. Rice, potatoes, scrambled eggs, and vegetables are common additions to saltah",
-    "cuisine": "Indonesian",
+    "cuisine": "Yemeni",
     "category": "stew",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -112811,10 +111095,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Saltah, https://en.wikipedia.org/wiki/Saltah. The dish's own page calls it a traditional Yemeni dish. The stored cuisine was Indonesian.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Saltah, https://en.wikipedia.org/wiki/Saltah"
+    "authenticity_basis": "Wikipedia: Saltah, https://en.wikipedia.org/wiki/Saltah. The dish's own page calls it a traditional Yemeni dish. The stored cuisine was Indonesian."
   },
   {
     "id": "sayur-asem",
@@ -112991,10 +111275,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sekba, https://en.wikipedia.org/wiki/Sekba. The dish's own page calls it a Chinese Indonesian pork offal stew.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sekba, https://en.wikipedia.org/wiki/Sekba"
+    "authenticity_basis": "Wikipedia: Sekba, https://en.wikipedia.org/wiki/Sekba. The dish's own page calls it a Chinese Indonesian pork offal stew."
   },
   {
     "id": "sop-buntut",
@@ -157978,7 +156262,8 @@
     "name": "Fish ball",
     "name_variations": [
       "Fish balls",
-      "Fishballs"
+      "Fishballs",
+      "Bakso ikan"
     ],
     "description": "Small balls that were made from fish",
     "cuisine": "Unspecified",
@@ -157999,12 +156284,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Bakso ikan",
+        "author": "",
+        "year": "",
+        "url": "https://id.wikipedia.org/wiki/Bakso_ikan",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-29",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Bakso ikan on id Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball. The dish's own page was opened. It says fish balls are popular in East and Southeast Asia, Europe and West Africa, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Malaysian. The page does not state Malaysian. Folded in Fishballs (fishballs) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Malaysian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball. The dish's own page was opened. It says fish balls are popular in East and Southeast Asia, Europe and West Africa, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Malaysian. The page does not state Malaysian. Folded in Fishballs (fishballs) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Malaysian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Rechecked 2026-12-05. Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball. The dish's own page was opened. It says fish balls are popular in East and Southeast Asia, Europe and coastal West Africa, so no single cuisine is stated and the score is 3. Folded in Bakso ikan (bakso-ikan) on 2026-12-05: Indonesian Wikipedia: Bakso ikan is the article on fish balls, common in southern China and among overseas Chinese.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball. The dish's own page was opened. It says fish balls are popular in East and Southeast Asia, Europe and West Africa, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball. The dish's own page was opened. It says fish balls are popular in East and Southeast Asia, Europe and coastal West Africa, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "satay-celup",
@@ -167750,7 +166046,8 @@
     "id": "chicken-curry",
     "name": "Chicken curry",
     "name_variations": [
-      "Curry chicken"
+      "Curry chicken",
+      "Kari ayam"
     ],
     "description": "Chicken curry or curry/curried chicken is an Indian dish originating from South Asia. It is common in the cuisine of the Indian subcontinent, Caribbean, Southeast Asia, Great Britain, and South Africa. A typical curry from the Indian subcontinent consists of chicken stewed in an onion- and tomato-based sauce, flavoured with ginger, garlic, tomato puree, chilli peppers and a variety of spices, often including turmeric, cumin, coriander, cinnamon, and cardamom. Outside of...",
     "cuisine": "Nepalese",
@@ -167771,9 +166068,20 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Nepalese dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kari ayam",
+        "author": "",
+        "year": "",
+        "url": "https://id.wikipedia.org/wiki/Kari_ayam",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-29",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Kari ayam on id Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Curry chicken (curry-chicken) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Curry chicken (curry-chicken) on 2026-12-05: the same dish on the same page. Folded in Kari ayam (kari-ayam) on 2026-12-05: Indonesian Wikipedia: Kari ayam is the article on chicken curry, a dish of South Asia, Southeast Asia and the Caribbean.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chicken curry, https://en.wikipedia.org/wiki/Chicken_curry"
@@ -201655,7 +199963,9 @@
   {
     "id": "fish-head-curry",
     "name": "Fish head curry",
-    "name_variations": [],
+    "name_variations": [
+      "Kari kepala ikan"
+    ],
     "description": "The head of a red snapper is semi-stewed in a Kerala-style curry with assorted vegetables such as okra and eggplants",
     "cuisine": "Singaporean",
     "category": "Unspecified",
@@ -201675,9 +199985,20 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Singaporean dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kari kepala ikan",
+        "author": "",
+        "year": "",
+        "url": "https://id.wikipedia.org/wiki/Kari_kepala_ikan",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-29",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Kari kepala ikan on id Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Singaporean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Singaporean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Kari kepala ikan (kari-kepala-ikan) on 2026-12-05: Indonesian Wikipedia: Kari kepala ikan is the article on fish head curry, of Indonesian, Singaporean and Malaysian cuisine with Indian origins.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fish head curry, https://en.wikipedia.org/wiki/Fish_head_curry"
@@ -254705,36 +253026,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of dishes made using coconut milk, https://en.wikipedia.org/wiki/List_of_dishes_made_using_coconut_milk"
-  },
-  {
-    "id": "jack-fruit",
-    "name": "Jack fruit",
-    "name_variations": [],
-    "description": "Curry using young jack fruit",
-    "cuisine": "dishes made using coconut milk",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jackfruit",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jackfruit",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of dishes made using coconut milk."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of dishes made using coconut milk. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jackfruit, https://en.wikipedia.org/wiki/Jackfruit"
   },
   {
     "id": "sop-kaki-kambing",
@@ -375449,36 +373740,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Drinking straw, https://en.wikipedia.org/wiki/Drinking_straw"
-  },
-  {
-    "id": "lime-fruit",
-    "name": "Lime (fruit)",
-    "name_variations": [],
-    "description": "A lime is the fruit of several species of citrus, most of which are hybrids within the genus Citrus (family Rutaceae). Limes are generally small, round to oval fruits with green flesh and skin and a distinct sour taste due to their high citric acid content. They are widely cultivated in tropical and subtropical regions for culinary, medicinal, and ornamental purposes. The term \"lime\" is used for a variety of citrus fruits, including the key lime (Citrus × aurantiifolia),...",
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lime (fruit)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lime_(fruit)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Opened category: Category:Cocktail garnishes.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Lime (fruit), https://en.wikipedia.org/wiki/Lime_(fruit)"
   },
   {
     "id": "swizzle-stick",
@@ -1059672,7 +1057933,9 @@
   {
     "id": "fu-yung-hai",
     "name": "Fu yung hai",
-    "name_variations": [],
+    "name_variations": [
+      "Puyunghai"
+    ],
     "description": "Le fu yung hai ((zh), ou œuf fu yung) est un plat à base d'omelette, essentiellement présent dans la cuisine sino-américaine. Le nom lui-même vient du cantonais.",
     "cuisine": "Chinese",
     "category": "Unspecified",
@@ -1059692,9 +1057955,20 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Puyunghai",
+        "author": "",
+        "year": "",
+        "url": "https://id.wikipedia.org/wiki/Puyunghai",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-29",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Puyunghai on id Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine chinoise.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine chinoise. Folded in Puyunghai (puyunghai) on 2026-12-05: Indonesian Wikipedia: Puyunghai is the article on fu yung hai, which it calls a Chinese dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fu yung hai, https://fr.wikipedia.org/wiki/Fu_yung_hai"
