@@ -225,7 +225,7 @@
       "gluten",
       "soy"
     ],
-    "source_notes": "Steamed bun filled with char siu. The only page opened is a BBC hirata-bun dough. It does not document the char siu filling, hoisin, or five-spice.",
+    "source_notes": "Steamed bun filled with char siu. The only page opened is a BBC hirata-bun dough. It does not document the char siu filling, hoisin, or five-spice. Pass 80 (2026-12-06): The previously cited BBC page is Hirata bao buns, not this dish's own article. Score stays 4 from the English Wikipedia article, not raised to 5. Cuisine stays Cantonese.",
     "from_scratch_notes": "Dough and filling made from scratch; hoisin is the pantry sauce exception",
     "sources": [
       {
@@ -238,10 +238,22 @@
         "note": "Dough only: plain flour, baking powder, fast-action dried yeast, caster sugar, salt, warm water, milk, vegetable oil. Makes 12 small or 8 medium buns. The page says to fill them with char siu. It does not give a char siu filling and does not mention hoisin or five-spice. No author name and no year were printed on the page that was opened. This is not a char siu bao recipe.",
         "kind": "opened-page",
         "verified": true
+      },
+      {
+        "title": "Cha siu bao",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Cha_siu_bao",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-06",
+        "note": "Opened 2026-12-06. The dish's own article. Literal gloss barbecued pork bun. Place of origin southern China; the page treats it as Cantonese. The BBC page already cited is titled Hirata bao buns, which is a different bun.",
+        "kind": "opened-page",
+        "verified": true
       }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "BBC Food: https://www.bbc.co.uk/food/recipes/hirata_bao_buns_91532"
+    "authenticity_basis": "Wikipedia: Cha siu bao, https://en.wikipedia.org/wiki/Cha_siu_bao. Own article opened in English. Cantonese stated. Score 4. The BBC hirata bao page is a different bun.",
+    "name_line": "Literally barbecued pork bun."
   },
   {
     "id": "char-siu",
@@ -285,7 +297,7 @@
       "soy",
       "gluten"
     ],
-    "source_notes": "Cantonese roast pork. Jeremy Pang uses pork shoulder, hoisin, five-spice, honey, and garlic, plus soy, ginger, and Shaoxing wine. Fuchsia Dunlop uses hoisin and garlic; her glaze is maltose, and five-spice is mentioned only as a possible variation.",
+    "source_notes": "Cantonese roast pork. Jeremy Pang uses pork shoulder, hoisin, five-spice, honey, and garlic, plus soy, ginger, and Shaoxing wine. Fuchsia Dunlop uses hoisin and garlic; her glaze is maltose, and five-spice is mentioned only as a possible variation. Pass 80 (2026-12-06): English Wikipedia, the dish's own article, gives that gloss and calls it Cantonese. Cuisine stays Cantonese. Score stays 4; a Cantonese-language page was not opened.",
     "from_scratch_notes": "Glaze made from pantry sauces and honey",
     "sources": [
       {
@@ -312,7 +324,8 @@
       }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "BBC Food: https://www.bbc.co.uk/food/recipes/char_siu_pork_54198 The Observer: https://www.theguardian.com/lifeandstyle/2011/oct/16/fuchsia-dunlop-simple-cantonese-recipes"
+    "authenticity_basis": "BBC Food: https://www.bbc.co.uk/food/recipes/char_siu_pork_54198 The Observer: https://www.theguardian.com/lifeandstyle/2011/oct/16/fuchsia-dunlop-simple-cantonese-recipes",
+    "name_line": "Cantonese for fork-roasted."
   },
   {
     "id": "feijoada",
@@ -321,7 +334,7 @@
       "Brazilian black bean stew"
     ],
     "description": "Black bean and pork stew",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -353,7 +366,7 @@
     ],
     "known_swaps": [],
     "allergens": [],
-    "source_notes": "Black beans with pork. The Nestlé recipe matches those and also uses cured sausages and stock. Rice is in this record as something to serve and is not in that ingredient list. One commercial page is not a national standard.",
+    "source_notes": "Black beans with pork. The Nestlé recipe matches those and also uses cured sausages and stock. Rice is in this record as something to serve and is not in that ingredient list. One commercial page is not a national standard. Pass 80 (2026-12-06): Cuisine was Brazilian. Set to Unspecified because the dish's own article names several Portuguese-speaking countries. The Nestlé page remains a Brazilian recipe, not a reason to keep a single cuisine. Score 4 to 3.",
     "from_scratch_notes": "Fully from-scratch stew",
     "sources": [
       {
@@ -368,8 +381,9 @@
         "verified": true
       }
     ],
-    "authenticity_score": 4,
-    "authenticity_basis": "Receitas Nestlé: https://www.receitasnestle.com.br/receitas/receita-feijoada-pratica"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Feijoada, https://en.wikipedia.org/wiki/Feijoada. Own article opened. It names Portugal, Brazil, Angola, East Timor, Mozambique and Macau, so no single cuisine. Score 3.",
+    "name_line": "From feijão, the Portuguese for bean."
   },
   {
     "id": "cobb-salad",
@@ -437,7 +451,7 @@
       "egg",
       "dairy"
     ],
-    "source_notes": "Composed chopped salad associated with the Hollywood Brown Derby. The 1992 Los Angeles Times account uses turkey and Roquefort. The 1987 Los Angeles Times recipe and the Brown Derby book use chicken. This record follows the chicken version and says blue cheese rather than Roquefort. Rechecked 2026-12-05. Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/ Folded in Ensalada Cobb (ensalada-cobb) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Composed chopped salad associated with the Hollywood Brown Derby. The 1992 Los Angeles Times account uses turkey and Roquefort. The 1987 Los Angeles Times recipe and the Brown Derby book use chicken. This record follows the chicken version and says blue cheese rather than Roquefort. Rechecked 2026-12-05. Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/ Folded in Ensalada Cobb (ensalada-cobb) on 2026-12-05: the same dish on the same page. Pass 80 (2026-12-06): English Wikipedia names Robert Howard Cobb and the United States. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Dressing is simple vinaigrette made from pantry staples",
     "sources": [
       {
@@ -497,7 +511,8 @@
       }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/"
+    "authenticity_basis": "Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/",
+    "name_line": "Named for Robert Howard Cobb."
   },
   {
     "id": "peking-duck",
@@ -637,7 +652,7 @@
       "dairy",
       "nuts"
     ],
-    "source_notes": "Tomato and butter chicken associated with Moti Mahal. Wikipedia's ingredient summary lists butter, tomato, chicken, garam masala, and kasuri methi. It does not list cashew. Cashew stays in this record as a restaurant-sauce ingredient and is not confirmed by the pages opened.",
+    "source_notes": "Tomato and butter chicken associated with Moti Mahal. Wikipedia's ingredient summary lists butter, tomato, chicken, garam masala, and kasuri methi. It does not list cashew. Cashew stays in this record as a restaurant-sauce ingredient and is not confirmed by the pages opened. Pass 80 (2026-12-06): English Wikipedia gives a Delhi Moti Mahal account and a disputed earlier Peshawar account. The name line stops at the dispute. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Sauce made from tomato, cream, and spices; cashew paste from whole nuts",
     "sources": [
       {
@@ -664,7 +679,8 @@
       }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Butter chicken, https://en.wikipedia.org/wiki/Butter_chicken The National: https://www.thenationalnews.com/lifestyle/food/2021/11/03/butter-chicken-from-moti-mahal-a-scrumptious-recipe-and-storied-history/"
+    "authenticity_basis": "Wikipedia: Butter chicken, https://en.wikipedia.org/wiki/Butter_chicken The National: https://www.thenationalnews.com/lifestyle/food/2021/11/03/butter-chicken-from-moti-mahal-a-scrumptious-recipe-and-storied-history/",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "carbonara",
@@ -719,7 +735,7 @@
       "egg",
       "dairy"
     ],
-    "source_notes": "Spaghetti, guanciale, egg, pecorino, black pepper. No cream. The Accademia's 2009 PDF matches that and allows half the cheese to be parmesan. The Accademia page opened in 2026 also includes a garlic clove and olive oil, which this record does not. Audited 2026-12-05 (pass 43b audit): folded in Pâtes à la carbonara (pates-a-la-carbonara): the same dish under another language's title.",
+    "source_notes": "Spaghetti, guanciale, egg, pecorino, black pepper. No cream. The Accademia's 2009 PDF matches that and allows half the cheese to be parmesan. The Accademia page opened in 2026 also includes a garlic clove and olive oil, which this record does not. Audited 2026-12-05 (pass 43b audit): folded in Pâtes à la carbonara (pates-a-la-carbonara): the same dish under another language's title. Pass 80 (2026-12-06): English Wikipedia says the name is linked to carbonaro and that the theories disagree. No theory is adopted. Cuisine stays Italian. Score stays 5 from the Accademia page.",
     "from_scratch_notes": "Emulsion of egg and cheese; no cream in authentic version",
     "sources": [
       {
@@ -768,7 +784,8 @@
       }
     ],
     "authenticity_score": 5,
-    "authenticity_basis": "Accademia Italiana della Cucina, Spaghetti alla carbonara, https://www.accademiaitalianadellacucina.it/it/ricette/ricetta/spaghetti-alla-carbonara Accademia Italiana della Cucina, Spaghetti alla carbonara (2009), https://www.accademiaitalianadellacucina.it/sites/default/files/notizie_files/2009_03_06_4_ricette.pdf La Cucina Italiana: https://www.lacucinaitaliana.it/ricetta/primi/spaghetti-alla-carbonara-la-ricetta-della-tradizione/"
+    "authenticity_basis": "Accademia Italiana della Cucina, Spaghetti alla carbonara, https://www.accademiaitalianadellacucina.it/it/ricette/ricetta/spaghetti-alla-carbonara Accademia Italiana della Cucina, Spaghetti alla carbonara (2009), https://www.accademiaitalianadellacucina.it/sites/default/files/notizie_files/2009_03_06_4_ricette.pdf La Cucina Italiana: https://www.lacucinaitaliana.it/ricetta/primi/spaghetti-alla-carbonara-la-ricetta-della-tradizione/",
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "hummus",
@@ -777,7 +794,7 @@
       "Hummus bi tahini"
     ],
     "description": "Chickpea and tahini dip",
-    "cuisine": "Levantine",
+    "cuisine": "Unspecified",
     "category": "appetizer",
     "core_ingredients": [
       {
@@ -806,7 +823,7 @@
     "allergens": [
       "sesame"
     ],
-    "source_notes": "Chickpeas, tahini, lemon, garlic, olive oil. The only page opened is a 2008 reader transcription that claims Claudia Roden's Arabesque. The book was not opened.",
+    "source_notes": "Chickpeas, tahini, lemon, garlic, olive oil. The only page opened is a 2008 reader transcription that claims Claudia Roden's Arabesque. The book was not opened. Pass 80 (2026-12-06): Cuisine was Levantine. Set to Unspecified because the page names the Levant and also Egypt, Syria, Lebanon, Israel and others. Score 4 to 3. The Food.com page is a reader submission, not an own-tradition source.",
     "from_scratch_notes": "Fully from dried or canned chickpeas and tahini",
     "sources": [
       {
@@ -821,10 +838,11 @@
         "verified": true
       }
     ],
-    "authenticity_score": 4,
-    "authenticity_basis": "Food.com: https://www.food.com/recipe/claudia-rodens-hummus-bi-tahina-chickpea-and-sesame-dip-304356",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Hummus, https://en.wikipedia.org/wiki/Hummus. Own article opened. The name is Arabic for chickpeas. The page names several countries, so no single cuisine. Score 3.",
     "restaurant_score": 1,
-    "restaurant_basis": "Public page 2026-11-30. Hashem, Amman, serves hummus. https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/"
+    "restaurant_basis": "Public page 2026-11-30. Hashem, Amman, serves hummus. https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/",
+    "name_line": "Arabic for chickpeas."
   },
   {
     "id": "guacamole",
@@ -864,7 +882,7 @@
     ],
     "known_swaps": [],
     "allergens": [],
-    "source_notes": "Restaurant guacamole with lime. Diana Kennedy's recipe, as printed by the Washington Post from The Cuisines of Mexico (1972), uses onion, chile, cilantro, avocado, and tomato, and no lime. Lime was not removed, because that page is a different version from the one this record describes.",
+    "source_notes": "Restaurant guacamole with lime. Diana Kennedy's recipe, as printed by the Washington Post from The Cuisines of Mexico (1972), uses onion, chile, cilantro, avocado, and tomato, and no lime. Lime was not removed, because that page is a different version from the one this record describes. Pass 80 (2026-12-06): English Wikipedia gives that gloss and names Mexico. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "Fully fresh ingredients",
     "sources": [
       {
@@ -880,7 +898,8 @@
       }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "Harper & Row: https://www.washingtonpost.com/recipes/guacamole-tradicional/"
+    "authenticity_basis": "Harper & Row: https://www.washingtonpost.com/recipes/guacamole-tradicional/",
+    "name_line": "From Classical Nahuatl āhuacamōlli, avocado sauce."
   },
   {
     "id": "fish-and-chips",
@@ -923,7 +942,7 @@
       "gluten",
       "fish"
     ],
-    "source_notes": "Battered fish with chips. The Seafish beer-batter recipe, as reprinted by CooksRecipes, documents the fish and the batter only. It does not include potatoes. Chips still have no source.",
+    "source_notes": "Battered fish with chips. The Seafish beer-batter recipe, as reprinted by CooksRecipes, documents the fish and the batter only. It does not include potatoes. Chips still have no source. Pass 80 (2026-12-06): English Wikipedia names England and does not give a name etymology, so no name line. Cuisine left British. Score stays 4.",
     "from_scratch_notes": "Batter and chips made from scratch",
     "sources": [
       {
@@ -1001,7 +1020,7 @@
       "peanuts",
       "fish"
     ],
-    "source_notes": "Rice noodles, egg, bean sprouts, peanuts, tamarind, fish sauce, lime. Pailin Chongchitnant's recipe for 2 also includes shrimp and tofu in the dish itself. They stay optional on this record, so the base allergens do not include shellfish or soy.",
+    "source_notes": "Rice noodles, egg, bean sprouts, peanuts, tamarind, fish sauce, lime. Pailin Chongchitnant's recipe for 2 also includes shrimp and tofu in the dish itself. They stay optional on this record, so the base allergens do not include shellfish or soy. Pass 80 (2026-12-06): English Wikipedia states that shortening and names Thailand. Cuisine stays Thai. Score stays 4. No separate etymology of the shortened name beyond that.",
     "from_scratch_notes": "Sauce balanced from tamarind, fish sauce, and sugar",
     "sources": [
       {
@@ -1017,7 +1036,8 @@
       }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "Hot Thai Kitchen: https://hot-thai-kitchen.com/best-pad-thai/"
+    "authenticity_basis": "Hot Thai Kitchen: https://hot-thai-kitchen.com/best-pad-thai/",
+    "name_line": "Shortened from kuai tiao pad thai."
   },
   {
     "id": "acaraje",
