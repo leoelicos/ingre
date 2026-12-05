@@ -149,7 +149,7 @@
     "allergens": [
       "dairy"
     ],
-    "source_notes": "Espresso poured over gelato. La Cucina Italiana uses gelato. The Lavazza page uses vanilla ice cream and adds chocolate syrup, which is not part of this record.",
+    "source_notes": "Espresso poured over gelato. La Cucina Italiana uses gelato. The Lavazza page uses vanilla ice cream and adds chocolate syrup, which is not part of this record. Pass 79 (2026-12-06): Raised 4 to 5 from the opened La Cucina Italiana page, which says the origin is Italian and the name comes from pouring coffee over the gelato.",
     "from_scratch_notes": "Gelato can be homemade; espresso is the base",
     "sources": [
       {
@@ -175,8 +175,9 @@
         "verified": true
       }
     ],
-    "authenticity_score": 4,
-    "authenticity_basis": "La Cucina Italiana: https://www.lacucinaitaliana.it/article/affogato-caffè-gelato-ricetta-dessert/ Lavazza: https://www.lavazzausa.com/en/recipes-and-coffee-hacks/affogato-recipe"
+    "authenticity_score": 5,
+    "authenticity_basis": "La Cucina Italiana, opened: https://www.lacucinaitaliana.it/article/affogato-caffè-gelato-ricetta-dessert/. An Italian source names the dessert and says the origin is Italian. Score 5.",
+    "name_line": "The name is the Italian for pouring the coffee over the gelato."
   },
   {
     "id": "char-siu-bao",
@@ -1105,10 +1106,11 @@
         "note": "Page dated 2016-02-22. Black-eyed peas or cowpeas formed into a ball, deep-fried in dendê palm oil, split, stuffed with pastes of cashews, palm oil and shrimp. Tomato salad and hot pepper sauces are accompaniments, not added to the ingredient list. Agrees with Wikipedia on the fritter and the filling. Does not name salt or onion."
       }
     ],
-    "source_notes": "Brazilian (Bahian) classic; TasteAtlas / Brazilian restaurants. Opened Wikipedia and TasteAtlas on 2026-11-17. Both put shrimp, cashew and palm oil in the filling pastes, and black-eyed peas fried in dendê in the fritter. Wikipedia also seasons the batter with salt, pepper and onion. The record lists both dende and palm-oil; the pages treat dendê as palm oil, not two fats.",
+    "source_notes": "Brazilian (Bahian) classic; TasteAtlas / Brazilian restaurants. Opened Wikipedia and TasteAtlas on 2026-11-17. Both put shrimp, cashew and palm oil in the filling pastes, and black-eyed peas fried in dendê in the fritter. Wikipedia also seasons the batter with salt, pepper and onion. The record lists both dende and palm-oil; the pages treat dendê as palm oil, not two fats. Pass 79 (2026-12-06): English Wikipedia names associated cuisine Brazil and region West Africa and South America. Name line taken from that descent. Score stays 4 because the opened page is not in Portuguese.",
     "from_scratch_notes": "Ingredient list started from traditional_world_recipes_nested.txt (frying group). Cashew added from the opened pages as part of the filling paste. Salt and black pepper added from the Wikipedia batter sentence.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Acarajé, https://en.wikipedia.org/wiki/Acaraj%C3%A9 TasteAtlas: https://www.tasteatlas.com/acaraje"
+    "authenticity_basis": "Wikipedia: Acarajé, https://en.wikipedia.org/wiki/Acaraj%C3%A9 TasteAtlas: https://www.tasteatlas.com/acaraje",
+    "name_line": "Descended from Yoruba akara, brought to Brazil by enslaved Yoruba people."
   },
   {
     "id": "ackee-and-saltfish",
@@ -1190,12 +1192,13 @@
         "note": "Page dated 2015-12-15. Cooked ackee with flaked salted cod, sautéed onion, scallion, thyme, garlic, tomato and Scotch bonnet. Matches the ingredients added. Does not name paprika. Does not give quantities."
       }
     ],
-    "source_notes": "Jamaican national dish; Wikipedia / Caribbean restaurants. Opened Wikipedia and TasteAtlas on 2026-11-17. Both name ackee, salted cod, onion, tomato and Scotch bonnet. Wikipedia adds pepper and paprika in the sauté. TasteAtlas adds scallion, thyme and garlic in the sauté. Sides named on Wikipedia were not added.",
+    "source_notes": "Jamaican national dish; Wikipedia / Caribbean restaurants. Opened Wikipedia and TasteAtlas on 2026-11-17. Both name ackee, salted cod, onion, tomato and Scotch bonnet. Wikipedia adds pepper and paprika in the sauté. TasteAtlas adds scallion, thyme and garlic in the sauté. Sides named on Wikipedia were not added. Pass 79 (2026-12-06): English Wikipedia: place of origin Jamaica, associated cuisine Jamaican, widely regarded as the national dish. Score stays 4.",
     "from_scratch_notes": "Ingredient list started from traditional_world_recipes_with_sources.txt. Scallion, thyme, garlic and paprika added from the opened pages named above.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ackee and saltfish, https://en.wikipedia.org/wiki/Ackee_and_saltfish TasteAtlas: https://www.tasteatlas.com/ackee-and-saltfish",
     "restaurant_score": 1,
-    "restaurant_basis": "Public menu 2026-11-30. Kingston Kafe lists ackee and saltfish. https://kingstonkafe.com/menu/"
+    "restaurant_basis": "Public menu 2026-11-30. Kingston Kafe lists ackee and saltfish. https://kingstonkafe.com/menu/",
+    "name_line": "Ackee is another name for the Akan people, the Akyem."
   },
   {
     "id": "adana-kebab",
@@ -1259,9 +1262,11 @@
   {
     "id": "afternoon-tea",
     "name": "Afternoon tea",
-    "name_variations": [],
+    "name_variations": [
+      "Low tea"
+    ],
     "description": "British tradition",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [
       {
@@ -1313,10 +1318,10 @@
         "note": "Opened 2026-11-17. British afternoon tea (low tea) as light meal: tea drink, thinly sliced bread and butter, delicate sandwiches (cucumber or egg and cress), cakes (Battenberg, Victoria sponge), scones with clotted cream and jam. Associated with UK. Duchess of Bedford popularised in 1830s-1840s. No specific single ingredient list beyond these elements. Cuisine British confirmed. Scones named but no matching id; bread and butter, sandwiches also typical but not forced as ingredients."
       }
     ],
-    "source_notes": "Wikipedia describes British afternoon tea as tea + bread/butter + sandwiches + cakes + scones/cream/jam. Prior record may have been generic; page supports British origin and typical components. Ingredients listed only where matching ids exist.",
+    "source_notes": "Wikipedia describes British afternoon tea as tea + bread/butter + sandwiches + cakes + scones/cream/jam. Prior record may have been generic; page supports British origin and typical components. Ingredients listed only where matching ids exist. Pass 79 (2026-12-06): Cuisine was British. Set to Unspecified. Score 4 to 2 because the cited page is Tea (meal), which also covers high tea and cream tea and names countries beyond Britain. Low tea added as a name the page uses. Not removed: it is a meal people order, held the same way as cream tea.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_nested.txt, because the sourced line had fewer specific ingredients. Grouped in the source under: scones.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tea (meal), https://en.wikipedia.org/wiki/Tea_(meal)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tea (meal), https://en.wikipedia.org/wiki/Tea_(meal). The opened page is the general tea-meal article, not an article about afternoon tea alone, and it names many countries. Score 2."
   },
   {
     "id": "aji-nigiri",
@@ -1509,7 +1514,7 @@
     "name": "Ajiaco",
     "name_variations": [],
     "description": "Colombian classic",
-    "cuisine": "Colombian",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -1563,10 +1568,11 @@
         "note": "Opened 2026-11-17. Colombian (Bogotá/ajiaco santafereño) soup. Main ingredients: chicken, three varieties of potatoes, guascas (Galinsoga parviflora). Can be garnished with capers, avocado slices, pieces of corn on the cob, or cream. Also exists in Cuba and Peru as different dishes. Disagrees mildly with prior if any non-matching; page confirms Colombian chicken-potato-guascas base, garnishes optional."
       }
     ],
-    "source_notes": "Wikipedia supports Colombian ajiaco santafereño as chicken + potatoes + guascas. Garnishes (corn, avocado, capers, cream) are optional/can be added. Prior record listed them as core; page treats some as garnishes. Cuisine Colombian confirmed.",
+    "source_notes": "Wikipedia supports Colombian ajiaco santafereño as chicken + potatoes + guascas. Garnishes (corn, avocado, capers, cream) are optional/can be added. Prior record listed them as core; page treats some as garnishes. Cuisine Colombian confirmed. Pass 79 (2026-12-06): Cuisine was Colombian. Set to Unspecified because the page names Colombia, Cuba, Peru and Chile. The Bogotá dish remains on ajiaco-santafereno. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ajiaco, https://en.wikipedia.org/wiki/Ajiaco"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ajiaco, https://en.wikipedia.org/wiki/Ajiaco. Own page opened. It names Colombia, Cuba, Peru and Chile, so no single cuisine. Score 3.",
+    "name_line": "Derived from aji, the Taíno word for hot pepper."
   },
   {
     "id": "ajiaco-santafereno",
@@ -1781,10 +1787,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Wikipedia supports the name and Spanish/Hispanic American usage with ground meat base, often tomato sauce or soup. Rice more characteristic of Mexican soup version.",
+    "source_notes": "Wikipedia supports the name and Spanish/Hispanic American usage with ground meat base, often tomato sauce or soup. Rice more characteristic of Mexican soup version. Pass 79 (2026-12-06): The opened page is Meatball, not an albóndigas article, so the score stays 2. That page states the Arabic gloss and names Spain and Hispanic America, including Mexico, so cuisine stays Unspecified.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: meatballs.",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball. Score set to 2: the opened page is 'Meatball', which is not an article about Albondigas."
+    "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball. Score set to 2: the opened page is 'Meatball', which is not an article about Albondigas.",
+    "name_line": "From Arabic al-bunduq, a hazelnut or a small round object."
   },
   {
     "id": "alfajor",
@@ -1956,10 +1963,11 @@
         "note": "Opened 2026-11-17. Japanese wagashi dating to Meiji era. Small cubes of agar jelly (from red algae, dissolved in water or fruit juice), served with sweet azuki bean paste (anko), boiled peas, often gyūhi, and fruits (peach, mikan, pineapple, cherries). Comes with sweet black syrup (mitsu) to pour on. Record has agar-jelly, red-bean-paste, fruit, syrup – matches named items. Peas, gyūhi optional. Cuisine Japanese matches page origin Japan."
       }
     ],
-    "source_notes": "Japanese dessert classic; TasteAtlas / Japanese restaurants. Opened Wikipedia 2026-11-17. Supports agar jelly, anko (red bean paste), fruit, and mitsu syrup as described. Record core matches the named components. No new allergens. Cuisine Japanese retained.",
+    "source_notes": "Japanese dessert classic; TasteAtlas / Japanese restaurants. Opened Wikipedia 2026-11-17. Supports agar jelly, anko (red bean paste), fruit, and mitsu syrup as described. Record core matches the named components. No new allergens. Cuisine Japanese retained. Pass 79 (2026-12-06): English Wikipedia calls it a Japanese wagashi and glosses an and mitsu. Score stays 4; a Japanese-language page was not opened.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Anmitsu, https://en.wikipedia.org/wiki/Anmitsu"
+    "authenticity_basis": "Wikipedia: Anmitsu, https://en.wikipedia.org/wiki/Anmitsu",
+    "name_line": "An is the sweet bean paste; mitsu is the syrup served with it."
   },
   {
     "id": "anticucho",
@@ -1968,7 +1976,7 @@
       "Anticuchos"
     ],
     "description": "Anticucho — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Peruvian",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -2029,10 +2037,11 @@
         "note": "Opened 2026-11-17. Popular meat skewers originating in the Andes (pre-Columbian, Antisuyu). Modern adapted in colonial era. Most popular: beef heart (anticuchos de corazón). Marinated in vinegar and spices (cumin, ají pepper, garlic). Usually with boiled potato. Found in Peru, Bolivia, Chile, Ecuador. Record has beef-heart, aji-panca, garlic, vinegar, cumin, oregano. Page names beef heart, vinegar, cumin, ají, garlic; oregano not named. Potato is accompaniment. Cuisine Peruvian on record; page states Peru as place of origin and popularity. Left as is."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple). Opened Wikipedia 2026-11-17. Supports beef heart as most popular, marinated with vinegar, cumin, ají pepper, garlic. Record matches those; oregano not named on page. Potato is side, not core. Allergens none on cores. Cuisine Peruvian retained.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple). Opened Wikipedia 2026-11-17. Supports beef heart as most popular, marinated with vinegar, cumin, ají pepper, garlic. Record matches those; oregano not named on page. Potato is side, not core. Allergens none on cores. Cuisine Peruvian retained. Pass 79 (2026-12-06): Cuisine was Peruvian. Set to Unspecified because the page names Peru, Bolivia, Chile and Ecuador. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Anticucho, https://en.wikipedia.org/wiki/Anticucho"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Anticucho, https://en.wikipedia.org/wiki/Anticucho. Own page opened. It names Peru and also Bolivia, Chile and Ecuador, so no single cuisine. Score 3.",
+    "name_line": "From Quechua antikuchu: anti, the eastern Andes, and kuchu, cut."
   },
   {
     "id": "antipasto",
@@ -2621,10 +2630,11 @@
         "note": "Infobox associated cuisine is Arab cuisine and course is Drink. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says Arabic coffee (qahwa) has associated cuisine Arab cuisine, place of origin Mokha, and course Drink. Infobox main ingredients are ground coffee, water, and cardamom. The body says cardamom is often added but the coffee can be served plain, and that it is sometimes flavored with cloves or saffron and generally unsweetened, though sugar may be added. It also says spices such as saffron, cardamom, cloves, and cinnamon may be added, with cardamom the most essential.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says Arabic coffee (qahwa) has associated cuisine Arab cuisine, place of origin Mokha, and course Drink. Infobox main ingredients are ground coffee, water, and cardamom. The body says cardamom is often added but the coffee can be served plain, and that it is sometimes flavored with cloves or saffron and generally unsweetened, though sugar may be added. It also says spices such as saffron, cardamom, cloves, and cinnamon may be added, with cardamom the most essential. Pass 79 (2026-12-06): English Wikipedia states the Arabic name qahwa and associated cuisine Arab. Cuisine left as Arab. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Arabic coffee, https://en.wikipedia.org/wiki/Arabic_coffee"
+    "authenticity_basis": "Wikipedia: Arabic coffee, https://en.wikipedia.org/wiki/Arabic_coffee",
+    "name_line": "Known in Arabic as qahwa."
   },
   {
     "id": "arancini",
@@ -2878,10 +2888,11 @@
         "note": "Page calls the arepa a maize flatbread of Colombian and Venezuelan cuisine, course any course, main ingredient corn flour. Precooked flour is mixed with water and salt, and occasionally oil, butter, eggs, or milk. Named accompaniments and fillings include cheese, cuajada, meat, avocado, diablito, beans, eggs, tomatoes, salad, shrimp, fish, fried eggs, and white cheese; sweet versions use sugarloaf and anise. Sugar is named for the Puerto Rican wheat-flour, coconut-milk version, which is not the maize arepa. Restaurant stuffed arepas match the page's filled versions rather than the plain dough."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes the arepa as a Colombian and Venezuelan maize flatbread bound with water and salt, with widely varying fillings. Rechecked 2026-12-05: stored cuisine Colombian and Venezuelan not supported by Wikipedia: Arepa, https://en.wikipedia.org/wiki/Arepa, which says: the page names several South American countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Arepa, https://en.wikipedia.org/wiki/Arepa. The dish's own page was opened. The page names several South American countries, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes the arepa as a Colombian and Venezuelan maize flatbread bound with water and salt, with widely varying fillings. Rechecked 2026-12-05: stored cuisine Colombian and Venezuelan not supported by Wikipedia: Arepa, https://en.wikipedia.org/wiki/Arepa, which says: the page names several South American countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Arepa, https://en.wikipedia.org/wiki/Arepa. The dish's own page was opened. The page names several South American countries, so no single cuisine is stated and the score is 3. Pass 79 (2026-12-06): English Wikipedia states that etymology and names Colombia and Venezuela, plus Bolivia, Ecuador and Central America. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Arepa, https://en.wikipedia.org/wiki/Arepa. The dish's own page was opened. The page names several South American countries, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Arepa, https://en.wikipedia.org/wiki/Arepa. The dish's own page was opened. The page names several South American countries, so no single cuisine is stated and the score is 3.",
+    "name_line": "Related to erepa, the Cumanagoto word for cornbread."
   },
   {
     "id": "arepa-de-huevo",
@@ -3132,7 +3143,7 @@
         "note": "Infobox course is Dinner and main ingredients are medium-grain rice, pigeon peas, sofrito, annatto, and pork; the page calls it Puerto Rico's national dish. Sofrito is recao, cilantro, yellow onions, garlic, ají dulce, roasted red bell peppers, and cubanelle peppers. Annatto is heated in olive oil or lard. Traditional pork is tocino, ham, or salchichón; the pot also gets alcaparrado, tomato sauce, bay leaves, salt, black pepper, sazón, and broth. Orégano brujo, avocado leaves, other pork cuts, and mashed green plantain are stated as variations. Olive oil and lard are named, not a neutral oil."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes Puerto Rican arroz con gandules as one-pot rice, pigeon peas, and pork seasoned with sofrito and annatto.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes Puerto Rican arroz con gandules as one-pot rice, pigeon peas, and pork seasoned with sofrito and annatto. Pass 79 (2026-12-06): English Wikipedia calls it Puerto Rico's national dish, with roasted pork. Cuisine Puerto Rican stands. No separate name etymology, so no name line. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: sofrito.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Arroz con gandules, https://en.wikipedia.org/wiki/Arroz_con_gandules"
@@ -3228,17 +3239,18 @@
         "note": "Infobox course is lunch and dinner, region Iberian Peninsula and Latin America, main ingredients rice, chicken, and vegetables. The lead says chicken cooked with rice, onions, saffron, and other grains or vegetables. The page records a Spain-versus-Puerto Rico origin dispute: many Puerto Ricans say it cannot be made without beer and annatto oil and that saffron is no substitute, while beer and annatto are not used in the Spanish dish; sofrito is described as commonly used in the Puerto Rican version. Salt, pepper, sugar, water, and neutral oil are not named."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes Latin American arroz con pollo as chicken and rice with onion and saffron, and contrasts that with a Puerto Rican beer-and-annatto version. Rechecked 2026-12-05: stored cuisine Latin American not supported by Wikipedia: Arroz con pollo, https://en.wikipedia.org/wiki/Arroz_con_pollo, which says: the page calls it a traditional dish of Latin America; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Arroz con pollo, https://en.wikipedia.org/wiki/Arroz_con_pollo. The dish's own page was opened. The page calls it a traditional dish of Latin America, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes Latin American arroz con pollo as chicken and rice with onion and saffron, and contrasts that with a Puerto Rican beer-and-annatto version. Rechecked 2026-12-05: stored cuisine Latin American not supported by Wikipedia: Arroz con pollo, https://en.wikipedia.org/wiki/Arroz_con_pollo, which says: the page calls it a traditional dish of Latin America; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Arroz con pollo, https://en.wikipedia.org/wiki/Arroz_con_pollo. The dish's own page was opened. The page calls it a traditional dish of Latin America, so no single cuisine is stated and the score is 3. Pass 79 (2026-12-06): English Wikipedia gives that gloss and names more than one country. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Arroz con pollo, https://en.wikipedia.org/wiki/Arroz_con_pollo. The dish's own page was opened. The page calls it a traditional dish of Latin America, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Arroz con pollo, https://en.wikipedia.org/wiki/Arroz_con_pollo. The dish's own page was opened. The page calls it a traditional dish of Latin America, so no single cuisine is stated and the score is 3.",
+    "name_line": "Spanish for rice with chicken."
   },
   {
     "id": "asado",
     "name": "Asado",
     "name_variations": [],
     "description": "Asado — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Argentine",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -3401,17 +3413,17 @@
         "note": "Page describes asado as the barbecue technique and social event especially in Argentina and Uruguay, also southern Brazil, Chile, and Paraguay, not as a single plated course. It usually consists of beef, pork, chicken, chorizo, and morcilla; many also include offal and provoleta, then ribs, flank, matambre, goat, or lamb. Meat is not marinated; only salt is applied. Chimichurri (parsley, oregano, garlic, salt, black pepper, onion, paprika, olive oil) and salsa criolla, salads, bread, and wine are accompaniments. That salt-only rule disagrees with marinated restaurant grills. Olive oil is named, not a neutral oil."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes asado as an Argentine and Uruguayan barbecue of salted, unmarinated meats with sauces and salads on the side.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes asado as an Argentine and Uruguayan barbecue of salted, unmarinated meats with sauces and salads on the side. Pass 79 (2026-12-06): Cuisine was Argentine. Set to Unspecified because the page names several countries. Score 4 to 3. No name etymology on the page.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: chimichurri.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado. Own page opened. It names Argentina, Uruguay, and also Brazil, Chile and Paraguay, so no single cuisine. Score 3."
   },
   {
     "id": "asado-argentino",
     "name": "Asado argentino",
     "name_variations": [],
     "description": "Asado argentino — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Argentine",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -3517,10 +3529,10 @@
         "note": "Page covers asado in several South American countries, especially Argentina and Uruguay. It does not print a single cuisine label, a course, an author, or an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says asado is the barbecue technique and social event especially in Argentina and Uruguay, and also in Brazil's Rio Grande do Sul, Chile, and Paraguay. It says an asado usually consists of beef, pork, chicken, chorizo, and morcilla cooked on an open fire or grill. It also names red wine, a salad such as lettuce, tomato, and onion, bread, and fresh fruit, and says vacío, matambre, chicken, goat, and Patagonian lamb are common, with beer, wine, and soft drinks. No single cuisine word, course, author, or article year is printed. The page is not limited to a dish titled asado argentino.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says asado is the barbecue technique and social event especially in Argentina and Uruguay, and also in Brazil's Rio Grande do Sul, Chile, and Paraguay. It says an asado usually consists of beef, pork, chicken, chorizo, and morcilla cooked on an open fire or grill. It also names red wine, a salad such as lettuce, tomato, and onion, bread, and fresh fruit, and says vacío, matambre, chicken, goat, and Patagonian lamb are common, with beer, wine, and soft drinks. No single cuisine word, course, author, or article year is printed. The page is not limited to a dish titled asado argentino. Pass 79 (2026-12-06): Cuisine was Argentine. Set to Unspecified because this record cites the general asado page, which does not name Argentina alone. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: chimichurri.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado. The opened page is the general asado article. It names Argentina and Uruguay together, plus other countries. Score 3."
   },
   {
     "id": "avocado-maki",
@@ -3794,10 +3806,11 @@
         "note": "Page calls ayran a yogurt beverage. No author, article year, or single national cuisine is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page calls ayran a beverage associated with Central Asia and West Asia and says the typical drink is made from yogurt, water, and salt. It says herbs such as mint may be added. It also mentions an industrial version made with milk and a fast ayran culture. No author, article year, or single cuisine name is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page calls ayran a beverage associated with Central Asia and West Asia and says the typical drink is made from yogurt, water, and salt. It says herbs such as mint may be added. It also mentions an industrial version made with milk and a fast ayran culture. No author, article year, or single cuisine name is printed. Pass 79 (2026-12-06): English Wikipedia gives that etymology and associates the drink with Central Asia and West Asia, not one country. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ayran, https://en.wikipedia.org/wiki/Ayran"
+    "authenticity_basis": "Wikipedia: Ayran, https://en.wikipedia.org/wiki/Ayran",
+    "name_line": "From the Old Turkic root adır-, to separate."
   },
   {
     "id": "bbq-ribs",
