@@ -134228,7 +134228,9 @@
   {
     "id": "chapssal-tteok",
     "name": "Chapssal-tteok",
-    "name_variations": [],
+    "name_variations": [
+      "Chapssaltteok"
+    ],
     "description": "Chapssal-tteok (찹쌀떡; [tɕʰap̚.s͈al.t͈ʌk̚]), also called chaltteok (찰떡, [tɕʰal.t͈ʌk̚]), is a tteok, or Korean rice cake, made of glutinous rice. Chapssal-tteok is traditionally provided as a good luck gift to students before exams. Its sticky texture symbolizes the answers \"sticking\" in students' minds.",
     "cuisine": "Korean",
     "category": "dessert",
@@ -134250,7 +134252,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Chapssal-tteok, https://en.wikipedia.org/wiki/Chapssal-tteok Folded in Chapssaltteok (chapssaltteok) on 2026-12-05: the same Chapssal-tteok page.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chapssal-tteok, https://en.wikipedia.org/wiki/Chapssal-tteok"
@@ -134590,39 +134592,11 @@
     "name_line": "Korean for medicine food."
   },
   {
-    "id": "korean-baked-goods",
-    "name": "Korean baked goods",
-    "name_variations": [],
-    "description": "Korean baked goods consists of either snacks (Korean: 한국 생과자) or bread (한국 빵). Examples include bread, buns, pastries, cakes, and snacks. Most bread is not traditional to Korean cuisine, other than some types of traditional steamed bread that were made of mixed rice flour and wheat. Korean breads were first introduced to the mainstream market in the 1980s with the establishment of the bakery chain Paris Baguette. The items that were introduced to the Korean market aimed...",
-    "cuisine": "Korean",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Korean baked goods",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Korean_baked_goods",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Korean baked goods, https://en.wikipedia.org/wiki/Korean_baked_goods"
-  },
-  {
     "id": "bungeo-ppang",
     "name": "Bungeo-ppang",
-    "name_variations": [],
+    "name_variations": [
+      "Bungeoppang"
+    ],
     "description": "A fish-shaped pastry stuffed with sweetened red bean paste, which originated from the Japanese taiyaki",
     "cuisine": "Korean",
     "category": "dessert",
@@ -134644,10 +134618,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bungeo-ppang, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Bungeo-ppang, https://en.wikipedia.org/wiki/Bungeo-ppang Folded in Bungeoppang (bungeoppang) on 2026-12-05: the same Bungeo-ppang page.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bungeo-ppang, https://en.wikipedia.org/wiki/Bungeo-ppang"
+    "authenticity_basis": "Wikipedia: Bungeo-ppang, https://en.wikipedia.org/wiki/Bungeo-ppang",
+    "name_line": "Carp bread."
   },
   {
     "id": "hwangnam-ppang",
@@ -134687,10 +134662,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Gyeongju bread (gyeongju-bread) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Gyeongju bread (gyeongju-bread) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Hwangnam-ppang, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Hwangnam-ppang, https://en.wikipedia.org/wiki/Hwangnam-ppang. The dish's own page calls it a local specialty of Gyeongju, South Korea.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hwangnam-ppang, https://en.wikipedia.org/wiki/Hwangnam-ppang"
+    "authenticity_basis": "Wikipedia: Hwangnam-ppang, https://en.wikipedia.org/wiki/Hwangnam-ppang. The dish's own page calls it a local specialty of Gyeongju, South Korea.",
+    "name_line": "Named for Hwangnam-dong, in Gyeongju."
   },
   {
     "id": "hodu-gwaja",
@@ -134717,10 +134693,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Hodu-gwaja, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hodu-gwaja, https://en.wikipedia.org/wiki/Hodu-gwaja"
+    "authenticity_basis": "Wikipedia: Hodu-gwaja, https://en.wikipedia.org/wiki/Hodu-gwaja",
+    "name_line": "Walnut cookie."
   },
   {
     "id": "hoppang",
@@ -134747,10 +134724,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Hoppang, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hoppang, https://en.wikipedia.org/wiki/Hoppang"
+    "authenticity_basis": "Wikipedia: Hoppang, https://en.wikipedia.org/wiki/Hoppang",
+    "name_line": "Hot bread."
   },
   {
     "id": "hotteok",
@@ -134777,10 +134755,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Hotteok, https://en.wikipedia.org/wiki/Hotteok. The dish's own page calls it a popular street food in South Korea, originally from Qing China.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hotteok, https://en.wikipedia.org/wiki/Hotteok"
+    "authenticity_basis": "Wikipedia: Hotteok, https://en.wikipedia.org/wiki/Hotteok. The dish's own page calls it a popular street food in South Korea, originally from Qing China."
   },
   {
     "id": "kkul-tarae",
@@ -134807,40 +134785,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kkul-tarae, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kkul-tarae, https://en.wikipedia.org/wiki/Kkul-tarae. The dish's own page calls it a Korean dessert based on Chinese dragon's beard candy.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kkul-tarae, https://en.wikipedia.org/wiki/Kkul-tarae"
-  },
-  {
-    "id": "melona",
-    "name": "Melona",
-    "name_variations": [],
-    "description": "An ice pop. There are various flavours such as honeydew melon, banana, mango, strawberry, coconut and purple yam",
-    "cuisine": "Korean",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Melona",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Melona",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Melona, https://en.wikipedia.org/wiki/Melona"
+    "authenticity_basis": "Wikipedia: Kkul-tarae, https://en.wikipedia.org/wiki/Kkul-tarae. The dish's own page calls it a Korean dessert based on Chinese dragon's beard candy.",
+    "name_line": "Honey skein."
   },
   {
     "id": "bokkeum-bap",
@@ -134957,10 +134906,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gimbap, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Gimbap, https://en.wikipedia.org/wiki/Gimbap. The dish's own page calls it a Korean dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gimbap, https://en.wikipedia.org/wiki/Gimbap"
+    "authenticity_basis": "Wikipedia: Gimbap, https://en.wikipedia.org/wiki/Gimbap. The dish's own page calls it a Korean dish.",
+    "name_line": "Seaweed rice."
   },
   {
     "id": "gukbap",
@@ -134987,10 +134937,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gukbap, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gukbap, https://en.wikipedia.org/wiki/Gukbap"
+    "authenticity_basis": "Wikipedia: Gukbap, https://en.wikipedia.org/wiki/Gukbap",
+    "name_line": "Soup rice."
   },
   {
     "id": "jumeok-bap",
@@ -135017,10 +134968,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Jumeok-bap, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Jumeok-bap, https://en.wikipedia.org/wiki/Jumeok-bap. The dish's own page calls it a Korean rice dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jumeok-bap, https://en.wikipedia.org/wiki/Jumeok-bap"
+    "authenticity_basis": "Wikipedia: Jumeok-bap, https://en.wikipedia.org/wiki/Jumeok-bap. The dish's own page calls it a Korean rice dish.",
+    "name_line": "Fist rice."
   },
   {
     "id": "kongbap",
@@ -135081,36 +135033,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ogok-bap, https://en.wikipedia.org/wiki/Ogok-bap"
-  },
-  {
-    "id": "sorghum",
-    "name": "sorghum",
-    "name_variations": [],
-    "description": "Sorghum bicolor, commonly called sorghum () and also known as broomcorn, great millet, Indian millet, Guinea corn, jowar, or milo, is a species in the grass genus Sorghum. It is typically an annual, but some cultivars are perennial. It grows in clumps that may reach over 4 metres (13 ft) high. The grain is 2 to 4 millimetres (0.08 to 0.2 in) in diameter. The species originated and was domesticated in Sudan. Native to Africa and the Indian subcontinent, it is cultivated in...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sorghum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sorghum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sorghum, https://en.wikipedia.org/wiki/Sorghum"
   },
   {
     "id": "ssambap",
@@ -135179,7 +135101,7 @@
       "Jajangmyeon"
     ],
     "description": "Jjajangmyeon (Korean: 짜장면) or Jajangmyeon (자장면) is a Korean Chinese noodle dish topped with a thick sauce made of chunjang, diced pork, and vegetables. It is a variation of the Chinese dish zhajiangmian; it developed in the late 19th century, during the Joseon period, when Chinese migrant workers from Shandong arrived in Incheon. The Korean variant of the dish uses a darker and sweeter sauce than the Chinese version. Variants of the dish use seafood, or other meats.",
-    "cuisine": "Korean",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -135199,10 +135121,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Jajangmyeon (jajangmyeon) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Jajangmyeon (jajangmyeon) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Korean not supported by Wikipedia: Jjajangmyeon, https://en.wikipedia.org/wiki/Jjajangmyeon, which says: the page calls it a Korean Chinese noodle dish, a cuisine that joins two traditions; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Jjajangmyeon, https://en.wikipedia.org/wiki/Jjajangmyeon. The dish's own page was opened. The page calls it a Korean Chinese noodle dish, a cuisine that joins two traditions, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jjajangmyeon, https://en.wikipedia.org/wiki/Jjajangmyeon"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Jjajangmyeon, https://en.wikipedia.org/wiki/Jjajangmyeon. The dish's own page was opened. The page calls it a Korean Chinese noodle dish, a cuisine that joins two traditions, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "jjapaguri",
@@ -135229,10 +135151,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Jjapaguri, https://en.wikipedia.org/wiki/Jjapaguri. The dish's own page calls it a South Korean noodle dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jjapaguri, https://en.wikipedia.org/wiki/Jjapaguri"
+    "authenticity_basis": "Wikipedia: Jjapaguri, https://en.wikipedia.org/wiki/Jjapaguri. The dish's own page calls it a South Korean noodle dish."
   },
   {
     "id": "kalguksu",
@@ -135259,10 +135181,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kalguksu, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kalguksu, https://en.wikipedia.org/wiki/Kalguksu"
+    "authenticity_basis": "Wikipedia: Kalguksu, https://en.wikipedia.org/wiki/Kalguksu",
+    "name_line": "Knife noodles."
   },
   {
     "id": "makguksu",
@@ -135417,96 +135340,6 @@
     "authenticity_basis": "Wikipedia: Dak-galbi, https://en.wikipedia.org/wiki/Dak-galbi"
   },
   {
-    "id": "pork-belly",
-    "name": "pork belly",
-    "name_variations": [],
-    "description": "Pork belly or belly pork is a boneless, fatty primal cut of pork from the belly of a pig. Pork belly is popular in many cuisines, including American, British, Swedish, Danish, Norwegian, Hungarian, Croatian, Serbian, Ukrainian, Polish, Czech, Hispanic, Filipino, Chinese, Korean, Vietnamese, and Thai.",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pork belly",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pork_belly",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pork belly, https://en.wikipedia.org/wiki/Pork_belly"
-  },
-  {
-    "id": "ssamjang",
-    "name": "ssamjang",
-    "name_variations": [],
-    "description": "Ssamjang (Korean: 쌈장) is a thick, spicy paste used with food wrapped in a leaf in Korean cuisine. The sauce is made of fermented soy beans (doenjang), red chili paste (gochujang), sesame oil, onion, garlic, green onions, and optionally brown sugar.",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ssamjang",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ssamjang",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ssamjang, https://en.wikipedia.org/wiki/Ssamjang"
-  },
-  {
-    "id": "styela-clava",
-    "name": "Styela clava",
-    "name_variations": [],
-    "description": "Styela clava is a solitary, subtidal ascidian tunicate. It has a variety of common names such as the stalked sea squirt, clubbed tunicate, Asian tunicate, leathery sea squirt, or rough sea squirt. As its common names suggest, S. clava is club-shaped with an elongated oval body and a long peduncle for attaching to a substrate. Although native to the northwestern waters of the Pacific Ocean, S. clava has become an increasingly successful invasive species outside of its...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Styela clava",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Styela_clava",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Styela clava, https://en.wikipedia.org/wiki/Styela_clava"
-  },
-  {
     "id": "galbijjim",
     "name": "Galbijjim",
     "name_variations": [],
@@ -135565,36 +135398,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gyeran-jjim, https://en.wikipedia.org/wiki/Gyeran-jjim"
-  },
-  {
-    "id": "abalone",
-    "name": "abalone",
-    "name_variations": [],
-    "description": "Jeonbokjjim ( ): made with marinated in a mixture of ganjang and cheongju (rice wine)",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Abalone",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Abalone",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Abalone, https://en.wikipedia.org/wiki/Abalone"
   },
   {
     "id": "ganghoe",
@@ -135717,96 +135520,6 @@
     "authenticity_basis": "Wikipedia: Yukhoe, https://en.wikipedia.org/wiki/Yukhoe"
   },
   {
-    "id": "angelica",
-    "name": "angelica",
-    "name_variations": [],
-    "description": "Dureubnamul ( ): tree shoots that have been steamed and seasoned with soy sauce and sesame oil",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Angelica",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Angelica",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Angelica, https://en.wikipedia.org/wiki/Angelica"
-  },
-  {
-    "id": "perilla",
-    "name": "perilla",
-    "name_variations": [],
-    "description": "Ggaennip ( ): leaf that has been marinated with soy sauce and sesame oil",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Perilla",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Perilla",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Perilla, https://en.wikipedia.org/wiki/Perilla"
-  },
-  {
-    "id": "aehobak",
-    "name": "aehobak",
-    "name_variations": [],
-    "description": "Aehobakbuchimgae ( ): a type of buchimgae, made by seasoning julienned and mixing them with wheat flour and beaten egg, then pan-frying them in oil",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Aehobak",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aehobak",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aehobak, https://en.wikipedia.org/wiki/Aehobak"
-  },
-  {
     "id": "bindaetteok",
     "name": "Bindaetteok",
     "name_variations": [],
@@ -135835,36 +135548,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bindae-tteok, https://en.wikipedia.org/wiki/Bindae-tteok"
-  },
-  {
-    "id": "pacific-cod",
-    "name": "Pacific cod",
-    "name_variations": [],
-    "description": "Daegujeon ( ): made with",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pacific cod",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pacific_cod",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pacific cod, https://en.wikipedia.org/wiki/Pacific_cod"
   },
   {
     "id": "kimchibuchimgae",
@@ -135897,36 +135580,6 @@
     "authenticity_basis": "Wikipedia: Kimchi-buchimgae, https://en.wikipedia.org/wiki/Kimchi-buchimgae"
   },
   {
-    "id": "croaker",
-    "name": "croaker",
-    "name_variations": [],
-    "description": "Mineojeon ( ): made with",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Croaker",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Croaker",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Croaker, https://en.wikipedia.org/wiki/Croaker"
-  },
-  {
     "id": "pajeon",
     "name": "Pajeon",
     "name_variations": [],
@@ -135951,10 +135604,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pajeon, https://en.wikipedia.org/wiki/Pajeon. The dish's own page calls it a variety of Korean jeon.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pajeon, https://en.wikipedia.org/wiki/Pajeon"
+    "authenticity_basis": "Wikipedia: Pajeon, https://en.wikipedia.org/wiki/Pajeon. The dish's own page calls it a variety of Korean jeon."
   },
   {
     "id": "dak-hanmari",
@@ -136077,96 +135730,6 @@
     "authenticity_basis": "Wikipedia: Haejang-guk, https://en.wikipedia.org/wiki/Haejang-guk"
   },
   {
-    "id": "hangover",
-    "name": "hangover",
-    "name_variations": [],
-    "description": "A hangover is the experience of various unpleasant physiological and psychological effects usually following the consumption of alcohol. Hangovers can last for several hours or for more than 24 hours. Typical symptoms of a hangover may include headache, drowsiness, weakness, concentration problems, dry mouth, dizziness, fatigue, muscle ache, gastrointestinal distress (e.g., nausea, vomiting, diarrhea), loss of appetite, light sensitivity, depression, sweating,...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hangover",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hangover",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hangover, https://en.wikipedia.org/wiki/Hangover"
-  },
-  {
-    "id": "ugeoji",
-    "name": "ugeoji",
-    "name_variations": [],
-    "description": "In Korean cuisine, ugeoji (Korean: 우거지) is outer leaves or stems of cabbage, radish, and other greens, which are removed while trimming the vegetables. Ugeoji is often used in soups and stews, including haejang-guk (hangover soup).",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ugeoji",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ugeoji",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ugeoji, https://en.wikipedia.org/wiki/Ugeoji"
-  },
-  {
-    "id": "napa-cabbage",
-    "name": "Napa cabbage",
-    "name_variations": [],
-    "description": "Napa cabbage (Brassica rapa subsp. pekinensis, or Brassica rapa Pekinensis Group) is a type of Chinese cabbage originating near the Beijing region of China that is widely used in East Asian cuisine. Since the 20th century, it has also become a widespread crop in Europe, the Americas, and Australia. In much of the world, it is referred to as \"Chinese cabbage\".",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Napa cabbage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Napa_cabbage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Napa cabbage, https://en.wikipedia.org/wiki/Napa_cabbage"
-  },
-  {
     "id": "mandu-guk",
     "name": "Mandu-guk",
     "name_variations": [],
@@ -136287,66 +135850,6 @@
     "authenticity_basis": "Wikipedia: Bosintang, https://en.wikipedia.org/wiki/Bosintang"
   },
   {
-    "id": "doenjang",
-    "name": "doenjang",
-    "name_variations": [],
-    "description": "Doenjang (Korean: 된장; pronounced [tøn.dʑaŋ, twen-]; lit. 'thick sauce') or soybean paste is a type of fermented bean paste made of soybean and brine used in Korean cuisine. It is also a byproduct of soup soy sauce production. It is sometimes used as a relish.",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Doenjang",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Doenjang",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Doenjang, https://en.wikipedia.org/wiki/Doenjang"
-  },
-  {
-    "id": "korean-war",
-    "name": "Korean War",
-    "name_variations": [],
-    "description": "The Korean War (25 June 1950 – 27 July 1953) was an armed conflict fought on the Korean Peninsula between North Korea (Democratic People's Republic of Korea; DPRK) and South Korea (Republic of Korea; ROK) and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC). After the end of World War II in 1945, Korea, which had been...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Korean War",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Korean_War",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Korean War, https://en.wikipedia.org/wiki/Korean_War"
-  },
-  {
     "id": "hot-dogs",
     "name": "hot dogs",
     "name_variations": [
@@ -136354,7 +135857,7 @@
       "Cachorro-quente"
     ],
     "description": "A hot dog is a grilled, steamed, or boiled sausage served in the slit of a partially sliced bun. The term hot dog can also refer to the sausage itself. The sausage used is a wiener (Vienna sausage) or a frankfurter (Frankfurter Würstchen, also just called frank). The names of these sausages commonly refer to their assembled dish. Hot dog preparation and condiments vary worldwide. Common condiments include mustard, ketchup, relish, onions in tomato sauce, and cheese sauce....",
-    "cuisine": "Korean",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -136385,40 +135888,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Cachorro-quente on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Cachorro-quente (cachorro-quente) on 2026-12-05: Portuguese Wikipedia: Cachorro-quente is the article on the hot dog and calls it a typical food of the United States. Its stored cuisine, Brazilian, was not carried over.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Cachorro-quente (cachorro-quente) on 2026-12-05: Portuguese Wikipedia: Cachorro-quente is the article on the hot dog and calls it a typical food of the United States. Its stored cuisine, Brazilian, was not carried over. Rechecked 2026-12-05: stored cuisine Korean not supported by Wikipedia: Hot dog, https://en.wikipedia.org/wiki/Hot_dog, which says: the page names American and German origins and does not call it Korean; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hot dog, https://en.wikipedia.org/wiki/Hot_dog. The dish's own page was opened. The page names American and German origins and does not call it Korean, so no single cuisine is stated and the score is 3. The record said Korean; the Hot dog page does not call it Korean.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hot dog, https://en.wikipedia.org/wiki/Hot_dog"
-  },
-  {
-    "id": "cheonggukjang",
-    "name": "Cheonggukjang",
-    "name_variations": [],
-    "description": "jjigae ( ): a soup made from thick soybean paste containing whole beans",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cheonggukjang",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cheonggukjang",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cheonggukjang, https://en.wikipedia.org/wiki/Cheonggukjang"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Hot dog, https://en.wikipedia.org/wiki/Hot_dog. The dish's own page was opened. The page names American and German origins and does not call it Korean, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "chueotang",
@@ -136535,10 +136008,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Gamja-tang, https://en.wikipedia.org/wiki/Gamja-tang. The dish's own page calls it a spicy Korean soup.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gamja-tang, https://en.wikipedia.org/wiki/Gamja-tang"
+    "authenticity_basis": "Wikipedia: Gamja-tang, https://en.wikipedia.org/wiki/Gamja-tang. The dish's own page calls it a spicy Korean soup."
   },
   {
     "id": "maeuntang",
@@ -136595,70 +136068,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ori-tang, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ori-tang, https://en.wikipedia.org/wiki/Ori-tang"
-  },
-  {
-    "id": "doosan-encyclopedia",
-    "name": "Doosan Encyclopedia",
-    "name_variations": [],
-    "description": "Doosan Encyclopedia (Korean: 두산세계대백과사전; lit. 'Doosan World Great Encyclopedia') is a Korean-language encyclopedia published by Doosan Donga (두산동아). The encyclopedia is based on the Dong-A Color Encyclopedia (동아원색세계대백과사전), which comprises 30 volumes and began to be published in 1982 by Dong-A Publishing (동아출판사). Dong-A Publishing was merged into Doosan Donga, a subsidiary of Doosan Group, in February 1985. The Doosan Encyclopedia is a major encyclopedia in South Korea.",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Doosan Encyclopedia",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Doosan_Encyclopedia",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Doosan Encyclopedia, https://en.wikipedia.org/wiki/Doosan_Encyclopedia"
-  },
-  {
-    "id": "saeujeot",
-    "name": "Saeujeot",
-    "name_variations": [],
-    "description": "Saeu-jeot (Korean: 새우젓) is a variety of jeotgal, salted and fermented food made with small shrimp in Korean cuisine. It is the most consumed jeotgal along with myeolchi-jeot (멸치젓, salted anchovy jeot) in South Korea. The name consists of the two Korean words saeu (새우, shrimp) and jeot. Saeu-jeot is widely used throughout Korean cuisine but is mostly used as an ingredient in kimchi and dipping pastes. The shrimp used for making saeu-jeot are called jeot-saeu (젓새우) and are...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Saeu-jeot",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Saeu-jeot",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Saeu-jeot, https://en.wikipedia.org/wiki/Saeu-jeot"
+    "authenticity_basis": "Wikipedia: Ori-tang, https://en.wikipedia.org/wiki/Ori-tang",
+    "name_line": "Ori means duck."
   },
   {
     "id": "samgyetang",
@@ -136689,36 +136103,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Samgye-tang, https://en.wikipedia.org/wiki/Samgye-tang"
-  },
-  {
-    "id": "ginseng",
-    "name": "ginseng",
-    "name_variations": [],
-    "description": "Ginseng () is the root of plants in the genus Panax, such as South China ginseng (P. notoginseng), Korean ginseng (P. ginseng), and American ginseng (P. quinquefolius), characterized by the presence of ginsenosides and gintonin. Ginseng has been used in the traditional medicine of Korea and China for centuries, although there is no clinical evidence that it has any therapeutic effects. There is no substantial evidence that ginseng is effective for treating any medical...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ginseng",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ginseng",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ginseng, https://en.wikipedia.org/wiki/Ginseng"
   },
   {
     "id": "seolleongtang",
@@ -136805,40 +136189,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Beondegi, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Beondegi, https://en.wikipedia.org/wiki/Beondegi"
-  },
-  {
-    "id": "bungeoppang",
-    "name": "Bungeoppang",
-    "name_variations": [],
-    "description": "Bungeo-ppang (Korean: 붕어빵; lit. 'carp bread') is a fish-shaped pastry stuffed with sweetened red bean paste, which originated from the Japanese taiyaki. One of South Korea's most popular winter street foods, the snack is often sold at street stalls, grilled on an appliance similar to a waffle iron but with a fish-shaped mold. Red bean paste is the standard filling but many bungeo-ppang sold as street food are filled with pastry cream (called \"choux-bung\" as the cream is...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bungeo-ppang",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bungeo-ppang",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bungeo-ppang, https://en.wikipedia.org/wiki/Bungeo-ppang"
+    "authenticity_basis": "Wikipedia: Beondegi, https://en.wikipedia.org/wiki/Beondegi",
+    "name_line": "Pupa."
   },
   {
     "id": "gyeranppang",
@@ -136865,10 +136220,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gyeran-ppang, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gyeran-ppang, https://en.wikipedia.org/wiki/Gyeran-ppang"
+    "authenticity_basis": "Wikipedia: Gyeran-ppang, https://en.wikipedia.org/wiki/Gyeran-ppang",
+    "name_line": "Egg bread."
   },
   {
     "id": "eo-mandu",
@@ -136895,10 +136251,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Eo-mandu, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eo-mandu, https://en.wikipedia.org/wiki/Eo-mandu"
+    "authenticity_basis": "Wikipedia: Eo-mandu, https://en.wikipedia.org/wiki/Eo-mandu",
+    "name_line": "Fish dumpling."
   },
   {
     "id": "tteok",
@@ -136931,96 +136288,6 @@
     "authenticity_basis": "Wikipedia: Tteok, https://en.wikipedia.org/wiki/Tteok"
   },
   {
-    "id": "pine",
-    "name": "pine",
-    "name_variations": [],
-    "description": "Pines (genus Pinus () are a genus of conifers in the family Pinaceae. Pinus is the sole genus in the subfamily Pinoideae. The species are trees or shrubs with their leaves in bunches, usually of 2 to 5 needles. The seeds are carried on woody cones, with two seeds to each cone scale. Pines are widely distributed in the Northern Hemisphere; they occupy large areas of taiga (boreal forest), but are found in many habitats, including the Mediterranean Basin, and dry tropical...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pine, https://en.wikipedia.org/wiki/Pine"
-  },
-  {
-    "id": "chapssaltteok",
-    "name": "Chapssaltteok",
-    "name_variations": [],
-    "description": "Chapssal-tteok (찹쌀떡; [tɕʰap̚.s͈al.t͈ʌk̚]), also called chaltteok (찰떡, [tɕʰal.t͈ʌk̚]), is a tteok, or Korean rice cake, made of glutinous rice. Chapssal-tteok is traditionally provided as a good luck gift to students before exams. Its sticky texture symbolizes the answers \"sticking\" in students' minds.",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chapssal-tteok",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chapssal-tteok",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chapssal-tteok, https://en.wikipedia.org/wiki/Chapssal-tteok"
-  },
-  {
-    "id": "sweet-bean-paste",
-    "name": "sweet bean paste",
-    "name_variations": [],
-    "description": "Sweet bean paste is a food ingredient used throughout East Asian cuisine, primarily as a filling for sweet desserts and pastries.",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sweet bean paste",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sweet_bean_paste",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sweet bean paste, https://en.wikipedia.org/wiki/Sweet_bean_paste"
-  },
-  {
     "id": "sikhye",
     "name": "Sikhye",
     "name_variations": [],
@@ -137045,10 +136312,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sikhye, https://en.wikipedia.org/wiki/Sikhye. The dish's own page calls it a traditional Korean drink.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sikhye, https://en.wikipedia.org/wiki/Sikhye"
+    "authenticity_basis": "Wikipedia: Sikhye, https://en.wikipedia.org/wiki/Sikhye. The dish's own page calls it a traditional Korean drink."
   },
   {
     "id": "sungnyung",
@@ -137111,96 +136378,6 @@
     "authenticity_basis": "Wikipedia: Sujeonggwa, https://en.wikipedia.org/wiki/Sujeonggwa"
   },
   {
-    "id": "yulmu-cha",
-    "name": "Yulmu-cha",
-    "name_variations": [],
-    "description": "( ): Coix lacryma-jobi var. ma-yuen tea",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yulmu-cha",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Yulmu-cha",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yulmu-cha, https://en.wikipedia.org/wiki/Yulmu-cha"
-  },
-  {
-    "id": "baekse-ju",
-    "name": "Baekse-ju",
-    "name_variations": [],
-    "description": "Baekseju (Korean: 백세주; sold under the brand name Bek Se Ju) is a Korean glutinous rice-based fermented alcoholic beverage flavored with a variety of herbs, with ginseng most prominent among them. The name comes from the legend that the healthful herbs in baekseju will allow an individual to live up to 100 years old. The drink is infused with ginseng and eleven other herbs, including licorice, omija (Schisandra chinensis), gugija (Chinese wolfberry), Astragalus propinquus...",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Baekse-ju",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Baekse-ju",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Baekse-ju, https://en.wikipedia.org/wiki/Baekse-ju"
-  },
-  {
-    "id": "cheongju",
-    "name": "Cheongju",
-    "name_variations": [],
-    "description": "Cheongju (Korean: 청주; Korean pronunciation: [tɕʰʌŋ.dʑu]) is the capital and largest city of North Chungcheong Province in South Korea. The \"Cheong\" in the name of the province is the same as in Cheongju.",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cheongju",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cheongju",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cheongju, https://en.wikipedia.org/wiki/Cheongju"
-  },
-  {
     "id": "jokbal",
     "name": "Jokbal",
     "name_variations": [],
@@ -137235,7 +136412,7 @@
     "name": "Jjamppong",
     "name_variations": [],
     "description": "Jjamppong (Korean: 짬뽕) is a Chinese-style Korean noodle soup with red, spicy seafood- or pork-based broth flavored with gochugaru (chili powder). Common ingredients include onions, garlic, Korean zucchini, carrots, cabbages, squid, mussels, and pork. The dish was inspired by Chinese cuisine. Along with jajangmyeon, it is a popular dish found predominantly in Chinese restaurants in Korea as part of Korean Chinese cuisine.",
-    "cuisine": "Korean",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137255,17 +136432,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Korean not supported by Wikipedia: Jjamppong, https://en.wikipedia.org/wiki/Jjamppong, which says: the page calls it a Chinese-style Korean noodle soup; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Jjamppong, https://en.wikipedia.org/wiki/Jjamppong. The dish's own page was opened. The page calls it a Chinese-style Korean noodle soup, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jjamppong, https://en.wikipedia.org/wiki/Jjamppong"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Jjamppong, https://en.wikipedia.org/wiki/Jjamppong. The dish's own page was opened. The page calls it a Chinese-style Korean noodle soup, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "jungguk-naengmyeon",
     "name": "Jungguk-naengmyeon",
     "name_variations": [],
     "description": "Jungguk-naengmyeon (Korean: 중국냉면; Hanja: 中國冷麵; lit. 'Chinese cold noodles') is a type of naengmyeon (cold noodles) in Korean Chinese cuisine. The dish, consisting of icy cold broth with noodles, blanched seafood, fresh vegetables, and hard-boiled egg, is usually served with mustard and peanut sauce.",
-    "cuisine": "Korean",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137285,17 +136462,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Jungguk-naengmyeon, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Korean not supported by Wikipedia: Jungguk-naengmyeon, https://en.wikipedia.org/wiki/Jungguk-naengmyeon, which says: the page calls it Chinese cold noodles, a type of Korean naengmyeon; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Jungguk-naengmyeon, https://en.wikipedia.org/wiki/Jungguk-naengmyeon. The dish's own page was opened. The page calls it Chinese cold noodles, a type of Korean naengmyeon, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jungguk-naengmyeon, https://en.wikipedia.org/wiki/Jungguk-naengmyeon"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Jungguk-naengmyeon, https://en.wikipedia.org/wiki/Jungguk-naengmyeon. The dish's own page was opened. The page calls it Chinese cold noodles, a type of Korean naengmyeon, so no single cuisine is stated and the score is 3.",
+    "name_line": "Chinese cold noodles."
   },
   {
     "id": "kkanpunggi",
     "name": "Kkanpunggi",
     "name_variations": [],
     "description": "Kkanpunggi (Korean: 깐풍기; Hanja: 乾烹鷄), Hanja reading geonpaenggye (건팽계), is a chicken dish in Korean Chinese cuisine. It is a spicy fried chicken dish, typically covered in a sauce and served with vegetables. It is based on a Chinese dish from Shandong called ganpengji (Chinese: 乾烹鷄). The chicken is often served boneless, although the traditional style may have had bones in it. The dish has been served in dosirak (pre-packaged meals) and in frozen pre-made packs.",
-    "cuisine": "Korean",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137315,17 +136493,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Korean not supported by Wikipedia: Kkanpunggi, https://en.wikipedia.org/wiki/Kkanpunggi, which says: the page calls it a chicken dish of Korean Chinese cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kkanpunggi, https://en.wikipedia.org/wiki/Kkanpunggi. The dish's own page was opened. The page calls it a chicken dish of Korean Chinese cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kkanpunggi, https://en.wikipedia.org/wiki/Kkanpunggi"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Kkanpunggi, https://en.wikipedia.org/wiki/Kkanpunggi. The dish's own page was opened. The page calls it a chicken dish of Korean Chinese cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "tangsuyuk",
     "name": "Tangsuyuk",
     "name_variations": [],
     "description": "Tangsuyuk (Korean: 탕수육) is a Korean Chinese meat dish with sweet and sour sauce. It can be made with either pork or beef.",
-    "cuisine": "Korean",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137345,17 +136523,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Korean not supported by Wikipedia: Tangsuyuk, https://en.wikipedia.org/wiki/Tangsuyuk, which says: the page calls it a Korean Chinese meat dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tangsuyuk, https://en.wikipedia.org/wiki/Tangsuyuk. The dish's own page was opened. The page calls it a Korean Chinese meat dish, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tangsuyuk, https://en.wikipedia.org/wiki/Tangsuyuk"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Tangsuyuk, https://en.wikipedia.org/wiki/Tangsuyuk. The dish's own page was opened. The page calls it a Korean Chinese meat dish, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "ulmyeon",
     "name": "Ulmyeon",
     "name_variations": [],
     "description": "Ulmyeon (Korean: 울면) is a dish of Korean-Chinese noodles, vegetables (including shiitake mushrooms, white button mushrooms, and carrots), egg, and seafood (including sea cucumber, shrimp, and squid or cuttlefish) in a chowder-like broth that is thickened with cornstarch. It is derived from a Chinese dish called wēnlŭmiàn (溫滷麵).[1] It is often served in Korean Chinese restaurants as a non-spicy alternative to jjamppong. A variation on the dish is samseon ulmyeon (삼선울면...",
-    "cuisine": "Korean",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137375,10 +136553,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Korean not supported by Wikipedia: Ulmyeon, https://en.wikipedia.org/wiki/Ulmyeon, which says: the page calls it a dish of Korean-Chinese noodles; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ulmyeon, https://en.wikipedia.org/wiki/Ulmyeon. The dish's own page was opened. The page calls it a dish of Korean-Chinese noodles, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ulmyeon, https://en.wikipedia.org/wiki/Ulmyeon"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ulmyeon, https://en.wikipedia.org/wiki/Ulmyeon. The dish's own page was opened. The page calls it a dish of Korean-Chinese noodles, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "yangnyeom-chicken",
@@ -137505,7 +136683,7 @@
     "name": "Chilli crab",
     "name_variations": [],
     "description": "Derived from Chinese cuisine",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137525,10 +136703,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Chilli crab, https://en.wikipedia.org/wiki/Chilli_crab, which says: the page names Singapore and Malaysia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chilli crab, https://en.wikipedia.org/wiki/Chilli_crab. The dish's own page was opened. The page names Singapore and Malaysia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chilli crab, https://en.wikipedia.org/wiki/Chilli_crab"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Chilli crab, https://en.wikipedia.org/wiki/Chilli_crab. The dish's own page was opened. The page names Singapore and Malaysia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "fish-ball",
@@ -137600,10 +136778,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Satay celup, https://en.wikipedia.org/wiki/Satay_celup. The dish's own page calls it a Malaysian dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Satay celup, https://en.wikipedia.org/wiki/Satay_celup"
+    "authenticity_basis": "Wikipedia: Satay celup, https://en.wikipedia.org/wiki/Satay_celup. The dish's own page calls it a Malaysian dish."
   },
   {
     "id": "sop-ekor",
@@ -137640,7 +136818,7 @@
     "name": "Kaya toast",
     "name_variations": [],
     "description": "Kaya toast is prepared with kaya (coconut jam)",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137660,10 +136838,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Kaya toast, https://en.wikipedia.org/wiki/Kaya_toast, which says: the page says Hainanese immigrants created it in the Straits Settlements, at the port of Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kaya toast, https://en.wikipedia.org/wiki/Kaya_toast. The dish's own page was opened. The page says Hainanese immigrants created it in the Straits Settlements, at the port of Singapore, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kaya toast, https://en.wikipedia.org/wiki/Kaya_toast"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Kaya toast, https://en.wikipedia.org/wiki/Kaya_toast. The dish's own page was opened. The page says Hainanese immigrants created it in the Straits Settlements, at the port of Singapore, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "murtabak",
@@ -137734,7 +136912,7 @@
     "name": "Kinilaw",
     "name_variations": [],
     "description": "A cooking process that relies on vinegar to denature the ingredients, similar to ceviche. Usually used to prepare raw seafood. It can also be used to prepare lightly cooked meat or vegetables",
-    "cuisine": "Malaysian",
+    "cuisine": "Filipino",
     "category": "salad",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137754,10 +136932,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Kinilaw, https://en.wikipedia.org/wiki/Kinilaw. The dish's own page calls it a raw seafood dish, with a Visayan name. The record said Malaysian; the Kinilaw page calls it a Filipino dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kinilaw, https://en.wikipedia.org/wiki/Kinilaw"
+    "authenticity_basis": "Wikipedia: Kinilaw, https://en.wikipedia.org/wiki/Kinilaw. The dish's own page calls it a raw seafood dish, with a Visayan name."
   },
   {
     "id": "pasembur",
@@ -137858,7 +137036,7 @@
     "name": "Curry Mee",
     "name_variations": [],
     "description": "Usually made up of thin yellow egg noodles or/and string thin mee-hoon (rice vermicelli) with spicy curry soup, chilli/sambal, coconut milk, and a choice of dried tofu, prawns, cuttlefish, chicken, egg and mint leaves",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137878,10 +137056,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Curry mee, https://en.wikipedia.org/wiki/Curry_mee, which says: the page ties it to Malaysian Chinese cuisine and names Malaysia and Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Curry mee, https://en.wikipedia.org/wiki/Curry_mee. The dish's own page was opened. The page ties it to Malaysian Chinese cuisine and names Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Curry mee, https://en.wikipedia.org/wiki/Curry_mee"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Curry mee, https://en.wikipedia.org/wiki/Curry_mee. The dish's own page was opened. The page ties it to Malaysian Chinese cuisine and names Malaysia and Singapore, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "duck-soup-noodles",
@@ -137918,7 +137096,7 @@
     "name": "Hokkien mee",
     "name_variations": [],
     "description": "Served in many Southeast Asian countries (mostly Malaysia and Singapore) and was brought there by immigrants from the Fujian in southeastern China",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -137938,70 +137116,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Hokkien mee, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Hokkien mee, https://en.wikipedia.org/wiki/Hokkien_mee, which says: the page calls it a group of related Southeast Asian dishes with origins in Fujian, China; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hokkien mee, https://en.wikipedia.org/wiki/Hokkien_mee. The dish's own page was opened. The page calls it a group of related Southeast Asian dishes with origins in Fujian, China, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hokkien mee, https://en.wikipedia.org/wiki/Hokkien_mee"
-  },
-  {
-    "id": "kelantan",
-    "name": "Kelantan",
-    "name_variations": [],
-    "description": "A very popular dish in Kelantan, Malaysia",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kelantan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kelantan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kelantan, https://en.wikipedia.org/wiki/Kelantan"
-  },
-  {
-    "id": "sarawak",
-    "name": "Sarawak",
-    "name_variations": [],
-    "description": "A very popular dish in Sarawak, Malaysia",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sarawak",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sarawak",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sarawak, https://en.wikipedia.org/wiki/Sarawak"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Hokkien mee, https://en.wikipedia.org/wiki/Hokkien_mee. The dish's own page was opened. The page calls it a group of related Southeast Asian dishes with origins in Fujian, China, so no single cuisine is stated and the score is 3.",
+    "name_line": "Fujian noodles, in Southern Min."
   },
   {
     "id": "lor-mee",
@@ -138038,7 +137157,7 @@
     "name": "Mee goreng",
     "name_variations": [],
     "description": "Derived from Chinese cuisine",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -138058,10 +137177,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mee goreng, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Mee goreng, https://en.wikipedia.org/wiki/Mee_goreng, which says: the page names Indonesia, Malaysia and Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mee goreng, https://en.wikipedia.org/wiki/Mee_goreng. The dish's own page was opened. The page names Indonesia, Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mee goreng, https://en.wikipedia.org/wiki/Mee_goreng"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Mee goreng, https://en.wikipedia.org/wiki/Mee_goreng. The dish's own page was opened. The page names Indonesia, Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
+    "name_line": "Fried noodles; mee is from the Malay mi, noodle."
   },
   {
     "id": "mee-hailam",
@@ -138124,41 +137244,11 @@
     "authenticity_basis": "Wikipedia list: List of Malaysian dishes, https://en.wikipedia.org/wiki/List_of_Malaysian_dishes"
   },
   {
-    "id": "mee-pok",
-    "name": "Mee pok",
-    "name_variations": [],
-    "description": "A type of Chinese noodle",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mee pok",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mee_pok",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mee pok, https://en.wikipedia.org/wiki/Mee_pok"
-  },
-  {
     "id": "mee-rebus",
     "name": "Mee rebus",
     "name_variations": [],
     "description": "A popular noodle dish in Malaysia and Singapore",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -138178,17 +137268,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Mee rebus, https://en.wikipedia.org/wiki/Mee_rebus, which says: the page names Indonesia, Malaysia and Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mee rebus, https://en.wikipedia.org/wiki/Mee_rebus. The dish's own page was opened. The page names Indonesia, Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mee rebus, https://en.wikipedia.org/wiki/Mee_rebus"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Mee rebus, https://en.wikipedia.org/wiki/Mee_rebus. The dish's own page was opened. The page names Indonesia, Malaysia and Singapore, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "mee-siam",
     "name": "Mee siam",
     "name_variations": [],
     "description": "Peninsular Malaysia (Popular in Singapore)",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -138208,10 +137298,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mee siam, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Mee siam, https://en.wikipedia.org/wiki/Mee_siam, which says: the page names Malaysia, Singapore and Thailand; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mee siam, https://en.wikipedia.org/wiki/Mee_siam. The dish's own page was opened. The page names Malaysia, Singapore and Thailand, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mee siam, https://en.wikipedia.org/wiki/Mee_siam"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Mee siam, https://en.wikipedia.org/wiki/Mee_siam. The dish's own page was opened. The page names Malaysia, Singapore and Thailand, so no single cuisine is stated and the score is 3.",
+    "name_line": "Siamese noodles."
   },
   {
     "id": "mee-sup",
@@ -138315,41 +137406,11 @@
     "authenticity_basis": "Wikipedia list: List of Malaysian dishes, https://en.wikipedia.org/wiki/List_of_Malaysian_dishes"
   },
   {
-    "id": "chinese-sausage",
-    "name": "Chinese sausage",
-    "name_variations": [],
-    "description": "160px|center",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chinese sausage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chinese_sausage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chinese sausage, https://en.wikipedia.org/wiki/Chinese_sausage"
-  },
-  {
     "id": "economy-rice",
     "name": "Economy rice",
     "name_variations": [],
     "description": "A rice dish that is eaten with a variety of proteins and vegetables",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -138369,40 +137430,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Economy rice, https://en.wikipedia.org/wiki/Economy_rice, which says: the page names Malaysia, Singapore and Indonesia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Economy rice, https://en.wikipedia.org/wiki/Economy_rice. The dish's own page was opened. The page names Malaysia, Singapore and Indonesia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Economy rice, https://en.wikipedia.org/wiki/Economy_rice"
-  },
-  {
-    "id": "kedah",
-    "name": "Kedah",
-    "name_variations": [],
-    "description": "160px|center",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kedah",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kedah",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kedah, https://en.wikipedia.org/wiki/Kedah"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Economy rice, https://en.wikipedia.org/wiki/Economy_rice. The dish's own page was opened. The page names Malaysia, Singapore and Indonesia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "nasi-hujan-panas",
@@ -138489,17 +137520,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Nasi kandar, https://en.wikipedia.org/wiki/Nasi_kandar. The dish's own page calls it a popular northern Malaysian dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi kandar, https://en.wikipedia.org/wiki/Nasi_kandar"
+    "authenticity_basis": "Wikipedia: Nasi kandar, https://en.wikipedia.org/wiki/Nasi_kandar. The dish's own page calls it a popular northern Malaysian dish."
   },
   {
     "id": "nasi-kerabu",
     "name": "Nasi kerabu",
     "name_variations": [],
     "description": "A type of Nasi ulam, in which blue-colored rice is eaten with dried fish or fried chicken, crackers, pickles and other salads",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -138519,10 +137550,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Nasi kerabu, https://en.wikipedia.org/wiki/Nasi_kerabu, which says: the page calls it a Malay rice dish, and Malay food spans more than one country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Nasi kerabu, https://en.wikipedia.org/wiki/Nasi_kerabu. The dish's own page was opened. The page calls it a Malay rice dish, and Malay food spans more than one country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi kerabu, https://en.wikipedia.org/wiki/Nasi_kerabu"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Nasi kerabu, https://en.wikipedia.org/wiki/Nasi_kerabu. The dish's own page was opened. The page calls it a Malay rice dish, and Malay food spans more than one country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "nasi-paprik",
@@ -138549,10 +137580,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Nasi paprik, https://en.wikipedia.org/wiki/Nasi_paprik. The dish's own page calls it a Malaysian dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi paprik, https://en.wikipedia.org/wiki/Nasi_paprik"
+    "authenticity_basis": "Wikipedia: Nasi paprik, https://en.wikipedia.org/wiki/Nasi_paprik. The dish's own page calls it a Malaysian dish."
   },
   {
     "id": "nasi-tomato",
@@ -138613,36 +137644,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Nasi tumpang, https://en.wikipedia.org/wiki/Nasi_tumpang"
-  },
-  {
-    "id": "selangor",
-    "name": "Selangor",
-    "name_variations": [],
-    "description": "A popular snack in Malaysia, particularly served at homes of many during festive celebration. Vegan version of Keropok",
-    "cuisine": "Malaysian",
-    "category": "snack",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Selangor",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Selangor",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Selangor, https://en.wikipedia.org/wiki/Selangor"
   },
   {
     "id": "curry-puff",
@@ -138711,36 +137712,6 @@
     "authenticity_basis": "Wikipedia: Akok (food), https://en.wikipedia.org/wiki/Akok_(food)"
   },
   {
-    "id": "terengganu",
-    "name": "Terengganu",
-    "name_variations": [],
-    "description": "Made from glutinous rice flour and red bean paste for filling",
-    "cuisine": "Malaysian",
-    "category": "snack",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Terengganu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Terengganu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Terengganu, https://en.wikipedia.org/wiki/Terengganu"
-  },
-  {
     "id": "kuih-kosui",
     "name": "Kuih kosui",
     "name_variations": [],
@@ -138765,40 +137736,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Kuih kosui, https://en.wikipedia.org/wiki/Kuih_kosui. The dish's own page calls it a traditional Malaysian cake.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kuih kosui, https://en.wikipedia.org/wiki/Kuih_kosui"
-  },
-  {
-    "id": "bakkwa",
-    "name": "Bakkwa",
-    "name_variations": [],
-    "description": "A type of dried preserved pork",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bakkwa",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bakkwa",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bakkwa, https://en.wikipedia.org/wiki/Bakkwa"
+    "authenticity_basis": "Wikipedia: Kuih kosui, https://en.wikipedia.org/wiki/Kuih_kosui. The dish's own page calls it a traditional Malaysian cake."
   },
   {
     "id": "ais-kacang",
@@ -138986,36 +137927,6 @@
     "authenticity_basis": "Wikipedia list: List of Malaysian dishes, https://en.wikipedia.org/wiki/List_of_Malaysian_dishes"
   },
   {
-    "id": "kaya",
-    "name": "Kaya",
-    "name_variations": [],
-    "description": "160px|center",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kaya",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kaya",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kaya, https://en.wikipedia.org/wiki/Kaya"
-  },
-  {
     "id": "otak-udang",
     "name": "Otak Udang",
     "name_variations": [],
@@ -139046,36 +137957,6 @@
     "authenticity_basis": "Wikipedia list: List of Malaysian dishes, https://en.wikipedia.org/wiki/List_of_Malaysian_dishes"
   },
   {
-    "id": "tuhau",
-    "name": "Tuhau",
-    "name_variations": [],
-    "description": "Condiment",
-    "cuisine": "Malaysian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tuhau",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tuhau",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tuhau, https://en.wikipedia.org/wiki/Tuhau"
-  },
-  {
     "id": "batik-cake",
     "name": "Batik cake",
     "name_variations": [],
@@ -139100,10 +137981,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Batik cake, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Batik cake, https://en.wikipedia.org/wiki/Batik_cake. The dish's own page calls it a type of Malaysian no-bake fridge cake.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Batik cake, https://en.wikipedia.org/wiki/Batik_cake"
+    "authenticity_basis": "Wikipedia: Batik cake, https://en.wikipedia.org/wiki/Batik_cake. The dish's own page calls it a type of Malaysian no-bake fridge cake.",
+    "name_line": "Batik cake."
   },
   {
     "id": "pandan-cake",
@@ -139136,36 +138018,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pandan cake, https://en.wikipedia.org/wiki/Pandan_cake. The dish's own page was opened. It names Malaysia, Indonesia, Singapore, Vietnam and other countries and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
-  },
-  {
-    "id": "ipoh-white-coffee",
-    "name": "Ipoh white coffee",
-    "name_variations": [],
-    "description": "A popular white coffee in Perak",
-    "cuisine": "Malaysian",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ipoh white coffee",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ipoh_white_coffee",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ipoh white coffee, https://en.wikipedia.org/wiki/Ipoh_white_coffee"
   },
   {
     "id": "susu-kacang-soya",
@@ -139303,7 +138155,7 @@
     "name": "Milo Dinosaur",
     "name_variations": [],
     "description": "A popular Milo variety in Malaysia",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -139323,10 +138175,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Malaysian not supported by Wikipedia: Milo dinosaur, https://en.wikipedia.org/wiki/Milo_dinosaur, which says: the page calls it a Malaysian/Singaporean beverage; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Milo dinosaur, https://en.wikipedia.org/wiki/Milo_dinosaur. The dish's own page was opened. The page calls it a Malaysian/Singaporean beverage, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Milo dinosaur, https://en.wikipedia.org/wiki/Milo_dinosaur"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Milo dinosaur, https://en.wikipedia.org/wiki/Milo_dinosaur. The dish's own page was opened. The page calls it a Malaysian/Singaporean beverage, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "ful-bit-tewm",
@@ -140271,66 +139123,6 @@
     "authenticity_basis": "Wikipedia list: List of Maltese dishes, https://en.wikipedia.org/wiki/List_of_Maltese_dishes"
   },
   {
-    "id": "gbejna",
-    "name": "Ġbejna",
-    "name_variations": [],
-    "description": "(plural ), a small round cheese, varieties of which include",
-    "cuisine": "Maltese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ġbejna",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/%C4%A0bejna",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ġbejna, https://en.wikipedia.org/wiki/%C4%A0bejna"
-  },
-  {
-    "id": "gozo",
-    "name": "Gozo",
-    "name_variations": [],
-    "description": "Ġbejna t'Għawdex – sun-dried ġbejna from",
-    "cuisine": "Maltese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gozo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gozo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gozo, https://en.wikipedia.org/wiki/Gozo"
-  },
-  {
     "id": "scrambled-eggs-cooked-with-tomatoes-and-onions",
     "name": "scrambled eggs cooked with tomatoes and onions",
     "name_variations": [],
@@ -140871,10 +139663,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Imqaret, https://en.wikipedia.org/wiki/Imqaret. The dish's own page calls them traditional Maltese sweets.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Imqaret, https://en.wikipedia.org/wiki/Imqaret"
+    "authenticity_basis": "Wikipedia: Imqaret, https://en.wikipedia.org/wiki/Imqaret. The dish's own page calls them traditional Maltese sweets."
   },
   {
     "id": "kannoli-tal-irkotta",
@@ -141103,10 +139895,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Prinjolata, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Prinjolata, https://en.wikipedia.org/wiki/Prinjolata"
+    "authenticity_basis": "Wikipedia: Prinjolata, https://en.wikipedia.org/wiki/Prinjolata",
+    "name_line": "From the Maltese prinjol, pine nuts."
   },
   {
     "id": "kwarezimal",
@@ -141133,10 +139926,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kwareżimal, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kwareżimal, https://en.wikipedia.org/wiki/Kware%C5%BCimal. The dish's own page calls it a traditional Maltese biscuit.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kwareżimal, https://en.wikipedia.org/wiki/Kware%C5%BCimal"
+    "authenticity_basis": "Wikipedia: Kwareżimal, https://en.wikipedia.org/wiki/Kware%C5%BCimal. The dish's own page calls it a traditional Maltese biscuit.",
+    "name_line": "From the Italian Quaresima, Lent."
   },
   {
     "id": "ftira-tar-randan",
@@ -141234,10 +140028,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Figolla, https://en.wikipedia.org/wiki/Figolla. The dish's own page calls it a Maltese pastry.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Figolla, https://en.wikipedia.org/wiki/Figolla"
+    "authenticity_basis": "Wikipedia: Figolla, https://en.wikipedia.org/wiki/Figolla. The dish's own page calls it a Maltese pastry."
   },
   {
     "id": "obza-ta-san-martin",
@@ -141274,7 +140068,7 @@
     "name": "bread roll",
     "name_variations": [],
     "description": "A bread roll is a small, oblong (or round, triangular or rhomboid) individual loaf of bread, usually served with a meal and eaten plain or with butter. Rolls can be served whole or cut and filled to make a sandwich.",
-    "cuisine": "Maltese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -141294,40 +140088,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Maltese not supported by Wikipedia: Bread roll, https://en.wikipedia.org/wiki/Bread_roll, which says: the page describes a general type of small loaf and names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bread roll, https://en.wikipedia.org/wiki/Bread_roll. The dish's own page was opened. The page describes a general type of small loaf and names no cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bread roll, https://en.wikipedia.org/wiki/Bread_roll"
-  },
-  {
-    "id": "mastic",
-    "name": "mastic",
-    "name_variations": [],
-    "description": "Mastic may refer to:",
-    "cuisine": "Maltese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mastic",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mastic",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mastic, https://en.wikipedia.org/wiki/Mastic"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Bread roll, https://en.wikipedia.org/wiki/Bread_roll. The dish's own page was opened. The page describes a general type of small loaf and names no cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "qag-aq-tal-g-asel",
@@ -141480,36 +140244,6 @@
     "authenticity_basis": "Wikipedia list: List of Maltese dishes, https://en.wikipedia.org/wiki/List_of_Maltese_dishes"
   },
   {
-    "id": "rosewater",
-    "name": "rosewater",
-    "name_variations": [],
-    "description": "Rose water or rosewater is a flavoured water created by steeping rose petals in water. It is typically made as a by-product during the distillation of rose petals to make rose oil for perfumes. Rose water is widely used to flavour culinary dishes and enhance cosmetic products, and it is significant in religious rituals throughout Eurasia. Iran is a major producer, supplying around 90% of the world's rose water demand. Central Iran is home to the annual Golabgiri festival...",
-    "cuisine": "Maltese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Rose water",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Rose_water",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rose water, https://en.wikipedia.org/wiki/Rose_water"
-  },
-  {
     "id": "kafe-bl-anizetta",
     "name": "Kafè bl-aniżetta",
     "name_variations": [],
@@ -141598,36 +140332,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Maltese dishes, https://en.wikipedia.org/wiki/List_of_Maltese_dishes"
-  },
-  {
-    "id": "kinnie",
-    "name": "Kinnie",
-    "name_variations": [],
-    "description": "(a bittersweet soft drink)",
-    "cuisine": "Maltese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kinnie",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kinnie",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Maltese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Maltese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kinnie, https://en.wikipedia.org/wiki/Kinnie"
   },
   {
     "id": "liqueur-tal-bajtar",
@@ -141754,7 +140458,7 @@
     "name": "harees",
     "name_variations": [],
     "description": "Harees, haresa, hareesa, arizah, harise, jarish, jareesh, (Arabic: هريس), harisa (Armenian: հարիսա), or korkot (Armenian: կորկոտ) is a dish of boiled, cracked, or coarsely-ground cracked wheat or bulgur, mixed with meat, spices, and butter. Its consistency varies between a porridge and a gruel. Harees is known throughout Armenia where it is served on Easter, and the Arab world, where it is commonly eaten in Arab states of the Persian Gulf in the month of Ramadan, and in...",
-    "cuisine": "Mappila",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -141774,10 +140478,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mappila dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mappila dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mappila dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Mappila not supported by Wikipedia: Harees, https://en.wikipedia.org/wiki/Harees, which says: the page names many countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Harees, https://en.wikipedia.org/wiki/Harees. The dish's own page was opened. The page names many countries, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Harees, https://en.wikipedia.org/wiki/Harees"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Harees, https://en.wikipedia.org/wiki/Harees. The dish's own page was opened. The page names many countries, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "aguachile",
@@ -141816,7 +140520,7 @@
       "Bolillo"
     ],
     "description": "A bolillo (Spanish pronunciation: [boˈliʝo] in Mexico) or pan francés (in Central America, meaning \"French bread\") is a type of savory bread made in Mexico and Central America. It is a variation of the baguette, but shorter in length, and is often baked in a stone oven. Brought to Mexico City in the 1860s by Emperor Maximilian's troupe of cooks, its use quickly spread throughout the country. It is roughly 15 centimeters (5.9 in) long, in the shape of an ovoid (similar to...",
-    "cuisine": "Mexican",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -141836,10 +140540,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Mexican not supported by Wikipedia: Bolillo, https://en.wikipedia.org/wiki/Bolillo, which says: the page names Mexico and Central America; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bolillo, https://en.wikipedia.org/wiki/Bolillo. The dish's own page was opened. The page names Mexico and Central America, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bolillo, https://en.wikipedia.org/wiki/Bolillo"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Bolillo, https://en.wikipedia.org/wiki/Bolillo. The dish's own page was opened. The page names Mexico and Central America, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "burro-percheron",
@@ -141872,38 +140576,6 @@
     "authenticity_basis": "Wikipedia: Burro percherón, https://en.wikipedia.org/wiki/Burro_percher%C3%B3n"
   },
   {
-    "id": "chahuis",
-    "name": "Chahuis",
-    "name_variations": [
-      "Chahui"
-    ],
-    "description": "Chahuis or xamoes are the common names given in Mexico to a variety of edible insects within the insect order Coleoptera (beetles). Chahuis are consumed preferably in summer, in their last larval stage (2–3 weeks of life), since in their adult stage they have a bitter taste. They are consumed fried, roasted, stewed or in sauce, also tatemados al comal and served with salt and chili. In southern Mexico, they are eaten toasted on a comal or in a broth prepared with avocado...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chahuis",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chahuis",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chahuis, https://en.wikipedia.org/wiki/Chahuis"
-  },
-  {
     "id": "chalupa",
     "name": "Chalupa",
     "name_variations": [
@@ -141930,70 +140602,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Chalupa, https://en.wikipedia.org/wiki/Chalupa. The dish's own page calls it a speciality dish of south-central Mexico.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chalupa, https://en.wikipedia.org/wiki/Chalupa"
-  },
-  {
-    "id": "chapulines",
-    "name": "Chapulines",
-    "name_variations": [],
-    "description": "Chapulines, plural for chapulín (Spanish: [tʃapuˈlin] ), are grasshoppers of the genus Sphenarium that are commonly eaten in certain areas of Mexico. The term is specific to Mexico and Central America, and derives from the Nahuatl word chapolin [t͡ʃaˈpolin] (singular) or chapolimeh [t͡ʃapoˈlimeʔ] (plural). They are collected only at certain times of year (from their hatching in early May through the late summer/early autumn). They are toasted on a comal. Often they are...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chapulines",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chapulines",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chapulines, https://en.wikipedia.org/wiki/Chapulines"
-  },
-  {
-    "id": "charales",
-    "name": "Charales",
-    "name_variations": [],
-    "description": "small fish, basically a type of smelt",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Charales",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Charales",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Charales, https://en.wikipedia.org/wiki/Charales"
+    "authenticity_basis": "Wikipedia: Chalupa, https://en.wikipedia.org/wiki/Chalupa. The dish's own page calls it a speciality dish of south-central Mexico."
   },
   {
     "id": "chilaquiles",
@@ -142020,10 +140632,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Chilaquiles, https://en.wikipedia.org/wiki/Chilaquiles. The dish's own page calls it a traditional Mexican breakfast dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chilaquiles, https://en.wikipedia.org/wiki/Chilaquiles"
+    "authenticity_basis": "Wikipedia: Chilaquiles, https://en.wikipedia.org/wiki/Chilaquiles. The dish's own page calls it a traditional Mexican breakfast dish."
   },
   {
     "id": "coachala",
@@ -142146,36 +140758,6 @@
     "authenticity_basis": "Wikipedia: Corunda, https://en.wikipedia.org/wiki/Corunda"
   },
   {
-    "id": "curtido",
-    "name": "Curtido",
-    "name_variations": [],
-    "description": "Curtido (Spanish pronunciation: [kuɾˈtiðo]) is a type of lightly fermented relish. It is typical in Salvadoran cuisine and that of other Central American countries. In El Salvador it is usually made with cabbage, onions, carrots, oregano, and sometimes lime juice; it resembles sauerkraut, kimchi, pikliz or tart coleslaw. It is commonly served alongside pupusas, a national specialty. In Belize, curtido is a spicy, fermented relish made with onions, habaneros, and vinegar,...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Curtido",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Curtido",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Curtido, https://en.wikipedia.org/wiki/Curtido"
-  },
-  {
     "id": "enchilada",
     "name": "Enchilada",
     "name_variations": [
@@ -142202,10 +140784,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Enchilada, https://en.wikipedia.org/wiki/Enchilada. The dish's own page calls it a Mexican dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Enchilada, https://en.wikipedia.org/wiki/Enchilada"
+    "authenticity_basis": "Wikipedia: Enchilada, https://en.wikipedia.org/wiki/Enchilada. The dish's own page calls it a Mexican dish."
   },
   {
     "id": "enfrijoladas",
@@ -142292,10 +140874,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Frijoles charros, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Frijoles charros, https://en.wikipedia.org/wiki/Frijoles_charros"
+    "authenticity_basis": "Wikipedia: Frijoles charros, https://en.wikipedia.org/wiki/Frijoles_charros",
+    "name_line": "Cowboy beans, named after the charros, Mexican horsemen."
   },
   {
     "id": "gringas",
@@ -142322,10 +140905,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gringas, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gringas, https://en.wikipedia.org/wiki/Gringas"
+    "authenticity_basis": "Wikipedia: Gringas, https://en.wikipedia.org/wiki/Gringas",
+    "name_line": "Feminine plural of gringo."
   },
   {
     "id": "huauzontles",
@@ -142358,126 +140942,6 @@
     "authenticity_basis": "Wikipedia list: List of Mexican dishes, https://en.wikipedia.org/wiki/List_of_Mexican_dishes"
   },
   {
-    "id": "jocoque",
-    "name": "Jocoque",
-    "name_variations": [],
-    "description": "Jocoque or jocoqui is a Mexican dairy product based on fermented milk, of uncertain origins, influenced by Lebanese cuisine.",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jocoque",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jocoque",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jocoque, https://en.wikipedia.org/wiki/Jocoque"
-  },
-  {
-    "id": "jumiles",
-    "name": "Jumiles",
-    "name_variations": [],
-    "description": "Jumiles (Spanish: [xuˈmiles] ; Nahuatl languages: Xomilli) are small stink bugs native to the Taxco region of the state of Guerrero in Mexico. Their diet includes the leaves of the encina (Quercus ilex) tree. Chumiles are a smaller, similar stink bug of the same region (southern Morelos and northern Guerrero). Any edible Hemiptera from the families Coreidae or Pentatomidae may be considered jumiles as well.",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Jumiles",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Jumiles",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jumiles, https://en.wikipedia.org/wiki/Jumiles"
-  },
-  {
-    "id": "machaca",
-    "name": "Machaca",
-    "name_variations": [],
-    "description": "Machaca (Spanish: [maˈtʃaka] ) is a traditionally dried meat, usually spiced beef or pork, that is rehydrated and then used in popular local cuisine in Northern Mexico and the Southwestern United States. It is also readily available in many groceries and supermarkets in these areas. In areas where the dried meat product is not easy to obtain, slow-cooked roast beef (brisket) or skirt steak shredded and then fried is sometimes substituted. The dish is known primarily in...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Machaca",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Machaca",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Machaca, https://en.wikipedia.org/wiki/Machaca"
-  },
-  {
-    "id": "maguey-worm",
-    "name": "Maguey worm",
-    "name_variations": [],
-    "description": "Maguey worms (Spanish: gusanos de maguey, [ɡuˈsanos ðe maˈɣej] ; chinicuiles [tʃiniˈkwiles] ) are either of two species of edible caterpillars that infest maguey plants (Agave americana and Agave tequilana).",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Maguey worm",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Maguey_worm",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maguey worm, https://en.wikipedia.org/wiki/Maguey_worm"
-  },
-  {
     "id": "mancha-manteles",
     "name": "Mancha manteles",
     "name_variations": [],
@@ -142502,10 +140966,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Manchamanteles, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Manchamanteles, https://en.wikipedia.org/wiki/Manchamanteles"
+    "authenticity_basis": "Wikipedia: Manchamanteles, https://en.wikipedia.org/wiki/Manchamanteles",
+    "name_line": "Tablecloth stainer."
   },
   {
     "id": "memela",
@@ -142562,10 +141027,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mole de olla, https://en.wikipedia.org/wiki/Mole_de_olla. The dish's own page calls it a Mexican traditional soup.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mole de olla, https://en.wikipedia.org/wiki/Mole_de_olla"
+    "authenticity_basis": "Wikipedia: Mole de olla, https://en.wikipedia.org/wiki/Mole_de_olla. The dish's own page calls it a Mexican traditional soup."
   },
   {
     "id": "molletes",
@@ -142594,40 +141059,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mollete, https://en.wikipedia.org/wiki/Mollete. The dish's own page calls it an open-faced sandwich in Mexican cuisine.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mollete, https://en.wikipedia.org/wiki/Mollete"
-  },
-  {
-    "id": "moronga",
-    "name": "Moronga",
-    "name_variations": [],
-    "description": "Moronga (also called rellena, morcilla, or mbusia) is a kind of blood sausage. It is found in Uruguayan, Argentine, Cuban, Ecuador, Colombian, Puerto Rican, Central American (El Salvador, Belize, Guatemala, Honduras, Nicaragua, Panama and Costa Rica), Mexican, and Paraguayan cuisine. Spices, herbs (such as ruta, oregano, and mint), onions, and chili peppers are added and then boiled for several hours in casing made of a pig's large intestines. It is served in a sauce,...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Moronga",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Moronga",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Moronga, https://en.wikipedia.org/wiki/Moronga"
+    "authenticity_basis": "Wikipedia: Mollete, https://en.wikipedia.org/wiki/Mollete. The dish's own page calls it an open-faced sandwich in Mexican cuisine."
   },
   {
     "id": "panucho",
@@ -142654,10 +141089,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Panucho, https://en.wikipedia.org/wiki/Panucho. The dish's own page calls it a Mexican food speciality from Yucatán.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Panucho, https://en.wikipedia.org/wiki/Panucho"
+    "authenticity_basis": "Wikipedia: Panucho, https://en.wikipedia.org/wiki/Panucho. The dish's own page calls it a Mexican food speciality from Yucatán."
   },
   {
     "id": "papadzules",
@@ -142783,36 +141218,6 @@
     "name_line": "From the Spanish picar, to mince."
   },
   {
-    "id": "queso",
-    "name": "Queso",
-    "name_variations": [],
-    "description": "Queso (Spanish for \"cheese\") may refer to: Chile con queso, a cheesy sauce Queso Records Queso blanco, a white cheese Queso Chihuahua Queso flameado an obsolete TCP/IP stack fingerprinting tool that was well known in the late 1990s Queso, a character from The Lingo Show, a kids' TV show \"Queso\", a 2015 song by Lil Uzi Vert from the album Luv Is Rage",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Queso",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Queso",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Queso, https://en.wikipedia.org/wiki/Queso"
-  },
-  {
     "id": "rajas-con-crema",
     "name": "Rajas con crema",
     "name_variations": [],
@@ -142837,10 +141242,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Rajas con crema, https://en.wikipedia.org/wiki/Rajas_con_crema. The dish's own page calls it a Mexican dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rajas con crema, https://en.wikipedia.org/wiki/Rajas_con_crema"
+    "authenticity_basis": "Wikipedia: Rajas con crema, https://en.wikipedia.org/wiki/Rajas_con_crema. The dish's own page calls it a Mexican dish."
   },
   {
     "id": "sincronizadas",
@@ -142869,10 +141274,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Sincronizadas on es Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Spanish Wikipedia: Sincronizada, https://es.wikipedia.org/wiki/Sincronizada. The dish's own page in its own language calls it a Mexican dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sincronizada, https://es.wikipedia.org/wiki/Sincronizada"
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Sincronizada, https://es.wikipedia.org/wiki/Sincronizada. The dish's own page in its own language calls it a Mexican dish."
   },
   {
     "id": "tacos",
@@ -142901,10 +141306,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Taco, https://en.wikipedia.org/wiki/Taco. The dish's own page calls it a traditional Mexican dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Taco, https://en.wikipedia.org/wiki/Taco"
+    "authenticity_basis": "Wikipedia: Taco, https://en.wikipedia.org/wiki/Taco. The dish's own page calls it a traditional Mexican dish."
   },
   {
     "id": "tacos-de-sesos",
@@ -142964,10 +141369,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Flautas (flautas) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Flautas (flautas) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Taquito, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Taquito, https://en.wikipedia.org/wiki/Taquito"
+    "authenticity_basis": "Wikipedia: Taquito, https://en.wikipedia.org/wiki/Taquito",
+    "name_line": "Little taco."
   },
   {
     "id": "tlacoyos",
@@ -143028,10 +141434,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tlayuda, https://en.wikipedia.org/wiki/Tlayuda. The dish's own page calls it a dish of traditional Oaxacan cuisine.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tlayuda, https://en.wikipedia.org/wiki/Tlayuda"
+    "authenticity_basis": "Wikipedia: Tlayuda, https://en.wikipedia.org/wiki/Tlayuda. The dish's own page calls it a dish of traditional Oaxacan cuisine."
   },
   {
     "id": "tostadas",
@@ -143040,7 +141446,7 @@
       "Tostada"
     ],
     "description": "Tostada may refer to: Tostada (toast), a Latin American toast Tostada (tortilla), a Mexican fried tortilla and the dish based on it",
-    "cuisine": "Mexican",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -143060,10 +141466,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Mexican not supported by Wikipedia: Tostada, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Tostada, https://en.wikipedia.org/wiki/Tostada. The dish is named only on a list page, not in an article of its own. The page Tostada is a disambiguation page, not an article on one dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tostada, https://en.wikipedia.org/wiki/Tostada"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tostada, https://en.wikipedia.org/wiki/Tostada. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "tostilocos",
@@ -143090,10 +141496,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tostilocos, https://en.wikipedia.org/wiki/Tostilocos. The dish's own page calls it a popular Mexican antojito (street food).",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tostilocos, https://en.wikipedia.org/wiki/Tostilocos"
+    "authenticity_basis": "Wikipedia: Tostilocos, https://en.wikipedia.org/wiki/Tostilocos. The dish's own page calls it a popular Mexican antojito (street food)."
   },
   {
     "id": "totopo",
@@ -143122,70 +141528,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Totopo, https://en.wikipedia.org/wiki/Totopo. The dish's own page places it in Mexican cuisine.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Totopo, https://en.wikipedia.org/wiki/Totopo"
-  },
-  {
-    "id": "tripas",
-    "name": "Tripas",
-    "name_variations": [],
-    "description": "Tripas, in Mexican cuisine (known as chitterlings in English-speaking countries), are the intestines of farm animals that have been cleaned, boiled and grilled. Tripas are used as filling for tacos, and then dressed with condiments such as cilantro, chopped onions, and chile sauce. They are also served with pico de gallo and guacamole.",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tripas",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tripas",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tripas, https://en.wikipedia.org/wiki/Tripas"
-  },
-  {
-    "id": "venado",
-    "name": "Venado",
-    "name_variations": [],
-    "description": "(venison), particularly in the Yucatan",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Venado",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Venado",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Venado, https://en.wikipedia.org/wiki/Venado"
+    "authenticity_basis": "Wikipedia: Totopo, https://en.wikipedia.org/wiki/Totopo. The dish's own page places it in Mexican cuisine."
   },
   {
     "id": "caldo-de-queso",
@@ -143244,10 +141590,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Choriqueso (choriqueso) on 2026-12-05: the page names choriqueso as queso flameado made with chorizo.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Choriqueso (choriqueso) on 2026-12-05: the page names choriqueso as queso flameado made with chorizo. Name line from the etymology on Wikipedia: Queso flameado, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Queso flameado, https://en.wikipedia.org/wiki/Queso_flameado"
+    "authenticity_basis": "Wikipedia: Queso flameado, https://en.wikipedia.org/wiki/Queso_flameado",
+    "name_line": "Flamed cheese."
   },
   {
     "id": "huevos-motulenos",
@@ -143274,10 +141621,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Huevos motuleños, https://en.wikipedia.org/wiki/Huevos_motule%C3%B1os. The dish's own page says it originated in the town of Motul, Yucatán.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huevos motuleños, https://en.wikipedia.org/wiki/Huevos_motule%C3%B1os"
+    "authenticity_basis": "Wikipedia: Huevos motuleños, https://en.wikipedia.org/wiki/Huevos_motule%C3%B1os. The dish's own page says it originated in the town of Motul, Yucatán."
   },
   {
     "id": "huevos-rancheros",
@@ -143304,17 +141651,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Huevos rancheros, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Huevos rancheros, https://en.wikipedia.org/wiki/Huevos_rancheros"
+    "authenticity_basis": "Wikipedia: Huevos rancheros, https://en.wikipedia.org/wiki/Huevos_rancheros",
+    "name_line": "Ranch-style eggs."
   },
   {
     "id": "migas",
     "name": "Migas",
     "name_variations": [],
     "description": "Migas (Spanish pronunciation: [ˈmiɣas], Portuguese pronunciation: [ˈmiɣɐʃ]) (\"crumbs\" in English) is a dish traditionally made from stale bread and other ingredients in Spanish and Portuguese cuisines. Originally introduced by shepherds, migas are very popular across the Iberian Peninsula, and are the typical breakfast of hunters at monterías in some regions of Spain. The same name is used for a different dish made from maize or flour tortillas in Mexican and Tex-Mex...",
-    "cuisine": "Mexican",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -143334,10 +141682,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Migas, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Mexican not supported by Wikipedia: Migas, https://en.wikipedia.org/wiki/Migas, which says: the page names Spain, Portugal and Mexico; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Migas, https://en.wikipedia.org/wiki/Migas. The dish's own page was opened. The page names Spain, Portugal and Mexico, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Migas, https://en.wikipedia.org/wiki/Migas"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Migas, https://en.wikipedia.org/wiki/Migas. The dish's own page was opened. The page names Spain, Portugal and Mexico, so no single cuisine is stated and the score is 3.",
+    "name_line": "Crumbs."
   },
   {
     "id": "bistec",
@@ -143456,17 +141805,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Frijoles refritos (frijoles-refritos) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Frijoles refritos (frijoles-refritos) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Refried beans, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Refried beans, https://en.wikipedia.org/wiki/Refried_beans"
+    "authenticity_basis": "Wikipedia: Refried beans, https://en.wikipedia.org/wiki/Refried_beans",
+    "name_line": "From frijoles refritos, well-fried beans."
   },
   {
     "id": "cecina",
     "name": "Cecina",
     "name_variations": [],
     "description": "In Mexico, most cecina is of two kinds: sheets of marinated beef, and a pork cut that is pounded thin and coated with chili pepper (this type is called cecina enchilada or carne enchilada)",
-    "cuisine": "Mexican",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -143486,10 +141836,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Mexican not supported by Wikipedia: Cecina, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Cecina, https://en.wikipedia.org/wiki/Cecina. The dish is named only on a list page, not in an article of its own. The page Cecina is a disambiguation page, not an article on one dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cecina, https://en.wikipedia.org/wiki/Cecina"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Cecina, https://en.wikipedia.org/wiki/Cecina. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "cabrito",
