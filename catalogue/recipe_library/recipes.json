@@ -124088,10 +124088,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cendol, https://en.wikipedia.org/wiki/Cendol. The dish's own page was opened. It names a traditional Southeast Asian dessert with names in Thai, Burmese, Khmer, Lao and Vietnamese and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Es dawet (es-dawet) on 2026-12-05: the same dish on the same page. Folded in Es cendol (es-cendol) on 2026-12-05: the same dessert. Indonesian Wikipedia: Es cendol treats it as an Indonesian drink, while the English page names several countries, so the score stays at 3.",
+    "source_notes": "Bare expansion. Source opened: List of Indonesian desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cendol, https://en.wikipedia.org/wiki/Cendol. The dish's own page was opened. It names a traditional Southeast Asian dessert with names in Thai, Burmese, Khmer, Lao and Vietnamese and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Es dawet (es-dawet) on 2026-12-05: the same dish on the same page. Folded in Es cendol (es-cendol) on 2026-12-05: the same dessert. Indonesian Wikipedia: Es cendol treats it as an Indonesian drink, while the English page names several countries, so the score stays at 3. Corrected 2026-12-05: score 4 to 3 after a fold had raised it. Wikipedia: Cendol, https://en.wikipedia.org/wiki/Cendol. The dish's own page was opened. It calls cendol a traditional Southeast Asian dessert with names in Thai, Burmese, Khmer, Lao and Vietnamese and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cendol, https://en.wikipedia.org/wiki/Cendol"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Cendol, https://en.wikipedia.org/wiki/Cendol. The dish's own page was opened. It calls cendol a traditional Southeast Asian dessert with names in Thai, Burmese, Khmer, Lao and Vietnamese and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "clorot",
@@ -361510,7 +361510,7 @@
       "savoiardi"
     ],
     "description": "Ladyfingers or Naples biscuits, in British English sponge fingers, also known by the Italian name savoiardi (Italian: [savoˈjardi]) or by the French name boudoirs (French: [budwaʁ]), are low-density, dry, egg-based, sweet sponge cake biscuits roughly shaped like large fingers. They are a principal ingredient in many dessert recipes, such as trifles and charlottes, and are also used as fruit or chocolate gateau linings, and for the sponge element of tiramisu. They are...",
-    "cuisine": "Italian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -361541,10 +361541,10 @@
         "note": "Wikipedia article opened 2026-12-05. Supports the name line only. Nothing else in the record is taken from it."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Cakes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Biscotto savoiardo, opened 2026-12-05. Folded in savoiardi (savoiardi) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion from opened category Category:Cakes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Biscotto savoiardo, opened 2026-12-05. Folded in savoiardi (savoiardi) on 2026-12-05: the same dish on the same page. Corrected 2026-12-05: score 4 to 3 after a fold had raised it. Wikipedia: Ladyfingers (biscuits), https://en.wikipedia.org/wiki/Ladyfingers_(biscuits). The dish's own page was opened. It gives Italian and French names and no single cuisine, so the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ladyfingers (biscuits), https://en.wikipedia.org/wiki/Ladyfingers_(biscuits)",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ladyfingers (biscuits), https://en.wikipedia.org/wiki/Ladyfingers_(biscuits). The dish's own page was opened. It gives Italian and French names and no single cuisine, so the score is 3.",
     "name_line": "The Italian name savoiardi comes from the historical region of Savoy."
   },
   {
@@ -512321,7 +512321,7 @@
       "Raviola di ricotta nissena"
     ],
     "description": "Raviola di ricotta nissena is a dessert from the city of Caltanissetta, Sicily, prepared with puff pastry and a ricotta filling; note that it should not be confused with the fried raviola from Catania, which shares a similar shape but differs in dough composition. Typically associated with the Nissena pastry tradition, this dessert is not often manufactured during the summer months.",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -512341,10 +512341,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Pastries. Folded in Raviola di ricotta nissena (raviola-di-ricotta-nissena) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Pastries. Folded in Raviola di ricotta nissena (raviola-di-ricotta-nissena) on 2026-12-05: the same dish on the same page. Corrected 2026-12-05: score 4 to 4 after a fold had raised it. Wikipedia: Raviola di ricotta di Caltanissetta, https://en.wikipedia.org/wiki/Raviola_di_ricotta_di_Caltanissetta. The dish's own page calls it a dessert from Caltanissetta, Sicily.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Raviola di ricotta di Caltanissetta, https://en.wikipedia.org/wiki/Raviola_di_ricotta_di_Caltanissetta"
+    "authenticity_basis": "Wikipedia: Raviola di ricotta di Caltanissetta, https://en.wikipedia.org/wiki/Raviola_di_ricotta_di_Caltanissetta. The dish's own page calls it a dessert from Caltanissetta, Sicily."
   },
   {
     "id": "prague-cake",
