@@ -254079,6 +254079,47 @@
     "authenticity_basis": "The only opened page is Lobio, an article on lobio that does not name this dish. It is not an article about this dish."
   },
   {
+    "id": "moambe",
+    "name": "Moambe",
+    "name_variations": [],
+    "description": "Dish prepared with a sauce usually made from the pericarp (not the seeds) of palm nuts, the fruit of the African oil palm",
+    "cuisine": "Unspecified",
+    "category": "stew",
+    "core_ingredients": [],
+    "optional_ingredients": [],
+    "pantry_ingredients": [],
+    "known_swaps": [],
+    "allergens": [],
+    "sources": [
+      {
+        "kind": "opened-page",
+        "title": "Moambe",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Moambe",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-25",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of stews."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Moambe",
+        "author": "",
+        "year": "",
+        "url": "https://fr.wikipedia.org/wiki/Moambe",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "French Wikipedia article opened 2026-12-05: the dish's own page. Supports the score only. Ingredients not copied."
+      }
+    ],
+    "source_notes": "Bare expansion. Source opened: List of stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Restored 2026-12-05: integrity pass 53 removed this record because the English Wikipedia title Moambe opens an article on palm butter, which it calls an ingredient. A wrong page calls for a note, not removal, and moambe is a dish. The English page is about the palm-butter sauce base, not this dish; it is kept only as the original citation. The dish's own page is French Wikipedia: Moambe. Rechecked 2026-12-05: score 3. French Wikipedia: Moambe, https://fr.wikipedia.org/wiki/Moambe. The dish's own page was opened. It calls moambe a dish of Central or Equatorial Africa and places it in Gabon and the Democratic Republic of the Congo, so no single cuisine is stated and the score is 3.",
+    "from_scratch_notes": "",
+    "authenticity_score": 3,
+    "authenticity_basis": "French Wikipedia: Moambe, https://fr.wikipedia.org/wiki/Moambe. The dish's own page was opened. It calls moambe a dish of Central or Equatorial Africa and places it in Gabon and the Democratic Republic of the Congo, so no single cuisine is stated and the score is 3."
+  },
+  {
     "id": "molagoottal",
     "name": "Molagoottal",
     "name_variations": [],
