@@ -298537,6 +298537,36 @@
     "authenticity_basis": "Wikipedia: Coventry Godcake, https://en.wikipedia.org/wiki/Coventry_Godcake. The dish's own page says they originate from the city of Coventry, England (English as British)."
   },
   {
+    "id": "cream-tea",
+    "name": "Cream tea",
+    "name_variations": [],
+    "description": "A cream tea (also known as a Devon cream tea, Devonshire tea, or Cornish cream tea) is an afternoon tea consisting of tea, scones, clotted cream (or, less authentically, whipped cream), jam, and sometimes butter. Cream teas are sold in tea rooms throughout England, especially Devon and Cornwall, and in some other parts of the Commonwealth.",
+    "cuisine": "English",
+    "category": "Unspecified",
+    "core_ingredients": [],
+    "optional_ingredients": [],
+    "pantry_ingredients": [],
+    "known_swaps": [],
+    "allergens": [],
+    "sources": [
+      {
+        "kind": "opened-page",
+        "title": "Cream tea",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Cream_tea",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-25",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:English cuisine."
+      }
+    ],
+    "source_notes": "Bare expansion from opened category Category:English cuisine. Held (owner call pending): set-meal item. Pass 65 removed it as a meal format, but the page describes tea, scones, clotted cream and jam sold together in tea rooms in England, especially Devon and Cornwall, so it is ordered as one set item. Restored unchanged otherwise, pending the owner's decision on set-meal items.",
+    "from_scratch_notes": "",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Cream tea, https://en.wikipedia.org/wiki/Cream_tea"
+  },
+  {
     "id": "cucumber-sandwich",
     "name": "Cucumber sandwich",
     "name_variations": [],
