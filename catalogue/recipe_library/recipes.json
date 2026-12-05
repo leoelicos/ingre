@@ -130458,36 +130458,6 @@
     "authenticity_basis": "Wikipedia: Mazesoba, https://en.wikipedia.org/wiki/Mazesoba. The dish is named only on a list page, not in an article of its own."
   },
   {
-    "id": "soki",
-    "name": "sōki",
-    "name_variations": [],
-    "description": "Sōki (Okinawan: ソーキ) is an ingredient of Okinawan cuisine. Sōki are (usually boneless) stewed pork spare ribs, with the cartilage still attached. They are often served with Okinawa soba (called suba).",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Soki",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Soki",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Soki, https://en.wikipedia.org/wiki/Soki"
-  },
-  {
     "id": "yaki-soba",
     "name": "Yaki soba",
     "name_variations": [],
@@ -130512,10 +130482,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Yakisoba, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Yakisoba, https://en.wikipedia.org/wiki/Yakisoba. The dish's own page calls it a Japanese stir-fried noodle dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yakisoba, https://en.wikipedia.org/wiki/Yakisoba"
+    "authenticity_basis": "Wikipedia: Yakisoba, https://en.wikipedia.org/wiki/Yakisoba. The dish's own page calls it a Japanese stir-fried noodle dish.",
+    "name_line": "Fried noodle."
   },
   {
     "id": "yaki-udon",
@@ -130593,7 +130564,7 @@
     "name": "sweet roll",
     "name_variations": [],
     "description": "A sweet roll or sweet bun refers to any of a number of sweet, baked, yeast-leavened breakfast, snack or dessert foods. They may contain spices, nuts, candied fruits, poppy seeds, etc., and are often glazed or topped with icing. Compared to regular bread dough, sweet roll dough is enriched with sugar, fat and eggs. They are often round, and are small enough to comprise a single serving. These differ from pastries, which are made from a paste-like dough; from cakes, which...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -130613,40 +130584,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Japanese not supported by Wikipedia: Sweet roll, https://en.wikipedia.org/wiki/Sweet_roll, which says: the page describes a general type of sweet bun and names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sweet roll, https://en.wikipedia.org/wiki/Sweet_roll. The dish's own page was opened. The page describes a general type of sweet bun and names no cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sweet roll, https://en.wikipedia.org/wiki/Sweet_roll"
-  },
-  {
-    "id": "red-bean-anko-paste",
-    "name": "red bean (anko) paste",
-    "name_variations": [],
-    "description": "Red bean paste (traditional Chinese: 豆沙/紅豆沙; simplified Chinese: 豆沙/红豆沙; Japanese: あんこ or 小豆餡; Korean: 팥소) or red bean jam, also called adzuki bean paste or anko (a Japanese word), is a paste made of red beans (also called \"adzuki beans\"), used in East Asian cuisine. The paste is prepared by boiling the beans, then mashing or grinding them. The paste can be sweetened or left as it is. The color is usually dark red, which comes from the husk of the beans. In Korean...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Red bean paste",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Red_bean_paste",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Looked up the printed title Red bean paste."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Red bean paste, https://en.wikipedia.org/wiki/Red_bean_paste"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sweet roll, https://en.wikipedia.org/wiki/Sweet_roll. The dish's own page was opened. The page describes a general type of sweet bun and names no cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "yakisoba-pan",
@@ -130673,10 +130614,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Yakisoba-pan, https://en.wikipedia.org/wiki/Yakisoba-pan. The dish's own page calls it a popular Japanese food.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yakisoba-pan, https://en.wikipedia.org/wiki/Yakisoba-pan"
+    "authenticity_basis": "Wikipedia: Yakisoba-pan, https://en.wikipedia.org/wiki/Yakisoba-pan. The dish's own page calls it a popular Japanese food."
   },
   {
     "id": "melon-pan",
@@ -130733,40 +130674,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Katsu-sando, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Katsu-sando, https://en.wikipedia.org/wiki/Katsu-sando"
-  },
-  {
-    "id": "karaage",
-    "name": "Karaage",
-    "name_variations": [],
-    "description": "bite-sized pieces of chicken, fish, octopus, or other meat, floured and deep fried. Common izakaya (居酒屋) food, also often available in convenience stores",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Karaage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Karaage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Karaage, https://en.wikipedia.org/wiki/Karaage"
+    "authenticity_basis": "Wikipedia: Katsu-sando, https://en.wikipedia.org/wiki/Katsu-sando",
+    "name_line": "Cutlet sandwich."
   },
   {
     "id": "nanbanzuke",
@@ -130793,10 +130705,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Nanbanzuke, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Nanbanzuke, https://en.wikipedia.org/wiki/Nanbanzuke. The dish's own page calls it a Japanese fried and marinated fish dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nanbanzuke, https://en.wikipedia.org/wiki/Nanbanzuke"
+    "authenticity_basis": "Wikipedia: Nanbanzuke, https://en.wikipedia.org/wiki/Nanbanzuke. The dish's own page calls it a Japanese fried and marinated fish dish.",
+    "name_line": "Southern barbarian pickle, or marinade."
   },
   {
     "id": "korokke",
@@ -130823,10 +130736,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Korokke, https://en.wikipedia.org/wiki/Korokke. The dish's own page calls it a Japanese deep-fried yōshoku dish, originally related to a French dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Korokke, https://en.wikipedia.org/wiki/Korokke"
+    "authenticity_basis": "Wikipedia: Korokke, https://en.wikipedia.org/wiki/Korokke. The dish's own page calls it a Japanese deep-fried yōshoku dish, originally related to a French dish."
   },
   {
     "id": "kushikatsu",
@@ -130883,10 +130796,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Satsuma-age, https://en.wikipedia.org/wiki/Satsuma-age. The dish's own page says it originates from Kagoshima, Japan.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Satsuma-age, https://en.wikipedia.org/wiki/Satsuma-age"
+    "authenticity_basis": "Wikipedia: Satsuma-age, https://en.wikipedia.org/wiki/Satsuma-age. The dish's own page says it originates from Kagoshima, Japan."
   },
   {
     "id": "kakiage",
@@ -130973,100 +130886,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Agedashi dōfu, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Agedashi dōfu, https://en.wikipedia.org/wiki/Agedashi_d%C5%8Dfu"
-  },
-  {
-    "id": "kushiyaki",
-    "name": "Kushiyaki",
-    "name_variations": [],
-    "description": "( ): skewers of meat and vegetables",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kushiyaki",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kushiyaki",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kushiyaki, https://en.wikipedia.org/wiki/Kushiyaki"
-  },
-  {
-    "id": "motoyaki",
-    "name": "Motoyaki",
-    "name_variations": [],
-    "description": "( ): Baked seafood topped with a creamy sauce",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Motoyaki",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Motoyaki",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Motoyaki, https://en.wikipedia.org/wiki/Motoyaki"
-  },
-  {
-    "id": "teriyaki",
-    "name": "Teriyaki",
-    "name_variations": [],
-    "description": "( ): grilled, broiled, or pan-fried meat, fish, chicken or vegetables glazed with a sweetened soy sauce",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Teriyaki",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Teriyaki",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Teriyaki, https://en.wikipedia.org/wiki/Teriyaki"
+    "authenticity_basis": "Wikipedia: Agedashi dōfu, https://en.wikipedia.org/wiki/Agedashi_d%C5%8Dfu",
+    "name_line": "Lightly deep-fried tofu."
   },
   {
     "id": "unagi",
@@ -131100,36 +130924,6 @@
     "name_line": "The Japanese name for freshwater eel, usually grilled."
   },
   {
-    "id": "kabayaki",
-    "name": "kabayaki",
-    "name_variations": [],
-    "description": "Kabayaki (蒲焼) is a preparation of fish, especially unagi eel, where the fish is split down the back (or belly), gutted and boned, butterflied, cut into square fillets, skewered, and dipped in a sweet soy sauce-based marinade before being cooked on a grill or griddle. Besides unagi, the same preparation is made of other long scaleless fish such as hamo (pike conger), dojō (loach), catfish, anago (conger eel), and gimpo (ギンポ) (gunnels). One can also find canned products...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kabayaki",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kabayaki",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kabayaki, https://en.wikipedia.org/wiki/Kabayaki"
-  },
-  {
     "id": "horumonyaki",
     "name": "Horumonyaki",
     "name_variations": [],
@@ -131154,10 +130948,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Horumonyaki, https://en.wikipedia.org/wiki/Horumonyaki. The dish's own page calls it a kind of Japanese cuisine.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Horumonyaki, https://en.wikipedia.org/wiki/Horumonyaki"
+    "authenticity_basis": "Wikipedia: Horumonyaki, https://en.wikipedia.org/wiki/Horumonyaki. The dish's own page calls it a kind of Japanese cuisine."
   },
   {
     "id": "jingisukan",
@@ -131184,40 +130978,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Jingisukan, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Jingisukan, https://en.wikipedia.org/wiki/Jingisukan. The dish's own page calls it a Japanese grilled mutton dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jingisukan, https://en.wikipedia.org/wiki/Jingisukan"
-  },
-  {
-    "id": "tare",
-    "name": "tare",
-    "name_variations": [],
-    "description": "Tare or Tares may refer to: Tare (armour), a leg and groin protector used in a number of Japanese martial arts Tare (legume), several plants of the legume family Tare (surname), a surname Tare (tufted grass), a genus of nine species of tufted grasses Tare, Rwanda Tare River, in Romania Tare sauce, a Japanese dipping sauce Tare weight, the weight of an empty vehicle or container Tares, Iran Vicia sativa, a plant also known as the tare Lolium temulentum, the noxious weed...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tare",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tare",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tare, https://en.wikipedia.org/wiki/Tare"
+    "authenticity_basis": "Wikipedia: Jingisukan, https://en.wikipedia.org/wiki/Jingisukan. The dish's own page calls it a Japanese grilled mutton dish.",
+    "name_line": "Genghis Khan."
   },
   {
     "id": "motsunabe",
@@ -131248,66 +131013,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Motsunabe, https://en.wikipedia.org/wiki/Motsunabe"
-  },
-  {
-    "id": "offal",
-    "name": "offal",
-    "name_variations": [],
-    "description": "Offal (), also called organ meats, variety meats, or pluck, is the internal organs of a butchered animal. Offal may also refer to the by-products of milled grains, such as corn or wheat. Some cultures strongly consider offal consumption to be taboo, while others use it as part of their everyday food, such as lunch meats, or, in many instances, as delicacies. Certain offal dishes—including foie gras and pâté—are often regarded as gourmet food in the culinary arts. Others...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Offal",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Offal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Offal, https://en.wikipedia.org/wiki/Offal"
-  },
-  {
-    "id": "chinese-cabbage",
-    "name": "Chinese cabbage",
-    "name_variations": [],
-    "description": "Chinese cabbage (Brassica rapa, subspecies pekinensis and chinensis) is either of two cultivar groups of leaf vegetables often used in Chinese cuisine: the Pekinensis Group (napa cabbage) and the Chinensis Group (bok choy). These vegetables are both variant cultivars or subspecies of B. rapa and belong to the same genus as Brassica oleracea, whose cultivars include Western staples, such as cabbage, broccoli, and cauliflower. Both B. rapa cultivars have many variations in...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chinese cabbage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chinese_cabbage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chinese cabbage, https://en.wikipedia.org/wiki/Chinese_cabbage"
   },
   {
     "id": "chigenabe",
@@ -131368,36 +131073,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Japanese dishes, https://en.wikipedia.org/wiki/List_of_Japanese_dishes"
-  },
-  {
-    "id": "gochujang",
-    "name": "gochujang",
-    "name_variations": [],
-    "description": "Gochujang or red chili paste is a savory, sweet, and spicy fermented condiment popular in Korean cooking. It is made from gochugaru (red chili powder), chapssal (glutinous rice), meju (fermented soybean) powder, yeotgireum (barley malt powder), and salt. The sweetness comes from the starch of cooked glutinous rice, cultured with saccharifying enzymes during the fermentation process. Traditionally, it would be naturally fermented over years in jangdok (earthenware) on an...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gochujang",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gochujang",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gochujang, https://en.wikipedia.org/wiki/Gochujang"
   },
   {
     "id": "imoni",
@@ -131544,10 +131219,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kakuni, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kakuni, https://en.wikipedia.org/wiki/Kakuni"
+    "authenticity_basis": "Wikipedia: Kakuni, https://en.wikipedia.org/wiki/Kakuni",
+    "name_line": "Square simmered."
   },
   {
     "id": "nikujaga",
@@ -131604,10 +131280,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Chanpurū, https://en.wikipedia.org/wiki/Chanpur%C5%AB. The dish's own page calls it an Okinawan stir fry dish.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chanpurū, https://en.wikipedia.org/wiki/Chanpur%C5%AB"
+    "authenticity_basis": "Wikipedia: Chanpurū, https://en.wikipedia.org/wiki/Chanpur%C5%AB. The dish's own page calls it an Okinawan stir fry dish."
   },
   {
     "id": "kinpira-gobo",
@@ -131638,158 +131314,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Japanese dishes, https://en.wikipedia.org/wiki/List_of_Japanese_dishes"
-  },
-  {
-    "id": "fugu",
-    "name": "Fugu",
-    "name_variations": [],
-    "description": "( ): sliced poisonous pufferfish (sometimes lethal), a uniquely Japanese specialty. The chef responsible for preparing it must be licensed",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fugu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Fugu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fugu, https://en.wikipedia.org/wiki/Fugu"
-  },
-  {
-    "id": "ikizukuri",
-    "name": "Ikizukuri",
-    "name_variations": [],
-    "description": "live sashimi",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ikizukuri",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ikizukuri",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ikizukuri, https://en.wikipedia.org/wiki/Ikizukuri"
-  },
-  {
-    "id": "tataki",
-    "name": "Tataki",
-    "name_variations": [],
-    "description": "Two methods of preparing fish or meat in Japanese cuisine are called tataki or tosa-mi. In Japanese, tataki (たたき) means \"pounded\" or \"hit into pieces\".",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tataki",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tataki",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tataki, https://en.wikipedia.org/wiki/Tataki"
-  },
-  {
-    "id": "japanese-jack-mackerel",
-    "name": "Japanese jack mackerel",
-    "name_variations": [],
-    "description": "The Japanese jack mackerel (Trachurus japonicus), also known as the Japanese horse mackerel or Japanese scad, is a species named after its resemblance to mackerel but which is in the family Carangidae, the jacks, pompanos, trevallies and scads. Their maximum reported length is 50 cm (20 in) with a common length of 35 cm (14 in). They have a maximum reported weight of 0.66 kg (1.5 lb) and a maximum reported age of 12 years. They are found around the coast of Japan, except...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Japanese jack mackerel",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Japanese_jack_mackerel",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Japanese jack mackerel, https://en.wikipedia.org/wiki/Japanese_jack_mackerel"
-  },
-  {
-    "id": "sardine",
-    "name": "Sardine",
-    "name_variations": [
-      "Sardines"
-    ],
-    "description": "Sardine and pilchard are common names for various species of small, oily forage fish in the herring suborder Clupeoidei. The term \"sardine\" was first used in English during the early 15th century, possibly referring to Sardinia, around which sardines were once supposedly abundant. The terms \"sardine\" and \"pilchard\" are not precise, and what is meant depends on the region. The United Kingdom's Sea Fish Industry Authority, for example, classifies sardines as young...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sardine",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sardine",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sardine, https://en.wikipedia.org/wiki/Sardine"
   },
   {
     "id": "basashi",
@@ -131863,96 +131387,6 @@
     "authenticity_basis": "Wikipedia: Torisashi, https://en.wikipedia.org/wiki/Torisashi"
   },
   {
-    "id": "kagoshima",
-    "name": "Kagoshima",
-    "name_variations": [],
-    "description": "Kagoshima (鹿児島市, Kagoshima-shi; Japanese pronunciation: [kä̀.ɡó̞.ɕí.mä́(.ɕì), -ŋó̞-], locally [kä̀.ɡó̞ɕ.mä̀, -ɡò̞ɕ.mä́.ɕì]), is the capital city of Kagoshima Prefecture, Japan. As of 31 July 2024, the city had an estimated population of 583,966 in 285,992 households, and a population density of 1100 persons per km2. The total area of the city is 547.61 km2 (211.43 sq mi).",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kagoshima",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kagoshima",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kagoshima, https://en.wikipedia.org/wiki/Kagoshima"
-  },
-  {
-    "id": "miyazaki",
-    "name": "Miyazaki",
-    "name_variations": [],
-    "description": "Miyazaki (Japanese: 宮崎) may refer to: Miyazaki Prefecture, Japanese prefecture Miyazaki (city), capital city of the prefecture Miyazaki (surname), Japanese surname Hayao Miyazaki, Japanese animator who cofounded Studio Ghibli Hidetaka Miyazaki, Japanese game director, president of FromSoftware and creator of the Dark Souls series \"Miyazaki\", 2026 song by Paris Paloma",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Miyazaki",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Miyazaki",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Miyazaki, https://en.wikipedia.org/wiki/Miyazaki"
-  },
-  {
-    "id": "miso",
-    "name": "miso",
-    "name_variations": [],
-    "description": "Miso (みそ or 味噌) is a traditional Japanese seasoning. It is a thick paste produced by fermenting soybeans with salt and kōji (the fungus Aspergillus oryzae), and sometimes rice, barley, seaweed, or other ingredients. It is used for sauces and spreads; pickling vegetables, fish, or meats; and mixing with dashi soup stock to serve as miso soup, a Japanese culinary staple food. Miso is high in protein and rich in minerals, and it played an important nutritional role in feudal...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Miso",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Miso",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Miso, https://en.wikipedia.org/wiki/Miso"
-  },
-  {
     "id": "tonjiru",
     "name": "Tonjiru",
     "name_variations": [
@@ -131979,10 +131413,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Butajiru (butajiru) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Butajiru (butajiru) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Tonjiru, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tonjiru, https://en.wikipedia.org/wiki/Tonjiru"
+    "authenticity_basis": "Wikipedia: Tonjiru, https://en.wikipedia.org/wiki/Tonjiru",
+    "name_line": "Pork soup."
   },
   {
     "id": "zoni",
@@ -132013,126 +131448,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Zōni, https://en.wikipedia.org/wiki/Z%C5%8Dni"
-  },
-  {
-    "id": "new-years-day",
-    "name": "New Years Day",
-    "name_variations": [],
-    "description": "In the Gregorian calendar, New Year's Day is the first day of the calendar year, 1 January. Most solar calendars, such as the Gregorian and Julian calendars, begin the year regularly at or near the northern winter solstice. In contrast, cultures and religions that observe a lunisolar or lunar calendar celebrate their Lunar New Year at varying points relative to the solar year. In pre-Christian Rome, under the Julian calendar, the day was dedicated to Janus, god of...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "New Year's Day",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/New_Year%27s_Day",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: New Year's Day, https://en.wikipedia.org/wiki/New_Year%27s_Day"
-  },
-  {
-    "id": "roe",
-    "name": "roe",
-    "name_variations": [],
-    "description": "Roe, ( ROH) or hard roe, is the fully ripe internal egg masses in the ovaries, or the released external egg masses, of fish and certain marine animals such as shrimp, scallop, sea urchins and squid. As a seafood, roe is used both as a cooked ingredient in many dishes, and as a raw ingredient for delicacies such as caviar. The roe of marine animals, such as the roe of lumpsucker, hake, mullet, salmon, Atlantic bonito, mackerel, squid, and cuttlefish are especially rich...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Roe",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Roe",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Roe, https://en.wikipedia.org/wiki/Roe"
-  },
-  {
-    "id": "tarako",
-    "name": "Tarako",
-    "name_variations": [],
-    "description": "Tarako (たらこ, Tarako; December 17, 1960 – March 4, 2024) was a Japanese actress, voice actress, singer and narrator. Her debut voice acting role was as a preschooler in Urusei Yatsura. She is most famously known as the original voice actress of Momoko \"Maruko\" Sakura, the titular character in the long-running television anime series Chibi Maruko-chan from its debut in 1990 until its conclusion in 1992 and its subsequent revival, which premiered in 1995 and continues to...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tarako",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tarako",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tarako, https://en.wikipedia.org/wiki/Tarako"
-  },
-  {
-    "id": "pollock",
-    "name": "pollock",
-    "name_variations": [],
-    "description": "Pollock or pollack (pronounced ) is the common name used for either of the two species of North Atlantic marine fish in the genus Pollachius. Pollachius pollachius is referred to as \"pollock\" in North America, Ireland and the United Kingdom, while Pollachius virens is usually known as saithe or coley in Great Britain and Ireland (derived from the older name coalfish). Other names for P. pollachius include the Atlantic pollock, European pollock, lieu jaune, and lythe or...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pollock",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pollock",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pollock, https://en.wikipedia.org/wiki/Pollock"
   },
   {
     "id": "shiokara",
@@ -132195,96 +131510,6 @@
     "authenticity_basis": "Wikipedia: Tsukudani, https://en.wikipedia.org/wiki/Tsukudani"
   },
   {
-    "id": "wakame",
-    "name": "wakame",
-    "name_variations": [],
-    "description": "Wakame (Undaria pinnatifida) is a species of kelp native to cold, temperate coasts of the northwest Pacific Ocean. As an edible seaweed, it has a subtly sweet, but distinctive and strong flavour and satiny texture. It is most often served in soups and salads. Wakame has long been collected for food in East Asia, and sea farmers in Japan have cultivated wakame since the eighth century (Nara period). Although native to cold, temperate coastal areas of Japan, Korea, China,...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Wakame",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wakame",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wakame, https://en.wikipedia.org/wiki/Wakame"
-  },
-  {
-    "id": "rice-vinegar",
-    "name": "rice vinegar",
-    "name_variations": [],
-    "description": "Rice vinegar is a vinegar made from rice wine in East Asia (China, Japan and Korea), as well as in Vietnam in Southeast Asia. It is used as a seasoning, dressing, and dipping in many dishes, including sushi, jiaozi, and banchans. Some of its variants are also a drink by themselves.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Rice vinegar",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Rice_vinegar",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rice vinegar, https://en.wikipedia.org/wiki/Rice_vinegar"
-  },
-  {
-    "id": "bento",
-    "name": "Bento",
-    "name_variations": [],
-    "description": "or Obento ( ) is a combination meal served in a wooden box, usually as a cold lunchbox",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bento",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bento",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bento, https://en.wikipedia.org/wiki/Bento"
-  },
-  {
     "id": "chawan-mushi",
     "name": "Chawan mushi",
     "name_variations": [],
@@ -132315,36 +131540,6 @@
     "authenticity_basis": "Wikipedia list: List of Japanese dishes, https://en.wikipedia.org/wiki/List_of_Japanese_dishes"
   },
   {
-    "id": "himono",
-    "name": "Himono",
-    "name_variations": [],
-    "description": "( ): dried fish, often aji (Japanese jack mackerel, ). Traditionally served for breakfast with rice, miso soup and pickles",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Himono",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Himono",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Himono, https://en.wikipedia.org/wiki/Himono"
-  },
-  {
     "id": "hiyayakko",
     "name": "Hiyayakko",
     "name_variations": [],
@@ -132369,40 +131564,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Hiyayakko, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hiyayakko, https://en.wikipedia.org/wiki/Hiyayakko"
-  },
-  {
-    "id": "natto",
-    "name": "Nattō",
-    "name_variations": [],
-    "description": "Natto (Japanese: 納豆, Hepburn: nattō) is a traditional Japanese food made from whole soybeans that have been fermented with Bacillus subtilis var. natto. It is often served as a breakfast food with rice. It is served with karashi mustard, soy or tare sauce, and sometimes spring onion. Within Japan, natto is most popular in the eastern regions, including Kantō, Tōhoku, and Hokkaido. Natto is often considered an acquired taste because of its powerful smell, strong flavor,...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Natto",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Natto",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Natto, https://en.wikipedia.org/wiki/Natto"
+    "authenticity_basis": "Wikipedia: Hiyayakko, https://en.wikipedia.org/wiki/Hiyayakko",
+    "name_line": "Cold tofu."
   },
   {
     "id": "osechi",
@@ -132435,188 +131601,6 @@
     "authenticity_basis": "Wikipedia: Osechi, https://en.wikipedia.org/wiki/Osechi"
   },
   {
-    "id": "wafu-dressing",
-    "name": "Wafu dressing",
-    "name_variations": [],
-    "description": "Wafu dressing (和風ドレッシング, wafū doresshingu), literally \"Japanese-style dressing\", is a vinaigrette-type salad dressing based on tosazu (土佐酢), a Japanese flavored vinegar. The standard wafu dressing consists of a mixture of Japanese soy sauce, rice vinegar, mirin, and vegetable oil. There are many variations flavoured with additional ingredients, such as aonori, shiso, grated ginger, katsuobushi, umeboshi puree, wasabi, or citrus fruits, such as lemon or yuzu. A variation...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Wafu dressing",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wafu_dressing",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wafu dressing, https://en.wikipedia.org/wiki/Wafu_dressing"
-  },
-  {
-    "id": "japanese",
-    "name": "Japanese",
-    "name_variations": [],
-    "description": "Japanese may refer to: Topics related to Japan, an island country in East Asia Japanese language, spoken mainly in Japan Japanese people, the ethnic group that identifies with Japan through ancestry or culture Japanese diaspora, Japanese emigrants and their descendants around the world Japanese citizens, nationals of Japan under Japanese nationality law Foreign-born Japanese, naturalized citizens of Japan Japanese writing system, consisting of kanji and kana Japanese...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Japanese",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Japanese",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Japanese, https://en.wikipedia.org/wiki/Japanese"
-  },
-  {
-    "id": "salad-dressing",
-    "name": "salad dressing",
-    "name_variations": [
-      "salad dressings"
-    ],
-    "description": "A salad dressing is a sauce for salads, especially leafy salads.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Salad dressing",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Salad_dressing",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Salad dressing, https://en.wikipedia.org/wiki/Salad_dressing"
-  },
-  {
-    "id": "soy-sauce",
-    "name": "soy sauce",
-    "name_variations": [],
-    "description": "Soy sauce (sometimes called soya sauce in British English) is a liquid condiment of Chinese origin, traditionally made from a fermented paste of soybeans, roasted grain, brine, and Aspergillus oryzae or Aspergillus sojae molds (kōji). It is recognized for its saltiness and pronounced umami taste. Soy sauce was created in its current form about 2,200 years ago during the Western Han dynasty of ancient China. Since then, it has become an important ingredient in East and...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Soy sauce",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Soy_sauce",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Soy sauce, https://en.wikipedia.org/wiki/Soy_sauce"
-  },
-  {
-    "id": "japan",
-    "name": "Japan",
-    "name_variations": [],
-    "description": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions. Around 75% of its terrain is mountainous and heavily forested,...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Japan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Japan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Japan, https://en.wikipedia.org/wiki/Japan"
-  },
-  {
-    "id": "mirin",
-    "name": "mirin",
-    "name_variations": [],
-    "description": "Mirin (味醂 or みりん; Japanese: [miɾiɴ]) is a type of rice wine and a common ingredient in Japanese cooking. It is similar to sake but with a lower alcohol content and higher sugar content. The sugar content is a complex carbohydrate that forms naturally during the fermentation process; no sugars are added. The alcohol content is further lowered when the liquid is heated.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mirin",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mirin",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mirin, https://en.wikipedia.org/wiki/Mirin"
-  },
-  {
     "id": "shimotsukare",
     "name": "Shimotsukare",
     "name_variations": [],
@@ -132645,66 +131629,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Shimotsukare, https://en.wikipedia.org/wiki/Shimotsukare"
-  },
-  {
-    "id": "abura-age",
-    "name": "abura-age",
-    "name_variations": [],
-    "description": "Abura-age (油揚げ; lit. 'oil-fried') is a Japanese food product made from tofu. Thin slices of tofu are deep-fried, and the product can then be split open to form pouches. Abura-age is often used to wrap inari-zushi (稲荷寿司), and it is added to miso soup. It is also added to udon noodle dishes, which are called kitsune-udon because of legends that foxes (kitsune) like deep-fried tofu. Abura-age can also be stuffed, e.g. with nattō, before frying again. There is a thicker...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Abura-age",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Abura-age",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Abura-age, https://en.wikipedia.org/wiki/Abura-age"
-  },
-  {
-    "id": "sake-kasu",
-    "name": "sake kasu",
-    "name_variations": [],
-    "description": "Sake kasu (酒粕) or sake lees are the pressed lees left from the production of sake (Japanese rice wine). It is a white paste used in cooking. Its taste is fruity and similar to sake. A by-product of Japanese sake production, it typically contains 8% alcohol, has high nutritional value, and might have health benefits. Sake kasu is used as a marinade for Japanese dishes based on fish, vegetables, and meat, and contributes an umami flavor to the dish. Sake kasu is also found...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sake kasu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sake_kasu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sake kasu, https://en.wikipedia.org/wiki/Sake_kasu"
   },
   {
     "id": "ankimo",
@@ -132737,36 +131661,6 @@
     "authenticity_basis": "Wikipedia: Ankimo, https://en.wikipedia.org/wiki/Ankimo"
   },
   {
-    "id": "karasumi",
-    "name": "Karasumi",
-    "name_variations": [],
-    "description": "Karasumi (Japanese: からすみ (唐墨、鰡子、鱲子) or wūyú zǐ (Chinese: 烏魚子) is a food item made by salting mullet roe pouch and drying it in sunlight. It is a softer analog of Mediterranean bottarga.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Karasumi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Karasumi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Karasumi, https://en.wikipedia.org/wiki/Karasumi"
-  },
-  {
     "id": "konowata",
     "name": "Konowata",
     "name_variations": [],
@@ -132797,66 +131691,6 @@
     "authenticity_basis": "Wikipedia: Konowata, https://en.wikipedia.org/wiki/Konowata"
   },
   {
-    "id": "mozuku",
-    "name": "Mozuku",
-    "name_variations": [],
-    "description": "Mozuku is a collective term for various types of Japanese brown algae from the family Chordariaceae, which are used as food. These include ito-mozuku (Nemacystus decipiens), Okinawa mozuku (Cladosiphon okamuranus), ishi-mozuku (Sphaerotrichia divaricata) and futo mozuku (Tinocladia crassa). Occasionally the aquatic flowering plant Hydrilla verticillata is referred to as mozuku.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mozuku",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mozuku",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mozuku, https://en.wikipedia.org/wiki/Mozuku"
-  },
-  {
-    "id": "uni",
-    "name": "Uni",
-    "name_variations": [],
-    "description": "( ): specifically, salt-pickled sea urchin",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Uni",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Uni",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Uni, https://en.wikipedia.org/wiki/Uni"
-  },
-  {
     "id": "matsunoyuki",
     "name": "Matsunoyuki",
     "name_variations": [],
@@ -132885,36 +131719,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Gyūhi, an article on a soft mochi used in many sweets. It is not an article about this dish."
-  },
-  {
-    "id": "an",
-    "name": "an",
-    "name_variations": [],
-    "description": "An, AN, aN, or an may refer to:",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "AN",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/AN",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: AN, https://en.wikipedia.org/wiki/AN"
   },
   {
     "id": "karume-yaki",
@@ -132958,156 +131762,6 @@
     "authenticity_basis": "Wikipedia list: List of Japanese dishes, https://en.wikipedia.org/wiki/List_of_Japanese_dishes Wikidata: https://www.wikidata.org/wiki/Q140697760"
   },
   {
-    "id": "vanilla",
-    "name": "vanilla",
-    "name_variations": [],
-    "description": "Azuki Ice - flavored ice cream with sweet azuki beans",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Vanilla",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Vanilla",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vanilla, https://en.wikipedia.org/wiki/Vanilla"
-  },
-  {
-    "id": "umai-bo",
-    "name": "Umai Bō",
-    "name_variations": [],
-    "description": "puffed corn food with various flavors",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Umaibō",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Umaib%C5%8D",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Umaibō, https://en.wikipedia.org/wiki/Umaib%C5%8D"
-  },
-  {
-    "id": "pocky",
-    "name": "Pocky",
-    "name_variations": [],
-    "description": "Pocky (ポッキー, Pokkī; Japanese pronunciation: [poꜜkkiː] ) is a Japanese sweet snack food produced by the Ezaki Glico food company. Pocky was first sold in 1966. It consists of coated biscuit sticks. It was named after the Japanese onomatopoeic word pokkiri (ポッキリ), which is supposed to resemble the sound of the snack being cracked. The original chocolate-coated Pocky was followed by an almond-coated variant in 1971, and a strawberry coating in 1977. Today, the product line...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pocky",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pocky",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pocky, https://en.wikipedia.org/wiki/Pocky"
-  },
-  {
-    "id": "hello-panda",
-    "name": "Hello Panda",
-    "name_variations": [],
-    "description": "Hello Panda is a brand of Japanese biscuit, manufactured by Meiji Seika. It was first released in Japan during 1987 under the name Konnichiwa Panda (こんにちはパンダ). It was discontinued in Japan in 1989 due to difficult competition, but remains sold internationally, such as China, Australia and Kuwait. Each biscuit consists of a small hollow shortbread layer, filled with crème of various flavors. On some biscuits there are printed cartoon style depictions of giant pandas doing...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hello Panda",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hello_Panda",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hello Panda, https://en.wikipedia.org/wiki/Hello_Panda"
-  },
-  {
-    "id": "hi-chew",
-    "name": "Hi-chew",
-    "name_variations": [],
-    "description": "Hi-Chew (ハイチュウ, Haichū) is a brand of chewy candy made by the Japanese confectionary company Morinaga & Company. Introduced in 1975, Hi-Chew is known for its soft, elastic texture that is often described as being between chewing gum and soft taffy, and for its wide range of fruit and dessert-inspired flavors. Each piece typically consists of a flavored interior surrounded by a lighter outer layer. Hi-Chew is sold across Asia, North America, Europe, and Oceania. It has...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hi-Chew",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hi-Chew",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hi-Chew, https://en.wikipedia.org/wiki/Hi-Chew"
-  },
-  {
     "id": "amazake",
     "name": "Amazake",
     "name_variations": [],
@@ -133136,546 +131790,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Amazake, https://en.wikipedia.org/wiki/Amazake"
-  },
-  {
-    "id": "genmaicha",
-    "name": "Genmaicha",
-    "name_variations": [],
-    "description": "is green tea combined with roasted brown rice",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Genmaicha",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Genmaicha",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Genmaicha, https://en.wikipedia.org/wiki/Genmaicha"
-  },
-  {
-    "id": "gyokuro",
-    "name": "Gyokuro",
-    "name_variations": [],
-    "description": "Gyokuro leaves are shaded from direct sunlight for approximately 3 weeks before the spring harvest. Removing direct sunlight in this way enhances the proportions of flavonols, amino acids, sugars, and other substances that provide tea aroma and taste. After harvesting the",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gyokuro",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gyokuro",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gyokuro, https://en.wikipedia.org/wiki/Gyokuro"
-  },
-  {
-    "id": "hojicha",
-    "name": "Hōjicha",
-    "name_variations": [],
-    "description": "green tea roasted over charcoal",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hōjicha",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/H%C5%8Djicha",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hōjicha, https://en.wikipedia.org/wiki/H%C5%8Djicha"
-  },
-  {
-    "id": "kombu",
-    "name": "Kombu",
-    "name_variations": [],
-    "description": "Kombu or Konbu (from Japanese: 昆布, romanized: konbu or kombu) is edible kelp mostly from the family Laminariaceae and is widely eaten in East Asia. It may also be referred to as dasima (Korean: 다시마) or haidai (simplified Chinese: 海带; traditional Chinese: 海帶; pinyin: Hǎidài). Kelp features in the diets of many civilizations, including Chinese and Icelandic; however, the largest consumers of kelp are the Japanese, who have incorporated kelp and seaweed into their diets for...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kombu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kombu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kombu, https://en.wikipedia.org/wiki/Kombu"
-  },
-  {
-    "id": "monosodium-glutamate",
-    "name": "monosodium glutamate",
-    "name_variations": [],
-    "description": "Monosodium glutamate (MSG), also known as sodium glutamate, is a sodium salt of glutamic acid. MSG is found naturally in some foods including tomatoes and cheese in this glutamic acid form, and is used in cooking as a flavor enhancer that intensifies the umami flavor of food, as naturally occurring glutamate does in foods such as stews and meat soups. MSG was first extracted in 1908 by Japanese biochemist Kikunae Ikeda, who tried to isolate and duplicate the savory taste...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Monosodium glutamate",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Monosodium_glutamate",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Monosodium glutamate, https://en.wikipedia.org/wiki/Monosodium_glutamate"
-  },
-  {
-    "id": "kukicha",
-    "name": "Kukicha",
-    "name_variations": [],
-    "description": "is a blend of green tea made of stems, stalks, and twigs",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kukicha",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kukicha",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kukicha, https://en.wikipedia.org/wiki/Kukicha"
-  },
-  {
-    "id": "sakurayu",
-    "name": "Sakurayu",
-    "name_variations": [],
-    "description": "is an herbal tea made with pickled cherry blossoms",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sakurayu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sakurayu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sakurayu, https://en.wikipedia.org/wiki/Sakurayu"
-  },
-  {
-    "id": "sencha",
-    "name": "Sencha",
-    "name_variations": [],
-    "description": "is steam treated green tea leaves that are then dried",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sencha",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sencha",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sencha, https://en.wikipedia.org/wiki/Sencha"
-  },
-  {
-    "id": "calpis",
-    "name": "Calpis",
-    "name_variations": [],
-    "description": "Calpis (Japanese: カルピス, Hepburn: Karupisu), sold in North America as Calpico, is a Japanese probiotic milk beverage manufactured by Calpis Co., Ltd. (カルピス株式会社, Karupisu Kabushiki-gaisha), a subsidiary of Asahi Breweries headquartered in Shibuya, Tokyo. The beverage has a light, somewhat milky, and slightly acidic flavour, similar to plain or vanilla-flavoured yogurt or Yakult. Its ingredients include water, dry milk, and lactic acid, and it is produced by lactic acid...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Calpis",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Calpis",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Calpis, https://en.wikipedia.org/wiki/Calpis"
-  },
-  {
-    "id": "c-c-lemon",
-    "name": "C.C. Lemon",
-    "name_variations": [],
-    "description": "C.C. Lemon is a Japanese soft drink created by Suntory. It is known for its lemon flavor, and for its advertisements featuring characters from the American animated series The Simpsons.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "C.C. Lemon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/C.C._Lemon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: C.C. Lemon, https://en.wikipedia.org/wiki/C.C._Lemon"
-  },
-  {
-    "id": "mitsuya-cider",
-    "name": "Mitsuya Cider",
-    "name_variations": [],
-    "description": "Mitsuya Cider (三ツ矢サイダー, Mitsuya Saidā) is a Japanese carbonated soft drink, created in 1884 and acquired by Asahi Soft Drinks in 1972. While branded as a \"cider\", the East Asian use of \"cider\" refers to a very different drink from that typically referred to in English: the basic flavor can be described as a cross between a lemon-lime drink and ginger ale, though Asahi has formulated and introduced additional flavors, including grape, lemon, mikan and white peach....",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mitsuya Cider",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mitsuya_Cider",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mitsuya Cider, https://en.wikipedia.org/wiki/Mitsuya_Cider"
-  },
-  {
-    "id": "pocari-sweat",
-    "name": "Pocari Sweat",
-    "name_variations": [],
-    "description": "Pocari Sweat (Japanese: ポカリスエット, Pokari Suetto) is a Japanese sports drink, manufactured by Otsuka Pharmaceutical. It was launched in 1980, and is sold across Asia and the Middle East; it is also available in Australia, Mexico and the United States. Pocari Sweat is a mild-tasting, non-carbonated sweet beverage and is advertised as an \"ion supply drink\", \"refreshment water\" (1992), \"body request\" (1999), and \"electrolyte beverage\" in Thailand. It has a mild grapefruit...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pocari Sweat",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pocari_Sweat",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pocari Sweat, https://en.wikipedia.org/wiki/Pocari_Sweat"
-  },
-  {
-    "id": "qoo",
-    "name": "Qoo",
-    "name_variations": [],
-    "description": "Qoo (クー, Kū) is a non-carbonated beverage from the Coca-Cola Company under its Minute Maid subsidiary. Originally introduced in Japan on May 28, 1999, in the Kyushu region and on November 1, 1999, in all of Japan after Coca-Cola executed the creation of a kid- and teen-oriented beverage after a year-long initiative. When Qoo was introduced, it replaced Hi-C in Japan. Qoo is now available throughout much of Asia in a variety of flavors including apple, grape and orange. As...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Qoo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Qoo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Qoo, https://en.wikipedia.org/wiki/Qoo"
-  },
-  {
-    "id": "ramune",
-    "name": "Ramune",
-    "name_variations": [],
-    "description": "Ramune (ラムネ) (Japanese pronunciation: [ɾamɯne]) is a carbonated soft drink served in a Codd-neck bottle. It was introduced in 1884 in Kobe as a carbonated lemonade by the Scottish pharmacist Alexander Cameron Sim. The name ramune is derived from the English word lemonade.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ramune",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ramune",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ramune, https://en.wikipedia.org/wiki/Ramune"
-  },
-  {
-    "id": "yakult",
-    "name": "Yakult",
-    "name_variations": [],
-    "description": "Yakult (ヤクルト, Yakuruto) is a Japanese sweetened probiotic milk beverage fermented with the bacteria strain Lacticaseibacillus casei Shirota. It is sold by Yakult Honsha, based in Tokyo. The name \"Yakult\" was coined from jahurto, an Esperanto word meaning \"yogurt\".",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yakult",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Yakult",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yakult, https://en.wikipedia.org/wiki/Yakult"
-  },
-  {
-    "id": "awamori",
-    "name": "Awamori",
-    "name_variations": [],
-    "description": "Awamori (Japanese: 泡盛; Okinawan: アームイ, āmui, aamui) is an alcoholic beverage indigenous and unique to the Ryukyuan cuisine of Okinawa Prefecture, Japan. It is made from rice and is not a direct product of brewing (like sake) but of distillation (like shōchū). The majority of awamori made today uses indica rice imported from Thailand due to its ease of koji production and alcohol yield, the production of awamori made from rice grown in Okinawa has been increasing in recent...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Awamori",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Awamori",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Awamori, https://en.wikipedia.org/wiki/Awamori"
-  },
-  {
-    "id": "umeshu",
-    "name": "Umeshu",
-    "name_variations": [],
-    "description": "Umeshu (梅酒) is a Japanese liqueur made by steeping unripe ume plums in liquor (焼酎, shōchū) and sugar. It has a sweet and sour taste, and an alcohol content of around 10–15% ABV. Famous brands of umeshu include Choya, Takara Shuzo and Matsuyuki. Some commercial umeshu varieties contain whole ume fruits in the bottle. Japanese restaurants serve many different varieties of umeshu and also make cocktails. Umeshu on the Rocks (pronounced umeshu rokku), Umeshu Sour (pronounced...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Umeshu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Umeshu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Umeshu, https://en.wikipedia.org/wiki/Umeshu"
-  },
-  {
-    "id": "portugal",
-    "name": "Portugal",
-    "name_variations": [],
-    "description": "bread, introduced from Portugal (the Portuguese for bread is pão). Japanese bread crumbs, panko, have been popularized by cooking shows",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Portugal",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Portugal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Portugal, https://en.wikipedia.org/wiki/Portugal"
   },
   {
     "id": "curry-pan",
@@ -133732,17 +131846,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Toruko rice, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Toruko rice, https://en.wikipedia.org/wiki/Toruko_rice. The dish's own page calls it a Japanese dish originating in Nagasaki.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Toruko rice, https://en.wikipedia.org/wiki/Toruko_rice"
+    "authenticity_basis": "Wikipedia: Toruko rice, https://en.wikipedia.org/wiki/Toruko_rice. The dish's own page calls it a Japanese dish originating in Nagasaki.",
+    "name_line": "Turkish rice."
   },
   {
     "id": "hamburg-steak",
     "name": "Hamburg steak",
     "name_variations": [],
     "description": "a ground beef patty, usually mixed with breadcrumbs and fried chopped onions, served with a side of white rice and vegetables. Often accompanied with demiglace sauce. Popular post-war food item served at homes. Sometimes eaten with a fork",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -133762,10 +131877,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Japanese not supported by Wikipedia: Hamburg steak, https://en.wikipedia.org/wiki/Hamburg_steak, which says: the page says the patty was made popular worldwide by migrating Germans and names no single cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hamburg steak, https://en.wikipedia.org/wiki/Hamburg_steak. The dish's own page was opened. The page says the patty was made popular worldwide by migrating Germans and names no single cuisine, so no single cuisine is stated and the score is 3. The record said Japanese; the Hamburg steak page names no single cuisine.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hamburg steak, https://en.wikipedia.org/wiki/Hamburg_steak"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Hamburg steak, https://en.wikipedia.org/wiki/Hamburg_steak. The dish's own page was opened. The page says the patty was made popular worldwide by migrating Germans and names no single cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "naporitan",
@@ -133796,96 +131911,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Naporitan, https://en.wikipedia.org/wiki/Naporitan"
-  },
-  {
-    "id": "macaroni",
-    "name": "macaroni",
-    "name_variations": [],
-    "description": "with , wieners or other prepared foods",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Macaroni",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Macaroni",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Macaroni, https://en.wikipedia.org/wiki/Macaroni"
-  },
-  {
-    "id": "mos-burger",
-    "name": "MOS Burger",
-    "name_variations": [],
-    "description": "MOS Food Services, Inc. (株式会社モスフードサービス, Kabushiki-kaisha Mosu Fūdo Sābisu), doing business as MOS Burger (モスバーガー, Mosu bāgā) (which stands for \"Mountain Ocean Sun\"), is a multinational fast-food restaurant chain (fast-casual) from Japan. Its headquarters are in the ThinkPark Tower in Ōsaki, Shinagawa, Tokyo. At one time its headquarters were located in Shinjuku, Tokyo. Japan's answer to McDonald's, it is the second-largest fast-food franchise in Japan (after McDonald's)....",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "MOS Burger",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/MOS_Burger",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: MOS Burger, https://en.wikipedia.org/wiki/MOS_Burger"
-  },
-  {
-    "id": "freshness-burger",
-    "name": "Freshness Burger",
-    "name_variations": [],
-    "description": "Freshness Burger, often referred to simply as Freshness, is a chain fast food restaurant in Japan. Freshness Burger was established under American Creation Co., Ltd, which was founded in June 1981. The first Freshness Burger restaurant opened in December 1992 in Tomigaya. Freshness Burger currently operates under Freshness Burger Co., Ltd. which was established on November 1, 2016. The current CEO is Kentaro Saito. Freshness is headquartered in Kanagawa. Freshness Burger...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Freshness Burger",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Freshness_Burger",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Freshness Burger, https://en.wikipedia.org/wiki/Freshness_Burger"
   },
   {
     "id": "kinpira",
@@ -133961,516 +131986,6 @@
     "authenticity_basis": "Japanese Wikipedia: エビチリ, https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%93%E3%83%81%E3%83%AA. The dish's own page was opened. It gives the Chinese names of the dish and states no cuisine, so the score is 3."
   },
   {
-    "id": "katsuobushi",
-    "name": "katsuobushi",
-    "name_variations": [],
-    "description": "Katsuobushi (Japanese: 鰹節) is simmered, smoked and fermented skipjack tuna (Katsuwonus pelamis, sometimes referred to as bonito). It is also known as bonito flakes or broadly as okaka (おかか). Shaved katsuobushi and dried kelp—kombu—are the main ingredients of dashi, a broth that forms the basis of many soups (such as miso) and sauces (such as soba no tsukejiru) in Japanese cuisine. Katsuobushi's distinct umami taste comes from its high inosinic acid content. Traditionally...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Katsuobushi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Katsuobushi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Katsuobushi, https://en.wikipedia.org/wiki/Katsuobushi"
-  },
-  {
-    "id": "niboshi",
-    "name": "niboshi",
-    "name_variations": [],
-    "description": "Niboshi (煮干し), often called iriko (炒り子) in Western Japan, are small dried fish used in Japanese cuisine for making dashi (soup stock). They can also be eaten as snacks, or as a side dish. The types of fish used include anchovies, sardines, round herring, sand lance, and others. Niboshi made of anchovies are the most common.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Niboshi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Niboshi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Niboshi, https://en.wikipedia.org/wiki/Niboshi"
-  },
-  {
-    "id": "chinese-chives",
-    "name": "Chinese chives",
-    "name_variations": [],
-    "description": "Chinese chives may refer to: Allium tuberosum Allium ramosum",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chinese chives",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chinese_chives",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chinese chives, https://en.wikipedia.org/wiki/Chinese_chives"
-  },
-  {
-    "id": "allium-chinense",
-    "name": "Allium chinense",
-    "name_variations": [],
-    "description": "Allium chinense (also known as Jiaotou, Chinese onion, Chinese scallion, glittering chive, Japanese scallion, Kiangsi scallion, and Oriental onion) is an edible species of Allium, native to China, and cultivated in many other countries. Its close relatives include the onion, scallion, leek, chive, and garlic.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Allium chinense",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Allium_chinense",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Allium chinense, https://en.wikipedia.org/wiki/Allium_chinense"
-  },
-  {
-    "id": "sesame-oil",
-    "name": "sesame oil",
-    "name_variations": [],
-    "description": "Sesame oil is an edible vegetable oil derived from sesame seeds. The oil is one of the earliest-known crop-based oils. Worldwide mass modern production is limited due to the inefficient manual harvesting process required to extract the oil. Oil made from raw seeds, which may or may not be cold-pressed, is used as a cooking oil. Oil made from toasted seeds is used for its distinctive nutty aroma and taste, although it may be unsuitable for frying, which makes it taste...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sesame oil",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sesame_oil",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sesame oil, https://en.wikipedia.org/wiki/Sesame_oil"
-  },
-  {
-    "id": "gomashio",
-    "name": "gomashio",
-    "name_variations": [],
-    "description": "Gomashio (hiragana: ごま塩) is a dry condiment, similar to furikake, made from unhulled sesame seeds (ごま, goma) and salt (塩, shio). It is often used in Japanese cuisine, such as a topping for sekihan. It is also sometimes sprinkled over plain rice or onigiri. Some commercially sold gomashio also has sugar mixed in with the salt.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Gomashio",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Gomashio",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gomashio, https://en.wikipedia.org/wiki/Gomashio"
-  },
-  {
-    "id": "wasabi",
-    "name": "Wasabi",
-    "name_variations": [],
-    "description": "Wasabi (Japanese: ワサビ, わさび, or 山葵, pronounced [waꜜsabi]) or Japanese horseradish (Eutrema japonicum syn. Wasabia japonica) is a plant of the family Brassicaceae, which also includes horseradish and mustard in other genera. The plant is native to Japan, the Russian Far East including Sakhalin, and the Korean Peninsula. It grows naturally along stream beds in mountain river valleys in Japan. Wasabi is grown for its rhizomes, which are ground into a paste as a pungent...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Wasabi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wasabi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wasabi, https://en.wikipedia.org/wiki/Wasabi"
-  },
-  {
-    "id": "karashi",
-    "name": "karashi",
-    "name_variations": [],
-    "description": "Karashi (芥子, 辛子, からし, or カラシ), also known as oni karashi, is a type of mustard used as a condiment or as a seasoning in Japanese cuisine. Karashi is made from the crushed seeds of Brassica juncea (brown mustard) and is usually sold in either powdered or paste form. Karashi in powdered form is prepared by mixing with tepid water to a paste and leaving it covered for a few minutes. Karashi is often served with tonkatsu, oden, nattō, and shumai. It can be used as part of a...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Karashi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Karashi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Karashi, https://en.wikipedia.org/wiki/Karashi"
-  },
-  {
-    "id": "red-pepper",
-    "name": "red pepper",
-    "name_variations": [],
-    "description": "Red pepper may refer to:",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Red pepper",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Red_pepper",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Red pepper, https://en.wikipedia.org/wiki/Red_pepper"
-  },
-  {
-    "id": "shiso",
-    "name": "shiso",
-    "name_variations": [],
-    "description": "Perilla frutescens var. crispa, also known by its Japanese name shiso (紫蘇) from Chinese zisu, is a cultigen of Perilla frutescens, a herb in the mint family Lamiaceae. It is native to the mountainous regions of China and India, but is now found worldwide. The plant occurs in several forms, as defined by the characteristics of their leaves, including red, green, bicolor, and ruffled. Shiso is perennial and may be cultivated as an annual in temperate climates. Different...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Shiso",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Shiso",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shiso, https://en.wikipedia.org/wiki/Shiso"
-  },
-  {
-    "id": "sansho",
-    "name": "sansho",
-    "name_variations": [],
-    "description": "Sanshō may refer to: Sanshō (sumo) (Japanese: 三賞), three special prizes awarded at official sumo tournaments Sanshō (spice) (Japanese: 山椒), name of a plant, Zanthoxylum piperitum, also known as \"Japanese pepper\" or \"Korean pepper\" Sansho the Bailiff (山椒大夫, Sanshō Dayū), a 1954 film directed by Kenji Mizoguchi People with the given name Sanshō include: Kawarazaki Sanshō (1838–1903), Japanese kabuki actor Sansho Shinsui (1947–2017), Japanese film and television actor",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sanshō",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sansh%C5%8D",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sanshō, https://en.wikipedia.org/wiki/Sansh%C5%8D"
-  },
-  {
-    "id": "citrus",
-    "name": "citrus",
-    "name_variations": [],
-    "description": "Citrus is a genus of flowering trees and shrubs in the family Rutaceae. Plants in the genus produce citrus fruits, such as citrons, mandarins, and pomelos. Many important citrus crops have been developed through extensive hybridization, including oranges, lemons, grapefruits, and limes, all of which have many cultivars. Citrus is native to South Asia, East Asia, Southeast Asia, Melanesia, and Australia. Indigenous people in these areas have used and domesticated various...",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Citrus",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Citrus",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Citrus, https://en.wikipedia.org/wiki/Citrus"
-  },
-  {
-    "id": "honeywort",
-    "name": "honeywort",
-    "name_variations": [],
-    "description": "Honeywort may refer to following plants: Cerinthe spp. Cryptotaenia spp.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Honeywort",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Honeywort",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Honeywort, https://en.wikipedia.org/wiki/Honeywort"
-  },
-  {
-    "id": "mitsuba",
-    "name": "mitsuba",
-    "name_variations": [],
-    "description": "Mitsuba may refer to:",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mitsuba",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mitsuba",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mitsuba, https://en.wikipedia.org/wiki/Mitsuba"
-  },
-  {
-    "id": "yuzu",
-    "name": "yuzu",
-    "name_variations": [],
-    "description": "Yuzu (Citrus × junos, from Japanese 柚子 or ユズ; ) is a citrus fruit and plant in the family Rutaceae of Chinese origin. Yuzu has been cultivated mainly in East Asia, though it has also recently been grown in New Zealand, Australia, Spain, Italy, and France. It is believed to have originated in central China as an F1 hybrid of the mangshanyeju (Chinese: 莽山野橘) subspecies of mandarin orange and the ichang papeda.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yuzu",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Yuzu",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yuzu, https://en.wikipedia.org/wiki/Yuzu"
-  },
-  {
-    "id": "yuzukosho",
-    "name": "yuzukoshō",
-    "name_variations": [],
-    "description": "Yuzu koshō (柚子胡椒; also yuzu goshō) is a type of Japanese seasoning. It is a paste made from chili peppers, yuzu peel and salt, which is then allowed to ferment. It is usually used as a condiment for nabemono dishes, miso soup, and sashimi. The most famous types of yuzu koshō come from Kyushu, where it is a local specialty.",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yuzu koshō",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Yuzu_kosh%C5%8D",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yuzu koshō, https://en.wikipedia.org/wiki/Yuzu_kosh%C5%8D"
-  },
-  {
-    "id": "bean-paste",
-    "name": "bean paste",
-    "name_variations": [],
-    "description": "Bean paste can refer to: Fermented bean paste, a savory or spicy fermented paste made typically of salted soybeans, used in many Asian cultures Sweet bean paste, a sweetened paste made from various types of beans that are used as a filling in many East Asian desserts Red bean paste, a paste made from red beans used in East Asian cuisine",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bean paste",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bean_paste",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bean paste, https://en.wikipedia.org/wiki/Bean_paste"
-  },
-  {
     "id": "plus-x",
     "name": "Plus X",
     "name_variations": [],
@@ -134501,73 +132016,13 @@
     "authenticity_basis": "Wikipedia list: List of Japanese snacks, https://en.wikipedia.org/wiki/List_of_Japanese_snacks"
   },
   {
-    "id": "curl-japanese-snack",
-    "name": "Curl (Japanese snack)",
-    "name_variations": [],
-    "description": "Curl (カール, Kāru) is a brand of Kombu Dashi taste corn puffs/cheesy flavour corn puffs snack in Japan sold by Meiji. It also sports its own mascot, Karl, in which the snack may be romanized Karl instead. Although Curl comes in several flavors, the two dominant ones are Kombu Dashi lightly salted and cheese. It has been on sale in Japan continuously since 1968, although it is no longer distributed around eastern Japan since 2017.",
-    "cuisine": "Japanese",
-    "category": "snack",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Curl (Japanese snack)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Curl_(Japanese_snack)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese snacks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese snacks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Curl (Japanese snack), https://en.wikipedia.org/wiki/Curl_(Japanese_snack)"
-  },
-  {
-    "id": "kyabetsu-taro",
-    "name": "Kyabetsu Taro",
-    "name_variations": [],
-    "description": "Kyabetsu Tarō (Japanese: キャベツ太郎; Tarō being a common Japanese male first name) is a Japanese snack food made by the Kadō (菓道) company of Ibaraki Prefecture. It consists of balls of corn about 3 cm in diameter flavoured with small pieces of nori and Japanese brown sauce. It is a relatively low-cost snack aimed at children. It is sold in two bag sizes, a 20-yen and a 100-yen bag. The package shows a frog wearing a policeman's hat. Kyabetsu Tarō is widely listed among the...",
-    "cuisine": "Japanese",
-    "category": "snack",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kyabetsu Tarō",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kyabetsu_Tar%C5%8D",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese snacks."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese snacks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kyabetsu Tarō, https://en.wikipedia.org/wiki/Kyabetsu_Tar%C5%8D"
-  },
-  {
     "id": "roasted-sweet-potato",
     "name": "roasted sweet potato",
     "name_variations": [
       "Yaki-imo"
     ],
     "description": "Ishiyakiimo",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "snack",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -134598,40 +132053,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese snacks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Yaki-imo (yaki-imo) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese snacks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Yaki-imo (yaki-imo) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Japanese not supported by Wikipedia: Roasted sweet potato, https://en.wikipedia.org/wiki/Roasted_sweet_potato, which says: the page calls it a street food of East Asia and parts of Southeast Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Roasted sweet potato, https://en.wikipedia.org/wiki/Roasted_sweet_potato. The dish's own page was opened. The page calls it a street food of East Asia and parts of Southeast Asia, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Roasted sweet potato, https://en.wikipedia.org/wiki/Roasted_sweet_potato"
-  },
-  {
-    "id": "sweet-corn",
-    "name": "Sweet corn",
-    "name_variations": [],
-    "description": "porridge soup",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sweet corn",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sweet_corn",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese soups and stews."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sweet corn, https://en.wikipedia.org/wiki/Sweet_corn"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Roasted sweet potato, https://en.wikipedia.org/wiki/Roasted_sweet_potato. The dish's own page was opened. The page calls it a street food of East Asia and parts of Southeast Asia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "kasujiru",
@@ -134825,38 +132250,6 @@
     "authenticity_basis": "Wikipedia: Hōtō, https://en.wikipedia.org/wiki/H%C5%8Dt%C5%8D"
   },
   {
-    "id": "cup-noodles",
-    "name": "Cup noodles",
-    "name_variations": [
-      "Cup noodle"
-    ],
-    "description": "A cup noodle is an instant ramen product in a disposable cup, first developed in 1971 and manufactured by the Japanese food company Nissin Foods. The product was first introduced in the United States as \"Cup O' Noodles\" in 1972, before being renamed to \"Cup Noodles\" in 1993.",
-    "cuisine": "Japanese",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cup noodle",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cup_noodle",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese soups and stews."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cup noodle, https://en.wikipedia.org/wiki/Cup_noodle"
-  },
-  {
     "id": "cream-stew",
     "name": "Cream stew",
     "name_variations": [],
@@ -134921,7 +132314,7 @@
     "name": "Fugu chiri",
     "name_variations": [],
     "description": "pufferfish",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -134941,10 +132334,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese soups and stews."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Japanese not supported by Wikipedia: Fugu chiri, https://en.wikipedia.org/wiki/Fugu_chiri, which says: the page describes a pufferfish soup and names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fugu chiri, https://en.wikipedia.org/wiki/Fugu_chiri. The dish's own page was opened. The page describes a pufferfish soup and names no cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fugu chiri, https://en.wikipedia.org/wiki/Fugu_chiri"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Fugu chiri, https://en.wikipedia.org/wiki/Fugu_chiri. The dish's own page was opened. The page describes a pufferfish soup and names no cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "harihari-nabe",
@@ -135099,36 +132492,6 @@
     "authenticity_basis": "Wikipedia: Blintz, https://en.wikipedia.org/wiki/Blintz"
   },
   {
-    "id": "brisket",
-    "name": "Brisket",
-    "name_variations": [],
-    "description": "Braised meat from the chest area of a cow",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Brisket",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Brisket",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Brisket, https://en.wikipedia.org/wiki/Brisket"
-  },
-  {
     "id": "challah",
     "name": "Challah",
     "name_variations": [
@@ -135251,66 +132614,6 @@
     "authenticity_basis": "Wikipedia: Chopped liver, https://en.wikipedia.org/wiki/Chopped_liver"
   },
   {
-    "id": "eyerlekh",
-    "name": "Eyerlekh",
-    "name_variations": [],
-    "description": "Unlaid eggs found inside just-slaughtered chickens, typically cooked in soup",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Eyerlekh",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Eyerlekh",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eyerlekh, https://en.wikipedia.org/wiki/Eyerlekh"
-  },
-  {
-    "id": "farfel",
-    "name": "Farfel",
-    "name_variations": [],
-    "description": "Small pellet-shaped egg pasta. A Passover version made from matzo is called matzo farfel",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Farfel",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Farfel",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Farfel, https://en.wikipedia.org/wiki/Farfel"
-  },
-  {
     "id": "gedempte-fleisch",
     "name": "Gedempte fleisch",
     "name_variations": [],
@@ -135365,10 +132668,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gefilte fish, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gefilte fish, https://en.wikipedia.org/wiki/Gefilte_fish"
+    "authenticity_basis": "Wikipedia: Gefilte fish, https://en.wikipedia.org/wiki/Gefilte_fish",
+    "name_line": "Stuffed fish, in Yiddish."
   },
   {
     "id": "gribenes",
@@ -135395,10 +132699,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gribenes, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gribenes, https://en.wikipedia.org/wiki/Gribenes"
+    "authenticity_basis": "Wikipedia: Gribenes, https://en.wikipedia.org/wiki/Gribenes",
+    "name_line": "Cracklings, in Yiddish."
   },
   {
     "id": "helzel",
@@ -135465,7 +132770,7 @@
     "name": "Kasha",
     "name_variations": [],
     "description": "Buckwheat groats cooked in water (like rice) and mixed with oil and sometimes fried onions and mushrooms",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -135485,10 +132790,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Jewish not supported by Wikipedia: Kasha, https://en.wikipedia.org/wiki/Kasha, which says: the page says kasha means porridge in the Slavic languages and names no single cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kasha, https://en.wikipedia.org/wiki/Kasha. The dish's own page was opened. The page says kasha means porridge in the Slavic languages and names no single cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kasha, https://en.wikipedia.org/wiki/Kasha"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Kasha, https://en.wikipedia.org/wiki/Kasha. The dish's own page was opened. The page says kasha means porridge in the Slavic languages and names no single cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "kichel",
@@ -135515,17 +132820,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kichel, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kichel, https://en.wikipedia.org/wiki/Kichel"
+    "authenticity_basis": "Wikipedia: Kichel, https://en.wikipedia.org/wiki/Kichel",
+    "name_line": "Diminutive of the Yiddish kukhn, cake."
   },
   {
     "id": "knish",
     "name": "Knish",
     "name_variations": [],
     "description": "A kind of turnover, filled with one or more of the following: mashed potato, ground meat, sauerkraut, onions, kasha (buckwheat groats) or cheese, and baked or deep fried",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -135545,10 +132851,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Jewish not supported by Wikipedia: Knish, https://en.wikipedia.org/wiki/Knish, which says: the page calls it characteristic of Ukrainian and Ashkenazi Jewish cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Knish, https://en.wikipedia.org/wiki/Knish. The dish's own page was opened. The page calls it characteristic of Ukrainian and Ashkenazi Jewish cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Knish, https://en.wikipedia.org/wiki/Knish"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Knish, https://en.wikipedia.org/wiki/Knish. The dish's own page was opened. The page calls it characteristic of Ukrainian and Ashkenazi Jewish cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "kreplach",
@@ -135668,10 +132974,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Latka (latka) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Latka (latka) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Latke, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Latke, https://en.wikipedia.org/wiki/Latke"
+    "authenticity_basis": "Wikipedia: Latke, https://en.wikipedia.org/wiki/Latke",
+    "name_line": "Pancake, in Yiddish."
   },
   {
     "id": "lekach",
@@ -135704,43 +133011,13 @@
     "authenticity_basis": "Wikipedia: Lekach, https://en.wikipedia.org/wiki/Lekach"
   },
   {
-    "id": "lox",
-    "name": "Lox",
-    "name_variations": [],
-    "description": "Thin slices of cured salmon fillet",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lox",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lox",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lox, https://en.wikipedia.org/wiki/Lox"
-  },
-  {
     "id": "macaroons",
     "name": "Macaroons",
     "name_variations": [
       "Macaroon"
     ],
     "description": "Sweet egg and almond/coconut cookies usually made Kosher for Passover",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -135760,10 +133037,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Jewish not supported by Wikipedia: Macaroon, https://en.wikipedia.org/wiki/Macaroon, which says: the page describes a general type of small cake or cookie and names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Macaroon, https://en.wikipedia.org/wiki/Macaroon. The dish's own page was opened. The page describes a general type of small cake or cookie and names no cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Macaroon, https://en.wikipedia.org/wiki/Macaroon"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Macaroon, https://en.wikipedia.org/wiki/Macaroon. The dish's own page was opened. The page describes a general type of small cake or cookie and names no cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "mandelbrot-cookie",
@@ -135850,10 +133127,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Matzah brei, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Matzah brei, https://en.wikipedia.org/wiki/Matzah_brei"
+    "authenticity_basis": "Wikipedia: Matzah brei, https://en.wikipedia.org/wiki/Matzah_brei",
+    "name_line": "Matzah porridge, in Yiddish."
   },
   {
     "id": "onion-rolls",
@@ -135886,36 +133164,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Onion roll, https://en.wikipedia.org/wiki/Onion_roll"
-  },
-  {
-    "id": "pastrami",
-    "name": "Pastrami",
-    "name_variations": [],
-    "description": "Smoked spiced deli meat used in sandwiches, e.g. \"pastrami on rye\"",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pastrami",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pastrami",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pastrami, https://en.wikipedia.org/wiki/Pastrami"
   },
   {
     "id": "pletzel",
@@ -136038,41 +133286,11 @@
     "authenticity_basis": "Wikipedia: Shlishkes, https://en.wikipedia.org/wiki/Shlishkes"
   },
   {
-    "id": "schmaltz",
-    "name": "Schmaltz",
-    "name_variations": [],
-    "description": "Rendered goose or chicken fat (grease)",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Schmaltz",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Schmaltz",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Schmaltz, https://en.wikipedia.org/wiki/Schmaltz"
-  },
-  {
     "id": "schnitzel",
     "name": "Schnitzel",
     "name_variations": [],
     "description": "Pounded cutlets of meat dipped in egg and crumbs or matzo meal and fried. Traditionally made with veal, it is nowadays usually made with boneless chicken breast",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -136092,10 +133310,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Jewish not supported by Wikipedia: Schnitzel, https://en.wikipedia.org/wiki/Schnitzel, which says: the page describes thin pounded meat cooked in many countries and names no single cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Schnitzel, https://en.wikipedia.org/wiki/Schnitzel. The dish's own page was opened. The page describes thin pounded meat cooked in many countries and names no single cuisine, so no single cuisine is stated and the score is 3. The record said Jewish; the Schnitzel page does not call it a Jewish dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Schnitzel, https://en.wikipedia.org/wiki/Schnitzel"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Schnitzel, https://en.wikipedia.org/wiki/Schnitzel. The dish's own page was opened. The page describes thin pounded meat cooked in many countries and names no single cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "sorrel-soup",
@@ -136104,7 +133322,7 @@
       "Shchav"
     ],
     "description": "Also known as shchav, green borscht or green shchi, it is made from broth or water, sorrel leaves, and salt. Varieties of the same soup include spinach, garden orache, chard, nettle, and occasionally dandelion, goutweed or ramsons, together with or instead of sorrel. It may",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -136124,10 +133342,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Shchav (shchav) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Shchav (shchav) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Jewish not supported by Wikipedia: Sorrel soup, https://en.wikipedia.org/wiki/Sorrel_soup, which says: the page names many Eastern European countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sorrel soup, https://en.wikipedia.org/wiki/Sorrel_soup. The dish's own page was opened. The page names many Eastern European countries, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sorrel soup, https://en.wikipedia.org/wiki/Sorrel_soup"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sorrel soup, https://en.wikipedia.org/wiki/Sorrel_soup. The dish's own page was opened. The page names many Eastern European countries, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "teiglach",
@@ -136154,10 +133372,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Teiglach, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Teiglach, https://en.wikipedia.org/wiki/Teiglach"
+    "authenticity_basis": "Wikipedia: Teiglach, https://en.wikipedia.org/wiki/Teiglach",
+    "name_line": "Little dough, in Yiddish."
   },
   {
     "id": "tzimmes",
@@ -136348,7 +133567,7 @@
     "name": "Israeli salad",
     "name_variations": [],
     "description": "Arab salad (mostly popular in the Levant (Syria, Lebanon, Middle East, Jordan)",
-    "cuisine": "Jewish",
+    "cuisine": "Israeli",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -136368,10 +133587,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Israeli salad, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Israeli salad, https://en.wikipedia.org/wiki/Israeli_salad. The dish's own page calls it Israeli salad, a vegetable salad of Israel. The record said Jewish; the page names the dish Israeli.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Israeli salad, https://en.wikipedia.org/wiki/Israeli_salad"
+    "authenticity_basis": "Wikipedia: Israeli salad, https://en.wikipedia.org/wiki/Israeli_salad. The dish's own page calls it Israeli salad, a vegetable salad of Israel.",
+    "name_line": "Israeli vegetable salad."
   },
   {
     "id": "jachnun",
@@ -136438,7 +133658,7 @@
     "name": "Malawach",
     "name_variations": [],
     "description": "A flaky fried bread, similar to puff pastry, made by folding multiple layers of thin dough with butter, then cooking in a hot skillet",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -136458,10 +133678,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Jewish not supported by Wikipedia: Malawach, https://en.wikipedia.org/wiki/Malawach, which says: the page calls it a Jewish Yemenite flatbread traditional in Yemeni and Israeli cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Malawach, https://en.wikipedia.org/wiki/Malawach. The dish's own page was opened. The page calls it a Jewish Yemenite flatbread traditional in Yemeni and Israeli cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Malawach, https://en.wikipedia.org/wiki/Malawach"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Malawach, https://en.wikipedia.org/wiki/Malawach. The dish's own page was opened. The page calls it a Jewish Yemenite flatbread traditional in Yemeni and Israeli cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "mofletta",
@@ -136668,10 +133888,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dasik, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dasik, https://en.wikipedia.org/wiki/Dasik"
+    "authenticity_basis": "Wikipedia: Dasik, https://en.wikipedia.org/wiki/Dasik",
+    "name_line": "Tea food."
   },
   {
     "id": "gangjeong",
@@ -136698,10 +133919,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Gangjeong, https://en.wikipedia.org/wiki/Gangjeong. The dish's own page calls it a traditional Korean confection.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gangjeong, https://en.wikipedia.org/wiki/Gangjeong"
+    "authenticity_basis": "Wikipedia: Gangjeong, https://en.wikipedia.org/wiki/Gangjeong. The dish's own page calls it a traditional Korean confection."
   },
   {
     "id": "gwapyeon",
@@ -136848,10 +134069,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Suksil-gwa, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Suksil-gwa, https://en.wikipedia.org/wiki/Suksil-gwa"
+    "authenticity_basis": "Wikipedia: Suksil-gwa, https://en.wikipedia.org/wiki/Suksil-gwa",
+    "name_line": "Cooked fruit."
   },
   {
     "id": "yakgwa",
@@ -137148,10 +134370,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Injeolmi, https://en.wikipedia.org/wiki/Injeolmi. The dish's own page calls it a variety of Korean rice cake.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Injeolmi, https://en.wikipedia.org/wiki/Injeolmi"
+    "authenticity_basis": "Wikipedia: Injeolmi, https://en.wikipedia.org/wiki/Injeolmi. The dish's own page calls it a variety of Korean rice cake."
   },
   {
     "id": "jeolpyeon",
@@ -137238,10 +134460,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Korean desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Korean desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mujigae-tteok, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mujigae-tteok, https://en.wikipedia.org/wiki/Mujigae-tteok"
+    "authenticity_basis": "Wikipedia: Mujigae-tteok, https://en.wikipedia.org/wiki/Mujigae-tteok",
+    "name_line": "Rainbow rice cake."
   },
   {
     "id": "sirutteok",
