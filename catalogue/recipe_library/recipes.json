@@ -12086,7 +12086,9 @@
   {
     "id": "chicharron",
     "name": "Chicharrón",
-    "name_variations": [],
+    "name_variations": [
+      "Chicharon"
+    ],
     "description": "Chicharrón — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Andalusian",
     "category": "appetizer",
@@ -12147,10 +12149,10 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia 'Chicharrón' infobox gives course appetizer, place of origin Spain, region Latin America, Spain, and the Philippines, and main ingredient pork. The lead says it generally consists of fried pork belly or fried pork rinds, and may also be made from chicken, mutton, or beef. Pork belly and pork rinds are the two forms named in that definition, not two meats in one dish. The body says it is part of the traditional cuisines of many countries, so no single cuisine was recorded even though the infobox names Spain. It also says serving styles vary and include main course, side dish, and finger-food snacks; the category follows the infobox course, appetizer. Country-specific additions such as garlic, oregano, lemon, beer, salsa, or mote were not copied. The page does not name salt or oil in the general definition. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia 'Chicharrón' infobox gives course appetizer, place of origin Spain, region Latin America, Spain, and the Philippines, and main ingredient pork. The lead says it generally consists of fried pork belly or fried pork rinds, and may also be made from chicken, mutton, or beef. Pork belly and pork rinds are the two forms named in that definition, not two meats in one dish. The body says it is part of the traditional cuisines of many countries, so no single cuisine was recorded even though the infobox names Spain. It also says serving styles vary and include main course, side dish, and finger-food snacks; the category follows the infobox course, appetizer. Country-specific additions such as garlic, oregano, lemon, beer, salsa, or mote were not copied. The page does not name salt or oil in the general definition. Article year unstated. Rechecked 2026-12-05. Wikipedia: Chicharrón, https://en.wikipedia.org/wiki/Chicharr%C3%B3n. The dish's own page was opened. Its lead names no single cuisine, so the score stays 3. Folded in Chicharon (chicharon) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chicharrón, https://en.wikipedia.org/wiki/Chicharr%C3%B3n"
+    "authenticity_basis": "Wikipedia: Chicharrón, https://en.wikipedia.org/wiki/Chicharr%C3%B3n. The dish's own page was opened. Its lead names no single cuisine, so the score stays 3."
   },
   {
     "id": "chicken-65",
@@ -72268,36 +72270,6 @@
     "authenticity_basis": "Wikipedia: Lung fung soup, https://en.wikipedia.org/wiki/Lung_fung_soup"
   },
   {
-    "id": "mung-bean",
-    "name": "Mung bean",
-    "name_variations": [],
-    "description": "soup",
-    "cuisine": "Chinese",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mung bean",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mung_bean",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mung bean, https://en.wikipedia.org/wiki/Mung_bean"
-  },
-  {
     "id": "noodle-soup",
     "name": "Noodle soup",
     "name_variations": [
@@ -93212,7 +93184,9 @@
   {
     "id": "sopa-de-mondongo",
     "name": "Sopa de mondongo",
-    "name_variations": [],
+    "name_variations": [
+      "Mondongo"
+    ],
     "description": "From Latin America and the Caribbean, this is a soup made from diced tripe (the stomach of a cow) slow-cooked with vegetables such as bell peppers, onions, carrots, cabbage, celery, tomatoes, cilantro, garlic or root vegetables",
     "cuisine": "Brazilian",
     "category": "Unspecified",
@@ -93234,10 +93208,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sopa de mondongo, https://en.wikipedia.org/wiki/Sopa_de_mondongo. The dish's own page was opened. It says the soup is made in former Spanish colonies in Latin America, the Caribbean and the Philippines, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Brazilian and the folded record mondongo Peruvian. The page states neither. Folded in Mondongo (mondongo) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sopa de mondongo, https://en.wikipedia.org/wiki/Sopa_de_mondongo"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sopa de mondongo, https://en.wikipedia.org/wiki/Sopa_de_mondongo. The dish's own page was opened. It says the soup is made in former Spanish colonies in Latin America, the Caribbean and the Philippines, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "tacaca",
@@ -139704,7 +139678,8 @@
     "id": "angel-wings",
     "name": "Angel wings",
     "name_variations": [
-      "Chiacchiere"
+      "Chiacchiere",
+      "Faworki"
     ],
     "description": "Fried dough shaped into ribbons and coated in powdered sugar",
     "cuisine": "Italian",
@@ -139727,10 +139702,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian desserts and pastries."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Italian desserts and pastries. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Angel wings, https://en.wikipedia.org/wiki/Angel_wings. The dish's own page was opened. It names many countries under many names and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Chiacchiere (chiacchiere) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Italian desserts and pastries. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Angel wings, https://en.wikipedia.org/wiki/Angel_wings. The dish's own page was opened. It names many countries under many names and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Chiacchiere (chiacchiere) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Angel wings, https://en.wikipedia.org/wiki/Angel_wings. The dish's own page was opened. It says the pastry is common to many European cuisines, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Italian. The page does not state Italian. The Polish page Faworki calls them Polish, Lithuanian and German. Folded in Faworki (faworki) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Angel wings, https://en.wikipedia.org/wiki/Angel_wings. The dish's own page was opened. It names many countries under many names and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Angel wings, https://en.wikipedia.org/wiki/Angel_wings. The dish's own page was opened. It says the pastry is common to many European cuisines, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "mantuan",
@@ -161608,36 +161583,6 @@
     "authenticity_basis": "Wikipedia: Banana fritter, https://en.wikipedia.org/wiki/Banana_fritter. The dish's own page was opened. It names Southeast Asia, Madagascar and India and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
-    "id": "bok-choy",
-    "name": "Bok choy",
-    "name_variations": [],
-    "description": "Bok choy (American English, Canadian English, and Australian English), pak choi (British English, South African English, and Caribbean English) or pok choi is a type of Chinese cabbage (Brassica rapa subsp. chinensis) cultivated as a leaf vegetable to be used as food. Varieties do not form heads and have green leaf blades with lighter bulbous bottoms instead, forming a cluster reminiscent of mustard greens. Its flavor is described as being between spinach and water...",
-    "cuisine": "Jamaican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bok choy",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bok_choy",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jamaican dishes and foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jamaican dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bok choy, https://en.wikipedia.org/wiki/Bok_choy"
-  },
-  {
     "id": "coco-bread",
     "name": "Coco bread",
     "name_variations": [],
@@ -163366,36 +163311,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lasco Jamaica, https://en.wikipedia.org/wiki/Lasco_Jamaica"
-  },
-  {
-    "id": "coconut-water",
-    "name": "Coconut water",
-    "name_variations": [],
-    "description": "Coconut water (also coconut juice) is the clear liquid inside young coconuts (fruits of the coconut palm). In early development, it serves as a suspension for the endosperm of the coconut during the nuclear phase of development. As development continues, the endosperm matures into its cellular phase and deposits into the rind of the coconut pulp. Plain coconut water has long been a popular drink in tropical countries, where it is available fresh, chilled, or packaged,...",
-    "cuisine": "Jamaican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Coconut water",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Coconut_water",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jamaican dishes and foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Jamaican dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coconut water, https://en.wikipedia.org/wiki/Coconut_water"
   },
   {
     "id": "ginger-beer",
@@ -167598,36 +167513,6 @@
     "authenticity_basis": "Wikipedia: Hokkaido, https://en.wikipedia.org/wiki/Hokkaido"
   },
   {
-    "id": "daikon",
-    "name": "daikon",
-    "name_variations": [],
-    "description": "( ) is flame-grilled , often served with grated daikon. Was one of the most common dishes served at home. Because of the simple cuisine, fresh fish in season are highly preferable. Some species traded as dried fish, such as hokke (Arabesque greenling) are also served this way",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Daikon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Daikon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Japanese dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Daikon, https://en.wikipedia.org/wiki/Daikon"
-  },
-  {
     "id": "motsunabe",
     "name": "Motsunabe",
     "name_variations": [],
@@ -171524,7 +171409,9 @@
   {
     "id": "challah",
     "name": "Challah",
-    "name_variations": [],
+    "name_variations": [
+      "Chałka"
+    ],
     "description": "Braided egg bread",
     "cuisine": "Jewish",
     "category": "Unspecified",
@@ -171546,7 +171433,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jewish cuisine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Chałka (cha-ka) on 2026-12-05: the Polish page Chałka treats chałka and chała as the same braided bread, sweet in Polish cooking.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Challah, https://en.wikipedia.org/wiki/Challah"
@@ -176700,7 +176587,8 @@
     "id": "fish-ball",
     "name": "Fish ball",
     "name_variations": [
-      "Fish balls"
+      "Fish balls",
+      "Fishballs"
     ],
     "description": "Small balls that were made from fish",
     "cuisine": "Malaysian",
@@ -176723,10 +176611,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball. The dish's own page was opened. It says fish balls are popular in East and Southeast Asia, Europe and West Africa, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Malaysian. The page does not state Malaysian. Folded in Fishballs (fishballs) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball. The dish's own page was opened. It says fish balls are popular in East and Southeast Asia, Europe and West Africa, so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "satay-celup",
@@ -181598,36 +181486,6 @@
     "authenticity_basis": "Wikipedia: Jumiles, https://en.wikipedia.org/wiki/Jumiles"
   },
   {
-    "id": "longaniza",
-    "name": "Longaniza",
-    "name_variations": [],
-    "description": "Longaniza (Spanish pronunciation: [loŋɡaˈniθa], or Latin American Spanish: [loŋɡaˈnisa]) is a type of sausage (embutido) of Spanish origin that is similar to chorizo and closely associated with the Portuguese sausage linguiça. Its defining characteristics vary from region to region. It is popular in the cuisines of Spain, Argentina, Uruguay, Puerto Rico, the Dominican Republic, El Salvador, Guatemala, Mexico and Chile. In the Philippines, it is known as longganisa....",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Longaniza",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Longaniza",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Longaniza, https://en.wikipedia.org/wiki/Longaniza"
-  },
-  {
     "id": "machaca",
     "name": "Machaca",
     "name_variations": [],
@@ -181962,7 +181820,9 @@
   {
     "id": "picadillo",
     "name": "Picadillo",
-    "name_variations": [],
+    "name_variations": [
+      "Giniling"
+    ],
     "description": "Picadillo (Spanish pronunciation: [pikaˈðiʝo], \"mince\") is a traditional dish in many Latin American countries including Mexico and Cuba, as well as the Philippines. It is made with ground meat (most commonly beef), tomatoes (tomato sauce may be used as a substitute), and also raisins, olives, and other ingredients that vary by region. The name comes from the Spanish word picar, meaning \"to mince\". Picadillo can be eaten alone, though it is usually served with rice. It...",
     "cuisine": "Mexican",
     "category": "Unspecified",
@@ -181984,10 +181844,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Mexican dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Mexican dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Picadillo, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Picadillo, https://en.wikipedia.org/wiki/Picadillo. The dish's own page was opened. It names many Latin American countries, including Mexico and Cuba, and the Philippines and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Mexican. The page names several countries. Folded in Giniling (giniling) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Picadillo, https://en.wikipedia.org/wiki/Picadillo"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Picadillo, https://en.wikipedia.org/wiki/Picadillo. The dish's own page was opened. It names many Latin American countries, including Mexico and Cuba, and the Philippines and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "From the Spanish picar, to mince."
   },
   {
     "id": "queso",
@@ -197640,12 +197501,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Chupe de camarones",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Chupe_de_camarones",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Spanish Wikipedia: Chupe de camarones, https://es.wikipedia.org/wiki/Chupe_de_camarones. The dish's own page in its own language calls it a chupe typical of Peruvian cooking, traditional in Arequipa. The previously cited page, Chupe, is a generic article on South American stews.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chupe, https://en.wikipedia.org/wiki/Chupe"
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Chupe de camarones, https://es.wikipedia.org/wiki/Chupe_de_camarones. The dish's own page in its own language calls it a chupe typical of Peruvian cooking, traditional in Arequipa."
   },
   {
     "id": "chupe-de-cangrejo",
@@ -197743,10 +197615,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Asado, an article on the barbecue technique and social event in several countries. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Asado, https://en.wikipedia.org/wiki/Asado"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Asado, an article on the barbecue technique and social event in several countries. It is not an article about this dish."
   },
   {
     "id": "cuchicanca",
@@ -198721,36 +198593,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Peruvian dishes, https://en.wikipedia.org/wiki/List_of_Peruvian_dishes enperu.org: https://www.enperu.org/gastronomia/mondongo-ayacuchano/. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
-  },
-  {
-    "id": "mondongo",
-    "name": "Mondongo",
-    "name_variations": [],
-    "description": "Beef soup with cow innards, pork rinds, corn, and parsley",
-    "cuisine": "Peruvian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sopa de mondongo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sopa_de_mondongo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sopa de mondongo, https://en.wikipedia.org/wiki/Sopa_de_mondongo"
   },
   {
     "id": "morusa",
@@ -199787,7 +199629,9 @@
   {
     "id": "puchero",
     "name": "Puchero",
-    "name_variations": [],
+    "name_variations": [
+      "Pochero"
+    ],
     "description": "Made with cabbage, fruit, chickpeas, sweet potatoes and yucca. It is usually prepared at Carnival",
     "cuisine": "Peruvian",
     "category": "Unspecified",
@@ -199809,10 +199653,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Puchero, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Puchero, https://en.wikipedia.org/wiki/Puchero. The dish's own page was opened. It names Spain, Mexico, Argentina, Paraguay, Uruguay, Peru, Brazil and the Philippines and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Peruvian. The page names many countries. Folded in Pochero (pochero) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Puchero, https://en.wikipedia.org/wiki/Puchero"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Puchero, https://en.wikipedia.org/wiki/Puchero. The dish's own page was opened. It names Spain, Mexico, Argentina, Paraguay, Uruguay, Peru, Brazil and the Philippines and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Spanish for an earthenware pot. The word came to mean the dish cooked in it."
   },
   {
     "id": "purtumute",
@@ -199899,10 +199744,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Qapchi on es Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Spanish Wikipedia: Capchi, https://es.wikipedia.org/wiki/Capchi. The dish's own page in its own language calls it an Andean dish typical of the Cusco and Ayacucho departments. The page says Andean cooking and names two departments of Peru. It does not use the word Peruvian.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Capchi, https://es.wikipedia.org/wiki/Capchi"
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Capchi, https://es.wikipedia.org/wiki/Capchi. The dish's own page in its own language calls it an Andean dish typical of the Cusco and Ayacucho departments."
   },
   {
     "id": "rocoto-relleno",
@@ -201554,36 +201399,6 @@
     "authenticity_basis": "Wikipedia list: List of Peruvian dishes, https://en.wikipedia.org/wiki/List_of_Peruvian_dishes Wikidata: https://www.wikidata.org/wiki/Q66425668"
   },
   {
-    "id": "suspiro-a-la-limena",
-    "name": "Suspiro a la limeña",
-    "name_variations": [],
-    "description": "El suspiro de limeña, conocido también como suspiro limeño o suspiro a la limeña, es un postre tradicional de la gastronomía del Perú, teniendo su origen en la capital de ese país.",
-    "cuisine": "Peruvian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Suspiro de limeña",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Suspiro_de_lime%C3%B1a",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Suspiro a la limeña on es Wikipedia."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Suspiro de limeña, https://es.wikipedia.org/wiki/Suspiro_de_lime%C3%B1a"
-  },
-  {
     "id": "tejas",
     "name": "Tejas",
     "name_variations": [
@@ -201739,12 +201554,24 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Cachina",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Cachina",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05. Supports the name line only. Nothing else in the record is taken from it."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Cachina, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 5. Spanish Wikipedia: Cachina, https://es.wikipedia.org/wiki/Cachina. The dish's own page in its own language calls it a popular Peruvian drink made from grape must. The previously cited page, Cachua, is a dance.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cachua, https://en.wikipedia.org/wiki/Cachua"
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Cachina, https://es.wikipedia.org/wiki/Cachina. The dish's own page in its own language calls it a popular Peruvian drink made from grape must.",
+    "name_line": "From the Quechua kachinaq, bland or insipid."
   },
   {
     "id": "caliche",
@@ -201936,36 +201763,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Peruvian dishes, https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
-  },
-  {
-    "id": "chuchuhuasi",
-    "name": "Chuchuhuasi",
-    "name_variations": [],
-    "description": "Cordial made from a bitter and astringent root, very popular in western Peru",
-    "cuisine": "Peruvian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Maytenus macrocarpa",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Maytenus_macrocarpa",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maytenus macrocarpa, https://en.wikipedia.org/wiki/Maytenus_macrocarpa"
   },
   {
     "id": "coconachado",
@@ -202352,10 +202149,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Peruvian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Peruvian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Punch (drink), a general article on punch drinks worldwide. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Punch (drink), https://en.wikipedia.org/wiki/Punch_(drink)"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Punch (drink), a general article on punch drinks worldwide. It is not an article about this dish."
   },
   {
     "id": "pur-pur",
@@ -203087,10 +202884,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Biscocho, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Biscocho, https://en.wikipedia.org/wiki/Biscocho"
+    "authenticity_basis": "Wikipedia: Biscocho, https://en.wikipedia.org/wiki/Biscocho",
+    "name_line": "From the Spanish bizcocho."
   },
   {
     "id": "brazo-de-mercedes",
@@ -203387,10 +203185,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Ergocalciferol, an article on vitamin D2. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ergocalciferol, https://en.wikipedia.org/wiki/Ergocalciferol"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Ergocalciferol, an article on vitamin D2. It is not an article about this dish."
   },
   {
     "id": "donat-bai",
@@ -203451,36 +203249,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Egg pie, https://en.wikipedia.org/wiki/Egg_pie"
-  },
-  {
-    "id": "ensaymada",
-    "name": "Ensaymada",
-    "name_variations": [],
-    "description": "The ensaïmada is a bread product from Mallorca, Balearic Islands, Spain, commonly found in southwestern Europe, Latin America and the Philippines. The ensaïmada de Mallorca is made with strong flour, water, sugar, eggs, mother dough and a kind of reduced pork lard (called saïm in Catalan) which gives the bread its name. The handmade character of the product makes it difficult to give an exact formula, so scales have been established defining the proportion of each...",
-    "cuisine": "Philippine",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ensaïmada",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ensa%C3%AFmada",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ensaïmada, https://en.wikipedia.org/wiki/Ensa%C3%AFmada"
   },
   {
     "id": "espasol",
@@ -204173,36 +203941,6 @@
     "authenticity_basis": "Wikipedia: Lumpiang keso, https://en.wikipedia.org/wiki/Lumpiang_keso"
   },
   {
-    "id": "maiz-con-hielo",
-    "name": "Maíz con hielo",
-    "name_variations": [],
-    "description": "Mais con yelo (from Spanish maíz con hielo, meaning \"corn with ice\") is a shaved ice dessert from the Philippines made with boiled corn kernels, sugar, and milk.",
-    "cuisine": "Philippine",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mais con yelo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mais_con_yelo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mais con yelo, https://en.wikipedia.org/wiki/Mais_con_yelo"
-  },
-  {
     "id": "maja-blanca",
     "name": "Maja blanca",
     "name_variations": [],
@@ -204467,10 +204205,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Otapi, an article on a village in Abkhazia. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Otapi, https://en.wikipedia.org/wiki/Otapi"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Otapi, an article on a village in Abkhazia. It is not an article about this dish."
   },
   {
     "id": "palitaw",
@@ -204711,36 +204449,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pinasugbo, https://en.wikipedia.org/wiki/Pinasugbo"
-  },
-  {
-    "id": "pitsi-pitsi",
-    "name": "Pitsi-pitsî",
-    "name_variations": [],
-    "description": "Pichi-pichi, also spelled pitsi-pitsi, is a Filipino dessert made from steamed cassava flour balls mixed with sugar and lye. It is also commonly flavored with pandan leaves. It is served rolled in freshly grated coconut, cheese, or latik (coconut caramel) before serving. The name is believed to have been derived from the Araucanian word pichi meaning \"small\" and was used by Spanish Americans in the 19th century. The dish is associated with the province of Quezon where...",
-    "cuisine": "Philippine",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pichi-pichi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pichi-pichi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pichi-pichi, https://en.wikipedia.org/wiki/Pichi-pichi"
   },
   {
     "id": "puto-seco",
@@ -205375,36 +205083,6 @@
     "authenticity_basis": "Wikipedia: Crispy tadyang ng baka, https://en.wikipedia.org/wiki/Crispy_tadyang_ng_baka"
   },
   {
-    "id": "curacha",
-    "name": "Curacha",
-    "name_variations": [],
-    "description": "Boiled or steamed sea crab",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ranina ranina",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ranina_ranina",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ranina ranina, https://en.wikipedia.org/wiki/Ranina_ranina"
-  },
-  {
     "id": "daing",
     "name": "Daing",
     "name_variations": [],
@@ -205433,66 +205111,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Daing, https://en.wikipedia.org/wiki/Daing"
-  },
-  {
-    "id": "giniling",
-    "name": "Giniling",
-    "name_variations": [],
-    "description": "Ground pork or beef cooked with garlic, onion, soy sauce, tomatoes, and potatoes and frequently with carrots, raisins, and bell peppers",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Picadillo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Picadillo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Picadillo, https://en.wikipedia.org/wiki/Picadillo"
-  },
-  {
-    "id": "halabos-na-hipon",
-    "name": "Halabos na hipon",
-    "name_variations": [],
-    "description": "Shrimps steamed in their own juices and cooked with a little oil",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Halabos",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Halabos",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Halabos, https://en.wikipedia.org/wiki/Halabos"
   },
   {
     "id": "humba",
@@ -205525,36 +205143,6 @@
     "authenticity_basis": "Wikipedia: Humba, https://en.wikipedia.org/wiki/Humba"
   },
   {
-    "id": "inasal-na-manok",
-    "name": "Inasal na manok",
-    "name_variations": [],
-    "description": "Grilled chicken marinated in a vinegar marinade. Often served with a side of atchara and soy-vinegar dip, and with garlic rice and yellow atsuete oil",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chicken inasal",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chicken_inasal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chicken inasal, https://en.wikipedia.org/wiki/Chicken_inasal"
-  },
-  {
     "id": "inihaw-na-liempo",
     "name": "Inihaw na liempo",
     "name_variations": [],
@@ -205579,10 +205167,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Inihaw, an article on Filipino grilled dishes in general. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Inihaw, https://en.wikipedia.org/wiki/Inihaw"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Inihaw, an article on Filipino grilled dishes in general. It is not an article about this dish."
   },
   {
     "id": "inun-unan",
@@ -205609,10 +205197,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Paksiw, an article on the Filipino vinegar-simmering style in general. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Paksiw, https://en.wikipedia.org/wiki/Paksiw"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Paksiw, an article on the Filipino vinegar-simmering style in general. It is not an article about this dish."
   },
   {
     "id": "kadyos-baboy-langka",
@@ -206325,36 +205913,6 @@
     "authenticity_basis": "Wikipedia: Mami, https://en.wikipedia.org/wiki/Mami"
   },
   {
-    "id": "nilagang-baka",
-    "name": "Nilagang baka",
-    "name_variations": [],
-    "description": "A beef stew with cabbages, potatoes, and onion seasoned with fish sauce and black peppercorns usually using beef chuck or brisket. When using beef shank including the bone and marrow it is called nilagang bulalo",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Nilaga",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Nilaga",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nilaga, https://en.wikipedia.org/wiki/Nilaga"
-  },
-  {
     "id": "pancit-molo",
     "name": "Pancit Molo",
     "name_variations": [],
@@ -206385,66 +205943,6 @@
     "authenticity_basis": "Wikipedia: Pancit Molo, https://en.wikipedia.org/wiki/Pancit_Molo"
   },
   {
-    "id": "papaitan",
-    "name": "Papaitan",
-    "name_variations": [],
-    "description": "A sour beef/goat innards soup. The bile or papait (undigested grass juice) is used as the primary souring agent",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pinapaitan",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pinapaitan",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pinapaitan, https://en.wikipedia.org/wiki/Pinapaitan"
-  },
-  {
-    "id": "pochero",
-    "name": "Pochero",
-    "name_variations": [],
-    "description": "A beef/pork soup stew, usually nilagang baka, cooked with tomato sauce and pork and beans",
-    "cuisine": "Philippine",
-    "category": "stew",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Puchero",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Puchero",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Puchero, https://en.wikipedia.org/wiki/Puchero"
-  },
-  {
     "id": "sinanglaw",
     "name": "Sinanglaw",
     "name_variations": [],
@@ -206469,10 +205967,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pinapaitan, an article on a related Filipino stew that does not name sinanglaw. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pinapaitan, https://en.wikipedia.org/wiki/Pinapaitan"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Pinapaitan, an article on a related Filipino stew that does not name sinanglaw. It is not an article about this dish."
   },
   {
     "id": "sinigang",
@@ -206597,36 +206095,6 @@
     "authenticity_basis": "Wikipedia: Tinola, https://en.wikipedia.org/wiki/Tinola"
   },
   {
-    "id": "pancit-lomi",
-    "name": "Pancit lomi",
-    "name_variations": [],
-    "description": "A Chinese-Filipino dish made with a variety of thick fresh egg noodles of about a quarter of an inch in diameter",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lomi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lomi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lomi, https://en.wikipedia.org/wiki/Lomi"
-  },
-  {
     "id": "misua",
     "name": "Misua",
     "name_variations": [],
@@ -206681,10 +206149,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pancit, a general article on Filipino noodle dishes. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pancit, https://en.wikipedia.org/wiki/Pancit"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Pancit, a general article on Filipino noodle dishes. It is not an article about this dish."
   },
   {
     "id": "pancit-canton",
@@ -206711,10 +206179,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pancit, a general article on Filipino noodle dishes. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pancit, https://en.wikipedia.org/wiki/Pancit"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Pancit, a general article on Filipino noodle dishes. It is not an article about this dish."
   },
   {
     "id": "pancit-bihon-guisado",
@@ -206872,70 +206340,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pancit, a general article on Filipino noodle dishes. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pancit, https://en.wikipedia.org/wiki/Pancit"
-  },
-  {
-    "id": "sotanghon",
-    "name": "Sotanghon",
-    "name_variations": [],
-    "description": "A clear chicken soup with vermicelli noodles (sotanghon). ==Vegetables==",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Glass noodles",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Glass_noodles",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Glass noodles, https://en.wikipedia.org/wiki/Glass_noodles"
-  },
-  {
-    "id": "ginisang-monggo",
-    "name": "Ginisang monggo",
-    "name_variations": [],
-    "description": "Sauteed mung / mongo beans in onions and tomatoes. Variants can include the addition of coconut milk, dried fish, chicken, thinly sliced pork, or vegetables such as kangkong (water spinach), langka (jackfruit), and malunggay (moringa)",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ginisang munggo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ginisang_munggo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ginisang munggo, https://en.wikipedia.org/wiki/Ginisang_munggo"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Pancit, a general article on Filipino noodle dishes. It is not an article about this dish."
   },
   {
     "id": "kinilnat",
@@ -207120,36 +206528,6 @@
     "authenticity_basis": "Wikipedia: Silog, https://en.wikipedia.org/wiki/Silog"
   },
   {
-    "id": "longganisa",
-    "name": "Longganisa",
-    "name_variations": [],
-    "description": "A pork sausage similar to a chorizo. It has its own regional variants such as Longganisang Ilocano and Longganisang Lucban of the Ilocos Province and of the City of Lucban, Quezon, respectively, that is made with much garlic, and Sweet Chorizo of Cebu which is similar to",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Longaniza",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Longaniza",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Longaniza, https://en.wikipedia.org/wiki/Longaniza"
-  },
-  {
     "id": "tinapa",
     "name": "Tinapa",
     "name_variations": [],
@@ -207300,66 +206678,6 @@
     "authenticity_basis": "Wikipedia: Binalot, https://en.wikipedia.org/wiki/Binalot"
   },
   {
-    "id": "chicharon",
-    "name": "Chicharon",
-    "name_variations": [],
-    "description": "Primarily refers to fried pork rinds. It is also made from chicken, mutton, beef, fish and fish skin and innards",
-    "cuisine": "Philippine",
-    "category": "snack",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chicharrón",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chicharr%C3%B3n",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chicharrón, https://en.wikipedia.org/wiki/Chicharr%C3%B3n"
-  },
-  {
-    "id": "fishballs",
-    "name": "Fishballs",
-    "name_variations": [],
-    "description": "A common street food most often made from the meat of cuttlefish or pollock and served with a sweet and spicy sauce or with a thick dark brown sweet and sour sauce",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fish ball",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Fish_ball",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fish ball, https://en.wikipedia.org/wiki/Fish_ball"
-  },
-  {
     "id": "isaw",
     "name": "Isaw",
     "name_variations": [],
@@ -207384,10 +206702,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Filipino barbecue, an article on Filipino skewers in general that does not name isaw. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Filipino barbecue, https://en.wikipedia.org/wiki/Filipino_barbecue"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Filipino barbecue, an article on Filipino skewers in general that does not name isaw. It is not an article about this dish."
   },
   {
     "id": "patupat-or-puso",
@@ -207450,36 +206768,6 @@
     "authenticity_basis": "Wikipedia: Pinikpikan, https://en.wikipedia.org/wiki/Pinikpikan"
   },
   {
-    "id": "siomai",
-    "name": "Siomai",
-    "name_variations": [],
-    "description": "Ground pork, beef, and shrimp, among others, combined with extenders like green peas, carrots and the like which is then wrapped in wonton wrappers",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Shumai",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Shumai",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shumai, https://en.wikipedia.org/wiki/Shumai"
-  },
-  {
     "id": "siopao",
     "name": "Siopao",
     "name_variations": [],
@@ -207538,36 +206826,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tokneneng, https://en.wikipedia.org/wiki/Tokneneng"
-  },
-  {
-    "id": "tokwa-at-baboy",
-    "name": "Tokwa at baboy",
-    "name_variations": [],
-    "description": "A bean curd (tokwa is Filipino for tofu, from Lan-nang) and pork dish. Usually serving as an appetizer or for pulutan. Also served with Lugaw. It is a type of kinilaw. ==Bread and pastries==",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tokwa't baboy",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tokwa%27t_baboy",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tokwa't baboy, https://en.wikipedia.org/wiki/Tokwa%27t_baboy"
   },
   {
     "id": "buchi",
@@ -207654,10 +206912,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Barquillo, an article on the parent Spanish wafer. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barquillo, https://en.wikipedia.org/wiki/Barquillo"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Barquillo, an article on the parent Spanish wafer. It is not an article about this dish."
   },
   {
     "id": "coconut-jam",
@@ -207810,36 +207068,6 @@
     "authenticity_basis": "Wikipedia: Bagoong monamon, https://en.wikipedia.org/wiki/Bagoong_monamon"
   },
   {
-    "id": "bagoong-terong",
-    "name": "Bagoong terong",
-    "name_variations": [],
-    "description": "It is made by salting and fermenting the bonnet mouth fish. This bagoong is coarser than Bagoong monamon, and contains fragments of the salted and fermented fish",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bagoong",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bagoong",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bagoong, https://en.wikipedia.org/wiki/Bagoong"
-  },
-  {
     "id": "banana-ketchup",
     "name": "Banana ketchup",
     "name_variations": [],
@@ -207868,36 +207096,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Banana ketchup, https://en.wikipedia.org/wiki/Banana_ketchup"
-  },
-  {
-    "id": "lechon-sauce",
-    "name": "Lechon sauce",
-    "name_variations": [],
-    "description": "Also known as liver sauce or breadcrumb sauce made out of ground liver or liver pâté, vinegar, sugar, and spices. A sweet, tangy light-brown sauce used in roasts and the pork dish called lechon",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liver spread",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Liver_spread",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liver spread, https://en.wikipedia.org/wiki/Liver_spread"
   },
   {
     "id": "oyster-sauce",
@@ -208084,36 +207282,6 @@
     "authenticity_basis": "Wikipedia: Basi, https://en.wikipedia.org/wiki/Basi"
   },
   {
-    "id": "buko-juice",
-    "name": "Buko juice",
-    "name_variations": [],
-    "description": "Coconut water. The water inside a coconut",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Coconut water",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Coconut_water",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coconut water, https://en.wikipedia.org/wiki/Coconut_water"
-  },
-  {
     "id": "tapuy",
     "name": "Tapuy",
     "name_variations": [],
@@ -208202,36 +207370,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Philippine dishes, https://en.wikipedia.org/wiki/List_of_Philippine_dishes"
-  },
-  {
-    "id": "bangus",
-    "name": "Bangus",
-    "name_variations": [],
-    "description": "Generally considered the national fish of the Philippines. Popular dishes include daing na bangus, rellenong bangus, and sinigang na bangus",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Milkfish",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Milkfish",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Milkfish, https://en.wikipedia.org/wiki/Milkfish"
   },
   {
     "id": "batuan",
@@ -208384,36 +207522,6 @@
     "authenticity_basis": "Wikipedia: Calabaza, https://en.wikipedia.org/wiki/Calabaza"
   },
   {
-    "id": "calamansi",
-    "name": "Calamansi",
-    "name_variations": [],
-    "description": "Used in various condiments, beverages, dishes, marinades, and preserves",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Calamansi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Calamansi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Calamansi, https://en.wikipedia.org/wiki/Calamansi"
-  },
-  {
     "id": "gabi",
     "name": "Gabi",
     "name_variations": [],
@@ -208442,36 +207550,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gabi, https://en.wikipedia.org/wiki/Gabi"
-  },
-  {
-    "id": "kalamansi",
-    "name": "Kalamansi",
-    "name_variations": [],
-    "description": "120px",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Calamansi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Calamansi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Calamansi, https://en.wikipedia.org/wiki/Calamansi"
   },
   {
     "id": "kamoteng-kahoy",
@@ -208545,36 +207623,6 @@
     "authenticity_basis": "Wikipedia list: List of Philippine dishes, https://en.wikipedia.org/wiki/List_of_Philippine_dishes Wikidata: https://www.wikidata.org/wiki/Q61379743"
   },
   {
-    "id": "kangkong",
-    "name": "Kangkong",
-    "name_variations": [],
-    "description": "A semi-aquatic tropical plant grown as a leaf vegetable",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ipomoea aquatica",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ipomoea_aquatica",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ipomoea aquatica, https://en.wikipedia.org/wiki/Ipomoea_aquatica"
-  },
-  {
     "id": "kesong-puti",
     "name": "Kesong puti",
     "name_variations": [],
@@ -208603,126 +207651,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kesong puti, https://en.wikipedia.org/wiki/Kesong_puti"
-  },
-  {
-    "id": "katuray",
-    "name": "Katuray",
-    "name_variations": [],
-    "description": "Flower",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sesbania grandiflora",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sesbania_grandiflora",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sesbania grandiflora, https://en.wikipedia.org/wiki/Sesbania_grandiflora"
-  },
-  {
-    "id": "kinampay",
-    "name": "Kinampay",
-    "name_variations": [],
-    "description": "A specific variety of ube which is found mostly in Bohol, Philippines",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dioscorea alata",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dioscorea_alata",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dioscorea alata, https://en.wikipedia.org/wiki/Dioscorea_alata"
-  },
-  {
-    "id": "kundol",
-    "name": "Kundol",
-    "name_variations": [],
-    "description": "Vegetable",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Wax gourd",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wax_gourd",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wax gourd, https://en.wikipedia.org/wiki/Wax_gourd"
-  },
-  {
-    "id": "labanos",
-    "name": "Labanos",
-    "name_variations": [],
-    "description": "Vegetable",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Daikon",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Daikon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Daikon, https://en.wikipedia.org/wiki/Daikon"
   },
   {
     "id": "lapu-lapu",
@@ -208755,66 +207683,6 @@
     "authenticity_basis": "Wikipedia: Lapulapu, https://en.wikipedia.org/wiki/Lapulapu"
   },
   {
-    "id": "luya",
-    "name": "Luya",
-    "name_variations": [],
-    "description": "120px",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Luya province",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Luya_province",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Luya province, https://en.wikipedia.org/wiki/Luya_province"
-  },
-  {
-    "id": "malunggay",
-    "name": "Malunggay",
-    "name_variations": [],
-    "description": "Vegetable",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Moringa oleifera",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Moringa_oleifera",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Moringa oleifera, https://en.wikipedia.org/wiki/Moringa_oleifera"
-  },
-  {
     "id": "mangga",
     "name": "Mangga",
     "name_variations": [],
@@ -208843,36 +207711,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Philippine dishes, https://en.wikipedia.org/wiki/List_of_Philippine_dishes"
-  },
-  {
-    "id": "monggo",
-    "name": "Monggo",
-    "name_variations": [],
-    "description": "120px",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mung bean",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mung_bean",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mung bean, https://en.wikipedia.org/wiki/Mung_bean"
   },
   {
     "id": "paminta",
@@ -208935,36 +207773,6 @@
     "authenticity_basis": "Wikipedia: Patola, https://en.wikipedia.org/wiki/Patola"
   },
   {
-    "id": "pechay",
-    "name": "Pechay",
-    "name_variations": [],
-    "description": "Vegetable",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bok choy",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bok_choy",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bok choy, https://en.wikipedia.org/wiki/Bok_choy"
-  },
-  {
     "id": "pechay-wombok",
     "name": "Pechay wombok",
     "name_variations": [],
@@ -208993,36 +207801,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Philippine dishes, https://en.wikipedia.org/wiki/List_of_Philippine_dishes"
-  },
-  {
-    "id": "pili-nut",
-    "name": "Pili Nut",
-    "name_variations": [],
-    "description": "A type of nut belonging to the genus Canarium. Mostly used in desserts, the edible nut is cultivated only in the Philippines",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Canarium ovatum",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Canarium_ovatum",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Canarium ovatum, https://en.wikipedia.org/wiki/Canarium_ovatum"
   },
   {
     "id": "puso-ng-saging",
@@ -209096,36 +207874,6 @@
     "authenticity_basis": "Wikipedia list: List of Philippine dishes, https://en.wikipedia.org/wiki/List_of_Philippine_dishes Wikidata: https://www.wikidata.org/wiki/Q35051"
   },
   {
-    "id": "sayote",
-    "name": "Sayote",
-    "name_variations": [],
-    "description": "Vegetable",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chayote",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chayote",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chayote, https://en.wikipedia.org/wiki/Chayote"
-  },
-  {
     "id": "sibuyas",
     "name": "Sibuyas",
     "name_variations": [],
@@ -209184,66 +207932,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Siling labuyo, https://en.wikipedia.org/wiki/Siling_labuyo"
-  },
-  {
-    "id": "siling-mahaba",
-    "name": "Siling mahaba",
-    "name_variations": [],
-    "description": "Tagalog Americano Bangset",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Siling haba",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Siling_haba",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Siling haba, https://en.wikipedia.org/wiki/Siling_haba"
-  },
-  {
-    "id": "singkamas",
-    "name": "Singkamas",
-    "name_variations": [],
-    "description": "Sometimes eaten raw and dipped in salt",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pachyrhizus erosus",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pachyrhizus_erosus",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pachyrhizus erosus, https://en.wikipedia.org/wiki/Pachyrhizus_erosus"
   },
   {
     "id": "sitaw",
@@ -209317,36 +208005,6 @@
     "authenticity_basis": "Wikipedia list: List of Philippine dishes, https://en.wikipedia.org/wiki/List_of_Philippine_dishes"
   },
   {
-    "id": "tabon-tabon",
-    "name": "Tabon-tabon",
-    "name_variations": [],
-    "description": "A type of fruit used as souring agent and antiseptic in local dishes especially Kinilaw. Records show that ancient Filipinos used this already as an ingredient predating Spanish colonization",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Atuna excelsa subsp. racemosa",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Atuna_excelsa_subsp._racemosa",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Atuna excelsa subsp. racemosa, https://en.wikipedia.org/wiki/Atuna_excelsa_subsp._racemosa"
-  },
-  {
     "id": "talong",
     "name": "Talong",
     "name_variations": [],
@@ -209377,96 +208035,6 @@
     "authenticity_basis": "Wikipedia list: List of musical groups from Estonia, https://en.wikipedia.org/wiki/List_of_musical_groups_from_Estonia"
   },
   {
-    "id": "tausi",
-    "name": "Tausi",
-    "name_variations": [],
-    "description": "Usually sold in cans",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Douchi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Douchi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Douchi, https://en.wikipedia.org/wiki/Douchi"
-  },
-  {
-    "id": "togue",
-    "name": "Togue",
-    "name_variations": [],
-    "description": "120px",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lake trout",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lake_trout",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lake trout, https://en.wikipedia.org/wiki/Lake_trout"
-  },
-  {
-    "id": "ube",
-    "name": "Ube",
-    "name_variations": [],
-    "description": "Root crop",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dioscorea alata",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dioscorea_alata",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dioscorea alata, https://en.wikipedia.org/wiki/Dioscorea_alata"
-  },
-  {
     "id": "wansoy",
     "name": "Wansoy",
     "name_variations": [],
@@ -209495,36 +208063,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Philippine dishes, https://en.wikipedia.org/wiki/List_of_Philippine_dishes"
-  },
-  {
-    "id": "andruty-kaliskie",
-    "name": "Andruty kaliskie",
-    "name_variations": [],
-    "description": "Light sweet, flat waffles",
-    "cuisine": "Polish",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kalisz andruts",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kalisz_andruts",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Polish desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kalisz andruts, https://en.wikipedia.org/wiki/Kalisz_andruts"
   },
   {
     "id": "babka-baba",
@@ -209581,40 +208119,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Polish desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Budyń, Kuyavian-Pomeranian Voivodeship, an article on a village. It is not an article about this dish.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Budyń, Kuyavian-Pomeranian Voivodeship, https://en.wikipedia.org/wiki/Budy%C5%84,_Kuyavian-Pomeranian_Voivodeship"
-  },
-  {
-    "id": "cha-ka",
-    "name": "Chałka",
-    "name_variations": [],
-    "description": "Sweet white wheat bread from Jewish cuisine",
-    "cuisine": "Polish",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Challah",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Challah",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Polish desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Challah, https://en.wikipedia.org/wiki/Challah"
+    "authenticity_score": 2,
+    "authenticity_basis": "The only opened page is Budyń, Kuyavian-Pomeranian Voivodeship, an article on a village. It is not an article about this dish."
   },
   {
     "id": "chocolate-covered-prune",
@@ -209645,66 +208153,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chocolate-covered prune, https://en.wikipedia.org/wiki/Chocolate-covered_prune"
-  },
-  {
-    "id": "ciep-e-lody",
-    "name": "Ciepłe lody",
-    "name_variations": [],
-    "description": "Waffle cone filled with very sweet egg white mousse, sometimes topped with chocolate",
-    "cuisine": "Polish",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Warm ice cream",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Warm_ice_cream",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Polish desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Warm ice cream, https://en.wikipedia.org/wiki/Warm_ice_cream"
-  },
-  {
-    "id": "faworki",
-    "name": "Faworki",
-    "name_variations": [],
-    "description": "Angel wings",
-    "cuisine": "Polish",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Angel wings",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Angel_wings",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Polish desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Angel wings, https://en.wikipedia.org/wiki/Angel_wings"
   },
   {
     "id": "karpatka",
@@ -209765,36 +208213,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kogel mogel, https://en.wikipedia.org/wiki/Kogel_mogel"
-  },
-  {
-    "id": "ko-acz",
-    "name": "Kołacz",
-    "name_variations": [],
-    "description": "A traditional Polish pastry, originally a wedding cake",
-    "cuisine": "Polish",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kolach (bread)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kolach_(bread)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Polish desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kolach (bread), https://en.wikipedia.org/wiki/Kolach_(bread)"
   },
   {
     "id": "krowki",
@@ -210138,36 +208556,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Racuchy, https://en.wikipedia.org/wiki/Racuchy"
-  },
-  {
-    "id": "rogal-swietomarcinski",
-    "name": "Rogal świętomarciński",
-    "name_variations": [],
-    "description": "Croissant stuffed with white poppy seeds, traditionally prepared in Poznań on the occasion of Saint Martin's Day",
-    "cuisine": "Polish",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "St. Martin's croissant",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/St._Martin%27s_croissant",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Polish desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Polish desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: St. Martin's croissant, https://en.wikipedia.org/wiki/St._Martin%27s_croissant"
   },
   {
     "id": "ruchanki",
@@ -223339,43 +221727,14 @@
     "authenticity_basis": "Wikipedia: Fish finger, https://en.wikipedia.org/wiki/Fish_finger"
   },
   {
-    "id": "chayote",
-    "name": "chayote",
-    "name_variations": [],
-    "description": "rowspan=\"5\" |Mixed vegetables and meat",
-    "cuisine": "Sino-Mauritian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chayote",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chayote",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Sino-Mauritian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Sino-Mauritian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chayote, https://en.wikipedia.org/wiki/Chayote"
-  },
-  {
     "id": "shumai",
     "name": "Shumai",
     "name_variations": [
-      "Siu mai"
+      "Siu mai",
+      "Siomai"
     ],
     "description": "Typically contains prawn, pork, or chicken, but can be vegetarian",
-    "cuisine": "Sino-Mauritian",
+    "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -223417,10 +221776,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Sino-Mauritian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Siu mai (siu-mai) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Sino-Mauritian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Siu mai (siu-mai) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Shumai, https://en.wikipedia.org/wiki/Shumai. The dish's own page calls it a traditional Chinese dumpling. The record was marked Sino-Mauritian. The page calls it Chinese. The folded record siomai was marked Philippine. Folded in Siomai (siomai) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shumai, https://en.wikipedia.org/wiki/Shumai"
+    "authenticity_basis": "Wikipedia: Shumai, https://en.wikipedia.org/wiki/Shumai. The dish's own page calls it a traditional Chinese dumpling."
   },
   {
     "id": "silken-tofu",
@@ -224680,36 +223039,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bibikkan, https://en.wikipedia.org/wiki/Bibikkan"
-  },
-  {
-    "id": "green-gram",
-    "name": "Green Gram",
-    "name_variations": [],
-    "description": "A popular Sinhalese sweet fried in oil often used at cultural events",
-    "cuisine": "Sri Lankan",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mung bean",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mung_bean",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Sri Lankan sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Sri Lankan sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mung bean, https://en.wikipedia.org/wiki/Mung_bean"
   },
   {
     "id": "kalu-dodol",
@@ -228312,36 +226641,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pad see ew, https://en.wikipedia.org/wiki/Pad_see_ew"
-  },
-  {
-    "id": "glass-noodles",
-    "name": "glass noodles",
-    "name_variations": [],
-    "description": "Glass noodles are stir-fried with egg and vegetables, and a variety of ingredients such as meat, seafood, or with vegetarian alternatives",
-    "cuisine": "Thai",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Glass noodles",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Glass_noodles",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Thai dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Thai dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Glass noodles, https://en.wikipedia.org/wiki/Glass_noodles"
   },
   {
     "id": "yum-kanom-jeen",
@@ -260538,7 +258837,9 @@
   {
     "id": "halabos",
     "name": "Halabos",
-    "name_variations": [],
+    "name_variations": [
+      "Halabos na hipon"
+    ],
     "description": "Filipino crabs (or other crustaceans) cooked in saltwater with spices",
     "cuisine": "Philippine",
     "category": "Unspecified",
@@ -260571,10 +258872,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of crab dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of crab dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Halabos, https://en.wikipedia.org/wiki/Halabos. The dish's own page calls it a Filipino way of cooking shrimp, crab or other crustaceans. Folded in Halabos na hipon (halabos-na-hipon) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Halabos, https://en.wikipedia.org/wiki/Halabos"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Halabos, https://en.wikipedia.org/wiki/Halabos. The dish's own page calls it a Filipino way of cooking shrimp, crab or other crustaceans."
   },
   {
     "id": "inulukan",
@@ -272009,7 +270310,9 @@
   {
     "id": "ensaimada",
     "name": "Ensaïmada",
-    "name_variations": [],
+    "name_variations": [
+      "Ensaymada"
+    ],
     "description": "The ensaïmada is a bread product from Mallorca, Balearic Islands, Spain, commonly found in southwestern Europe, Latin America and the Philippines. The ensaïmada de Mallorca is made with strong flour, water, sugar, eggs, mother dough and a kind of reduced pork lard (called saïm in Catalan) which gives the bread its name. The handmade character of the product makes it difficult to give an exact formula, so scales have been established defining the proportion of each...",
     "cuisine": "Balearic",
     "category": "dessert",
@@ -272042,10 +270345,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ensaïmada, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ensaïmada, https://en.wikipedia.org/wiki/Ensa%C3%AFmada. The dish's own page was opened. It names Mallorca and says the bread is found in southwestern Europe, Latin America and the Philippines, so the score stays 3. Folded in Ensaymada (ensaymada) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ensaïmada, https://en.wikipedia.org/wiki/Ensa%C3%AFmada"
+    "authenticity_basis": "Wikipedia: Ensaïmada, https://en.wikipedia.org/wiki/Ensa%C3%AFmada. The dish's own page was opened. It names Mallorca and says the bread is found in southwestern Europe, Latin America and the Philippines, so the score stays 3.",
+    "name_line": "Named for saïm, the reduced pork lard in the dough."
   },
   {
     "id": "fig-roll",
@@ -311827,9 +310131,11 @@
   {
     "id": "st-martin-s-croissant",
     "name": "St. Martin's croissant",
-    "name_variations": [],
+    "name_variations": [
+      "Rogal świętomarciński"
+    ],
     "description": "Poznań, Poland",
-    "cuisine": "poppy seed pastries and",
+    "cuisine": "Polish",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -311847,12 +310153,24 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of poppy seed pastries and dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Rogal świętomarciński",
+        "author": "",
+        "year": "",
+        "url": "https://pl.wikipedia.org/wiki/Rogal_%C5%9Bwi%C4%99tomarci%C5%84ski",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of poppy seed pastries and dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of poppy seed pastries and dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: St. Martin's croissant, opened 2026-12-05. Rechecked 2026-12-05: score 4 to 5. Polish Wikipedia: Rogal świętomarciński, https://pl.wikipedia.org/wiki/Rogal_%C5%9Bwi%C4%99tomarci%C5%84ski. The dish's own page in its own language says it is traditionally made in Poznań and Greater Poland for St. Martin's Day. Folded in Rogal świętomarciński (rogal-swietomarcinski) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: St. Martin's croissant, https://en.wikipedia.org/wiki/St._Martin%27s_croissant"
+    "authenticity_score": 5,
+    "authenticity_basis": "Polish Wikipedia: Rogal świętomarciński, https://pl.wikipedia.org/wiki/Rogal_%C5%9Bwi%C4%99tomarci%C5%84ski. The dish's own page in its own language says it is traditionally made in Poznań and Greater Poland for St. Martin's Day.",
+    "name_line": "Named for St. Martin's Day, 11 November, when it is baked in Poznań."
   },
   {
     "id": "sanwin-makin",
@@ -313493,9 +311811,11 @@
   {
     "id": "nilaga",
     "name": "Nilaga",
-    "name_variations": [],
+    "name_variations": [
+      "Nilagang baka"
+    ],
     "description": "A soup made of meat (usually beef or pork), potatoes, carrots, and cabbage, occasionally also with string beans and plantains",
-    "cuisine": "Unspecified",
+    "cuisine": "Philippine",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -313515,10 +311835,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of potato dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of potato dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of potato dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Nilaga, https://en.wikipedia.org/wiki/Nilaga. The dish's own page calls it a traditional meat stew or soup from the Philippines. Folded in Nilagang baka (nilagang-baka) on 2026-12-05: the page names nilagang baka as the beef version of nilaga.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Nilaga, https://en.wikipedia.org/wiki/Nilaga"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Nilaga, https://en.wikipedia.org/wiki/Nilaga. The dish's own page calls it a traditional meat stew or soup from the Philippines."
   },
   {
     "id": "papas-chorreadas",
@@ -380932,9 +379252,11 @@
   {
     "id": "lomi",
     "name": "Lomi",
-    "name_variations": [],
+    "name_variations": [
+      "Pancit lomi"
+    ],
     "description": "Lomi or pancit lomi (Hokkien Chinese: 滷麵 / 扁食滷麵; Pe̍h-ōe-jī: ló͘-mī / pán-si̍t ló͘-mī) is a Filipino dish made with a variety of thick fresh egg noodles of about a quarter of an inch in diameter, soaked in lye water to give it more texture. Because of its popularity at least in the eastern part of Batangas, there are as many styles of cooking lomi as there are eateries, panciterias or restaurants offering the dish. Variations in recipes and quality are therefore very common.",
-    "cuisine": "Unspecified",
+    "cuisine": "Philippine",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -380954,10 +379276,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Noodle soups. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Noodle soups. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Lomi, https://en.wikipedia.org/wiki/Lomi. The dish's own page calls it a Filipino dish. Folded in Pancit lomi (pancit-lomi) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Lomi, https://en.wikipedia.org/wiki/Lomi"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Lomi, https://en.wikipedia.org/wiki/Lomi. The dish's own page calls it a Filipino dish."
   },
   {
     "id": "mie-aceh",
@@ -381509,7 +379831,9 @@
   {
     "id": "pinapaitan",
     "name": "Pinapaitan",
-    "name_variations": [],
+    "name_variations": [
+      "Papaitan"
+    ],
     "description": "Pinapaitan, also known as papaítan or sangkutsar, is a Filipino stew characterized by its distinctive bitter, savory, and slightly sour flavor with a rich, earthy profile. It is traditionally prepared using ginger, meat and offal such as the liver, heart, kidneys, and intestines of goat, cow, or carabao. The dish’s signature bitterness comes from bile, chyme, or cud extracted from the gallbladder of these animals; in some preparations, traces of bile may also be present...",
     "cuisine": "Philippine",
     "category": "soup",
@@ -381542,10 +379866,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Offal soups. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Offal soups. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pinapaitan, https://en.wikipedia.org/wiki/Pinapaitan. The dish's own page calls it a Filipino stew. Folded in Papaitan (papaitan) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pinapaitan, https://en.wikipedia.org/wiki/Pinapaitan"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Pinapaitan, https://en.wikipedia.org/wiki/Pinapaitan. The dish's own page calls it a Filipino stew."
   },
   {
     "id": "soup-number-five",
@@ -429057,7 +427381,9 @@
   {
     "id": "kalisz-andruts",
     "name": "Kalisz andruts",
-    "name_variations": [],
+    "name_variations": [
+      "Andruty kaliskie"
+    ],
     "description": "The Kalisz andruts (Polish: andruty kaliskie), also simply known as andruts (Polish: andruty), is lightly sweet, flat wafers first recorded to be baked at the beginning of the nineteenth-century in Kalisz and the Kalisz Region. Since 9 December 2005 andruts are enlisted on the list of traditional produce by the Ministry of Agriculture and Rural Development. Since 21 April 2009 andruty kaliskie have been placed on the European Union's Geographical Indications and...",
     "cuisine": "Polish",
     "category": "Unspecified",
@@ -429077,12 +427403,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Polish cuisine."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Andruty kaliskie",
+        "author": "",
+        "year": "",
+        "url": "https://pl.wikipedia.org/wiki/Andruty_kaliskie",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Polish cuisine.",
+    "source_notes": "Bare expansion from opened category Category:Polish cuisine. Rechecked 2026-12-05: score 4 to 5. Polish Wikipedia: Andruty kaliskie, https://pl.wikipedia.org/wiki/Andruty_kaliskie. The dish's own page in its own language says the wafers have been baked in Kalisz since the early 1800s and are on the Polish traditional products list. Folded in Andruty kaliskie (andruty-kaliskie) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kalisz andruts, https://en.wikipedia.org/wiki/Kalisz_andruts"
+    "authenticity_score": 5,
+    "authenticity_basis": "Polish Wikipedia: Andruty kaliskie, https://pl.wikipedia.org/wiki/Andruty_kaliskie. The dish's own page in its own language says the wafers have been baked in Kalisz since the early 1800s and are on the Polish traditional products list."
   },
   {
     "id": "kapusta-kiszona",
@@ -451016,36 +449353,6 @@
     "authenticity_basis": "Wikipedia: Dinamita, https://en.wikipedia.org/wiki/Dinamita"
   },
   {
-    "id": "dioscorea-alata",
-    "name": "Dioscorea alata",
-    "name_variations": [],
-    "description": "Dioscorea alata – also called ube, ubi, uwhi, purple yam, winged yam, or greater yam, among many other names – is a species of yam (a tuber). The tubers are usually a vivid violet-purple to bright lavender (hence the common name), but some range from creamy-white to plain white. Although it is sometimes confused with taro and the Okinawa sweet potato beniimo (紅芋) (Ipomoea batatas 'Ayamurasaki'), D. alata is also grown in Okinawa. Its origins are in the Asian and Oceanian...",
-    "cuisine": "Filipino",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Dioscorea alata",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Dioscorea_alata",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Filipino cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Filipino cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dioscorea alata, https://en.wikipedia.org/wiki/Dioscorea_alata"
-  },
-  {
     "id": "double-dead-meat",
     "name": "Double-dead meat",
     "name_variations": [],
@@ -451168,7 +449475,9 @@
   {
     "id": "ginisang-munggo",
     "name": "Ginisang munggo",
-    "name_variations": [],
+    "name_variations": [
+      "Ginisang monggo"
+    ],
     "description": "Ginisang munggo is a Filipino savory mung bean soup. It is made with mung beans, garlic, tomatoes, onions, various vegetables, and patis (fish sauce). It is cooked with pork, tinapa (smoked fish), daing (dried fish), or other seafood and meat. It is also commonly garnished with chicharon. The name means \"sauteed mung bean\", though the dish ends up being a soup. The name is in reference to the first step of the cooking process where the spices and the secondary ingredients...",
     "cuisine": "Filipino",
     "category": "Unspecified",
@@ -451190,10 +449499,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Filipino cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Filipino cuisine.",
+    "source_notes": "Bare expansion from opened category Category:Filipino cuisine. Name line from the etymology on Wikipedia: Ginisang munggo, opened 2026-12-05. Folded in Ginisang monggo (ginisang-monggo) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ginisang munggo, https://en.wikipedia.org/wiki/Ginisang_munggo"
+    "authenticity_basis": "Wikipedia: Ginisang munggo, https://en.wikipedia.org/wiki/Ginisang_munggo",
+    "name_line": "Sautéed mung bean, though the dish ends up a soup."
   },
   {
     "id": "kamayan",
@@ -451314,36 +449624,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Leiopotherapon plumbeus, https://en.wikipedia.org/wiki/Leiopotherapon_plumbeus"
-  },
-  {
-    "id": "liver-spread",
-    "name": "Liver spread",
-    "name_variations": [],
-    "description": "Liver spread is a Filipino canned spread product made from pureed pork, beef, or chicken liver mixed with cereal and/or offal, similar to the French pâté and German liverwurst. Liver spread is usually eaten as a filling for sandwich bread and an accompaniment to crackers, but it is also used as an ingredient in dishes like lechon sauce and the Tagalog version of paksiw na lechon. It is also used in some households as an ingredient in dishes like caldereta and Filipino...",
-    "cuisine": "Filipino",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Liver spread",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Liver_spread",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Filipino cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Filipino cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liver spread, https://en.wikipedia.org/wiki/Liver_spread"
   },
   {
     "id": "lumpiang-adobo",
@@ -451584,36 +449864,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Masareal, https://en.wikipedia.org/wiki/Masareal"
-  },
-  {
-    "id": "milkfish",
-    "name": "Milkfish",
-    "name_variations": [],
-    "description": "The milkfish (Chanos chanos) is a widespread species of ray-finned fish found throughout the Indo-Pacific. It is the sole living species in the family Chanidae, and the only living member of the genus Chanos. The repeating scientific name (tautonym) is from Greek khanos (χάνος 'mouth'). They are grouped in the order Gonorhynchiformes and are most closely related to the Ostariophysi—freshwater fishes such as carps, catfish, and loaches. The species has many common names....",
-    "cuisine": "Filipino",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Milkfish",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Milkfish",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Filipino cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Filipino cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Milkfish, https://en.wikipedia.org/wiki/Milkfish"
   },
   {
     "id": "morning-sun-eatery",
@@ -451884,36 +450134,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Varieties of sambal, https://en.wikipedia.org/wiki/Varieties_of_sambal"
-  },
-  {
-    "id": "wax-gourd",
-    "name": "Wax gourd",
-    "name_variations": [],
-    "description": "Benincasa hispida, the wax gourd, also called ash gourd, white gourd, winter gourd, winter melon, tallow gourd, ash pumpkin, dongah or Chinese preserving melon, is a species of gourd. The wax gourd is native to South and Southeast Asia. It is grown, especially in Asia, for its very large fruit, eaten as a vegetable when mature. One variety of the plant, called chi qua (Benincasa hispida var. chieh-qua), is commonly used in Asian cuisine.",
-    "cuisine": "Filipino",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Wax gourd",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Wax_gourd",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Filipino cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Filipino cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wax gourd, https://en.wikipedia.org/wiki/Wax_gourd"
   },
   {
     "id": "chaiwala",
@@ -460250,36 +458470,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Opuntia matudae, https://en.wikipedia.org/wiki/Opuntia_matudae"
-  },
-  {
-    "id": "pachyrhizus-erosus",
-    "name": "Pachyrhizus erosus",
-    "name_variations": [],
-    "description": "Pachyrhizus erosus, commonly known as jícama ( or ; Spanish: jícama [ˈxikama] ; from Nahuatl languages: xīcamatl [ʃiːˈkamatɬ]) or Mexican turnip, is a native Mesoamerican vine, although the name jícama most commonly refers to the plant's edible tuberous root. It is in the pea family (Fabaceae). Pachyrhizus tuberosus and Pachyrhizus ahipa are the other two cultivated species in the genus. The naming of this group of edible plants can sometimes be confusing, with much...",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pachyrhizus erosus",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pachyrhizus_erosus",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Mexican cuisine."
-      }
-    ],
-    "source_notes": "Bare expansion from opened category Category:Mexican cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pachyrhizus erosus, https://en.wikipedia.org/wiki/Pachyrhizus_erosus"
   },
   {
     "id": "piib",
@@ -483357,9 +481547,11 @@
   {
     "id": "mais-con-yelo",
     "name": "Mais con yelo",
-    "name_variations": [],
+    "name_variations": [
+      "Maíz con hielo"
+    ],
     "description": "Mais con yelo (from Spanish maíz con hielo, meaning \"corn with ice\") is a shaved ice dessert from the Philippines made with boiled corn kernels, sugar, and milk.",
-    "cuisine": "Unspecified",
+    "cuisine": "Philippine",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -483379,10 +481571,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Desserts. Name line from the etymology on Wikipedia: Mais con yelo, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Mais con yelo, https://en.wikipedia.org/wiki/Mais_con_yelo. The dish's own page calls it a shaved ice dessert from the Philippines. Folded in Maíz con hielo (maiz-con-hielo) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mais con yelo, https://en.wikipedia.org/wiki/Mais_con_yelo"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Mais con yelo, https://en.wikipedia.org/wiki/Mais_con_yelo. The dish's own page calls it a shaved ice dessert from the Philippines.",
+    "name_line": "From the Spanish maíz con hielo, corn with ice."
   },
   {
     "id": "galle-and-jessen",
@@ -485463,9 +483656,11 @@
   {
     "id": "suspiro-de-limena",
     "name": "Suspiro de limeña",
-    "name_variations": [],
+    "name_variations": [
+      "Suspiro a la limeña"
+    ],
     "description": "Suspiro de limeña or suspiro a la limeña (lit. 'sigh of the lady from Lima') is a dessert of Peruvian gastronomy.",
-    "cuisine": "Unspecified",
+    "cuisine": "Peruvian",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -485483,12 +483678,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Suspiro de limeña",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Suspiro_de_lime%C3%B1a",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Desserts. Rechecked 2026-12-05: score 3 to 5. Spanish Wikipedia: Suspiro de limeña, https://es.wikipedia.org/wiki/Suspiro_de_lime%C3%B1a. The dish's own page in its own language calls it a traditional dessert of Peru, from Lima. Folded in Suspiro a la limeña (suspiro-a-la-limena) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Suspiro de limeña, https://en.wikipedia.org/wiki/Suspiro_de_lime%C3%B1a"
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Suspiro de limeña, https://es.wikipedia.org/wiki/Suspiro_de_lime%C3%B1a. The dish's own page in its own language calls it a traditional dessert of Peru, from Lima."
   },
   {
     "id": "great-american-cookies",
@@ -490550,7 +488756,9 @@
   {
     "id": "pichi-pichi",
     "name": "Pichi-pichi",
-    "name_variations": [],
+    "name_variations": [
+      "Pitsi-pitsî"
+    ],
     "description": "Pichi-pichi, also spelled pitsi-pitsi, is a Filipino dessert made from steamed cassava flour balls mixed with sugar and lye. It is also commonly flavored with pandan leaves. It is served rolled in freshly grated coconut, cheese, or latik (coconut caramel) before serving. The name is believed to have been derived from the Araucanian word pichi meaning \"small\" and was used by Spanish Americans in the 19th century. The dish is associated with the province of Quezon where...",
     "cuisine": "Philippine",
     "category": "dessert",
@@ -490583,10 +488791,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Desserts. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pichi-pichi, https://en.wikipedia.org/wiki/Pichi-pichi. The dish's own page calls it a Filipino dessert. Folded in Pitsi-pitsî (pitsi-pitsi) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pichi-pichi, https://en.wikipedia.org/wiki/Pichi-pichi"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Pichi-pichi, https://en.wikipedia.org/wiki/Pichi-pichi. The dish's own page calls it a Filipino dessert."
   },
   {
     "id": "schmoo-torte",
@@ -493058,9 +491266,11 @@
   {
     "id": "warm-ice-cream",
     "name": "Warm ice cream",
-    "name_variations": [],
+    "name_variations": [
+      "Ciepłe lody"
+    ],
     "description": "Warm ice cream (Polish: ciepłe lody) is a Polish dessert made of egg white-based mousse topped by syrup, chocolate, or other topping, and presented in a waffle cup, resembling soft serve ice cream, and as such giving name to the dessert. It is relatively cheap and high in calories. The Polish weekly Wprost writes that warm ice creams were an invention of nutritionists of the Polish People's Republic, one of ersatz foods, along with Polo-Cockta. Its production was renewed...",
-    "cuisine": "Unspecified",
+    "cuisine": "Polish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -493078,12 +491288,24 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Ciepłe lody",
+        "author": "",
+        "year": "",
+        "url": "https://pl.wikipedia.org/wiki/Ciep%C5%82e_lody",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Desserts. Name line from the etymology on Wikipedia: Warm ice cream, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 5. Polish Wikipedia: Ciepłe lody, https://pl.wikipedia.org/wiki/Ciep%C5%82e_lody. The dish's own page in its own language places it in Polish confectionery. Folded in Ciepłe lody (ciep-e-lody) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Warm ice cream, https://en.wikipedia.org/wiki/Warm_ice_cream"
+    "authenticity_score": 5,
+    "authenticity_basis": "Polish Wikipedia: Ciepłe lody, https://pl.wikipedia.org/wiki/Ciep%C5%82e_lody. The dish's own page in its own language places it in Polish confectionery.",
+    "name_line": "In a wafer cup it looks like soft-serve ice cream, hence the name."
   },
   {
     "id": "miodownik",
@@ -532646,36 +530868,6 @@
     "authenticity_basis": "Wikipedia: Dave's Gourmet, https://en.wikipedia.org/wiki/Dave%27s_Gourmet"
   },
   {
-    "id": "bagoong",
-    "name": "Bagoong",
-    "name_variations": [],
-    "description": "Bagoóng (Tagalog pronunciation: [bɐɡuˈʔoŋ]; buh-goo-ONG) is a Philippine condiment partially or completely made of either fermented fish (bagoóng isdâ) or krill or shrimp paste (bagoóng alamáng) with salt. The fermentation process of bagoóng isdâ also produces fish sauce known as patís. The preparation of bagoóng can vary regionally in the Philippines.",
-    "cuisine": "Unspecified",
-    "category": "sauce",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bagoong",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bagoong",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sauces.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bagoong, https://en.wikipedia.org/wiki/Bagoong"
-  },
-  {
     "id": "hot-sauce",
     "name": "Hot sauce",
     "name_variations": [],
@@ -547841,7 +546033,9 @@
   {
     "id": "tokwa-t-baboy",
     "name": "Tokwa't baboy",
-    "name_variations": [],
+    "name_variations": [
+      "Tokwa at baboy"
+    ],
     "description": "Tokwa't baboy (Tagalog for \"tofu and pork\") is a typical Philippine appetizer. It consists of boiled pork ears and/or pork belly (traditionally favoring pork ears and other cast-off parts) and deep-fried tofu, and is served in a mixture of soy sauce, pork broth, vinegar, chopped white onions, scallions and sometimes red or green chili peppers. It is usually served as pulutan (\"snack\", lit. tran: \"finger food\"), as a meal served with rice or as a side dish to rice...",
     "cuisine": "Philippine",
     "category": "Unspecified",
@@ -547874,10 +546068,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes. Name line from the etymology on Wikipedia: Tokwa't baboy, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tokwa't baboy, https://en.wikipedia.org/wiki/Tokwa't_baboy. The dish's own page calls it a typical Philippine appetizer. Folded in Tokwa at baboy (tokwa-at-baboy) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Tokwa't baboy, https://en.wikipedia.org/wiki/Tokwa%27t_baboy"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Tokwa't baboy, https://en.wikipedia.org/wiki/Tokwa't_baboy. The dish's own page calls it a typical Philippine appetizer.",
+    "name_line": "Tagalog for tofu and pork."
   },
   {
     "id": "pittsburgh-rare",
@@ -550307,9 +548502,11 @@
   {
     "id": "chicken-inasal",
     "name": "Chicken inasal",
-    "name_variations": [],
+    "name_variations": [
+      "Inasal na manok"
+    ],
     "description": "Chicken inasal, commonly known simply as inasal, is a Visayan variant of the Filipino chicken dish lechon manok. It is made from chicken, typically served by the breast and wing (Pecho) or leg and/or thigh (Paa/Hita) parts, that is marinated in a mixture of calamansi, black pepper, coconut vinegar and annatto before being grilled over hot coals while basted with the marinade. It is served with rice, calamansi, soy sauce, chicken oil and vinegar (often sinamak vinegar, a...",
-    "cuisine": "Unspecified",
+    "cuisine": "Philippine",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -550329,10 +548526,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chicken inasal, https://en.wikipedia.org/wiki/Chicken_inasal. The dish's own page calls it a Visayan variant of a Filipino chicken dish. Folded in Inasal na manok (inasal-na-manok) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chicken inasal, https://en.wikipedia.org/wiki/Chicken_inasal"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Chicken inasal, https://en.wikipedia.org/wiki/Chicken_inasal. The dish's own page calls it a Visayan variant of a Filipino chicken dish."
   },
   {
     "id": "veal-oscar",
@@ -581074,36 +579271,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pyroligneous acid, https://en.wikipedia.org/wiki/Pyroligneous_acid"
-  },
-  {
-    "id": "douchi",
-    "name": "Douchi",
-    "name_variations": [],
-    "description": "Douchi (Chinese: 豆豉; pinyin: dòuchǐ), also known as doushi, shi, or tochi, is a group of fermentation-processed soybean foods most popular in the cuisine of China. The most common type of douchi, made from salted black soybeans and typically called fermented black soybeans (Chinese: 黑豆豆豉; pinyin: hēidòu dòuchǐ), Chinese fermented black beans, or salted black beans, is most widely used for making black bean sauce dishes. Douchi is made by natural fermentation of soybeans....",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Douchi",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Douchi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fermented foods.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Douchi, https://en.wikipedia.org/wiki/Douchi"
   },
   {
     "id": "lukanka",
@@ -641951,7 +640118,9 @@
   {
     "id": "kolach-bread",
     "name": "Kolach (bread)",
-    "name_variations": [],
+    "name_variations": [
+      "Kołacz"
+    ],
     "description": "A kolach or kalach is a traditional bread found in Central and Eastern European cuisines, commonly served during various special occasions – particularly wedding celebrations, Christmas, Easter, and Dożynki. The name originates from the Old Slavonic word kolo (коло) meaning \"circle\" or \"wheel\". Korovai is sometimes categorised as a type of kolach.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -641973,10 +640142,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food.",
+    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Name line from the etymology on Wikipedia: Kolach (bread), opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kolach (bread), https://en.wikipedia.org/wiki/Kolach_(bread). The dish's own page was opened. It names Central and Eastern European cuisines, so the score stays 3. Folded in Kołacz (ko-acz) on 2026-12-05: the same dish on the same page.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kolach (bread), https://en.wikipedia.org/wiki/Kolach_(bread)"
+    "authenticity_basis": "Wikipedia: Kolach (bread), https://en.wikipedia.org/wiki/Kolach_(bread). The dish's own page was opened. It names Central and Eastern European cuisines, so the score stays 3.",
+    "name_line": "From the Old Slavonic kolo, circle or wheel."
   },
   {
     "id": "couverture-chocolate",
@@ -794765,36 +792935,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Instituto de Biomedicina y Biotecnología de Cantabria, https://es.wikipedia.org/wiki/Instituto_de_Biomedicina_y_Biotecnolog%C3%ADa_de_Cantabria"
-  },
-  {
-    "id": "moringa-oleifera",
-    "name": "Moringa oleifera",
-    "name_variations": [],
-    "description": "Moringa oleifera, conocido como moringa, ben, o malungáy en el español filipino, es una especie de árbol originario del norte de la India.",
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Moringa oleifera",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Moringa_oleifera",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía.",
-    "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Moringa oleifera, https://es.wikipedia.org/wiki/Moringa_oleifera"
   },
   {
     "id": "coctel-comida",
@@ -962721,36 +960861,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Dencio's, https://en.wikipedia.org/wiki/Dencio%27s"
-  },
-  {
-    "id": "siling-haba",
-    "name": "Siling haba",
-    "name_variations": [],
-    "description": "Siling haba (\"long chili\"), espada (\"sword\" in Spanish), siling mahaba, siling pangsigang (\"chili for sinigang\"), siling Tagalog (\"Tagalog chili\"), and sometimes called green chili, finger chili or long pepper, is one of two kinds of chili common to the Philippines and Filipino cuisine, the other being siling labuyo. Unlike siling labuyo, it belongs to the species Capsicum annuum. The siling haba fruit grows to between 5 and 7 in (13 and 18 cm) long, and is bright light...",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Siling haba",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Siling_haba",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Filipino cuisine.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Siling haba, https://en.wikipedia.org/wiki/Siling_haba"
   },
   {
     "id": "secrets-of-the-masters",
