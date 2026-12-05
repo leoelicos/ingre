@@ -43994,10 +43994,10 @@
         "note": "Opened the English Wikipedia article Tabbouleh. Infobox: type salad, course appetizer, place of origin Lebanon and Syria, main ingredients parsley, tomato, bulgur, onion, olive oil, lemon juice and salt; variation pomegranate seeds instead of tomato. The lead calls it a Levantine salad of finely chopped parsley, bulgur, tomato, mint and onion, seasoned with olive oil, lemon juice, salt and sometimes sweet pepper. Some variations add lettuce or use semolina instead of bulgur. No quantities."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls tabbouleh a Levantine salad from Lebanon and Syria, served as an appetizer. The lead names parsley, bulgur, tomato, mint and onion, seasoned with olive oil, lemon juice and salt, and sometimes sweet pepper. The infobox main ingredients match that except mint, which is in the lead, and they include salt. Lettuce, semolina instead of bulgur, and pomegranate seeds instead of tomato are variations. Salt is an infobox main ingredient and is also listed here as pantry. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tabbouleh, https://en.wikipedia.org/wiki/Tabbouleh. The dish's own page was opened. It calls it a Levantine salad, a region of several countries, so the score is 3. Folded in Tabouleh (tabouleh) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Tabbouleh, opened 2026-12-05.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls tabbouleh a Levantine salad from Lebanon and Syria, served as an appetizer. The lead names parsley, bulgur, tomato, mint and onion, seasoned with olive oil, lemon juice and salt, and sometimes sweet pepper. The infobox main ingredients match that except mint, which is in the lead, and they include salt. Lettuce, semolina instead of bulgur, and pomegranate seeds instead of tomato are variations. Salt is an infobox main ingredient and is also listed here as pantry. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tabbouleh, https://en.wikipedia.org/wiki/Tabbouleh. The dish's own page was opened. It calls it a Levantine salad, a region of several countries, so the score is 3. Folded in Tabouleh (tabouleh) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Tabbouleh, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tabbouleh, https://en.wikipedia.org/wiki/Tabbouleh. The dish's own page calls it a Levantine salad.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Tabbouleh, https://en.wikipedia.org/wiki/Tabbouleh. The dish's own page was opened. It calls it a Levantine salad, a region of several countries, so the score is 3.",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Tabbouleh, https://en.wikipedia.org/wiki/Tabbouleh. The dish's own page calls it a Levantine salad.",
     "name_line": "From Levantine Arabic tabbūle, from the Arabic tābil, seasoning."
   },
   {
@@ -53599,7 +53599,7 @@
     "name": "Swiss roll",
     "name_variations": [],
     "description": "A Swiss roll, jelly roll (United States), roll cake (West Asia), cream roll (South Asia), roulade (France, Switzerland and Denmark), rullekake (Norway), rulltårta (Sweden), kääretorttu (Finland), gâteau roulé (France), swiss cake, mini rolls, jam roll or sponge roll (Australia), is a type of rolled sweet roulade. Sponge cake is filled with either whipped cream, fruit preserves, icing, or any type of sweet filling and then rolled. The origins of the term is unclear; in...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -53619,10 +53619,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Swiss roll, https://en.wikipedia.org/wiki/Swiss_roll, which says: it gives names from the United States, West Asia, South Asia, France, Switzerland, Denmark, Norway, Sweden and Finland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Swiss roll, https://en.wikipedia.org/wiki/Swiss_roll. The dish's own page was opened. It gives names from the United States, West Asia, South Asia, France, Switzerland, Denmark, Norway, Sweden and Finland, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Swiss roll, https://en.wikipedia.org/wiki/Swiss_roll"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Swiss roll, https://en.wikipedia.org/wiki/Swiss_roll. The dish's own page was opened. It gives names from the United States, West Asia, South Asia, France, Switzerland, Denmark, Norway, Sweden and Finland, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "tapioca-pudding",
@@ -53670,7 +53670,7 @@
     "name": "Tipsy cake",
     "name_variations": [],
     "description": "A tipsy cake is a sweet dessert cake, made originally of \"fresh sponge cakes soaked in good sherry and good brandy\". The dish as prepared in England would typically have several small cakes stacked together, with the cracks between bristling with almonds. As a variety of the English trifle, tipsy cake is popular in the American South, often served as a dessert or at church socials and neighbourhood gatherings. It was a well-known dessert by the mid 19th century and was...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -53690,10 +53690,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Tipsy cake, https://en.wikipedia.org/wiki/Tipsy_cake, which says: it names England and the American South; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tipsy cake, https://en.wikipedia.org/wiki/Tipsy_cake. The dish's own page was opened. It names England and the American South, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tipsy cake, https://en.wikipedia.org/wiki/Tipsy_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Tipsy cake, https://en.wikipedia.org/wiki/Tipsy_cake. The dish's own page was opened. It names England and the American South, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "waffle",
@@ -53702,7 +53702,7 @@
       "Waffles"
     ],
     "description": "A waffle is a dish made from usually leavened batter or dough that is cooked between two plates that are patterned to give a characteristic size, shape, and surface impression. There are many variations based on the type of waffle iron and recipe used. Waffles are eaten throughout the world, particularly in Belgium, which has over a dozen regional varieties. Waffles may be made fresh or simply heated after having been commercially baked and packaged fresh or frozen.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -53722,10 +53722,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Waffle, https://en.wikipedia.org/wiki/Waffle, which says: it says waffles are eaten throughout the world, particularly in Belgium, and names no single origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Waffle, https://en.wikipedia.org/wiki/Waffle. The dish's own page was opened. It says waffles are eaten throughout the world, particularly in Belgium, and names no single origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Waffle, https://en.wikipedia.org/wiki/Waffle"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Waffle, https://en.wikipedia.org/wiki/Waffle. The dish's own page was opened. It says waffles are eaten throughout the world, particularly in Belgium, and names no single origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "waldorf-pudding",
@@ -53788,66 +53788,6 @@
     "authenticity_basis": "Wikipedia: Whoopie pie, https://en.wikipedia.org/wiki/Whoopie_pie"
   },
   {
-    "id": "yodels",
-    "name": "Yodels",
-    "name_variations": [],
-    "description": "Yodels are frosted, cream-filled cakes made by the Drake's company, which was bought by McKee Foods after former owner Old HB went bankrupt. Yodels are distributed on the East Coast of the United States. They are similar to Hostess Brands' Ho Hos and Little Debbie's Swiss Cake Rolls.",
-    "cuisine": "American",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yodels",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Yodels",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yodels, https://en.wikipedia.org/wiki/Yodels"
-  },
-  {
-    "id": "zingers",
-    "name": "Zingers",
-    "name_variations": [],
-    "description": "Zingers is a snack cake produced and sold by Dolly Madison and Hostess, snack food brands owned by Hostess Brands.",
-    "cuisine": "American",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Zingers",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Zingers",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Zingers, https://en.wikipedia.org/wiki/Zingers"
-  },
-  {
     "id": "biscuit-bread",
     "name": "Biscuit",
     "name_variations": [
@@ -53855,7 +53795,7 @@
       "Baking powder biscuit"
     ],
     "description": "In the United States and Canada, a biscuit is a variety of quick bread with a firm, dry exterior and a soft, moist, crumbly interior, usually made on the spot for prompt eating. It is made with baking powder, baking soda, or a combination of the two as a leavening agent rather than yeast, and at times is called a baking powder biscuit to differentiate it from other types. Biscuits are often served with butter or other condiments, flavored with other ingredients, or...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -53875,10 +53815,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Baking powder biscuit (baking-powder-biscuit) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Baking powder biscuit (baking-powder-biscuit) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Biscuit (bread), https://en.wikipedia.org/wiki/Biscuit_(bread), which says: it names the United States and Canada; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Biscuit (bread), https://en.wikipedia.org/wiki/Biscuit_(bread). The dish's own page was opened. It names the United States and Canada, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Biscuit (bread), https://en.wikipedia.org/wiki/Biscuit_(bread)"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Biscuit (bread), https://en.wikipedia.org/wiki/Biscuit_(bread). The dish's own page was opened. It names the United States and Canada, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "hard-roll",
@@ -53988,7 +53928,7 @@
       "muffins"
     ],
     "description": "A muffin is a type of individual-sized baked good. It is often a small, sweet quickbread or cake in a cup-shaped container. It may be named for additional ingredients, e.g., the blueberry muffin contains blueberries. While muffins are often sweetened, there are also savory varieties made with ingredients such as cornbread muffins and cheese muffins, and less sweet varieties such as traditional bran muffins. The quickbread muffin originated in North America during the 19th...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -54008,10 +53948,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Muffin, https://en.wikipedia.org/wiki/Muffin, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Muffin, https://en.wikipedia.org/wiki/Muffin. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Muffin, https://en.wikipedia.org/wiki/Muffin"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Muffin, https://en.wikipedia.org/wiki/Muffin. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "sourdough-bread",
@@ -54059,7 +53999,7 @@
     "name": "sandwich bread",
     "name_variations": [],
     "description": "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to be used for the preparation of sandwiches. Sandwich breads are produced in many varieties, such as white, whole wheat, sourdough, rye, multigrain and others.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -54079,10 +54019,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Sandwich bread, https://en.wikipedia.org/wiki/Sandwich_bread, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sandwich bread, https://en.wikipedia.org/wiki/Sandwich_bread. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sandwich bread, https://en.wikipedia.org/wiki/Sandwich_bread"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sandwich bread, https://en.wikipedia.org/wiki/Sandwich_bread. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "whole-wheat-bread",
@@ -54145,156 +54085,6 @@
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
   },
   {
-    "id": "muenster-cheese",
-    "name": "Muenster cheese",
-    "name_variations": [],
-    "description": "Muenster (English: or ) is a semi-soft cheese created in the United States and popularized in the early twentieth century. Muenster cheese may be an imitation of Munster cheese, a washed-rind cheese originating in Munster, Haut-Rhin, Alsace, which was familiar to German immigrants. Its name is not related to the German cities of Münster, Westphalia, or Munster, Lower Saxony, nor to the Irish province of Munster. Muenster is pale in color and smooth in texture with an...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Muenster cheese",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Muenster_cheese",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Muenster cheese, https://en.wikipedia.org/wiki/Muenster_cheese"
-  },
-  {
-    "id": "colby",
-    "name": "Colby",
-    "name_variations": [],
-    "description": "(as well as the blend Colby-Jack)",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Colby",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Colby",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Colby, https://en.wikipedia.org/wiki/Colby"
-  },
-  {
-    "id": "cream-cheese",
-    "name": "Cream cheese",
-    "name_variations": [],
-    "description": "Cream cheese is a soft, usually mild-tasting fresh cheese made from milk and cream. Cream cheese is not naturally matured and is meant to be consumed fresh, so it differs from other soft cheeses, such as Brie and Neufchâtel. It is more comparable in taste, texture, and production methods to Boursin and mascarpone. Stabilizers, such as carob bean gum and carrageenan, are often added in industrial production. It can also come in several flavors. The U.S. Food and Drug...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cream cheese",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cream_cheese",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cream cheese, https://en.wikipedia.org/wiki/Cream_cheese"
-  },
-  {
-    "id": "monterey-jack",
-    "name": "Monterey Jack",
-    "name_variations": [],
-    "description": "(and used in pepper jack cheese)",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Monterey Jack",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Monterey_Jack",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Monterey Jack, https://en.wikipedia.org/wiki/Monterey_Jack"
-  },
-  {
-    "id": "string-cheese",
-    "name": "String cheese",
-    "name_variations": [],
-    "description": "String cheese is any of several different types of cheese where the manufacturing process aligns the proteins in the cheese, making it stringy. When mozzarella is heated to 60 °C (140 °F) and then stretched, the milk proteins line up. It is then possible to peel strings or strips from the larger cheese.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "String cheese",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/String_cheese",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: String cheese, https://en.wikipedia.org/wiki/String_cheese"
-  },
-  {
     "id": "american-pancakes",
     "name": "American pancakes",
     "name_variations": [],
@@ -54340,7 +54130,7 @@
     "name": "breakfast sandwich",
     "name_variations": [],
     "description": "A breakfast sandwich is any sandwich filled with foods associated with breakfast. Breakfast sandwiches are served at fast food restaurants and delicatessens, sold in supermarkets, and commonly made at home. Different types of breakfast sandwich include the bacon sandwich, the egg sandwich, the sausage sandwich, and various combinations like the bacon, egg and cheese sandwich. The breakfast sandwich is related to the breakfast roll.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -54360,10 +54150,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Breakfast sandwich, https://en.wikipedia.org/wiki/Breakfast_sandwich, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Breakfast sandwich, https://en.wikipedia.org/wiki/Breakfast_sandwich. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Breakfast sandwich, https://en.wikipedia.org/wiki/Breakfast_sandwich"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Breakfast sandwich, https://en.wikipedia.org/wiki/Breakfast_sandwich. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "chicken-fried-steak",
@@ -54547,10 +54337,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Grits, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grits, https://en.wikipedia.org/wiki/Grits"
+    "authenticity_basis": "Wikipedia: Grits, https://en.wikipedia.org/wiki/Grits",
+    "name_line": "From the Old English grytt, coarse meal."
   },
   {
     "id": "hashbrowns",
@@ -54598,7 +54389,7 @@
     "name": "porridge",
     "name_variations": [],
     "description": "Porridge is a type of semi-solid food made by soaking, poaching or boiling, in milk or water, ground, crushed or chopped starchy plants, typically grain. It is a traditional staple food of many countries. Other spellings of porridge include porage (obsolete, United Kingdom), parritch (Scottish/Northern English), and parrige (Scottish and Caribbean). Porridge is often cooked or served with added flavourings such as salt, sugar, honey, fruit, jam or syrup, or it can be...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -54618,10 +54409,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Porridge, https://en.wikipedia.org/wiki/Porridge, which says: it calls it a traditional staple of many countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Porridge, https://en.wikipedia.org/wiki/Porridge. The dish's own page was opened. It calls it a traditional staple of many countries, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Porridge, https://en.wikipedia.org/wiki/Porridge"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Porridge, https://en.wikipedia.org/wiki/Porridge. The dish's own page was opened. It calls it a traditional staple of many countries, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "strata",
@@ -54658,7 +54449,7 @@
     "name": "Coleslaw",
     "name_variations": [],
     "description": "Coleslaw or cole slaw (from the Dutch term koolsla [ˈkoːlslaː] , meaning 'cabbage salad'), also widely known within North America simply as slaw, is a side dish consisting primarily of finely shredded raw cabbage with a salad dressing or condiment, commonly either vinaigrette or mayonnaise. This dish originated in the Netherlands in the 18th century. Coleslaw prepared with vinaigrette keeps fresh longer due to effect of pickling. Coleslaw has evolved into various forms...",
-    "cuisine": "American",
+    "cuisine": "Dutch",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -54678,10 +54469,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Coleslaw, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Coleslaw, https://en.wikipedia.org/wiki/Coleslaw. The dish's own page says the dish originated in the Netherlands. The stored cuisine was American.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coleslaw, https://en.wikipedia.org/wiki/Coleslaw"
+    "authenticity_basis": "Wikipedia: Coleslaw, https://en.wikipedia.org/wiki/Coleslaw. The dish's own page says the dish originated in the Netherlands. The stored cuisine was American.",
+    "name_line": "From the Dutch koolsla, cabbage salad."
   },
   {
     "id": "sweet-potato-casserole",
@@ -54718,7 +54510,7 @@
     "name": "Corn on the cob",
     "name_variations": [],
     "description": "Corn on the cob is a culinary term for a cooked ear of sweet corn (maize) eaten directly off the cob. Variations of the corn on the cob include the Masala Bhutta in India, Yaki-tōmorokoshi in Japan and Elote in Latin American countries. Corn intended to be eaten on the cob is picked while the endosperm is in the \"milk stage\", when the kernels are still tender. Ears of corn are steamed, boiled, or grilled usually without their green husks, or roasted with them. The husk...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -54738,10 +54530,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob, which says: it names versions in India, Japan and Latin America; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob. The dish's own page was opened. It names versions in India, Japan and Latin America, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob. The dish's own page was opened. It names versions in India, Japan and Latin America, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "fried-green-tomatoes",
@@ -54949,96 +54741,6 @@
     "authenticity_basis": "Wikipedia: Chef salad, https://en.wikipedia.org/wiki/Chef_salad"
   },
   {
-    "id": "new-mexico-chile",
-    "name": "New Mexico chile",
-    "name_variations": [],
-    "description": "including Hatch Green Chile",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "New Mexico chile",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/New_Mexico_chile",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: New Mexico chile, https://en.wikipedia.org/wiki/New_Mexico_chile"
-  },
-  {
-    "id": "barbecue",
-    "name": "Barbecue",
-    "name_variations": [],
-    "description": "Barbecue or barbeque (often shortened to BBQ worldwide; barbie or barby in Australia and New Zealand) is a term used with regional and national variations to describe various cooking methods, employing live fire and smoke to cook food. The term is applied to the devices associated with those methods, the broader cuisines these methods produce, and the meals or gatherings at which this style of food is cooked and served. Though, the cooking methods associated with...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Barbecue",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Barbecue",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbecue, https://en.wikipedia.org/wiki/Barbecue"
-  },
-  {
-    "id": "pork-ribs",
-    "name": "pork ribs",
-    "name_variations": [],
-    "description": "Pork ribs are a cut of pork popular in Western and Asian cuisines. The rib cage of a domestic pig, meat and bones together, is cut into usable pieces, prepared by smoking, grilling, or baking – usually with a sauce, often barbecue – and then served.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pork ribs",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pork_ribs",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pork ribs, https://en.wikipedia.org/wiki/Pork_ribs"
-  },
-  {
     "id": "texas-smoked-brisket",
     "name": "Texas smoked brisket",
     "name_variations": [
@@ -55148,7 +54850,7 @@
       "Chicken nugget"
     ],
     "description": "A chicken nugget is a food product consisting of a small piece of deboned chicken meat that is breaded or battered, then deep-fried or baked. Developed in the 1950s by finding a way to make a coating adhere, chicken nuggets have become a popular fast food restaurant item, and are widely sold frozen for home use. There are also vegetarian \"chicken\" versions made from meat alternatives that are coated in bread as the standard ones are.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55179,10 +54881,10 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Chicken nugget, https://en.wikipedia.org/wiki/Chicken_nugget, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chicken nugget, https://en.wikipedia.org/wiki/Chicken_nugget. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chicken nugget, https://en.wikipedia.org/wiki/Chicken_nugget"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Chicken nugget, https://en.wikipedia.org/wiki/Chicken_nugget. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "crab-cake",
@@ -55245,36 +54947,6 @@
     "authenticity_basis": "Wikipedia: Hotdish, https://en.wikipedia.org/wiki/Hotdish"
   },
   {
-    "id": "lobster",
-    "name": "Lobster",
-    "name_variations": [],
-    "description": "Lobsters are malacostracan decapod crustaceans of the family Nephropidae or its synonym Homaridae. They have long bodies with muscular tails and live in crevices or burrows on the sea floor. Three of their five pairs of legs have claws, including the first pair, which are usually much larger than the others. Highly prized as seafood, lobsters are economically important and are often one of the most profitable commodities in the coastal areas they populate. Commercially...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lobster",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lobster",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lobster, https://en.wikipedia.org/wiki/Lobster"
-  },
-  {
     "id": "corn-chowder",
     "name": "Corn chowder",
     "name_variations": [],
@@ -55309,7 +54981,7 @@
     "name": "Saimin",
     "name_variations": [],
     "description": "Saimin (from Cantonese Chinese: 細麵, sai³ min⁶, thin (wheat) noodles, or 細麵條湯 sai³ min⁶ tiu⁵ tong¹, vermicelli soup) is a noodle soup dish common in the contemporary cuisine of Hawaii. Traditionally consisting of soft wheat egg noodles served in a hot dashi garnished with diced green onions and a thin slice of kamaboko, modern versions of saimin include additional toppings such as char siu, sliced Spam, sliced egg, bok choy, mushrooms, or shredded nori. When wontons are...",
-    "cuisine": "American",
+    "cuisine": "Hawaiian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55329,17 +55001,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Saimin, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Saimin, https://en.wikipedia.org/wiki/Saimin. The dish's own page calls it a noodle soup of the contemporary cuisine of Hawaii. The stored cuisine was American.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Saimin, https://en.wikipedia.org/wiki/Saimin"
+    "authenticity_basis": "Wikipedia: Saimin, https://en.wikipedia.org/wiki/Saimin. The dish's own page calls it a noodle soup of the contemporary cuisine of Hawaii. The stored cuisine was American.",
+    "name_line": "From the Cantonese sai min, thin noodles."
   },
   {
     "id": "pozole",
     "name": "Pozole",
     "name_variations": [],
     "description": "Pozole (Spanish pronunciation: [po'sole]; from Nahuatl languages: pozolli) is a traditional soup or stew from Mexican cuisine. It is made from hominy with meat (typically chicken or pork), and can be seasoned and garnished with shredded lettuce or cabbage, chili peppers, onion, garlic, radishes, avocado, salsa or limes. Known in Mesoamerica since the pre-Columbian era, the stew is common across Mexico and neighboring countries, served both as a day-to-day meal and as a...",
-    "cuisine": "American",
+    "cuisine": "Mexican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55359,10 +55032,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pozole, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Pozole, https://en.wikipedia.org/wiki/Pozole. The dish's own page calls it a traditional soup or stew of Mexican cuisine. The stored cuisine was American.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pozole, https://en.wikipedia.org/wiki/Pozole"
+    "authenticity_basis": "Wikipedia: Pozole, https://en.wikipedia.org/wiki/Pozole. The dish's own page calls it a traditional soup or stew of Mexican cuisine. The stored cuisine was American.",
+    "name_line": "From the Nahuatl pozolli."
   },
   {
     "id": "beignet",
@@ -55371,7 +55045,7 @@
       "Beignets"
     ],
     "description": "Beignet ( BEN-yay, also US: bayn-YAY, ben-YAY; French: [bɛɲɛ]; lit. 'bump') is a deep-fried pastry of French origin. It is commonly made from choux pastry, but can also be made using rice flour (rice beignets) or yeast-leavened batters. Beignets can be served in a variety of preparations, the most common being dusted with confectioner’s sugar. The pastry is popular in French, Hungarian, Italian, Cajun, and American cuisines.",
-    "cuisine": "American",
+    "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55391,10 +55065,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Beignet, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Beignet, https://en.wikipedia.org/wiki/Beignet. The dish's own page calls it a deep-fried pastry of French origin. The stored cuisine was American.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Beignet, https://en.wikipedia.org/wiki/Beignet"
+    "authenticity_basis": "Wikipedia: Beignet, https://en.wikipedia.org/wiki/Beignet. The dish's own page calls it a deep-fried pastry of French origin. The stored cuisine was American.",
+    "name_line": "French, literally bump."
   },
   {
     "id": "bizcochito",
@@ -55598,7 +55273,7 @@
     "name": "Chiffon cake",
     "name_variations": [],
     "description": "A chiffon cake is a light cake made with vegetable oil, eggs, sugar, flour, baking powder, and flavorings. Chiffon cakes (as well as angel food cake, sponge, and other foam cakes) achieve a fluffy texture by having egg whites beaten separately until stiff and then folded into the cake batter before baking. Its aeration properties rely on both the quality of the meringue and the chemical leaveners such as baking powder. Chiffon cake can be baked in a tube pan or layered...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55618,10 +55293,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Chiffon cake, https://en.wikipedia.org/wiki/Chiffon_cake, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chiffon cake, https://en.wikipedia.org/wiki/Chiffon_cake. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chiffon cake, https://en.wikipedia.org/wiki/Chiffon_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Chiffon cake, https://en.wikipedia.org/wiki/Chiffon_cake. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "fluff-salad",
@@ -55668,20 +55343,20 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Calas",
+        "title": "Calas (food)",
         "author": "",
         "year": "",
-        "url": "https://en.wikipedia.org/wiki/Calas",
+        "url": "https://en.wikipedia.org/wiki/Calas_(food)",
         "publication": "Wikipedia",
-        "accessed": "2026-11-25",
+        "accessed": "2026-12-05",
         "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Calas (food), https://en.wikipedia.org/wiki/Calas_(food). The dish's own page describes it as a traditional breakfast dish of Creole cuisine, named in Creole cookbooks, with origins credited to enslaved people in New Orleans. The previously cited page, Calas, was a disambiguation page and was dropped.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Calas, https://en.wikipedia.org/wiki/Calas"
+    "authenticity_basis": "Wikipedia: Calas (food), https://en.wikipedia.org/wiki/Calas_(food). The dish's own page describes it as a traditional breakfast dish of Creole cuisine, named in Creole cookbooks, with origins credited to enslaved people in New Orleans. The previously cited page, Calas, was a disambiguation page and was dropped."
   },
   {
     "id": "charleston-red-rice",
@@ -55778,7 +55453,7 @@
     "name": "Hawaiian haystack",
     "name_variations": [],
     "description": "A Hawaiian haystack (also known as a \"chicken sundae\" or \"snow on the mountain\") is a type of haystack. It is not Hawaiian. It is a convenience cuisine dish composed of a rice base and several toppings. It is prepared by topping rice with chicken, chicken gravy, diced pineapple, diced tomatoes, Chinese noodles, cheese, celery, and coconut. Traditionally, each topping is prepared in its own dish and presented buffet-style, then added on top of the rice as desired. It is...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55798,10 +55473,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack, which says: it says the dish is not Hawaiian and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack. The dish's own page was opened. It says the dish is not Hawaiian and names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack. The dish's own page was opened. It says the dish is not Hawaiian and names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "hoppin-john",
@@ -55841,7 +55516,7 @@
       "Spanish rice"
     ],
     "description": "Mexican rice (sometimes referred to as Spanish rice or red rice in Tex–Mex cuisine), also known as arroz a la mexicana, arroz mexicano, sopa de arroz, or arroz rojo in Spanish, is a Mexican side dish made primarily with white rice, tomato, garlic, onion, and chicken broth. Mexican rice is almost always eaten as a complement to other dishes such as mole, refried beans, rotisserie chicken, carne asada, picadillo, tacos, fried fish, fried chicken, chiles rellenos, or...",
-    "cuisine": "American",
+    "cuisine": "Mexican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55861,10 +55536,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Arroz rojo (arroz-rojo) on 2026-12-05: the same dish on the same page. Folded in Spanish rice (spanish-rice) on 2026-12-05: the Mexican rice page gives Spanish rice as another name for it in Tex-Mex cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Arroz rojo (arroz-rojo) on 2026-12-05: the same dish on the same page. Folded in Spanish rice (spanish-rice) on 2026-12-05: the Mexican rice page gives Spanish rice as another name for it in Tex-Mex cuisine. Rechecked 2026-12-05. Wikipedia: Mexican rice, https://en.wikipedia.org/wiki/Mexican_rice. The dish's own page calls it a Mexican side dish. The stored cuisine was American.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mexican rice, https://en.wikipedia.org/wiki/Mexican_rice"
+    "authenticity_basis": "Wikipedia: Mexican rice, https://en.wikipedia.org/wiki/Mexican_rice. The dish's own page calls it a Mexican side dish. The stored cuisine was American."
   },
   {
     "id": "rice-and-gravy",
@@ -55933,7 +55608,7 @@
       "Poke (dish)"
     ],
     "description": "Poke or poké ( POH-kay, Hawaiian: [ˈpoke]) is a dish of diced raw fish (poke being Hawaiian for 'to slice' or 'cut crosswise into pieces') tossed in sauce and served either as an appetizer or a main course.",
-    "cuisine": "American",
+    "cuisine": "Hawaiian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55953,17 +55628,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Poke (dish), opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Poke (dish), https://en.wikipedia.org/wiki/Poke_(dish). The dish's own page gives the Hawaiian word poke and the Hawaiian pronunciation for the dish. The stored cuisine was American.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Poke (dish), https://en.wikipedia.org/wiki/Poke_(dish)"
+    "authenticity_basis": "Wikipedia: Poke (dish), https://en.wikipedia.org/wiki/Poke_(dish). The dish's own page gives the Hawaiian word poke and the Hawaiian pronunciation for the dish. The stored cuisine was American.",
+    "name_line": "Hawaiian for to slice or cut crosswise into pieces."
   },
   {
     "id": "avocado-toast",
     "name": "Avocado toast",
     "name_variations": [],
     "description": "Avocado toast is an open sandwich consisting of toasted bread topped with mashed avocado, plus any of a variety of spices and flavorful ingredients; the most popular include salt and black pepper, lemon juice, or other citrus flavors, olive oil, hummus, vinegar, red pepper, feta, duqqa, and tomato. Avocado toast became a food trend in the 2010s; however, the preparation has appeared on café menus since at least the 1990s. There have been several debates about where the...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55983,10 +55659,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "barbecue-sandwich",
@@ -56300,7 +55976,7 @@
       "grilled cheese sandwich"
     ],
     "description": "A grilled cheese, toasted cheese sandwich, cheese toastie (UK), cheese jaffle (NZ/AU) or toastie (AU) is a hot cheese sandwich typically prepared by placing cheese between slices of bread and cooking with butter or mayonnaise on a frying pan, griddle, or pie iron, until the bread browns and the cheese melts. Despite its name, it is rarely prepared through grilling.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56320,10 +55996,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in grilled cheese sandwich (grilled-cheese-sandwich) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in grilled cheese sandwich (grilled-cheese-sandwich) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese, which says: it gives US, UK, New Zealand and Australian names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese. The dish's own page was opened. It gives US, UK, New Zealand and Australian names and no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese. The dish's own page was opened. It gives US, UK, New Zealand and Australian names and no country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "gobbler-thanksgiving-sandwich",
@@ -56450,7 +56126,7 @@
     "name": "Monte Cristo sandwich",
     "name_variations": [],
     "description": "A Monte Cristo sandwich is a ham and cheese sandwich dipped in egg and pan-fried. It is a variation of the French croque monsieur.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56470,10 +56146,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich, which says: it calls it a variation of the French croque monsieur and names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich. The dish's own page was opened. It calls it a variation of the French croque monsieur and names no country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich. The dish's own page was opened. It calls it a variation of the French croque monsieur and names no country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "pastrami-on-rye",
@@ -56583,7 +56259,7 @@
     "name": "Sloppy joe",
     "name_variations": [],
     "description": "A sloppy joe is a sandwich consisting of ground meat (typically beef), onions, tomato sauce or ketchup, Worcestershire sauce, and other seasonings served on a hamburger bun.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56603,70 +56279,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe"
-  },
-  {
-    "id": "bologna-sausage",
-    "name": "Bologna sausage",
-    "name_variations": [],
-    "description": "Bologna sausage, informally Baloney (, bə-LOH-nee), is an American cooked sausage. It derives from Italian mortadella Bologna PGI, a variety of mortadella, a large salume. Its seasonings include black pepper, nutmeg, allspice, celery seed, coriander, and myrtle berries. Regional variants of mortadella Bologna include Parizer (Parisian sausage) in Hungary, Romania, and the countries of the former Yugoslavia; Polony in Zimbabwe, Zambia, South Africa and Western Australia;...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bologna sausage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bologna_sausage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bologna sausage, https://en.wikipedia.org/wiki/Bologna_sausage"
-  },
-  {
-    "id": "breakfast-sausage",
-    "name": "Breakfast sausage",
-    "name_variations": [],
-    "description": "The breakfast sausage (or country sausage) is a type of fresh sausage, typically made from pork, and a common breakfast food in North America. In Canada, the predominant flavorings used for seasoning are black pepper and sage. There are also varieties seasoned with maple syrup or cayenne pepper. Some breakfast sausage is flavored with cured bacon. It is a common breakfast item in traditional North American \"farmer\" or \"country\" breakfasts, as it originated as a way for...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Breakfast sausage",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Breakfast_sausage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Breakfast sausage, https://en.wikipedia.org/wiki/Breakfast_sausage"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "chaudin",
@@ -56699,36 +56315,6 @@
     "authenticity_basis": "Wikipedia: Chaudin, https://en.wikipedia.org/wiki/Chaudin"
   },
   {
-    "id": "goetta",
-    "name": "Goetta",
-    "name_variations": [],
-    "description": "Goetta ( GHET-ə) is a meat-and-grain sausage or mush of German inspiration that is popular in metro Cincinnati. It is primarily composed of ground meat (pork, or sausage and beef), steel-cut oats and spices. It was originally a dish meant to stretch out servings of meat over several meals to conserve money, and is a similar dish to scrapple and livermush, both also developed by German immigrants.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Goetta",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Goetta",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Goetta, https://en.wikipedia.org/wiki/Goetta"
-  },
-  {
     "id": "half-smoke",
     "name": "Half-smoke",
     "name_variations": [],
@@ -56759,36 +56345,6 @@
     "authenticity_basis": "Wikipedia: Half-smoke, https://en.wikipedia.org/wiki/Half-smoke"
   },
   {
-    "id": "hot-link-sausage",
-    "name": "Hot link (sausage)",
-    "name_variations": [],
-    "description": "A hot link (also red link, Louisiana red hot or Louisiana hot link) is a sausage used in the cuisine of the Southern United States, and a part of American barbecue, soul food, and Cajun and Louisiana Creole cuisines. It is also a part of Texan cuisine and the cuisine of Chicago, Illinois. The hot link is usually prepared using pork, beef, or a combination of both. It is sometimes used in dishes such as jambalaya and gumbo. Hot link sausages are mass-produced by some...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hot link (sausage)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hot_link_(sausage)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hot link (sausage), https://en.wikipedia.org/wiki/Hot_link_(sausage)"
-  },
-  {
     "id": "italian-hot-dog",
     "name": "Italian hot dog",
     "name_variations": [],
@@ -56817,36 +56373,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Italian hot dog, https://en.wikipedia.org/wiki/Italian_hot_dog"
-  },
-  {
-    "id": "lebanon-bologna",
-    "name": "Lebanon bologna",
-    "name_variations": [],
-    "description": "Lebanon bologna is a type of American cured, smoked, and fermented semidry beef sausage; it is not, in spite of its name, a pork-based bologna. It is typically served as a cold cut or appetizer. Lebanon bologna has a distinct, tangy flavor, more so than other generally similar fermented meat products such as summer sausage. Hardwood smoking imparts a strong smokiness to the traditionally prepared versions of the product.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lebanon bologna",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lebanon_bologna",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lebanon bologna, https://en.wikipedia.org/wiki/Lebanon_bologna"
   },
   {
     "id": "maxwell-street-polish",
@@ -56945,7 +56471,7 @@
     "name": "Artichoke dip",
     "name_variations": [],
     "description": "Artichoke dip is a dip that uses artichoke as a primary ingredient. Some versions are served chunky, while others are puréed and have a smooth texture. It may be served as an hors d'oeuvre along with crackers or chips for dipping. Commercially prepared artichoke dips are produced for consumer purchase. It has been described as \"one of the most popular appetizer menu items of all time\".",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56965,10 +56491,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "boston-baked-beans",
@@ -57016,7 +56542,7 @@
     "name": "Curly fries",
     "name_variations": [],
     "description": "Curly fries, or twisted fries or spiral fries, are french fries cut into a spiral shape. Though they are sometimes said to have been invented by the Arby's restaurant chain, their actual origins are more complex; their existence can be traced back to the 19th century. The curly fry shape can also be produced with a spiral vegetable slicer, spiral scissors, or industrial means.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -57036,10 +56562,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries, which says: its lead names no country and says the origins are complex; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries. The dish's own page was opened. Its lead names no country and says the origins are complex, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries. The dish's own page was opened. Its lead names no country and says the origins are complex, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "jalapeno-popper",
@@ -57110,7 +56636,7 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Mac and cheese (mac-and-cheese) on 2026-12-05: the same dish on the same page. Folded in Macaroni cheese (macaroni-cheese) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Mac and cheese (mac-and-cheese) on 2026-12-05: the same dish on the same page. Folded in Macaroni cheese (macaroni-cheese) on 2026-12-05: the same dish on the same page. Wikipedia: Macaroni and cheese traces its origins to cheese and pasta casseroles in medieval England; it does not support an American origin. The score 5 rests on the Boston Cooking-School Cook Book and the cuisine field is left as it was.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Macaroni and cheese, https://en.wikipedia.org/wiki/Macaroni_and_cheese"
@@ -57120,7 +56646,7 @@
     "name": "Rocky Mountain Oysters",
     "name_variations": [],
     "description": "Rocky Mountain oysters, mountain oysters, or prairie balls, also known as prairie oysters in Canada (French: animelles), is a dish made from bulls’ testicles. The organs are often deep-fried after being skinned, coated in flour, pepper and salt, and sometimes pounded flat. The dish is most often served as an appetizer.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -57140,10 +56666,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters, which says: it gives US and Canadian names and no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters. The dish's own page was opened. It gives US and Canadian names and no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters. The dish's own page was opened. It gives US and Canadian names and no single country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "waffle-fries",
@@ -57206,66 +56732,6 @@
     "authenticity_basis": "Wikipedia: Cheese fries, https://en.wikipedia.org/wiki/Cheese_fries"
   },
   {
-    "id": "lay-s",
-    "name": "Lay's",
-    "name_variations": [],
-    "description": "Lay's (, LAYZ) is an American snack foods brand of potato chips and condiments that produce products in a range of different flavors that are sold in North America and various other countries across the world. The name derives from \"Lay\", the surname of the founder of the company originally formed in 1938 to produce potato chips. The brand is also referred to as Frito-Lay, as both Lay's and Fritos are brands sold by the Frito-Lay company. The company has been a wholly...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Lay's",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lay%27s",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lay's, https://en.wikipedia.org/wiki/Lay%27s"
-  },
-  {
-    "id": "doritos",
-    "name": "Doritos",
-    "name_variations": [],
-    "description": "Doritos () is an American brand of flavored tortilla chips produced by Frito-Lay, a wholly owned subsidiary of PepsiCo. The concept for Doritos originated at Disneyland at a restaurant managed by Frito-Lay. In 1966, Doritos became the first tortilla chip available nationally in the United States. The initial flavor was simply toasted corn, followed by taco in 1967, and the now-ubiquitous nacho cheese in 1972. The chips are available worldwide in a wide variety of flavors,...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Doritos",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Doritos",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Doritos, https://en.wikipedia.org/wiki/Doritos"
-  },
-  {
     "id": "parmesan-chips",
     "name": "Parmesan chips",
     "name_variations": [],
@@ -57296,472 +56762,11 @@
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
   },
   {
-    "id": "barbecue-sauce",
-    "name": "Barbecue sauce",
-    "name_variations": [],
-    "description": "Barbecue sauce (also abbreviated as BBQ sauce) is a sauce used as a marinade, basting, or topping for meat cooked in the barbecue cooking style, including pork, beef, and chicken. It is a ubiquitous condiment in the Southern United States and Australia which is used on many other foods as well. Ingredients vary depending on area, but most include vinegar or tomato paste (or a combination) as a base, as well as a combination of onion powder, spices such as mustard and...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Barbecue sauce",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Barbecue_sauce",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbecue sauce, https://en.wikipedia.org/wiki/Barbecue_sauce"
-  },
-  {
-    "id": "benedictine-spread",
-    "name": "Benedictine (spread)",
-    "name_variations": [],
-    "description": "Benedictine or Benedictine spread is a spread made with cucumbers and cream cheese. Invented near the beginning of the 20th century, it was originally and still is used for making Benedictine sandwiches, a type of cucumber sandwich, but it also has been used as a dip or combined with meat in a sandwich. This spread can be obtained pre-made from some Louisville, Kentucky-area grocery stores. Although Benedictine is rarely seen in restaurants outside the state of Kentucky,...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Benedictine (spread)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Benedictine_(spread)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Benedictine (spread), https://en.wikipedia.org/wiki/Benedictine_(spread)"
-  },
-  {
-    "id": "blue-cheese-dressing",
-    "name": "Blue cheese dressing",
-    "name_variations": [],
-    "description": "Blue cheese dressing is a popular side sauce, salad dressing and dip in the United States and Canada. It is usually made of some combination of blue cheese, mayonnaise, and buttermilk, sour cream or yogurt, milk, vinegar, onion powder, and garlic powder. There is a blue cheese vinaigrette that consists of salad oil, blue cheese, vinegar, and sometimes seasonings. Most major salad dressing producers and restaurants in the United States and Canada produce a variant of blue...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Blue cheese dressing",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Blue_cheese_dressing",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Blue cheese dressing, https://en.wikipedia.org/wiki/Blue_cheese_dressing"
-  },
-  {
-    "id": "old-bay-seasoning",
-    "name": "Old Bay Seasoning",
-    "name_variations": [],
-    "description": "Old Bay Seasoning is a blend of herbs and spices originally created in Baltimore in 1939, with manufacturing passed to McCormick & Company in 1990. The seasoning is a mix of 18 herbs and spices including celery salt (salt, celery seed), red pepper and black pepper, and paprika. Some of the other spices that may be used are bay leaves, mustard, cardamom, cloves and ginger as listed in the original product in the Baltimore Museum of Industry. It is regionally popular,...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Old Bay Seasoning",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Old_Bay_Seasoning",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Old Bay Seasoning, https://en.wikipedia.org/wiki/Old_Bay_Seasoning"
-  },
-  {
-    "id": "cocktail-sauce",
-    "name": "Cocktail sauce",
-    "name_variations": [],
-    "description": "Cocktail sauce, also known as seafood sauce, is a cold or room temperature sauce served with seafood cocktail or as a condiment with other seafoods. Seafood with such spiced, cold sauces was common in 19th and 20th century American cuisine.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cocktail sauce",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cocktail_sauce",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cocktail sauce, https://en.wikipedia.org/wiki/Cocktail_sauce"
-  },
-  {
-    "id": "cranberry-sauce",
-    "name": "Cranberry sauce",
-    "name_variations": [],
-    "description": "Cranberry sauce or cranberry jam is a sauce or relish made out of cranberries, commonly served as a condiment or a side dish with Thanksgiving dinner in North America and Christmas dinner in the United Kingdom and Canada. There may be subtle differences in flavor depending on the geography of where the sauce is made: in Europe it is generally slightly sour-tasting, while in North America it is typically more heavily sweetened.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cranberry sauce",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cranberry_sauce",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      },
-      {
-        "kind": "opened-page",
-        "title": "The Boston Cooking-School Cook Book",
-        "author": "Fannie Merritt Farmer",
-        "year": "1906",
-        "url": "https://archive.org/details/bostoncookingsch00farmrich",
-        "publication": "Boston Cooking-School",
-        "accessed": "2026-11-30",
-        "verified": true,
-        "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 5,
-    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Cranberry sauce, https://en.wikipedia.org/wiki/Cranberry_sauce"
-  },
-  {
-    "id": "fry-sauce",
-    "name": "Fry sauce",
-    "name_variations": [],
-    "description": "Fry sauce is a condiment often served with French fries or other food in many places in the world. It is a combination of tomato ketchup and mayonnaise.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Fry sauce",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Fry_sauce",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fry sauce, https://en.wikipedia.org/wiki/Fry_sauce"
-  },
-  {
-    "id": "green-goddess-dressing",
-    "name": "Green goddess dressing",
-    "name_variations": [],
-    "description": "Green goddess is a salad dressing, typically containing mayonnaise, sour cream, chervil, chives, anchovy, tarragon, lemon juice, and pepper.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Green goddess dressing",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Green_goddess_dressing",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Green goddess dressing, https://en.wikipedia.org/wiki/Green_goddess_dressing"
-  },
-  {
-    "id": "maple-syrup",
-    "name": "Maple syrup",
-    "name_variations": [],
-    "description": "Maple syrup is a sweet syrup made from the sap of maple trees. In cold climates these trees store starch in their trunks and roots before winter; the starch is then converted to sugar that rises in the sap in late winter and early spring. Maple trees are tapped by drilling holes into their trunks and collecting the sap, which is heated to evaporate much of the water, leaving the concentrated syrup. Maple syrup was first made by the Indigenous people of Northeastern North...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Maple syrup",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Maple_syrup",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maple syrup, https://en.wikipedia.org/wiki/Maple_syrup"
-  },
-  {
-    "id": "mayonnaise",
-    "name": "Mayonnaise",
-    "name_variations": [],
-    "description": "Mayonnaise, colloquially referred to as \"mayo\", is a thick, creamy sauce with a rich and tangy taste that is commonly used on sandwiches, hamburgers, bound salads, and French fries. It also forms the base for other sauces, including tartar sauce, fry sauce, remoulade, salsa golf, ranch dressing, and rouille. Mayonnaise is an emulsion of oil, egg yolk, and an acid, either vinegar or lemon juice; there are many variants using additional flavorings. The color varies from...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Mayonnaise",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Mayonnaise",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mayonnaise, https://en.wikipedia.org/wiki/Mayonnaise"
-  },
-  {
-    "id": "old-sour",
-    "name": "Old sour",
-    "name_variations": [],
-    "description": "Old Sour is a sauce, ingredient, and salad dressing used in the Bahamas and Key West, Florida. Old Sour sauce originated in the Bahamas, and is most often prepared using Key lime juice, salt, and bird peppers. Historically, in both Key West and the Caribbean, it was also prepared using sour oranges. The sauce may have been developed to preserve both lime and orange juice for use out of season or off-shore. Old Sour is most popularly made from an aged (fermented) mixture...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Old sour",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Old_sour",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Old sour, https://en.wikipedia.org/wiki/Old_sour"
-  },
-  {
-    "id": "ranch-dressing",
-    "name": "Ranch dressing",
-    "name_variations": [],
-    "description": "Ranch dressing is a savory, creamy American salad dressing usually made from buttermilk, salt, garlic, onion, black pepper, and herbs (commonly chives, parsley and dill), mixed into a sauce based on mayonnaise or another oil emulsion. Sour cream and yogurt are sometimes used in addition to, or as a substitute for, buttermilk and mayonnaise. Ranch has been the best-selling salad dressing in the United States since 1992, when it overtook Italian dressing. It is also popular...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Ranch dressing",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Ranch_dressing",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ranch dressing, https://en.wikipedia.org/wiki/Ranch_dressing"
-  },
-  {
-    "id": "tabasco-sauce",
-    "name": "Tabasco sauce",
-    "name_variations": [],
-    "description": "Tabasco is an American brand of hot sauce made from vinegar, tabasco peppers, and salt. It is produced by the McIlhenny Company of Avery Island in southern Louisiana, having been created in 1868 by Edmund McIlhenny. Originally, the tabasco peppers were grown only on Avery Island; they are now primarily cultivated in Central America, South America, and Africa. The Tabasco sauce brand also has multiple varieties, including the original red sauce, habanero, jalapeño,...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Tabasco sauce",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Tabasco_sauce",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tabasco sauce, https://en.wikipedia.org/wiki/Tabasco_sauce"
-  },
-  {
-    "id": "thousand-island-dressing",
-    "name": "Thousand Island dressing",
-    "name_variations": [],
-    "description": "Thousand Island dressing is a creamy salad dressing and condiment made from a base of mayonnaise and usually ketchup or tomato purée and chopped pickles, and typically including a variety of other ingredients. It was initially popularized in the Thousand Islands region of the upper Saint Lawrence River spanning New York and Canada. Historically a salad dressing, it has been widely adopted by fast food chains as a \"special\" or \"secret\" sauce of their own variation based on...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Thousand Island dressing",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Thousand_Island_dressing",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thousand Island dressing, https://en.wikipedia.org/wiki/Thousand_Island_dressing"
-  },
-  {
-    "id": "yellow-mustard",
-    "name": "Yellow mustard",
-    "name_variations": [],
-    "description": "Yellow mustard refers to: the condiment American yellow mustard the plant white mustard (Sinapis alba) the North American plant Streptanthus flavescens, syn. Guillenia flavescens Mustard White butterfly Pieris oleracea",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Yellow mustard",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Yellow_mustard",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yellow mustard, https://en.wikipedia.org/wiki/Yellow_mustard"
-  },
-  {
     "id": "pot-liquor",
     "name": "Pot liquor",
     "name_variations": [],
     "description": "Pot liquor, sometimes spelled potlikker or pot likker, is the liquid that is left behind after boiling greens (collard greens, mustard greens, turnip greens) or beans. It is sometimes seasoned with salt and pepper, smoked pork or smoked turkey. Pot liquor contains high amounts of essential vitamins and minerals including iron, vitamin A and vitamin C. In the Canadian province of Newfoundland and Labrador, the term pot liquor is used to describe the broth left over from...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -57781,400 +56786,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor"
-  },
-  {
-    "id": "sour-patch-kids",
-    "name": "Sour patch kids",
-    "name_variations": [],
-    "description": "Sour Patch Kids (also known as Carambar Very Bad Kids in France, and previously known as Maynards Sour Patch Kids in Canada and the UK) are a brand of soft gummy candy with a coating of invert sugar and sour sugar (a combination of citric acid, tartaric acid, and sugar). The tartaric and citric acids provide the candy with a sharp burst of tartness, while the inverted sugar gives the soft gummy its sweet flavor. Sour Patch Kids Extreme, which contains malic acid in...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sour Patch Kids",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sour_Patch_Kids",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sour Patch Kids, https://en.wikipedia.org/wiki/Sour_Patch_Kids"
-  },
-  {
-    "id": "skittles",
-    "name": "Skittles",
-    "name_variations": [],
-    "description": "Skittles may refer to: Skittles (confectionery), a brand of fruit-flavor chewy candy, distributed by Wm. Wrigley Jr. Company Skittles (sport), the game from which bowling originated Skittles (chess), a casual chess game in chess jargon Skittles Commercial: The Broadway Musical Skittles, a carrom version that uses a spinning top to knock over pins Skittles, a slang term for Coricidin in recreational uses \"Skittles\", nickname of Catherine Walters, a famous Victorian courtesan",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Skittles",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Skittles",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Skittles, https://en.wikipedia.org/wiki/Skittles"
-  },
-  {
-    "id": "hershey-s",
-    "name": "Hershey's",
-    "name_variations": [],
-    "description": "Hershey's may refer to: The Hershey Company, the chocolate manufacturer, commonly called Hershey's Hershey's Ice Cream or Hershey Creamery Company Hershey's Chocolate World, several visitor centers which started in Hershey, Pennsylvania, US",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hershey's",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hershey%27s",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hershey's, https://en.wikipedia.org/wiki/Hershey%27s"
-  },
-  {
-    "id": "m-and-m-s",
-    "name": "M&M's",
-    "name_variations": [],
-    "description": "M&M's is a brand of sugar-coated dragée chocolate confectionery made by the Mars Wrigley Confectionery division of Mars Inc. since 1941. The confection has a dyed candy shell protecting its chocolate or variety filling from melting. Each piece has the serif letter \"m\" printed in white lower case on one side. The candies are produced in various bright colors and mixed together in a package. The original M&M's candy had a semi-sweet chocolate filling that, upon introduction...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "M&M's",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/M%26M%27s",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: M&M's, https://en.wikipedia.org/wiki/M%26M%27s"
-  },
-  {
-    "id": "snickers",
-    "name": "Snickers",
-    "name_variations": [],
-    "description": "Snickers (stylized in all caps) is a chocolate bar consisting of nougat topped with caramel and peanuts, all encased in milk chocolate. The bars are made by the American company Mars Inc. The annual global sales of Snickers is over $380 million, and it is widely considered the bestselling candy bar in the world. Snickers was introduced by Mars in 1930 and named after the Mars family's favorite horse. Snickers has expanded its product line to include variations such as...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Snickers",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Snickers",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Snickers, https://en.wikipedia.org/wiki/Snickers"
-  },
-  {
-    "id": "hubba-bubba",
-    "name": "Hubba Bubba",
-    "name_variations": [],
-    "description": "Hubba Bubba is a brand of bubble gum produced by Wm. Wrigley Jr. Company, a subsidiary of Mars, Incorporated, and sold worldwide. Introduced in the United States in 1979, the bubble gum got its name from the phrase \"Hubba Hubba\", which some military personnel in World War II used to express approval. The main gimmick used to promote the gum is that, as Hubba Bubba is less sticky than other brands of gum, it is easier to peel off the skin after a bubble bursts. When Hubba...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Hubba Bubba",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hubba_Bubba",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hubba Bubba, https://en.wikipedia.org/wiki/Hubba_Bubba"
-  },
-  {
-    "id": "barbecue-in-the-united-states",
-    "name": "Barbecue in the United States",
-    "name_variations": [],
-    "description": "Barbecue is a tradition often considered a quintessential part of American culture, especially the Southern United States. First introduced to the lands which would become the United States by the Taíno to Christopher Columbus, and from the Spanish to later North American colonizers, barbecue in America first spread with pit barbecue, where meats were cooked over a trench which contained fires. This form of cooking adds a distinctive smoky taste to the meat. Over the...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Barbecue in the United States",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Barbecue_in_the_United_States",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbecue in the United States, https://en.wikipedia.org/wiki/Barbecue_in_the_United_States"
-  },
-  {
-    "id": "barbecue-in-north-carolina",
-    "name": "Barbecue in North Carolina",
-    "name_variations": [],
-    "description": "Barbecue is an important part of the heritage and history of the U.S. state of North Carolina. It has resulted in a series of bills and laws that relate to the subject, and at times has been a politically charged subject. In part, this is due to the existence of two distinct types of barbecue that have developed over the last few hundred years: Lexington style and Eastern style. Both are pork-based barbecues but differ in the cuts of pork used and the sauces they are...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Barbecue in North Carolina",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Barbecue_in_North_Carolina",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbecue in North Carolina, https://en.wikipedia.org/wiki/Barbecue_in_North_Carolina"
-  },
-  {
-    "id": "barbecue-in-texas",
-    "name": "Barbecue in Texas",
-    "name_variations": [],
-    "description": "Barbecue in Texas refers to methods of preparation for barbecue unique to Texan cuisine. Beef brisket, pork ribs, and sausage are common dishes. The term can also include side dishes that are traditionally served alongside the smoked meats.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Barbecue in Texas",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Barbecue_in_Texas",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbecue in Texas, https://en.wikipedia.org/wiki/Barbecue_in_Texas"
-  },
-  {
-    "id": "kansas-city-style-barbecue",
-    "name": "Kansas City–style barbecue",
-    "name_variations": [],
-    "description": "Kansas City–style barbecue is a slowly smoked meat barbecue originating in Kansas City, Missouri in the early 20th century. It has a thick, sweet sauce derived from brown sugar, molasses, and tomatoes. Henry Perry is credited as its originator, as two of the oldest Kansas City–style barbecue restaurants still in operation trace their roots back to Perry's pit.",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Kansas City–style barbecue",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Kansas_City%E2%80%93style_barbecue",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kansas City–style barbecue, https://en.wikipedia.org/wiki/Kansas_City%E2%80%93style_barbecue"
-  },
-  {
-    "id": "memphis-style-barbecue",
-    "name": "Memphis-style barbecue",
-    "name_variations": [],
-    "description": "Memphis-style barbecue is one of the four predominant regional styles of barbecue in the United States, the other three being Carolina, Kansas City, and Texas. Like many southern varieties of barbecue, Memphis-style barbecue is mostly made using pork, usually ribs and shoulders, though many restaurants will still serve beef and chicken. Memphis-style barbecue is slow cooked in a pit and ribs can be prepared either \"dry\" or \"wet\". \"Dry\" ribs are covered with a dry rub...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Memphis-style barbecue",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Memphis-style_barbecue",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Memphis-style barbecue, https://en.wikipedia.org/wiki/Memphis-style_barbecue"
-  },
-  {
-    "id": "santa-maria-style-barbecue",
-    "name": "Santa Maria–style barbecue",
-    "name_variations": [],
-    "description": "Santa Maria–style barbecue is a regional culinary tradition rooted in the Santa Maria Valley in Santa Barbara County on the Central Coast of California. This method of barbecuing dates back to the mid-19th century and is today regarded as a \"mainstay of California's culinary heritage\". The original Santa Maria-style barbecue consisted of large chunks of top sirloin seasoned with garlic, salt and pepper, then slow-cooked over red oak coals. When tri-tip was introduced in...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Santa Maria–style barbecue",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Santa_Maria%E2%80%93style_barbecue",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Santa Maria–style barbecue, https://en.wikipedia.org/wiki/Santa_Maria%E2%80%93style_barbecue"
-  },
-  {
-    "id": "pizza-in-the-united-states",
-    "name": "Pizza in the United States",
-    "name_variations": [],
-    "description": "Pizza was introduced to the United States in the 1890s along with waves of Italian immigrants who settled primarily in the larger cities of the Northeast, such as New York, Philadelphia, Boston, New Jersey, New Haven and Baltimore. Pizza and pizzerias rapidly grew in popularity in the late 1940s. During the latter half of the 20th century, pizza became an iconic food with considerable acceptance in the United States. Numerous regional variations have evolved, with many...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pizza in the United States",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pizza_in_the_United_States",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pizza in the United States, https://en.wikipedia.org/wiki/Pizza_in_the_United_States"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "california-style-pizza",
@@ -58297,66 +56912,6 @@
     "authenticity_basis": "Wikipedia: St. Louis–style pizza, https://en.wikipedia.org/wiki/St._Louis%E2%80%93style_pizza"
   },
   {
-    "id": "thanksgiving-dinner",
-    "name": "Thanksgiving dinner",
-    "name_variations": [],
-    "description": "The centerpiece of contemporary Thanksgiving in the United States and Canada is Thanksgiving dinner, a large meal generally centered on a large roasted turkey. Thanksgiving is the largest eating event in the United States as measured by retail sales of food and beverages and by estimates of individual food intake. In a 2015 Harris Poll, Thanksgiving was the second most popular holiday in the United States (after Christmas), and turkey was the most popular holiday food,...",
-    "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Thanksgiving dinner",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Thanksgiving_dinner",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thanksgiving dinner, https://en.wikipedia.org/wiki/Thanksgiving_dinner"
-  },
-  {
-    "id": "georgia",
-    "name": "Georgia",
-    "name_variations": [],
-    "description": "is a Caucasian soup with lamb popular in and Azerbaijan. The word bozartma is derived from the Turkish word bozartmaq which means 'cooked chunk of meat'. Lamb shank needs to be steamed for a long time before it is fully cooked",
-    "cuisine": "Azerbaijani",
-    "category": "soup",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Georgia",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Georgia",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Azerbaijani soups and stews."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Azerbaijani soups and stews. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Georgia, https://en.wikipedia.org/wiki/Georgia"
-  },
-  {
     "id": "dushbara",
     "name": "Dushbara",
     "name_variations": [],
@@ -58432,7 +56987,7 @@
     "name": "Folhado",
     "name_variations": [],
     "description": "Os folhados são um tipo de pastéis salgados feitos com massa folhada, em geral assados ou fritos, com diversos tipos de recheios. O folhado tem esse nome devido à massa folhada que o compõem, isto é, à massa composta por aparentes folhas finas que se sobrepõem. São habitualmente salgados: à base de carne, ou de queijo, queijo e fiambre, queijo e presunto, queijo e salsicha, frango, frango com requeijão, frango com catupiry, etc.",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58452,10 +57007,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Folhado on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado, which says: the Portuguese page names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado. The dish's own page was opened. The Portuguese page names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado. The dish's own page was opened. The Portuguese page names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "caribeu",
@@ -58482,42 +57037,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Caribéu on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Caribéu, https://pt.wikipedia.org/wiki/Carib%C3%A9u. The dish's own page in its own language calls it a typical dish of the Pantanal of Mato Grosso do Sul, Brazil.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Caribéu, https://pt.wikipedia.org/wiki/Carib%C3%A9u"
-  },
-  {
-    "id": "cashew",
-    "name": "Cashew",
-    "name_variations": [
-      "Cashews"
-    ],
-    "description": "soup",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Cashew",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Cashew",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cashew, https://en.wikipedia.org/wiki/Cashew"
+    "authenticity_score": 5,
+    "authenticity_basis": "Portuguese Wikipedia: Caribéu, https://pt.wikipedia.org/wiki/Carib%C3%A9u. The dish's own page in its own language calls it a typical dish of the Pantanal of Mato Grosso do Sul, Brazil."
   },
   {
     "id": "escondidinho",
@@ -58544,17 +57067,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Escondidinho, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Escondidinho, https://en.wikipedia.org/wiki/Escondidinho"
+    "authenticity_basis": "Wikipedia: Escondidinho, https://en.wikipedia.org/wiki/Escondidinho",
+    "name_line": "From the Portuguese escondido, hidden, with a diminutive suffix."
   },
   {
     "id": "frango-a-passarinho",
     "name": "Frango à passarinho",
     "name_variations": [],
     "description": "O frango a passarinho é uma iguaria alimentar típica de Portugal e do Brasil. Consiste em vários cortes pequenos de frango, geralmente da asa, cortada em três partes. Estes pedaços são fritos em óleo quente, sob imersão. Muitas receitas ainda levam um molho alho e óleo por cima do frango já frito. Este molho é composto de alho torrado e bastante azeite. Outras incluem, além do alho e óleo, um pouco de salsinha para embelezar o prato e acentuar o sabor.",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58574,10 +57098,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Frango à passarinho on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho, which says: the Portuguese page calls it typical of Portugal and Brazil; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho. The dish's own page was opened. The Portuguese page calls it typical of Portugal and Brazil, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho. The dish's own page was opened. The Portuguese page calls it typical of Portugal and Brazil, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "pirao",
@@ -58664,10 +57188,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Beijinho, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Beijinho, https://en.wikipedia.org/wiki/Beijinho"
+    "authenticity_basis": "Wikipedia: Beijinho, https://en.wikipedia.org/wiki/Beijinho",
+    "name_line": "Portuguese for little kiss."
   },
   {
     "id": "beijo-de-mulata",
@@ -58730,36 +57255,6 @@
     "authenticity_basis": "Wikipedia: Bijajica, https://en.wikipedia.org/wiki/Bijajica"
   },
   {
-    "id": "biriba",
-    "name": "Biriba",
-    "name_variations": [],
-    "description": "or biribinha",
-    "cuisine": "Brazilian",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Biriba",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Biriba",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Biriba, https://en.wikipedia.org/wiki/Biriba"
-  },
-  {
     "id": "biroro",
     "name": "Biroró",
     "name_variations": [],
@@ -58814,10 +57309,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bolo de rolo, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bolo de rolo, https://en.wikipedia.org/wiki/Bolo_de_rolo"
+    "authenticity_basis": "Wikipedia: Bolo de rolo, https://en.wikipedia.org/wiki/Bolo_de_rolo",
+    "name_line": "Portuguese for roll cake."
   },
   {
     "id": "bolo-souza-leao",
@@ -58854,7 +57350,7 @@
     "name": "torte",
     "name_variations": [],
     "description": "a coconut that is commonly served during Brazil's Independence Day",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58874,10 +57370,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte, which says: it gives the German and Italian words and names no single cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte. The dish's own page was opened. It gives the German and Italian words and names no single cuisine, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte. The dish's own page was opened. It gives the German and Italian words and names no single cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "broinha-de-coco",
@@ -58975,10 +57471,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Cajuzinho, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cajuzinho, https://en.wikipedia.org/wiki/Cajuzinho"
+    "authenticity_basis": "Wikipedia: Cajuzinho, https://en.wikipedia.org/wiki/Cajuzinho",
+    "name_line": "Little cashew, from caju, cashew."
   },
   {
     "id": "eclair",
@@ -58987,7 +57484,7 @@
       "Éclairs"
     ],
     "description": "An éclair-like dessert",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59007,40 +57504,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Éclair, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair"
-  },
-  {
-    "id": "pernambuco",
-    "name": "Pernambuco",
-    "name_variations": [],
-    "description": "a typical dessert",
-    "cuisine": "Brazilian",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Pernambuco",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Pernambuco",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pernambuco, https://en.wikipedia.org/wiki/Pernambuco"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "name_line": "French for flash of lightning. The reason for the name is disputed."
   },
   {
     "id": "cocada",
@@ -59049,7 +57517,7 @@
       "Cocadas"
     ],
     "description": "a traditional coconut candy or confectionery found in many parts of Latin America",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59069,10 +57537,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada, which says: it names many countries in Latin America and Europe; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada. The dish's own page was opened. It names many countries in Latin America and Europe, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada. The dish's own page was opened. It names many countries in Latin America and Europe, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "cocada-branca",
@@ -59206,36 +57674,6 @@
     "authenticity_basis": "Wikipedia: Creme de papaya, https://en.wikipedia.org/wiki/Creme_de_papaya"
   },
   {
-    "id": "chocolate",
-    "name": "chocolate",
-    "name_variations": [],
-    "description": "a -like dessert made using cupuaçu instead of cacao",
-    "cuisine": "Brazilian",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Chocolate",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Chocolate",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chocolate, https://en.wikipedia.org/wiki/Chocolate"
-  },
-  {
     "id": "curau",
     "name": "Curau",
     "name_variations": [],
@@ -59290,10 +57728,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Cuscuz de tapioca on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Cuscuz de tapioca, https://pt.wikipedia.org/wiki/Cuscuz_de_tapioca. The dish's own page in its own language calls it a Brazilian dish from Bahia.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cuscuz de tapioca, https://pt.wikipedia.org/wiki/Cuscuz_de_tapioca"
+    "authenticity_score": 5,
+    "authenticity_basis": "Portuguese Wikipedia: Cuscuz de tapioca, https://pt.wikipedia.org/wiki/Cuscuz_de_tapioca. The dish's own page in its own language calls it a Brazilian dish from Bahia."
   },
   {
     "id": "doces-cristalizados",
@@ -59324,36 +57762,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
-  },
-  {
-    "id": "northeast-region",
-    "name": "Northeast Region",
-    "name_variations": [],
-    "description": "typical dessert of the of Brazil",
-    "cuisine": "Brazilian",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Northeast Region",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Northeast_Region",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Northeast Region, https://en.wikipedia.org/wiki/Northeast_Region"
   },
   {
     "id": "espuma-de-sapo",
@@ -59440,10 +57848,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fios de ovos, https://en.wikipedia.org/wiki/Fios_de_ovos. The dish's own page calls it a traditional Portuguese sweet food. The record was marked Brazilian. The page calls it Portuguese and says it spread to many countries.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fios de ovos, https://en.wikipedia.org/wiki/Fios_de_ovos. The dish's own page calls it a traditional Portuguese sweet food. The record was marked Brazilian. The page calls it Portuguese and says it spread to many countries. Name line from the etymology on Wikipedia: Fios de ovos, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fios de ovos, https://en.wikipedia.org/wiki/Fios_de_ovos. The dish's own page calls it a traditional Portuguese sweet food."
+    "authenticity_basis": "Wikipedia: Fios de ovos, https://en.wikipedia.org/wiki/Fios_de_ovos. The dish's own page calls it a traditional Portuguese sweet food.",
+    "name_line": "Literally egg threads."
   },
   {
     "id": "furrundu",
@@ -59530,10 +57939,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Mané pelado, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mané pelado, https://en.wikipedia.org/wiki/Man%C3%A9_pelado"
+    "authenticity_basis": "Wikipedia: Mané pelado, https://en.wikipedia.org/wiki/Man%C3%A9_pelado",
+    "name_line": "Literally naked Mané."
   },
   {
     "id": "manjar-branco",
@@ -59566,36 +57976,6 @@
     "authenticity_basis": "Wikipedia: Manjar branco, https://en.wikipedia.org/wiki/Manjar_branco"
   },
   {
-    "id": "marmelada-de-santa-luzia",
-    "name": "Marmelada de Santa Luzia",
-    "name_variations": [],
-    "description": "Marmelada de Santa Luzia (Portuguese: [maɣmeˈlada ʤɪ ˈsɐ͂ta luˈzia] lit. 'Quince Jam from Santa Luzia') is a variety of quince cheese that is traditional to the Brazilian state of Goiás. The confection is produced in the municipalities of Cidade Ocidental and Luziânia primarily by artisans of quilombola descent. In 2022, the confection was recognized as an Immaterial Cultural Heritage of Goiás.",
-    "cuisine": "Brazilian",
-    "category": "dessert",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Marmelada de Santa Luzia",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Marmelada_de_Santa_Luzia",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Marmelada de Santa Luzia, https://en.wikipedia.org/wiki/Marmelada_de_Santa_Luzia"
-  },
-  {
     "id": "maria-mole",
     "name": "Maria-mole",
     "name_variations": [],
@@ -59620,10 +58000,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Maria-mole, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maria-mole, https://en.wikipedia.org/wiki/Maria-mole"
+    "authenticity_basis": "Wikipedia: Maria-mole, https://en.wikipedia.org/wiki/Maria-mole",
+    "name_line": "Literally limp Mary."
   },
   {
     "id": "mugunza",
@@ -59691,10 +58072,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Olho de sogra, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Olho de sogra, https://en.wikipedia.org/wiki/Olho_de_sogra"
+    "authenticity_basis": "Wikipedia: Olho de sogra, https://en.wikipedia.org/wiki/Olho_de_sogra",
+    "name_line": "Portuguese for mother-in-law's eye, for its eye-like shape."
   },
   {
     "id": "pacoca",
@@ -59721,17 +58103,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Paçoca, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Paçoca, https://en.wikipedia.org/wiki/Pa%C3%A7oca"
+    "authenticity_basis": "Wikipedia: Paçoca, https://en.wikipedia.org/wiki/Pa%C3%A7oca",
+    "name_line": "From the Tupi pa'soka, crumble."
   },
   {
     "id": "chocolate-salami",
     "name": "chocolate salami",
     "name_variations": [],
     "description": "A Brazilian variant of the , consists of crushed biscuits (usually similar to Marie biscuits) mixed in brigadeiro",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59751,17 +58134,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami, which says: it calls it an Italian and Portuguese dessert; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami. The dish's own page was opened. It calls it an Italian and Portuguese dessert, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami. The dish's own page was opened. It calls it an Italian and Portuguese dessert, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "pao-de-mel",
     "name": "Pão de mel",
     "name_variations": [],
     "description": "A little cake made of honey, filled with condensed milk cream and covered with a thin layer of chocolate",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59781,17 +58164,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Pão de mel on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel, which says: the Portuguese page gives a European origin and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel. The dish's own page was opened. The Portuguese page gives a European origin and names no single country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel. The dish's own page was opened. The Portuguese page gives a European origin and names no single country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "papo-de-anjo",
     "name": "Papo-de-anjo",
     "name_variations": [],
     "description": "a traditional Portuguese dessert made chiefly from whipped egg yolks, baked and then boiled in sugar syrup",
-    "cuisine": "Brazilian",
+    "cuisine": "Portuguese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59811,10 +58194,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Papo-de-anjo, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Papo-de-anjo, https://en.wikipedia.org/wiki/Papo-de-anjo. The dish's own page calls it a traditional Portuguese dessert. The stored cuisine was Brazilian.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Papo-de-anjo, https://en.wikipedia.org/wiki/Papo-de-anjo"
+    "authenticity_basis": "Wikipedia: Papo-de-anjo, https://en.wikipedia.org/wiki/Papo-de-anjo. The dish's own page calls it a traditional Portuguese dessert. The stored cuisine was Brazilian.",
+    "name_line": "Roughly angel's double chin."
   },
   {
     "id": "pastel-doce",
@@ -59942,10 +58326,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pavê, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pavê, https://en.wikipedia.org/wiki/Pav%C3%AA"
+    "authenticity_basis": "Wikipedia: Pavê, https://en.wikipedia.org/wiki/Pav%C3%AA",
+    "name_line": "Said to come from the French pavé, cobblestone pavement."
   },
   {
     "id": "pe-de-moleque",
@@ -59972,10 +58357,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pé de moleque, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pé de moleque, https://en.wikipedia.org/wiki/P%C3%A9_de_moleque"
+    "authenticity_basis": "Wikipedia: Pé de moleque, https://en.wikipedia.org/wiki/P%C3%A9_de_moleque",
+    "name_line": "Literally brat's foot."
   },
   {
     "id": "pudim-de-leite-moca",
@@ -60062,10 +58448,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Quindim, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Quindim, https://en.wikipedia.org/wiki/Quindim"
+    "authenticity_basis": "Wikipedia: Quindim, https://en.wikipedia.org/wiki/Quindim",
+    "name_line": "From dikende in Kikongo, a Bantu language."
   },
   {
     "id": "romeu-e-julieta",
@@ -60092,10 +58479,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Romeu e Julieta, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Romeu e Julieta, https://en.wikipedia.org/wiki/Romeu_e_Julieta"
+    "authenticity_basis": "Wikipedia: Romeu e Julieta, https://en.wikipedia.org/wiki/Romeu_e_Julieta",
+    "name_line": "Portuguese for Romeo and Juliet."
   },
   {
     "id": "torta-alema",
@@ -60126,66 +58514,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
-  },
-  {
-    "id": "griddle",
-    "name": "Griddle",
-    "name_variations": [],
-    "description": "pancake",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Griddle",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Griddle",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Griddle, https://en.wikipedia.org/wiki/Griddle"
-  },
-  {
-    "id": "bannock",
-    "name": "Bannock",
-    "name_variations": [],
-    "description": "Bannock may mean: Bannock (British and Irish food), a kind of bread, cooked on a stone or griddle served mainly in Scotland but consumed throughout the British Isles Bannock (Indigenous American food), various types of bread, usually prepared by pan-frying also known as a native delicacy Bannock people, a Native American people of what is now southeastern Oregon and western Idaho Bannock County, Idaho Bannock Mountain, a summit in Washington state, US Bannock, Ohio...",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bannock",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bannock",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bannock, https://en.wikipedia.org/wiki/Bannock"
   },
   {
     "id": "crumpet",
@@ -60224,7 +58552,7 @@
     "name": "English muffin",
     "name_variations": [],
     "description": "An English muffin is a small, round, flat yeast-leavened (sometimes sourdough) bread which is commonly about 4 in (10 cm) in diameter and 1.5 in (4 cm) tall. It is generally split horizontally and served toasted. They are unsweetened and frequently eaten with sweet or savoury toppings, such as butter, fruit jam, honey, eggs, sausage, bacon, or cheese. English muffins are an essential ingredient in eggs Benedict and a variety of breakfast sandwiches derived from it, such...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60244,10 +58572,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin, which says: its lead names no single country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin. The dish's own page was opened. Its lead names no single country of origin, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin. The dish's own page was opened. Its lead names no single country of origin, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "griddle-scone",
@@ -60412,36 +58740,6 @@
     "authenticity_basis": "Wikipedia: Cockle bread, https://en.wikipedia.org/wiki/Cockle_bread"
   },
   {
-    "id": "malt",
-    "name": "malt",
-    "name_variations": [],
-    "description": "Granary bread – made from ed-grain flour (in the United Kingdom, Granary flour, a proprietary malted-grain flour, is a brand name, so bakeries may call these breads malthouse or malted-grain bread.) See: sprouted bread for similar",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Malt",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Malt",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Malt, https://en.wikipedia.org/wiki/Malt"
-  },
-  {
     "id": "rowie",
     "name": "Rowie",
     "name_variations": [
@@ -60473,36 +58771,6 @@
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Buttery (bread), https://en.wikipedia.org/wiki/Buttery_(bread)"
-  },
-  {
-    "id": "loaf",
-    "name": "Loaf",
-    "name_variations": [],
-    "description": "A loaf (pl.: loaves) is a (usually) rounded or oblong quantity of food, typically and originally of bread. It is common to bake bread in a rectangular bread pan or loaf pan because some kinds of bread dough tend to collapse and spread out during the cooking process if not constrained; the shape of less viscous doughs can be maintained with a bread pan whose sides are higher than the uncooked dough. More viscous doughs can be hand-moulded into the desired loaf shape and...",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Loaf",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Loaf",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Loaf, https://en.wikipedia.org/wiki/Loaf"
   },
   {
     "id": "batch-loaf",
@@ -60569,7 +58837,7 @@
     "name": "Manchet",
     "name_variations": [],
     "description": "Manchet, manchette or michette is a wheaten, yeast-leavened bread of very good quality, or a small flat circular loaf. It is a bread that was small enough to be held in the hand.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60589,10 +58857,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "milk-roll",
@@ -60689,7 +58957,7 @@
     "name": "Plain loaf",
     "name_variations": [],
     "description": "A plain loaf, slices of which are known in Scots as plain breid (pronounced [plen brid]), is a traditional style of loaf made chiefly in Scotland and Ireland. It has a dark, well-fired crust on the top and bottom of the bread. There is no crust on the sides due to the unbaked loaves being stuck together in batches, baked together then torn into individual loaves afterwards. The term batch loaf is sometimes used. This was once the more widely available style of loaf in...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60709,17 +58977,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf, which says: it says it is made chiefly in Scotland and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf. The dish's own page was opened. It says it is made chiefly in Scotland and Ireland, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf. The dish's own page was opened. It says it is made chiefly in Scotland and Ireland, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "tiger-bread",
     "name": "Tiger bread",
     "name_variations": [],
     "description": "Tiger bread (Dutch: Tijgerbrood), also known as Dutch crunch and under various brand names, is a bread of Dutch origin that has a mottled crust.",
-    "cuisine": "British",
+    "cuisine": "Dutch",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60750,40 +59018,10 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tiger bread, https://en.wikipedia.org/wiki/Tiger_bread. The dish's own page calls it a bread of Dutch origin. The stored cuisine was British.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tiger bread, https://en.wikipedia.org/wiki/Tiger_bread"
-  },
-  {
-    "id": "bun",
-    "name": "Bun",
-    "name_variations": [],
-    "description": "A bun is a type of bread that is round and small enough that it can generally be eaten hand-held. Whether a bun is considered sweetened or unsweetened differs between countries: it is considered sweetened in England, Scotland and Wales, (except for the North-East of England where it is both) a savory bread in Northern Ireland, and either a sweet bread or a savory bread roll in the United States.",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Bun",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Bun",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bun, https://en.wikipedia.org/wiki/Bun"
+    "authenticity_basis": "Wikipedia: Tiger bread, https://en.wikipedia.org/wiki/Tiger_bread. The dish's own page calls it a bread of Dutch origin. The stored cuisine was British."
   },
   {
     "id": "barm-cake",
@@ -60820,7 +59058,7 @@
     "name": "Bap",
     "name_variations": [],
     "description": "BAP or bap may refer to:",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60840,10 +59078,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: BAP, a disambiguation page that names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: BAP, https://en.wikipedia.org/wiki/BAP. The dish is named only on a list page, not in an article of its own.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: BAP, https://en.wikipedia.org/wiki/BAP"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: BAP, https://en.wikipedia.org/wiki/BAP. The dish is named only on a list page, not in an article of its own."
   },
   {
     "id": "devonshire-split",
@@ -60966,100 +59204,6 @@
     "authenticity_basis": "Wikipedia list: List of British breads, https://en.wikipedia.org/wiki/List_of_British_breads"
   },
   {
-    "id": "roll",
-    "name": "Roll",
-    "name_variations": [
-      "rolls"
-    ],
-    "description": "Roll may refer to:",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Roll",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Roll",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Roll, https://en.wikipedia.org/wiki/Roll"
-  },
-  {
-    "id": "sub",
-    "name": "Sub",
-    "name_variations": [],
-    "description": "Sub or SUB may refer to:",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Sub",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Sub",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sub, https://en.wikipedia.org/wiki/Sub"
-  },
-  {
-    "id": "flatbread",
-    "name": "Flatbread",
-    "name_variations": [
-      "flatbreads"
-    ],
-    "description": "A flatbread is bread typically made with flour, water, and salt, with or without leavening, which are mixed and rolled into flattened dough. They are usually baked quickly at high temperatures and range from below one millimeter to a few centimeters in thickness. Flatbreads are distinguished from other flour-based foods such as loaf breads, which have lower proportions of crust relative to crumb; pancakes, which use liquid batter rather than firm dough; and crackers,...",
-    "cuisine": "British",
-    "category": "bread",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "Flatbread",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Flatbread",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
-      }
-    ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
-    "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Flatbread, https://en.wikipedia.org/wiki/Flatbread"
-  },
-  {
     "id": "farl",
     "name": "Farl",
     "name_variations": [],
@@ -61084,10 +59228,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Farl, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Farl, https://en.wikipedia.org/wiki/Farl"
+    "authenticity_basis": "Wikipedia: Farl, https://en.wikipedia.org/wiki/Farl",
+    "name_line": "A shorter form of fardel, a Lowland Scots word for a three-cornered cake, the fourth part of a round."
   },
   {
     "id": "derbyshire-oatcake",
@@ -61197,7 +59342,7 @@
     "name": "Potato cake",
     "name_variations": [],
     "description": "Potato cake is a name given to various shaped potato dishes around the world, including a patty of hashed potatoes, a fried patty of mashed potato, a fried and battered slice of potato, or a flatbread made with mashed potato and flour. In Northern England and some states in Australia, a thin slice of potato that is battered and deep-fried may be called a potato scallop. In other parts of Australia, and New Zealand, the terms potato cake, potato flip and potato fritter may...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61228,10 +59373,10 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake, which says: it says the name is given to various potato dishes around the world; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake. The dish's own page was opened. It says the name is given to various potato dishes around the world, so no single cuisine is stated and the score is 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake. The dish's own page was opened. It says the name is given to various potato dishes around the world, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "bara-brith",
@@ -61348,10 +59493,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Colston bun, opened 2026-12-05.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Colston bun, https://en.wikipedia.org/wiki/Colston_bun"
+    "authenticity_basis": "Wikipedia: Colston bun, https://en.wikipedia.org/wiki/Colston_bun",
+    "name_line": "Named after Edward Colston, a Bristol merchant and MP, credited with the original recipe."
   },
   {
     "id": "dripping-cake",
@@ -302237,7 +300383,8 @@
     "name": "submarine sandwich",
     "name_variations": [
       "Hoagie",
-      "American sub"
+      "American sub",
+      "Sub"
     ],
     "description": "Hero, hoagie, or",
     "cuisine": "American",
@@ -302260,7 +300407,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of sandwiches."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of sandwiches. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Hoagie (hoagie) on 2026-12-05: the same dish on the same page. Folded in American sub (american-sub) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of sandwiches. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Hoagie (hoagie) on 2026-12-05: the same dish on the same page. Folded in American sub (american-sub) on 2026-12-05: the same dish on the same page. Folded in Sub (sub) on 2026-12-05: Sub is the short name given on the Submarine sandwich page. The cited Sub page was a disambiguation page and was not carried over.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Submarine sandwich, https://en.wikipedia.org/wiki/Submarine_sandwich"
@@ -337561,7 +335708,9 @@
   {
     "id": "bannock-british-and-irish-food",
     "name": "Bannock (British and Irish food)",
-    "name_variations": [],
+    "name_variations": [
+      "Bannock"
+    ],
     "description": "A bannock is a variety of flatbread (classed as quick bread in North America) cooked from flour, typically round, which is common in Scotland and other areas in Britain and Ireland, as well as variants among indigenous peoples in North America. They are usually cut into sections before serving.",
     "cuisine": "Unspecified",
     "category": "bread",
@@ -337583,10 +335732,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Flatbreads. Cuisine set only when that category name states it.",
+    "source_notes": "Bare expansion from opened category Category:Flatbreads. Cuisine set only when that category name states it. Rechecked 2026-12-05. Wikipedia: Bannock (British and Irish food), https://en.wikipedia.org/wiki/Bannock_(British_and_Irish_food). The dish's own page was opened. It says it is common in Scotland and other areas of Britain and Ireland, with variants among indigenous peoples of North America, so no single cuisine is stated and the score is 3. Folded in Bannock (bannock) on 2026-12-05: the same bread. The cited Bannock page was a disambiguation page and was not carried over; its British cuisine was not carried over either.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bannock (British and Irish food), https://en.wikipedia.org/wiki/Bannock_(British_and_Irish_food)"
+    "authenticity_basis": "Wikipedia: Bannock (British and Irish food), https://en.wikipedia.org/wiki/Bannock_(British_and_Irish_food). The dish's own page was opened. It says it is common in Scotland and other areas of Britain and Ireland, with variants among indigenous peoples of North America, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "bannock-indigenous-american-food",
