@@ -273990,6 +273990,37 @@
     "authenticity_basis": "Wikipedia: Pepper pot soup, https://en.wikipedia.org/wiki/Pepper_pot_soup"
   },
   {
+    "id": "pipikaula",
+    "name": "Pipikaula",
+    "name_variations": [],
+    "description": "Pipikaula (\"beef rope\") is a Hawaiian cuisine dish of salted and dried beef similar to beef jerky. Pipikaula was eaten by Hawaiian cowboys (paniolos). It was usually broiled before serving.",
+    "cuisine": "Hawaiian",
+    "category": "Unspecified",
+    "core_ingredients": [],
+    "optional_ingredients": [],
+    "pantry_ingredients": [],
+    "known_swaps": [],
+    "allergens": [],
+    "sources": [
+      {
+        "kind": "opened-page",
+        "title": "Pipikaula",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Pipikaula",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-25",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      }
+    ],
+    "source_notes": "Bare expansion from opened category Category:Beef dishes. Cuisine set only when that category name states it. Restored 2026-12-05: integrity pass 56 removed this record as dried meat. Pipikaula is a named Hawaiian preparation of salted, dried beef, usually broiled before serving, so it is kept. Rechecked 2026-12-05: score 4. Wikipedia: Pipikaula, https://en.wikipedia.org/wiki/Pipikaula. The dish's own page calls it a Hawaiian cuisine dish of salted and dried beef, usually broiled before serving. Name line from Wikipedia: Pipikaula, opened 2026-12-05.",
+    "from_scratch_notes": "",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Pipikaula, https://en.wikipedia.org/wiki/Pipikaula. The dish's own page calls it a Hawaiian cuisine dish of salted and dried beef, usually broiled before serving.",
+    "name_line": "Beef rope."
+  },
+  {
     "id": "posta-sudada",
     "name": "Posta sudada",
     "name_variations": [],
@@ -274509,6 +274540,48 @@
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Burmese pork offal skewers, https://en.wikipedia.org/wiki/Burmese_pork_offal_skewers. The dish's own page says they are a popular street food in Burmese cuisine.",
     "name_line": "Wet tha dok hto means pork on a skewer."
+  },
+  {
+    "id": "carne-de-chango",
+    "name": "Carne de chango",
+    "name_variations": [],
+    "description": "Carne de chango (Spanish for \"monkey meat\") is a lime-marinated, smoke-cured cut of pork loin principally seen in the Catemaco region of the state of Veracruz in Mexico. The switch from monkey meat to pork meat arose from the hunting to the edge of extinction of the two monkey species resident in the Sierra de Los Tuxtlas. Generally, pork loin is marinated for several hours in orange or lemon juice, salt, pepper, and sometimes garlic and achiote. While the meat is...",
+    "cuisine": "Mexican",
+    "category": "Unspecified",
+    "core_ingredients": [],
+    "optional_ingredients": [],
+    "pantry_ingredients": [],
+    "known_swaps": [],
+    "allergens": [],
+    "sources": [
+      {
+        "kind": "opened-page",
+        "title": "Carne de chango",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Carne_de_chango",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-25",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Carne de chango",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Carne_de_chango",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score, cuisine and any name line only. Ingredients not copied."
+      }
+    ],
+    "source_notes": "Bare expansion from opened category Category:Pork dishes. Cuisine set only when that category name states it. Restored 2026-12-05: integrity pass 56 removed this record as cured meat. Carne de chango is a named, marinated and smoked preparation of pork loin ordered as a dish, so it is kept. Rechecked 2026-12-05: score 5. Spanish Wikipedia: Carne de chango, https://es.wikipedia.org/wiki/Carne_de_chango. The dish's own page in its own language calls it a dish of smoked meat marinated in a citrus sauce, typical of Los Tuxtlas in the Mexican state of Veracruz. Name line from Spanish Wikipedia: Carne de chango, opened 2026-12-05.",
+    "from_scratch_notes": "",
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Carne de chango, https://es.wikipedia.org/wiki/Carne_de_chango. The dish's own page in its own language calls it a dish of smoked meat marinated in a citrus sauce, typical of Los Tuxtlas in the Mexican state of Veracruz.",
+    "name_line": "Mexican Spanish for monkey meat; it is now made with pork."
   },
   {
     "id": "chanchigorri-cake",
@@ -278293,6 +278366,58 @@
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Poulet au fromage, https://en.wikipedia.org/wiki/Poulet_au_fromage. The dish's own page calls it a French dish.",
     "name_line": "Chicken with cheese."
+  },
+  {
+    "id": "provoleta",
+    "name": "Provoleta",
+    "name_variations": [],
+    "description": "Provoleta is an Argentine variant of provolone cheese described as \"Argentine pulled-curd provolone cheese\". It can be heated on a grill, or indoors in a cast-iron pan. The cheese is firm and can hold its shape when grilled.",
+    "cuisine": "Argentine",
+    "category": "Unspecified",
+    "core_ingredients": [],
+    "optional_ingredients": [],
+    "pantry_ingredients": [],
+    "known_swaps": [],
+    "allergens": [],
+    "sources": [
+      {
+        "kind": "opened-page",
+        "title": "Provoleta",
+        "author": "",
+        "year": "",
+        "url": "https://en.wikipedia.org/wiki/Provoleta",
+        "publication": "Wikipedia",
+        "accessed": "2026-11-25",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Provoleta",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q6089049",
+        "publication": "Wikidata",
+        "accessed": "2026-12-01",
+        "verified": true,
+        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Provoleta",
+        "author": "",
+        "year": "",
+        "url": "https://es.wikipedia.org/wiki/Provoleta",
+        "publication": "Wikipedia",
+        "accessed": "2026-12-05",
+        "verified": true,
+        "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score, cuisine and any name line only. Ingredients not copied."
+      }
+    ],
+    "source_notes": "Bare expansion from opened category Category:Cheese dishes. Cuisine set only when that category name states it. Restored 2026-12-05: integrity pass 57 removed this record under the cheese convention. Provoleta is a named preparation of the cheese (grilled provolone) ordered as a dish, like the brief's marinated olives, so it is kept. Rechecked 2026-12-05: score 5. Spanish Wikipedia: Provoleta, https://es.wikipedia.org/wiki/Provoleta. The dish's own page in its own language calls provoleta a typical dish of Argentine gastronomy, grilled provolone served as a starter at the asado.",
+    "from_scratch_notes": "",
+    "authenticity_score": 5,
+    "authenticity_basis": "Spanish Wikipedia: Provoleta, https://es.wikipedia.org/wiki/Provoleta. The dish's own page in its own language calls provoleta a typical dish of Argentine gastronomy, grilled provolone served as a starter at the asado."
   },
   {
     "id": "quesillo",
