@@ -32754,7 +32754,7 @@
         "note": "The title Pickle is a disambiguation page. This article's alternate name is Pickle, and the lead says a pickled cucumber is commonly known as a pickle in the United States and Canada. Infobox course is hors d'oeuvre. No single cuisine, author, or article year is printed. A stated brine concentration was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 2. The cited page, Pickle, is a disambiguation page, not an article on a dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 2. The cited page, Pickle, is a disambiguation page, not an article on a dish. Pass 101 (2026-12-06): The opened page is the pickling article, covering cucumbers, achar and other preserves, not one dish. Score stays 2. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 2,
     "authenticity_basis": "The cited page, Pickle, is a disambiguation page, not an article on a dish."
@@ -32957,10 +32957,10 @@
         "note": "The Pide title is a disambiguation page. Turkish pide redirects here. The article says içli pide is also called simply pide. Infobox country is Turkey and course is main course. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in İçli pide (icli-pide) on 2026-12-06: the page says İçli pide is also called simply pide; the pide record already cites it.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in İçli pide (icli-pide) on 2026-12-06: the page says İçli pide is also called simply pide; the pide record already cites it. Pass 101 (2026-12-06): Score 4 to 2. Cuisine stays Turkish because içli pide is one of the entries. No name etymology, so no name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pide, https://en.wikipedia.org/wiki/Pide Wikipedia: İçli pide, https://en.wikipedia.org/wiki/%C4%B0%C3%A7li_pide"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pide, https://en.wikipedia.org/wiki/Pide. The opened page is a disambiguation, covering Turkish stuffed bread, pita, and non-food names. Score 2."
   },
   {
     "id": "pierogi",
@@ -33391,10 +33391,11 @@
         "note": "Wikidata Q17085480 (Pique macho): Bolivian food. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pique a lo macho (pique-a-lo-macho) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pique a lo macho (pique-a-lo-macho) on 2026-12-05: the same dish on the same page. Pass 101 (2026-12-06): English Wikipedia gives that and dates the dish to two Cochabamba cooks in the mid-1970s. Kept, with that date. Cuisine stays Bolivian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pique macho, https://en.wikipedia.org/wiki/Pique_macho"
+    "authenticity_basis": "Wikipedia: Pique macho, https://en.wikipedia.org/wiki/Pique_macho",
+    "name_line": "From the challenge to eat it if you think you are man enough."
   },
   {
     "id": "pisco-sour",
@@ -33454,7 +33455,7 @@
         "note": "Opened IBA official cocktail page, Contemporary Classics. Ingredients: 60 ml pisco, 30 ml fresh lemon juice, 20 ml simple syrup, 1 raw whole egg white. Garnish: a few dashes of Amargo bitters. The page does not mention lime and does not state a cuisine. Footer © IBA 2026 is not a recipe year."
       }
     ],
-    "source_notes": "Peruvian cocktail classic; standard bar menus IBA official page (opened 2026-11-17) is a cocktail, so category is drink; the record's category main contradicts that. The page uses fresh lemon juice, not the record's lime, and simple syrup rather than the pantry sugar. Pisco and egg white match. Amargo bitters are the garnish and have no ingredient id. The page does not say Peruvian, so cuisine is unset.",
+    "source_notes": "Peruvian cocktail classic; standard bar menus IBA official page (opened 2026-11-17) is a cocktail, so category is drink; the record's category main contradicts that. The page uses fresh lemon juice, not the record's lime, and simple syrup rather than the pantry sugar. Pisco and egg white match. Amargo bitters are the garnish and have no ingredient id. The page does not say Peruvian, so cuisine is unset. Pass 101 (2026-12-06): The cited page did not return usable text. No change. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pisco sour, https://en.wikipedia.org/wiki/Pisco_sour International Bartenders Association: https://iba-world.com/iba-official-cocktail/pisco-sour/"
@@ -33668,10 +33669,11 @@
         "note": "Po'boy redirects here. Short description is sandwich originally from Louisiana. Alternate names include po-boy and po boy. Country is New Orleans, Louisiana. Course is blank and main ingredient is listed as multiple. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 101 (2026-12-06): English Wikipedia places the sandwich in New Orleans and does not adopt the Martin brothers story as fact. Cuisine stays Creole. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po%27_boy Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po'_boy"
+    "authenticity_basis": "Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po%27_boy Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po'_boy",
+    "name_line": "The page gives a 1929 streetcar-strike story as a local theory."
   },
   {
     "id": "polenta",
@@ -33741,10 +33743,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine Italian not supported by Wikipedia: Polenta, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine Italian not supported by Wikipedia: Polenta, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 101 (2026-12-06): English Wikipedia gives that gloss, names Italy, and says migrants also took it to Brazil, Uruguay and Argentina. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Polenta, https://en.wikipedia.org/wiki/Polenta"
+    "authenticity_basis": "Wikipedia: Polenta, https://en.wikipedia.org/wiki/Polenta",
+    "name_line": "From Latin pollen, fine flour."
   },
   {
     "id": "pollo-a-la-brasa",
@@ -33809,7 +33812,7 @@
         "note": "Short description is Peruvian chicken dish. National cuisine is Peruvian. Alternate names include pollo asado, blackened chicken, and charcoal chicken. Main ingredient is chicken and minor ingredient is salt. Course is blank. The infobox year 1950s is the dish's origin, not an article year. No author is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 101 (2026-12-06): English Wikipedia says Roger Schuler and Franz Ulrich made it in Peru in the 1950s. That is a dish origin, not a word etymology, so no name line. Cuisine stays Peruvian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pollo a la brasa, https://en.wikipedia.org/wiki/Pollo_a_la_brasa"
@@ -33955,10 +33958,11 @@
         "note": "Short description is French beef stew. Country is France. Type is main dish and course is blank. Main ingredients are meat and vegetables, typically carrots, celery, leeks, onions, and turnips. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 101 (2026-12-06): English Wikipedia gives that gloss and names France. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pot-au-feu, https://en.wikipedia.org/wiki/Pot-au-feu"
+    "authenticity_basis": "Wikipedia: Pot-au-feu, https://en.wikipedia.org/wiki/Pot-au-feu",
+    "name_line": "French for pot on the fire."
   },
   {
     "id": "poutine",
