@@ -19902,7 +19902,7 @@
     "name": "Gyoza",
     "name_variations": [],
     "description": "Gyoza — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Japanese",
     "category": "dumpling",
     "core_ingredients": [
       {
@@ -19976,10 +19976,11 @@
         "note": "Opened from the gyoza title, which is this article. The page says gyōza are a Japanese version of jiaozi, with a richer garlic flavor and thinner wrappers than the Chinese version. In that discussion it gives a common filling of minced pork, sometimes chicken or beef, cabbage, Asian chives, sesame oil, and garlic or ginger, wrapped in thinly rolled dough. A black-vinegar and soy dip is stated for jiaozi generally and was not added as a gyoza ingredient."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The gyoza page is the jiaozi article. It defines gyōza as the Japanese version and distinguishes it by a richer garlic flavor and thinner wrappers. The filling it states there is minced pork, sometimes chicken or beef, cabbage, Asian chives, sesame oil, and garlic or ginger, in thin dough. Ginger is optional because the page says garlic or ginger. The vinegar and soy dip is described for jiaozi in general and was not added. No article publication year is printed. Rechecked 2026-12-05: score 4 to 2. The only opened page is Jiaozi, the article on the Chinese dumpling, not an article on gyoza. The record calls the dish Japanese; the page is about Chinese jiaozi. Correction 2026-12-05: stored cuisine Japanese not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The gyoza page is the jiaozi article. It defines gyōza as the Japanese version and distinguishes it by a richer garlic flavor and thinner wrappers. The filling it states there is minced pork, sometimes chicken or beef, cabbage, Asian chives, sesame oil, and garlic or ginger, in thin dough. Ginger is optional because the page says garlic or ginger. The vinegar and soy dip is described for jiaozi in general and was not added. No article publication year is printed. Rechecked 2026-12-05: score 4 to 2. The only opened page is Jiaozi, the article on the Chinese dumpling, not an article on gyoza. The record calls the dish Japanese; the page is about Chinese jiaozi. Correction 2026-12-05: stored cuisine Japanese not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 90 (2026-12-06): Cuisine was Unspecified. Set to Japanese from the page. Score stays 2.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Jiaozi, the article on the Chinese dumpling, not an article on gyoza. The record calls the dish Japanese; the page is about Chinese jiaozi."
+    "authenticity_basis": "Wikipedia: Jiaozi, https://en.wikipedia.org/wiki/Jiaozi. Gyoza is a section of that article, not its own article, so the score stays 2. The page calls it a Japanese version.",
+    "name_line": "The page says gyōza was likely taken from the Manchu word giyose."
   },
   {
     "id": "gyros",
@@ -20152,7 +20153,7 @@
     "name": "Haggis",
     "name_variations": [],
     "description": "Haggis — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Scottish",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -20242,10 +20243,11 @@
         "note": "Opened page. Describes a savoury pudding and sausage of sheep's pluck (heart, liver, and lungs) minced with chopped onion, oatmeal, suet, seasonings, and salt, mixed with stock, traditionally encased in the stomach, with an artificial casing often used now. Infobox main ingredients: sheep's heart, liver and lungs, and stomach (or sausage casing); onion, oatmeal, suet, spices. Optional seasonings named: dried coriander, cinnamon, and nutmeg."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia Haggis calls it Scottish. Article year unstated. Core list is the traditional contents the page names. Sausage casing is the stated modern alternative to stomach. Dried coriander, cinnamon, and nutmeg are named as optional. The page also describes vegetarian substitutes (pulses, nuts, vegetables, oats, barley, lentils, and beans), pig offal in some commercial haggis, and kosher or tinned forms; those were not added as ingredients of the traditional dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia Haggis calls it Scottish. Article year unstated. Core list is the traditional contents the page names. Sausage casing is the stated modern alternative to stomach. Dried coriander, cinnamon, and nutmeg are named as optional. The page also describes vegetarian substitutes (pulses, nuts, vegetables, oats, barley, lentils, and beans), pig offal in some commercial haggis, and kosher or tinned forms; those were not added as ingredients of the traditional dish. Pass 90 (2026-12-06): Cuisine was Scottish. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Haggis, https://en.wikipedia.org/wiki/Haggis"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Haggis, https://en.wikipedia.org/wiki/Haggis. Own article opened. The Gaelic gloss is stated. The page also records an English recipe of about 1430, so no single origin. Score 3.",
+    "name_line": "From Scottish Gaelic taigeis. The origin of the dish is disputed."
   },
   {
     "id": "hainanese-chicken-rice",
@@ -20341,10 +20343,11 @@
         "note": "Opened page. Describes poached or roasted chicken with rice cooked in chicken stock using chicken fat, ginger, garlic, and pandan leaves, served with a chilli-and-garlic dipping sauce, usually with dark soy sauce and ground ginger, and usually with cucumber, tomato, or cilantro. Cucumber is described as boiled in the chicken broth with light soy sauce and a dash of sesame oil. Nonya acar is named as an optional additional side."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The page associates the dish with Cambodia, Indonesia, Malaysia, Myanmar, Singapore, Thailand, and Vietnam, and says it is commonly associated with Singaporean cuisine, so no single cuisine was recorded. Article year unstated. Malaysian, Thai, Vietnamese, and Cambodian variant ingredients (barbecue sauces, chicken blood tofu, daikon broth, tauchu, pineapple-free pickled vegetables, rice balls, and the like) are described separately and were not added. Tomato and cilantro are garnishes the page says are usual alternatives or additions to cucumber. Rechecked 2026-12-05. Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Khao man gai (khao-man-gai) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The page associates the dish with Cambodia, Indonesia, Malaysia, Myanmar, Singapore, Thailand, and Vietnam, and says it is commonly associated with Singaporean cuisine, so no single cuisine was recorded. Article year unstated. Malaysian, Thai, Vietnamese, and Cambodian variant ingredients (barbecue sauces, chicken blood tofu, daikon broth, tauchu, pineapple-free pickled vegetables, rice balls, and the like) are described separately and were not added. Tomato and cilantro are garnishes the page says are usual alternatives or additions to cucumber. Rechecked 2026-12-05. Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Khao man gai (khao-man-gai) on 2026-12-05: the same dish on the same page. Pass 90 (2026-12-06): English Wikipedia says immigrants from Hainan adapted Wenchang chicken, and that the dish is also a national dish of Singapore and is eaten in several other countries. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Named for Hainan."
   },
   {
     "id": "hallaca",
@@ -20848,10 +20851,11 @@
         "note": "Opened page. Calls har gow a traditional Cantonese dumpling served as dim sum, made of shrimp meat steamed in a flour wrapper. Place of origin Guangdong, China, in the Cantonese-speaking region. Main ingredients named: wheat starch and tapioca starch for the wrapper; shrimp, cooked pork fat, bamboo shoots, scallions, cornstarch, sesame oil, soy sauce, sugar, and other seasonings for the filling."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Cuisine recorded as Cantonese from the page's own wording (Cantonese dumpling; Guangdong, China). Article year unstated. 'Other seasonings' is not expanded. No optional variations are stated on the page. Cornstarch, sesame oil, soy sauce, and sugar are the seasonings the page names, so they are pantry_add; the wrapper starches, shrimp, pork fat, bamboo shoots, and scallion are core_add.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Cuisine recorded as Cantonese from the page's own wording (Cantonese dumpling; Guangdong, China). Article year unstated. 'Other seasonings' is not expanded. No optional variations are stated on the page. Cornstarch, sesame oil, soy sauce, and sugar are the seasonings the page names, so they are pantry_add; the wrapper starches, shrimp, pork fat, bamboo shoots, and scallion are core_add. Pass 90 (2026-12-06): English Wikipedia gives that gloss and names Guangdong. Cuisine stays Cantonese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Har gow, https://en.wikipedia.org/wiki/Har_gow"
+    "authenticity_basis": "Wikipedia: Har gow, https://en.wikipedia.org/wiki/Har_gow",
+    "name_line": "Cantonese for shrimp dumpling."
   },
   {
     "id": "hawaiian-pizza",
@@ -20925,10 +20929,11 @@
         "note": "Opened page. Says Hawaiian pizza is a pizza invented in Canada, topped with pineapple, tomato sauce, mozzarella cheese, and either ham or bacon. No article publication year is stated."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Cuisine recorded as Canadian because the page says the pizza was invented in Canada. It calls the food a pizza, which is not one of the library category words, so category is null. Ham or bacon are alternatives; ham is listed in core_add and bacon in optional_add. No other toppings are named on the page. Article year unstated. Rechecked 2026-12-05. Wikipedia: Hawaiian pizza, https://en.wikipedia.org/wiki/Hawaiian_pizza. The dish's own page says it was invented in Canada. The stored cuisine was Italian.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Cuisine recorded as Canadian because the page says the pizza was invented in Canada. It calls the food a pizza, which is not one of the library category words, so category is null. Ham or bacon are alternatives; ham is listed in core_add and bacon in optional_add. No other toppings are named on the page. Article year unstated. Rechecked 2026-12-05. Wikipedia: Hawaiian pizza, https://en.wikipedia.org/wiki/Hawaiian_pizza. The dish's own page says it was invented in Canada. The stored cuisine was Italian. Pass 90 (2026-12-06): English Wikipedia says Sam Panopoulos made it in Chatham, Ontario, in 1962. Kept, with that date. Cuisine stays Canadian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hawaiian pizza, https://en.wikipedia.org/wiki/Hawaiian_pizza. The dish's own page says it was invented in Canada. The stored cuisine was Italian."
+    "authenticity_basis": "Wikipedia: Hawaiian pizza, https://en.wikipedia.org/wiki/Hawaiian_pizza. The dish's own page says it was invented in Canada. The stored cuisine was Italian.",
+    "name_line": "Named for the brand of canned pineapple, not for the state of Hawaii."
   },
   {
     "id": "horchata",
@@ -21057,7 +21062,7 @@
         "note": "Opened page. Says hornado is roast pig, cooked whole, in Ecuadorian cuisine, often served in highland markets, and generally accompanied by llapingacho, mote (hominy), and vegetables. No spice or marinade ingredients are named."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Cuisine Ecuadorian, as the page says Ecuadorian cuisine. The only ingredient of the roast itself is the whole pig. Llapingacho, mote (hominy), and vegetables are accompaniments the page says are general, so they are optional_add rather than part of the roast. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Cuisine Ecuadorian, as the page says Ecuadorian cuisine. The only ingredient of the roast itself is the whole pig. Llapingacho, mote (hominy), and vegetables are accompaniments the page says are general, so they are optional_add rather than part of the roast. Article year unstated. Pass 90 (2026-12-06): English Wikipedia calls it roast pig in Ecuador and gives no name etymology, so no name line. Cuisine stays Ecuadorian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hornado, https://en.wikipedia.org/wiki/Hornado"
@@ -21174,10 +21179,11 @@
         "note": "Opened page is about Hyderabadi biryani, also called Hyderabadi dum biryani. No author or article year is printed. No course is stated."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says Hyderabadi biryani is a style of biryani from Hyderabad, India, made with basmati rice and meat, mostly goat, and that it combines Hyderabadi and Mughlai cuisines and is a key dish in Hyderabadi cuisine. Cuisine is recorded as Hyderabadi. No course is stated. Base ingredients are basmati rice, meat (usually goat, but sometimes also chicken or beef), dahi, fried onion, and ghee. The spices sentence lists cinnamon, cloves, cardamom (elaichi), bay leaves, nutmeg, papaya paste, caraway (shahi jeera), mace flower (javitri), star anise, garam masala, (biryani flower), lemon, and saffron; biryani flower is kept as printed because of that punctuation. Chicken and beef are the stated sometimes meats. Mixed vegetables are the vegetable dum biryani, not the meat base. Accompaniments named on the page (dahi chutney, mirchi ka salan, baghaar-e-baingan, and a salad of onion, carrot, cucumber, and lemon wedges) were not added as ingredients. The dough used to seal the handi is a cooking step, not listed as an ingredient. No article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says Hyderabadi biryani is a style of biryani from Hyderabad, India, made with basmati rice and meat, mostly goat, and that it combines Hyderabadi and Mughlai cuisines and is a key dish in Hyderabadi cuisine. Cuisine is recorded as Hyderabadi. No course is stated. Base ingredients are basmati rice, meat (usually goat, but sometimes also chicken or beef), dahi, fried onion, and ghee. The spices sentence lists cinnamon, cloves, cardamom (elaichi), bay leaves, nutmeg, papaya paste, caraway (shahi jeera), mace flower (javitri), star anise, garam masala, (biryani flower), lemon, and saffron; biryani flower is kept as printed because of that punctuation. Chicken and beef are the stated sometimes meats. Mixed vegetables are the vegetable dum biryani, not the meat base. Accompaniments named on the page (dahi chutney, mirchi ka salan, baghaar-e-baingan, and a salad of onion, carrot, cucumber, and lemon wedges) were not added as ingredients. The dough used to seal the handi is a cooking step, not listed as an ingredient. No article year is printed. Pass 90 (2026-12-06): English Wikipedia places this biryani in Hyderabad and gives that derivation for biryani. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: spiced protein.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hyderabadi biryani, https://en.wikipedia.org/wiki/Hyderabadi_biryani"
+    "authenticity_basis": "Wikipedia: Hyderabadi biryani, https://en.wikipedia.org/wiki/Hyderabadi_biryani",
+    "name_line": "The page says biryani comes from Iranian pilaf."
   },
   {
     "id": "ice-cream",
@@ -21250,10 +21256,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says ice cream is a frozen dessert, so category is dessert. It gives no single cuisine; origins are discussed across several places, so cuisine is null. The lead says it is typically made from milk or cream flavoured with a sweetener, either sugar or an alternative, and a spice such as cocoa or vanilla, or with fruit such as strawberries or peaches. Food colouring is sometimes added in addition to stabilizers. The infobox main ingredients are milk, cream, sweetener, and flavouring. Milk and cream are recorded as alternatives. A later composition sentence names water, ice, milk fat, milk protein, sugar, and air as the emulsion, and national rules set milk-fat thresholds; those regulatory figures were not copied into the ingredient lists. Eggs are mentioned for custard-style or French ice cream and for some gelato, and non-dairy milks are mentioned as alternatives; those were not added. No article year is printed. Rechecked 2026-12-05. Wikipedia: Ice cream, https://en.wikipedia.org/wiki/Ice_cream. The dish's own page was opened and names no single cuisine, so the score is 3. Folded in Ís (is) on 2026-12-05: Ís is Icelandic for ice cream, but its cited page was about frozen water; that source was not carried over.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says ice cream is a frozen dessert, so category is dessert. It gives no single cuisine; origins are discussed across several places, so cuisine is null. The lead says it is typically made from milk or cream flavoured with a sweetener, either sugar or an alternative, and a spice such as cocoa or vanilla, or with fruit such as strawberries or peaches. Food colouring is sometimes added in addition to stabilizers. The infobox main ingredients are milk, cream, sweetener, and flavouring. Milk and cream are recorded as alternatives. A later composition sentence names water, ice, milk fat, milk protein, sugar, and air as the emulsion, and national rules set milk-fat thresholds; those regulatory figures were not copied into the ingredient lists. Eggs are mentioned for custard-style or French ice cream and for some gelato, and non-dairy milks are mentioned as alternatives; those were not added. No article year is printed. Rechecked 2026-12-05. Wikipedia: Ice cream, https://en.wikipedia.org/wiki/Ice_cream. The dish's own page was opened and names no single cuisine, so the score is 3. Folded in Ís (is) on 2026-12-05: Ís is Icelandic for ice cream, but its cited page was about frozen water; that source was not carried over. Pass 90 (2026-12-06): English Wikipedia names Persia, China and Rome and does not choose. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: base.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ice cream, https://en.wikipedia.org/wiki/Ice_cream. The dish's own page was opened and names no single cuisine, so the score is 3."
+    "authenticity_basis": "Wikipedia: Ice cream, https://en.wikipedia.org/wiki/Ice_cream. The dish's own page was opened and names no single cuisine, so the score is 3.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "idli",
