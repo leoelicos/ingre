@@ -45172,7 +45172,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 108 (2026-12-06): English Wikipedia names Spain, Poland and India and gives no name etymology. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Tomato soup, https://en.wikipedia.org/wiki/Tomato_soup"
@@ -45850,10 +45850,11 @@
         "note": "Short description is Layered fruit dessert. Course is Dessert. Place of origin is England. Main ingredients are listed as variable: sponge biscuit (ladyfinger), sherry, custard, fruit, and whipped cream. No author or article year is printed. Historical dates were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Trifle, https://en.wikipedia.org/wiki/Trifle. The dish's own page calls it an English dessert. The stored cuisine was British.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Trifle, https://en.wikipedia.org/wiki/Trifle. The dish's own page calls it an English dessert. The stored cuisine was British. Pass 108 (2026-12-06): English Wikipedia states that and names England. Cuisine stays English. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Trifle, https://en.wikipedia.org/wiki/Trifle. The dish's own page calls it an English dessert. The stored cuisine was British."
+    "authenticity_basis": "Wikipedia: Trifle, https://en.wikipedia.org/wiki/Trifle. The dish's own page calls it an English dessert. The stored cuisine was British.",
+    "name_line": "The name was used for a dessert in the 16th century."
   },
   {
     "id": "tteokbokki",
@@ -45953,10 +45954,11 @@
         "note": "Opened 2026-11-17."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia page 'Tteokbokki' places it in Korean cuisine (Korea) and gives the type as bokkeum, which is not recorded here as a single meal category. Common spicy version named with tteok (rice cakes), fishcake (eomuk), and gochujang; boiled eggs and scallions are named as optional on that version. The page separately describes non-spicy gungjung-tteokbokki with white tteok, sirloin, sesame oil, soy sauce, scallions, rock tripe, pine nuts, and toasted ground sesame seeds, and lists short ribs, mung bean sprouts, carrots, onions, dried Korean zucchini, garlic, shiitake mushrooms, and egg garnish as further items of that version. No author or publication year is stated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia page 'Tteokbokki' places it in Korean cuisine (Korea) and gives the type as bokkeum, which is not recorded here as a single meal category. Common spicy version named with tteok (rice cakes), fishcake (eomuk), and gochujang; boiled eggs and scallions are named as optional on that version. The page separately describes non-spicy gungjung-tteokbokki with white tteok, sirloin, sesame oil, soy sauce, scallions, rock tripe, pine nuts, and toasted ground sesame seeds, and lists short ribs, mung bean sprouts, carrots, onions, dried Korean zucchini, garlic, shiitake mushrooms, and egg garnish as further items of that version. No author or publication year is stated. Pass 108 (2026-12-06): English Wikipedia gives that gloss and names Korea. It says the spicy gochujang form is believed to date from 1953. That date is not adopted as certain. Cuisine stays Korean. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tteokbokki, https://en.wikipedia.org/wiki/Tteokbokki"
+    "authenticity_basis": "Wikipedia: Tteokbokki, https://en.wikipedia.org/wiki/Tteokbokki",
+    "name_line": "Korean for rice-cake stir-fry."
   },
   {
     "id": "tuna-nigiri",
@@ -46716,7 +46718,7 @@
         "note": "Short description is thick noodle made from wheat flour. Place of origin is Japan. Type is Noodles and course is blank. Main ingredient is wheat flour. Categorized as Japanese cuisine. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 108 (2026-12-06): English Wikipedia names Japan and prints the characters. It does not gloss them, so no name line. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Udon, https://en.wikipedia.org/wiki/Udon"
@@ -46802,10 +46804,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia page 'Ugali' calls it a staple and places it in West Africa, East Africa, and parts of Southern Africa, so no single cuisine is stated. Ingredients named: maize meal (also mielie meal or ground white maize), water, and milk. It is cooked in boiling water or milk until stiff or firm. No author or publication year is stated. Folded in Nshima (nshima) on 2026-12-05: the same dish on the same page. Folded in Sadza (sadza) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many countries across Africa and no single cuisine, so the score stays at 3 after Sadza (score 4 on the same page) was folded in. The record's Kenyan cuisine is not stated alone by this page. Folded in Obusuma (obusuma) on 2026-12-05: the same dish on the same page. Folded in Phutu (phutu) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many countries across Africa and no single cuisine, so the score stays at 3 after the regional names folded in. The record's Kenyan cuisine is not stated alone by this page. Correction 2026-12-05: stored cuisine Kenyan not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Rechecked 2026-12-05. Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many African countries, so no single cuisine is stated and the score is 3. Folded in Pap (pap) on 2026-12-05: Wikipedia: Pap (food) redirects to Ugali, which gives pap as one of its names. The cited Pap disambiguation page was not carried over.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia page 'Ugali' calls it a staple and places it in West Africa, East Africa, and parts of Southern Africa, so no single cuisine is stated. Ingredients named: maize meal (also mielie meal or ground white maize), water, and milk. It is cooked in boiling water or milk until stiff or firm. No author or publication year is stated. Folded in Nshima (nshima) on 2026-12-05: the same dish on the same page. Folded in Sadza (sadza) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many countries across Africa and no single cuisine, so the score stays at 3 after Sadza (score 4 on the same page) was folded in. The record's Kenyan cuisine is not stated alone by this page. Folded in Obusuma (obusuma) on 2026-12-05: the same dish on the same page. Folded in Phutu (phutu) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many countries across Africa and no single cuisine, so the score stays at 3 after the regional names folded in. The record's Kenyan cuisine is not stated alone by this page. Correction 2026-12-05: stored cuisine Kenyan not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Rechecked 2026-12-05. Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many African countries, so no single cuisine is stated and the score is 3. Folded in Pap (pap) on 2026-12-05: Wikipedia: Pap (food) redirects to Ugali, which gives pap as one of its names. The cited Pap disambiguation page was not carried over. Pass 108 (2026-12-06): English Wikipedia gives that and names many African countries. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many African countries, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Ugali, https://en.wikipedia.org/wiki/Ugali. The dish's own page was opened. It names many African countries, so no single cuisine is stated and the score is 3.",
+    "name_line": "From Swahili."
   },
   {
     "id": "ukrainian-borscht",
@@ -47208,10 +47211,11 @@
         "note": "Unagi is Japanese freshwater eel, served as nigiri and in rolls."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 108 (2026-12-06): Score 4 to 2. Cuisine stays Japanese.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia sushi article names the roll and states the origin is Japan."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Unagi, https://en.wikipedia.org/wiki/Unagi. The opened page is the eel, not the roll. Score 2.",
+    "name_line": "Unagi is the Japanese for freshwater eel."
   },
   {
     "id": "uni-nigiri",
@@ -47400,10 +47404,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Uni sushi."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Sea urchin, an article on the animal, not on this dish. Correction 2026-12-05: stored cuisine Japanese not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Sea urchin, an article on the animal, not on this dish. Correction 2026-12-05: stored cuisine Japanese not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 108 (2026-12-06): The opened page is the animal. It states the Japanese food name. Score stays 2. Cuisine stays Unspecified.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Sea urchin, an article on the animal, not on this dish."
+    "authenticity_basis": "The only opened page is Sea urchin, an article on the animal, not on this dish.",
+    "name_line": "Uni is the Japanese name for the sea urchin."
   },
   {
     "id": "vada-pav",
@@ -47533,10 +47538,11 @@
         "note": "Short description is ice cream flavor. The lead calls it a dessert flavoured with vanilla beans, vanilla extract, or synthetic vanillin. No infobox. No author or article year is printed. A stated vanillin amount was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 108 (2026-12-06): English Wikipedia gives that gloss and names North America, Asia and Europe, plus an 18th-century French flavour and a later American recipe. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: base.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Vanilla ice cream, https://en.wikipedia.org/wiki/Vanilla_ice_cream"
+    "authenticity_basis": "Wikipedia: Vanilla ice cream, https://en.wikipedia.org/wiki/Vanilla_ice_cream",
+    "name_line": "Vanilla is Spanish for little pod."
   },
   {
     "id": "vatapa",
