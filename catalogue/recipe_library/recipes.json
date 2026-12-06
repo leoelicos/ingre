@@ -13754,10 +13754,11 @@
         "note": "Infobox country and region are Catalonia; course is Dessert; main ingredients are milk, sugar, egg or egg yolks, cinnamon, and lemon zest. The lead calls it a Catalan dessert of custard topped with caramelized sugar, made from milk, egg yolks, and sugar, and says some modern recipes add cornflour and that it is typically flavored with lemon zest, cinnamon, or vanilla. The recipe section says it is invariably flavoured with cinnamon and lemon zest, and that modern versions are often thickened with cornflour. It says some crème brûlée recipes use cream; that sentence is about crème brûlée, not crema catalana. No author or article year is printed. Cornflour is named and has no matching id. Cookbook years printed on the page were not used as a source year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Crema catalana Wikipedia page. It calls the dish a Catalan dessert, so cuisine is Catalan and category is dessert. Milk, sugar, and egg yolks are the lead recipe; the infobox says egg or egg yolks, so egg and egg yolk are both recorded as that stated alternative. Cinnamon and lemon zest are the flavorings the recipe section says are invariable; lemon is the id used for lemon zest. Vanilla is the other flavoring in the 'typically' sentence. Caramelized sugar is the stated crust. Cream was not added because the page mentions it for crème brûlée. Cornflour was not given an id. No quantities copied.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Crema catalana Wikipedia page. It calls the dish a Catalan dessert, so cuisine is Catalan and category is dessert. Milk, sugar, and egg yolks are the lead recipe; the infobox says egg or egg yolks, so egg and egg yolk are both recorded as that stated alternative. Cinnamon and lemon zest are the flavorings the recipe section says are invariable; lemon is the id used for lemon zest. Vanilla is the other flavoring in the 'typically' sentence. Caramelized sugar is the stated crust. Cream was not added because the page mentions it for crème brûlée. Cornflour was not given an id. No quantities copied. Pass 86 (2026-12-06): English Wikipedia gives that gloss and names Catalonia. Cuisine stays Catalan. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crema catalana, https://en.wikipedia.org/wiki/Crema_catalana"
+    "authenticity_basis": "Wikipedia: Crema catalana, https://en.wikipedia.org/wiki/Crema_catalana",
+    "name_line": "Catalan for Catalan cream."
   },
   {
     "id": "croissant",
@@ -13983,10 +13984,11 @@
         "note": "Infobox country is France, type is Sandwich, and main ingredients are bread, butter, ham (typically boiled), cheese (typically Gruyère), pepper, and salt. Preparation says baked or boiled ham and sliced cheese between slices of pain de mie, topped with grated cheese, lightly salted and peppered, baked or fried. The bread may optionally be dipped in beaten egg. Traditionally Gruyère is used, sometimes Comté or Emmental. Some brasseries also add béchamel sauce. No author or article year is printed. Pain de mie, Comté, and Emmental are named and have no matching ids."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Croque monsieur Wikipedia page. Cuisine is French and category is sandwich. Ham, cheese, bread, and béchamel are already on the catalogue record. The page's added main ingredients with ids are butter and Gruyère, which it calls the typical cheese. Salt and pepper are the stated seasoning. Egg is only the optional bread dip on this page, not the croque madame topping. Béchamel is already recorded; the page says only some brasseries add it, and it was not removed. Pain de mie, Comté, and Emmental were not given ids. No quantities copied.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Croque monsieur Wikipedia page. Cuisine is French and category is sandwich. Ham, cheese, bread, and béchamel are already on the catalogue record. The page's added main ingredients with ids are butter and Gruyère, which it calls the typical cheese. Salt and pepper are the stated seasoning. Egg is only the optional bread dip on this page, not the croque madame topping. Béchamel is already recorded; the page says only some brasseries add it, and it was not removed. Pain de mie, Comté, and Emmental were not given ids. No quantities copied. Pass 86 (2026-12-06): English Wikipedia gives those glosses and names France. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Croque monsieur, https://en.wikipedia.org/wiki/Croque_monsieur"
+    "authenticity_basis": "Wikipedia: Croque monsieur, https://en.wikipedia.org/wiki/Croque_monsieur",
+    "name_line": "Croque is crunch. Monsieur is mister."
   },
   {
     "id": "crostini",
@@ -14136,7 +14138,11 @@
   {
     "id": "creme-brulee",
     "name": "Crème brûlée",
-    "name_variations": [],
+    "name_variations": [
+      "Burnt cream",
+      "Trinity cream",
+      "Cambridge burnt cream"
+    ],
     "description": "French classic",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -14211,10 +14217,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Wikipedia: dessert of rich custard base topped with hardened caramelized sugar. Place of origin listed as France, Catalonia, or England. Main ingredients: cream, sugar, egg or egg yolks, vanilla. Earliest known recipe under the name in Massialot 1691. Record listed French; page presents origin as unclear among those places. Correction 2026-12-05: stored cuisine French not supported by Wikipedia: Crème brûlée, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Wikipedia: dessert of rich custard base topped with hardened caramelized sugar. Place of origin listed as France, Catalonia, or England. Main ingredients: cream, sugar, egg or egg yolks, vanilla. Earliest known recipe under the name in Massialot 1691. Record listed French; page presents origin as unclear among those places. Correction 2026-12-05: stored cuisine French not supported by Wikipedia: Crème brûlée, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 86 (2026-12-06): English Wikipedia gives the gloss and names France, Catalonia and England. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Crème brûlée, https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+    "authenticity_basis": "Wikipedia: Crème brûlée, https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e",
+    "name_line": "French for burned cream. The origin is disputed."
   },
   {
     "id": "creme-caramel",
@@ -14353,10 +14360,11 @@
         "note": "Infobox country is France, course is Dessert, and main ingredients are crêpes and beurre Suzette, a sauce of caramelized sugar and butter, tangerine or orange juice, zest, and Grand Marnier, triple sec, or orange Curaçao, flambéed tableside. The lead says the same. No author or article year is printed. Tangerine, zest as its own item, Grand Marnier, and orange Curaçao are named and have no matching ids. Origin stories on the page give years; those were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Crêpes Suzette Wikipedia page. Cuisine is French and category is dessert. Batter is already on the catalogue record and the page's crêpes were not given a second id. Butter and caramelized sugar are the stated sauce. Orange records the stated orange juice; tangerine and zest have no ids. Triple sec is one of the three stated liqueur choices, so it is optional rather than required; Grand Marnier and orange Curaçao were not given ids. The catalogue category main is not the page's course. No quantities copied. Folded in Crêpe Suzette (crepe-suzette) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Crêpes Suzette Wikipedia page. Cuisine is French and category is dessert. Batter is already on the catalogue record and the page's crêpes were not given a second id. Butter and caramelized sugar are the stated sauce. Orange records the stated orange juice; tangerine and zest have no ids. Triple sec is one of the three stated liqueur choices, so it is optional rather than required; Grand Marnier and orange Curaçao were not given ids. The catalogue category main is not the page's course. No quantities copied. Folded in Crêpe Suzette (crepe-suzette) on 2026-12-05: the same dish on the same page. Pass 86 (2026-12-06): English Wikipedia names France and gives a Monte Carlo claim and an actress claim. Neither is adopted. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crêpes Suzette, https://en.wikipedia.org/wiki/Cr%C3%AApes_Suzette"
+    "authenticity_basis": "Wikipedia: Crêpes Suzette, https://en.wikipedia.org/wiki/Cr%C3%AApes_Suzette",
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "cuba-libre",
@@ -14507,7 +14515,7 @@
         "note": "Associated cuisine is German cuisine. Type is Bratwurst. Invented c. 1949 is the dish's origin date, not an article year. No author is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says currywurst is a fast food dish of German origin, associated cuisine German cuisine, consisting of sausage (usually pork) with curry ketchup. The image caption also shows it lightly topped with curry powder and curry sauce, so curry powder is optional_add rather than a second required sauce. Common variations named are paprika, chopped onions, and beef sausage at halal and kosher stands. Chips, French fries, and bread rolls (Brötchen) are how it is usually served, not ingredients; a Taxi Teller plate that adds fries with mayonnaise, gyros, and tzatziki is a different plate and was not merged in. The invention sentence says ketchup, or possibly Worcestershire sauce, and curry powder were mixed over grilled pork sausage; Worcestershire sauce is that origin claim, not the current ingredient list. The page does not name garlic, ginger, tomato, or oil. No author or article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says currywurst is a fast food dish of German origin, associated cuisine German cuisine, consisting of sausage (usually pork) with curry ketchup. The image caption also shows it lightly topped with curry powder and curry sauce, so curry powder is optional_add rather than a second required sauce. Common variations named are paprika, chopped onions, and beef sausage at halal and kosher stands. Chips, French fries, and bread rolls (Brötchen) are how it is usually served, not ingredients; a Taxi Teller plate that adds fries with mayonnaise, gyros, and tzatziki is a different plate and was not merged in. The invention sentence says ketchup, or possibly Worcestershire sauce, and curry powder were mixed over grilled pork sausage; Worcestershire sauce is that origin claim, not the current ingredient list. The page does not name garlic, ginger, tomato, or oil. No author or article year is printed. Pass 86 (2026-12-06): English Wikipedia says Herta Heuwer made it in Berlin in 1949. That is a dish origin, not a name etymology, so no name line. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Currywurst, https://en.wikipedia.org/wiki/Currywurst"
@@ -14517,7 +14525,7 @@
     "name": "Daiquiri",
     "name_variations": [],
     "description": "Daiquiri — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Cuban",
     "category": "drink",
     "core_ingredients": [
       {
@@ -14590,10 +14598,11 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says the daiquiri is a cocktail whose main ingredients are rum, citrus juice (typically lime juice), and sugar or other sweetener. The infobox classic list is white Cuban rum, fresh lime juice, and superfine sugar, with printed amounts 60 ml, 20 ml, and 2 bar spoons, which were not stored as quantities. Other sweetener is the lead's alternative to sugar. Hemingway (grapefruit and maraschino, without sugar), mulata, Old Rose, Royal Bermuda Yacht Club, banana, and strawberry daiquiris are separate variations and were not merged into the classic drink. Origin is Cuba; the page does not state a cuisine. No author or article year is printed. Correction 2026-12-05: stored cuisine Cuban not supported by Wikipedia: Daiquiri, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says the daiquiri is a cocktail whose main ingredients are rum, citrus juice (typically lime juice), and sugar or other sweetener. The infobox classic list is white Cuban rum, fresh lime juice, and superfine sugar, with printed amounts 60 ml, 20 ml, and 2 bar spoons, which were not stored as quantities. Other sweetener is the lead's alternative to sugar. Hemingway (grapefruit and maraschino, without sugar), mulata, Old Rose, Royal Bermuda Yacht Club, banana, and strawberry daiquiris are separate variations and were not merged into the classic drink. Origin is Cuba; the page does not state a cuisine. No author or article year is printed. Correction 2026-12-05: stored cuisine Cuban not supported by Wikipedia: Daiquiri, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 86 (2026-12-06): Cuisine was Unspecified. Set to Cuban. Score 3 to 4. The page says Jennings Cox, an American mining engineer, made the drink there in 1898.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Daiquiri, https://en.wikipedia.org/wiki/Daiquiri"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Daiquiri, https://en.wikipedia.org/wiki/Daiquiri. Own article opened. The name is the Taíno name of a place near Santiago de Cuba. Score 4.",
+    "name_line": "From the Taíno name of a beach and iron mine near Santiago de Cuba."
   },
   {
     "id": "dal-makhani",
