@@ -11792,17 +11792,18 @@
         "note": "Opened page. It calls chiles en nogada a Mexican dish. Course is Main. Place of origin Mexico, region Puebla. It is poblano chiles stuffed with picadillo, usually minced meat, aromatics, fruits, and spices, topped with nogada, pomegranate seeds, and parsley. The picadillo usually contains panochera apple, sweet-milk pear, and criollo peach. The sauce usually has milk, double cream, fresh cheese, sherry, and walnut. Pecans may substitute for or supplement the walnuts. The infobox also lists cream. The 1821 in the place-of-origin line is a date the page gives for the dish, not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia calls chiles en nogada a Mexican dish and a main course. Core items are the poblano chile, the picadillo contents the page says it usually contains, the nogada ingredients it says the sauce usually has, and the pomegranate seeds and parsley used on top. Aromatics and spices are not expanded beyond those named foods. Pecans are only a substitute or supplement for walnuts. No article author or publication year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia calls chiles en nogada a Mexican dish and a main course. Core items are the poblano chile, the picadillo contents the page says it usually contains, the nogada ingredients it says the sauce usually has, and the pomegranate seeds and parsley used on top. Aromatics and spices are not expanded beyond those named foods. Pecans are only a substitute or supplement for walnuts. No article author or publication year is printed. Pass 84 (2026-12-06): English Wikipedia gives that gloss and names Mexico. The green, white and red are the colours of the Mexican flag. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chiles en nogada, https://en.wikipedia.org/wiki/Chiles_en_nogada"
+    "authenticity_basis": "Wikipedia: Chiles en nogada, https://en.wikipedia.org/wiki/Chiles_en_nogada",
+    "name_line": "Nogada is from nogal, the walnut tree."
   },
   {
     "id": "chili-dog",
     "name": "Chili dog",
     "name_variations": [],
     "description": "Chili dog — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "American",
     "category": "main",
     "core_ingredients": [
       {
@@ -11853,17 +11854,17 @@
         "note": "Opened page. Type is Hot dog. Place of origin United States. No cuisine and no course are named. Infobox main ingredients: hot dog bun, hot dog, chili con carne; often cheese, onions, mustard. The lead says a chili dog is a hot dog in a bun topped with a meat sauce, usually chili con carne, and that additional toppings may include cheese, onions, and mustard. Regional hot dogs such as the Texas wiener, Coney Island hot dog, hot wiener, Michigan, cheese coney, Carolina-style, and half-smoke are separate styles and their extra ingredients were not added. Fries appear only in a photo caption."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia defines the chili dog as a hot dog in a bun with chili con carne, and says cheese, onions, and mustard are often or additional toppings. Place of origin is the United States, but no cuisine word is printed, and the type 'hot dog' is not used as a category. No article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia defines the chili dog as a hot dog in a bun with chili con carne, and says cheese, onions, and mustard are often or additional toppings. Place of origin is the United States, but no cuisine word is printed, and the type 'hot dog' is not used as a category. No article year is printed. Pass 84 (2026-12-06): Cuisine was Unspecified. Set to American. Score 3 to 4. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chili dog, https://en.wikipedia.org/wiki/Chili_dog"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Chili dog, https://en.wikipedia.org/wiki/Chili_dog. Own article opened. It names the United States and several regional styles inside that country. No name etymology. Score 4."
   },
   {
     "id": "chocolate-ice-cream",
     "name": "Chocolate ice cream",
     "name_variations": [],
     "description": "Chocolate ice cream — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Italian",
     "category": "dessert",
     "core_ingredients": [
       {
@@ -11924,10 +11925,10 @@
         "note": "Opened page. Short description is Dessert. Type is Ice cream. Place of origin Italy, region worldwide. No cuisine is named. Infobox main ingredients: cocoa powder, eggs, cream, vanilla, sugar. The production section says it is generally made by blending cocoa powder with the eggs, cream, vanilla, and sugar used for vanilla ice cream, and that chocolate liquor is sometimes used in addition to cocoa powder or instead of it. The infobox alternative name Antonio Latini is a person the history section names, not an ingredient. Nutrition figures are not ingredients."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia calls chocolate ice cream a dessert and gives Italy as the place of origin, but it does not name a cuisine, so cuisine is null. Cocoa powder, eggs, cream, and vanilla are core. Sugar is a stated main ingredient and is recorded as pantry. Chocolate liquor is the 'sometimes' flavoring. No article author or publication year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia calls chocolate ice cream a dessert and gives Italy as the place of origin, but it does not name a cuisine, so cuisine is null. Cocoa powder, eggs, cream, and vanilla are core. Sugar is a stated main ingredient and is recorded as pantry. Chocolate liquor is the 'sometimes' flavoring. No article author or publication year is printed. Pass 84 (2026-12-06): Cuisine was Unspecified. Set to Italian from the stated origin. The page also says it later became popular in the United States. Score 3 to 4. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: base.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Chocolate ice cream, https://en.wikipedia.org/wiki/Chocolate_ice_cream"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Chocolate ice cream, https://en.wikipedia.org/wiki/Chocolate_ice_cream. Own article opened. It says the flavour originated in Italy, with a Naples recipe in 1693. Score 4."
   },
   {
     "id": "chow-mein",
@@ -12001,10 +12002,11 @@
         "note": "Opened page. Lead: a dish of Chinese stir-fried noodles with vegetables and sometimes meat or tofu. Infobox country China, region Guangdong, course main course, main ingredients noodles, soy sauce, and vegetables; variations chicken, pork, beef, shrimp, tofu."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Chinese from the page's wording. Infobox course is main course, so category is main. Noodles and vegetables are the stated base. Soy sauce is an infobox main ingredient and is pantry because it is a seasoning. Chicken, pork, beef, shrimp, and tofu are the infobox variations; the lead says meat or tofu is sometimes used. Regional recipes (American onion and celery, carrots, cabbage, bean sprouts, brown sauce, Canadian egg noodles and char siu, Indian cabbage and paneer, and the other country versions) were not copied into one list. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Chinese from the page's wording. Infobox course is main course, so category is main. Noodles and vegetables are the stated base. Soy sauce is an infobox main ingredient and is pantry because it is a seasoning. Chicken, pork, beef, shrimp, and tofu are the infobox variations; the lead says meat or tofu is sometimes used. Regional recipes (American onion and celery, carrots, cabbage, bean sprouts, brown sauce, Canadian egg noodles and char siu, Indian cabbage and paneer, and the other country versions) were not copied into one list. Article year unstated. Pass 84 (2026-12-06): English Wikipedia gives that gloss, names Guangdong, and says the dish is also eaten in other countries. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chow mein, https://en.wikipedia.org/wiki/Chow_mein"
+    "authenticity_basis": "Wikipedia: Chow mein, https://en.wikipedia.org/wiki/Chow_mein",
+    "name_line": "Stir-fried noodles."
   },
   {
     "id": "churrasco",
@@ -12067,10 +12069,11 @@
         "note": "Opened page. Lead: the Portuguese and Spanish name for grilled beef prominent in South American and Iberian cuisines, in particular Brazil, Bolivia, Paraguay, Chile, Uruguay, and Argentina. The term is also used for a variety of different meat products."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No single cuisine recorded: the page names South American and Iberian cuisines and several countries. Category left null; the page calls it grilled beef, not a library category word. Only beef is recorded, from that shared definition. Country versions were not merged: Brazilian pork, sausage, and chicken; Nicaraguan skirt steak with chimichurri of parsley, garlic, peppers, and olive oil; Argentine and Uruguayan thin boneless beef; Dominican and Puerto Rican skirt steak, sea salt, optional chimichurri, and Puerto Rican guava rum sauce or ajilimójili; Ecuadorian plantains, white rice, French fries, fried egg, and avocado; Guatemalan chirmol, corn, guacamole, potatoes, black beans, rice, and tortillas; Chilean marraqueta or pan batido with tomato, avocado, and mayonnaise, or fries, egg, and caramelized onions; Portuguese piri-piri chicken with garlic and paprika; Galician pork or beef spare ribs. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No single cuisine recorded: the page names South American and Iberian cuisines and several countries. Category left null; the page calls it grilled beef, not a library category word. Only beef is recorded, from that shared definition. Country versions were not merged: Brazilian pork, sausage, and chicken; Nicaraguan skirt steak with chimichurri of parsley, garlic, peppers, and olive oil; Argentine and Uruguayan thin boneless beef; Dominican and Puerto Rican skirt steak, sea salt, optional chimichurri, and Puerto Rican guava rum sauce or ajilimójili; Ecuadorian plantains, white rice, French fries, fried egg, and avocado; Guatemalan chirmol, corn, guacamole, potatoes, black beans, rice, and tortillas; Chilean marraqueta or pan batido with tomato, avocado, and mayonnaise, or fries, egg, and caramelized onions; Portuguese piri-piri chicken with garlic and paprika; Galician pork or beef spare ribs. Article year unstated. Pass 84 (2026-12-06): English Wikipedia gives that gloss and names many South American and Iberian countries. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Churrasco, https://en.wikipedia.org/wiki/Churrasco"
+    "authenticity_basis": "Wikipedia: Churrasco, https://en.wikipedia.org/wiki/Churrasco",
+    "name_line": "The Portuguese and Spanish name for grilled beef."
   },
   {
     "id": "churro",
@@ -12372,10 +12375,11 @@
     "id": "club-sandwich",
     "name": "Club sandwich",
     "name_variations": [
-      "Club"
+      "Club",
+      "Clubhouse sandwich"
     ],
     "description": "Club sandwich — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "American",
     "category": "main",
     "core_ingredients": [
       {
@@ -12453,10 +12457,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine left null: the infobox country is New York State and the page gives New York origin theories, but it does not name a cuisine. Category left null because the page calls it a sandwich. White bread, turkey, chicken, bacon, iceberg lettuce, tomato, and mayonnaise are the standard and infobox composition; turkey and chicken are the poultry the page names, not two required meats. Egg, roast beef, ham, cheese, mustard, and pickle are the stated variations. The oyster club, salmon club, and Dungeness crab melt are named as separate upscale sandwiches and were not added. The New Zealand tea-sandwich filling of egg mayonnaise, lettuce, and tomato was not merged. Article year unstated. Correction 2026-12-05: stored cuisine cuisine of the United States not supported by Wikipedia: Club sandwich, the dish's own page, which names several countries or regions or none for this dish; blanked. Rechecked 2026-12-05. Wikipedia: Club sandwich, https://en.wikipedia.org/wiki/Club_sandwich Folded in Club (club) on 2026-12-05: the record cited Club, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine left null: the infobox country is New York State and the page gives New York origin theories, but it does not name a cuisine. Category left null because the page calls it a sandwich. White bread, turkey, chicken, bacon, iceberg lettuce, tomato, and mayonnaise are the standard and infobox composition; turkey and chicken are the poultry the page names, not two required meats. Egg, roast beef, ham, cheese, mustard, and pickle are the stated variations. The oyster club, salmon club, and Dungeness crab melt are named as separate upscale sandwiches and were not added. The New Zealand tea-sandwich filling of egg mayonnaise, lettuce, and tomato was not merged. Article year unstated. Correction 2026-12-05: stored cuisine cuisine of the United States not supported by Wikipedia: Club sandwich, the dish's own page, which names several countries or regions or none for this dish; blanked. Rechecked 2026-12-05. Wikipedia: Club sandwich, https://en.wikipedia.org/wiki/Club_sandwich Folded in Club (club) on 2026-12-05: the record cited Club, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation. Pass 84 (2026-12-06): Cuisine was Unspecified. Set to American. Score 3 to 4. The page disputes Union Club and Saratoga Springs. Clubhouse sandwich added as a name the page uses.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Club sandwich, https://en.wikipedia.org/wiki/Club_sandwich"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Club sandwich, https://en.wikipedia.org/wiki/Club_sandwich. Own article opened. It names the United States and disputes the New York club. Score 4.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "cochinita-pibil",
@@ -12561,10 +12566,11 @@
         "note": "Opened page. Short description: Mexican slow-roasted pork dish. Lead: a traditional Yucatec Mayan dish from the Yucatán Peninsula of Mexico, marinated in strongly acidic citrus juice, with annatto seed, roasted in a píib wrapped in banana leaf. True cochinita is a whole suckling pig; pork shoulder or pork loin are alternatives. Yucatecan recipes always use Seville or bitter orange juice; sweet orange with lemon, lime, or vinegar is the substitute. Achiote (annatto) is important in all pibil recipes. Usually eaten with yellow corn tortillas, red pickled onions, refried black beans, and habanero chilies."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Mexican from the page's short description; the lead also calls it Yucatec Mayan and places it in the Yucatán Peninsula of Mexico. Category left null. Suckling pig is the meat the page says true cochinita uses. Bitter orange stands for the Seville or bitter orange juice the page says Yucatecan recipes always use. Achiote is the page's name for annatto. Banana leaf is the wrap. Pork shoulder and pork loin, and sweet orange, lemon, lime, and vinegar, are the stated alternatives. Tortillas, pickled red onion, refried black beans, and habanero chili are the usual sides, not the roast itself. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Mexican from the page's short description; the lead also calls it Yucatec Mayan and places it in the Yucatán Peninsula of Mexico. Category left null. Suckling pig is the meat the page says true cochinita uses. Bitter orange stands for the Seville or bitter orange juice the page says Yucatecan recipes always use. Achiote is the page's name for annatto. Banana leaf is the wrap. Pork shoulder and pork loin, and sweet orange, lemon, lime, and vinegar, are the stated alternatives. Tortillas, pickled red onion, refried black beans, and habanero chili are the usual sides, not the roast itself. Article year unstated. Pass 84 (2026-12-06): English Wikipedia gives that gloss and names Mexico. It does not gloss pibil in the text that was read. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cochinita pibil, https://en.wikipedia.org/wiki/Cochinita_pibil"
+    "authenticity_basis": "Wikipedia: Cochinita pibil, https://en.wikipedia.org/wiki/Cochinita_pibil",
+    "name_line": "Cochinita means baby pig."
   },
   {
     "id": "colcannon",
