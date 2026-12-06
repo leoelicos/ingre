@@ -12737,10 +12737,11 @@
         "note": "Opened page. Short description: Vietnamese rice dish. Lead: made from broken rice, ribs, cucumbers, and pickled carrots, often served with sweet and sour fish sauce. Infobox country Vietnam, main ingredients broken rice, grilled rib, fish sauce with sugar, pickled carrots, and oil garnish. The popular Cơm Tấm Sườn Bì Chả adds bì (pork and cooked pork skin with roast rice powder), chả trứng (steamed omelet with meatloaf, sometimes an omelet or fried egg), scallion fried in oil, tomato, and pickled radish, plus mixed fish sauce."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Vietnamese is stated. Category left null; the infobox course is breakfast, lunch, and dinner, not a library category word. Core is the lead and infobox set that the page says stays the same in most cases: broken rice, pork rib, cucumber, pickled carrot, and fish sauce. Sugar is the infobox's fish sauce with sugar, and oil is the oil garnish, so both are pantry. Pork chop is the other sườn the page names. Pork, pork skin, roasted rice powder, egg, meatloaf, scallion, tomato, and pickled radish belong to the sườn bì chả version, so they are optional. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Vietnamese is stated. Category left null; the infobox course is breakfast, lunch, and dinner, not a library category word. Core is the lead and infobox set that the page says stays the same in most cases: broken rice, pork rib, cucumber, pickled carrot, and fish sauce. Sugar is the infobox's fish sauce with sugar, and oil is the oil garnish, so both are pantry. Pork chop is the other sườn the page names. Pork, pork skin, roasted rice powder, egg, meatloaf, scallion, tomato, and pickled radish belong to the sườn bì chả version, so they are optional. Article year unstated. Pass 85 (2026-12-06): English Wikipedia gives those glosses and names Vietnam. Cuisine stays Vietnamese. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cơm tấm, https://en.wikipedia.org/wiki/C%C6%A1m_t%E1%BA%A5m"
+    "authenticity_basis": "Wikipedia: Cơm tấm, https://en.wikipedia.org/wiki/C%C6%A1m_t%E1%BA%A5m",
+    "name_line": "Cơm is cooked rice. Tấm is the broken grain."
   },
   {
     "id": "completo",
@@ -12825,10 +12826,11 @@
         "note": "Opened page. Infobox name Chilean completo, country Chile, main ingredients bread, hot dog, tomato, avocado, mayonnaise, and sauerkraut. Lead: a hot dog variation eaten in Chile, usually served with chopped tomatoes, avocados, mayonnaise, sauerkraut, ketchup, and mustard. The traditional completo includes chopped tomatoes, mayonnaise, sauerkraut, and salsa americana. The bread is normally a hot dog bun; marraqueta is a homemade substitute. Salt is added to the avocado puree. A lo pobre adds fried onion, French fries, and a fried egg."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Chilean from the infobox name Chilean completo and country Chile. Category left null; the page calls it a hot dog variation. Core follows the traditional completo the page names, plus the hot dog and the hot dog bun the bread section says is normal. Salsa americana is not broken into ingredients because this page does not list them. Avocado is an infobox main ingredient and the Italiano topping, but it is not in the traditional completo list, so it is optional with ketchup and mustard from the lead. Fried onion, French fries, fried egg, and marraqueta are the stated variants. Salt is only the seasoning the page names for the avocado puree. The Brazilian completo and its corn, peas, cheese, and other fillings are a different hot dog on the same page and were not added. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Chilean from the infobox name Chilean completo and country Chile. Category left null; the page calls it a hot dog variation. Core follows the traditional completo the page names, plus the hot dog and the hot dog bun the bread section says is normal. Salsa americana is not broken into ingredients because this page does not list them. Avocado is an infobox main ingredient and the Italiano topping, but it is not in the traditional completo list, so it is optional with ketchup and mustard from the lead. Fried onion, French fries, fried egg, and marraqueta are the stated variants. Salt is only the seasoning the page names for the avocado puree. The Brazilian completo and its corn, peas, cheese, and other fillings are a different hot dog on the same page and were not added. Article year unstated. Pass 85 (2026-12-06): English Wikipedia gives that gloss and names Chile. Cuisine stays Chilean. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Completo, https://en.wikipedia.org/wiki/Completo"
+    "authenticity_basis": "Wikipedia: Completo, https://en.wikipedia.org/wiki/Completo",
+    "name_line": "Spanish for complete, from the toppings."
   },
   {
     "id": "confit-de-canard",
@@ -13034,17 +13036,21 @@
         "note": "The page calls it a French dish of chicken braised with wine, lardons, mushrooms, and optionally garlic. It says standard recipes require red wine, often Burgundy, plus lardons, button mushrooms, and onions, often garlic, and sometimes brandy. Seasonings named are salt, pepper, thyme, parsley, and bay leaf, usually as a bouquet garni. Morels are mentioned only for vin jaune versions and were not added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes coq au vin as a French braised chicken dish. The infobox ingredients are chicken, wine, lardons, mushrooms, and optionally garlic. The body says standard recipes use red wine (often Burgundy), lardons, button mushrooms, onions, often garlic, and sometimes brandy, seasoned with salt, pepper, thyme, parsley, and bay leaf. Morels are only for vin jaune recipes and were not added. No article publication year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes coq au vin as a French braised chicken dish. The infobox ingredients are chicken, wine, lardons, mushrooms, and optionally garlic. The body says standard recipes use red wine (often Burgundy), lardons, button mushrooms, onions, often garlic, and sometimes brandy, seasoned with salt, pepper, thyme, parsley, and bay leaf. Morels are only for vin jaune recipes and were not added. No article publication year is printed. Pass 85 (2026-12-06): English Wikipedia gives that gloss and names France. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: mirepoix.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coq au vin, https://en.wikipedia.org/wiki/Coq_au_vin"
+    "authenticity_basis": "Wikipedia: Coq au vin, https://en.wikipedia.org/wiki/Coq_au_vin",
+    "name_line": "French for rooster with wine."
   },
   {
     "id": "cornbread",
     "name": "Cornbread",
-    "name_variations": [],
+    "name_variations": [
+      "Naktsi",
+      "Bvnaha"
+    ],
     "description": "Cornbread — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "American",
     "category": "quick bread",
     "core_ingredients": [
       {
@@ -13145,10 +13151,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Cornbread Wikipedia page. Cuisine is null: the page names Southern United States cuisine and Native American origins, not one cuisine. Category is the infobox type, quick bread; the catalogue category main is not what the page says, and one skillet passage calls it an accompaniment. Cornmeal and baking powder are the infobox main ingredients; the page also says the earliest form was cornmeal and water and that baking powder is the usual modern leavening. Water and wheat flour are already on the catalogue record. The page does not name yeast, which the catalogue lists as core; yeast was not removed. Eggs, milk, buttermilk, sugar, bacon, lard, and oil are named in later or regional batters. Butter and honey are stated accompaniments. Corn, jalapeño, and cheese are the Texas version. Salt is named in the northern recipe. No quantities copied. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Cornbread, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Cornbread Wikipedia page. Cuisine is null: the page names Southern United States cuisine and Native American origins, not one cuisine. Category is the infobox type, quick bread; the catalogue category main is not what the page says, and one skillet passage calls it an accompaniment. Cornmeal and baking powder are the infobox main ingredients; the page also says the earliest form was cornmeal and water and that baking powder is the usual modern leavening. Water and wheat flour are already on the catalogue record. The page does not name yeast, which the catalogue lists as core; yeast was not removed. Eggs, milk, buttermilk, sugar, bacon, lard, and oil are named in later or regional batters. Butter and honey are stated accompaniments. Corn, jalapeño, and cheese are the Texas version. Salt is named in the northern recipe. No quantities copied. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Cornbread, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 85 (2026-12-06): Cuisine was Unspecified. Set to American. Score 3 to 4. Hidatsa naktsi and Choctaw bvnaha added as names the page uses. No English name etymology, so no name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cornbread, https://en.wikipedia.org/wiki/Cornbread"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Cornbread, https://en.wikipedia.org/wiki/Cornbread. Own article opened. It places the bread in Native American cooking in the United States. Score 4."
   },
   {
     "id": "cornish-pasty",
@@ -13211,10 +13217,11 @@
         "note": "The page describes the traditional filling as beef, sliced or diced potato, swede, and onion, seasoned with salt and pepper, in a shortcrust pastry. It says the beef cut is generally skirt steak. It gives the place of origin as England and uses the type words main and snack. A 2011 PGI date is a fact the page states about the dish, not a publication year for this article."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia gives the Cornish pasty as English and lists the traditional filling as beef (generally skirt steak), potato, swede, and onion, seasoned with salt and pepper, in shortcrust pastry. It uses both main and snack as type words; main is recorded here. The page mentions a 2011 protected status, which is not used as the source year. No article publication year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia gives the Cornish pasty as English and lists the traditional filling as beef (generally skirt steak), potato, swede, and onion, seasoned with salt and pepper, in shortcrust pastry. It uses both main and snack as type words; main is recorded here. The page mentions a 2011 protected status, which is not used as the source year. No article publication year is printed. Pass 85 (2026-12-06): English Wikipedia gives that gloss. The Cornish pasty has had European PGI status since 2011. Cuisine stays English. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pasty, https://en.wikipedia.org/wiki/Pasty Wikipedia: Cornish pasty, https://en.wikipedia.org/wiki/Cornish_pasty"
+    "authenticity_basis": "Wikipedia: Pasty, https://en.wikipedia.org/wiki/Pasty Wikipedia: Cornish pasty, https://en.wikipedia.org/wiki/Cornish_pasty",
+    "name_line": "Pasty is from Medieval French paste, a filled pie."
   },
   {
     "id": "cosmopolitan",
@@ -13337,10 +13344,11 @@
         "note": "Cottage pie redirects to this page, whose infobox alternate name is Cottage pie, hachis Parmentier. Infobox country is Britain and France; type is Meat pie; course is blank; main ingredients are mashed potato with minced meat. The caption calls peas a common accompaniment. The lead calls shepherd's pie, cottage pie, or hachis Parmentier a savoury dish of cooked minced meat topped with mashed potato and baked, and says some writers insist a shepherd's pie should contain lamb or mutton and a cottage pie, beef, while other writers treat the names as interchangeable. It says 20th-century and later British usage has widely, but not exclusively, used cottage pie for chopped or minced beef with a mashed potato topping, and that modern recipes for cottage pie typically use fresh beef. A 1791 diary entry is said to record veal without naming the topping. Maria Rundell's 1806 recipe under the name Sanders uses minced beef or mutton, onion, and gravy under mashed potato. No author or article year is printed. 1791 and 1806 are dates the page states, not a publication year for this article."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Shepherd's pie Wikipedia page, which is the target of the Cottage pie redirect and defines cottage pie. Cuisine is null: the infobox country is Britain and France for the combined article, not one cuisine. Category is the infobox type, meat pie. The catalogue category dessert contradicts the page, which calls the dish savoury. Minced meat and potato are already on the catalogue record; mashed potato is the page's word for the topping, and beef is the meat it says modern cottage pie typically uses, while also saying the beef-versus-lamb distinction is not exclusive. Peas are described as an accompaniment, but the catalogue already lists peas in core; they were not moved. Onion is already on the record; the page names onion and gravy for the 1806 Sanders recipe, not as the definition of cottage pie, so gravy was not added. The page does not name carrot or butter, which the catalogue lists; they were not removed. Lamb and mutton are the shepherd's-pie side of the distinction and were not added to cottage pie. No quantities copied.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Opened the Shepherd's pie Wikipedia page, which is the target of the Cottage pie redirect and defines cottage pie. Cuisine is null: the infobox country is Britain and France for the combined article, not one cuisine. Category is the infobox type, meat pie. The catalogue category dessert contradicts the page, which calls the dish savoury. Minced meat and potato are already on the catalogue record; mashed potato is the page's word for the topping, and beef is the meat it says modern cottage pie typically uses, while also saying the beef-versus-lamb distinction is not exclusive. Peas are described as an accompaniment, but the catalogue already lists peas in core; they were not moved. Onion is already on the record; the page names onion and gravy for the 1806 Sanders recipe, not as the definition of cottage pie, so gravy was not added. The page does not name carrot or butter, which the catalogue lists; they were not removed. Lamb and mutton are the shepherd's-pie side of the distinction and were not added to cottage pie. No quantities copied. Pass 85 (2026-12-06): English Wikipedia states that, names Britain, and says some writers reserve shepherd's pie for lamb. Cuisine stays British. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: mash.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd%27s_pie"
+    "authenticity_basis": "Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd%27s_pie",
+    "name_line": "Cottage pie was first recorded in 1791."
   },
   {
     "id": "couscous",
@@ -13532,10 +13540,11 @@
         "note": "The page gives place of origin Brazil, region São Paulo, and type snack. The infobox main ingredients are chicken, broth, flour, sometimes potatoes, and requeijão. The body says the dough is wheat flour and chicken broth, optionally mashed potato, filled with shredded spiced chicken or a drumstick, with catupiry or requeijão, onions, parsley, and scallions, and occasionally tomato sauce and turmeric. It is coated in batter, then bread crumbs or manioc flour, and fried. Maize and other modern fillings are variations and were not added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls coxinha a Brazilian snack from São Paulo. It names wheat-flour dough made with chicken broth, optionally mashed potato, a chicken filling with catupiry or requeijão, onions, parsley, and scallions, occasionally tomato sauce and turmeric, then bread crumbs or manioc flour. Requeijão is recorded as the named cheese and catupiry as the stated alternative. Modern fillings such as maize were not added. No article publication year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls coxinha a Brazilian snack from São Paulo. It names wheat-flour dough made with chicken broth, optionally mashed potato, a chicken filling with catupiry or requeijão, onions, parsley, and scallions, occasionally tomato sauce and turmeric, then bread crumbs or manioc flour. Requeijão is recorded as the named cheese and catupiry as the stated alternative. Modern fillings such as maize were not added. No article publication year is printed. Pass 85 (2026-12-06): English Wikipedia gives that gloss and names Brazil. A princess story is recorded as a story, not adopted. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coxinha, https://en.wikipedia.org/wiki/Coxinha"
+    "authenticity_basis": "Wikipedia: Coxinha, https://en.wikipedia.org/wiki/Coxinha",
+    "name_line": "Portuguese for little chicken thigh."
   },
   {
     "id": "crawfish-etouffee",
