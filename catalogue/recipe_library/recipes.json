@@ -35295,7 +35295,7 @@
         "note": "Short description is a dish characteristic of Louisiana Creole cuisine. Infobox place of origin is the United States and region is Louisiana. Course is blank. Main ingredients are red beans, rice, onions, celery, bell pepper, pork bones, and spices. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 103 (2026-12-06): English Wikipedia calls it a Louisiana Creole Monday dish, using the pork left from Sunday. No name etymology, so no name line. Cuisine stays Louisiana Creole. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Red beans and rice, https://en.wikipedia.org/wiki/Red_beans_and_rice"
@@ -35353,10 +35353,11 @@
         "note": "This file supplied the ingredient list (5 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 103 (2026-12-06): English Wikipedia gives that gloss and names Thailand. The red colour is from dried chillies. Cuisine stays Thai. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Red curry, https://en.wikipedia.org/wiki/Red_curry"
+    "authenticity_basis": "Wikipedia: Red curry, https://en.wikipedia.org/wiki/Red_curry",
+    "name_line": "Thai kaeng phet means spicy curry."
   },
   {
     "id": "rendang",
@@ -35565,10 +35566,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Reuben sandwich, https://en.wikipedia.org/wiki/Reuben_sandwich Folded in Reuben (reuben) on 2026-12-05: the record cited Reuben, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Reuben sandwich, https://en.wikipedia.org/wiki/Reuben_sandwich Folded in Reuben (reuben) on 2026-12-05: the record cited Reuben, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation. Pass 103 (2026-12-06): English Wikipedia names Reuben Kulakofsky of Omaha and Arnold Reuben of New York. Neither is adopted. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Reuben sandwich, https://en.wikipedia.org/wiki/Reuben_sandwich"
+    "authenticity_basis": "Wikipedia: Reuben sandwich, https://en.wikipedia.org/wiki/Reuben_sandwich",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "ribollita",
@@ -35640,10 +35642,11 @@
         "note": "Short description is Italian bread soup. Infobox country is Italy, region is Tuscany, course is Primo, and type is Bread soup. Main ingredients are bread, cannellini beans, and vegetables. No author or article year is printed. A 1910 documentation date was not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 103 (2026-12-06): English Wikipedia gives that gloss and places the soup in Tuscany. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ribollita, https://en.wikipedia.org/wiki/Ribollita"
+    "authenticity_basis": "Wikipedia: Ribollita, https://en.wikipedia.org/wiki/Ribollita",
+    "name_line": "Italian for reboiled."
   },
   {
     "id": "rice-and-peas",
@@ -35734,12 +35737,13 @@
         "note": "Short description is Traditional Caribbean food. Infobox region is the Caribbean and coastal Latin America, country is blank, and course is Side dish. Main ingredients are rice and beans. No author or article year is printed. A maintenance-template date and historical dates were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 103 (2026-12-06): English Wikipedia says that and also names the wider Caribbean and coastal Latin America. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Rice and peas, https://en.wikipedia.org/wiki/Rice_and_peas",
     "restaurant_score": 1,
-    "restaurant_basis": "Public menu 2026-11-30. Kingston 30 lists rice and peas. https://www.checkle.com/biz/kingston-30-lawrenceville/menu"
+    "restaurant_basis": "Public menu 2026-11-30. Kingston 30 lists rice and peas. https://www.checkle.com/biz/kingston-30-lawrenceville/menu",
+    "name_line": "The name originated in Jamaica."
   },
   {
     "id": "rice-pudding",
@@ -35885,7 +35889,7 @@
         "note": "Short description is Sweet rice and milk dish. Infobox place of origin is Worldwide, type is Milk, and main ingredients are rice and water or milk. No course. No author or article year is printed. A citation-needed date was not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 103 (2026-12-06): English Wikipedia names Turkey, Iran and India and gives no single etymology for the English name, so no name line. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Rice pudding, https://en.wikipedia.org/wiki/Rice_pudding"
@@ -35955,10 +35959,11 @@
         "note": "Short description is Northern Italian rice dish. Infobox country is Italy, regions are Lombardy, Piedmont, and Veneto, and course is Primo. Main ingredients are Arborio rice, broth, butter, onion, white wine, and Parmesan. No author or article year is printed. A formatting-template date was not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 103 (2026-12-06): English Wikipedia gives that gloss and places the dish in Lombardy. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Risotto, https://en.wikipedia.org/wiki/Risotto"
+    "authenticity_basis": "Wikipedia: Risotto, https://en.wikipedia.org/wiki/Risotto",
+    "name_line": "From Italian riso, rice."
   },
   {
     "id": "risotto-alla-milanese",
@@ -36077,10 +36082,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Rocky road."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The title Rocky road redirects to Rocky Road, which was opened and is a disambiguation page, not one dish. Its Food section lists Rocky road (dessert), made from chocolate, marshmallows, and nuts, and Rocky road (ice cream), an ice cream flavor with marshmallows and nuts named after the dessert, plus a cereal, slang for egg in the basket, and a candy bar. Those are different foods. Neither food article was used. No URL is recorded. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Rocky Road, https://en.wikipedia.org/wiki/Rocky_Road. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The title Rocky road redirects to Rocky Road, which was opened and is a disambiguation page, not one dish. Its Food section lists Rocky road (dessert), made from chocolate, marshmallows, and nuts, and Rocky road (ice cream), an ice cream flavor with marshmallows and nuts named after the dessert, plus a cereal, slang for egg in the basket, and a candy bar. Those are different foods. Neither food article was used. No URL is recorded. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Rocky Road, https://en.wikipedia.org/wiki/Rocky_Road. The dish is named only on a list page, not in an article of its own. Pass 103 (2026-12-06): The opened page is not a full article. It states that much and no more. Score stays 2. Cuisine stays Unspecified.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Rocky Road, https://en.wikipedia.org/wiki/Rocky_Road. The dish is named only on a list page, not in an article of its own."
+    "authenticity_basis": "Wikipedia: Rocky Road, https://en.wikipedia.org/wiki/Rocky_Road. The dish is named only on a list page, not in an article of its own.",
+    "name_line": "The ice cream is named after the dessert."
   },
   {
     "id": "rogan-josh",
