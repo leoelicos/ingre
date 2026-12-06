@@ -37907,7 +37907,7 @@
     "name": "Sangria",
     "name_variations": [],
     "description": "Spanish drink classic",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [
       {
@@ -37973,10 +37973,11 @@
         "note": "Opened page. An alcoholic punch originating in Spain and Portugal. Infobox country Spain and Portugal, course drink, main ingredients red wine and fruit. Traditionally red wine and chopped fruit, sweetened with sugar and orange juice. Fruits named include peaches, nectarines, berries, apples, pears, pineapple and lime. Some recipes add brandy, sparkling water or a flavoured liqueur. Sangria blanca uses white wine. EU rules reserve the sales name sangria for products from Spain and Portugal."
       }
     ],
-    "source_notes": "Spanish drink classic; standard restaurant and bar menus Wikipedia (opened 2026-11-17) supports Spain and Portugal together, not Spain alone. Red wine and fruit are already core. Sugar is the traditional sweetener. Orange, apple, lime and pineapple are named fruits; peach, nectarine, pear and berries have no separate ids and stay under fruit. Brandy and soda are already core, but the page says only some recipes add them. White wine is the blanca variation.",
+    "source_notes": "Spanish drink classic; standard restaurant and bar menus Wikipedia (opened 2026-11-17) supports Spain and Portugal together, not Spain alone. Red wine and fruit are already core. Sugar is the traditional sweetener. Orange, apple, lime and pineapple are named fruits; peach, nectarine, pear and berries have no separate ids and stay under fruit. Brandy and soda are already core, but the page says only some recipes add them. White wine is the blanca variation. Pass 105 (2026-12-06): Cuisine was Spanish. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sangria, https://en.wikipedia.org/wiki/Sangria"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sangria, https://en.wikipedia.org/wiki/Sangria. Own article opened. It names Spain and Portugal. Score 3.",
+    "name_line": "Spanish and Portuguese for bloodletting."
   },
   {
     "id": "sashimi",
@@ -39000,10 +39001,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine British not supported by Wikipedia: Scotch egg, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine British not supported by Wikipedia: Scotch egg, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 105 (2026-12-06): English Wikipedia gives scorch, scotching and a Scott shop as possible sources, and does not settle England against other claims. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Scotch egg, https://en.wikipedia.org/wiki/Scotch_egg"
+    "authenticity_basis": "Wikipedia: Scotch egg, https://en.wikipedia.org/wiki/Scotch_egg",
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "seafood-paella",
@@ -39180,10 +39182,11 @@
         "note": "The title Seco de chivo redirects to this page. Short description is Stew typical of Ecuadorian cuisine. Infobox type is Stew, place of origin is Northern Peru, and main ingredient is meat and various seasonings. No course. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 105 (2026-12-06): The opened page is Seco (food). It names northern Peru and Ecuador. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Seco (food), https://en.wikipedia.org/wiki/Seco_(food)"
+    "authenticity_basis": "Wikipedia: Seco (food), https://en.wikipedia.org/wiki/Seco_(food)",
+    "name_line": "The page says the name may come from cooking the liquid down. The English second-course story is a myth."
   },
   {
     "id": "seekh-kebab",
@@ -39227,7 +39230,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Seekh kebab, https://en.wikipedia.org/wiki/Seekh_kebab. The dish's own page was opened. The page places it in the Indian subcontinent. It does not support the stored Turkish cuisine so the score is 3. The record's cuisine field is not stated alone by this page. Correction 2026-12-05: stored cuisine Turkish not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Seekh kebab, https://en.wikipedia.org/wiki/Seekh_kebab. The dish's own page was opened. The page places it in the Indian subcontinent. It does not support the stored Turkish cuisine so the score is 3. The record's cuisine field is not stated alone by this page. Correction 2026-12-05: stored cuisine Turkish not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 105 (2026-12-06): The English Wikipedia page returned 403. No change. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Seekh kebab, https://en.wikipedia.org/wiki/Seekh_kebab. The dish's own page was opened. The page places it in the Indian subcontinent. It does not support the stored Turkish cuisine so the score is 3. The record's cuisine field is not stated alone by this page."
@@ -39283,10 +39286,11 @@
         "note": "Short description is Italian filled pastry. Infobox country is Italy, region is Campania, type is Pastry, course is blank, and main ingredient is pastry dough. The page says in Neapolitan cuisine there are two types. No author or article year is printed. A cited book year and a monastery century were not used as an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Sfogliatelle (sfogliatelle) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Sfogliatelle (sfogliatelle) on 2026-12-05: the same dish on the same page. Pass 105 (2026-12-06): English Wikipedia gives that gloss and places the pastry in Conca dei Marini. Cuisine stays Neapolitan. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sfogliatella, https://en.wikipedia.org/wiki/Sfogliatella"
+    "authenticity_basis": "Wikipedia: Sfogliatella, https://en.wikipedia.org/wiki/Sfogliatella",
+    "name_line": "Italian for a little thin leaf, from the layers."
   },
   {
     "id": "shabu-shabu",
@@ -39690,7 +39694,7 @@
     "name": "Shepherd's pie",
     "name_variations": [],
     "description": "Shepherd's pie — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "British",
     "category": "main",
     "core_ingredients": [
       {
@@ -39762,10 +39766,11 @@
         "note": "Opened the English Wikipedia article Shepherd's pie. Infobox: type meat pie, place of origin Britain and France, main ingredients mashed potato with minced meat. It says a basic shepherd's pie is cooked minced meat covered with mashed potatoes and baked. It says some writers insist shepherd's pie should contain lamb or mutton and cottage pie beef, while others treat the names as interchangeable. Maria Rundell's 1806 Sanders recipe, cited on the page, uses minced beef or mutton, onion and gravy under mashed potato. Mrs Beeton's Baked Minced Mutton, cited there, uses onions, herbs and mutton under mashed potato. A caption says peas are a common accompaniment. No single quantity list."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia's infobox gives Britain and France as the place of origin and mashed potato with minced meat as the main ingredients. It says some writers insist a shepherd's pie is lamb or mutton, with beef reserved for cottage pie, while others use the names interchangeably. The basic dish on the page is minced meat covered with mashed potato and baked. Onion, gravy and herbs appear in the historical recipes it cites (Rundell; Beeton), and peas are named as a common accompaniment, not part of the pie. Mutton is the page's alternative to lamb, not a second required meat. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd's_pie, which says: its lead names no country of origin; it mentions the French hachis Parmentier; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd's_pie. The dish's own page was opened. Its lead names no country of origin; it mentions the French hachis Parmentier, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia's infobox gives Britain and France as the place of origin and mashed potato with minced meat as the main ingredients. It says some writers insist a shepherd's pie is lamb or mutton, with beef reserved for cottage pie, while others use the names interchangeably. The basic dish on the page is minced meat covered with mashed potato and baked. Onion, gravy and herbs appear in the historical recipes it cites (Rundell; Beeton), and peas are named as a common accompaniment, not part of the pie. Mutton is the page's alternative to lamb, not a second required meat. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd's_pie, which says: its lead names no country of origin; it mentions the French hachis Parmentier; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd's_pie. The dish's own page was opened. Its lead names no country of origin; it mentions the French hachis Parmentier, so no single cuisine is stated and the score is 3. Pass 105 (2026-12-06): Cuisine was Unspecified. Set to British. Score 3 to 4. The page says some writers reserve this name for lamb.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd's_pie. The dish's own page was opened. Its lead names no country of origin; it mentions the French hachis Parmentier, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Shepherd's pie, https://en.wikipedia.org/wiki/Shepherd%27s_pie. Own article opened. It names Britain and dates shepherd's pie to the nineteenth century. Score 4.",
+    "name_line": "First recorded in the nineteenth century."
   },
   {
     "id": "shish-kebab",
@@ -40259,10 +40264,11 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Pizza siciliana on it Wikipedia."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Sfincione (sfincione) on 2026-12-05: the same dish on the same page. Wikipedia: Sicilian pizza says it originated in Sicily, Italy, and later reached North America in an altered form. Folded in Pizza siciliana (pizza-siciliana) on 2026-12-05: Italian Wikipedia: Pizza siciliana is the article on Sicilian ways of making pizza.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Sfincione (sfincione) on 2026-12-05: the same dish on the same page. Wikipedia: Sicilian pizza says it originated in Sicily, Italy, and later reached North America in an altered form. Folded in Pizza siciliana (pizza-siciliana) on 2026-12-05: Italian Wikipedia: Pizza siciliana is the article on Sicilian ways of making pizza. Pass 105 (2026-12-06): English Wikipedia places it in Sicily and shows the Palermitan sfincione. Sfincione added. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sicilian pizza, https://en.wikipedia.org/wiki/Sicilian_pizza"
+    "authenticity_basis": "Wikipedia: Sicilian pizza, https://en.wikipedia.org/wiki/Sicilian_pizza",
+    "name_line": "Named for Sicily."
   },
   {
     "id": "silpancho",
@@ -40352,10 +40358,11 @@
         "note": "Short description is Bolivian rice and meat dish. The page calls it a popular Bolivian food from Cochabamba and is categorized as Bolivian cuisine. Course is blank. No author or article year is printed. The infobox serving size was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 105 (2026-12-06): English Wikipedia gives that form and places the dish in Cochabamba. It does not gloss the meaning. Cuisine stays Bolivian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Silpancho, https://en.wikipedia.org/wiki/Silpancho"
+    "authenticity_basis": "Wikipedia: Silpancho, https://en.wikipedia.org/wiki/Silpancho",
+    "name_line": "The Quechua form is sillp'anchu."
   },
   {
     "id": "simit",
