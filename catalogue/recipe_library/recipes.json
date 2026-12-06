@@ -30625,7 +30625,10 @@
   {
     "id": "paneer-tikka",
     "name": "Paneer tikka",
-    "name_variations": [],
+    "name_variations": [
+      "Paneer soola",
+      "Chhena soola"
+    ],
     "description": "Paneer tikka — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Indian",
     "category": "main",
@@ -30667,7 +30670,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 99 (2026-12-06): English Wikipedia names northern India and gives no word etymology, so no name line. Two names the page uses were added. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Paneer tikka, https://en.wikipedia.org/wiki/Paneer_tikka"
@@ -30752,10 +30755,11 @@
         "note": "Infobox main ingredients are cream, sugar, gelatin, and vanilla. Milk, rum, marsala, and caramel appear in a history or preparation sentence, not in the infobox."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Panna cotta': an Italian dessert of Piedmont, sweetened cream thickened with gelatin and moulded. Infobox main ingredients: cream, sugar, gelatin, vanilla. The lead says it may be flavoured with coffee, vanilla, or other flavours. A history sentence says a recipe includes cream, milk, sugar, vanilla, gelatin, rum, and marsala poured into a mold with caramel. Preparation says the cream may be flavoured by infusing spices or by adding rum, coffee, vanilla, and so on, and that moulds may have caramel. Garnishes named: a coulis of berries or a sauce of caramel or chocolate. A lighter version substitutes cream with Greek yogurt. No article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Panna cotta': an Italian dessert of Piedmont, sweetened cream thickened with gelatin and moulded. Infobox main ingredients: cream, sugar, gelatin, vanilla. The lead says it may be flavoured with coffee, vanilla, or other flavours. A history sentence says a recipe includes cream, milk, sugar, vanilla, gelatin, rum, and marsala poured into a mold with caramel. Preparation says the cream may be flavoured by infusing spices or by adding rum, coffee, vanilla, and so on, and that moulds may have caramel. Garnishes named: a coulis of berries or a sauce of caramel or chocolate. A lighter version substitutes cream with Greek yogurt. No article year is printed. Pass 99 (2026-12-06): English Wikipedia gives that gloss and places it in Piedmont. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Panna cotta, https://en.wikipedia.org/wiki/Panna_cotta"
+    "authenticity_basis": "Wikipedia: Panna cotta, https://en.wikipedia.org/wiki/Panna_cotta",
+    "name_line": "Italian for cooked cream."
   },
   {
     "id": "papa-a-la-huancaina",
@@ -30944,16 +30948,18 @@
         "note": "The lead uses the plural papas rellenas for this dish. Short description is Traditional dish in South American cuisine. Infobox country lists Bolivia, Chile, Colombia, Cuba, Peru, and Puerto Rico. Course and type are blank. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 99 (2026-12-06): English Wikipedia gives that gloss and names Bolivia, Chile, Colombia, Cuba, Peru and Puerto Rico. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Papa rellena, https://en.wikipedia.org/wiki/Papa_rellena"
+    "authenticity_basis": "Wikipedia: Papa rellena, https://en.wikipedia.org/wiki/Papa_rellena",
+    "name_line": "Spanish for stuffed potatoes."
   },
   {
     "id": "pasta-e-fagioli",
     "name": "Pasta e fagioli",
     "name_variations": [
-      "Pasta fagioli"
+      "Pasta fagioli",
+      "Pasta fazool"
     ],
     "description": "Pasta e fagioli — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Italian",
@@ -31029,10 +31035,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pasta fagioli (pasta-fagioli) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pasta fagioli (pasta-fagioli) on 2026-12-05: the same dish on the same page. Pass 99 (2026-12-06): English Wikipedia gives that gloss and names Italy. Pasta fazool added as the form in the song the page cites. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pasta e fagioli, https://en.wikipedia.org/wiki/Pasta_e_fagioli"
+    "authenticity_basis": "Wikipedia: Pasta e fagioli, https://en.wikipedia.org/wiki/Pasta_e_fagioli",
+    "name_line": "Italian for pasta and beans."
   },
   {
     "id": "pastel",
@@ -31059,7 +31066,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about one exact dish with this name. The English Wikipedia title Pastel is an art medium of powdered pigment and a binder, not a food. Pastel (food) says the word is used for different dishes in Brazil, Mexico, Portugal, Greece and Cyprus, Indonesia, the Philippines, and Puerto Rico, and it does not give one recipe. Pastel (Brazilian food) is one of those dishes, also called pastel paulista or pastel de feira, not a page of the unqualified name. No URL was recorded. Rechecked 2026-12-05: score 3 to 2. The only opened page is Pastel, an article on the art medium. It is not an article about this dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about one exact dish with this name. The English Wikipedia title Pastel is an art medium of powdered pigment and a binder, not a food. Pastel (food) says the word is used for different dishes in Brazil, Mexico, Portugal, Greece and Cyprus, Indonesia, the Philippines, and Puerto Rico, and it does not give one recipe. Pastel (Brazilian food) is one of those dishes, also called pastel paulista or pastel de feira, not a page of the unqualified name. No URL was recorded. Rechecked 2026-12-05: score 3 to 2. The only opened page is Pastel, an article on the art medium. It is not an article about this dish. Pass 99 (2026-12-06): The opened page is pastel the art medium, not a dish. Score stays 2. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Pastel, an article on the art medium. It is not an article about this dish."
@@ -31124,10 +31131,11 @@
         "note": "Spanish Wikipedia article titled Pastel de Belém. It says pasteles de Belém are also called pastéis de nata and are a specialty of Portuguese cuisine. No course is named. No author or article year is printed. Dates such as 1834, 1837, and 2006 are historical claims."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 99 (2026-12-06): English Wikipedia says the original is still made at one bakery in Belém, from a monastery recipe sold in 1834. Cuisine stays Portuguese. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pastel de nata, https://en.wikipedia.org/wiki/Pastel_de_nata Wikipedia: Pastel de Belém, https://es.wikipedia.org/wiki/Pastel_de_Bel%C3%A9m"
+    "authenticity_basis": "Wikipedia: Pastel de nata, https://en.wikipedia.org/wiki/Pastel_de_nata Wikipedia: Pastel de Belém, https://es.wikipedia.org/wiki/Pastel_de_Bel%C3%A9m",
+    "name_line": "Pastel de nata means cream pastry. The Belém tart is the monastery recipe."
   },
   {
     "id": "pastel-de-choclo",
@@ -31235,10 +31243,11 @@
         "note": "Infobox type is Pie and course is Main. The lead calls it traditional in several South American cuisines, so no single cuisine was recorded. No author or article year is printed. The 1862 date is a cited book, not a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 99 (2026-12-06): English Wikipedia gives that gloss and names Argentina, Bolivia, Chile, Colombia, Ecuador, Paraguay, Peru and Uruguay. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pastel de choclo, https://en.wikipedia.org/wiki/Pastel_de_choclo"
+    "authenticity_basis": "Wikipedia: Pastel de choclo, https://en.wikipedia.org/wiki/Pastel_de_choclo",
+    "name_line": "Corn pie."
   },
   {
     "id": "pastel-de-feira",
@@ -31334,10 +31343,11 @@
         "note": "Wikidata Q102424252 (pastel): Brazilian snack food. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pastel (Brazilian food) (pastel-brazilian-food) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pastel (Brazilian food) (pastel-brazilian-food) on 2026-12-05: the same dish on the same page. Pass 99 (2026-12-06): English Wikipedia gives that gloss and places the fair pastry in São Paulo in the 1940s. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pastel (Brazilian food), https://en.wikipedia.org/wiki/Pastel_(Brazilian_food) Wikidata: https://www.wikidata.org/wiki/Q102424252"
+    "authenticity_basis": "Wikipedia: Pastel (Brazilian food), https://en.wikipedia.org/wiki/Pastel_(Brazilian_food) Wikidata: https://www.wikidata.org/wiki/Q102424252",
+    "name_line": "Pastel is Portuguese for pastry."
   },
   {
     "id": "pastel-de-nata",
