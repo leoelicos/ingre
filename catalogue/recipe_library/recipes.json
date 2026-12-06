@@ -2306,10 +2306,11 @@
         "note": "IBA page titled Spritz. Printed recipe: 90 ml Prosecco, 60 ml Aperol, a splash of soda water, built in a wine glass filled with ice and garnished with a slice of orange. A note says other Spritz versions use Campari, Cynar, or Select instead of Aperol. No country or cuisine is stated. No author or recipe year is printed."
       }
     ],
-    "source_notes": "Italian cocktail classic; standard bar menus Opened the IBA Spritz page on 2026-11-17. The printed recipe is the Aperol spritz. Prosecco, Aperol, soda water, and orange are already on this record. Orange is the garnish. Ice is named and has no ingredient id. The page does not state a cuisine, so cuisine is null rather than the catalogue's Italian. Campari, Cynar, and Select are other spritzes, not extra Aperol Spritz ingredients.",
+    "source_notes": "Italian cocktail classic; standard bar menus Opened the IBA Spritz page on 2026-11-17. The printed recipe is the Aperol spritz. Prosecco, Aperol, soda water, and orange are already on this record. Orange is the garnish. Ice is named and has no ingredient id. The page does not state a cuisine, so cuisine is null rather than the catalogue's Italian. Campari, Cynar, and Select are other spritzes, not extra Aperol Spritz ingredients. Pass 81 (2026-12-06): English Wikipedia says Habsburg soldiers in Veneto asked for wine to be sprayed with water, and that Aperol was made in Padua in 1919. Cuisine stays Italian. Score stays 4. The page is the general spritz article.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Spritz (cocktail), https://en.wikipedia.org/wiki/Spritz_(cocktail) International Bartenders Association: https://iba-world.com/iba-cocktail/spritz/"
+    "authenticity_basis": "Wikipedia: Spritz (cocktail), https://en.wikipedia.org/wiki/Spritz_(cocktail) International Bartenders Association: https://iba-world.com/iba-cocktail/spritz/",
+    "name_line": "Spritz is from the German spritzen, to spray."
   },
   {
     "id": "apfelstrudel",
@@ -2499,7 +2500,7 @@
     "name": "Apple pie",
     "name_variations": [],
     "description": "American classic",
-    "cuisine": "Unspecified",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [
       {
@@ -2571,10 +2572,10 @@
         "note": "Page states place of origin England. Main ingredients: apples, flour, sugar, milk, cinnamon, butter, salt. Commonly shortcrust pastry, filling of apples with sugar, acidic ingredient like lemon juice, spices such as cinnamon or nutmeg. American pies may be sweeter. Contradicts the catalogue record's American cuisine claim; page does not state American as origin."
       }
     ],
-    "source_notes": "Wikipedia states place of origin England; first recorded 14th century in England. Significant dessert in many countries including United States, where versions may be sweeter. Record listed cuisine as American, which the page does not support as origin. Main ingredients named: apples, flour, sugar, milk, cinnamon, butter, salt. Common spices cinnamon or nutmeg; butter added in US.",
+    "source_notes": "Wikipedia states place of origin England; first recorded 14th century in England. Significant dessert in many countries including United States, where versions may be sweeter. Record listed cuisine as American, which the page does not support as origin. Main ingredients named: apples, flour, sugar, milk, cinnamon, butter, salt. Common spices cinnamon or nutmeg; butter added in US. Pass 81 (2026-12-06): Cuisine was Unspecified. Set to English from the page place-of-origin field. Score 3 to 4. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Apple pie, https://en.wikipedia.org/wiki/Apple_pie"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Apple pie, https://en.wikipedia.org/wiki/Apple_pie. Own article opened. Place of origin England. No name etymology. Score 4 because the page is English Wikipedia, not a separate English culinary text."
   },
   {
     "id": "arabic-coffee",
@@ -4211,10 +4212,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says a cheeseburger is a hamburger with melted cheese on the meat patty. Infobox main ingredients are ground beef patty, cheese, and bun; place of origin is the United States, but no cuisine or course is stated. It says popular toppings include lettuce, tomato, onion, pickles, bacon, avocado or guacamole, sliced sautéed mushrooms, cheese sauce, or chili, and that condiments may include mayonnaise, ketchup, and mustard. It credits Dale Mulder of an A&W in Lansing, Michigan, with putting a bacon cheeseburger on the menu in 1963, and notes a 1941 Harrisburg, Pennsylvania menu. Salt, pepper, sugar, water, and oil are not named. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Cheeseburger, which is the article on the cheeseburger in general, not an article about this dish; blanked. Correction 2026-12-05: score 3 to 2. Wikipedia: Cheeseburger, https://en.wikipedia.org/wiki/Cheeseburger. The only opened page is the article on the cheeseburger in general. It is not an article about this dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says a cheeseburger is a hamburger with melted cheese on the meat patty. Infobox main ingredients are ground beef patty, cheese, and bun; place of origin is the United States, but no cuisine or course is stated. It says popular toppings include lettuce, tomato, onion, pickles, bacon, avocado or guacamole, sliced sautéed mushrooms, cheese sauce, or chili, and that condiments may include mayonnaise, ketchup, and mustard. It credits Dale Mulder of an A&W in Lansing, Michigan, with putting a bacon cheeseburger on the menu in 1963, and notes a 1941 Harrisburg, Pennsylvania menu. Salt, pepper, sugar, water, and oil are not named. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Cheeseburger, which is the article on the cheeseburger in general, not an article about this dish; blanked. Correction 2026-12-05: score 3 to 2. Wikipedia: Cheeseburger, https://en.wikipedia.org/wiki/Cheeseburger. The only opened page is the article on the cheeseburger in general. It is not an article about this dish. Pass 81 (2026-12-06): The opened page is Cheeseburger, not a bacon-cheeseburger article, so the score stays 2. It gives a 1963 Lansing credit and an earlier 1941 menu. Cuisine stays Unspecified.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: patty.",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Cheeseburger, https://en.wikipedia.org/wiki/Cheeseburger. The only opened page is the article on the cheeseburger in general. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Cheeseburger, https://en.wikipedia.org/wiki/Cheeseburger. The only opened page is the article on the cheeseburger in general. It is not an article about this dish.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "baguette",
@@ -4278,10 +4280,11 @@
         "note": "Page says the baguette is French white bread. Dough ingredients printed are flour, water, yeast, and salt. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says the baguette is a French white bread whose dough is flour, water, yeast, and salt. It says the dough may contain up to 2% broad bean flour, up to 0.5% soya flour, and up to 0.3% wheat malt flour. No author or article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says the baguette is a French white bread whose dough is flour, water, yeast, and salt. It says the dough may contain up to 2% broad bean flour, up to 0.5% soya flour, and up to 0.3% wheat malt flour. No author or article year is printed. Pass 81 (2026-12-06): English Wikipedia gives that gloss and says it was first recorded as a bread in 1920. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Baguette, https://en.wikipedia.org/wiki/Baguette"
+    "authenticity_basis": "Wikipedia: Baguette, https://en.wikipedia.org/wiki/Baguette",
+    "name_line": "The word means a wand, a baton, or a stick."
   },
   {
     "id": "bake-and-shark",
@@ -4474,10 +4477,11 @@
         "note": "Page: layered pastry dessert of filo pastry, chopped nuts, syrup or honey. Multiple layers of filo separated by melted butter; nuts (walnuts or pistachios typically) added. Origin uncertain/contested; associated with Ottoman Empire kitchens but place of origin not established. Regional variations in Turkey, Greece, Armenia, Iran, etc. Supports the core ingredients listed; does not confirm single Turkish cuisine exclusive to the dish."
       }
     ],
-    "source_notes": "Wikipedia describes baklava as layered filo pastry with chopped nuts (typically walnuts or pistachios, also hazelnuts/almonds) sweetened with syrup or honey, separated by melted butter. Origin theories contested (Ottoman kitchens, Greek placenta, etc.); considered traditional across West Asia, Southeast Europe, Central Asia, North Africa. Record listed Turkish cuisine, which the page does not exclusively confirm. Wikipedia: Baklava gives several theories for the origin and does not name one country. Turkish baklava was folded in; its Turkish cuisine is not supported by this page. Folded in Turkish baklava (turkish-baklava) on 2026-12-05: the same dish on the same page. Folded in Pakhlava (pakhlava) on 2026-12-05: the same dish on the same page. Folded in Azerbaijani pakhlava (azerbaijani-pakhlava) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Turkish not supported by Wikipedia: Baklava, which gives several origin theories and names no one country; blanked. Correction 2026-12-05: score 4 to 3. Wikipedia: Baklava, https://en.wikipedia.org/wiki/Baklava. The dish's own page was opened. It gives several origin theories and places it across West Asia, Southeast Europe, Central Asia and North Africa. No single cuisine is stated, so the score is 3.",
+    "source_notes": "Wikipedia describes baklava as layered filo pastry with chopped nuts (typically walnuts or pistachios, also hazelnuts/almonds) sweetened with syrup or honey, separated by melted butter. Origin theories contested (Ottoman kitchens, Greek placenta, etc.); considered traditional across West Asia, Southeast Europe, Central Asia, North Africa. Record listed Turkish cuisine, which the page does not exclusively confirm. Wikipedia: Baklava gives several theories for the origin and does not name one country. Turkish baklava was folded in; its Turkish cuisine is not supported by this page. Folded in Turkish baklava (turkish-baklava) on 2026-12-05: the same dish on the same page. Folded in Pakhlava (pakhlava) on 2026-12-05: the same dish on the same page. Folded in Azerbaijani pakhlava (azerbaijani-pakhlava) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Turkish not supported by Wikipedia: Baklava, which gives several origin theories and names no one country; blanked. Correction 2026-12-05: score 4 to 3. Wikipedia: Baklava, https://en.wikipedia.org/wiki/Baklava. The dish's own page was opened. It gives several origin theories and places it across West Asia, Southeast Europe, Central Asia and North Africa. No single cuisine is stated, so the score is 3. Pass 81 (2026-12-06): English Wikipedia names several regions and does not give a name etymology. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Baklava, https://en.wikipedia.org/wiki/Baklava. The dish's own page was opened. It gives several origin theories and places it across West Asia, Southeast Europe, Central Asia and North Africa. No single cuisine is stated, so the score is 3."
+    "authenticity_basis": "Wikipedia: Baklava, https://en.wikipedia.org/wiki/Baklava. The dish's own page was opened. It gives several origin theories and places it across West Asia, Southeast Europe, Central Asia and North Africa. No single cuisine is stated, so the score is 3.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "bakso",
@@ -4590,10 +4594,11 @@
         "note": "Infobox place of origin Indonesia, course Main. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says bakso or baso is an Indonesian meatball or the complete meatball soup, place of origin Indonesia, course Main. Infobox main ingredients are ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, and fried shallots. The ingredients section says it is commonly made from finely ground beef with a small quantity of tapioca flour and salt, and that it can also be made from chicken, pork, fish, or shrimp. No author or article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The opened Wikipedia page says bakso or baso is an Indonesian meatball or the complete meatball soup, place of origin Indonesia, course Main. Infobox main ingredients are ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, and fried shallots. The ingredients section says it is commonly made from finely ground beef with a small quantity of tapioca flour and salt, and that it can also be made from chicken, pork, fish, or shrimp. No author or article year is printed. Pass 81 (2026-12-06): English Wikipedia gives that gloss and names Indonesia. Cuisine stays Indonesian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bakso, https://en.wikipedia.org/wiki/Bakso"
+    "authenticity_basis": "Wikipedia: Bakso, https://en.wikipedia.org/wiki/Bakso",
+    "name_line": "From Hokkien bak-so, fluffy meat."
   },
   {
     "id": "baleadas",
@@ -4789,10 +4794,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says a banana split is an American ice cream-based dessert: a peeled banana cut in half lengthwise, served with ice cream and sauce between the pieces. The classic version has three scoops, one each of vanilla, chocolate, and strawberry. Infobox main ingredients are vanilla, chocolate, and strawberry ice cream, and bananas; ingredients generally used are whipped cream and maraschino cherry. Variations listed are caramel topping, strawberry topping, pineapple topping, chocolate syrup, and nuts. Place of origin is the United States (Latrobe, Pennsylvania). Salt, sugar, oil, and pepper do not appear as ingredients. Correction 2026-12-05: score 3 to 4. Wikipedia: Banana split, https://en.wikipedia.org/wiki/Banana_split. The dish's own page calls it an American ice cream-based dessert.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says a banana split is an American ice cream-based dessert: a peeled banana cut in half lengthwise, served with ice cream and sauce between the pieces. The classic version has three scoops, one each of vanilla, chocolate, and strawberry. Infobox main ingredients are vanilla, chocolate, and strawberry ice cream, and bananas; ingredients generally used are whipped cream and maraschino cherry. Variations listed are caramel topping, strawberry topping, pineapple topping, chocolate syrup, and nuts. Place of origin is the United States (Latrobe, Pennsylvania). Salt, sugar, oil, and pepper do not appear as ingredients. Correction 2026-12-05: score 3 to 4. Wikipedia: Banana split, https://en.wikipedia.org/wiki/Banana_split. The dish's own page calls it an American ice cream-based dessert. Pass 81 (2026-12-06): English Wikipedia records a 1904 Latrobe claim, a 1907 Wilmington claim, and other towns. No claim is adopted. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Banana split, https://en.wikipedia.org/wiki/Banana_split. The dish's own page calls it an American ice cream-based dessert."
+    "authenticity_basis": "Wikipedia: Banana split, https://en.wikipedia.org/wiki/Banana_split. The dish's own page calls it an American ice cream-based dessert.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "bandeja-paisa",
@@ -4973,10 +4979,11 @@
         "note": "The lead and infobox call it a traditional British dish from the United Kingdom consisting of sausages and mashed potato, usually served with onion gravy, and it may also include fried onions and peas. No course and no salt, pepper, sugar, water, or oil are named."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says bangers and mash is a British dish of sausages and mashed potato, usually with onion gravy and sometimes fried onions and peas.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says bangers and mash is a British dish of sausages and mashed potato, usually with onion gravy and sometimes fried onions and peas. Pass 81 (2026-12-06): English Wikipedia says the word has been used since 1919 and names the United Kingdom. Cuisine stays British. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: mash.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bangers and mash, https://en.wikipedia.org/wiki/Bangers_and_mash"
+    "authenticity_basis": "Wikipedia: Bangers and mash, https://en.wikipedia.org/wiki/Bangers_and_mash",
+    "name_line": "Banger is from sausages that burst when fried."
   },
   {
     "id": "banh-mi",
@@ -5315,10 +5322,11 @@
         "note": "This file supplied the ingredient list (1 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia defines baozi as a Chinese yeast-leavened filled steamed bun, usually wheat flour, with many meat or vegetarian fillings rather than one standard filling. Folded in Nikuman (nikuman) on 2026-12-05: the same dish on the same page. Folded in Bakpao (bakpao) on 2026-12-05: the same dish on the same page. Folded in bao (bao) on 2026-12-05: Wikipedia: Baozi gives bao as its short name. The cited Bao page was a disambiguation page and was not carried over.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia defines baozi as a Chinese yeast-leavened filled steamed bun, usually wheat flour, with many meat or vegetarian fillings rather than one standard filling. Folded in Nikuman (nikuman) on 2026-12-05: the same dish on the same page. Folded in Bakpao (bakpao) on 2026-12-05: the same dish on the same page. Folded in bao (bao) on 2026-12-05: Wikipedia: Baozi gives bao as its short name. The cited Bao page was a disambiguation page and was not carried over. Pass 81 (2026-12-06): English Wikipedia says the bun is from China and is also eaten in many other countries. Those later countries are not treated as a second origin. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Baozi, https://en.wikipedia.org/wiki/Baozi"
+    "authenticity_basis": "Wikipedia: Baozi, https://en.wikipedia.org/wiki/Baozi",
+    "name_line": "The Mandarin name is bāozi."
   },
   {
     "id": "barbacoa",
@@ -5534,10 +5542,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says barfi or burfi is a milk-based sweet from the Indian subcontinent. To prepare it, khoa (milk solids) is mixed with granulated sugar and cooked until fudge-like. Fruit, nuts, legumes, spices, and other flavorings may be added: the page names guava, melon seeds, almonds, cashews, coconut, pistachios, mung beans, cardamom, kewra, orange, mango, saffron, rosewater, and vanilla. It says the sweet is eaten in India and Pakistan and gives a Persian/Mughal origin story, but the infobox has no associated cuisine. Salt, pepper, water, and oil are not named as ingredients. Correction 2026-12-05: stored cuisine Indian not supported by Wikipedia: Barfi, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says barfi or burfi is a milk-based sweet from the Indian subcontinent. To prepare it, khoa (milk solids) is mixed with granulated sugar and cooked until fudge-like. Fruit, nuts, legumes, spices, and other flavorings may be added: the page names guava, melon seeds, almonds, cashews, coconut, pistachios, mung beans, cardamom, kewra, orange, mango, saffron, rosewater, and vanilla. It says the sweet is eaten in India and Pakistan and gives a Persian/Mughal origin story, but the infobox has no associated cuisine. Salt, pepper, water, and oil are not named as ingredients. Correction 2026-12-05: stored cuisine Indian not supported by Wikipedia: Barfi, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 81 (2026-12-06): English Wikipedia gives that gloss and names India and Pakistan, so cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Barfi, https://en.wikipedia.org/wiki/Barfi"
+    "authenticity_basis": "Wikipedia: Barfi, https://en.wikipedia.org/wiki/Barfi",
+    "name_line": "From the Persian and Urdu barf, snow."
   },
   {
     "id": "beef-massaman-curry",
@@ -6370,10 +6379,11 @@
         "note": "Infobox type is Stew, country France, and main ingredients veal, mirepoix, butter or cream, and flour. No course is given. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The page calls blanquette de veau a French veal stew. In the classic version the meat is simmered in a white stock and served in a sauce velouté enriched with cream and egg yolks. Larousse is quoted as cooking white meat in white stock or water with aromatic flavourings. The page says purists keep the dish white and exclude carrots, while many cooks include carrots and often remove them before serving. Montagné is cited as usually serving it with rice à la créole, or with celeriac, celery hearts, carrots, braised parsnips or leeks, braised cucumber, or braised lettuce; pasta, potatoes, or noodles are also mentioned. A Times description of blanquettes includes herbs and a liaison of egg yolks, cream, and lemon juice.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The page calls blanquette de veau a French veal stew. In the classic version the meat is simmered in a white stock and served in a sauce velouté enriched with cream and egg yolks. Larousse is quoted as cooking white meat in white stock or water with aromatic flavourings. The page says purists keep the dish white and exclude carrots, while many cooks include carrots and often remove them before serving. Montagné is cited as usually serving it with rice à la créole, or with celeriac, celery hearts, carrots, braised parsnips or leeks, braised cucumber, or braised lettuce; pasta, potatoes, or noodles are also mentioned. A Times description of blanquettes includes herbs and a liaison of egg yolks, cream, and lemon juice. Pass 81 (2026-12-06): English Wikipedia gives that gloss and calls it a French stew from Normandy. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Blanquette de veau, https://en.wikipedia.org/wiki/Blanquette_de_veau"
+    "authenticity_basis": "Wikipedia: Blanquette de veau, https://en.wikipedia.org/wiki/Blanquette_de_veau",
+    "name_line": "Blanquette is from blanc, the French for white."
   },
   {
     "id": "blini",
@@ -6641,10 +6651,11 @@
         "note": "Infobox: Place of origin South Africa; Main ingredients minced meat. Type, course and associated-cuisine fields are blank. Lead: a South African dish of spiced minced meat baked with an egg-based topping; it says it is not a national dish. Body: today more likely beef or lamb, although pork can be used; early recipes used ginger, marjoram and lemon rind; curry powder simplified the recipe; some recipes add chopped onions and almonds; traditionally dried fruit such as raisins or sultanas, usually apricots and raisins or sultanas; often garnished with bay leaves, walnuts, chutney and bananas; baked egg mixture topping and milk-soaked bread; usually served with yellow rice (rice cooked with turmeric); often served with sambal. Leipoldt's 1933 book: minced meat, breadcrumbs, milk, onions, butter, a curry sauce of spices, sugar, lemon juice, chilli pepper and vinegar, baked with egg and milk. Tulleken 1923: mutton, almonds, bitter almond essence, onions, butter, bread, curry powder, lemon juice, eggs and sugar, custard topping of eggs and milk. No page author or page year is printed. 1923 and 1933 are years of cited recipe books, not of this page. Bay leaves, marjoram, apricots, sultanas, mutton and bitter almond essence have no matching ids and were not added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The page calls it a South African dish and does not print a course or type, so category is null. Catalogue already had minced-meat, curry-spices, egg-topping and raisins; those were not repeated. The page's general description adds egg, milk and milk-soaked bread. Onions, almonds, early-recipe ginger and lemon rind, the 1923/1933 recipe items, yellow rice with turmeric, and garnishes (walnut, chutney, banana, sambal) are optional on that page. Curry powder is already covered by curry-spices and was not given another id.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The page calls it a South African dish and does not print a course or type, so category is null. Catalogue already had minced-meat, curry-spices, egg-topping and raisins; those were not repeated. The page's general description adds egg, milk and milk-soaked bread. Onions, almonds, early-recipe ginger and lemon rind, the 1923/1933 recipe items, yellow rice with turmeric, and garnishes (walnut, chutney, banana, sambal) are optional on that page. Curry powder is already covered by curry-spices and was not given another id. Pass 81 (2026-12-06): The page hedges. Cuisine stays South African. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bobotie, https://en.wikipedia.org/wiki/Bobotie"
+    "authenticity_basis": "Wikipedia: Bobotie, https://en.wikipedia.org/wiki/Bobotie",
+    "name_line": "The page says the name likely comes from Malay boemboe, curry spices, or from Indonesian bobotok."
   },
   {
     "id": "bolon-de-verde",
@@ -6961,12 +6972,13 @@
         "note": "French edition names « bouillabaisse ». Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The infobox type is stew; the lead also calls it a traditional Provençal fish soup from Marseille, France. Catalogue already had fish, fennel, tomato, saffron, rouille and crouton. Olive oil is one of the four essentials named from the Marseille charter; garlic, onion, celery and potato are in the vegetable or soup-base sentences. Mussels are one shellfish example ('such as'), not a requirement. Thyme is in the Julia Child quotation, not in the charter's four essentials. White wine is a variation. Salt is named in a broth seasoning. The page's bread is grilled or thick country bread, sometimes specified as not toasted; the catalogue's crouton was left as-is and bread was not added again. Rouille is already on the record; its page recipe (olive oil, garlic, saffron, cayenne, and in one account egg yolk) was not split into extra core ids. No quantities copied.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The infobox type is stew; the lead also calls it a traditional Provençal fish soup from Marseille, France. Catalogue already had fish, fennel, tomato, saffron, rouille and crouton. Olive oil is one of the four essentials named from the Marseille charter; garlic, onion, celery and potato are in the vegetable or soup-base sentences. Mussels are one shellfish example ('such as'), not a requirement. Thyme is in the Julia Child quotation, not in the charter's four essentials. White wine is a variation. Salt is named in a broth seasoning. The page's bread is grilled or thick country bread, sometimes specified as not toasted; the catalogue's crouton was left as-is and bread was not added again. Rouille is already on the record; its page recipe (olive oil, garlic, saffron, cayenne, and in one account egg yolk) was not split into extra core ids. No quantities copied. Pass 81 (2026-12-06): English Wikipedia gives that gloss and names Marseille. Cuisine stays French. Score stays 5.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: broth.",
     "authenticity_score": 5,
     "authenticity_basis": "Auguste Escoffier, Le guide culinaire : aide-mémoire de cuisine pratique (1903), https://archive.org/details/bnf-bpt6k65768837 Wikipedia: Bouillabaisse, https://en.wikipedia.org/wiki/Bouillabaisse",
     "restaurant_score": 1,
-    "restaurant_basis": "Searched 2026-11-30. Venteux Brasserie, Cafe & Oyster Bar, Chicago. Dinner menu lists bouillabaisse. https://www.yelp.com/menu/venteux-brasserie-cafe-and-oyster-bar-chicago/item/bouillabaisse"
+    "restaurant_basis": "Searched 2026-11-30. Venteux Brasserie, Cafe & Oyster Bar, Chicago. Dinner menu lists bouillabaisse. https://www.yelp.com/menu/venteux-brasserie-cafe-and-oyster-bar-chicago/item/bouillabaisse",
+    "name_line": "From Provençal bouillir, to boil, and baisser, to simmer."
   },
   {
     "id": "bread-pudding",
@@ -7154,10 +7166,11 @@
         "note": "Lead: a traditional Brazilian dessert. The ingredients are condensed milk, cocoa powder, butter and chocolate sprinkles, which coat the outside. Infobox caption calls it a dessert from Brazil; Type Confectionery; Place of origin Brazil; Main ingredients sweetened condensed milk, butter and cocoa powder. Alternative name negrinho in Rio Grande do Sul. It is generally shaped into small balls covered in chocolate sprinkles. The mixture may instead be eaten with a spoon (brigadeiro de colher). Flavor and coating variations are mentioned, including a coconut-flavored sweet the page treats as Beijinho, a different item. Created by confectioner Heloísa Nabuco de Oliveira for Eduardo Gomes's candidacy; the history section places that campaign in 1945. No Wikipedia author and no publication year of this page are printed. Chocolate sprinkles have no id and were not mapped to chocolate."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The page calls it a Brazilian dessert and, in the infobox, confectionery; category follows the word dessert. The catalogue had no ingredients. Condensed milk, cocoa powder and butter are the mixture. The lead says condensed milk; the infobox says sweetened condensed milk; the existing condensed-milk id was used and the sweetened wording is only in this note. Chocolate sprinkles are the coating on the page and were not added. 1945 is the campaign year in the history section, not a year printed as the page's publication date, so source year is empty. No quantities are printed for the ingredients.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The page calls it a Brazilian dessert and, in the infobox, confectionery; category follows the word dessert. The catalogue had no ingredients. Condensed milk, cocoa powder and butter are the mixture. The lead says condensed milk; the infobox says sweetened condensed milk; the existing condensed-milk id was used and the sweetened wording is only in this note. Chocolate sprinkles are the coating on the page and were not added. 1945 is the campaign year in the history section, not a year printed as the page's publication date, so source year is empty. No quantities are printed for the ingredients. Pass 81 (2026-12-06): English Wikipedia states that and names Brazil. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Brigadeiro, https://en.wikipedia.org/wiki/Brigadeiro"
+    "authenticity_basis": "Wikipedia: Brigadeiro, https://en.wikipedia.org/wiki/Brigadeiro",
+    "name_line": "Named for Brigadier Eduardo Gomes."
   },
   {
     "id": "bruschetta",
@@ -7351,10 +7364,11 @@
         "note": "Short description is English breakfast dish. Place of origin is England. Infobox main ingredients are potato and cabbage. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The page says bubble and squeak is an English dish of cooked potatoes and cabbage mixed and fried. Early recipes used cooked beef and cabbage without potato; by the mid-20th century potato and cabbage were the principal ingredients. Published variants add onion, carrot, Brussels sprouts, courgette, ham, bacon, leek, swede, chestnut, turnip, goose, pumpkin, or peas. It is seasoned with salt and pepper and fried in dripping, lard, butter, or oil. The short description calls it an English breakfast dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The page says bubble and squeak is an English dish of cooked potatoes and cabbage mixed and fried. Early recipes used cooked beef and cabbage without potato; by the mid-20th century potato and cabbage were the principal ingredients. Published variants add onion, carrot, Brussels sprouts, courgette, ham, bacon, leek, swede, chestnut, turnip, goose, pumpkin, or peas. It is seasoned with salt and pepper and fried in dripping, lard, butter, or oil. The short description calls it an English breakfast dish. Pass 81 (2026-12-06): English Wikipedia states that and names England. Cuisine stays English. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bubble and squeak, https://en.wikipedia.org/wiki/Bubble_and_squeak"
+    "authenticity_basis": "Wikipedia: Bubble and squeak, https://en.wikipedia.org/wiki/Bubble_and_squeak",
+    "name_line": "Named for the sound the pan makes."
   },
   {
     "id": "bucatini-alla-gricia",
