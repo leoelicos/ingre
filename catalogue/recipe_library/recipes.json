@@ -31400,10 +31400,11 @@
         "note": "Infobox course is Dessert and place of origin is Portugal. Pastel de Belém is listed as an alternate name, but the history section treats pastéis de Belém as the original secret recipe. No author or article year is printed. Cited article dates were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pasteis de nata (pasteis-de-nata) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pasteis de nata (pasteis-de-nata) on 2026-12-05: the same dish on the same page. Pass 100 (2026-12-06): English Wikipedia gives that gloss and names Portugal. The Belém bakery record is separate. Cuisine stays Portuguese. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pastel de nata, https://en.wikipedia.org/wiki/Pastel_de_nata"
+    "authenticity_basis": "Wikipedia: Pastel de nata, https://en.wikipedia.org/wiki/Pastel_de_nata",
+    "name_line": "Literally cream pastry."
   },
   {
     "id": "pastitsio",
@@ -31688,7 +31689,7 @@
         "note": "The lead says it is a staple food of Maharashtra and originates from Maharashtra. Infobox place of origin is India, region Mumbai, Maharashtra, and course is Main. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 100 (2026-12-06): English Wikipedia places it as a mill-workers lunch in Mumbai and gives no word etymology, so no name line. Cuisine stays Maharashtrian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pav bhaji, https://en.wikipedia.org/wiki/Pav_bhaji"
@@ -31947,10 +31948,11 @@
         "note": "Infobox course is Dessert and place of origin is Southern United States. No author or article year is printed. Cited cookbook years and the 2013 Texas designation were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 100 (2026-12-06): English Wikipedia gives that gloss and places the pie in the southern United States. An 1886 recipe is recorded. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pecan pie, https://en.wikipedia.org/wiki/Pecan_pie"
+    "authenticity_basis": "Wikipedia: Pecan pie, https://en.wikipedia.org/wiki/Pecan_pie",
+    "name_line": "Pecan is from the Algonquin pakani, a nut."
   },
   {
     "id": "pelau",
@@ -32023,17 +32025,18 @@
         "note": "Infobox type is Rice dish, course is Main, place of origin is West Indies, and associated cuisine is Caribbean. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pelau, https://en.wikipedia.org/wiki/Pelau. The dish's own page was opened. The page places it in the West Indies, not in one country so the score is 3. The record's cuisine field is not stated alone by this page. Correction 2026-12-05: stored cuisine Caribbean not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pelau, https://en.wikipedia.org/wiki/Pelau. The dish's own page was opened. The page places it in the West Indies, not in one country so the score is 3. The record's cuisine field is not stated alone by this page. Correction 2026-12-05: stored cuisine Caribbean not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 100 (2026-12-06): English Wikipedia gives that and names the West Indies, with Trinidad in the history. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pelau, https://en.wikipedia.org/wiki/Pelau. The dish's own page was opened. The page places it in the West Indies, not in one country so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Pelau, https://en.wikipedia.org/wiki/Pelau. The dish's own page was opened. The page places it in the West Indies, not in one country so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Shares its origin with pilaf, from Persian pilāw."
   },
   {
     "id": "pelmeni",
     "name": "Pelmeni",
     "name_variations": [],
     "description": "Pelmeni — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Russian",
+    "cuisine": "Unspecified",
     "category": "dumpling",
     "core_ingredients": [
       {
@@ -32144,15 +32147,18 @@
         "note": "Infobox type is Dumpling and place of origin is Russia. The lead says dumplings of Russian cuisine and a national dish. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 100 (2026-12-06): Cuisine was Russian. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pelmeni, https://en.wikipedia.org/wiki/Pelmeni"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Pelmeni, https://en.wikipedia.org/wiki/Pelmeni. Own article opened. The gloss is stated. The page also disputes a Siberian, Ural or Chinese origin. Score 3.",
+    "name_line": "From Komi or Udmurt pel'n'an, ear bread. The origin is disputed."
   },
   {
     "id": "penne-alla-vodka",
     "name": "Penne alla vodka",
-    "name_variations": [],
+    "name_variations": [
+      "Pasta all'infuriata"
+    ],
     "description": "Penne alla vodka — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Unspecified",
     "category": "drink",
@@ -32192,17 +32198,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 100 (2026-12-06): English Wikipedia names Italy and the United States and dates the dish to the 1970s. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Penne alla vodka, https://en.wikipedia.org/wiki/Penne_alla_vodka"
+    "authenticity_basis": "Wikipedia: Penne alla vodka, https://en.wikipedia.org/wiki/Penne_alla_vodka",
+    "name_line": "First attested in 1974 as pasta all'infuriata."
   },
   {
     "id": "pepperoni-pizza",
     "name": "Pepperoni pizza",
     "name_variations": [],
     "description": "Pepperoni pizza — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Italian",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -32278,10 +32285,10 @@
         "note": "English Wikipedia Pepperoni pizza redirects to Pizza, which is not a page about this dish. The TasteAtlas page is titled Pepperoni Pizza and says traditional pizza from the United States of America. The retrieved text begins with Published 2019-01-21. No author name is shown. No meal course is named."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pizza, the general article. It is not an article on this dish and does not name it.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pizza, the general article. It is not an article on this dish and does not name it. Pass 100 (2026-12-06): Cuisine was Italian. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Pizza, the general article. It is not an article on this dish and does not name it."
+    "authenticity_basis": "Wikipedia: Pizza, https://en.wikipedia.org/wiki/Pizza. Pepperoni is mentioned as a United States topping, not given its own article. Score 2."
   },
   {
     "id": "peruvian-ceviche",
@@ -32399,7 +32406,7 @@
         "note": "A standalone page titled Peruvian ceviche, with associated cuisine Peruvian. Course is both main course and appetizer, so category is null. No author or article year is printed. The infobox serving size was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 100 (2026-12-06): The cited page did not return usable text. No change. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Peruvian ceviche, https://en.wikipedia.org/wiki/Peruvian_ceviche"
