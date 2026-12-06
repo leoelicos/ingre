@@ -17859,7 +17859,9 @@
   {
     "id": "full-english-breakfast",
     "name": "Full English breakfast",
-    "name_variations": [],
+    "name_variations": [
+      "Fry-up"
+    ],
     "description": "Full English breakfast — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "English",
     "category": "breakfast",
@@ -17939,7 +17941,7 @@
         "note": "Full English breakfast redirects to this page. The England section describes a common traditional English breakfast. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page is Wikipedia's Full breakfast, the redirect target of Full English breakfast. It calls a full breakfast a substantial cooked breakfast meal and says one regional name is a full English. The England section says there is no fixed menu and that a common traditional English breakfast typically includes back bacon, sausages (usually pork), eggs (fried, poached, or scrambled), fried or grilled tomatoes, fried mushrooms, black pudding, baked beans, and toast or fried bread. Bubble and squeak is called a traditional accompaniment now more commonly replaced by hash browns. The lead's statement that baked beans, hash browns, and coffee are common but non-traditional applies to the full breakfast generally; tea is described as something the meal is often served with, not as an ingredient. Scottish, Welsh, Irish, and Ulster items were not copied in. No author or article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page is Wikipedia's Full breakfast, the redirect target of Full English breakfast. It calls a full breakfast a substantial cooked breakfast meal and says one regional name is a full English. The England section says there is no fixed menu and that a common traditional English breakfast typically includes back bacon, sausages (usually pork), eggs (fried, poached, or scrambled), fried or grilled tomatoes, fried mushrooms, black pudding, baked beans, and toast or fried bread. Bubble and squeak is called a traditional accompaniment now more commonly replaced by hash browns. The lead's statement that baked beans, hash browns, and coffee are common but non-traditional applies to the full breakfast generally; tea is described as something the meal is often served with, not as an ingredient. Scottish, Welsh, Irish, and Ulster items were not copied in. No author or article year is printed. Pass 89 (2026-12-06): The opened page is the general full-breakfast article. It names Great Britain and Ireland and lists full English as one variant. Fry-up added as a name the page uses. Cuisine stays English. Score stays 4. No name etymology.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Full breakfast, https://en.wikipedia.org/wiki/Full_breakfast"
@@ -18770,7 +18772,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Garlic Shrimp."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 89 (2026-12-06): The opened page is Shrimp and prawn as food. It does not mention garlic shrimp. Score stays 2. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Shrimp and prawn as food, https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food. Score set to 2: the opened page is 'Shrimp and prawn as food', which is not an article about Garlic Shrimp."
@@ -18885,7 +18887,7 @@
       "Gaspacho"
     ],
     "description": "Gazpacho — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [
       {
@@ -18947,10 +18949,11 @@
         "note": "The page calls Andalusian gazpacho a cold soup of raw blended vegetables, associated with Andalusia, and eaten in Spain and Portugal. The infobox main ingredients are water, olive oil, vinegar, garlic, tomato, cucumber, and other vegetables. The other vegetables are not named, so none were added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gazpacho an Andalusian cold soup and lists main ingredients as water, olive oil, vinegar, garlic, tomato, cucumber, and unnamed other vegetables. Those named items are the only ones recorded. The page also says it is eaten in Spain and Portugal. Cuisine is recorded as Spanish from the Andalusian and Spanish wording. No article publication year is printed. Folded in Gaspacho (gaspacho) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gazpacho an Andalusian cold soup and lists main ingredients as water, olive oil, vinegar, garlic, tomato, cucumber, and unnamed other vegetables. Those named items are the only ones recorded. The page also says it is eaten in Spain and Portugal. Cuisine is recorded as Spanish from the Andalusian and Spanish wording. No article publication year is printed. Folded in Gaspacho (gaspacho) on 2026-12-05: the same dish on the same page. Pass 89 (2026-12-06): Cuisine was Spanish. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gazpacho, https://en.wikipedia.org/wiki/Gazpacho"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Gazpacho, https://en.wikipedia.org/wiki/Gazpacho. Own article opened. It names Spain and Portugal. The Latin gloss is given as possible. Score 3.",
+    "name_line": "The page says the name may come from Latin caccabaceus, a cauldron."
   },
   {
     "id": "gelato",
@@ -19108,7 +19111,7 @@
         "note": "Infobox type is Highball. Ingredients are gin and tonic water, according to taste, and the standard garnish is a slice of lime. No cuisine label, author, or article year is printed. The stated ratios were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 89 (2026-12-06): English Wikipedia traces the drink to British officers in India and does not etymologise the name. Cuisine stays Unspecified because Britain and India are both named. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Gin and tonic, https://en.wikipedia.org/wiki/Gin_and_tonic"
@@ -19311,10 +19314,11 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Vietnamese spring rolls."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Summer rolls (summer-rolls) on 2026-12-05: the same dish on the same page. Folded in Vietnamese spring rolls (vietnamese-spring-rolls) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Summer rolls (summer-rolls) on 2026-12-05: the same dish on the same page. Folded in Vietnamese spring rolls (vietnamese-spring-rolls) on 2026-12-05: the same dish on the same page. Pass 89 (2026-12-06): English Wikipedia gives that gloss and names Vietnam. Cuisine stays Vietnamese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gỏi cuốn, https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n Wikipedia: Gỏi cuốn, https://en.wikipedia.org/wiki/Gỏi_cuốn"
+    "authenticity_basis": "Wikipedia: Gỏi cuốn, https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n Wikipedia: Gỏi cuốn, https://en.wikipedia.org/wiki/Gỏi_cuốn",
+    "name_line": "Southern Vietnamese for salad rolls."
   },
   {
     "id": "goulash",
@@ -19432,7 +19436,9 @@
   {
     "id": "granita",
     "name": "Granita",
-    "name_variations": [],
+    "name_variations": [
+      "Granita siciliana"
+    ],
     "description": "Granita — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Sicilian",
     "category": "dessert",
@@ -19506,7 +19512,7 @@
         "note": "Short description is Sicilian dessert. Course is Dessert. Place of origin is Italy and region is Sicily. Main ingredients are sugar, water, and flavoring. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 89 (2026-12-06): English Wikipedia names Sicily and uses granita siciliana. No name etymology, so no name line. Cuisine stays Sicilian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Granita, https://en.wikipedia.org/wiki/Granita"
@@ -19518,7 +19524,8 @@
       "Horiatiki salad",
       "Insalata greca",
       "Sałatka grecka",
-      "Yunan salatası"
+      "Yunan salatası",
+      "Horiatiki"
     ],
     "description": "Greek salad — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Greek",
@@ -19665,7 +19672,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Horiatiki salad (horiatiki-salad) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Insalata greca (insalata-greca): page calls it a salad typical of Greek cuisine; same dish as Greek salad. Audited 2026-12-05 (pass 43b audit): folded in Sałatka grecka (sa-atka-grecka): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Yunan salatası (yunan-salatas): page describes horiatiki in Greek cuisine; same dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Horiatiki salad (horiatiki-salad) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Insalata greca (insalata-greca): page calls it a salad typical of Greek cuisine; same dish as Greek salad. Audited 2026-12-05 (pass 43b audit): folded in Sałatka grecka (sa-atka-grecka): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Yunan salatası (yunan-salatas): page describes horiatiki in Greek cuisine; same dish. Pass 89 (2026-12-06): English Wikipedia names Greece and calls it horiatiki. The page does not gloss that Greek word in the text that was read, so no name line. Cuisine stays Greek. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Greek salad, https://en.wikipedia.org/wiki/Greek_salad"
@@ -19805,10 +19812,11 @@
         "note": "The page calls gulab jamun a sweet dessert that originated in the Indian subcontinent. It says the sweets are made mainly from milk solids, khoa or khoya, kneaded with maida, fried, and soaked in a light sugar syrup flavored with green cardamom and rose water, kewra, or saffron. It says newer recipes often use dried or powdered milk instead of khoya. A homemade sentence names khoya, a pinch of flour it calls optional, baking powder, and ghee."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gulab jamun a dessert from the Indian subcontinent, made mainly from khoya kneaded with flour, fried, and soaked in sugar syrup flavored with green cardamom and rose water, kewra, or saffron. Powdered milk is the page's stated substitute for khoya. Baking powder, ghee, and the pinch of flour called optional belong to the homemade sentence; flour is still recorded because the general method says the solids are kneaded with maida. Rose water, kewra, and saffron are the syrup flavorings the page lists as alternatives after cardamom. No article publication year is printed. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun. The dish's own page was opened. It names India, Bangladesh, Nepal, Pakistan and Burma and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Indian. The page names several countries. Folded in Gulab Jaman (gulab-jaman) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Indian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gulab jamun a dessert from the Indian subcontinent, made mainly from khoya kneaded with flour, fried, and soaked in sugar syrup flavored with green cardamom and rose water, kewra, or saffron. Powdered milk is the page's stated substitute for khoya. Baking powder, ghee, and the pinch of flour called optional belong to the homemade sentence; flour is still recorded because the general method says the solids are kneaded with maida. Rose water, kewra, and saffron are the syrup flavorings the page lists as alternatives after cardamom. No article publication year is printed. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun. The dish's own page was opened. It names India, Bangladesh, Nepal, Pakistan and Burma and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Indian. The page names several countries. Folded in Gulab Jaman (gulab-jaman) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Indian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 89 (2026-12-06): English Wikipedia gives those glosses and names India, Bangladesh, Nepal, Pakistan and Myanmar. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dumplings.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun. The dish's own page was opened. It names India, Bangladesh, Nepal, Pakistan and Burma and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Gulab jamun, https://en.wikipedia.org/wiki/Gulab_jamun. The dish's own page was opened. It names India, Bangladesh, Nepal, Pakistan and Burma and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Gulab is Persian for rose water. Jamun is the Java plum."
   },
   {
     "id": "gumbo",
