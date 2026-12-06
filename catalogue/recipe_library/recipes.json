@@ -22909,10 +22909,10 @@
         "note": "There is no standalone English Wikipedia article for keftedes; that title redirects to Kofta. The Meatball page is the page that defines Greek keftédes. No course, author, or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page is Meatball, not a standalone keftedes article. It says that in Greece, fried meatballs are called keftédes, from the Turkish word köfte, and usually include within the mix bread, onions, parsley, and mint leaf. It does not name a meat type, egg, garlic, or a course in that sentence. Stewed yuvarlakia, which the same paragraph says usually include rice, are a different dish and were not added. No author or article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page is Meatball, not a standalone keftedes article. It says that in Greece, fried meatballs are called keftédes, from the Turkish word köfte, and usually include within the mix bread, onions, parsley, and mint leaf. It does not name a meat type, egg, garlic, or a course in that sentence. Stewed yuvarlakia, which the same paragraph says usually include rice, are a different dish and were not added. No author or article year is printed. Pass 92 (2026-12-06): Score 4 to 2. The page names many countries for kofta. Cuisine stays Greek because keftedes are identified there as Greek. No separate name etymology for keftedes, so no name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kofta, https://en.wikipedia.org/wiki/Kofta Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Kofta, https://en.wikipedia.org/wiki/Kofta. The opened page is the kofta family article. Keftedes are mentioned as a Greek variant, not given their own article. Score 2."
   },
   {
     "id": "key-lime-pie",
@@ -23291,7 +23291,7 @@
         "note": "Infobox associated cuisine is Korean and course is Banchan. Place of origin is Korea. The minor ingredient field is Chili. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia names Korea and gives no name etymology in the text that was read, so no name line. Cuisine stays Korean. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kimchi, https://en.wikipedia.org/wiki/Kimchi"
@@ -23385,7 +23385,7 @@
         "note": "Short description is Korean kimchi stew. Infobox type is Jjigae, alternate name Kimchi stew, place of origin Korea, and main ingredient Kimchi. The national-cuisine and year fields are blank. No author or article year is printed. The serving-size figure was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia names Korea and gives no name etymology, so no name line. Cuisine stays Korean. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kimchi-jjigae, https://en.wikipedia.org/wiki/Kimchi-jjigae"
@@ -23445,7 +23445,7 @@
         "note": "The cocktail page, not the title Kir, which redirects elsewhere. Short description is French cocktail with crème de cassis and white wine. Infobox type is Wine cocktail. No author or article year is printed. Infobox measures were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): The cited page https://en.wikipedia.org/wiki/KIR did not load. No change. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: KIR, https://en.wikipedia.org/wiki/KIR Wikipedia: Kir (cocktail), https://en.wikipedia.org/wiki/Kir_(cocktail)"
@@ -23493,7 +23493,7 @@
         "note": "Short description is French cocktail. Infobox type is Wine cocktail and the base is Champagne. Also known as Kir royale. No author or article year is printed. Infobox measures were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia calls it a French variant of Kir made with champagne instead of white wine. No name etymology, so no name line. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kir royal, https://en.wikipedia.org/wiki/Kir_royal"
@@ -23561,10 +23561,11 @@
         "note": "Short description is Variety of fried chicken dishes from South Korea. The page has a Korean-name infobox, not a course or main-ingredient infobox. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia gives that gloss and names South Korea. It dates a 1977 franchise and a 1982 spicy style. Cuisine stays Korean. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dredge.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Korean fried chicken, https://en.wikipedia.org/wiki/Korean_fried_chicken"
+    "authenticity_basis": "Wikipedia: Korean fried chicken, https://en.wikipedia.org/wiki/Korean_fried_chicken",
+    "name_line": "Chikin is from the English word chicken."
   },
   {
     "id": "kung-pao-chicken",
@@ -23660,10 +23661,11 @@
         "note": "TasteAtlas page for this dish. Page title: Gong Bao | Traditional Stir-fry From Sichuan, China | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia gives that and places the dish in Sichuan. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kung Pao chicken, https://en.wikipedia.org/wiki/Kung_Pao_chicken TasteAtlas: https://www.tasteatlas.com/kung-pao-chicken"
+    "authenticity_basis": "Wikipedia: Kung Pao chicken, https://en.wikipedia.org/wiki/Kung_Pao_chicken TasteAtlas: https://www.tasteatlas.com/kung-pao-chicken",
+    "name_line": "From the title Gongbao, palace guardian, of Ding Baozhen."
   },
   {
     "id": "kofte",
@@ -24076,10 +24078,11 @@
         "note": "Infobox country is China, region Lanzhou, and type is Noodle soup. Main ingredients listed there are Chinese noodles, beef, beef broth, and vegetables. No author or article year is printed. A 2025 citation date is not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia names Lanzhou and says the modern form is associated with the Hui cook Ma Baozi in 1915. Cuisine stays Hui Muslim, which is the association the page states. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lanzhou beef noodles, https://en.wikipedia.org/wiki/Lanzhou_beef_noodles"
+    "authenticity_basis": "Wikipedia: Lanzhou beef noodles, https://en.wikipedia.org/wiki/Lanzhou_beef_noodles",
+    "name_line": "Named for Lanzhou."
   },
   {
     "id": "larb",
