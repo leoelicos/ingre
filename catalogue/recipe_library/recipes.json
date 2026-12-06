@@ -43073,7 +43073,9 @@
   {
     "id": "suya",
     "name": "Suya",
-    "name_variations": [],
+    "name_variations": [
+      "Tsire"
+    ],
     "description": "Suya — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Nigerian",
     "category": "main",
@@ -43214,7 +43216,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Suya, https://en.wikipedia.org/wiki/Suya. The dish's own page calls it a traditional Hausa (Nigerian) grilled spiced meat.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Suya, https://en.wikipedia.org/wiki/Suya. The dish's own page calls it a traditional Hausa (Nigerian) grilled spiced meat. Pass 107 (2026-12-06): English Wikipedia names Nigeria and uses Tsire. No word etymology in the text that was read, so no name line. Cuisine stays Nigerian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Suya, https://en.wikipedia.org/wiki/Suya. The dish's own page calls it a traditional Hausa (Nigerian) grilled spiced meat.",
@@ -43464,7 +43466,7 @@
     "name": "Tagliatelle bolognese",
     "name_variations": [],
     "description": "Tagliatelle bolognese — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Italian",
     "category": "main",
     "core_ingredients": [
       {
@@ -43520,10 +43522,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Tagliatelle bolognese."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Bolognese sauce, an article on the sauce, not on this dish. Correction 2026-12-05: stored cuisine Italian not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Bolognese sauce, an article on the sauce, not on this dish. Correction 2026-12-05: stored cuisine Italian not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 107 (2026-12-06): Cuisine was Unspecified. Set to Italian. Score stays 2.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: ragù.",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Bolognese sauce, an article on the sauce, not on this dish."
+    "authenticity_basis": "Wikipedia: Bolognese sauce, https://en.wikipedia.org/wiki/Bolognese_sauce. The opened page is the sauce. It names tagliatelle al ragù as the pasta in Bologna. Score stays 2.",
+    "name_line": "The page says ragù is related to the French ragout."
   },
   {
     "id": "taiyaki",
@@ -43678,10 +43681,11 @@
         "note": "Short description is Japanese appetizer. Country is Japan, region is Osaka, and course is Snack. Main ingredients are batter, octopus, tempura scraps, pickled ginger, green onion, takoyaki sauce with mayonnaise, and green laver. No author or article year is printed. The 1935 popularization date was not used as a year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 107 (2026-12-06): English Wikipedia gives those glosses and says Tomekichi Endo made the balls at Aizuya in Osaka in 1935. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Takoyaki, https://en.wikipedia.org/wiki/Takoyaki"
+    "authenticity_basis": "Wikipedia: Takoyaki, https://en.wikipedia.org/wiki/Takoyaki",
+    "name_line": "Tako is octopus. Yaki is grilled."
   },
   {
     "id": "tamales",
@@ -43775,10 +43779,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Tamale, https://en.wikipedia.org/wiki/Tamale Folded in Tamal (tamal) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Tamale, https://en.wikipedia.org/wiki/Tamale Folded in Tamal (tamal) on 2026-12-05: the same dish on the same page. Pass 107 (2026-12-06): English Wikipedia gives that and calls the dish Mesoamerican, naming Mexico and Guatemala. Cuisine stays Mesoamerican, which is the page's own word. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tamale, https://en.wikipedia.org/wiki/Tamale"
+    "authenticity_basis": "Wikipedia: Tamale, https://en.wikipedia.org/wiki/Tamale",
+    "name_line": "From Nahuatl tamalli, through Spanish tamal."
   },
   {
     "id": "tandoori-chicken",
@@ -43853,7 +43858,7 @@
         "note": "Opened the English Wikipedia article Tandoori chicken. Infobox: course appetiser or main course; region Indian subcontinent; associated cuisine Indian, Pakistani and Punjabi; main ingredients chicken, dahi (yogurt), honey and tandoori masala. The lead says roasted chicken marinated in yogurt and spices and roasted in a tandoor, and that the dish originated in the Punjab. The preparation paragraph says the chicken is skinned, marinated in dahi and tandoori masala, and seasoned and coloured with cayenne pepper, red chilli powder or Kashmiri red chilli powder as well as turmeric or food colouring. It can be eaten as a starter or a main course, often served with naan. Honey is in the infobox and is not repeated in the preparation paragraph. No quantities."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia's infobox lists tandoori chicken as Indian, Pakistani and Punjabi, an appetiser or main course, made with chicken, yogurt, honey and tandoori masala. The article says it originated in the Punjab. The preparation paragraph seasons and colours it with cayenne, red chilli powder or Kashmiri red chilli powder, and turmeric or food colouring; those chillies and turmeric are alternatives on the page, not a single required blend, and honey is only in the infobox. Naan is a common accompaniment. A citrus marinade is mentioned only for derivatives, so it was not added. Rechecked 2026-12-05: stored cuisine Indian not supported by Wikipedia: Tandoori chicken, https://en.wikipedia.org/wiki/Tandoori_chicken, which says: it says the dish originated in the Punjab before partition, a region now in India and Pakistan; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tandoori chicken, https://en.wikipedia.org/wiki/Tandoori_chicken. The dish's own page was opened. It says the dish originated in the Punjab before partition, a region now in India and Pakistan, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia's infobox lists tandoori chicken as Indian, Pakistani and Punjabi, an appetiser or main course, made with chicken, yogurt, honey and tandoori masala. The article says it originated in the Punjab. The preparation paragraph seasons and colours it with cayenne, red chilli powder or Kashmiri red chilli powder, and turmeric or food colouring; those chillies and turmeric are alternatives on the page, not a single required blend, and honey is only in the infobox. Naan is a common accompaniment. A citrus marinade is mentioned only for derivatives, so it was not added. Rechecked 2026-12-05: stored cuisine Indian not supported by Wikipedia: Tandoori chicken, https://en.wikipedia.org/wiki/Tandoori_chicken, which says: it says the dish originated in the Punjab before partition, a region now in India and Pakistan; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Tandoori chicken, https://en.wikipedia.org/wiki/Tandoori_chicken. The dish's own page was opened. It says the dish originated in the Punjab before partition, a region now in India and Pakistan, so no single cuisine is stated and the score is 3. Pass 107 (2026-12-06): English Wikipedia says the dish began in Punjab before the 1947 partition and was later served at Moti Mahal in Delhi. Punjab is not one present-day country, so cuisine stays Unspecified. No word etymology, so no name line. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Tandoori chicken, https://en.wikipedia.org/wiki/Tandoori_chicken. The dish's own page was opened. It says the dish originated in the Punjab before partition, a region now in India and Pakistan, so no single cuisine is stated and the score is 3."
@@ -44531,10 +44536,11 @@
         "note": "Short description is a Japanese dish of battered, deep-fried fish or vegetables. Associated cuisine is Japanese cuisine. Course is blank. No author or article year is printed. A stated sauce ratio was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 107 (2026-12-06): English Wikipedia gives that gloss and says Portuguese missionaries brought the frying method to Nagasaki in the 16th century, stated as fact. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: batter.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tempura, https://en.wikipedia.org/wiki/Tempura"
+    "authenticity_basis": "Wikipedia: Tempura, https://en.wikipedia.org/wiki/Tempura",
+    "name_line": "From Latin tempora, the fast days."
   },
   {
     "id": "tempura-maki",
@@ -44762,10 +44768,11 @@
         "note": "Short description is a Latin American fried cheese bread dish. Country is Venezuela, course is Snack, and type is Bread. The page is categorized as Venezuelan cuisine. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 107 (2026-12-06): English Wikipedia states that and names Venezuela. Cuisine stays Venezuelan. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tequeño, https://en.wikipedia.org/wiki/Teque%C3%B1o"
+    "authenticity_basis": "Wikipedia: Tequeño, https://en.wikipedia.org/wiki/Teque%C3%B1o",
+    "name_line": "Named for Los Teques."
   },
   {
     "id": "teriyaki-chicken",
@@ -45038,7 +45045,7 @@
     "name": "Toad in the hole",
     "name_variations": [],
     "description": "Toad in the hole — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "main",
     "core_ingredients": [
       {
@@ -45116,10 +45123,11 @@
         "note": "Short description is Traditional English dish. The lead calls it a traditional British dish. Alternate name is sausage toad. Place of origin is the United Kingdom and region is England. Main ingredients are sausages, Yorkshire pudding batter, and onion gravy. No course. No author or article year is printed. Historical dates and a stated price were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 107 (2026-12-06): Cuisine was British. Set to English. Score stays 4. The page offers a toad-in-a-burrow picture and does not adopt it.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Toad in the hole, https://en.wikipedia.org/wiki/Toad_in_the_hole"
+    "authenticity_basis": "Wikipedia: Toad in the hole, https://en.wikipedia.org/wiki/Toad_in_the_hole. Own article opened. It names England and does not settle the name. Score 4.",
+    "name_line": "The origin of the name is unclear."
   },
   {
     "id": "tomato-soup",
