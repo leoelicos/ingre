@@ -40661,7 +40661,7 @@
         "note": "TasteAtlas page for this dish. Page title: Sopa de Tortilla | Traditional Soup From Mexico | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in tortilla soup (tortilla-soup) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in tortilla soup (tortilla-soup) on 2026-12-05: the same dish on the same page. Pass 106 (2026-12-06): English Wikipedia calls it sopa de tortilla and places it in Mexico, especially Mexico City. No further name etymology, so no name line. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tortilla soup, https://en.wikipedia.org/wiki/Tortilla_soup TasteAtlas: https://www.tasteatlas.com/sopa-de-tortilla"
@@ -40886,7 +40886,7 @@
         "note": "Short description is Indonesian chicken soup. Place of origin is Indonesia and course is Main dish. Associated cuisine also names Singapore, Malaysia, and Suriname. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia: Soto ayam calls it a traditional Indonesian dish and says it is also popular in Singapore, Malaysia and Suriname; the cuisine field rests on the stated Indonesian origin.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia: Soto ayam calls it a traditional Indonesian dish and says it is also popular in Singapore, Malaysia and Suriname; the cuisine field rests on the stated Indonesian origin. Pass 106 (2026-12-06): English Wikipedia places it in Java and gives no word etymology, so no name line. Cuisine stays Indonesian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Soto ayam, https://en.wikipedia.org/wiki/Soto_ayam"
@@ -41422,7 +41422,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in French onion soup (french-onion-soup) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Zupa cebulowa (zupa-cebulowa): the same dish under another language's title.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in French onion soup (french-onion-soup) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Zupa cebulowa (zupa-cebulowa): the same dish under another language's title. Pass 106 (2026-12-06): English Wikipedia names France and dates the modern gratinéed form to mid-19th-century Paris. No separate name etymology, so no name line. Cuisine stays French. Score stays 5.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 5,
     "authenticity_basis": "Auguste Escoffier, Le guide culinaire : aide-mémoire de cuisine pratique (1903), https://archive.org/details/bnf-bpt6k65768837 Wikipedia: French onion soup, https://en.wikipedia.org/wiki/French_onion_soup"
@@ -41695,10 +41695,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 2. The only opened page is Marinara sauce, an article on the sauce, not on this dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 2. The only opened page is Marinara sauce, an article on the sauce, not on this dish. Pass 106 (2026-12-06): The opened page is Marinara sauce, not a pasta article, so the score stays 2. The gloss is stated. The page says the sauce is Italian and widely used in Italian-American cooking. Cuisine stays Italian.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Marinara sauce, an article on the sauce, not on this dish."
+    "authenticity_basis": "The only opened page is Marinara sauce, an article on the sauce, not on this dish.",
+    "name_line": "Alla marinara means sailor's style."
   },
   {
     "id": "spaghetti-puttanesca",
@@ -41872,7 +41873,7 @@
         "note": "Opened the English Wikipedia article, whose display title on the fetched page is Savory spinach pie and whose spanakopita section defines the Greek pie. Infobox main ingredients: phyllo, spinach (or leeks, chard or sorrel), white cheese (including feta or ricotta), eggs, sometimes onions or scallions. It says spanakopita is a Greek savoury spinach pie, often with cheese, typically feta. The ingredients section says the traditional filling comprises chopped spinach, feta, onions or scallions, egg and seasoning, wrapped or layered in phyllo with butter or olive oil. Herbs such as dill, mint and parsley may be used. Kefalotiri may be mixed with or substituted for feta. Egg yolk is named only as a way to enhance colour. A fasting version omits eggs and dairy. No quantities. The page does not label a course; it calls it a pie."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says spanakopita is a Greek savoury spinach pie. The traditional filling it names is chopped spinach, feta, onions or scallions, egg and seasoning, in phyllo with butter or olive oil. Onions or scallions are 'sometimes' in the infobox and are in that traditional-filling sentence, so they are listed as optional rather than required. Leeks, chard and sorrel are named substitutes for some or all of the spinach. Dill, mint, parsley, kefalotiri, ricotta and egg yolk are optional or alternative on the page. 'Seasoning' is not itemised, so salt was not added. Butter and olive oil are alternatives for the pastry, not two required fats. Wikipedia: Savory spinach pie says it is eaten in Greece, Bosnia and Herzegovina and Turkey and is of Greek origin; the cuisine field rests on the stated Greek origin.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says spanakopita is a Greek savoury spinach pie. The traditional filling it names is chopped spinach, feta, onions or scallions, egg and seasoning, in phyllo with butter or olive oil. Onions or scallions are 'sometimes' in the infobox and are in that traditional-filling sentence, so they are listed as optional rather than required. Leeks, chard and sorrel are named substitutes for some or all of the spinach. Dill, mint, parsley, kefalotiri, ricotta and egg yolk are optional or alternative on the page. 'Seasoning' is not itemised, so salt was not added. Butter and olive oil are alternatives for the pastry, not two required fats. Wikipedia: Savory spinach pie says it is eaten in Greece, Bosnia and Herzegovina and Turkey and is of Greek origin; the cuisine field rests on the stated Greek origin. Pass 106 (2026-12-06): The opened page is Savory spinach pie. It calls spanakopita Greek and also names related pies in Bosnia and Turkey. Those are not folded in. No word etymology in the text that was read, so no name line. Cuisine stays Greek. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Savory spinach pie, https://en.wikipedia.org/wiki/Savory_spinach_pie Wikipedia: Spanakopita, https://en.wikipedia.org/wiki/Spanakopita"
@@ -42321,10 +42322,11 @@
         "note": "Alternate names are STP and sticky date pudding. Short description is English dessert. Infobox country is England, region Northern England, and course is Dessert. No author or article year is printed. Origin-story dates were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Sticky date pudding (sticky-date-pudding) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Sticky date pudding (sticky-date-pudding) on 2026-12-05: the same dish on the same page. Pass 106 (2026-12-06): English Wikipedia places the pudding in England and gives a 1970s Lake District account, a 1907 Yorkshire account and a 1960s Aberdeenshire account. None is adopted. Cuisine stays English. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sticky toffee pudding, https://en.wikipedia.org/wiki/Sticky_toffee_pudding"
+    "authenticity_basis": "Wikipedia: Sticky toffee pudding, https://en.wikipedia.org/wiki/Sticky_toffee_pudding",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "strawberry-ice-cream",
@@ -42401,7 +42403,7 @@
         "note": "Short description is Flavor of ice cream. Infobox region is the United States, type is Ice cream, course is blank, and main ingredients are strawberries, eggs, cream, vanilla, and sugar. No cuisine, author, or article year is printed. Historical dates were not used as a year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 106 (2026-12-06): English Wikipedia gives a 1744 Maryland account and also mentions eighteenth-century Britain and North America. Cuisine stays Unspecified. Score stays 3. No name etymology, so no name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: base.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Strawberry ice cream, https://en.wikipedia.org/wiki/Strawberry_ice_cream"
@@ -42736,10 +42738,11 @@
         "note": "Short description is British dish of meat and vegetables. Country is the United Kingdom and course is Main course. Main ingredient is roast meat. No author or article year is printed. A stated serving size was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 106 (2026-12-06): English Wikipedia says that and names the United Kingdom. Later spread to other countries is not a second origin. Cuisine stays British. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sunday roast, https://en.wikipedia.org/wiki/Sunday_roast"
+    "authenticity_basis": "Wikipedia: Sunday roast, https://en.wikipedia.org/wiki/Sunday_roast",
+    "name_line": "Named for the meal after church on Sunday."
   },
   {
     "id": "sundubu-jjigae",
