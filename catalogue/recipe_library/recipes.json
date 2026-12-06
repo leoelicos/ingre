@@ -28244,7 +28244,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Cream of mushroom soup, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Cream of mushroom soup, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 97 (2026-12-06): English Wikipedia, already the cream-of-mushroom page, says the soup is mainly a canned North American product and gives no name etymology. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cream of mushroom soup, https://en.wikipedia.org/wiki/Cream_of_mushroom_soup"
@@ -28556,7 +28556,7 @@
     "name": "Nasi lemak",
     "name_variations": [],
     "description": "Nasi lemak — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Malaysian",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -28636,10 +28636,11 @@
         "note": "Short description is Traditional Malay breakfast dish. The lead says it originates in Malay cuisine. Course is Main course, usually for breakfast. Main ingredient is rice cooked in coconut milk with pandan leaves. Minor ingredients are sambal, anchovies, cucumber, and various side dishes. No author or article year is printed. A heritage listing year and a calorie figure were not used."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 97 (2026-12-06): Cuisine was Malaysian. Set to Unspecified. Score 4 to 3. The page also calls it a national dish of Malaysia.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nasi lemak, https://en.wikipedia.org/wiki/Nasi_lemak"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Nasi lemak, https://en.wikipedia.org/wiki/Nasi_lemak. Own article opened. It calls the dish Malaysian and also names Indonesia, Singapore, Brunei and other places. Score 3.",
+    "name_line": "Literally fatty rice, meaning the rice is rich with coconut milk."
   },
   {
     "id": "neapolitan-pizza",
@@ -28718,10 +28719,11 @@
         "note": "Infobox country is Italy and region is Naples, Campania. The infobox text says the strict tradition belongs to Neapolitan cuisine. Type is Pizza and course is blank. No author or article year is printed. A 2017 UNESCO inscription and a 2010 traditional-speciality date are not an article year. Dough measurements and flour strength figures were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pizza Napoletana (pizza-napoletana) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Pizza Napoletana (pizza-napoletana) on 2026-12-05: the same dish on the same page. Pass 97 (2026-12-06): English Wikipedia places it in Naples and records the 2017 UNESCO listing and the EU traditional-speciality mark. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Neapolitan pizza, https://en.wikipedia.org/wiki/Neapolitan_pizza"
+    "authenticity_basis": "Wikipedia: Neapolitan pizza, https://en.wikipedia.org/wiki/Neapolitan_pizza",
+    "name_line": "Named for Naples."
   },
   {
     "id": "negroni",
@@ -28784,7 +28786,7 @@
     "name": "New York cheesecake",
     "name_variations": [],
     "description": "New York cheesecake — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "American",
     "category": "dessert",
     "core_ingredients": [
       {
@@ -28857,10 +28859,10 @@
         "note": "The titles New York cheesecake and New York-style cheesecake redirect to Cheesecake. The North America section describes New York–style or Jewish-style cheesecake. Infobox course is Dessert. No single cuisine label is chosen. No author or article year is printed. Restaurant and fair dates in that section are origin claims, not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 97 (2026-12-06): Cuisine was Unspecified. Set to American. Score 3 to 2. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: crust.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cheesecake, https://en.wikipedia.org/wiki/Cheesecake"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Cheesecake, https://en.wikipedia.org/wiki/Cheesecake. The opened page is the general cheesecake article. New York-style is a section, dated to Jewish delis in the 1930s. Score 2."
   },
   {
     "id": "new-york-roll",
@@ -28952,7 +28954,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: New York roll, https://en.wikipedia.org/wiki/New_York_roll. The dish's own page says it originated in the United States, at a New York bakery. The stored cuisine was cuisine of the Mid-Atlantic United States.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: New York roll, https://en.wikipedia.org/wiki/New_York_roll. The dish's own page says it originated in the United States, at a New York bakery. The stored cuisine was cuisine of the Mid-Atlantic United States. Pass 97 (2026-12-06): English Wikipedia places it in the United States and says a New York café created it in 2022. Kept, with that date. No separate name etymology, so no name line. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: New York roll, https://en.wikipedia.org/wiki/New_York_roll. The dish's own page says it originated in the United States, at a New York bakery. The stored cuisine was cuisine of the Mid-Atlantic United States."
@@ -28965,7 +28967,7 @@
       "New York–style pizza"
     ],
     "description": "New York style pizza — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Italian",
+    "cuisine": "American",
     "category": "main",
     "core_ingredients": [
       {
@@ -29035,10 +29037,10 @@
         "note": "Page title is New York–style pizza. Infobox country is the United States and region is New York City. Type is Pizza and course is blank. More than one cuisine category is attached, so cuisine is null. No author or article year is printed. Diameters, slice counts, and prices were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in New York pizza (new-york-pizza) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in New York pizza (new-york-pizza) on 2026-12-05: the same dish on the same page. Pass 97 (2026-12-06): Cuisine was Italian. Set to American. The page says it came from Neapolitan pizza brought by Italian immigrants, and that the 1905 Lombardi claim has been challenged. Score stays 4. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: New York–style pizza, https://en.wikipedia.org/wiki/New_York%E2%80%93style_pizza Wikipedia: New York–style pizza, https://en.wikipedia.org/wiki/New_York–style_pizza"
+    "authenticity_basis": "Wikipedia: New York-style pizza, https://en.wikipedia.org/wiki/New_York–style_pizza. Own article opened. It places the pizza in New York. Score 4."
   },
   {
     "id": "nigiri-sushi",
@@ -29411,10 +29413,11 @@
         "note": "National dish of Grenada. The page names breadfruit, salted meat, chicken, dumplings, callaloo, other vegetables, coconut milk, herbs, and spices, and lists seafood as a variation. It does not name individual spices."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Oil down': 'Oil down is a salted meat and vegetable stew that is the national dish of Grenada.' Infobox main ingredients: breadfruit, salted meat or chicken, coconut milk, spices; variation: seafood. A further sentence calls it a stew of breadfruit, salted meat, chicken, dumplings, callaloo, and other vegetables stewed in coconut milk, herbs, and spices. Salted meat and chicken are written as alternatives in the infobox and both appear in that sentence. Individual spices are not named. No article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Oil down': 'Oil down is a salted meat and vegetable stew that is the national dish of Grenada.' Infobox main ingredients: breadfruit, salted meat or chicken, coconut milk, spices; variation: seafood. A further sentence calls it a stew of breadfruit, salted meat, chicken, dumplings, callaloo, and other vegetables stewed in coconut milk, herbs, and spices. Salted meat and chicken are written as alternatives in the infobox and both appear in that sentence. Individual spices are not named. No article year is printed. Pass 97 (2026-12-06): English Wikipedia gives that and calls it the national dish of Grenada. Cuisine stays Grenadian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oil down, https://en.wikipedia.org/wiki/Oil_down"
+    "authenticity_basis": "Wikipedia: Oil down, https://en.wikipedia.org/wiki/Oil_down",
+    "name_line": "Named because the coconut oil cooks down into the pot."
   },
   {
     "id": "okonomiyaki",
@@ -29665,7 +29668,7 @@
         "note": "Short description is a cocktail made with whiskey, bitters and sugar. Infobox type is Cocktail. No cuisine label, author, or article year is printed. Spirit measures, part ratios, and dash counts were not copied. Historical dates on the page are drink history, not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 97 (2026-12-06): The cited page did not return a cocktail article. No change. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Old-fashioned, https://en.wikipedia.org/wiki/Old-fashioned Wikipedia: Old fashioned (cocktail), https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)"
