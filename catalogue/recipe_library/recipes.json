@@ -36213,7 +36213,7 @@
     "name": "Root beer float",
     "name_variations": [],
     "description": "Root beer float — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "American",
     "category": "dessert",
     "core_ingredients": [
       {
@@ -36281,10 +36281,11 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Ice cream float, which is the article on ice cream floats in general, not an article about this dish; blanked. Correction 2026-12-05: score 3 to 2. Wikipedia: Ice cream float, https://en.wikipedia.org/wiki/Ice_cream_float. The only opened page is the article on ice cream floats in general. It is not an article about this dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Ice cream float, which is the article on ice cream floats in general, not an article about this dish; blanked. Correction 2026-12-05: score 3 to 2. Wikipedia: Ice cream float, https://en.wikipedia.org/wiki/Ice_cream_float. The only opened page is the article on ice cream floats in general. It is not an article about this dish. Pass 104 (2026-12-06): Cuisine was Unspecified. Set to American. Score stays 2.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Ice cream float, https://en.wikipedia.org/wiki/Ice_cream_float. The only opened page is the article on ice cream floats in general. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Ice cream float, https://en.wikipedia.org/wiki/Ice_cream_float. The opened page is the general float article. It places the root beer float in the United States and disputes the inventor. Score stays 2.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "ropa-vieja",
@@ -36808,10 +36809,11 @@
         "note": "Opened the English Wikipedia article Sachertorte. Infobox: place of origin Austrian Empire, created by Franz Sacher, invented mid-19th century, main ingredients chocolate sponge cake, apricot jam and chocolate glaze. The lead says the ingredients include butter, chocolate, eggs, flour and sugar. It says the Austrian food codex defines the batter as butter, flour, eggs, sugar and at least 15 percent chocolate by weight; permits flavourings such as salt, vanilla and rum; allows almonds, hazelnuts and walnuts if reflected in the name; and names apricot jam as another key component. It says the cake is served in Austria with unsweetened whipped cream on the side. The Hotel Sacher method named on the page uses melted chocolate, egg yolks, butter, vanilla, icing sugar, flour, and a meringue of egg whites and sugar. No recipe year is printed as the page's own publication date; 1832 is given as one origin story."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes Sachertorte as an Austrian Empire chocolate sponge cake of chocolate sponge, apricot jam and chocolate glaze, invented by Franz Sacher in the mid-19th century. It says the ingredients include butter, chocolate, eggs, flour and sugar, and that the Austrian codex requires at least 15 percent chocolate by weight. Salt, vanilla and rum are permitted flavourings, not required; almonds, hazelnuts and walnuts are allowed only if named. Unsweetened whipped cream is a serving accompaniment. The page's Hotel Sacher method also uses vanilla and icing sugar. The category is not the word dessert; the page calls it a cake.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia describes Sachertorte as an Austrian Empire chocolate sponge cake of chocolate sponge, apricot jam and chocolate glaze, invented by Franz Sacher in the mid-19th century. It says the ingredients include butter, chocolate, eggs, flour and sugar, and that the Austrian codex requires at least 15 percent chocolate by weight. Salt, vanilla and rum are permitted flavourings, not required; almonds, hazelnuts and walnuts are allowed only if named. Unsweetened whipped cream is a serving accompaniment. The page's Hotel Sacher method also uses vanilla and icing sugar. The category is not the word dessert; the page calls it a cake. Pass 104 (2026-12-06): English Wikipedia says he made it in the mid-19th century. Hotel Sacher and Demel both claim the original version. That claim is not settled. Cuisine stays Austrian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sachertorte, https://en.wikipedia.org/wiki/Sachertorte"
+    "authenticity_basis": "Wikipedia: Sachertorte, https://en.wikipedia.org/wiki/Sachertorte",
+    "name_line": "Named for Franz Sacher."
   },
   {
     "id": "saganaki",
@@ -36877,7 +36879,7 @@
     "name": "Sake bomb",
     "name_variations": [],
     "description": "Sake bomb — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Japanese",
     "category": "drink",
     "core_ingredients": [
       {
@@ -36931,10 +36933,11 @@
         "note": "Short description is Cocktail made by pouring sake in beer. Infobox type is Beer cocktail. Base and ingredients are beer and sake. Served neat, undiluted and without ice. No cuisine, country, author, or article year is printed. The infobox measures were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 104 (2026-12-06): Cuisine was Unspecified. Set to Japanese. Score 3 to 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sake bomb, https://en.wikipedia.org/wiki/Sake_bomb"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Sake bomb, https://en.wikipedia.org/wiki/Sake_bomb. Own article opened. It names Japan and glosses both words. Score 4.",
+    "name_line": "Sake is the rice wine. Bomb is the drop into the beer."
   },
   {
     "id": "sake-maki",
@@ -37159,10 +37162,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says salade niçoise originated in Nice, France, and is a salad. The infobox and lead give tomatoes, hard-boiled eggs, Niçoise olives, and anchovies or tuna, dressed with olive oil; vinaigrette is only some historical versions. Anchovies and tuna are alternatives; Médecin says not both. Potatoes, cooked green beans and lettuce are named as common but disputed additions. Artichokes, peppers, cucumber, fava beans, spring onions, basil, garlic, vinegar, mustard, fines herbes and capers appear in particular recipes on the page, not as one required list. Salt and pepper are named in the Larousse version quoted on the page, and salt in Médecin's tomato method. The page also names many other chefs' additions that were not copied into these lists. Folded in Niçoise salad (nicoise-salad) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Insalata nizzarda (insalata-nizzarda): the same dish under another language's title.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says salade niçoise originated in Nice, France, and is a salad. The infobox and lead give tomatoes, hard-boiled eggs, Niçoise olives, and anchovies or tuna, dressed with olive oil; vinaigrette is only some historical versions. Anchovies and tuna are alternatives; Médecin says not both. Potatoes, cooked green beans and lettuce are named as common but disputed additions. Artichokes, peppers, cucumber, fava beans, spring onions, basil, garlic, vinegar, mustard, fines herbes and capers appear in particular recipes on the page, not as one required list. Salt and pepper are named in the Larousse version quoted on the page, and salt in Médecin's tomato method. The page also names many other chefs' additions that were not copied into these lists. Folded in Niçoise salad (nicoise-salad) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Insalata nizzarda (insalata-nizzarda): the same dish under another language's title. Pass 104 (2026-12-06): English Wikipedia places the salad in Nice. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Salade niçoise, https://en.wikipedia.org/wiki/Salade_ni%C3%A7oise Wikidata: https://www.wikidata.org/wiki/Q209486 TasteAtlas: https://www.tasteatlas.com/salade-nicoise"
+    "authenticity_basis": "Wikipedia: Salade niçoise, https://en.wikipedia.org/wiki/Salade_ni%C3%A7oise Wikidata: https://www.wikidata.org/wiki/Q209486 TasteAtlas: https://www.tasteatlas.com/salade-nicoise",
+    "name_line": "Named for Nice."
   },
   {
     "id": "salmon-nigiri",
@@ -37288,7 +37292,7 @@
     "name": "Salmon tartare",
     "name_variations": [],
     "description": "Salmon tartare — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "German",
     "category": "main",
     "core_ingredients": [
       {
@@ -37325,16 +37329,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 104 (2026-12-06): Cuisine was Unspecified. Set to German. Score 3 to 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Salmon tartare, https://en.wikipedia.org/wiki/Salmon_tartare"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Salmon tartare, https://en.wikipedia.org/wiki/Salmon_tartare. Own article opened. It says the dish originated in Germany. Score 4.",
+    "name_line": "Tartare is taken from steak tartare."
   },
   {
     "id": "salmorejo",
     "name": "Salmorejo",
     "name_variations": [
-      "Salmorejo soup"
+      "Salmorejo soup",
+      "Ardoria"
     ],
     "description": "Salmorejo — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Andalusian",
@@ -37397,10 +37403,11 @@
         "note": "Short description is Traditional soup from Andalusia, Spain. Infobox country is Spain, region Andalusia, course is Appetizer, and main ingredients are tomato, bread, extra virgin olive oil, garlic, and salt. Alternate names are ardoria and ardorío. No author or article year is printed. A cited book year was not used as an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 104 (2026-12-06): English Wikipedia places the soup in Córdoba and gives that derivation. Ardoria added. Cuisine stays Andalusian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Salmorejo, https://en.wikipedia.org/wiki/Salmorejo"
+    "authenticity_basis": "Wikipedia: Salmorejo, https://en.wikipedia.org/wiki/Salmorejo",
+    "name_line": "The page traces the name to aliño, a seasoning sauce."
   },
   {
     "id": "saltena",
@@ -37476,10 +37483,11 @@
         "note": "Short description is Bolivian meat pastry. Infobox country is Bolivia, type is Empanada, course is blank, and main ingredients are beef, pork, or chicken. The page is categorized under Bolivian cuisine. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 104 (2026-12-06): English Wikipedia says she made the soupy empanada in Potosí. Cuisine stays Bolivian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Salteña, https://en.wikipedia.org/wiki/Salte%C3%B1a"
+    "authenticity_basis": "Wikipedia: Salteña, https://en.wikipedia.org/wiki/Salte%C3%B1a",
+    "name_line": "From Juana Manuela Gorriti's nickname, la salteña, for Salta."
   },
   {
     "id": "samgyeopsal",
@@ -37888,10 +37896,11 @@
         "note": "Short description is Traditional soup in several Latin American cuisines. Infobox country lists Latin America and also the Philippines and Spain or the Canary Islands. Type is Soup or stew. Course is blank. Main ingredients are meat, vegetables, broth, yuca, and plantains. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 104 (2026-12-06): English Wikipedia gives that gloss and names Colombia, Panama, the Dominican Republic, Cuba, Honduras, Mexico, Puerto Rico, Trinidad and Tobago and Venezuela. It calls the dish national in Panama. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sancocho, https://en.wikipedia.org/wiki/Sancocho"
+    "authenticity_basis": "Wikipedia: Sancocho, https://en.wikipedia.org/wiki/Sancocho",
+    "name_line": "From the Spanish sancochar, to parboil."
   },
   {
     "id": "sangria",
