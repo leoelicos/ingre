@@ -47611,7 +47611,8 @@
     "name": "Veal Milanese",
     "name_variations": [
       "cotoletta alla milanese",
-      "Vitello Milanese"
+      "Vitello Milanese",
+      "Cotoletta alla milanese"
     ],
     "description": "Veal Milanese — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Italian",
@@ -47653,10 +47654,11 @@
         "note": "Short description is Italian dish in Milanese Lombard cuisine. Associated cuisine is Italian, with Lombard in parentheses. Country is Italy and region is Milan, Lombardy. Course is Secondo. Main ingredient is a veal rib chop or sirloin bone-in. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in cotoletta alla milanese (cotoletta-alla-milanese) on 2026-12-05: the same dish on the same page. Folded in Vitello Milanese (vitello-milanese) on 2026-12-05: the Veal Milanese page is the same dish, cotoletta alla milanese.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in cotoletta alla milanese (cotoletta-alla-milanese) on 2026-12-05: the same dish on the same page. Folded in Vitello Milanese (vitello-milanese) on 2026-12-05: the Veal Milanese page is the same dish, cotoletta alla milanese. Pass 109 (2026-12-06): English Wikipedia uses that Italian name and places the cutlet in Milan. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Veal Milanese, https://en.wikipedia.org/wiki/Veal_Milanese"
+    "authenticity_basis": "Wikipedia: Veal Milanese, https://en.wikipedia.org/wiki/Veal_Milanese",
+    "name_line": "Named for Milan."
   },
   {
     "id": "vegetable-roll",
@@ -47776,7 +47778,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 109 (2026-12-06): English Wikipedia gives no single country and no name etymology. It mentions a Roman cookbook. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Vegetable soup, https://en.wikipedia.org/wiki/Vegetable_soup"
@@ -47829,7 +47831,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Veggie pizza."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia has no article titled Vegetarian pizza. The title Veggie pizza redirects to Pizza. That page is about pizza in general. Its infobox caption is a vegetarian pizza, and the article does not define veggie pizza or list toppings for it. No ingredient list was copied. No URL was recorded. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pizza, the general article. It is not an article on this dish and does not name it. Correction 2026-12-05: stored cuisine Italian not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia has no article titled Vegetarian pizza. The title Veggie pizza redirects to Pizza. That page is about pizza in general. Its infobox caption is a vegetarian pizza, and the article does not define veggie pizza or list toppings for it. No ingredient list was copied. No URL was recorded. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pizza, the general article. It is not an article on this dish and does not name it. Correction 2026-12-05: stored cuisine Italian not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 109 (2026-12-06): The opened page is Pizza. Vegetables are toppings, not a separate dish. Score stays 2. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Pizza, the general article. It is not an article on this dish and does not name it."
@@ -47879,7 +47881,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia redirects the title Vietnamese coffee to Coffee production in Vietnam. That page's lead is about the coffee industry and exports, not a drink recipe. Vietnamese iced coffee is a separate article about cà phê sữa đá. Egg coffee is a separate article about cà phê trứng. Net-filter coffee is about cà phê vợt, and its serving section names cà phê đen, cà phê sữa, and bạc xỉu as menu orders without a recipe for a dish called Vietnamese coffee. The Iced coffee article's Vietnam section is about iced coffee and points to the iced-coffee page. None of those is a page about Vietnamese coffee as its own dish, and no ingredient list was copied. No URL was recorded. Rechecked 2026-12-05: score 3 to 2. The only opened page is Coffee production in Vietnam, an article on the industry, not on the drink.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. English Wikipedia redirects the title Vietnamese coffee to Coffee production in Vietnam. That page's lead is about the coffee industry and exports, not a drink recipe. Vietnamese iced coffee is a separate article about cà phê sữa đá. Egg coffee is a separate article about cà phê trứng. Net-filter coffee is about cà phê vợt, and its serving section names cà phê đen, cà phê sữa, and bạc xỉu as menu orders without a recipe for a dish called Vietnamese coffee. The Iced coffee article's Vietnam section is about iced coffee and points to the iced-coffee page. None of those is a page about Vietnamese coffee as its own dish, and no ingredient list was copied. No URL was recorded. Rechecked 2026-12-05: score 3 to 2. The only opened page is Coffee production in Vietnam, an article on the industry, not on the drink. Pass 109 (2026-12-06): The opened page is coffee production in Vietnam, not a drink article. It mentions cà phê sữa đá. Score stays 2. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Coffee production in Vietnam, an article on the industry, not on the drink."
@@ -48055,10 +48057,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: stored cuisine Chilean not supported by Wikipedia: Whiskey sour, https://en.wikipedia.org/wiki/Whiskey_sour, which says: its lead names no country; blanked. Rechecked 2026-12-05. Wikipedia: Whiskey sour, https://en.wikipedia.org/wiki/Whiskey_sour. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: stored cuisine Chilean not supported by Wikipedia: Whiskey sour, https://en.wikipedia.org/wiki/Whiskey_sour, which says: its lead names no country; blanked. Rechecked 2026-12-05. Wikipedia: Whiskey sour, https://en.wikipedia.org/wiki/Whiskey_sour. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 109 (2026-12-06): English Wikipedia gives a Peru account and an 1870 United States mention. Neither is adopted. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Whiskey sour, https://en.wikipedia.org/wiki/Whiskey_sour. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Whiskey sour, https://en.wikipedia.org/wiki/Whiskey_sour. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "name_line": "Sour is the acid of the lemon. The origin is disputed."
   },
   {
     "id": "whisky",
@@ -48182,7 +48185,7 @@
     "name": "White pizza",
     "name_variations": [],
     "description": "White pizza — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Italian",
+    "cuisine": "American",
     "category": "main",
     "core_ingredients": [
       {
@@ -48261,10 +48264,11 @@
         "note": "Short description is pizza without tomato sauce. Alternate name is white pie. Infobox country is the United States, region is the Northeastern United States, and type is pizza. Main ingredients are pizza dough, garlic, and cheese. Course is blank. No author or article year is printed. A cited 1983 article date and a 2019 book year were not used as an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 109 (2026-12-06): Cuisine was Italian. Set to American. Score stays 4. Pizza bianca is a different Roman bread and was not folded in.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: White pizza, https://en.wikipedia.org/wiki/White_pizza"
+    "authenticity_basis": "Wikipedia: White pizza, https://en.wikipedia.org/wiki/White_pizza. Own article opened. It places this pizza in the United States and distinguishes it from Roman pizza bianca. Score 4.",
+    "name_line": "A pizza without tomato sauce."
   },
   {
     "id": "wiener-schnitzel",
@@ -48746,17 +48750,20 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Yellow curry, https://en.wikipedia.org/wiki/Yellow_curry. The dish's own page introduces it by its Thai name kaeng kari, as a Thai curry.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Yellow curry, https://en.wikipedia.org/wiki/Yellow_curry. The dish's own page introduces it by its Thai name kaeng kari, as a Thai curry. Pass 109 (2026-12-06): English Wikipedia gives that gloss and places the curry in southern Thailand. Cuisine stays Thai. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yellow curry, https://en.wikipedia.org/wiki/Yellow_curry. The dish's own page introduces it by its Thai name kaeng kari, as a Thai curry."
+    "authenticity_basis": "Wikipedia: Yellow curry, https://en.wikipedia.org/wiki/Yellow_curry. The dish's own page introduces it by its Thai name kaeng kari, as a Thai curry.",
+    "name_line": "Thai kaeng kari means curry curry."
   },
   {
     "id": "yorkshire-pudding",
     "name": "Yorkshire pudding",
-    "name_variations": [],
+    "name_variations": [
+      "Dripping pudding"
+    ],
     "description": "Yorkshire pudding — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "pudding",
     "core_ingredients": [
       {
@@ -48822,10 +48829,11 @@
         "note": "Opened 2026-11-17."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia page 'Yorkshire pudding' gives the place of origin as the United Kingdom, Northern England, and the type as pudding. Infobox main ingredients: milk or water, flour and eggs. No optional ingredients are named. No author or publication year is stated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia page 'Yorkshire pudding' gives the place of origin as the United Kingdom, Northern England, and the type as pudding. Infobox main ingredients: milk or water, flour and eggs. No optional ingredients are named. No author or publication year is stated. Pass 109 (2026-12-06): Cuisine was British. Set to English. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Yorkshire pudding, https://en.wikipedia.org/wiki/Yorkshire_pudding"
+    "authenticity_basis": "Wikipedia: Yorkshire pudding, https://en.wikipedia.org/wiki/Yorkshire_pudding. Own article opened. It places the pudding in northern England. Score 4.",
+    "name_line": "Named by Hannah Glasse. An earlier name was dripping pudding."
   },
   {
     "id": "yuca-fries",
