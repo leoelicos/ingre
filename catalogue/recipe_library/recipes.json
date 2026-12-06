@@ -24089,7 +24089,7 @@
     "name": "Larb",
     "name_variations": [],
     "description": "Larb — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Thai",
+    "cuisine": "Unspecified",
     "category": "salad",
     "core_ingredients": [
       {
@@ -24158,10 +24158,11 @@
         "note": "The page title is Larb; the infobox name is Laab, with alternate names Larb, Lap, Larp, Lahp, and Lahb. Type is Salad. Country is Laos. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 93 (2026-12-06): Cuisine was Thai. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Larb, https://en.wikipedia.org/wiki/Larb"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Larb, https://en.wikipedia.org/wiki/Larb. Own article opened. It names Laos, Thailand, Burma and China, and calls it the national dish of Laos. Score 3.",
+    "name_line": "From Sanskrit labha, lucky."
   },
   {
     "id": "lassi",
@@ -24403,7 +24404,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Lemon chicken, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Lemon chicken, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 93 (2026-12-06): The English Wikipedia page returned 403. No change.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Lemon chicken, https://en.wikipedia.org/wiki/Lemon_chicken"
@@ -24451,7 +24452,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 93 (2026-12-06): English Wikipedia names the Middle East, Europe and Latin America and gives no name etymology. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Lentil soup, https://en.wikipedia.org/wiki/Lentil_soup"
@@ -24537,7 +24538,7 @@
         "note": "Short description is Ecuadorian fried potato pancake. The lead uses the plural llapingachos for this dish. Infobox main ingredients are mashed potatoes or yuca, and cheese. Course and type are blank. A February 2013 maintenance tag is not an article year. No author is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 93 (2026-12-06): English Wikipedia names Ambato in Ecuador and gives no name etymology, so no name line. Cuisine stays Ecuadorian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Llapingacho, https://en.wikipedia.org/wiki/Llapingacho"
@@ -24646,7 +24647,7 @@
     "name": "Lobster roll",
     "name_variations": [],
     "description": "Lobster roll — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "American",
     "category": "sandwich",
     "core_ingredients": [
       {
@@ -24741,10 +24742,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Lobster roll, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine American not supported by Wikipedia: Lobster roll, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 93 (2026-12-06): Cuisine was Unspecified. Set to American. Score 3 to 4. A Milford, Connecticut account and a fishermen account are both on the page. Neither is adopted.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Lobster roll, https://en.wikipedia.org/wiki/Lobster_roll"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Lobster roll, https://en.wikipedia.org/wiki/Lobster_roll. Own article opened. It places the roll in the United States and disputes who first made it. Score 4.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "locro",
@@ -24892,10 +24894,11 @@
         "note": "Infobox type is Stew. Associated cuisine lists several countries, so no single cuisine was recorded. No author or article year is printed. Maintenance-template dates are not a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 93 (2026-12-06): English Wikipedia gives that gloss and names Peru, Bolivia, Ecuador, Chile, Paraguay, Argentina and southwestern Colombia. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Locro, https://en.wikipedia.org/wiki/Locro"
+    "authenticity_basis": "Wikipedia: Locro, https://en.wikipedia.org/wiki/Locro",
+    "name_line": "From Quechua ruqru."
   },
   {
     "id": "lomo-saltado",
@@ -24980,10 +24983,11 @@
         "note": "Infobox national cuisine is Peru and course is Main course. The page calls it a stir-fry. No author or article year is printed. Cited cookbook and article dates were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 93 (2026-12-06): English Wikipedia gives that gloss, names Peru, and calls the dish Chinese-Peruvian. Cuisine stays Peruvian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lomo saltado, https://en.wikipedia.org/wiki/Lomo_saltado"
+    "authenticity_basis": "Wikipedia: Lomo saltado, https://en.wikipedia.org/wiki/Lomo_saltado",
+    "name_line": "Saltado is the stir-fry."
   },
   {
     "id": "macchiato",
@@ -25030,7 +25034,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The English Wikipedia page titled Macchiato is a disambiguation. It says the word means stained and may refer to caffè macchiato or latte macchiato, and it gives no ingredients, cuisine, or category for one dish. No single page about one macchiato was used. The English Wikipedia page titled Macchiato was opened. It is a disambiguation page, not a page about one dish. It says the word means stained and may refer to caffè macchiato or latte macchiato, which are different drinks. Neither article was used. No URL is recorded. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Macchiato, https://en.wikipedia.org/wiki/Macchiato. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The English Wikipedia page titled Macchiato is a disambiguation. It says the word means stained and may refer to caffè macchiato or latte macchiato, and it gives no ingredients, cuisine, or category for one dish. No single page about one macchiato was used. The English Wikipedia page titled Macchiato was opened. It is a disambiguation page, not a page about one dish. It says the word means stained and may refer to caffè macchiato or latte macchiato, which are different drinks. Neither article was used. No URL is recorded. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Macchiato, https://en.wikipedia.org/wiki/Macchiato. The dish is named only on a list page, not in an article of its own. Pass 93 (2026-12-06): The opened page is a disambiguation page, not a drink article. Score stays 2. No name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Macchiato, https://en.wikipedia.org/wiki/Macchiato. The dish is named only on a list page, not in an article of its own."
