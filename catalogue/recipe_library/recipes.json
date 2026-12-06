@@ -21267,7 +21267,7 @@
     "name": "Idli",
     "name_variations": [],
     "description": "Idli — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Indian",
+    "cuisine": "Unspecified",
     "category": "breakfast",
     "core_ingredients": [
       {
@@ -21348,10 +21348,10 @@
         "note": "Opened page. Infobox course is Breakfast, dinner; associated cuisine is India, Sri Lanka; main ingredients are black lentils (de-husked) and rice. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says idli or idly is a South Indian rice cake popular as a breakfast food, made by steaming a batter of fermented hulled black lentils and rice. Infobox course is Breakfast, dinner, so category is breakfast and dinner is also stated. Associated cuisine is India, Sri Lanka; the lead's South Indian is the cuisine recorded. Main ingredients are de-husked black lentils and rice. The method says four parts uncooked rice (idli rice or parboiled rice) to one part whole white lentil (black gram, Vigna mungo). Fenugreek seeds are explicitly optional at soaking. In addition to or instead of fenugreek, the page says other spices may be used, such as mustard seeds, chili peppers, cumin, coriander, and ginger. Sugar may be added to make them sweet, and dahi may be added to sour unfermented batters. The fermentation section refers to salt in the batter. Semolina (rava idli), stuffed fillings, and accompaniments such as chutney, sambar, and medu vada are variations or servings, not the plain idli batter, and were not added. Historical dates on the page are about the dish, not an article year.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says idli or idly is a South Indian rice cake popular as a breakfast food, made by steaming a batter of fermented hulled black lentils and rice. Infobox course is Breakfast, dinner, so category is breakfast and dinner is also stated. Associated cuisine is India, Sri Lanka; the lead's South Indian is the cuisine recorded. Main ingredients are de-husked black lentils and rice. The method says four parts uncooked rice (idli rice or parboiled rice) to one part whole white lentil (black gram, Vigna mungo). Fenugreek seeds are explicitly optional at soaking. In addition to or instead of fenugreek, the page says other spices may be used, such as mustard seeds, chili peppers, cumin, coriander, and ginger. Sugar may be added to make them sweet, and dahi may be added to sour unfermented batters. The fermentation section refers to salt in the batter. Semolina (rava idli), stuffed fillings, and accompaniments such as chutney, sambar, and medu vada are variations or servings, not the plain idli batter, and were not added. Historical dates on the page are about the dish, not an article year. Pass 91 (2026-12-06): Cuisine was Indian. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Idli, https://en.wikipedia.org/wiki/Idli"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Idli, https://en.wikipedia.org/wiki/Idli. Own article opened. It names India and Sri Lanka. No name etymology. Score 3."
   },
   {
     "id": "ikura-nigiri",
@@ -21642,10 +21642,11 @@
         "note": "Infobox type is Mixed drink. The page does not print an Irish-cuisine label, an author, or an article year. Infobox measures were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says Irish coffee is a caffeinated alcoholic drink consisting of Irish whiskey, hot coffee, and sugar, stirred and topped with cream, sometimes cream liqueur. The infobox type is Mixed drink and the drink is served hot. Preparation pours Irish whiskey and sugar over black coffee and floats thick cream on top. A variations sentence says whiskey, coffee, and cream are the basic ingredients, while the lead also includes sugar. The page does not call it Irish cuisine. No author or article year is printed, and the infobox amounts were not recorded.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says Irish coffee is a caffeinated alcoholic drink consisting of Irish whiskey, hot coffee, and sugar, stirred and topped with cream, sometimes cream liqueur. The infobox type is Mixed drink and the drink is served hot. Preparation pours Irish whiskey and sugar over black coffee and floats thick cream on top. A variations sentence says whiskey, coffee, and cream are the basic ingredients, while the lead also includes sugar. The page does not call it Irish cuisine. No author or article year is printed, and the infobox amounts were not recorded. Pass 91 (2026-12-06): English Wikipedia gives a Foynes account and a San Francisco account. Neither is adopted. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Irish coffee, https://en.wikipedia.org/wiki/Irish_coffee"
+    "authenticity_basis": "Wikipedia: Irish coffee, https://en.wikipedia.org/wiki/Irish_coffee",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "irish-stew",
@@ -21738,10 +21739,11 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says Irish stew is a stew from Ireland and a national dish of Ireland. The infobox type is Stew, course Main, served hot, with main ingredients lamb or beef, potatoes, carrots, onions, parsley, and sometimes cooking wine and beer. In the article's own voice, basic ingredients are lamb or mutton, potatoes, onions, and parsley; it may sometimes include carrots; it is also made with kid; and in modern times it is commonly made with beef. A quoted purist view allows only neck mutton chops or kid, potatoes, onions, and water, and says others add carrots, turnips, and pearl barley. Salt can be added before or after cooking. Pepper appears only in the cited 1600s and 19th-century recipes, so it was not added. No author or article year is printed. Audited 2026-12-05 (pass 43b audit): folded in Gulasz irlandzki (gulasz-irlandzki): page calls it a dish of Irish cuisine; same dish as Irish stew.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says Irish stew is a stew from Ireland and a national dish of Ireland. The infobox type is Stew, course Main, served hot, with main ingredients lamb or beef, potatoes, carrots, onions, parsley, and sometimes cooking wine and beer. In the article's own voice, basic ingredients are lamb or mutton, potatoes, onions, and parsley; it may sometimes include carrots; it is also made with kid; and in modern times it is commonly made with beef. A quoted purist view allows only neck mutton chops or kid, potatoes, onions, and water, and says others add carrots, turnips, and pearl barley. Salt can be added before or after cooking. Pepper appears only in the cited 1600s and 19th-century recipes, so it was not added. No author or article year is printed. Audited 2026-12-05 (pass 43b audit): folded in Gulasz irlandzki (gulasz-irlandzki): page calls it a dish of Irish cuisine; same dish as Irish stew. Pass 91 (2026-12-06): English Wikipedia gives that name and names Ireland. Cuisine stays Irish. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Irish stew, https://en.wikipedia.org/wiki/Irish_stew"
+    "authenticity_basis": "Wikipedia: Irish stew, https://en.wikipedia.org/wiki/Irish_stew",
+    "name_line": "Called stobhach in Irish."
   },
   {
     "id": "iskender-kebab",
@@ -21787,10 +21789,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Iskender kebab."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in İskender kebap (iskender-kebap) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in İskender kebap (iskender-kebap) on 2026-12-05: the same dish on the same page. Pass 91 (2026-12-06): English Wikipedia states that and places him in the late 19th century. Cuisine stays Turkish. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: İskender kebap, https://en.wikipedia.org/wiki/%C4%B0skender_kebap"
+    "authenticity_basis": "Wikipedia: İskender kebap, https://en.wikipedia.org/wiki/%C4%B0skender_kebap",
+    "name_line": "Named for İskender Efendi of Bursa."
   },
   {
     "id": "jalebi",
@@ -21889,10 +21892,11 @@
         "note": "Infobox course is Dessert. Place of origin is printed as West Asia, with many regional variants. No single cuisine, author, or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says jalebi is a common sweet snack in South Asia, West Asia, and parts of Africa, so no single cuisine was recorded. The infobox course is Dessert and the main ingredients are maida flour or yeasted dough, saffron, ghee, and sugar or honey. The lead says the South Asian variety is deep-fried maida (plain or all-purpose) flour batter soaked in sugar syrup, eaten with curd or rabri, with optional kewra. It says some West Asian versions are fried yeast dough dipped in honey and rose water. Infobox variations are sesame oil, sesame seeds, yogurt, cinnamon, lemon, and cardamom (spelled cardamon on the page). Separate sweets such as imarti are listed as similar dishes and were not merged. No author or article year is printed. Folded in Jilapi (jilapi) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Jalebi, https://en.wikipedia.org/wiki/Jalebi. The dish's own page was opened. The page places it across South Asia, West Asia and parts of Africa, not in Bangladesh alone so the score is 3. The record's cuisine field is not stated alone by this page. Correction 2026-12-05: stored cuisine Bangladeshi not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened page says jalebi is a common sweet snack in South Asia, West Asia, and parts of Africa, so no single cuisine was recorded. The infobox course is Dessert and the main ingredients are maida flour or yeasted dough, saffron, ghee, and sugar or honey. The lead says the South Asian variety is deep-fried maida (plain or all-purpose) flour batter soaked in sugar syrup, eaten with curd or rabri, with optional kewra. It says some West Asian versions are fried yeast dough dipped in honey and rose water. Infobox variations are sesame oil, sesame seeds, yogurt, cinnamon, lemon, and cardamom (spelled cardamon on the page). Separate sweets such as imarti are listed as similar dishes and were not merged. No author or article year is printed. Folded in Jilapi (jilapi) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Jalebi, https://en.wikipedia.org/wiki/Jalebi. The dish's own page was opened. The page places it across South Asia, West Asia and parts of Africa, not in Bangladesh alone so the score is 3. The record's cuisine field is not stated alone by this page. Correction 2026-12-05: stored cuisine Bangladeshi not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 91 (2026-12-06): English Wikipedia gives that derivation and names many countries. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Jalebi, https://en.wikipedia.org/wiki/Jalebi. The dish's own page was opened. The page places it across South Asia, West Asia and parts of Africa, not in Bangladesh alone so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Jalebi, https://en.wikipedia.org/wiki/Jalebi. The dish's own page was opened. The page places it across South Asia, West Asia and parts of Africa, not in Bangladesh alone so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "From Arabic zulabiya, or Persian zolbiya."
   },
   {
     "id": "jambalaya",
@@ -22261,7 +22265,7 @@
     "name": "Jollof rice",
     "name_variations": [],
     "description": "West African staple",
-    "cuisine": "Unspecified",
+    "cuisine": "Senegalese",
     "category": "main",
     "core_ingredients": [
       {
@@ -22361,12 +22365,13 @@
         "note": "Opened page. A rice dish from Senegal, West Africa, common across West Africa. Infobox region West Africa, place of origin Saint-Louis, Senegal, course main, main ingredients rice, tomatoes and tomato paste, onions, chili peppers and cooking oil. The ingredients section says it traditionally consists of rice, cooking oil, tomato puree, onion, salt and chilies, often also tomato paste, bell pepper, garlic, ginger, thyme, curry powder and stock, and is often cooked or served with chicken, turkey, beef, lamb or fish."
       }
     ],
-    "source_notes": "West African staple; Wikipedia / TasteAtlas Wikipedia (opened 2026-11-17) supports West African cuisine and a Senegalese origin, with Nigerian and Ghanaian variants. Rice, tomato, onion and chili are already core. Tomato paste is an infobox main ingredient; the body says it is often used, and it is added as core from the infobox. Cooking oil and salt are in the traditional list and are pantry staples. The other aromatics, meats and sides are the page's 'often' or regional items. Bay leaf, grains of selim, bouillon, goat and turkey are named and have no exact ids. Rechecked 2026-12-05. Wikipedia: Jollof rice, https://en.wikipedia.org/wiki/Jollof_rice. The dish's own page opens by calling it a rice dish from Senegal. The stored cuisine was West African. Correction 2026-12-05: stored cuisine Senegalese not supported by Wikipedia: Jollof rice alone. Its lead names Senegal, but it also describes competing national versions and the Jollof wars between Ghana, Nigeria, Sierra Leone, Liberia and Cameroon, so several countries claim it; blanked. Correction 2026-12-05: score 4 to 3. Wikipedia: Jollof rice, https://en.wikipedia.org/wiki/Jollof_rice. The dish's own page was opened. Its lead names Senegal as the origin but describes several West African countries that claim the dish. No single cuisine is stated, so the score is 3.",
+    "source_notes": "West African staple; Wikipedia / TasteAtlas Wikipedia (opened 2026-11-17) supports West African cuisine and a Senegalese origin, with Nigerian and Ghanaian variants. Rice, tomato, onion and chili are already core. Tomato paste is an infobox main ingredient; the body says it is often used, and it is added as core from the infobox. Cooking oil and salt are in the traditional list and are pantry staples. The other aromatics, meats and sides are the page's 'often' or regional items. Bay leaf, grains of selim, bouillon, goat and turkey are named and have no exact ids. Rechecked 2026-12-05. Wikipedia: Jollof rice, https://en.wikipedia.org/wiki/Jollof_rice. The dish's own page opens by calling it a rice dish from Senegal. The stored cuisine was West African. Correction 2026-12-05: stored cuisine Senegalese not supported by Wikipedia: Jollof rice alone. Its lead names Senegal, but it also describes competing national versions and the Jollof wars between Ghana, Nigeria, Sierra Leone, Liberia and Cameroon, so several countries claim it; blanked. Correction 2026-12-05: score 4 to 3. Wikipedia: Jollof rice, https://en.wikipedia.org/wiki/Jollof_rice. The dish's own page was opened. Its lead names Senegal as the origin but describes several West African countries that claim the dish. No single cuisine is stated, so the score is 3. Pass 91 (2026-12-06): Cuisine was Unspecified. Set to Senegalese. Score 3 to 4. The page also describes later Nigerian and Ghanaian versions and does not treat them as the origin.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Jollof rice, https://en.wikipedia.org/wiki/Jollof_rice. The dish's own page was opened. Its lead names Senegal as the origin but describes several West African countries that claim the dish. No single cuisine is stated, so the score is 3.",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Jollof rice, https://en.wikipedia.org/wiki/Jollof_rice. Own article opened. It says the dish began in Saint-Louis, Senegal, and that the name is Wolof. Score 4.",
     "restaurant_score": 1,
-    "restaurant_basis": "Public menu 2026-11-30. One Lagos lists jollof rice. https://onelagosrestaurant.com/our-menus/"
+    "restaurant_basis": "Public menu 2026-11-30. One Lagos lists jollof rice. https://onelagosrestaurant.com/our-menus/",
+    "name_line": "From the Wolof people."
   },
   {
     "id": "kabsa",
@@ -22770,7 +22775,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened German Wikipedia page is specifically about Kartoffelsalat. It says the salad is made from cooked potatoes and other ingredients, with preparations with and without mayonnaise. It calls it a versatile Beilage (side dish), served cold or warm. A passage it cites says cooked potatoes were eaten with oil, vinegar, and salt. Without mayonnaise, in southern Germany and Austria through Croatia, sliced potatoes are usually mixed with meat broth, vinegar, oil, salt, pepper, and mustard, and may also contain onion, fried bacon cubes, garlic, or cucumber; pumpkin-seed oil is used in parts of Styria and Burgenland, and chives are obligatory in Franconia. With mayonnaise, in northern Germany and in Silesian and Bohemian cooking, pickled cucumbers, apples, egg, radish, onion, roast leftovers, matjes, sausage pieces, herbs, yogurt, carrot, and peas are named for particular regions. French charivari and Spanish ensaladilla rusa are separate variants on the page and were not merged. No single cuisine word, author, or article year is printed. Rechecked 2026-12-05: score 3 to 2. The only opened page is Kartoffelsalat – Nicht fragen!, an article on a film. It is not an article about this dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened German Wikipedia page is specifically about Kartoffelsalat. It says the salad is made from cooked potatoes and other ingredients, with preparations with and without mayonnaise. It calls it a versatile Beilage (side dish), served cold or warm. A passage it cites says cooked potatoes were eaten with oil, vinegar, and salt. Without mayonnaise, in southern Germany and Austria through Croatia, sliced potatoes are usually mixed with meat broth, vinegar, oil, salt, pepper, and mustard, and may also contain onion, fried bacon cubes, garlic, or cucumber; pumpkin-seed oil is used in parts of Styria and Burgenland, and chives are obligatory in Franconia. With mayonnaise, in northern Germany and in Silesian and Bohemian cooking, pickled cucumbers, apples, egg, radish, onion, roast leftovers, matjes, sausage pieces, herbs, yogurt, carrot, and peas are named for particular regions. French charivari and Spanish ensaladilla rusa are separate variants on the page and were not merged. No single cuisine word, author, or article year is printed. Rechecked 2026-12-05: score 3 to 2. The only opened page is Kartoffelsalat – Nicht fragen!, an article on a film. It is not an article about this dish. Pass 91 (2026-12-06): The cited URL is titled Kartoffelsalat – Nicht fragen! and returned 403. It is not a salad article. Score stays 2. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Kartoffelsalat – Nicht fragen!, an article on a film. It is not an article about this dish."
@@ -22830,10 +22835,11 @@
         "note": "This file supplied the ingredient list (5 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Katsu curry, https://en.wikipedia.org/wiki/Katsu_curry Folded in Chicken katsu curry (chicken-katsu-curry) on 2026-12-05: the record cited a disambiguation page whose dish sense is katsu curry; the source was dropped and the name kept as a variation.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Katsu curry, https://en.wikipedia.org/wiki/Katsu_curry Folded in Chicken katsu curry (chicken-katsu-curry) on 2026-12-05: the record cited a disambiguation page whose dish sense is katsu curry; the source was dropped and the name kept as a variation. Pass 91 (2026-12-06): English Wikipedia gives the gloss and three Tokyo dates: 1918, 1921 and 1948. None is adopted. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Katsu curry, https://en.wikipedia.org/wiki/Katsu_curry"
+    "authenticity_basis": "Wikipedia: Katsu curry, https://en.wikipedia.org/wiki/Katsu_curry",
+    "name_line": "Katsu is the Japanese for cutlet. The date is disputed."
   },
   {
     "id": "keftedes",
