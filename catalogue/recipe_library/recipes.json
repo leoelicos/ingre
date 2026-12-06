@@ -26905,10 +26905,11 @@
         "note": "Short description is Ice cream flavor. Infobox course is Dessert, type is Ice cream, and main ingredients are mint ice cream, chocolate chips, and green food coloring (optional). No country, cuisine, author, or article year is printed. Survey years 2017 and 2024 were not used."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 96 (2026-12-06): English Wikipedia gives a United States account and a 1973 British student account. Neither is adopted. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mint chocolate chip, https://en.wikipedia.org/wiki/Mint_chocolate_chip"
+    "authenticity_basis": "Wikipedia: Mint chocolate chip, https://en.wikipedia.org/wiki/Mint_chocolate_chip",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "miso-ramen",
@@ -27070,7 +27071,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Audited 2026-12-05 (pass 43b audit): folded in Zuppa di miso (zuppa-di-miso): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Miso-Suppe (miso-suppe): the same dish under another language's title.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Audited 2026-12-05 (pass 43b audit): folded in Zuppa di miso (zuppa-di-miso): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Miso-Suppe (miso-suppe): the same dish under another language's title. Pass 96 (2026-12-06): English Wikipedia names Japan and describes miso as fermented soybeans. It does not etymologise the word, so no name line. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Miso soup, https://en.wikipedia.org/wiki/Miso_soup"
@@ -27144,7 +27145,7 @@
         "note": "Short description is Japanese rice cake. No course, author, or article year is printed. The page flags an inconsistency between pounded rice and rice flour. Named sweets such as daifuku were not merged. A nutrition-label serving was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 96 (2026-12-06): English Wikipedia calls it a Japanese rice cake and gives no word etymology, so no name line. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: rice dough.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mochi, https://en.wikipedia.org/wiki/Mochi"
@@ -27154,7 +27155,7 @@
     "name": "Mochi ice cream",
     "name_variations": [],
     "description": "Mochi ice cream — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Japanese",
     "category": "dessert",
     "core_ingredients": [
       {
@@ -27261,10 +27262,10 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine Japanese not supported by Wikipedia: Mochi ice cream, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine Japanese not supported by Wikipedia: Mochi ice cream, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 96 (2026-12-06): Cuisine was Unspecified. Set to Japanese. Score 3 to 4. The page also records a later United States commercial form. No separate name etymology, so no name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: base.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mochi ice cream, https://en.wikipedia.org/wiki/Mochi_ice_cream"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Mochi ice cream, https://en.wikipedia.org/wiki/Mochi_ice_cream. Own article opened. It says the dish originated in Japan. Score 4."
   },
   {
     "id": "mofongo",
@@ -27460,10 +27461,11 @@
         "note": "Opened IBA official cocktail page, Contemporary Classics. Ingredients: 45 ml white Cuban rum, 20 ml fresh lime juice, 6 mint sprigs, 2 tsp white cane sugar, and soda water. Garnish: mint sprigs and a slice of lime. The method says 'mint springs'. The page does not state a cuisine. Footer © IBA 2026 is not a recipe year."
       }
     ],
-    "source_notes": "Cuban cocktail classic; standard bar menus IBA official page (opened 2026-11-17) supports rum, lime, mint, sugar and soda water, already on the record (sugar in the pantry). White Cuban rum names the spirit, not a cuisine, so cuisine stays unset. The mint and lime garnish are already core. No new ingredient ids.",
+    "source_notes": "Cuban cocktail classic; standard bar menus IBA official page (opened 2026-11-17) supports rum, lime, mint, sugar and soda water, already on the record (sugar in the pantry). White Cuban rum names the spirit, not a cuisine, so cuisine stays unset. The mint and lime garnish are already core. No new ingredient ids. Pass 96 (2026-12-06): English Wikipedia names Havana and records the debate. Cuisine stays Cuban. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mojito, https://en.wikipedia.org/wiki/Mojito International Bartenders Association: https://iba-world.com/iba-official-cocktail/mojito/"
+    "authenticity_basis": "Wikipedia: Mojito, https://en.wikipedia.org/wiki/Mojito International Bartenders Association: https://iba-world.com/iba-official-cocktail/mojito/",
+    "name_line": "The page says the name may come from mojadito, lightly wet, or from mojo. The origin is disputed."
   },
   {
     "id": "mole-poblano",
@@ -27536,10 +27538,11 @@
         "note": "Spanish Wikipedia. The English title Mole poblano redirects to Mole (sauce), which was not used. Tipo is Mole and origen is Puebla. No course, author, or article year is printed. A seventeenth-century origin claim was not used as a year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 96 (2026-12-06): Score 4 to 2. Cuisine stays Mexican.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mole (sauce), https://en.wikipedia.org/wiki/Mole_(sauce) Wikipedia: Mole poblano, https://es.wikipedia.org/wiki/Mole_poblano"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Mole (sauce), https://en.wikipedia.org/wiki/Mole_(sauce). The opened page is the sauce family. Mole poblano is described there as the Puebla kind, not given its own article. Score 2.",
+    "name_line": "Mole is from Nahuatl mōlli, a ground sauce."
   },
   {
     "id": "moqueca",
@@ -27695,12 +27698,13 @@
         "note": "The lead calls it a Brazilian seafood stew. Infobox type is soup and course is blank, so category was left null. Place of origin is Brazil. No author or article year is printed. A 2013 survey and a 2002 heritage listing were not used as a year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 96 (2026-12-06): English Wikipedia gives that gloss and names Brazil. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Moqueca, https://en.wikipedia.org/wiki/Moqueca",
     "restaurant_score": 1,
-    "restaurant_basis": "Public menu 2026-11-30. Big Moqueca, Salvador, lists moqueca de peixe. https://cardapio.menu/restaurants/salvador-1/big-moqueca/menu"
+    "restaurant_basis": "Public menu 2026-11-30. Big Moqueca, Salvador, lists moqueca de peixe. https://cardapio.menu/restaurants/salvador-1/big-moqueca/menu",
+    "name_line": "From Tupi pokeka, fish baked in leaves."
   },
   {
     "id": "moroccan-tagine",
@@ -28097,7 +28101,7 @@
     "name": "Mozzarella sticks",
     "name_variations": [],
     "description": "Mozzarella sticks — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "American",
     "category": "hors d'oeuvre",
     "core_ingredients": [
       {
@@ -28181,10 +28185,10 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine cuisine of the United States not supported by Wikipedia: Mozzarella sticks, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: stored cuisine cuisine of the United States not supported by Wikipedia: Mozzarella sticks, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 96 (2026-12-06): Cuisine was Unspecified. Set to American. Score 3 to 4. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mozzarella sticks, https://en.wikipedia.org/wiki/Mozzarella_sticks"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Mozzarella sticks, https://en.wikipedia.org/wiki/Mozzarella_sticks. Own article opened. It places them in the United States in the 1970s. No name etymology. Score 4."
   },
   {
     "id": "mushroom-soup",
