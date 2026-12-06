@@ -33969,7 +33969,7 @@
     "name": "Poutine",
     "name_variations": [],
     "description": "Canadian national dish",
-    "cuisine": "Unspecified",
+    "cuisine": "Canadian",
     "category": "main",
     "core_ingredients": [
       {
@@ -34026,10 +34026,11 @@
         "note": "Opened page. Short description: Quebecois dish. Infobox place of origin Canada, region Quebec, course main course or side dish, main ingredients French fries, gravy and cheese curds. The associated-cuisine field is blank. Lead: French fries and cheese curds topped with a hot brown beef and chicken stock gravy, from Centre-du-Québec. Traditional gravy is a light beef or chicken gravy, mildly spiced with pepper, or a sauce brune of chicken and beef stock. Mozzarella is named only when curds are unavailable. The page says it has been called Canada's national dish and that some critics treat that label as appropriation."
       }
     ],
-    "source_notes": "Canadian national dish; Wikipedia Wikipedia (opened 2026-11-17) supports fries, cheese curds and gravy, already the whole core. Beef broth and chicken broth are what the page says the gravy is made from, and black pepper is the mild spice in that gravy. Mozzarella is a named substitute, not the traditional curd. Cuisine is unset: the infobox leaves associated cuisine blank, origin is given as Canada and Quebec, and the national-dish claim is disputed on the page. Meat toppings are variations and were not added.",
+    "source_notes": "Canadian national dish; Wikipedia Wikipedia (opened 2026-11-17) supports fries, cheese curds and gravy, already the whole core. Beef broth and chicken broth are what the page says the gravy is made from, and black pepper is the mild spice in that gravy. Mozzarella is a named substitute, not the traditional curd. Cuisine is unset: the infobox leaves associated cuisine blank, origin is given as Canada and Quebec, and the national-dish claim is disputed on the page. Meat toppings are variations and were not added. Pass 102 (2026-12-06): Cuisine was Unspecified. Set to Canadian. Score 3 to 4. Restaurant claims are disputed and not adopted.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Poutine, https://en.wikipedia.org/wiki/Poutine"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Poutine, https://en.wikipedia.org/wiki/Poutine. Own article opened. It places the dish in Quebec in the late 1950s and does not settle the name. Score 4.",
+    "name_line": "The origin of the name is uncertain."
   },
   {
     "id": "pozole-rojo",
@@ -34259,20 +34260,22 @@
         "note": "Short description is Baked pastry shaped into a knot. Infobox type is Bread, pastry, course is Snack, and associated cuisine is blank. Region lists Germany, Austria, Switzerland, Italy (South Tyrol), France (Alsace), and the United States (Pennsylvania). Main ingredients are blank. No author or article year is printed. A September 2019 date template is not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia names Germany and several other countries. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pretzel, https://en.wikipedia.org/wiki/Pretzel"
+    "authenticity_basis": "Wikipedia: Pretzel, https://en.wikipedia.org/wiki/Pretzel",
+    "name_line": "The page says the name may come from Latin bracellus, a bracelet. The origin is disputed."
   },
   {
     "id": "prosciutto-e-melone",
     "name": "Prosciutto e melone",
     "name_variations": [
       "Melon and prosciutto",
-      "Melon with ham"
+      "Melon with ham",
+      "Melón con jamón"
     ],
     "description": "Prosciutto e melone — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Spanish",
     "category": "main",
     "core_ingredients": [
       {
@@ -34332,10 +34335,10 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: Melon and prosciutto."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia: Melon with ham calls it a specialty of several European countries, including Spain, Italy and France. It does not state Italian alone, so the record's Italian cuisine is not supported by this page. Folded in Melon and prosciutto (melon-and-prosciutto) on 2026-12-05: the same dish on the same page. Folded in Melon with ham (melon-with-ham) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Italian not supported by Wikipedia: Melon with ham, which calls it a specialty of several European countries; blanked. Correction 2026-12-05: score 4 to 3. Wikipedia: Melon with ham, https://en.wikipedia.org/wiki/Melon_with_ham. The dish's own page was opened. It calls it a specialty of several European countries, including Spain, Italy and France. No single cuisine is stated, so the score is 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Wikipedia: Melon with ham calls it a specialty of several European countries, including Spain, Italy and France. It does not state Italian alone, so the record's Italian cuisine is not supported by this page. Folded in Melon and prosciutto (melon-and-prosciutto) on 2026-12-05: the same dish on the same page. Folded in Melon with ham (melon-with-ham) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Italian not supported by Wikipedia: Melon with ham, which calls it a specialty of several European countries; blanked. Correction 2026-12-05: score 4 to 3. Wikipedia: Melon with ham, https://en.wikipedia.org/wiki/Melon_with_ham. The dish's own page was opened. It calls it a specialty of several European countries, including Spain, Italy and France. No single cuisine is stated, so the score is 3. Pass 102 (2026-12-06): Cuisine was Unspecified. Set to Spanish. Score 3 to 4. The record name is the Italian form. The page describes the Spanish dish and does not etymologise it, so no name line.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Melon with ham, https://en.wikipedia.org/wiki/Melon_with_ham. The dish's own page was opened. It calls it a specialty of several European countries, including Spain, Italy and France. No single cuisine is stated, so the score is 3."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Melon with ham, https://en.wikipedia.org/wiki/Melon_with_ham. Own article opened. It calls the dish Spanish. Score 4."
   },
   {
     "id": "pudding",
@@ -34458,10 +34461,11 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: Pulled pork, https://en.wikipedia.org/wiki/Pulled_pork. The dish's own page calls it an American barbecue dish of the Southern United States. The stored cuisine was cuisine of the United States.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: Pulled pork, https://en.wikipedia.org/wiki/Pulled_pork. The dish's own page calls it an American barbecue dish of the Southern United States. The stored cuisine was cuisine of the United States. Pass 102 (2026-12-06): English Wikipedia gives that and places the dish in the southern United States. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pulled pork, https://en.wikipedia.org/wiki/Pulled_pork. The dish's own page calls it an American barbecue dish of the Southern United States. The stored cuisine was cuisine of the United States."
+    "authenticity_basis": "Wikipedia: Pulled pork, https://en.wikipedia.org/wiki/Pulled_pork. The dish's own page calls it an American barbecue dish of the Southern United States. The stored cuisine was cuisine of the United States.",
+    "name_line": "Named for pulling the meat apart by hand."
   },
   {
     "id": "pupusas",
@@ -34663,10 +34667,11 @@
         "note": "Short description is Brazilian snack. Infobox country is Brazil, region is Minas Gerais, course is Breakfast or snack, type is Bread, and main ingredients are sour and sweet tapioca flour and cheese, usually Minas cheese. No author or article year is printed. A stated diameter and a calorie figure were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia gives that gloss and places it in Minas Gerais. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pão de queijo, https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo"
+    "authenticity_basis": "Wikipedia: Pão de queijo, https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo",
+    "name_line": "Portuguese for cheese bread."
   },
   {
     "id": "quesabirria",
@@ -34749,10 +34754,11 @@
         "note": "Short description is Mexican dish. Infobox country is Mexico, region is Tijuana, course is Main, type is Taco, and main ingredients are beef, consommé, cheese, and tortilla. Alternate names are birria taco and red taco. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia gives that gloss and places the taco in Tijuana. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Quesabirria, https://en.wikipedia.org/wiki/Quesabirria"
+    "authenticity_basis": "Wikipedia: Quesabirria, https://en.wikipedia.org/wiki/Quesabirria",
+    "name_line": "Cheese birria."
   },
   {
     "id": "quesadilla",
@@ -34919,10 +34925,11 @@
         "note": "The page is about the Mexican dish, not Quesadilla Salvadoreña. Infobox country is Mexico and type is Mexican cuisine. Course is blank. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia gives that gloss and names Mexico. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Quesadilla, https://en.wikipedia.org/wiki/Quesadilla"
+    "authenticity_basis": "Wikipedia: Quesadilla, https://en.wikipedia.org/wiki/Quesadilla",
+    "name_line": "Spanish for a little cheesy thing."
   },
   {
     "id": "quiche-lorraine",
@@ -35034,10 +35041,11 @@
         "note": "Infobox country is France and region is Lorraine. Type is Savoury and no course is given. Main ingredients are a pastry case filled with egg, cream, and bacon. No author or article year is printed. Historical dates in the history section were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia places the tart in Lorraine and gives that as a possible gloss. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Quiche Lorraine, https://en.wikipedia.org/wiki/Quiche_Lorraine"
+    "authenticity_basis": "Wikipedia: Quiche Lorraine, https://en.wikipedia.org/wiki/Quiche_Lorraine",
+    "name_line": "The page says the name may come from German Kuchen."
   },
   {
     "id": "ramen",
