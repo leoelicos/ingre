@@ -25480,10 +25480,11 @@
         "note": "Infobox course is Dessert. National cuisine lists Bangladeshi, Cambodian, Filipino, Lao, Malaysian, Northeast Indian, and Thai, so no single cuisine was recorded. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Mango sticky rice, https://en.wikipedia.org/wiki/Mango_sticky_rice. The dish's own page was opened. It calls it a Southeast Asian and South Asian dessert, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Khao niao mamuang (khao-niao-mamuang) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05. Wikipedia: Mango sticky rice, https://en.wikipedia.org/wiki/Mango_sticky_rice. The dish's own page was opened. It calls it a Southeast Asian and South Asian dessert, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Khao niao mamuang (khao-niao-mamuang) on 2026-12-05: the same dish on the same page. Pass 94 (2026-12-06): English Wikipedia gives that gloss and names Bangladesh, Cambodia, the Philippines, Laos, Malaysia, northeast India and Thailand. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mango sticky rice, https://en.wikipedia.org/wiki/Mango_sticky_rice. The dish's own page was opened. It calls it a Southeast Asian and South Asian dessert, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_basis": "Wikipedia: Mango sticky rice, https://en.wikipedia.org/wiki/Mango_sticky_rice. The dish's own page was opened. It calls it a Southeast Asian and South Asian dessert, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "name_line": "Thai khao niao mamuang means mango sticky rice."
   },
   {
     "id": "manhattan",
@@ -25541,7 +25542,7 @@
         "note": "This is the cocktail page, not the borough. Infobox type is Cocktail. No cuisine, author, or article year is printed. Infobox measures and 1884 book recipes were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 2. The only opened page is Manhattan, an article on the New York borough. It is not an article about this dish.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 3 to 2. The only opened page is Manhattan, an article on the New York borough. It is not an article about this dish. Pass 94 (2026-12-06): The opened page is the borough, not the cocktail. Score stays 2. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Manhattan, an article on the New York borough. It is not an article about this dish."
@@ -25551,7 +25552,7 @@
     "name": "Mansaf",
     "name_variations": [],
     "description": "Mansaf — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Levantine",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -25644,12 +25645,13 @@
         "note": "The lead calls it a traditional Jordanian dish and Jordan's national dish. Infobox course is Meal, not a more specific course. Main ingredients are lamb, jameed, rice or bulgur, and shrak bread. No author or article year is printed. A 2022 UNESCO date is a heritage listing, not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 94 (2026-12-06): Cuisine was Levantine. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mansaf, https://en.wikipedia.org/wiki/Mansaf",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Mansaf, https://en.wikipedia.org/wiki/Mansaf. Own article opened. It calls the dish Jordanian and also names Palestine and the Levant. Score 3.",
     "restaurant_score": 1,
-    "restaurant_basis": "Public page 2026-11-30. Sufra, Amman, is named for mansaf. https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/"
+    "restaurant_basis": "Public page 2026-11-30. Sufra, Amman, is named for mansaf. https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/",
+    "name_line": "Arabic for a large tray."
   },
   {
     "id": "mapo-tofu",
@@ -25712,10 +25714,11 @@
         "note": "This file supplied the ingredient list (4 specific ingredients)."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Mābō dōfu (mabo-dofu) on 2026-12-05: the same dish; mābō dōfu is the Japanese reading of mapo tofu. Folded in Ma po tofu (ma-po-tofu) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Mābō dōfu (mabo-dofu) on 2026-12-05: the same dish; mābō dōfu is the Japanese reading of mapo tofu. Folded in Ma po tofu (ma-po-tofu) on 2026-12-05: the same dish on the same page. Pass 94 (2026-12-06): English Wikipedia gives that gloss and places the dish in Sichuan. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mapo tofu, https://en.wikipedia.org/wiki/Mapo_tofu"
+    "authenticity_basis": "Wikipedia: Mapo tofu, https://en.wikipedia.org/wiki/Mapo_tofu",
+    "name_line": "Pockmarked old woman beancurd, from Mrs Chen's nickname."
   },
   {
     "id": "margarita",
@@ -25767,10 +25770,11 @@
         "note": "Opened IBA official cocktail page, Contemporary Classics. Ingredients: 50 ml tequila 100% agave, 20 ml triple sec, 15 ml freshly squeezed lime juice. Garnish: half salt rim (optional). The page does not state a cuisine. The footer copyright line © IBA 2026 is not a recipe year."
       }
     ],
-    "source_notes": "Mexican cocktail classic; standard bar menus IBA official page (opened 2026-11-17) supports tequila, triple sec and lime juice, already the record's core. The salt rim is explicitly optional; salt is already in the pantry. The page does not call the drink Mexican, so cuisine is unset. No author or recipe year is printed.",
+    "source_notes": "Mexican cocktail classic; standard bar menus IBA official page (opened 2026-11-17) supports tequila, triple sec and lime juice, already the record's core. The salt rim is explicitly optional; salt is already in the pantry. The page does not call the drink Mexican, so cuisine is unset. No author or recipe year is printed. Pass 94 (2026-12-06): English Wikipedia names Mexico and gives Baja, Ensenada and Juárez accounts. None is adopted. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Margarita, https://en.wikipedia.org/wiki/Margarita International Bartenders Association: https://iba-world.com/iba-official-cocktail/margarita/"
+    "authenticity_basis": "Wikipedia: Margarita, https://en.wikipedia.org/wiki/Margarita International Bartenders Association: https://iba-world.com/iba-official-cocktail/margarita/",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "martini",
@@ -25837,10 +25841,10 @@
         "note": "The page titled Martini is a disambiguation and was not used. This article's short description is Cocktail made with gin and vermouth. Dry martini redirects here. The infobox type is Cocktail. No single cuisine is stated. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 94 (2026-12-06): Score 3 to 2. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Martini, https://en.wikipedia.org/wiki/Martini Wikipedia: Martini (cocktail), https://en.wikipedia.org/wiki/Martini_(cocktail)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Martini, https://en.wikipedia.org/wiki/Martini. The opened page is a disambiguation, not the cocktail article. Score 2."
   },
   {
     "id": "masala-chai",
