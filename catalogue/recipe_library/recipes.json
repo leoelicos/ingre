@@ -14978,10 +14978,11 @@
         "note": "Page: Turkish dish made of meat cooked on a vertical rotisserie. Place of origin Ottoman Empire, region Turkey. Main ingredients: lamb, beef, chicken, or (rarely) pork. Served on a plate with accompaniments, stuffed into pita or other bread, or wrapped in flatbread. Sandwich generally contains salad or vegetables and various sauces. Supports Turkish cuisine and meat + bread cores. Does not name garlic-yogurt or tahini specifically as core ingredients (sauces are variable)."
       }
     ],
-    "source_notes": "Wikipedia: Turkish dish of meat cooked on a vertical rotisserie. Place of origin Ottoman Empire, region Turkey. Main ingredients: lamb, beef, chicken, or rarely pork. Sliced meat served on plate or stuffed into pita or other bread with salad/vegetables and sauces. Modern sandwich popularized in 1970s West Berlin by Turkish immigrants. Record listed spiced-meat, garlic-yogurt-or-tahini as core; page names the meats and pita/bread but does not specify garlic-yogurt or tahini as required core (sauces vary).",
+    "source_notes": "Wikipedia: Turkish dish of meat cooked on a vertical rotisserie. Place of origin Ottoman Empire, region Turkey. Main ingredients: lamb, beef, chicken, or rarely pork. Sliced meat served on plate or stuffed into pita or other bread with salad/vegetables and sauces. Modern sandwich popularized in 1970s West Berlin by Turkish immigrants. Record listed spiced-meat, garlic-yogurt-or-tahini as core; page names the meats and pita/bread but does not specify garlic-yogurt or tahini as required core (sauces vary). Pass 87 (2026-12-06): English Wikipedia gives that gloss. It says the roast is Turkish and that the city of origin is disputed. Cuisine stays Turkish. Score stays 4. The gloss is not the disputed part.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Doner kebab, https://en.wikipedia.org/wiki/Doner_kebab"
+    "authenticity_basis": "Wikipedia: Doner kebab, https://en.wikipedia.org/wiki/Doner_kebab",
+    "name_line": "From Turkish döner, rotating, and kebap."
   },
   {
     "id": "dorayaki",
@@ -15473,7 +15474,9 @@
   {
     "id": "egg-drop-soup",
     "name": "Egg drop soup",
-    "name_variations": [],
+    "name_variations": [
+      "Egg flower soup"
+    ],
     "description": "Egg drop soup — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Chinese",
     "category": "soup",
@@ -15524,10 +15527,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: Egg drop soup, https://en.wikipedia.org/wiki/Egg_drop_soup. The dish's own page calls it a Chinese soup.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: Egg drop soup, https://en.wikipedia.org/wiki/Egg_drop_soup. The dish's own page calls it a Chinese soup. Pass 87 (2026-12-06): English Wikipedia gives that Chinese name and names China. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Egg drop soup, https://en.wikipedia.org/wiki/Egg_drop_soup. The dish's own page calls it a Chinese soup."
+    "authenticity_basis": "Wikipedia: Egg drop soup, https://en.wikipedia.org/wiki/Egg_drop_soup. The dish's own page calls it a Chinese soup.",
+    "name_line": "Known in Chinese as dànhuātāng, egg flower soup."
   },
   {
     "id": "egg-tart",
@@ -15616,10 +15620,11 @@
         "note": "Opened page. A tart found in Cantonese cuisine, an outer pastry crust filled with egg custard, derived from the English custard tart and Portuguese pastel de nata. Infobox: type tart, course snack, place of origin Guangzhou, China, main ingredients flour, butter, sugar, egg, custard, and milk. The shell may be a shortbread-type crust or puff pastry made from butter, lard, or vegetable shortening. Custard flavour variations named: chocolate, green tea, or bird's nest."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Cantonese because the lead says Cantonese cuisine; place of origin is Guangzhou, China. Category snack from the infobox course; the type is tart. Infobox main ingredients are flour, butter, sugar, egg, custard, and milk. Sugar stays in core_add because it is a named main ingredient, not a pantry seasoning. Lard and vegetable shortening are alternatives to butter for the puff-pastry shell. Chocolate, green tea, and bird's nest are flavour variations. The Macau-style pastel de nata is described as a different variety and its caramelized top was not added. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine recorded as Cantonese because the lead says Cantonese cuisine; place of origin is Guangzhou, China. Category snack from the infobox course; the type is tart. Infobox main ingredients are flour, butter, sugar, egg, custard, and milk. Sugar stays in core_add because it is a named main ingredient, not a pantry seasoning. Lard and vegetable shortening are alternatives to butter for the puff-pastry shell. Chocolate, green tea, and bird's nest are flavour variations. The Macau-style pastel de nata is described as a different variety and its caramelized top was not added. Article year unstated. Pass 87 (2026-12-06): English Wikipedia gives that gloss and says the tart comes from Guangzhou, from the English custard tart and the Portuguese pastel de nata. Hong Kong and Macau styles are noted. Cuisine stays Cantonese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Egg tart, https://en.wikipedia.org/wiki/Egg_tart"
+    "authenticity_basis": "Wikipedia: Egg tart, https://en.wikipedia.org/wiki/Egg_tart",
+    "name_line": "Cantonese daahn tāat, literally egg tart."
   },
   {
     "id": "egusi-soup",
@@ -15747,10 +15752,11 @@
         "note": "Opened page. A German dish of corned ham hock, usually cured and slightly boiled. Usually sold already cured and sometimes smoked. Berlin serves it with pease pudding. In Franconia it is commonly served with mashed potatoes or sauerkraut. In Austria it is served with horseradish and mustard instead. A caption shows corned Eisbein with sauerkraut. Southern Germany usually roasts it and calls that preparation Schweinshaxe."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine German because the page calls it a German dish. It also names related servings in Austria, Brazil, Poland, Sweden, and Switzerland, which were not used to replace that cuisine word. Category null: the page says dish, not soup or stew. The dish itself is corned ham hock. Pease pudding, mashed potatoes, sauerkraut, horseradish, and mustard are regional accompaniments, so they are optional_add. Sometimes smoked is a cure of the same hock, not a second ingredient. Schweinshaxe is the southern name for the roasted preparation, not an added ingredient. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine German because the page calls it a German dish. It also names related servings in Austria, Brazil, Poland, Sweden, and Switzerland, which were not used to replace that cuisine word. Category null: the page says dish, not soup or stew. The dish itself is corned ham hock. Pease pudding, mashed potatoes, sauerkraut, horseradish, and mustard are regional accompaniments, so they are optional_add. Sometimes smoked is a cure of the same hock, not a second ingredient. Schweinshaxe is the southern name for the roasted preparation, not an added ingredient. Article year unstated. Pass 87 (2026-12-06): English Wikipedia gives that derivation and calls it primarily German, with versions in other countries. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eisbein, https://en.wikipedia.org/wiki/Eisbein"
+    "authenticity_basis": "Wikipedia: Eisbein, https://en.wikipedia.org/wiki/Eisbein",
+    "name_line": "From German īsbēn, through Latin ischia, a ham hock."
   },
   {
     "id": "elote",
@@ -15871,10 +15877,11 @@
         "note": "Opened the Elote name, which resolves to the Elote section of Corn on the cob. In Mexico and most of Central America an ear of corn is called elote. In El Salvador, Mexico, and US border states it is eaten sweet or salty, most commonly boiled in water with seasonings such as tequesquite, epazote, or pericón (Santa Maria herb), and served with condiments such as butter, mayonnaise, and grated Cotija cheese; in Mexico, also chili powder, lemon juice, and salt. Elotes locos add mayonnaise, sweet and sour sauce, ketchup, and mustard. Street toppings named: sour cream, mayonnaise, liquid cheese, chile powder, grated cheese, or butter. Grilled elotes are splashed with salt water; Central American grilled elote is seasoned with lime juice and salt."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. There is no standalone Elote article. The exact name redirects to the Elote section of Corn on the cob, and only that section was used. Cuisine left null: the section names Mexico, most of Central America, El Salvador, and US border states. The parent infobox course was not applied, so category is null. Corn is the ear itself. Seasonings and toppings are introduced with such as, or as the elotes locos and street or grilled variants, so they are optional_add rather than one required set. Salt and water are named (boiling water, salt, salt water) and are pantry_add. Pericón is the page's name for Santa Maria herb. Chile powder was recorded once as chili powder. Peruvian choclo con queso and other non-elote corn preparations on the same article were not added. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. There is no standalone Elote article. The exact name redirects to the Elote section of Corn on the cob, and only that section was used. Cuisine left null: the section names Mexico, most of Central America, El Salvador, and US border states. The parent infobox course was not applied, so category is null. Corn is the ear itself. Seasonings and toppings are introduced with such as, or as the elotes locos and street or grilled variants, so they are optional_add rather than one required set. Salt and water are named (boiling water, salt, salt water) and are pantry_add. Pericón is the page's name for Santa Maria herb. Chile powder was recorded once as chili powder. Peruvian choclo con queso and other non-elote corn preparations on the same article were not added. Article year unstated. Pass 87 (2026-12-06): The opened page is Corn on the cob, not an elote article, so the score stays 2. That page does give the Nahuatl gloss and names Mexico. Cuisine stays Mexican.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob#Elote. Score set to 2: the opened page is 'Corn on the cob', which is not an article about Elote."
+    "authenticity_basis": "Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob Wikipedia: Corn on the cob, https://en.wikipedia.org/wiki/Corn_on_the_cob#Elote. Score set to 2: the opened page is 'Corn on the cob', which is not an article about Elote.",
+    "name_line": "From Nahuatl elotitutl, tender cob."
   },
   {
     "id": "empanada",
