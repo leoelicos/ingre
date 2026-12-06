@@ -29771,15 +29771,18 @@
         "note": "Place of origin Russia. The infobox main ingredients and the modern-recipe sentence do not match on whether eggs and meat are required; both wordings are kept in the note."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Olivier salad': place of origin Russia; described as a salad and a zakuski. Infobox main ingredients: potatoes, vegetables, eggs, meat, mayonnaise. The modern-recipe sentence says it is usually made with diced boiled potatoes, carrots, and brined dill pickles (or cucumber), together with optional eggs, vegetable or fruit ingredients such as green peas, celeriac, onions and apples, optional meat ingredients such as diced boiled chicken, cured sausage, ham, or hot dogs, with salt, pepper and mustard sometimes added, and dressed with mayonnaise. Eggs and meat are main ingredients in the infobox and optional in that sentence. No article year is printed. Folded in Russian salad (russian-salad) on 2026-12-05: the same dish on the same page. Folded in Sałatka jarzynowa (sa-atka-jarzynowa) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Olivier salad': place of origin Russia; described as a salad and a zakuski. Infobox main ingredients: potatoes, vegetables, eggs, meat, mayonnaise. The modern-recipe sentence says it is usually made with diced boiled potatoes, carrots, and brined dill pickles (or cucumber), together with optional eggs, vegetable or fruit ingredients such as green peas, celeriac, onions and apples, optional meat ingredients such as diced boiled chicken, cured sausage, ham, or hot dogs, with salt, pepper and mustard sometimes added, and dressed with mayonnaise. Eggs and meat are main ingredients in the infobox and optional in that sentence. No article year is printed. Folded in Russian salad (russian-salad) on 2026-12-05: the same dish on the same page. Folded in Sałatka jarzynowa (sa-atka-jarzynowa) on 2026-12-05: the same dish on the same page. Pass 98 (2026-12-06): English Wikipedia says he made it at the Hermitage in Moscow in the 1860s, and that he was French and Belgian. The page still places the salad in Russia. Cuisine stays Russian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Olivier salad, https://en.wikipedia.org/wiki/Olivier_salad"
+    "authenticity_basis": "Wikipedia: Olivier salad, https://en.wikipedia.org/wiki/Olivier_salad",
+    "name_line": "Named for Lucien Olivier."
   },
   {
     "id": "onigiri",
     "name": "Onigiri",
-    "name_variations": [],
+    "name_variations": [
+      "Omusubi"
+    ],
     "description": "Onigiri — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Japanese",
     "category": "main",
@@ -29996,15 +29999,18 @@
         "note": "Infobox associated cuisine is Japanese and main ingredient is japonica rice. Type is Rice balls and course is blank. No author or article year is printed. Historical dates are origin claims, not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 98 (2026-12-06): English Wikipedia gives that gloss and names Japan. Omusubi added as a name the page uses. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Onigiri, https://en.wikipedia.org/wiki/Onigiri"
+    "authenticity_basis": "Wikipedia: Onigiri, https://en.wikipedia.org/wiki/Onigiri",
+    "name_line": "From nigiru, to press into shape."
   },
   {
     "id": "onion-soup",
     "name": "Onion soup",
-    "name_variations": [],
+    "name_variations": [
+      "Soupe à l'oignon"
+    ],
     "description": "Onion soup — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Unspecified",
     "category": "soup",
@@ -30041,7 +30047,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 98 (2026-12-06): English Wikipedia names France, Germany, Italy and the Middle East. Soupe à l'oignon added as a name the page uses. No single cuisine, so cuisine stays Unspecified. Score stays 3. No name etymology.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Onion soup, https://en.wikipedia.org/wiki/Onion_soup"
@@ -30127,10 +30133,11 @@
         "note": "Origin United States, New Orleans. The page says the original sauce is secret. The descriptive sauce (butter, parsley, other green herbs, bread crumbs) is separated from a 1986 laboratory analysis and from additions the page calls non-traditional."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Oysters Rockefeller': origin United States, New Orleans; described as an hors d'oeuvre or entrée. The page says the dish is oysters on the half-shell topped with a rich sauce of butter, parsley and other green herbs, and bread crumbs, then baked or broiled, with lemon wedges as the typical garnish. It says the original sauce recipe is a secret and that it includes a purée of green vegetables that may include spinach, which Antoine's chefs have denied. A 1986 laboratory analysis by William Poundstone is reported as finding parsley, puréed and strained celery, scallions or chives, olive oil, and capers. Diced oysters are called a contemporary adaptation, and diced bacon a non-traditional topping. 1986 is the year of that analysis on the page, not a publication year of the article. No article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Oysters Rockefeller': origin United States, New Orleans; described as an hors d'oeuvre or entrée. The page says the dish is oysters on the half-shell topped with a rich sauce of butter, parsley and other green herbs, and bread crumbs, then baked or broiled, with lemon wedges as the typical garnish. It says the original sauce recipe is a secret and that it includes a purée of green vegetables that may include spinach, which Antoine's chefs have denied. A 1986 laboratory analysis by William Poundstone is reported as finding parsley, puréed and strained celery, scallions or chives, olive oil, and capers. Diced oysters are called a contemporary adaptation, and diced bacon a non-traditional topping. 1986 is the year of that analysis on the page, not a publication year of the article. No article year is printed. Pass 98 (2026-12-06): English Wikipedia says Jules Alciatore made it at Antoine's in New Orleans in 1889. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oysters Rockefeller, https://en.wikipedia.org/wiki/Oysters_Rockefeller"
+    "authenticity_basis": "Wikipedia: Oysters Rockefeller, https://en.wikipedia.org/wiki/Oysters_Rockefeller",
+    "name_line": "Named for John D. Rockefeller, for the richness."
   },
   {
     "id": "pabellon",
@@ -30157,7 +30164,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. The English Wikipedia title Pabellón is a disambiguation of places, sports arenas, and one food link to Pabellón criollo. That linked article is the page for the full name, not a page titled Pabellón. No URL was recorded. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Pabellón, https://en.wikipedia.org/wiki/Pabell%C3%B3n. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. No page about this exact dish. The English Wikipedia title Pabellón is a disambiguation of places, sports arenas, and one food link to Pabellón criollo. That linked article is the page for the full name, not a page titled Pabellón. No URL was recorded. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Pabellón, https://en.wikipedia.org/wiki/Pabell%C3%B3n. The dish is named only on a list page, not in an article of its own. Pass 98 (2026-12-06): The opened Pabellón page describes the Venezuelan dish, but the dish article used here is Pabellón criollo. Score stays 2. No separate name etymology, so no name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Pabellón, https://en.wikipedia.org/wiki/Pabell%C3%B3n. The dish is named only on a list page, not in an article of its own."
@@ -30165,7 +30172,10 @@
   {
     "id": "pabellon-criollo",
     "name": "Pabellón criollo",
-    "name_variations": [],
+    "name_variations": [
+      "Pabellón con barandas",
+      "Pabellón a caballo"
+    ],
     "description": "Pabellón criollo — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "Venezuelan",
     "category": "main",
@@ -30250,7 +30260,7 @@
         "note": "Short description is Traditional Venezuelan rice and bean dish. Infobox associated cuisine is Venezuelan cuisine and course is Meal. A 2019 heritage declaration is not an article year. No author is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 98 (2026-12-06): English Wikipedia calls it the national dish of Venezuela and gives no name etymology, so no name line. Two names the page uses were added. Cuisine stays Venezuelan. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pabellón criollo, https://en.wikipedia.org/wiki/Pabell%C3%B3n_criollo"
@@ -30459,7 +30469,9 @@
   {
     "id": "pain-au-chocolat",
     "name": "Pain au chocolat",
-    "name_variations": [],
+    "name_variations": [
+      "Chocolatine"
+    ],
     "description": "Pain au chocolat — in the traditional-world catalogue, with no specific publication named.",
     "cuisine": "French",
     "category": "pastry",
@@ -30516,10 +30528,11 @@
         "note": "Short description is French viennoiserie. Infobox place of origin is France, type is Viennoiserie, and course is blank. Main ingredients are yeast-leavened dough and chocolate. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 98 (2026-12-06): English Wikipedia gives that gloss and names France. Chocolatine added as a name the page uses in southwestern France and Quebec. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pain au chocolat, https://en.wikipedia.org/wiki/Pain_au_chocolat"
+    "authenticity_basis": "Wikipedia: Pain au chocolat, https://en.wikipedia.org/wiki/Pain_au_chocolat",
+    "name_line": "Literally chocolate bread."
   },
   {
     "id": "palak-paneer",
@@ -30604,7 +30617,7 @@
         "note": "The page says the dish is from the Indian subcontinent and is paneer or chhena in puréed spinach. Onions are in the infobox. Salt, cream, butter, and ghee are not named."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Palak paneer': a dish from the Indian subcontinent consisting of chhena or paneer in a thick paste of puréed spinach, called palak. Course: main. Infobox main ingredients: spinach, paneer/chhena, onions. The page says the purée is mixed with sautéed tomatoes and onions, and that palak paneer is typically spiced with ginger, garlic, tomatoes, garam masala, turmeric, chili powder, and cumin. It also says it can be served with onions on the side. Salt, cream, butter, and ghee are not named on the page. No article year is printed.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia 'Palak paneer': a dish from the Indian subcontinent consisting of chhena or paneer in a thick paste of puréed spinach, called palak. Course: main. Infobox main ingredients: spinach, paneer/chhena, onions. The page says the purée is mixed with sautéed tomatoes and onions, and that palak paneer is typically spiced with ginger, garlic, tomatoes, garam masala, turmeric, chili powder, and cumin. It also says it can be served with onions on the side. Salt, cream, butter, and ghee are not named on the page. No article year is printed. Pass 98 (2026-12-06): English Wikipedia names India and gives no word gloss in the text that was read, so no name line. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Palak paneer, https://en.wikipedia.org/wiki/Palak_paneer"
