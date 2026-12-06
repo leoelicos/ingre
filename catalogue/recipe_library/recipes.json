@@ -7795,10 +7795,11 @@
         "note": "The page calls it an Indian South African fast food dish and places it in South African cuisine. Categories include Street food. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The page says bunny chow is an Indian South African fast food dish of a hollowed-out loaf of white bread filled with curry, with salad on the side, from Durban. Common curry fillings are mutton or lamb, chicken, trotters and beans, and beans; the original version was vegetarian. Other fillings include chips with curry gravy, fried sausage, cheese, eggs, and polony. The side salad is grated carrot, chilli, and onion, and sambals are chopped tomatoes, onions, and green chillies with white vinegar. Indian pickles such as mango, lime or lemon, and vegetable pickle are also served.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The page says bunny chow is an Indian South African fast food dish of a hollowed-out loaf of white bread filled with curry, with salad on the side, from Durban. Common curry fillings are mutton or lamb, chicken, trotters and beans, and beans; the original version was vegetarian. Other fillings include chips with curry gravy, fried sausage, cheese, eggs, and polony. The side salad is grated carrot, chilli, and onion, and sambals are chopped tomatoes, onions, and green chillies with white vinegar. Indian pickles such as mango, lime or lemon, and vegetable pickle are also served. Pass 82 (2026-12-06): English Wikipedia gives a Durban Gujarati account and an apartheid-era caddies account. Neither is adopted. Cuisine stays South African. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bunny chow, https://en.wikipedia.org/wiki/Bunny_chow"
+    "authenticity_basis": "Wikipedia: Bunny chow, https://en.wikipedia.org/wiki/Bunny_chow",
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "burrito",
@@ -8233,7 +8234,7 @@
     "name": "Caesar salad",
     "name_variations": [],
     "description": "Caesar salad — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Mexican",
     "category": "salad",
     "core_ingredients": [
       {
@@ -8322,10 +8323,11 @@
         "note": "Lead: a green salad of romaine lettuce and croutons commonly dressed with lemon juice (or lime juice), olive oil, eggs, Worcestershire sauce, anchovies, garlic, Dijon mustard, Parmesan and black pepper. Infobox: Course hors d'oeuvre and multicourse meal; Place of origin Mexico; Region or state Tijuana, Baja California; Created by Caesar Cardini; Invented 1924; Main ingredients romaine lettuce, croutons, Parmesan cheese, lemon juice, olive oil, egg yolks, Worcestershire sauce, anchovies, (optionally) Dijon mustard, black pepper. A dressing list on the page also includes crushed garlic, salt, whole eggs or egg yolks, and croutons. Julia Child's account of a 1920s Caesar's salad, as told here, used whole romaine, olive oil, salt, pepper, lemon juice, Worcestershire, coddled eggs, Parmesan, and croutons made with garlic-infused oil, and did not include anchovies in that account. Cardini's daughter and several other sources, as reported here, say the original used only Worcestershire sauce, not anchovies, mustard or herbs. The page says contemporary recipes typically include anchovies. The original Caesar's in Tijuana uses lime juice in its current recipe; most modern recipes use lemon juice or vinegar. Variations include grilled chicken or bacon, or omitting anchovies and eggs. No associated-cuisine field, no page author, and no publication year of the article are printed. 1924 is the invention year on the infobox, not a source year. Worcestershire sauce has no matching id and was not added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. It is a salad. Cuisine is null: place of origin is Mexico (Tijuana, Caesar Cardini, invented 1924) and Cardini is described as an Italian immigrant, but the page does not name a cuisine. Catalogue already had romaine, crouton, parmesan, anchovy, garlic, egg, lemon, and generic oil. The page specifies olive oil, which was added; generic oil was left. Dijon is marked optional in the infobox even though the lead lists it among the common dressing. Egg yolks are the infobox form; the page also allows whole eggs, so egg-yolk is optional beside the existing egg. Lime and vinegar are the page's alternatives to lemon juice. Salt and black pepper are on the dressing list. Worcestershire is a main ingredient on the page, and the original-recipe claim reported here uses Worcestershire rather than anchovies, mustard or herbs; anchovy was not removed. Chicken and bacon are named only as variations. No quantities copied.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. It is a salad. Cuisine is null: place of origin is Mexico (Tijuana, Caesar Cardini, invented 1924) and Cardini is described as an Italian immigrant, but the page does not name a cuisine. Catalogue already had romaine, crouton, parmesan, anchovy, garlic, egg, lemon, and generic oil. The page specifies olive oil, which was added; generic oil was left. Dijon is marked optional in the infobox even though the lead lists it among the common dressing. Egg yolks are the infobox form; the page also allows whole eggs, so egg-yolk is optional beside the existing egg. Lime and vinegar are the page's alternatives to lemon juice. Salt and black pepper are on the dressing list. Worcestershire is a main ingredient on the page, and the original-recipe claim reported here uses Worcestershire rather than anchovies, mustard or herbs; anchovy was not removed. Chicken and bacon are named only as variations. No quantities copied. Pass 82 (2026-12-06): Cuisine was Unspecified. Set to Mexican because the page places it in Tijuana. Score 3 to 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dressing.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Caesar salad, https://en.wikipedia.org/wiki/Caesar_salad"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Caesar salad, https://en.wikipedia.org/wiki/Caesar_salad. Own article opened. It places the salad in Tijuana in 1924 and names Caesar Cardini. Other accounts are noted on the page. Score 4.",
+    "name_line": "Named for Caesar Cardini, who made it in Tijuana in 1924."
   },
   {
     "id": "caipirinha",
@@ -8447,7 +8449,7 @@
     "name": "California maki",
     "name_variations": [],
     "description": "California maki — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -8496,10 +8498,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on California maki."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 82 (2026-12-06): Cuisine was Japanese. Set to Unspecified because the page names the United States and Canada and calls it a North American invention. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: California roll, https://en.wikipedia.org/wiki/California_roll"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: California roll, https://en.wikipedia.org/wiki/California_roll. Own article opened. Creator disputed between Los Angeles and Vancouver. Not a Japanese dish. Score 3.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "callaloo",
@@ -8672,10 +8675,11 @@
         "note": "Opened page. Place of origin Italy. Cannelloni are an egg-based stuffed pasta in Italian cuisine. Infobox main ingredients are wheat flour (durum) and water. Popular stuffings are spinach and ricotta or minced beef, typically covered with tomato sauce. No article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Italian from place of origin and the phrase Italian cuisine. The page also describes Catalan canelons; that version was not given a separate ingredient list. Category null: the infobox type is pasta and no course is stated. Durum wheat flour and water are the infobox main ingredients; water is pantry. Egg is recorded because the lead calls the pasta egg-based. Tomato sauce is the typical covering. Spinach and ricotta, or minced beef, are the popular alternative stuffings. Article year unstated.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Italian from place of origin and the phrase Italian cuisine. The page also describes Catalan canelons; that version was not given a separate ingredient list. Category null: the infobox type is pasta and no course is stated. Durum wheat flour and water are the infobox main ingredients; water is pantry. Egg is recorded because the lead calls the pasta egg-based. Tomato sauce is the typical covering. Spinach and ricotta, or minced beef, are the popular alternative stuffings. Article year unstated. Pass 82 (2026-12-06): English Wikipedia gives that gloss and names Italy. The page describes a stuffed pasta that is served as a dish, so it is kept. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cannelloni, https://en.wikipedia.org/wiki/Cannelloni"
+    "authenticity_basis": "Wikipedia: Cannelloni, https://en.wikipedia.org/wiki/Cannelloni",
+    "name_line": "Italian for large reeds."
   },
   {
     "id": "cappuccino",
@@ -8862,10 +8866,11 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Italian and category salad are the page's own words. In Italy it is often an antipasto without vinegar, and sometimes with pepper and olives; the Dish section includes pepper in the simplest plate, so pepper is recorded with salt as seasoning. Balsamic vinegar is the lead's alternative to olive oil; the page says Italian preparations omit vinegar. Oregano is included at times; olives, chili peppers, and garlic may be added, particularly at home. By the 1990s oregano and a domesticated arugula were popular inclusions. Cuore di bue tomatoes, fior di latte, and buffalo mozzarella are named as preferred local forms of tomato and mozzarella, not separate ingredients. Sandwiches, sauces, pizza, and empanadas are other uses of the components, not the salad. Dates on the page are historical, not an article year. No author is named. Folded in Insalata caprese (insalata-caprese) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Salade caprese (salade-caprese): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Ensalada caprese (ensalada-caprese): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Caprese (caprese): the same dish under another language's title.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Italian and category salad are the page's own words. In Italy it is often an antipasto without vinegar, and sometimes with pepper and olives; the Dish section includes pepper in the simplest plate, so pepper is recorded with salt as seasoning. Balsamic vinegar is the lead's alternative to olive oil; the page says Italian preparations omit vinegar. Oregano is included at times; olives, chili peppers, and garlic may be added, particularly at home. By the 1990s oregano and a domesticated arugula were popular inclusions. Cuore di bue tomatoes, fior di latte, and buffalo mozzarella are named as preferred local forms of tomato and mozzarella, not separate ingredients. Sandwiches, sauces, pizza, and empanadas are other uses of the components, not the salad. Dates on the page are historical, not an article year. No author is named. Folded in Insalata caprese (insalata-caprese) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Salade caprese (salade-caprese): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Ensalada caprese (ensalada-caprese): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Caprese (caprese): the same dish under another language's title. Pass 82 (2026-12-06): English Wikipedia states that and names Italy. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Caprese salad, https://en.wikipedia.org/wiki/Caprese_salad"
+    "authenticity_basis": "Wikipedia: Caprese salad, https://en.wikipedia.org/wiki/Caprese_salad",
+    "name_line": "Named for the island of Capri."
   },
   {
     "id": "carpaccio",
@@ -8978,10 +8983,11 @@
         "note": "Opened the Italian Wikipedia page Carpaccio (gastronomia). The original recipe is thin slices of raw beef dressed with oil, salt, and pepper, which may be served with Parmesan shavings or other ingredients, and Cipriani's universal sauce of mayonnaise and cream."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Italian from place of origin Italy. Category appetizer from course antipasto and the lead's appetiser. Horse is an infobox main-ingredient example and is not in the lead's parenthetical list; salmon and tuna are in the lead and not in the infobox. White truffle and Parmesan are the original beef alternatives. Vinegar is the later alternative to lemon. Salt and ground pepper are named only for that later extended form. A Warsaw photo caption mentions cheese, olives, and greens; olives and greens are not copied because they are only that caption. The page says the dish was invented in 1950; that is not an article year. No article author is shown. Folded in Carpaccio di manzo (carpaccio-di-manzo) on 2026-12-05: the same dish on the same page. Folded in Carpaccio (gastronomia) (carpaccio-gastronomia) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Italian from place of origin Italy. Category appetizer from course antipasto and the lead's appetiser. Horse is an infobox main-ingredient example and is not in the lead's parenthetical list; salmon and tuna are in the lead and not in the infobox. White truffle and Parmesan are the original beef alternatives. Vinegar is the later alternative to lemon. Salt and ground pepper are named only for that later extended form. A Warsaw photo caption mentions cheese, olives, and greens; olives and greens are not copied because they are only that caption. The page says the dish was invented in 1950; that is not an article year. No article author is shown. Folded in Carpaccio di manzo (carpaccio-di-manzo) on 2026-12-05: the same dish on the same page. Folded in Carpaccio (gastronomia) (carpaccio-gastronomia) on 2026-12-05: the same dish on the same page. Pass 82 (2026-12-06): English Wikipedia says Giuseppe Cipriani named it at Harry's Bar in Venice in 1950. Cuisine stays Italian. Score stays 5.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 5,
-    "authenticity_basis": "Italian Wikipedia: Carpaccio (gastronomia), https://it.wikipedia.org/wiki/Carpaccio_(gastronomia). The dish's own page in its own language."
+    "authenticity_basis": "Italian Wikipedia: Carpaccio (gastronomia), https://it.wikipedia.org/wiki/Carpaccio_(gastronomia). The dish's own page in its own language.",
+    "name_line": "Named for the painter Vittore Carpaccio."
   },
   {
     "id": "caruru",
@@ -9138,10 +9144,11 @@
         "note": "Opened page. A casado is a Costa Rican meal with rice, black beans, plantains, salad, a tortilla, and an optional protein source such as chicken, beef, pork, fish, and other ingredients."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Costa Rican is stated. No dish-type word beyond meal is given, so category is null. Chicken, beef, pork, and fish are the named optional proteins. The page also says other ingredients and does not name them. The short description is Costa Rican meal. Cited works include a 2018 Tico Times article and books dated 2000 and 2020; those are citation dates, not an article year. No article author is shown.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Cuisine Costa Rican is stated. No dish-type word beyond meal is given, so category is null. Chicken, beef, pork, and fish are the named optional proteins. The page also says other ingredients and does not name them. The short description is Costa Rican meal. Cited works include a 2018 Tico Times article and books dated 2000 and 2020; those are citation dates, not an article year. No article author is shown. Pass 82 (2026-12-06): English Wikipedia names Costa Rica and offers two explanations. Cuisine stays Costa Rican. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: chimichurri.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Casado, https://en.wikipedia.org/wiki/Casado"
+    "authenticity_basis": "Wikipedia: Casado, https://en.wikipedia.org/wiki/Casado",
+    "name_line": "Spanish for married. The page does not choose an explanation."
   },
   {
     "id": "cashew-chicken-2",
