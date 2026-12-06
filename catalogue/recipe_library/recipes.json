@@ -25851,7 +25851,7 @@
     "name": "Masala chai",
     "name_variations": [],
     "description": "Masala chai — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Indian",
+    "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [
       {
@@ -25947,10 +25947,11 @@
         "note": "The infobox course is Drink. Associated cuisine lists Indian, Pakistani, and Bangladeshi, so no single cuisine was recorded. The short description says Flavoured Indian tea. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 95 (2026-12-06): Cuisine was Indian. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Masala chai, https://en.wikipedia.org/wiki/Masala_chai"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Masala chai, https://en.wikipedia.org/wiki/Masala_chai. Own article opened. It names India, Pakistan and Bangladesh. Score 3.",
+    "name_line": "Literally mixed-spice tea."
   },
   {
     "id": "masala-dosa",
@@ -26031,10 +26032,11 @@
         "note": "The short description is Variant of South Indian food dosa. The lead calls it a popular breakfast item in South India. The infobox region is South India. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 95 (2026-12-06): English Wikipedia gives that gloss and places the dosa in South India. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Masala dosa, https://en.wikipedia.org/wiki/Masala_dosa"
+    "authenticity_basis": "Wikipedia: Masala dosa, https://en.wikipedia.org/wiki/Masala_dosa",
+    "name_line": "Masala is the spiced filling."
   },
   {
     "id": "massaman-curry",
@@ -26079,17 +26081,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 95 (2026-12-06): English Wikipedia gives that gloss and names Thailand. Cuisine stays Thai. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: massaman.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Massaman curry, https://en.wikipedia.org/wiki/Massaman_curry"
+    "authenticity_basis": "Wikipedia: Massaman curry, https://en.wikipedia.org/wiki/Massaman_curry",
+    "name_line": "From Persian mosalmān, Muslim."
   },
   {
     "id": "matcha",
     "name": "Matcha",
     "name_variations": [],
     "description": "Matcha — in the traditional-world catalogue, with no specific publication named.",
-    "cuisine": "Unspecified",
+    "cuisine": "Japanese",
     "category": "drink",
     "core_ingredients": [
       {
@@ -26135,10 +26138,11 @@
         "note": "The infobox type is Green tea. Origin lists China for powdered tea and Japan for modern matcha, so no single cuisine was recorded. A hatnote points to Matcha latte as a separate drink page; that page was not used. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 95 (2026-12-06): Cuisine was Unspecified. Set to Japanese. Score 3 to 4. The page describes the powder drunk in hot water, so the record is kept.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Matcha, https://en.wikipedia.org/wiki/Matcha"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Matcha, https://en.wikipedia.org/wiki/Matcha. Own article opened. The gloss is stated and the page names Japan. Score 4.",
+    "name_line": "Japanese for fine powder tea."
   },
   {
     "id": "matcha-latte",
@@ -26237,10 +26241,11 @@
         "note": "Short description is Matcha-flavoured milk drink. Infobox type is Beverage (hot and iced), place of origin is Japan, and associated cuisine is Japanese cuisine. Main ingredients are matcha and milk. The infobox year field is blank. A June 2025 date template is not an article year. No author is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 95 (2026-12-06): English Wikipedia gives that and names Japan. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Matcha latte, https://en.wikipedia.org/wiki/Matcha_latte"
+    "authenticity_basis": "Wikipedia: Matcha latte, https://en.wikipedia.org/wiki/Matcha_latte",
+    "name_line": "Matcha is the powdered tea. Latte is the English for the milk drink."
   },
   {
     "id": "meze",
@@ -26389,10 +26394,11 @@
         "note": "Short description is Mexican drink made with beer, lime juice, assorted sauces, and spices. Infobox base is beer, served in a chilled salt-rimmed glass, garnish lime. It is filed under cocktails, but the lead calls it a drink. No author or article year is printed. A January 2023 date template is not a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 95 (2026-12-06): English Wikipedia gives a Michel Ésper account and a mi chela helada account. Neither is adopted. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Michelada, https://en.wikipedia.org/wiki/Michelada"
+    "authenticity_basis": "Wikipedia: Michelada, https://en.wikipedia.org/wiki/Michelada",
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "mie-goreng",
@@ -26591,10 +26597,11 @@
         "note": "Short description is Argentine originated South American breaded cutlet dish. Infobox type is Breaded cutlet and course is blank. Associated cuisine is Latin American cuisine, especially that of Argentina. No author or article year is printed. A March 2024 date template is not a publication year. Consumption figures were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 95 (2026-12-06): English Wikipedia gives the gloss and names Argentina, Italy and Austria. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Milanesa, https://en.wikipedia.org/wiki/Milanesa"
+    "authenticity_basis": "Wikipedia: Milanesa, https://en.wikipedia.org/wiki/Milanesa",
+    "name_line": "Spanish for Milanese. The origin is disputed."
   },
   {
     "id": "milanesa-napolitana",
@@ -26834,10 +26841,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: Milkshake, https://en.wikipedia.org/wiki/Milkshake. The dish's own page says milkshakes originated in the United States.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Correction 2026-12-05: score 3 to 4. Wikipedia: Milkshake, https://en.wikipedia.org/wiki/Milkshake. The dish's own page says milkshakes originated in the United States. Pass 95 (2026-12-06): English Wikipedia states that and says the word later meant the ice-cream drink. It names the United States. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Milkshake, https://en.wikipedia.org/wiki/Milkshake. The dish's own page says milkshakes originated in the United States."
+    "authenticity_basis": "Wikipedia: Milkshake, https://en.wikipedia.org/wiki/Milkshake. The dish's own page says milkshakes originated in the United States.",
+    "name_line": "In print in 1885 for a whiskey drink."
   },
   {
     "id": "mint-chocolate-chip",
