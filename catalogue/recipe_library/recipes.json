@@ -49001,7 +49001,7 @@
         "note": "Zeppola redirects here. Short description is Italian doughnut. Infobox country is Italy and type is doughnut. Main ingredients are dough, powdered sugar, and fried dough. Course is blank. No author or article year is printed. The stated diameter was not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Zeppola (zeppola) on 2026-12-05: the same dish on the same page. Folded in Zeppoli (zeppoli) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Zeppola (zeppola) on 2026-12-05: the same dish on the same page. Folded in Zeppoli (zeppoli) on 2026-12-05: the same dish on the same page. Pass 110 (2026-12-07): English Wikipedia calls them Italian doughnuts eaten for Saint Joseph's Day. Cuisine stays Italian. Score stays 4. No name line.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Zeppole, https://en.wikipedia.org/wiki/Zeppole"
@@ -49009,7 +49009,10 @@
   {
     "id": "adobe-bread",
     "name": "Adobe bread",
-    "name_variations": [],
+    "name_variations": [
+      "Oven bread",
+      "Pueblo bread"
+    ],
     "description": "type of bread typical of the Pueblo peoples of the Southwestern United States, it is often shaped like animals typical of the region. The dough often contains meat, vegetables, seeds, or nuts",
     "cuisine": "American",
     "category": "bread",
@@ -49031,7 +49034,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page places this bread with the Pueblo peoples of the Southwestern United States, and also calls it oven bread and pueblo bread. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Adobe bread, https://en.wikipedia.org/wiki/Adobe_bread"
@@ -49061,10 +49064,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Amish friendship bread, https://en.wikipedia.org/wiki/Amish_friendship_bread, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Amish friendship bread, https://en.wikipedia.org/wiki/Amish_friendship_bread. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Amish friendship bread, https://en.wikipedia.org/wiki/Amish_friendship_bread, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Amish friendship bread, https://en.wikipedia.org/wiki/Amish_friendship_bread. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names no country. The starter is shared from friend to friend. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Amish friendship bread, https://en.wikipedia.org/wiki/Amish_friendship_bread. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Amish friendship bread, https://en.wikipedia.org/wiki/Amish_friendship_bread. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "name_line": "The starter is shared from friend to friend."
   },
   {
     "id": "anadama-bread",
@@ -49091,7 +49095,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it in New England in the United States and gives no name story. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Anadama bread, https://en.wikipedia.org/wiki/Anadama_bread"
@@ -49121,7 +49125,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Banana bread, https://en.wikipedia.org/wiki/Banana_bread, which says: it names North America and France; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Banana bread, https://en.wikipedia.org/wiki/Banana_bread. The dish's own page was opened. It names North America and France, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Banana bread, https://en.wikipedia.org/wiki/Banana_bread, which says: it names North America and France; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Banana bread, https://en.wikipedia.org/wiki/Banana_bread. The dish's own page was opened. It names North America and France, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names North America and France. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Banana bread, https://en.wikipedia.org/wiki/Banana_bread. The dish's own page was opened. It names North America and France, so no single cuisine is stated and the score is 3."
@@ -49129,7 +49133,9 @@
   {
     "id": "beaten-biscuit",
     "name": "Beaten biscuit",
-    "name_variations": [],
+    "name_variations": [
+      "Sea biscuit"
+    ],
     "description": "Southern food from the United States, dating from the 19th century. They differ from regular American soft-dough biscuits in that they are more like hardtack. In New England they are called \"sea biscuits\", as they were staples aboard whaling ships",
     "cuisine": "American",
     "category": "bread",
@@ -49151,7 +49157,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead associates it with the Southern United States and Maryland, and says New England calls it a sea biscuit. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Beaten biscuit, https://en.wikipedia.org/wiki/Beaten_biscuit"
@@ -49192,7 +49198,7 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): English Wikipedia is the general brown-bread page. It names Canada, the United Kingdom, Ireland, South Africa, New England, and the Maritimes. That limit is noted. Score stays 5 on Fannie Farmer. Cuisine stays American. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Brown bread, https://en.wikipedia.org/wiki/Brown_bread"
@@ -49253,10 +49259,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page says the origin is unknown and offers Northern Minnesota or Madeline Island, Wisconsin. Neither story is picked. Both are in the United States. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cranberry wild rice bread, https://en.wikipedia.org/wiki/Cranberry_wild_rice_bread"
+    "authenticity_basis": "Wikipedia: Cranberry wild rice bread, https://en.wikipedia.org/wiki/Cranberry_wild_rice_bread",
+    "name_line": "The origin is unknown."
   },
   {
     "id": "cuban-bread",
@@ -49283,10 +49290,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page says it originated in Tampa's Cuban immigrant communities and is Cuban-American, not a bread of Cuba. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cuban bread, https://en.wikipedia.org/wiki/Cuban_bread"
+    "authenticity_basis": "Wikipedia: Cuban bread, https://en.wikipedia.org/wiki/Cuban_bread",
+    "name_line": "Originated in Tampa's Cuban immigrant communities, not in Cuba."
   },
   {
     "id": "frybread",
@@ -49313,7 +49321,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Frybread, https://en.wikipedia.org/wiki/Frybread, which says: it calls it a dish of the indigenous peoples of North America, a region of more than one country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Frybread, https://en.wikipedia.org/wiki/Frybread. The dish's own page was opened. It calls it a dish of the indigenous peoples of North America, a region of more than one country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Frybread, https://en.wikipedia.org/wiki/Frybread, which says: it calls it a dish of the indigenous peoples of North America, a region of more than one country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Frybread, https://en.wikipedia.org/wiki/Frybread. The dish's own page was opened. It calls it a dish of the indigenous peoples of North America, a region of more than one country, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names the indigenous peoples of North America and no one country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Frybread, https://en.wikipedia.org/wiki/Frybread. The dish's own page was opened. It calls it a dish of the indigenous peoples of North America, a region of more than one country, so no single cuisine is stated and the score is 3."
@@ -49343,7 +49351,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places them in New York City and says they were developed in Brooklyn in the 1940s. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Garlic knot, https://en.wikipedia.org/wiki/Garlic_knot"
@@ -49384,17 +49392,18 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page names the bread for Sylvester Graham. Cuisine stays American. Score stays 5 on Fannie Farmer.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
-    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Graham bread, https://en.wikipedia.org/wiki/Graham_bread"
+    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Graham bread, https://en.wikipedia.org/wiki/Graham_bread",
+    "name_line": "Named for Sylvester Graham."
   },
   {
     "id": "hot-water-corn-bread",
     "name": "Hot water corn bread",
     "name_variations": [],
     "description": "Cornbread is a quick bread made with cornmeal, popular in the cuisine of the Southern United States, with origins in Native American cuisine. It is an example of batter bread. Dumplings and pancakes made with finely ground cornmeal are staple foods of the Hopi people in Arizona. The Hidatsa people of the Upper Midwest call baked cornbread naktsi, while the Choctaw people of the Southeast call it bvnaha. The Cherokee and Seneca tribes enrich the basic batter, adding...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -49411,13 +49420,13 @@
         "publication": "Wikipedia",
         "accessed": "2026-11-25",
         "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads. Pass 110: this cornbread article does not describe hot-water cornbread."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The opened page is Cornbread, not hot-water cornbread. It is a family page and names Native American origins and the Southern United States. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cornbread, https://en.wikipedia.org/wiki/Cornbread"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Cornbread, https://en.wikipedia.org/wiki/Cornbread. The opened page is the cornbread family, not hot-water cornbread. Score 2."
   },
   {
     "id": "hushpuppy",
@@ -49519,10 +49528,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page names the roll for the Parker House Hotel in Boston and says the creation story has several variations. None of those stories is picked. The English page mentions Fannie Farmer. That book was not reopened, so the score stays 4. Cuisine stays American.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Parker House roll, https://en.wikipedia.org/wiki/Parker_House_roll"
+    "authenticity_basis": "Wikipedia: Parker House roll, https://en.wikipedia.org/wiki/Parker_House_roll",
+    "name_line": "Named for the Parker House Hotel in Boston. The creation story has several variations."
   },
   {
     "id": "pepperoni-roll",
@@ -49549,7 +49559,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it an Italian-American roll and places it in West Virginia. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pepperoni roll, https://en.wikipedia.org/wiki/Pepperoni_roll"
@@ -49588,7 +49598,10 @@
   {
     "id": "pullman-loaf",
     "name": "Pullman loaf",
-    "name_variations": [],
+    "name_variations": [
+      "Sandwich loaf",
+      "Pain de mie"
+    ],
     "description": "The Pullman loaf, sometimes called the \"sandwich loaf\", is a rectangular loaf of white bread baked in a long, narrow, lidded pan. The French term for this style of loaf is pain de mie, or, less commonly, pain anglais. European breadmakers began using square lidded pans in the early 19th century to minimize crust. Railway service pioneer George Pullman chose the loaf for use on his Pullman railcars for efficiency reasons. Three Pullman loaves occupied the same space as two...",
     "cuisine": "Unspecified",
     "category": "bread",
@@ -49610,17 +49623,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Pullman loaf, https://en.wikipedia.org/wiki/Pullman_loaf, which says: its lead names no country of origin; it gives the French term pain de mie; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pullman loaf, https://en.wikipedia.org/wiki/Pullman_loaf. The dish's own page was opened. Its lead names no country of origin; it gives the French term pain de mie, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Pullman loaf, https://en.wikipedia.org/wiki/Pullman_loaf, which says: its lead names no country of origin; it gives the French term pain de mie; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pullman loaf, https://en.wikipedia.org/wiki/Pullman_loaf. The dish's own page was opened. Its lead names no country of origin; it gives the French term pain de mie, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The page names the loaf for George Pullman, mentions European bakers, and gives the French term pain de mie. No single origin country is stated. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pullman loaf, https://en.wikipedia.org/wiki/Pullman_loaf. The dish's own page was opened. Its lead names no country of origin; it gives the French term pain de mie, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Pullman loaf, https://en.wikipedia.org/wiki/Pullman_loaf. The dish's own page was opened. Its lead names no country of origin; it gives the French term pain de mie, so no single cuisine is stated and the score is 3.",
+    "name_line": "Named for George Pullman."
   },
   {
     "id": "san-francisco-sourdough",
     "name": "San Francisco sourdough",
     "name_variations": [],
     "description": "a specialty form of French bread with a crispy brown crust and a distinctly \"sour\" taste, which derives from the fructilactobacillus sanfranciscensis bacteria in the fermented sourdough starter. French bakers are suspected to have introduced sourdough bread to the San",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -49637,13 +49651,13 @@
         "publication": "Wikipedia",
         "accessed": "2026-11-25",
         "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads. Pass 110: this article is the sourdough starter, not San Francisco sourdough bread."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The opened page is Sourdough, a leavening starter, not San Francisco sourdough bread. The lead names no country and does not name San Francisco. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sourdough, https://en.wikipedia.org/wiki/Sourdough"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Sourdough, https://en.wikipedia.org/wiki/Sourdough. The opened page is the sourdough starter, not San Francisco sourdough bread. Score 2."
   },
   {
     "id": "salt-rising-bread",
@@ -49712,7 +49726,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it Italian-American bread made in the Boston area. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Scali bread, https://en.wikipedia.org/wiki/Scali_bread"
@@ -49742,7 +49756,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it with Confederate soldiers in the American Civil War. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sloosh, https://en.wikipedia.org/wiki/Sloosh"
@@ -49783,7 +49797,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead describes thick toast served in Texas, bordering states, and with southern dishes. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Texas toast, https://en.wikipedia.org/wiki/Texas_toast"
@@ -49838,7 +49852,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Torta degli angeli (torta-degli-angeli): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Gâteau des anges (gateau-des-anges): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Torta degli angeli (torta-degli-angeli): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Gâteau des anges (gateau-des-anges): the same dish under another language's title. Pass 110 (2026-12-07): The lead names no country. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Angel food cake, https://en.wikipedia.org/wiki/Angel_food_cake"
@@ -49846,7 +49860,9 @@
   {
     "id": "apple-crisp",
     "name": "Apple crisp",
-    "name_variations": [],
+    "name_variations": [
+      "Apple crumble"
+    ],
     "description": "Apple crisp (US, or apple crumble in the UK and Canada) is a baked fruit dessert made with a streusel topping. Ingredients usually include cooked apples, butter, sugar, flour, and cinnamon. An early reference to apple crisp appears in print in 1915.",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -49868,10 +49884,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Apple crisp, https://en.wikipedia.org/wiki/Apple_crisp, which says: it gives US, UK and Canadian names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Apple crisp, https://en.wikipedia.org/wiki/Apple_crisp. The dish's own page was opened. It gives US, UK and Canadian names and no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Apple crisp, https://en.wikipedia.org/wiki/Apple_crisp, which says: it gives US, UK and Canadian names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Apple crisp, https://en.wikipedia.org/wiki/Apple_crisp. The dish's own page was opened. It gives US, UK and Canadian names and no country of origin, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead gives the UK and Canadian name apple crumble and no country of origin. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Apple crisp, https://en.wikipedia.org/wiki/Apple_crisp. The dish's own page was opened. It gives US, UK and Canadian names and no country of origin, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Apple crisp, https://en.wikipedia.org/wiki/Apple_crisp. The dish's own page was opened. It gives US, UK and Canadian names and no country of origin, so no single cuisine is stated and the score is 3.",
+    "name_line": "Called apple crumble in the UK and Canada."
   },
   {
     "id": "apple-dumpling",
@@ -49898,7 +49915,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Apple dumpling, https://en.wikipedia.org/wiki/Apple_dumpling, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Apple dumpling, https://en.wikipedia.org/wiki/Apple_dumpling. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Apple dumpling, https://en.wikipedia.org/wiki/Apple_dumpling, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Apple dumpling, https://en.wikipedia.org/wiki/Apple_dumpling. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Apple dumpling, https://en.wikipedia.org/wiki/Apple_dumpling. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -49941,10 +49958,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Indian ice cream (Alaska) (indian-ice-cream-alaska) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Indian ice cream (Alaska) (indian-ice-cream-alaska) on 2026-12-05: the same dish on the same page. Pass 110 (2026-12-07): The lead places it with Alaska Native peoples. Inuit and Yupik varieties are called akutaq. That variety was not folded. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Alaskan ice cream, https://en.wikipedia.org/wiki/Alaskan_ice_cream"
+    "authenticity_basis": "Wikipedia: Alaskan ice cream, https://en.wikipedia.org/wiki/Alaskan_ice_cream",
+    "name_line": "Inuit and Yupik varieties are called akutaq."
   },
   {
     "id": "bananas-foster",
@@ -49971,7 +49989,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it an American dessert. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bananas Foster, https://en.wikipedia.org/wiki/Bananas_Foster"
@@ -50014,7 +50032,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Pudding alla banana (pudding-alla-banana): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Pudding alla banana (pudding-alla-banana): the same dish under another language's title. Pass 110 (2026-12-07): The lead places it in the Southern United States. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Banana pudding, https://en.wikipedia.org/wiki/Banana_pudding"
@@ -50044,7 +50062,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead names no country. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bean pie, https://en.wikipedia.org/wiki/Bean_pie"
@@ -50074,16 +50092,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead says it originated in the United States and that the name is first attested in 1914. Danish, German, and French pastries are other versions and were not folded. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bear claw, https://en.wikipedia.org/wiki/Bear_claw"
+    "authenticity_basis": "Wikipedia: Bear claw, https://en.wikipedia.org/wiki/Bear_claw",
+    "name_line": "The name is first attested in 1914."
   },
   {
     "id": "black-and-white-cookie",
     "name": "Black and white cookie",
     "name_variations": [
-      "Black and white cookies"
+      "Black and white cookies",
+      "Half-and-half cookie"
     ],
     "description": "s",
     "cuisine": "American",
@@ -50106,7 +50126,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it in the Northeastern United States and Florida. Half-moon cookies are described as a different cookie and were not folded. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Black and white cookie, https://en.wikipedia.org/wiki/Black_and_white_cookie"
@@ -50136,10 +50156,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead says it originated in the United States, then gives Southern, Louisiana, Oklahoma City, and Los Angeles claims. None is picked. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Black bottom pie, https://en.wikipedia.org/wiki/Black_bottom_pie"
+    "authenticity_basis": "Wikipedia: Black bottom pie, https://en.wikipedia.org/wiki/Black_bottom_pie",
+    "name_line": "The origin within the United States is disputed."
   },
   {
     "id": "blackberry-pie",
@@ -50177,7 +50198,7 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English lead names no country. Score stays 5 on Fannie Farmer. Cuisine stays American. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Blackberry pie, https://en.wikipedia.org/wiki/Blackberry_pie"
@@ -50185,7 +50206,9 @@
   {
     "id": "blackout-cake",
     "name": "Blackout cake",
-    "name_variations": [],
+    "name_variations": [
+      "Brooklyn Blackout cake"
+    ],
     "description": "Blackout cake, sometimes called Brooklyn Blackout cake, is a chocolate cake filled with chocolate pudding and topped with chocolate cake crumbs. It was invented during World War II by a Brooklyn bakery chain named Ebinger's, in recognition of the mandatory blackouts to protect the Brooklyn Navy Yard. After the war, the name persisted for a very dark chocolate cake and became common across the American Midwest. Ebinger's variety was very popular and became a signature...",
     "cuisine": "American",
     "category": "dessert",
@@ -50207,10 +50230,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page names it for the wartime blackouts at the Brooklyn Navy Yard and also calls it Brooklyn Blackout cake. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Blackout cake, https://en.wikipedia.org/wiki/Blackout_cake"
+    "authenticity_basis": "Wikipedia: Blackout cake, https://en.wikipedia.org/wiki/Blackout_cake",
+    "name_line": "Named for the wartime blackouts at the Brooklyn Navy Yard."
   },
   {
     "id": "blueberry-pie",
@@ -50248,7 +50272,7 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English lead names no country. Score stays 5 on Fannie Farmer. Cuisine stays American. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Blueberry pie, https://en.wikipedia.org/wiki/Blueberry_pie"
@@ -50278,7 +50302,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Boston cream pie, an article on the cake. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of American desserts, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Boston cream pie, an article on the cake. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of American desserts, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 110 (2026-12-07): The opened page is Boston cream pie, not this doughnut. Cuisine stays American, from the list title only. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Boston cream pie, an article on the cake. It is not an article about this dish."
@@ -50308,10 +50332,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead says the dessert was named when cake and pie were used for the same pans, and that it has been popular in Massachusetts. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Boston cream pie, https://en.wikipedia.org/wiki/Boston_cream_pie"
+    "authenticity_basis": "Wikipedia: Boston cream pie, https://en.wikipedia.org/wiki/Boston_cream_pie",
+    "name_line": "Named when cake and pie were used for the same pan."
   },
   {
     "id": "butter-mochi",
@@ -50338,7 +50363,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Butter mochi, https://en.wikipedia.org/wiki/Butter_mochi. The dish's own page says it originated in Hawaii and is a dessert of Hawaiian cuisine. The stored cuisine was American.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Butter mochi, https://en.wikipedia.org/wiki/Butter_mochi. The dish's own page says it originated in Hawaii and is a dessert of Hawaiian cuisine. The stored cuisine was American. Pass 110 (2026-12-07): The lead says it originated in Hawaii and is Hawaiian local food. Cuisine stays Hawaiian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Butter mochi, https://en.wikipedia.org/wiki/Butter_mochi. The dish's own page says it originated in Hawaii and is a dessert of Hawaiian cuisine. The stored cuisine was American."
@@ -50399,7 +50424,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it a pie in American cuisine, associated with the Southern United States. Chess pie was not folded. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Buttermilk pie, https://en.wikipedia.org/wiki/Buttermilk_pie"
@@ -50429,7 +50454,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cherry pie, https://en.wikipedia.org/wiki/Cherry_pie, which says: it names England (Elizabeth I), the United States and Canada; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cherry pie, https://en.wikipedia.org/wiki/Cherry_pie. The dish's own page was opened. It names England (Elizabeth I), the United States and Canada, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cherry pie, https://en.wikipedia.org/wiki/Cherry_pie, which says: it names England (Elizabeth I), the United States and Canada; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cherry pie, https://en.wikipedia.org/wiki/Cherry_pie. The dish's own page was opened. It names England (Elizabeth I), the United States and Canada, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead gives a record for Elizabeth I and associates the pie with Europe and North America. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cherry pie, https://en.wikipedia.org/wiki/Cherry_pie. The dish's own page was opened. It names England (Elizabeth I), the United States and Canada, so no single cuisine is stated and the score is 3."
@@ -50490,7 +50515,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it a pie from the United States. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chiffon pie, https://en.wikipedia.org/wiki/Chiffon_pie"
@@ -50522,7 +50547,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Brownie (brownie) on 2026-12-05: the Brownie disambiguation page; its food entry is the chocolate brownie. The disambiguation source was dropped.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Brownie (brownie) on 2026-12-05: the Brownie disambiguation page; its food entry is the chocolate brownie. The disambiguation source was dropped. Pass 110 (2026-12-07): The lead says the brownie was developed in the United States. A blondie is a different variation and was not folded. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chocolate brownie, https://en.wikipedia.org/wiki/Chocolate_brownie"
@@ -50530,7 +50555,9 @@
   {
     "id": "chocolate-cake",
     "name": "Chocolate cake",
-    "name_variations": [],
+    "name_variations": [
+      "Gâteau au chocolat"
+    ],
     "description": "Chocolate cake or chocolate gâteau (from French: gâteau au chocolat) is a cake flavored with melted chocolate, cocoa powder, or both. It may also contain fudge, vanilla creme, and other sweeteners.",
     "cuisine": "American",
     "category": "dessert",
@@ -50563,10 +50590,11 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English lead names no country and gives the French name gâteau au chocolat. Score stays 5 on Fannie Farmer. Cuisine stays American.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
-    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Chocolate cake, https://en.wikipedia.org/wiki/Chocolate_cake"
+    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Chocolate cake, https://en.wikipedia.org/wiki/Chocolate_cake",
+    "name_line": "The French name is gâteau au chocolat."
   },
   {
     "id": "chocolate-chip-cookie",
@@ -50607,7 +50635,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Galleta con pepitas de chocolate (galleta-con-pepitas-de-chocolate): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Galleta con pepitas de chocolate (galleta-con-pepitas-de-chocolate): the same dish under another language's title. Pass 110 (2026-12-07): The lead associates it with the United States. A Ruth Wakefield credit is given, and earlier versions are also mentioned, so that story is not adopted. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chocolate chip cookie, https://en.wikipedia.org/wiki/Chocolate_chip_cookie"
@@ -50648,7 +50676,7 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English page is a class of puddings and names the United States, Canada, Germany, Sweden, Poland, East and South East Asia, the United Kingdom, Ireland, Australia, and New Zealand. That limit is noted. Score stays 5 on Fannie Farmer. Cuisine stays American. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Chocolate pudding, https://en.wikipedia.org/wiki/Chocolate_pudding"
@@ -50678,7 +50706,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it an American food. Chocolate salo is a similar Ukrainian food and was not folded. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chocolate-covered bacon, https://en.wikipedia.org/wiki/Chocolate-covered_bacon"
@@ -50708,7 +50736,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Chocolate-covered fruit, https://en.wikipedia.org/wiki/Chocolate-covered_fruit, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chocolate-covered fruit, https://en.wikipedia.org/wiki/Chocolate-covered_fruit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Chocolate-covered fruit, https://en.wikipedia.org/wiki/Chocolate-covered_fruit, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chocolate-covered fruit, https://en.wikipedia.org/wiki/Chocolate-covered_fruit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Chocolate-covered fruit, https://en.wikipedia.org/wiki/Chocolate-covered_fruit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -50738,7 +50766,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead singles out North Dakota and names no second origin. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chocolate-covered potato chips, https://en.wikipedia.org/wiki/Chocolate-covered_potato_chips"
@@ -50782,7 +50810,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Cinnamon bun (cinnamon-bun) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cinnamon roll, https://en.wikipedia.org/wiki/Cinnamon_roll, which says: it says it is commonly served in Northern Europe and North America; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cinnamon roll, https://en.wikipedia.org/wiki/Cinnamon_roll. The dish's own page was opened. It says it is commonly served in Northern Europe and North America, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Cinnamon bun (cinnamon-bun) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cinnamon roll, https://en.wikipedia.org/wiki/Cinnamon_roll, which says: it says it is commonly served in Northern Europe and North America; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cinnamon roll, https://en.wikipedia.org/wiki/Cinnamon_roll. The dish's own page was opened. It says it is commonly served in Northern Europe and North America, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names Northern Europe and North America. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cinnamon roll, https://en.wikipedia.org/wiki/Cinnamon_roll. The dish's own page was opened. It says it is commonly served in Northern Europe and North America, so no single cuisine is stated and the score is 3."
@@ -50812,7 +50840,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it in the Southern United States. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Coconut cake, https://en.wikipedia.org/wiki/Coconut_cake"
@@ -50842,7 +50870,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it in Minnesota and North Dakota. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cookie salad, https://en.wikipedia.org/wiki/Cookie_salad"
@@ -50874,7 +50902,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Corn cookie, https://en.wikipedia.org/wiki/Corn_cookie. The dish's own page was opened. It names the United States and Indonesia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kukis jagung (kukis-jagung) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine American not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Corn cookie, https://en.wikipedia.org/wiki/Corn_cookie. The dish's own page was opened. It names the United States and Indonesia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kukis jagung (kukis-jagung) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine American not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 110 (2026-12-07): The lead names the United States and Indonesia. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Corn cookie, https://en.wikipedia.org/wiki/Corn_cookie. The dish's own page was opened. It names the United States and Indonesia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
@@ -50904,7 +50932,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cream pie, https://en.wikipedia.org/wiki/Cream_pie, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cream pie, https://en.wikipedia.org/wiki/Cream_pie. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cream pie, https://en.wikipedia.org/wiki/Cream_pie, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cream pie, https://en.wikipedia.org/wiki/Cream_pie. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead gives a medieval recipe, The Forme of Cury, and an 1844 American cookbook. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cream pie, https://en.wikipedia.org/wiki/Cream_pie. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -50945,7 +50973,7 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The opened page is List of American desserts. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American desserts, https://en.wikipedia.org/wiki/List_of_American_desserts masslive.com: http://www.masslive.com/food/2016/06/this_is_cube_toast_from_double_chin_boston_chinatown.html. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
@@ -50954,7 +50982,9 @@
     "id": "cupcake",
     "name": "Cupcake",
     "name_variations": [
-      "Cupcakes"
+      "Cupcakes",
+      "Fairy cake",
+      "Patty cake"
     ],
     "description": "A cupcake (AmE, CanE), fairy cake (BrE), patty cake (AuE), or bun (IrE) is a small cake designed to serve one person, which may be baked in a small thin paper or aluminum cup. As with larger cakes, frosting, icing and various other cake decorations such as fruit and candy may be applied.",
     "cuisine": "Unspecified",
@@ -50977,7 +51007,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cupcake, https://en.wikipedia.org/wiki/Cupcake, which says: it gives American, British, Australian and Irish names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cupcake, https://en.wikipedia.org/wiki/Cupcake. The dish's own page was opened. It gives American, British, Australian and Irish names and no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Cupcake, https://en.wikipedia.org/wiki/Cupcake, which says: it gives American, British, Australian and Irish names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cupcake, https://en.wikipedia.org/wiki/Cupcake. The dish's own page was opened. It gives American, British, Australian and Irish names and no country of origin, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead gives the British name fairy cake and the Australian name patty cake, and no country of origin. Irish bun was not added. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cupcake, https://en.wikipedia.org/wiki/Cupcake. The dish's own page was opened. It gives American, British, Australian and Irish names and no country of origin, so no single cuisine is stated and the score is 3."
@@ -51007,10 +51037,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page says George Kern created it at the Melrose Inn in Prospect, Kentucky, and that it is associated with the Kentucky Derby. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Derby pie, https://en.wikipedia.org/wiki/Derby_pie"
+    "authenticity_basis": "Wikipedia: Derby pie, https://en.wikipedia.org/wiki/Derby_pie",
+    "name_line": "Named for the Kentucky Derby. Created at the Melrose Inn in Prospect, Kentucky."
   },
   {
     "id": "dessert-bar",
@@ -51037,7 +51068,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Dessert bar, https://en.wikipedia.org/wiki/Dessert_bar, which says: it calls it an American and Canadian dessert; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dessert bar, https://en.wikipedia.org/wiki/Dessert_bar. The dish's own page was opened. It calls it an American and Canadian dessert, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Dessert bar, https://en.wikipedia.org/wiki/Dessert_bar, which says: it calls it an American and Canadian dessert; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dessert bar, https://en.wikipedia.org/wiki/Dessert_bar. The dish's own page was opened. It calls it an American and Canadian dessert, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead calls it an American and Canadian dessert. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Dessert bar, https://en.wikipedia.org/wiki/Dessert_bar. The dish's own page was opened. It calls it an American and Canadian dessert, so no single cuisine is stated and the score is 3."
@@ -51078,10 +51109,11 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English page says it emerged in the United States and that the name may refer to angel food cake. That is not settled, so it is not picked as fact beyond the hedge. Score stays 5 on Fannie Farmer. Cuisine stays American.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
-    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Devil's food cake, https://en.wikipedia.org/wiki/Devil%27s_food_cake"
+    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Devil's food cake, https://en.wikipedia.org/wiki/Devil%27s_food_cake",
+    "name_line": "The name may refer to angel food cake."
   },
   {
     "id": "dirt-cake",
@@ -51108,7 +51140,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it an American cake. Mentions of Singapore and Bangalore are later spread, not a second origin. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Dirt cake, https://en.wikipedia.org/wiki/Dirt_cake"
@@ -51138,10 +51170,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The page says Beulah Ledner adapted it in New Orleans from the Hungarian Dobos torte. Dobos torte was not folded. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Doberge cake, https://en.wikipedia.org/wiki/Doberge_cake"
+    "authenticity_basis": "Wikipedia: Doberge cake, https://en.wikipedia.org/wiki/Doberge_cake",
+    "name_line": "Adapted in New Orleans from the Hungarian Dobos torte."
   },
   {
     "id": "doughnut",
@@ -51182,7 +51215,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut, which says: it says it is popular in many countries and names no origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut. The dish's own page was opened. It says it is popular in many countries and names no origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut, which says: it says it is popular in many countries and names no origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut. The dish's own page was opened. It says it is popular in many countries and names no origin, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead says it is popular in many countries. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut. The dish's own page was opened. It says it is popular in many countries and names no origin, so no single cuisine is stated and the score is 3."
@@ -51212,7 +51245,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fried dough, https://en.wikipedia.org/wiki/Fried_dough, which says: its lead names no country and lists names from many countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fried dough, https://en.wikipedia.org/wiki/Fried_dough. The dish's own page was opened. Its lead names no country and lists names from many countries, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fried dough, https://en.wikipedia.org/wiki/Fried_dough, which says: its lead names no country and lists names from many countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fried dough, https://en.wikipedia.org/wiki/Fried_dough. The dish's own page was opened. Its lead names no country and lists names from many countries, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names no one country and lists many aliases. None were folded. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fried dough, https://en.wikipedia.org/wiki/Fried_dough. The dish's own page was opened. Its lead names no country and lists names from many countries, so no single cuisine is stated and the score is 3."
@@ -51242,7 +51275,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fried ice cream, https://en.wikipedia.org/wiki/Fried_ice_cream, which says: it says it is common in Chinese and Mexican cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fried ice cream, https://en.wikipedia.org/wiki/Fried_ice_cream. The dish's own page was opened. It says it is common in Chinese and Mexican cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fried ice cream, https://en.wikipedia.org/wiki/Fried_ice_cream, which says: it says it is common in Chinese and Mexican cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fried ice cream, https://en.wikipedia.org/wiki/Fried_ice_cream. The dish's own page was opened. It says it is common in Chinese and Mexican cuisine, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names Chinese and Mexican cuisine. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fried ice cream, https://en.wikipedia.org/wiki/Fried_ice_cream. The dish's own page was opened. It says it is common in Chinese and Mexican cuisine, so no single cuisine is stated and the score is 3."
@@ -51272,7 +51305,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fried pie, https://en.wikipedia.org/wiki/Fried_pie, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fried pie, https://en.wikipedia.org/wiki/Fried_pie. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fried pie, https://en.wikipedia.org/wiki/Fried_pie, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fried pie, https://en.wikipedia.org/wiki/Fried_pie. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fried pie, https://en.wikipedia.org/wiki/Fried_pie. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -51302,7 +51335,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead says branded products were marketed in the United States and names no second origin. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Frozen yogurt, https://en.wikipedia.org/wiki/Frozen_yogurt"
@@ -51332,7 +51365,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fruit pizza, https://en.wikipedia.org/wiki/Fruit_pizza, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fruit pizza, https://en.wikipedia.org/wiki/Fruit_pizza. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Fruit pizza, https://en.wikipedia.org/wiki/Fruit_pizza, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fruit pizza, https://en.wikipedia.org/wiki/Fruit_pizza. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fruit pizza, https://en.wikipedia.org/wiki/Fruit_pizza. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -51342,7 +51375,7 @@
     "name": "Fudge cake",
     "name_variations": [],
     "description": "Chocolate cake or chocolate gâteau (from French: gâteau au chocolat) is a cake flavored with melted chocolate, cocoa powder, or both. It may also contain fudge, vanilla creme, and other sweeteners.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -51359,18 +51392,20 @@
         "publication": "Wikipedia",
         "accessed": "2026-11-25",
         "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts. Pass 110: this article is chocolate cake, not a fudge-cake article."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The opened page is Chocolate cake, not a fudge-cake article. The lead says a chocolate cake may contain fudge and names no country. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chocolate cake, https://en.wikipedia.org/wiki/Chocolate_cake"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Chocolate cake, https://en.wikipedia.org/wiki/Chocolate_cake. The opened page is chocolate cake, not a fudge-cake article. Score 2."
   },
   {
     "id": "funnel-cake",
     "name": "Funnel cake",
-    "name_variations": [],
+    "name_variations": [
+      "Drechderkuche"
+    ],
     "description": "Funnel cake (Pennsylvania German: Drechderkuche) is a sweet food, made by deep-frying batter. Versions are popular in many countries. In North America, it is found mainly at carnivals and amusement parks.",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -51392,17 +51427,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Funnel cake, https://en.wikipedia.org/wiki/Funnel_cake, which says: it says versions are popular in many countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Funnel cake, https://en.wikipedia.org/wiki/Funnel_cake. The dish's own page was opened. It says versions are popular in many countries, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Funnel cake, https://en.wikipedia.org/wiki/Funnel_cake, which says: it says versions are popular in many countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Funnel cake, https://en.wikipedia.org/wiki/Funnel_cake. The dish's own page was opened. It says versions are popular in many countries, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead gives the Pennsylvania German name Drechderkuche and says versions are popular in many countries. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Funnel cake, https://en.wikipedia.org/wiki/Funnel_cake. The dish's own page was opened. It says versions are popular in many countries, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Funnel cake, https://en.wikipedia.org/wiki/Funnel_cake. The dish's own page was opened. It says versions are popular in many countries, so no single cuisine is stated and the score is 3.",
+    "name_line": "The Pennsylvania German name is Drechderkuche."
   },
   {
     "id": "fruit-tart",
     "name": "Fruit tart",
     "name_variations": [],
     "description": "A tart is a baked dish consisting of a filling over a pastry base with an open top not covered with pastry. The pastry is usually shortcrust pastry; the filling may be sweet or savoury, though modern tarts are usually fruit-based, sometimes with custard. Tartlet refers to a miniature tart; an example would be egg tarts. The categories of \"tart\", \"flan\", and \"pie\" overlap, with no sharp distinctions.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -51419,13 +51455,13 @@
         "publication": "Wikipedia",
         "accessed": "2026-11-25",
         "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
+        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts. Pass 110: this article is the tart family, not a fruit-tart article."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The opened page is Tart, a family of sweet and savoury dishes, not a fruit-tart article. The lead names no country. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tart, https://en.wikipedia.org/wiki/Tart"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tart, https://en.wikipedia.org/wiki/Tart. The opened page is the tart family, not a fruit-tart article. Score 2."
   },
   {
     "id": "fudge-brownies",
@@ -51452,7 +51488,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The opened page is List of American desserts. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American desserts, https://en.wikipedia.org/wiki/List_of_American_desserts"
@@ -51482,7 +51518,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The opened page is List of American desserts. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American desserts, https://en.wikipedia.org/wiki/List_of_American_desserts"
@@ -51587,7 +51623,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it in the Upper Midwest of the United States. Norwegian settlement is who eats it there, not a second origin country. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Glorified rice, https://en.wikipedia.org/wiki/Glorified_rice"
@@ -51617,7 +51653,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it in St. Louis, Missouri. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gooey butter cake, https://en.wikipedia.org/wiki/Gooey_butter_cake"
@@ -51647,7 +51683,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead places it in the Finger Lakes of New York in the United States. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Grape pie, https://en.wikipedia.org/wiki/Grape_pie"
@@ -51677,10 +51713,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead says the pie takes its name from the Grasshopper cocktail and associates it with the United States. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grasshopper pie, https://en.wikipedia.org/wiki/Grasshopper_pie"
+    "authenticity_basis": "Wikipedia: Grasshopper pie, https://en.wikipedia.org/wiki/Grasshopper_pie",
+    "name_line": "Named for the Grasshopper cocktail."
   },
   {
     "id": "hasty-pudding",
@@ -51707,7 +51744,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Hasty pudding, https://en.wikipedia.org/wiki/Hasty_pudding, which says: it names British cuisine and a United States version; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hasty pudding, https://en.wikipedia.org/wiki/Hasty_pudding. The dish's own page was opened. It names British cuisine and a United States version, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Hasty pudding, https://en.wikipedia.org/wiki/Hasty_pudding, which says: it names British cuisine and a United States version; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hasty pudding, https://en.wikipedia.org/wiki/Hasty_pudding. The dish's own page was opened. It names British cuisine and a United States version, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead says that in the United States the name often means a corn pudding, so it is wider than one country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Hasty pudding, https://en.wikipedia.org/wiki/Hasty_pudding. The dish's own page was opened. It names British cuisine and a United States version, so no single cuisine is stated and the score is 3."
@@ -51737,10 +51774,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Haupia, https://en.wikipedia.org/wiki/Haupia, which says: it calls haupia the Hawaiian name for a coconut pudding found throughout Polynesia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Haupia, https://en.wikipedia.org/wiki/Haupia. The dish's own page was opened. It calls haupia the Hawaiian name for a coconut pudding found throughout Polynesia, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Haupia, https://en.wikipedia.org/wiki/Haupia, which says: it calls haupia the Hawaiian name for a coconut pudding found throughout Polynesia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Haupia, https://en.wikipedia.org/wiki/Haupia. The dish's own page was opened. It calls haupia the Hawaiian name for a coconut pudding found throughout Polynesia, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The page calls haupia the Hawaiian name for a coconut pudding found throughout Polynesia. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Haupia, https://en.wikipedia.org/wiki/Haupia. The dish's own page was opened. It calls haupia the Hawaiian name for a coconut pudding found throughout Polynesia, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Haupia, https://en.wikipedia.org/wiki/Haupia. The dish's own page was opened. It calls haupia the Hawaiian name for a coconut pudding found throughout Polynesia, so no single cuisine is stated and the score is 3.",
+    "name_line": "The Hawaiian name for a coconut pudding found throughout Polynesia."
   },
   {
     "id": "hot-milk-cake",
@@ -51767,10 +51805,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The lead calls it a butter sponge cake from American cuisine and says the name comes from the scalded milk in the batter. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hot milk cake, https://en.wikipedia.org/wiki/Hot_milk_cake"
+    "authenticity_basis": "Wikipedia: Hot milk cake, https://en.wikipedia.org/wiki/Hot_milk_cake",
+    "name_line": "Named for the scalded milk in the batter."
   },
   {
     "id": "hummingbird-cake",
@@ -51797,7 +51836,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Hummingbird cake, https://en.wikipedia.org/wiki/Hummingbird_cake. The dish's own page says it originated in Jamaica, later becoming popular in the southern United States. The stored cuisine was American.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Hummingbird cake, https://en.wikipedia.org/wiki/Hummingbird_cake. The dish's own page says it originated in Jamaica, later becoming popular in the southern United States. The stored cuisine was American. Pass 110 (2026-12-07): The lead says it originated in Jamaica and later became popular in the southern United States. Cuisine stays Jamaican. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hummingbird cake, https://en.wikipedia.org/wiki/Hummingbird_cake. The dish's own page says it originated in Jamaica, later becoming popular in the southern United States. The stored cuisine was American."
@@ -51838,7 +51877,7 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English lead names North America, Australia, the United Kingdom, and India. That limit is noted. Score stays 5 on Fannie Farmer. Cuisine stays American. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Ice cream cake, https://en.wikipedia.org/wiki/Ice_cream_cake"
@@ -51868,7 +51907,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Ice cream cone, https://en.wikipedia.org/wiki/Ice_cream_cone, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ice cream cone, https://en.wikipedia.org/wiki/Ice_cream_cone. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Ice cream cone, https://en.wikipedia.org/wiki/Ice_cream_cone, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ice cream cone, https://en.wikipedia.org/wiki/Ice_cream_cone. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead names no country of origin. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Ice cream cone, https://en.wikipedia.org/wiki/Ice_cream_cone. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3."
@@ -51876,7 +51915,10 @@
   {
     "id": "icebox-cake",
     "name": "Icebox cake",
-    "name_variations": [],
+    "name_variations": [
+      "Chocolate ripple cake",
+      "Biscuit cake"
+    ],
     "description": "An icebox cake, or ice box cake (also known, in Australia, as a chocolate (or choc) ripple cake (or log), and, in the United Kingdom, as a biscuit cake), is a dairy-based dessert made with cream, fruits, nuts, and wafers (or another type of cookie or biscuit) and set in a refrigerator. The recipe for one particularly well-known version used to be printed on the back of boxes of thin and dark Nabisco Famous Chocolate Wafers.",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -51898,7 +51940,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Icebox cake, https://en.wikipedia.org/wiki/Icebox_cake, which says: it gives Australian and British names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Icebox cake, https://en.wikipedia.org/wiki/Icebox_cake. The dish's own page was opened. It gives Australian and British names and no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Icebox cake, https://en.wikipedia.org/wiki/Icebox_cake, which says: it gives Australian and British names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Icebox cake, https://en.wikipedia.org/wiki/Icebox_cake. The dish's own page was opened. It gives Australian and British names and no country of origin, so no single cuisine is stated and the score is 3. Pass 110 (2026-12-07): The lead gives an Australian name, chocolate ripple cake, and a British name, biscuit cake, and no country of origin. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Icebox cake, https://en.wikipedia.org/wiki/Icebox_cake. The dish's own page was opened. It gives Australian and British names and no country of origin, so no single cuisine is stated and the score is 3."
