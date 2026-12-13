@@ -1,0 +1,205 @@
+INGRE CATALOGUE INTEGRITY
+Sibling of: Ingre recommendations_261214_082904.txt
+Location: Grok project files
+Status date: 2026-12-14
+Repo: https://github.com/leoelicos/ingre
+Clone used for the audit: /tmp/ingre
+Only data file the audit may edit: catalogue/recipe_library/recipes.json
+Schema, do not modify: catalogue/recipe_library/schema.md
+Local HEAD: bf847f1 Integrity pass 111: desserts, breads and American plates (80 checked)
+Parent: 00fca28 Integrity pass 110: breads and American desserts (80 checked)
+Origin/main: 59d1535 Integrity pass 109: cutlet, soup, pizza, curry and pudding (8 checked)
+Branch: main, ahead of origin/main by 2 commits. Not pushed. Do not push. Do not store or print a GitHub token. Do not use the GitHub contents API on this JSON file.
+
+This document is the work order for the traditional-dish library. It is not a cookbook, and it is not permission to invent dishes.
+
+
+1. PURPOSE
+
+ingré keeps a library of traditional dishes so a later reader can trust what the dish is, where it is from, and what was actually opened. The library is a reference, not a proprietary recipe. A traditional dish is preserved by stating only what a source says, including when the source is silent, disputed, or about something else.
+
+The cookable app catalogue is a different file. Do not mix them.
+
+- Cookable recipes, with portions, measures, and steps: client/src/data/recipes.json, copied by `npm run build:catalogue` into catalogue/recipes.db and the web, iOS, and Android bundles.
+- Traditional-dish library, the file under audit: catalogue/recipe_library/recipes.json.
+
+A cleaned library record may later get its own dish view in the app. It must not be turned into a cookable recipe by copying a method, a quantity, or an ingredient list out of Wikipedia.
+
+
+2. WHAT "DONE" MEANS FOR ONE RECORD
+
+A record is audited when the first http source has been opened again and the stored fields have been checked against that page. A Pass tag means the page was opened. It does not mean the row is finished forever. Open it again when it is the next slice.
+
+Write only what that page states. Leave a field when the page confirms it. Say so in the note: "Cuisine stays X. Score stays Y."
+
+Append one sentence block. Do not overwrite earlier notes.
+
+    Pass N (YYYY-MM-DD): ...
+
+Empty name_line stays empty when the page does not state an origin of the name. Do not invent one to raise the count. If the page states an origin and the line is missing, wrong, truncated, or picks a disputed story, fix the line. If the origin is disputed, legendary, or unknown, say that and do not pick a story.
+
+Cuisine changes only when the page names exactly one country or one cuisine, and that label already exists in the file. If several are named, set Unspecified and keep the old value in the note. Do not invent a label. Do not mass-upgrade Unspecified from a keyword in the title. Do not mass-downgrade a real dish because a short lead does not repeat the country. An infobox or lead that names one origin country is enough, even if later spread is mentioned, unless the origin is unknown, debated, or several origin countries are named.
+
+Score:
+
+- 5 only from an own-tradition source that was opened: the dish's own-language reference, or a cookbook of that tradition such as Fannie Farmer, Escoffier, or Artusi. English Wikipedia with one stated cuisine is 4, not 5.
+- 3 when its own page was opened and no single cuisine is stated.
+- 2 when the opened page is the wrong subject, a disambiguation, a list, an ingredient, a family, a brand, a species, a technique, a venue, a person, a book, or not a dish.
+- Do not drop a 5 because the English page is general, a family page, or the wrong subject. Note that limit and keep the 5 and the cuisine the own-tradition source supports.
+- Do not let the score-5 total move off 352 unless a newly opened own-tradition source truly qualifies, or an existing 5 is shown to be the wrong subject by its own-tradition source.
+
+Also known as goes in name_variations, not a fold, unless the page says it is a different dish. Do not fold. Do not delete. Removed (0). Folded (0).
+
+Do not copy methods, quantities, or ingredient lists into notes. Do not treat "which means" or "significa" on a different word as this dish's etymology. Do not auto-apply a regex as an etymology. Read the snippet.
+
+"es una especie de", "est un genre de", "is een soort", and "je druh" mean "a kind of", not a species. Disambiguation only if a classic disambiguation phrase is in the first sentence. Do not flag "name may refer" later in a real article. Skip abbreviations (lit., Mr., Dr., n.º) before the first sentence. A brand window is at most the first few words. "is an?" must not match "is a pie". Do not flag a dish whose lead only mentions a chef. "is a novel" must not match "novelty". "is a village" must not match "village-scale".
+
+The record fucking-hell keeps its stored title, description, URL, and authenticity_basis. Its name line is already fixed and must stay only: "Named for the former name of the Austrian village of Fugging. Hell is German for pale." Cuisine German, score 4. Do not spell the old village name in any name line, source note, commit message, or chat.
+
+
+3. COUNTS
+
+Verified 2026-12-14 on the local file after pass 111. Do not treat any earlier handover as the live file.
+
+Records: 32483
+Name lines: 2314
+No name line: 30169
+HTTP source on every record: 32483
+Blank cuisine: 0 (the string is "Unspecified", never "")
+Unspecified cuisine: 12210
+Cuisine labels in use: 255
+Scores: 5 = 352, 4 = 17162, 3 = 13045, 2 = 1924
+Pass tag present: 413
+No Pass tag: 32070
+Notes that still start "Bare expansion": 31868
+Records whose sources include a Wikipedia list URL: 1291
+Highest pass number on this file: 111
+Pass 110 = 80 records (zeppole through icebox-cake)
+Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
+Next record: fluff-salad
+
+A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
+
+
+4. WORK DONE
+
+[x] The schema rubric exists and was not modified. Score 5 is an opened own-tradition source. Score 4 is an opened reference with one cuisine. Score 3 is the dish's own page with no single cuisine. Score 2 is a list or the wrong kind of page. Score 1 is a catalogue line only.
+[x] Origin/main contains integrity passes through pass 109 (59d1535, 2026-12-06). Those passes removed non-dishes, folded only when the same dish was the same page, and walked the early catalogue for name lines. Pass 109 ended at yorkshire-pudding.
+[x] Pass 110 (00fca28, 2026-12-14) opened the next 80 English Wikipedia leads, from zeppole through icebox-cake. Twenty name lines added. Four list-only "American" rows set to Unspecified score 2 because the opened page was a family or the wrong subject: hot-water-corn-bread, san-francisco-sourdough, fudge-cake, fruit-tart. Eight Fannie Farmer score-5 dishes kept at 5 where the English page is general or names several countries. Cranberry wild rice bread: origin unknown; Minnesota and Madeline Island were not picked. Haupia stays Unspecified: the Hawaiian name is for a pudding found throughout Polynesia. Removed (0). Folded (0).
+[x] Pass 111 (bf847f1, 2026-12-14) opened the next 80 English Wikipedia leads, from jefferson-davis-pie through chiffon-cake. Eighteen name lines added. Tipsy cake set to English, score 3 to 4. Seven rows set to Unspecified where the page was the wrong subject or named no single country: jefferson-davis-pie, jelly-cream-pie, oatmeal-cookie, strawberry-rhubarb-pie, whole-wheat-bread, barbecue-chicken, pineapple-upside-down-cake. Score 2 for the wrong subject or a family: jefferson-davis-pie (Chess pie), oatmeal-cookie (the raisin cookie), shaved-ice, strawberry-rhubarb-pie, saltwater-taffy, pineapple-upside-down-cake. Whole wheat bread and barbecue chicken set to score 3. Tapioca pudding and Waldorf salad stay score 5 on Fannie Farmer. Red velvet cake stays Unspecified; the origin is unknown. Shave ice stays Unspecified; Hawaiian haukōhi and Japanese kakigōri are both stated. Removed (0). Folded (0).
+[x] Both new commits are local only. git push is not allowed from this task. Origin is still pass 109.
+
+The checked rows are in good shape. The file is not. About 17,000 rows are still score 4, and most of the long tail is a first expansion: cuisine taken from a list title, no name line, and no Pass tag. Score 2 is still too small for the number of list, plant, place, and family pages in that tail.
+
+
+5. WORK REMAINING
+
+Continue the existing file. Do not add dishes. "Keep going" means open the next existing rows.
+
+Start at fluff-salad. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
+
+Suggested slice: about 80 records, one commit, then stop and report. Smaller if a page needs a slower reading. Do not pad the count.
+
+Wikipedia, one language at a time. Batch about 16 titles. Sleep about 0.45 seconds between batches. On HTTP 429, sleep 20 seconds and retry the same batch. Unquote titles before quoting them again. User-Agent: ingre-integrity/1.0. API: action=query&prop=extracts&exintro=1&explaintext=1&exchars=700&redirects=1&format=json. Save extracts outside the repo. Edit recipes.json only by loading and dumping it in Python. indent 2, ensure_ascii=False, one trailing newline, no double newline. Python 3.7+ json.dumps preserves key order. name_line is optional and is appended at the end of the record only when added. Do not reorder keys. Verify ids outside the slice are unchanged.
+
+Commit identity: Leo Wong <99461390+leoelicos@users.noreply.github.com>
+Commit subject: Integrity pass N: ... (K checked)
+Body: name lines, cuisine changes, score changes, what was left, then "Removed (0). Folded (0)."
+Do not push.
+
+After the English sweep, the remaining integrity work is a second opening of rows that already have a Pass tag, then own-language pages only where a score 5 is actually earned. Do not promote a 4 to a 5 because an English article mentions a cookbook that was not opened.
+
+
+6. ACCEPTANCE CRITERIA FOR EACH SLICE
+
+[ ] The slice is existing ids only. Record count stays 32483.
+[ ] The first http source was opened. Wikipedia first when that is the first source.
+[ ] Each audited row has a new "Pass N (YYYY-MM-DD):" sentence appended. Earlier notes are still there.
+[ ] Cuisine was changed only when the page names one country or one existing cuisine label. Otherwise it stays, and the note says "Cuisine stays X."
+[ ] Several origin countries, or an unknown or disputed origin, become or stay Unspecified. The old cuisine is in the note. No story is picked.
+[ ] Score 5 did not change unless an own-tradition source was opened, or that own-tradition source shows the row is the wrong subject.
+[ ] A wrong subject, list, plant, place, family, brand, technique, person, or book is score 2, and the note names the page that was actually opened.
+[ ] An own page with no single cuisine is score 3, not 2, unless the page itself is a family, a list, or the wrong subject.
+[ ] name_line was added only when the page states the name's origin, meaning, or that the origin is unknown or disputed.
+[ ] name_line was not added merely to repeat the country already stored as cuisine.
+[ ] New name_line keys are last on the record. Existing key order is unchanged.
+[ ] Aliases stated by the page went to name_variations. Different dishes were not folded.
+[ ] Notes contain no method, quantity, or ingredient list copied from the page.
+[ ] Ids outside the slice are byte-for-byte unchanged.
+[ ] JSON is indent 2, ensure_ascii=False, one trailing newline.
+[ ] The commit names the pass, the count checked, what changed, what was left, and "Removed (0). Folded (0)."
+[ ] The commit is not pushed.
+
+
+7. ACCEPTANCE CRITERIA FOR THE LIBRARY BEFORE ANY APP IMPORT
+
+[ ] Every record has a Pass tag from an opening of its first http source.
+[ ] Record count is still 32483. Removed (0). Folded (0), except a later explicit decision that two ids are the same dish on the same page.
+[ ] Score 5 is still 352, or every move off 352 is explained by an opened own-tradition source.
+[ ] No cuisine is blank. Unknown or several origins are the string Unspecified.
+[ ] No name_line contains a guessed or legendary origin presented as fact.
+[ ] Every score 2 row's note names the list, plant, place, family, or wrong page.
+[ ] Every score 4 row's note names the page that states the one cuisine.
+[ ] Bare-expansion notes that only cite a list title have been replaced or followed by a Pass sentence from the dish page, or lowered to score 2 when no dish page exists.
+[ ] authenticity_basis matches the score. It names the opened source. It does not contain a method or a quantity.
+[ ] A second full pass has re-opened rows whose first Pass tag was only a list-title expansion.
+[ ] The owner has the commits. They are not assumed to be on origin until the owner pushes them.
+
+
+8. PLAN: DISH VIEWS IN INGRÉ
+
+Do this only after section 7 is checked. The view is a reading page for a traditional dish. It is not the cookable recipe screen.
+
+The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) stays the list of things the app can shop and cook. The library stays a separate read-only source. Build catalogue/recipes.db must not start reading recipe_library/recipes.json.
+
+8.1 What a dish view shows
+
+[ ] One primary name, the stored name.
+[ ] The name_line under the title when the field is non-empty, unedited. When it is empty, the view shows nothing there. No generated folklore.
+[ ] Cuisine, including the word Unspecified when that is the stored value. Unspecified is a shelf of its own, not a guess.
+[ ] Category.
+[ ] Other names from name_variations, labelled as other names, not as separate dishes.
+[ ] A short description only when it is already supported by the opened source. No new description written for the view.
+[ ] Attestation in plain language, not the integer alone:
+    - 5: "A source from this dish's own tradition names it." Name that source.
+    - 4: "An opened reference names it and one cuisine. A source from that tradition has not been opened yet."
+    - 3: "Its own page was opened. No single cuisine is stated."
+    - 2: do not show the row as a traditional dish.
+[ ] Opened sources as title and URL. No method, no quantities, no copied ingredient list.
+[ ] The audit trail in source_notes stays in the data file. It is not the public essay.
+
+8.2 What a dish view never shows
+
+[ ] Score 2 rows (lists, plants, places, families, brands, techniques, wrong pages) are absent from the dish index.
+[ ] Score 1 rows are absent.
+[ ] No Wikipedia method is turned into instructions.
+[ ] No library row is saved into the user's cookable recipes unless a person writes a from-scratch method as a separate cookable record.
+[ ] The view does not "correct" Unspecified to a country.
+[ ] The view does not show two cuisines when the record has one.
+[ ] Strings a person reads are plain English, in the app's locale file, so another language is a new locale file. Regional words may have an optional tooltip. The page still reads with the tooltip off.
+
+8.3 How to wire it
+
+[ ] Add a read-only loader for catalogue/recipe_library/recipes.json, separate from loadCatalogueRecipes and from CatalogueSeeder's catalogue_recipes table.
+[ ] Give each qualifying dish a stable route by its id. Do not reuse the cookable recipe route.
+[ ] Index and filter use the stored cuisine and category only.
+[ ] Search matches name and name_variations. The heading stays the primary name.
+[ ] Sibling dishes use the family field when it is present. Do not merge their records in the view.
+[ ] The phone layout is one column, main action in the thumb zone, theme tokens only, quiet motion about 500 ms that disappears under reduced motion.
+[ ] A test loads a fixture with one score-5 row, one score-4 row, one Unspecified score-3 row, and one score-2 row, and asserts the score-2 row is not in the index and the others show the stored cuisine and name line unchanged.
+
+8.4 Order of product work
+
+[ ] Finish section 7.
+[ ] Owner pushes the integrity commits. This task does not push.
+[ ] Ship the read-only dish view against a snapshot of the cleaned library.
+[ ] Only after a dish view is accepted, decide case by case whether any score-4 or score-5 dish should also gain a cookable recipe. That is a new record in the cookable catalogue, written as a from-scratch method, not a paste from the library notes.
+
+
+9. FOR THE NEXT AGENT
+
+Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
+
+Take the next slice at fluff-salad. Follow sections 2 and 6. Commit. Do not push. Report the pass number, how many were checked, what changed, what was left, and the next id.
+
+Do not answer that the work is finished. Do not say that 32483 means every row has been opened. Opening the next page is the task.
