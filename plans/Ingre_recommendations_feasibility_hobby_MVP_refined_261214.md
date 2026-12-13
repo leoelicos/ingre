@@ -1,0 +1,593 @@
+# Ingre Recommendations: Refined Hobby MVP Plan (AI-Agent Ready)
+
+Source: sibling of `Ingre recommendations_261214_082904.txt` and previous feasibility draft  
+Generated / refined: 2026-12-14  
+Status: **All hard blockers resolved. Ready for agent implementation.**
+
+## Locked Decisions (do not re-litigate)
+- Database: **Supabase** (free-tier Postgres + Auth + RLS). No Render free Postgres.
+- AI / vision: **On-device first** (Transformers.js or native equivalent). Optional advanced mode: detect and use user-installed Ollama (`localhost:11434`) after explicit permission and setup guide. Always require user confirmation of results. Manual fallback always present.
+- Realtime: **Pure polling** (5–10 s). No WebSockets or subscriptions in MVP.
+- Cold starts: Acceptable. Show a clear loading animation / progress state during ~1 min wake on free tiers.
+- Monetization: **Donation model only**. All features free. No paywalls, entitlements, or paid tiers.
+- App Store: Create screenshots, preview video, and marketing assets now. Do not require Apple Developer registration until submission.
+- Hosting: Vercel free (frontend) + Render free or Supabase Edge (backend) acceptable with cold-start animation. Lambda free tier acceptable for occasional jobs.
+- Everything else follows free/OSS only. No paid SaaS, commercial vision APIs, or proprietary models with usage fees.
+
+## Global Guardrails (every agent must obey)
+- [ ] Never invent product decisions. If a choice is not listed here, stop and ask.
+- [ ] Write tests first (TDD). Implementation only after tests exist and fail for the right reason.
+- [ ] Every MVP must include automated tests (Jest/Vitest client, Jest server) that an agent can run and that pass.
+- [ ] Feature-flag new capabilities where practical.
+- [ ] Keep scope to the stated MVP. Do not expand.
+- [ ] Prefer existing stack: React/Vite client, GraphQL (Apollo) or direct Supabase, Capacitor/SwiftUI where present.
+- [ ] All user data stays under Supabase RLS or equivalent client-side isolation.
+- [ ] Explicit user permission before any model download, camera access, or external local-service call.
+- [ ] Provide manual fallback for every AI feature.
+- [ ] Document cold-start behaviour and show loading UI.
+- [ ] Open one focused PR per item or tightly related pair.
+
+## How an AI Agent Must Use This Document
+1. Read the target item completely.
+2. Confirm acceptance criteria checkboxes.
+3. Write the listed tests first. Run them; confirm they fail.
+4. Implement the smallest change that makes the tests pass.
+5. Run verification commands.
+6. Check every acceptance criterion box in the PR description.
+7. Stop if any guardrail is violated or a human decision appears.
+
+---
+
+# Section A: Website UX/CX/UI
+
+## A.1 AI Photo Scan for Instant Inventory Population
+**Status:** Unblocked. On-device first + optional Ollama.
+
+**Acceptance criteria:**
+- [ ] Camera or file upload works on desktop and mobile web.
+- [ ] On-device model (Transformers.js) or optional Ollama returns ingredient name suggestions.
+- [ ] User sees editable confirmation list and must explicitly confirm before save.
+- [ ] Confirmed items appear in inventory via GraphQL/Supabase mutation.
+- [ ] Manual text entry fallback always available.
+- [ ] No paid vision API is called.
+- [ ] Feature is behind a flag.
+- [ ] Unit + integration tests pass.
+- [ ] axe accessibility test passes on the sheet.
+
+**TDD instructions:**
+1. Write component test for confirmation list (renders mock detections, allows edit/remove, emits confirmed payload).
+2. Write integration test that mocks model output and asserts mutation payload shape.
+3. Write axe test for the confirmation sheet.
+4. Implement: `<input type="file" accept="image/*" capture>` + getUserMedia; load small Transformers.js model (or call Ollama if detected and permitted); show confirmation UI; call bulk upsert.
+5. Verification: `cd client && npm test -- --testPathPattern=photo` and manual smoke on Vercel preview.
+
+**Guardrails:** Never auto-save detections. Never send images to a paid API. Always show confidence or “please confirm”.
+
+## A.2 Immersive Hands-Free Cooking Mode
+**Acceptance criteria:**
+- [ ] Full-screen large-type step view.
+- [ ] Screen Wake Lock requested on enter.
+- [ ] Voice “next” / “previous” / “repeat” advances steps (Web Speech API).
+- [ ] Large buttons as fallback.
+- [ ] Works offline if recipe already loaded.
+- [ ] Component tests for button and mocked speech advance pass.
+
+**TDD:** Tests for advance on button and on mocked speech result; wake-lock mock assertion. Implement route `/cook/:id`.
+
+## A.3 Real-Time Collaborative Household Lists
+**Status:** Unblocked. Pure polling.
+
+**Acceptance criteria:**
+- [ ] Shared list scoped by household_id (Supabase RLS).
+- [ ] Two clients see updates within 10 s via polling.
+- [ ] Optimistic updates with revert on error.
+- [ ] Invite via code or email (simple).
+- [ ] Server and client tests pass.
+
+**TDD:** Resolver/RLS isolation tests; client polling/optimistic test. Implement household table + membership + poll query.
+
+## A.4 One-Tap Import from Social / Recipe Sites
+**Acceptance criteria:**
+- [ ] Paste URL → queued job → draft shown for confirmation → save.
+- [ ] Known fixture URL produces structured ingredients + steps.
+- [ ] Invalid URL returns clear error.
+- [ ] UI not blocked.
+- [ ] Tests with fixture HTML pass.
+
+**TDD:** Parser unit tests; job handler test. Use open-source scraper or structured extraction. Postgres or simple queue.
+
+## A.5 Intelligent Ingredient Substitution Engine
+**Acceptance criteria:**
+- [ ] Static JSON map returns 2–3 substitutes for known ingredients.
+- [ ] Unknown returns empty + message.
+- [ ] User can accept replacement.
+- [ ] Unit tests on map pass.
+
+## A.6 Expiry-Aware Pantry with Proactive Alerts
+**Acceptance criteria:**
+- [ ] `expiresAt` field exists.
+- [ ] Items expiring in ≤3 days show badge and appear in alert query.
+- [ ] In-app banner or list of soon-to-expire items.
+- [ ] Tests for filter and badge pass.
+
+## A.7 Natural-Language / Semantic Search
+**Status:** Unblocked. Postgres FTS first.
+
+**Acceptance criteria:**
+- [ ] Query “chicken tomatoes” returns matching fixture recipes via FTS.
+- [ ] Ranking stable.
+- [ ] GIN index present.
+- [ ] Resolver tests pass.
+
+## A.8 Serving Scaler with Automatic Quantity Adjustments
+**Acceptance criteria:**
+- [ ] Pure function doubles quantities on 2→4 servings.
+- [ ] Handles fractions and common units.
+- [ ] Client UI updates live.
+- [ ] Unit tests covering edge cases pass.
+
+## A.9 High-Fidelity Visual Recipe Cards + Refreshed Masonry
+**Acceptance criteria:**
+- [ ] Responsive card grid (image, title, time, one-tap add).
+- [ ] Lazy-load images.
+- [ ] No major layout shift.
+- [ ] Component + axe tests pass.
+
+## A.10 System-Aware Theming (Dark/Light)
+**Acceptance criteria:**
+- [ ] Respects `prefers-color-scheme`.
+- [ ] Manual toggle persists in localStorage.
+- [ ] Smooth transition.
+- [ ] Hook tests pass.
+
+## A.11 Progressive Web App with Offline Cook Mode
+**Acceptance criteria:**
+- [ ] vite-plugin-pwa registers service worker.
+- [ ] Cook mode and current list available offline.
+- [ ] Lighthouse PWA checks pass (manual + CI if possible).
+- [ ] Cache versioned.
+
+## A.12 Accessibility-First Redesign (WCAG 2.2 AA+)
+**Acceptance criteria:**
+- [ ] axe-core reports zero violations on key screens.
+- [ ] Keyboard operable; focus visible; contrast ≥4.5:1.
+- [ ] Existing a11y suite expanded and green.
+
+## A.13 Meal Planning Calendar with Drag-and-Drop
+**Acceptance criteria:**
+- [ ] Weekly view; drag recipe onto day persists via mutation.
+- [ ] Reload restores assignments.
+- [ ] State/reducer tests pass.
+- [ ] Uses free library (dnd-kit or HTML5).
+
+## A.14 Nutrition Insights and Dietary Filtering
+**Acceptance criteria:**
+- [ ] Filter by existing tags (vegetarian, etc.).
+- [ ] Approximate nutrition from open data or static averages (with disclaimer).
+- [ ] Deterministic sum tests pass.
+
+## A.15 Voice Commands for Search, Add, and Navigation
+**Acceptance criteria:**
+- [ ] Mocked transcript “add milk” / “search pasta” triggers correct action.
+- [ ] Command parser unit tests pass.
+- [ ] Web Speech API with button fallback.
+
+## A.16 Micro-Interactions and Delightful Feedback
+**Acceptance criteria:**
+- [ ] Button press and list-add animations present.
+- [ ] `prefers-reduced-motion` respected.
+- [ ] Component tests pass.
+
+## A.17 Optimistic UI and Skeleton Loaders
+**Acceptance criteria:**
+- [ ] Add-to-list updates UI immediately.
+- [ ] Reverts on error.
+- [ ] Skeleton shown while loading.
+- [ ] Apollo optimisticResponse tests pass.
+
+## A.18 Retailer / Delivery Cart Export
+**Acceptance criteria:**
+- [ ] “Copy as text” and “Download CSV” work.
+- [ ] Formatter unit tests pass.
+- [ ] No paid retailer API required.
+
+## A.19 Personalized Recommendations from Inventory + History
+**Acceptance criteria:**
+- [ ] “Cook with what you have” sorted by match count against inventory.
+- [ ] Scoring function tests pass.
+- [ ] Deterministic for fixtures.
+
+## A.20 Owner Analytics Dashboard + Continuous Calibration Loop
+**Status:** Unblocked. Simple Postgres/Supabase queries.
+
+**Acceptance criteria:**
+- [ ] Admin view shows counts (lists created, recipes viewed) for 7/30 days.
+- [ ] Aggregation tests pass.
+- [ ] Protected route.
+- [ ] No paid analytics.
+
+---
+
+# Section B: Backend / Infrastructure
+
+## B.1 Always-On Backend / Eliminate Cold Starts
+**Status:** Unblocked. Animation acceptable.
+
+**Acceptance criteria:**
+- [ ] Health endpoint returns 200.
+- [ ] Loading animation / progress shown during cold start.
+- [ ] README documents free-tier cold-start behaviour.
+- [ ] Health test passes.
+
+## B.2 Redis Caching Layer
+**Status:** Optional. Skip for MVP or use free Upstash.
+
+**Acceptance criteria (if implemented):**
+- [ ] Catalogue queries cached 5 min.
+- [ ] Cache wrapper tests pass (mock Redis).
+
+## B.3 Background Job Queue
+**Acceptance criteria:**
+- [ ] Import jobs processed asynchronously.
+- [ ] Status queryable.
+- [ ] Postgres-based queue tests pass (no Redis required).
+
+## B.4 Realtime Subscriptions or Change Feeds
+**Status:** Deferred. Use polling only (see A.3).
+
+## B.5 Hybrid Search (Full-Text + Vector)
+**Status:** FTS only for MVP. pgvector optional later.
+
+**Acceptance criteria:**
+- [ ] FTS returns expected results.
+- [ ] Tests pass.
+
+## B.6 Multi-Tenant Households with Row-Level Security
+**Acceptance criteria:**
+- [ ] All inventory/list queries filtered by household via Supabase RLS.
+- [ ] Negative isolation tests pass (user A cannot see user B).
+- [ ] JWT/claims or Supabase auth used.
+
+## B.7 Observability Stack
+**Acceptance criteria:**
+- [ ] Structured JSON logs with requestId.
+- [ ] Errors include stack.
+- [ ] Logger tests pass.
+- [ ] stdout / platform logs sufficient.
+
+## B.8 API Rate Limiting and Abuse Protection
+**Acceptance criteria:**
+- [ ] 100 req/min per IP.
+- [ ] GraphQL depth limit 10.
+- [ ] Excess returns 429.
+- [ ] Middleware tests pass.
+
+## B.9 Offline-First Sync Protocol
+**Acceptance criteria:**
+- [ ] Client IndexedDB queues mutations.
+- [ ] Syncs on reconnect with last-write-wins + client IDs.
+- [ ] Sync engine unit tests pass.
+- [ ] Conflict strategy documented.
+
+## B.10 Object Storage for Images and Imports
+**Acceptance criteria:**
+- [ ] Upload returns accessible URL/key stored in DB.
+- [ ] Cloudflare R2 free tier or small base64/Postgres for MVP.
+- [ ] Upload resolver tests with mock storage pass.
+
+## B.11 Async Recipe Import Pipeline
+**Acceptance criteria:**
+- [ ] Job status transitions queued → done.
+- [ ] State machine tests pass.
+- [ ] Reuses queue from B.3.
+
+## B.12 Improved Inventory Data Model
+**Acceptance criteria:**
+- [ ] Migration adds quantity, unit, expiresAt, location.
+- [ ] CRUD works; old data readable.
+- [ ] Migration + resolver tests pass.
+
+## B.13 GraphQL Schema Evolution and Federation-Ready Design
+**Acceptance criteria:**
+- [ ] Schema modularized.
+- [ ] Existing tests still pass.
+- [ ] Deprecation comments where needed.
+
+## B.14 Modern Authentication (Passkeys + Sessions)
+**Acceptance criteria:**
+- [ ] WebAuthn passkey register + login works (mocked in tests).
+- [ ] Existing JWT/email remains as fallback.
+- [ ] Auth flow tests pass.
+
+## B.15 Feature Flags and Gradual Rollout
+**Acceptance criteria:**
+- [ ] Postgres/Supabase flag table or simple store.
+- [ ] Flag off hides feature; on shows it.
+- [ ] Flag helper tests pass.
+- [ ] Client and server both respect flags.
+
+## B.16 Database Indexing and Query Optimization
+**Acceptance criteria:**
+- [ ] Indexes on frequent filter columns.
+- [ ] EXPLAIN shows index use on key queries (documented).
+- [ ] Existing tests still pass.
+
+## B.17 Secrets and Configuration Management
+**Acceptance criteria:**
+- [ ] All secrets in env vars.
+- [ ] `.env.example` complete.
+- [ ] Startup validation fails on missing required vars.
+- [ ] Config loader tests pass.
+
+## B.18 Event-Driven Internal Architecture
+**Acceptance criteria:**
+- [ ] Simple in-process events or Supabase triggers for derived updates.
+- [ ] Event tests pass.
+- [ ] Scope limited to inventory/list changes.
+
+## B.19 CI/CD Hardening and Preview Environments
+**Acceptance criteria:**
+- [ ] CI fails on lint/test failure.
+- [ ] Preview URL available on PR (Vercel).
+- [ ] Existing workflow green.
+
+## B.20 Cost, Scaling, and Disaster-Recovery Plan
+**Acceptance criteria:**
+- [ ] README section on free-tier limits and Supabase.
+- [ ] Backup script (pg_dump or Supabase export) documented and tested locally.
+- [ ] Restore steps written.
+
+---
+
+# Section C: iOS / Native Mobile
+
+## C.1 Adaptive iPad / Tablet Layouts
+**Acceptance criteria:**
+- [ ] NavigationSplitView or size-class conditional shows sidebar on iPad, stack on iPhone.
+- [ ] Simulator previews or tests confirm.
+
+## C.2 Dedicated Hands-Free Cook Mode
+**Acceptance criteria:**
+- [ ] Full-screen large text; idle timer disabled.
+- [ ] Swipe or buttons advance.
+- [ ] View model tests pass.
+
+## C.3 Live Activities + Dynamic Island Timers
+**Acceptance criteria:**
+- [ ] ActivityKit Live Activity starts for cook timer (iOS 16.1+).
+- [ ] Attribute tests pass.
+- [ ] Widget extension present.
+
+## C.4 Home Screen & Lock Screen Widgets
+**Acceptance criteria:**
+- [ ] WidgetKit timeline provider returns entries.
+- [ ] Small widget shows list count or next recipe.
+- [ ] Provider tests pass.
+- [ ] App Group for data sharing.
+
+## C.5 Share Extension for Instant Recipe Import
+**Acceptance criteria:**
+- [ ] Share Extension accepts URL.
+- [ ] Queues via App Group; processes when app opens.
+- [ ] Payload parser tests pass.
+
+## C.6 On-Device Camera / OCR for Recipes & Pantry
+**Acceptance criteria:**
+- [ ] Vision framework extracts text from fixture image.
+- [ ] User confirms ingredients.
+- [ ] OCR wrapper tests pass.
+
+## C.7 Barcode Scanning for Packaged Goods
+**Acceptance criteria:**
+- [ ] AVFoundation scan + Open Food Facts lookup returns name.
+- [ ] Lookup client tests with mock pass.
+- [ ] Adds to inventory after confirm.
+
+## C.8 Offline-First Local Store
+**Acceptance criteria:**
+- [ ] SwiftData or GRDB persists recipes/lists.
+- [ ] Survives relaunch; offline read works.
+- [ ] Store tests pass.
+
+## C.9 Siri & App Intents Shortcuts
+**Acceptance criteria:**
+- [ ] “Add milk to shopping list” intent calls domain function.
+- [ ] Intent handler tests pass.
+
+## C.10 Push Notifications for Expiry & Low Stock
+**Acceptance criteria:**
+- [ ] Local notification scheduled 1 day before expiry.
+- [ ] Scheduler tests pass.
+- [ ] No remote push required for MVP.
+
+## C.11 Serving Scaler with Unit Conversion
+**Acceptance criteria:**
+- [ ] Swift function matches web scaling math.
+- [ ] XCTest unit tests pass.
+
+## C.12 Ingredient Substitution Suggestions
+**Acceptance criteria:**
+- [ ] Same static JSON as web.
+- [ ] Lookup tests pass.
+
+## C.13 Household Sharing & Real-Time Lists
+**Acceptance criteria:**
+- [ ] Native client consumes Supabase/GraphQL shared list.
+- [ ] Polling updates visible.
+- [ ] Client query tests pass.
+
+## C.14 Dynamic Type, VoiceOver & Accessibility
+**Acceptance criteria:**
+- [ ] Dynamic Type supported.
+- [ ] VoiceOver labels present.
+- [ ] Xcode accessibility audit clean on key screens.
+
+## C.15 Dark Mode & System Theming
+**Acceptance criteria:**
+- [ ] Follows system; optional override.
+- [ ] Color assets defined.
+
+## C.16 Haptic Feedback & Micro-Interactions
+**Acceptance criteria:**
+- [ ] UIImpactFeedbackGenerator on add/complete.
+- [ ] Mock feedback tests pass.
+
+## C.17 Meal-Planning Calendar
+**Acceptance criteria:**
+- [ ] Weekly grid; assignments persist.
+- [ ] State tests pass.
+
+## C.18 Nutrition & Dietary Badges
+**Acceptance criteria:**
+- [ ] Badges render for tagged recipes.
+- [ ] Badge logic tests pass.
+
+## C.19 Onboarding Tailored to Mobile
+**Acceptance criteria:**
+- [ ] 3-step flow; permissions just-in-time.
+- [ ] Navigation tests pass.
+- [ ] Skip available.
+
+## C.20 App Store Presence & Continuity Features
+**Status:** Unblocked for assets. Registration later.
+
+**Acceptance criteria:**
+- [ ] Screenshots and preview video assets created and stored in repo.
+- [ ] Handoff / NSUserActivity for current recipe (code + tests).
+- [ ] Marketing copy matches brand guide.
+- [ ] No Apple Developer account required yet.
+
+---
+
+# Section D: Cross-Platform / Brand
+
+## D.1 Shared Design-Token System
+**Acceptance criteria:**
+- [ ] tokens.json generates CSS variables and Swift color assets.
+- [ ] Generation snapshot tests pass.
+- [ ] Build script in monorepo.
+
+## D.2 Unified Brand Voice & Messaging Guide
+**Acceptance criteria:**
+- [ ] `docs/brand.md` exists with tone, empty states, errors, tagline.
+- [ ] Key strings referenced from UI.
+- [ ] Human review noted.
+
+## D.3 Cross-Platform Account & Continuity
+**Acceptance criteria:**
+- [ ] Supabase Auth works on web and native.
+- [ ] Deep link / Universal Link opens recipe.
+- [ ] Deep-link parser tests pass.
+
+## D.4 Platform-Specific Strengths, Shared Core
+**Acceptance criteria:**
+- [ ] Matrix of desktop vs mobile strengths documented in brand guide.
+- [ ] Roadmap items tagged accordingly.
+
+## D.5 Shared Component & Icon Library
+**Acceptance criteria:**
+- [ ] SVG icon set used on web.
+- [ ] SF Symbols or exported equivalents on iOS.
+- [ ] Component tests pass.
+
+## D.6 Unified Analytics & Attribution
+**Acceptance criteria:**
+- [ ] Key events (recipe view, list add) written to Supabase events table.
+- [ ] Aggregation query tests pass.
+- [ ] Privacy note in docs.
+
+## D.7 Consistent Onboarding & First-Value Moment
+**Acceptance criteria:**
+- [ ] Same 3 questions / first-value action on both platforms.
+- [ ] Flow tests pass.
+
+## D.8 App Store + Web Presence Alignment
+**Acceptance criteria:**
+- [ ] Tagline and key images consistent.
+- [ ] Copy matches brand guide.
+
+## D.9 Feature Flags & Gradual Cross-Platform Rollout
+**Acceptance criteria:**
+- [ ] Same flag endpoint respected on web and iOS.
+- [ ] Flag client tests pass on both.
+
+## D.10 Shared Content & Catalogue Pipeline
+**Acceptance criteria:**
+- [ ] Same recipe ID returns identical data on web and native.
+- [ ] Contract tests pass.
+
+## D.11 Notification & Engagement Strategy
+**Acceptance criteria:**
+- [ ] Strategy documented (local notifications + in-app).
+- [ ] Local expiry reminder works.
+- [ ] Scheduler tests pass.
+
+## D.12 Accessibility & Inclusive Design Standards
+**Acceptance criteria:**
+- [ ] Shared checklist in docs and PR template.
+- [ ] Key screens pass axe / Xcode audit.
+
+## D.13 Monetization & Entitlement Consistency
+**Status:** Locked. Donation model, all free.
+
+**Acceptance criteria:**
+- [ ] `docs/monetization.md` states “all features free; donations optional”.
+- [ ] No paywall or entitlement code present.
+- [ ] Donation link or button optional and non-blocking.
+
+## D.14 Support & Help Center Integration
+**Acceptance criteria:**
+- [ ] `/help` route or equivalent with FAQs.
+- [ ] Links work from both clients.
+- [ ] Route tests pass.
+
+## D.15 Social Proof & Community Touchpoints
+**Acceptance criteria:**
+- [ ] GitHub link and “made by” present.
+- [ ] Optional static testimonials.
+- [ ] Component tests pass.
+
+## D.16 Performance & Perceived Quality Benchmarks
+**Acceptance criteria:**
+- [ ] Lighthouse CI or documented budgets.
+- [ ] CI fails or warns on regression.
+- [ ] Budgets listed in docs.
+
+## D.17 Privacy & Trust Messaging
+**Acceptance criteria:**
+- [ ] Privacy policy Markdown linked.
+- [ ] Contextual disclosures for camera, inventory, household.
+- [ ] Link tests pass.
+- [ ] Human review noted.
+
+## D.18 Seasonal & Campaign Coordination
+**Acceptance criteria:**
+- [ ] Banner or content controlled by flag or date range.
+- [ ] Flag tests pass.
+
+## D.19 Design QA & Cross-Device Review Process
+**Acceptance criteria:**
+- [ ] PR template checklist includes web + iOS screenshot review.
+- [ ] Checklist present.
+
+## D.20 Brand Health Dashboard
+**Acceptance criteria:**
+- [ ] Simple admin view shows key event counts from Supabase.
+- [ ] Query tests pass.
+- [ ] Protected.
+
+---
+
+## Agent Completion Checklist (copy into every PR)
+- [ ] Tests written first and initially failing.
+- [ ] All acceptance criteria for this item checked.
+- [ ] Guardrails respected (no paid APIs, no scope creep, user confirmation for AI, RLS, etc.).
+- [ ] Verification commands run and green.
+- [ ] Feature flag used where applicable.
+- [ ] Manual fallback present for AI features.
+- [ ] Cold-start loading UI considered if relevant.
+- [ ] PR focused and linked to this document section.
+
+## Summary
+All 80 items are unblocked under the locked decisions. Agents may implement any item by following the acceptance criteria checkboxes and TDD steps above. Prioritize high-impact vertical slices (photo scan confirmation, cook mode, household polling, PWA offline, inventory model, a11y). After each PR, update this document’s checkboxes or add implementation notes.
+
