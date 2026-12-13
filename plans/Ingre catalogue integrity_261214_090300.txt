@@ -1,15 +1,14 @@
 INGRE CATALOGUE INTEGRITY
 Sibling of: Ingre recommendations_261214_082904.txt
-Location: Grok project files
+Location: plans/ on https://github.com/leoelicos/ingre , branch main
 Status date: 2026-12-14
-Repo: https://github.com/leoelicos/ingre
-Clone used for the audit: /tmp/ingre
+Repo: https://github.com/leoelicos/ingre.git
 Only data file the audit may edit: catalogue/recipe_library/recipes.json
 Schema, do not modify: catalogue/recipe_library/schema.md
-Local HEAD: bf847f1 Integrity pass 111: desserts, breads and American plates (80 checked)
-Parent: 00fca28 Integrity pass 110: breads and American desserts (80 checked)
-Origin/main: 59d1535 Integrity pass 109: cutlet, soup, pizza, curry and pudding (8 checked)
-Branch: main, ahead of origin/main by 2 commits. Not pushed. Do not push. Do not store or print a GitHub token. Do not use the GitHub contents API on this JSON file.
+GitHub is the record. A pass is not done until its commit is on origin/main.
+Do not leave research only in a local clone. Do not force-push.
+Do not store or print a GitHub token. Do not upload recipes.json through the GitHub contents API. Push with git.
+If push is rejected, fetch, rebase onto origin/main, and push again.
 
 This document is the work order for the traditional-dish library. It is not a cookbook, and it is not permission to invent dishes.
 
@@ -85,9 +84,9 @@ A handover written for a later local checkout described pass 134, 3253 name line
 
 [x] The schema rubric exists and was not modified. Score 5 is an opened own-tradition source. Score 4 is an opened reference with one cuisine. Score 3 is the dish's own page with no single cuisine. Score 2 is a list or the wrong kind of page. Score 1 is a catalogue line only.
 [x] Origin/main contains integrity passes through pass 109 (59d1535, 2026-12-06). Those passes removed non-dishes, folded only when the same dish was the same page, and walked the early catalogue for name lines. Pass 109 ended at yorkshire-pudding.
-[x] Pass 110 (00fca28, 2026-12-14) opened the next 80 English Wikipedia leads, from zeppole through icebox-cake. Twenty name lines added. Four list-only "American" rows set to Unspecified score 2 because the opened page was a family or the wrong subject: hot-water-corn-bread, san-francisco-sourdough, fudge-cake, fruit-tart. Eight Fannie Farmer score-5 dishes kept at 5 where the English page is general or names several countries. Cranberry wild rice bread: origin unknown; Minnesota and Madeline Island were not picked. Haupia stays Unspecified: the Hawaiian name is for a pudding found throughout Polynesia. Removed (0). Folded (0).
-[x] Pass 111 (bf847f1, 2026-12-14) opened the next 80 English Wikipedia leads, from jefferson-davis-pie through chiffon-cake. Eighteen name lines added. Tipsy cake set to English, score 3 to 4. Seven rows set to Unspecified where the page was the wrong subject or named no single country: jefferson-davis-pie, jelly-cream-pie, oatmeal-cookie, strawberry-rhubarb-pie, whole-wheat-bread, barbecue-chicken, pineapple-upside-down-cake. Score 2 for the wrong subject or a family: jefferson-davis-pie (Chess pie), oatmeal-cookie (the raisin cookie), shaved-ice, strawberry-rhubarb-pie, saltwater-taffy, pineapple-upside-down-cake. Whole wheat bread and barbecue chicken set to score 3. Tapioca pudding and Waldorf salad stay score 5 on Fannie Farmer. Red velvet cake stays Unspecified; the origin is unknown. Shave ice stays Unspecified; Hawaiian haukōhi and Japanese kakigōri are both stated. Removed (0). Folded (0).
-[x] Both new commits are local only. git push is not allowed from this task. Origin is still pass 109.
+[x] Pass 110 (74e07d6, 2026-12-14) opened the next 80 English Wikipedia leads, from zeppole through icebox-cake. Twenty name lines added. Four list-only "American" rows set to Unspecified score 2 because the opened page was a family or the wrong subject: hot-water-corn-bread, san-francisco-sourdough, fudge-cake, fruit-tart. Eight Fannie Farmer score-5 dishes kept at 5 where the English page is general or names several countries. Cranberry wild rice bread: origin unknown; Minnesota and Madeline Island were not picked. Haupia stays Unspecified: the Hawaiian name is for a pudding found throughout Polynesia. Removed (0). Folded (0).
+[x] Pass 111 (3ef19cb, 2026-12-14) opened the next 80 English Wikipedia leads, from jefferson-davis-pie through chiffon-cake. Eighteen name lines added. Tipsy cake set to English, score 3 to 4. Seven rows set to Unspecified where the page was the wrong subject or named no single country: jefferson-davis-pie, jelly-cream-pie, oatmeal-cookie, strawberry-rhubarb-pie, whole-wheat-bread, barbecue-chicken, pineapple-upside-down-cake. Score 2 for the wrong subject or a family: jefferson-davis-pie (Chess pie), oatmeal-cookie (the raisin cookie), shaved-ice, strawberry-rhubarb-pie, saltwater-taffy, pineapple-upside-down-cake. Whole wheat bread and barbecue chicken set to score 3. Tapioca pudding and Waldorf salad stay score 5 on Fannie Farmer. Red velvet cake stays Unspecified; the origin is unknown. Shave ice stays Unspecified; Hawaiian haukōhi and Japanese kakigōri are both stated. Removed (0). Folded (0).
+[x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
 The checked rows are in good shape. The file is not. About 17,000 rows are still score 4, and most of the long tail is a first expansion: cuisine taken from a list title, no name line, and no Pass tag. Score 2 is still too small for the number of list, plant, place, and family pages in that tail.
 
@@ -105,7 +104,9 @@ Wikipedia, one language at a time. Batch about 16 titles. Sleep about 0.45 secon
 Commit identity: Leo Wong <99461390+leoelicos@users.noreply.github.com>
 Commit subject: Integrity pass N: ... (K checked)
 Body: name lines, cuisine changes, score changes, what was left, then "Removed (0). Folded (0)."
-Do not push.
+Push to origin main in the same step as the commit: git push origin HEAD:main
+If the signed-in credential is denied, push with a token that has the repo scope and with credential.helper empty, so an old login is not sent as well.
+Then git fetch origin main. The slice is finished only when the new commit is an ancestor of origin/main.
 
 After the English sweep, the remaining integrity work is a second opening of rows that already have a Pass tag, then own-language pages only where a score 5 is actually earned. Do not promote a 4 to a 5 because an English article mentions a cookbook that was not opened.
 
@@ -128,7 +129,7 @@ After the English sweep, the remaining integrity work is a second opening of row
 [ ] Ids outside the slice are byte-for-byte unchanged.
 [ ] JSON is indent 2, ensure_ascii=False, one trailing newline.
 [ ] The commit names the pass, the count checked, what changed, what was left, and "Removed (0). Folded (0)."
-[ ] The commit is not pushed.
+[ ] The commit is on origin/main. It was not left only in a local clone.
 
 
 7. ACCEPTANCE CRITERIA FOR THE LIBRARY BEFORE ANY APP IMPORT
@@ -143,7 +144,7 @@ After the English sweep, the remaining integrity work is a second opening of row
 [ ] Bare-expansion notes that only cite a list title have been replaced or followed by a Pass sentence from the dish page, or lowered to score 2 when no dish page exists.
 [ ] authenticity_basis matches the score. It names the opened source. It does not contain a method or a quantity.
 [ ] A second full pass has re-opened rows whose first Pass tag was only a list-title expansion.
-[ ] The owner has the commits. They are not assumed to be on origin until the owner pushes them.
+[ ] origin/main contains every integrity commit. None exist only in a local clone.
 
 
 8. PLAN: DISH VIEWS IN INGRÉ
@@ -191,7 +192,7 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 8.4 Order of product work
 
 [ ] Finish section 7.
-[ ] Owner pushes the integrity commits. This task does not push.
+[ ] origin/main contains the cleaned library. The dish view is built from that commit, not from a private clone.
 [ ] Ship the read-only dish view against a snapshot of the cleaned library.
 [ ] Only after a dish view is accepted, decide case by case whether any score-4 or score-5 dish should also gain a cookable recipe. That is a new record in the cookable catalogue, written as a from-scratch method, not a paste from the library notes.
 
@@ -200,6 +201,6 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-Take the next slice at fluff-salad. Follow sections 2 and 6. Commit. Do not push. Report the pass number, how many were checked, what changed, what was left, and the next id.
+Take the next slice at fluff-salad. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
 
 Do not answer that the work is finished. Do not say that 32483 means every row has been opened. Opening the next page is the task.
