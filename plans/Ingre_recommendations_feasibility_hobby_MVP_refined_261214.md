@@ -235,6 +235,13 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 ## B.4 Realtime Subscriptions or Change Feeds
 **Status:** Deferred. Use polling only (see A.3).
 
+**Implementation notes (B.4):** No code in this PR. B.4 is marked deferred, and the Locked
+Decisions require pure polling (5-10 s) with no WebSockets or subscriptions in the MVP, so
+there is no realtime or change-feed part to build. The polling-compatible part is household
+list polling, which A.3 (PR #329, open, not merged) already provides: pure polling every 5 s
+behind the `household` flag, no WebSockets. Nothing further remains for B.4 under the locked
+decisions.
+
 ## B.5 Hybrid Search (Full-Text + Vector)
 **Status:** FTS only for MVP. pgvector optional later.
 
