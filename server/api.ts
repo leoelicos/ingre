@@ -14,6 +14,7 @@ import { EntitlementApi } from './src/datasources/entitlement'
 import { revenueCatSync } from './src/payments/revenuecat'
 import { paddleWebhook } from './src/webhooks/paddle'
 import { revenueCatWebhook } from './src/webhooks/revenuecat'
+import { limitValidationRules, rateLimit } from './src/limits/limits'
 
 /**
  * The API: Express + Apollo on /graphql and the payment webhooks. Call it once the
@@ -24,7 +25,14 @@ export const startApi = async (port: string | number): Promise<void> => {
   // Paddle + RevenueCat: a test or sandbox run with a production payment key stops here
   assertNoProductionKeys(process.env)
   const app = express()
-  const server = new ApolloServer<MyContext>({ typeDefs, resolvers })
+  // B.8: 100 requests per minute per IP, 429 above that, when RATE_LIMIT=on
+  app.use(rateLimit())
+  // B.8: GraphQL depth limit 10 when RATE_LIMIT=on
+  const server = new ApolloServer<MyContext>({
+    typeDefs,
+    resolvers,
+    validationRules: limitValidationRules()
+  })
   await server.start()
   // #314: App Store and Google Play subscription notices (verified with each store)
   const store = new StoreApi()
