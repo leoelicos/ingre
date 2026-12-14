@@ -383,6 +383,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Lookup client tests with mock pass.
 - [ ] Adds to inventory after confirm.
 
+**Implementation notes (C.7 PR, iOS):**
+- Behind a native flag, off by default (`-IngreBarcode YES` or the `INGRE_BARCODE` condition): a "Barcode lookup" section above Extra.
+- A barcode can be typed (manual fallback) or scanned with the camera. "Scan with camera" first shows an in-app question ("Allow camera" / "Not now"); only after agreeing does iOS ask for camera permission (`NSCameraUsageDescription` added). The scanner uses AVFoundation metadata output for EAN-8, EAN-13 and UPC-E.
+- `IngreCore` has the lookup client: validates 8, 12, 13 or 14 digit codes, calls the free Open Food Facts v2 API (`fields=product_name,brands`), and returns found, not found, invalid or failed. The network is behind a `BarcodeFetcher` protocol, so `BarcodeTests` uses a stub and no network.
+- The found name (and brand) is shown with "Please confirm." and added to Extra only after "Add to Extra"; "Don't add" discards it.
+- `BarcodeUITests` covers the flag off, the camera question, and the invalid-barcode message (no network).
+- No app extension target added.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
+
 ## C.8 Offline-First Local Store
 **Acceptance criteria:**
 - [ ] SwiftData or GRDB persists recipes/lists.

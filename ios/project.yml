@@ -30,6 +30,7 @@ targets:
       INFOPLIST_KEY_CFBundleDisplayName: INGRE
       INFOPLIST_FILE: Ingre/Info.plist
       INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+      INFOPLIST_KEY_NSCameraUsageDescription: The camera is used only to scan a barcode, after you agree.
   # #314: StoreKit tests against Ingre.storekit (SKTestSession), hosted in the app
   IngreTests:
     type: bundle.unit-test
