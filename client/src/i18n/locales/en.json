@@ -164,6 +164,19 @@
     "removeQuestion": "Remove {{name}} from {{source}}?",
     "amountSeparator": ", "
   },
+  "planner": {
+    "title": "Meal planner",
+    "previous": "Previous week",
+    "next": "Next week",
+    "range": "{{from}} to {{to}}",
+    "recipes": "Recipes to plan",
+    "choose": "Choose a day",
+    "plan": "Plan {{title}} for",
+    "move": "Move {{title}} to",
+    "remove": "Remove {{title}} from {{day}}",
+    "removeShort": "Remove",
+    "failed": "Could not save your meal plan."
+  },
   "plus": {
     "add": "Add an ingredient",
     "addTo": "Add an ingredient to {{recipe}}",

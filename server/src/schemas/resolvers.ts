@@ -14,6 +14,10 @@ import { submitStorePurchase } from './resolvers/user/submitStorePurchase'
 import { saveRecipe } from './resolvers/recipe/saveRecipe'
 import { removeRecipe } from './resolvers/recipe/removeRecipe'
 import { login } from './resolvers/session/login'
+import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
+import { addMealPlanEntry } from './resolvers/mealPlan/addMealPlanEntry'
+import { moveMealPlanEntry } from './resolvers/mealPlan/moveMealPlanEntry'
+import { removeMealPlanEntry } from './resolvers/mealPlan/removeMealPlanEntry'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -27,6 +31,7 @@ export const resolvers = {
   Query: {
     checkEmailAlreadyExists,
     getUser,
+    getMealPlan,
     getRecipe,
     getNumSavedRecipes,
     getSavedRecipes
@@ -37,6 +42,9 @@ export const resolvers = {
     submitStorePurchase,
     saveRecipe,
     removeRecipe,
+    addMealPlanEntry,
+    moveMealPlanEntry,
+    removeMealPlanEntry,
     login
   }
 }

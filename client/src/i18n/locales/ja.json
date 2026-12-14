@@ -157,6 +157,19 @@
     "removeQuestion": "{{source}}から{{name}}を削除しますか？",
     "amountSeparator": "、"
   },
+  "planner": {
+    "title": "献立カレンダー",
+    "previous": "前の週",
+    "next": "次の週",
+    "range": "{{from}}から{{to}}",
+    "recipes": "計画するレシピ",
+    "choose": "日を選ぶ",
+    "plan": "{{title}}を入れる日",
+    "move": "{{title}}の移動先",
+    "remove": "{{day}}から{{title}}を削除",
+    "removeShort": "削除",
+    "failed": "献立を保存できませんでした。"
+  },
   "plus": {
     "add": "材料を追加",
     "addTo": "{{recipe}}に材料を追加",
