@@ -80859,7 +80859,7 @@
         "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rissole, https://en.wikipedia.org/wiki/Rissole. The dish's own page was opened. Its lead names no cuisine, so the score is 3. Indonesian Wikipedia: Risoles names risol as the rissole. Wikipedia: Rissole does not state Brazilian, the record's cuisine, in its lead. Folded in Risoles (risoles) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Portuguese Wikipedia: Rissole, https://pt.wikipedia.org/wiki/Rissole. The dish's own page was opened. It gives French, Portuguese and Brazilian names and no single cuisine, so the score is 3. The record was marked Brazilian. The page does not state Brazilian alone. Folded in Rissol (rissol) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Brazilian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Name line from the etymology on Wikipedia: Rissole, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rissole, https://en.wikipedia.org/wiki/Rissole. The dish's own page was opened. Its lead names no cuisine, so the score is 3. Indonesian Wikipedia: Risoles names risol as the rissole. Wikipedia: Rissole does not state Brazilian, the record's cuisine, in its lead. Folded in Risoles (risoles) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Portuguese Wikipedia: Rissole, https://pt.wikipedia.org/wiki/Rissole. The dish's own page was opened. It gives French, Portuguese and Brazilian names and no single cuisine, so the score is 3. The record was marked Brazilian. The page does not state Brazilian alone. Folded in Rissol (rissol) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Brazilian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Name line from the etymology on Wikipedia: Rissole, opened 2026-12-05. Pass 122 (2026-12-15): The lead describes the fried cake and names no country. Cuisine stays Unspecified. Score stays 3. The name line already gives the Latin and French words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Portuguese Wikipedia: Rissole, https://pt.wikipedia.org/wiki/Rissole. The dish's own page was opened. It gives French, Portuguese and Brazilian names and no single cuisine, so the score is 3.",
@@ -80903,7 +80903,7 @@
         "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Torresmo, https://pt.wikipedia.org/wiki/Torresmo. The dish's own page in its own language calls it a preparation of fried pork skin. The Portuguese page names Brazilian and Portuguese cooking and other Latin regions, not one country alone, so the Brazilian cuisine field is not confirmed by it. The English page Pork rind is the general article; it names torresmo only as a Brazilian snack in its regional section. Correction 2026-12-05: stored cuisine Brazilian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Torresmo, https://pt.wikipedia.org/wiki/Torresmo. The dish's own page in its own language calls it a preparation of fried pork skin. The Portuguese page names Brazilian and Portuguese cooking and other Latin regions, not one country alone, so the Brazilian cuisine field is not confirmed by it. The English page Pork rind is the general article; it names torresmo only as a Brazilian snack in its regional section. Correction 2026-12-05: stored cuisine Brazilian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 122 (2026-12-15): The English page is Pork rind, the skin in general, not an article on torresmo. That limit is noted. The score stays 5, and the cuisine stays Unspecified. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Portuguese Wikipedia: Torresmo, https://pt.wikipedia.org/wiki/Torresmo. The dish's own page in its own language calls it a preparation of fried pork skin."
@@ -80933,7 +80933,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Baião de dois, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Baião de dois, https://en.wikipedia.org/wiki/Bai%C3%A3o_de_dois. The dish's own page says it originated in the Brazilian state of Ceará.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Baião de dois, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Baião de dois, https://en.wikipedia.org/wiki/Bai%C3%A3o_de_dois. The dish's own page says it originated in the Brazilian state of Ceará. Pass 122 (2026-12-15): The lead places the dish in Ceará, in the northeast of Brazil. Cuisine stays Brazilian. Score stays 4. The name line already gives the music and the two staples and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Baião de dois, https://en.wikipedia.org/wiki/Bai%C3%A3o_de_dois. The dish's own page says it originated in the Brazilian state of Ceará.",
@@ -80942,7 +80942,9 @@
   {
     "id": "bobo-de-camarao",
     "name": "Bobó de camarão",
-    "name_variations": [],
+    "name_variations": [
+      "shrimp bobó"
+    ],
     "description": "A Brazilian dish of shrimp in a purée of manioc meal, coconut milk and other ingredients. Like many similar dishes, it is flavored with palm oil, called dendê in Brazilian Portuguese and is traditionally served with white rice, but may also be treated as a standalone side dish",
     "cuisine": "Brazilian",
     "category": "Unspecified",
@@ -80964,7 +80966,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Bobó de camarão, https://en.wikipedia.org/wiki/Bob%C3%B3_de_camar%C3%A3o. The dish's own page calls it a Brazilian dish.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Bobó de camarão, https://en.wikipedia.org/wiki/Bob%C3%B3_de_camar%C3%A3o. The dish's own page calls it a Brazilian dish. Pass 122 (2026-12-15): The lead calls it a Brazilian dish. Cuisine stays Brazilian. Score stays 4. Also called shrimp bobó, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bobó de camarão, https://en.wikipedia.org/wiki/Bob%C3%B3_de_camar%C3%A3o. The dish's own page calls it a Brazilian dish.",
@@ -80996,7 +80998,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Caldeirada, https://en.wikipedia.org/wiki/Caldeirada, which says: it calls it a Portuguese and Galician fish stew; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Caldeirada, https://en.wikipedia.org/wiki/Caldeirada. The dish's own page was opened. It calls it a Portuguese and Galician fish stew, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Caldeirada, https://en.wikipedia.org/wiki/Caldeirada, which says: it calls it a Portuguese and Galician fish stew; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Caldeirada, https://en.wikipedia.org/wiki/Caldeirada. The dish's own page was opened. It calls it a Portuguese and Galician fish stew, so no single cuisine is stated and the score is 3. Pass 122 (2026-12-15): The lead calls it a Portuguese and Galician fish stew. Two places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Caldeirada, https://en.wikipedia.org/wiki/Caldeirada. The dish's own page was opened. It calls it a Portuguese and Galician fish stew, so no single cuisine is stated and the score is 3."
@@ -81004,7 +81006,9 @@
   {
     "id": "carne-de-sol",
     "name": "Carne-de-sol",
-    "name_variations": [],
+    "name_variations": [
+      "jabá"
+    ],
     "description": "Portuguese for \"sun-dried meat\", literally \"meat of sun\"), also called jabá ( ) is a dish from Northeastern Brazil. It consists of heavily salted beef, which is exposed to the sun for one or two days to cure",
     "cuisine": "Brazilian",
     "category": "Unspecified",
@@ -81026,7 +81030,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Carne de sol, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Carne de sol, https://en.wikipedia.org/wiki/Carne_de_sol. The dish's own page calls it a dish from Northeastern Brazil.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Carne de sol, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Carne de sol, https://en.wikipedia.org/wiki/Carne_de_sol. The dish's own page calls it a dish from Northeastern Brazil. Pass 122 (2026-12-15): The lead calls it a dish of northeastern Brazil. Cuisine stays Brazilian. Score stays 4. The name line already says sun meat and stays. Also called jabá, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Carne de sol, https://en.wikipedia.org/wiki/Carne_de_sol. The dish's own page calls it a dish from Northeastern Brazil.",
@@ -81057,10 +81061,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Coconut rice, https://en.wikipedia.org/wiki/Coconut_rice, which says: it names many regions; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Coconut rice, https://en.wikipedia.org/wiki/Coconut_rice. The dish's own page was opened. It names many regions, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Coconut rice, https://en.wikipedia.org/wiki/Coconut_rice, which says: it names many regions; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Coconut rice, https://en.wikipedia.org/wiki/Coconut_rice. The dish's own page was opened. It names many regions, so no single cuisine is stated and the score is 3. Pass 122 (2026-12-15): The lead says coconut rice is cooked across the tropics, from Southeast Asia to the Americas, Africa and Oceania. The opened page is not one country's dish. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Coconut rice, https://en.wikipedia.org/wiki/Coconut_rice. The dish's own page was opened. It names many regions, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Coconut rice, https://en.wikipedia.org/wiki/Coconut_rice. The lead describes the dish across many regions, not one cuisine. Score 2."
   },
   {
     "id": "galinhada",
@@ -81087,7 +81091,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Galinhada, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Galinhada, https://en.wikipedia.org/wiki/Galinhada. The dish's own page calls it a typical Brazilian dish.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Galinhada, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Galinhada, https://en.wikipedia.org/wiki/Galinhada. The dish's own page calls it a typical Brazilian dish. Pass 122 (2026-12-15): The lead calls it a typical Brazilian dish and gives the Portuguese word for chicken. Cuisine stays Brazilian. Score stays 4. The name line already states that and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Galinhada, https://en.wikipedia.org/wiki/Galinhada. The dish's own page calls it a typical Brazilian dish.",
@@ -81118,7 +81122,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The lead calls it a dish of Pará, in the Brazilian Amazon. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Maniçoba, https://en.wikipedia.org/wiki/Mani%C3%A7oba"
@@ -81128,7 +81132,7 @@
     "name": "Mocotó",
     "name_variations": [],
     "description": "Made from cow's feet, stewed with beans and vegetables. The name is derived from the Tupi \"mbokotó\"",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -81148,10 +81152,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mocotó, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mocotó, https://en.wikipedia.org/wiki/Mocot%C3%B3. The dish's own page calls it a Brazilian dish.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mocotó, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mocotó, https://en.wikipedia.org/wiki/Mocot%C3%B3. The dish's own page calls it a Brazilian dish. Pass 122 (2026-12-15): The lead says the dish was made in Angola, taken up in Portugal, and later adopted in Brazil. Three countries are named. Cuisine was Brazilian. Set to Unspecified. Score 4 to 3. The name line already gives the Kimbundu word and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mocotó, https://en.wikipedia.org/wiki/Mocot%C3%B3. The dish's own page calls it a Brazilian dish.",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Mocotó, https://en.wikipedia.org/wiki/Mocot%C3%B3. The lead names Angola, Portugal and Brazil, so the score is 3. Score 3.",
     "name_line": "From the Kimbundu mbokotó."
   },
   {
@@ -81179,7 +81183,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pato no tucupi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Pato no tucupi, https://en.wikipedia.org/wiki/Pato_no_tucupi. The dish's own page calls it a traditional Brazilian dish.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pato no tucupi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Pato no tucupi, https://en.wikipedia.org/wiki/Pato_no_tucupi. The dish's own page calls it a traditional Brazilian dish. Pass 122 (2026-12-15): The lead places the dish in Belém, in Pará, Brazil. Cuisine stays Brazilian. Score stays 4. The name line already says duck in tucupi sauce and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pato no tucupi, https://en.wikipedia.org/wiki/Pato_no_tucupi. The dish's own page calls it a traditional Brazilian dish.",
@@ -81210,15 +81214,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Rice and beans, https://en.wikipedia.org/wiki/Rice_and_beans, which says: it calls it a category of dishes from many cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rice and beans, https://en.wikipedia.org/wiki/Rice_and_beans. The dish's own page was opened. It calls it a category of dishes from many cultures, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Rice and beans, https://en.wikipedia.org/wiki/Rice_and_beans, which says: it calls it a category of dishes from many cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rice and beans, https://en.wikipedia.org/wiki/Rice_and_beans. The dish's own page was opened. It calls it a category of dishes from many cultures, so no single cuisine is stated and the score is 3. Pass 122 (2026-12-15): The lead calls rice and beans a category of dishes from many cultures. The opened page is not one dish. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Rice and beans, https://en.wikipedia.org/wiki/Rice_and_beans. The dish's own page was opened. It calls it a category of dishes from many cultures, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Rice and beans, https://en.wikipedia.org/wiki/Rice_and_beans. The lead calls it a category of dishes from many cultures. Score 2."
   },
   {
     "id": "sarapatel",
     "name": "Sarapatel",
-    "name_variations": [],
+    "name_variations": [
+      "sorpotel"
+    ],
     "description": "A dish of Portuguese origin now commonly cooked in the coastal Konkan region of India, primarily Goa and Mangalore (by Goan Catholics), and in northeastern Brazil. Ingredients include meat and offal of pork, but sometimes beef",
     "cuisine": "Portuguese",
     "category": "Unspecified",
@@ -81240,10 +81246,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sarapatel, https://en.wikipedia.org/wiki/Sarapatel. The dish's own page calls it a dish of Portuguese origin now commonly cooked in other places. The stored cuisine was Brazilian.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sarapatel, https://en.wikipedia.org/wiki/Sarapatel. The dish's own page calls it a dish of Portuguese origin now commonly cooked in other places. The stored cuisine was Brazilian. Pass 122 (2026-12-15): The lead says the dish is of Portuguese origin, from the Alentejo, and is also cooked in the Konkan and in northeastern Brazil. The origin named is Portugal. Cuisine stays Portuguese. Score stays 4. Name line added. Also called sorpotel.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sarapatel, https://en.wikipedia.org/wiki/Sarapatel. The dish's own page calls it a dish of Portuguese origin now commonly cooked in other places. The stored cuisine was Brazilian."
+    "authenticity_basis": "Wikipedia: Sarapatel, https://en.wikipedia.org/wiki/Sarapatel. The dish's own page calls it a dish of Portuguese origin now commonly cooked in other places. The stored cuisine was Brazilian.",
+    "name_line": "The word means confusion."
   },
   {
     "id": "sopa-de-mondongo",
@@ -81272,7 +81279,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sopa de mondongo, https://en.wikipedia.org/wiki/Sopa_de_mondongo. The dish's own page was opened. It says the soup is made in former Spanish colonies in Latin America, the Caribbean and the Philippines, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Brazilian and the folded record mondongo Peruvian. The page states neither. Folded in Mondongo (mondongo) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Brazilian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sopa de mondongo, https://en.wikipedia.org/wiki/Sopa_de_mondongo. The dish's own page was opened. It says the soup is made in former Spanish colonies in Latin America, the Caribbean and the Philippines, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Brazilian and the folded record mondongo Peruvian. The page states neither. Folded in Mondongo (mondongo) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Brazilian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 122 (2026-12-15): The lead says the soup comes from Latin America and is prepared in the Caribbean and the Philippines. Several places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sopa de mondongo, https://en.wikipedia.org/wiki/Sopa_de_mondongo. The dish's own page was opened. It says the soup is made in former Spanish colonies in Latin America, the Caribbean and the Philippines, so the score is 3. The record's cuisine field is not stated alone by this page."
@@ -81302,7 +81309,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tacacá, https://en.wikipedia.org/wiki/Tacac%C3%A1. The dish's own page calls it a typical dish of northern Brazil.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tacacá, https://en.wikipedia.org/wiki/Tacac%C3%A1. The dish's own page calls it a typical dish of northern Brazil. Pass 122 (2026-12-15): The lead calls it a dish of northern Brazil. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tacacá, https://en.wikipedia.org/wiki/Tacac%C3%A1. The dish's own page calls it a typical dish of northern Brazil."
@@ -81332,7 +81339,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Mousse de maracujá on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Mousse de maracujá, https://pt.wikipedia.org/wiki/Mousse_de_maracuj%C3%A1. The dish's own page in its own language calls it a mousse of Brazilian cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Mousse de maracujá, https://pt.wikipedia.org/wiki/Mousse_de_maracuj%C3%A1. The dish's own page in its own language calls it a mousse of Brazilian cuisine. Pass 122 (2026-12-15): The Portuguese page calls it a passion-fruit mousse of Brazilian cooking. Score stays 5. Cuisine stays Brazilian. The method was not copied. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Portuguese Wikipedia: Mousse de maracujá, https://pt.wikipedia.org/wiki/Mousse_de_maracuj%C3%A1. The dish's own page in its own language calls it a mousse of Brazilian cuisine."
@@ -81342,7 +81349,7 @@
     "name": "Pudim",
     "name_variations": [],
     "description": "Milk pudding, egg pudding, or flan—this custard dessert with caramel sauce is commonly prepared in Brazil",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -81362,10 +81369,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Pudim on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The Portuguese page says pudim is a generic name for a dessert, and also for a savoury dish. The opened page is not one Brazilian pudding. Cuisine was Brazilian. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pudim, https://pt.wikipedia.org/wiki/Pudim"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pudim, https://pt.wikipedia.org/wiki/Pudim. The page says pudim is a generic name, not one dish. Score 2."
   },
   {
     "id": "rabanada",
@@ -81374,7 +81381,7 @@
       "Rabanadas"
     ],
     "description": "A sweet version of French toast, covered with sugar and powdered cinnamon. It is usually served at Christmas",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -81394,10 +81401,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The opened page is French toast, the general fried bread, not an article on rabanada. Cuisine was Brazilian. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: French toast, https://en.wikipedia.org/wiki/French_toast"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: French toast, https://en.wikipedia.org/wiki/French_toast. The opened page is French toast, not rabanada. Score 2."
   },
   {
     "id": "tareco",
@@ -81424,7 +81431,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tareco, https://en.wikipedia.org/wiki/Tareco. The dish's own page ties it to the Northeast region of Brazil.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tareco, https://en.wikipedia.org/wiki/Tareco. The dish's own page ties it to the Northeast region of Brazil. Pass 122 (2026-12-15): The lead calls it a biscuit of the northeast of Brazil, said to have been made first in Pernambuco. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tareco, https://en.wikipedia.org/wiki/Tareco. The dish's own page ties it to the Northeast region of Brazil."
@@ -81454,7 +81461,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81484,7 +81491,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Burmese salads, an article on a category of salads. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Burmese salads, an article on a category of salads. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 122 (2026-12-15): The opened page is Burmese salads, a category of salads, not an article on gyin thoke. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Burmese salads, an article on a category of salads. It is not an article about this dish."
@@ -81514,7 +81521,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Khauk swè thoke, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Khauk swè thoke, https://en.wikipedia.org/wiki/Khauk_sw%C3%A8_thoke. The dish's own page calls it a salad dish in Burmese cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Khauk swè thoke, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Khauk swè thoke, https://en.wikipedia.org/wiki/Khauk_sw%C3%A8_thoke. The dish's own page calls it a salad dish in Burmese cuisine. Pass 122 (2026-12-15): The lead calls it a noodle salad of Burmese cuisine. Later sale in Tamil Nadu is spread, not a second origin. Cuisine stays Burmese. Score stays 4. The name line already says noodle salad and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Khauk swè thoke, https://en.wikipedia.org/wiki/Khauk_sw%C3%A8_thoke. The dish's own page calls it a salad dish in Burmese cuisine.",
@@ -81545,7 +81552,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81575,7 +81582,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81584,7 +81591,9 @@
     "id": "nan-gyi-thoke",
     "name": "Nan gyi thoke",
     "name_variations": [
-      "Nan gyi thohk"
+      "Nan gyi thohk",
+      "nangyi thoke",
+      "nangyi thote"
     ],
     "description": "Thick rice noodle salad with chickpea flour, chicken, fish cake (nga hpe), onions, coriander, spring onions, crushed dried chilli, dressed with fried crispy onion oil, fish sauce and lime",
     "cuisine": "Burmese",
@@ -81618,7 +81627,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Nan gyi thohk (nan-gyi-thohk) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Nan gyi thoke, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Nan gyi thohk (nan-gyi-thohk) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Nan gyi thoke, opened 2026-12-05. Pass 122 (2026-12-15): The lead calls it a Burmese noodle salad that began as street food in Mandalay. Cuisine stays Burmese. Score stays 4. The name line already says large thread and stays. Also spelled nangyi thoke and nangyi thote.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Nan gyi thoke, https://en.wikipedia.org/wiki/Nan_gyi_thoke",
@@ -81649,7 +81658,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81679,7 +81688,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81709,7 +81718,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81717,7 +81726,9 @@
   {
     "id": "lahpet",
     "name": "Lahpet",
-    "name_variations": [],
+    "name_variations": [
+      "laphet"
+    ],
     "description": "A salad of pickled tea leaves with fried peas, peanuts and garlic, toasted sesame, fresh garlic, tomato, green chili, crushed dried shrimps, preserved ginger and dressed with peanut oil, fish sauce and lime",
     "cuisine": "Burmese",
     "category": "Unspecified",
@@ -81739,7 +81750,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The lead says lahpet is Burmese for fermented or pickled tea, a national delicacy of Myanmar. Cuisine stays Burmese. Score stays 4. Also spelled laphet, added to name_variations. No new name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lahpet, https://en.wikipedia.org/wiki/Lahpet"
@@ -81769,7 +81780,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81799,7 +81810,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81829,7 +81840,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81859,7 +81870,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81889,7 +81900,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -81897,7 +81908,9 @@
   {
     "id": "mohinga",
     "name": "Mohinga",
-    "name_variations": [],
+    "name_variations": [
+      "mont hin gar"
+    ],
     "description": "The unofficial national dish of rice vermicelli in fish broth with onions, garlic, ginger, lemon grass and sliced tender core of banana-stem, served with boiled eggs, fried fish cake (nga hpe) and fritters (akyaw)",
     "cuisine": "Burmese",
     "category": "Unspecified",
@@ -81919,7 +81932,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The lead calls mohinga the national dish of Myanmar. Cuisine stays Burmese. Score stays 4. Also spelt mont hin gar, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mohinga, https://en.wikipedia.org/wiki/Mohinga"
@@ -81949,7 +81962,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kat kyi kaik, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kat kyi kaik, https://en.wikipedia.org/wiki/Kat_kyi_kaik. The dish's own page calls it a Burmese fried noodle dish.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kat kyi kaik, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kat kyi kaik, https://en.wikipedia.org/wiki/Kat_kyi_kaik. The dish's own page calls it a Burmese fried noodle dish. Pass 122 (2026-12-15): The lead calls it a Burmese fried noodle dish of Myeik. Cuisine stays Burmese. Score stays 4. The name line already says scissor-bitten and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kat kyi kaik, https://en.wikipedia.org/wiki/Kat_kyi_kaik. The dish's own page calls it a Burmese fried noodle dish.",
@@ -81958,7 +81971,9 @@
   {
     "id": "hsi-htamin",
     "name": "Hsi htamin",
-    "name_variations": [],
+    "name_variations": [
+      "si htamin"
+    ],
     "description": "120px",
     "cuisine": "Burmese",
     "category": "Unspecified",
@@ -81980,7 +81995,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Hsi htamin, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Hsi htamin, opened 2026-12-05. Pass 122 (2026-12-15): The lead calls it a traditional Burmese snack. Cuisine stays Burmese. Score stays 4. The name line already says oiled rice and stays. Also spelt si htamin, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hsi htamin, https://en.wikipedia.org/wiki/Hsi_htamin",
@@ -82011,7 +82026,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The lead calls it a noodle soup of Burmese cuisine. Cuisine stays Burmese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kyay oh, https://en.wikipedia.org/wiki/Kyay_oh"
@@ -82052,7 +82067,7 @@
         "note": "TasteAtlas page for this dish. Page title: Be Kin | Traditional Duck Dish From Myanmar, Southeast Asia | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes TasteAtlas: https://www.tasteatlas.com/be-kin"
@@ -82082,7 +82097,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82112,7 +82127,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82142,7 +82157,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82172,7 +82187,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82213,7 +82228,7 @@
         "note": "TasteAtlas page for this dish. Page title: San Byoke | Traditional Porridge From Myanmar, Southeast Asia | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes TasteAtlas: https://www.tasteatlas.com/san-byoke"
@@ -82245,7 +82260,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Chapathi (chapathi) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Chapati, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Burmese not supported by Wikipedia: Chapati, https://en.wikipedia.org/wiki/Chapati, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chapati, https://en.wikipedia.org/wiki/Chapati. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Chapathi (chapathi) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Chapati, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Burmese not supported by Wikipedia: Chapati, https://en.wikipedia.org/wiki/Chapati, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chapati, https://en.wikipedia.org/wiki/Chapati. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Pass 122 (2026-12-15): The lead says the flatbread originates in the Indian subcontinent and is also made in East Africa. Several regions are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Sanskrit source and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Chapati, https://en.wikipedia.org/wiki/Chapati. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3.",
@@ -82256,7 +82271,7 @@
     "name": "Danbauk",
     "name_variations": [],
     "description": "Burmese-style biryani with either chicken or mutton served with mango pickle, fresh mint and green chili",
-    "cuisine": "Burmese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -82276,10 +82291,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Biryani, the general article, which does not name danbauk. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Biryani, the general article, which does not name danbauk. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 122 (2026-12-15): The opened page is Biryani. The lead says whether it was created in Mughal India is debated, and a Persian source is also named. It is not an article on the Burmese dish alone. Cuisine was Burmese. Set to Unspecified. Score stays 2. No story was picked. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Biryani, the general article, which does not name danbauk. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Biryani, https://en.wikipedia.org/wiki/Biryani. The opened page is Biryani, and the origin is debated. Score 2. Score 2."
   },
   {
     "id": "paratha",
@@ -82306,7 +82321,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Paratha, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Burmese not supported by Wikipedia: Paratha, https://en.wikipedia.org/wiki/Paratha, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Paratha, https://en.wikipedia.org/wiki/Paratha. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Paratha, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Burmese not supported by Wikipedia: Paratha, https://en.wikipedia.org/wiki/Paratha, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Paratha, https://en.wikipedia.org/wiki/Paratha. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Pass 122 (2026-12-15): The lead says the flatbread is from the Indian subcontinent, popular in India, with versions in Myanmar and Mauritius. Several places are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Hindi word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Paratha, https://en.wikipedia.org/wiki/Paratha. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3.",
@@ -82348,7 +82363,7 @@
         "note": "TasteAtlas page for this dish. Page title: Nan Bya | Traditional Flatbread From Myanmar, Southeast Asia | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes TasteAtlas: https://www.tasteatlas.com/nan-bya"
@@ -82378,7 +82393,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Burmese not supported by Wikipedia: Seviyan, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Seviyan, https://en.wikipedia.org/wiki/Seviyan. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Burmese not supported by Wikipedia: Seviyan, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Seviyan, https://en.wikipedia.org/wiki/Seviyan. The dish is named only on a list page, not in an article of its own. Pass 122 (2026-12-15): The opened page is a disambiguation: a place in Azerbaijan, and the food. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Seviyan, https://en.wikipedia.org/wiki/Seviyan. The dish is named only on a list page, not in an article of its own."
@@ -82408,7 +82423,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82438,7 +82453,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82468,7 +82483,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82498,17 +82513,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The lead says mont di is a collective term for Burmese dishes made with thin rice noodles. The opened page is a family of dishes. Cuisine stays Burmese. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mont di, https://en.wikipedia.org/wiki/Mont_di"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Mont di, https://en.wikipedia.org/wiki/Mont_di. The lead says the name is a collective term for noodle dishes. Score 2."
   },
   {
     "id": "shan-khauk-swe",
     "name": "Shan khauk swè",
     "name_variations": [],
     "description": "Rice noodles with chicken or minced pork, onions, garlic, tomatoes, chili, crushed roasted peanuts, young vine of mangetout, served with tohu jaw or tohu nway and pickled mustard greens (monnyinjin)",
-    "cuisine": "Burmese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -82528,10 +82543,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Meeshay, an article on a different Burmese noodle dish. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Meeshay, an article on a different Burmese noodle dish. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 122 (2026-12-15): The opened page is Meeshay, a Shan noodle dish, not an article on shan khauk swe. Cuisine was Burmese. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Meeshay, an article on a different Burmese noodle dish. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Meeshay, https://en.wikipedia.org/wiki/Meeshay. The opened page is Meeshay, not shan khauk swe. Score 2. Score 2."
   },
   {
     "id": "htamin-jin",
@@ -82558,7 +82573,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Htamin jin, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Htamin jin, https://en.wikipedia.org/wiki/Htamin_jin. The dish's own page calls it a Burmese dish.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Htamin jin, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Htamin jin, https://en.wikipedia.org/wiki/Htamin_jin. The dish's own page calls it a Burmese dish. Pass 122 (2026-12-15): The lead calls it a Burmese fermented rice of the Intha people at Inle Lake. Cuisine stays Burmese. Score stays 4. The name line already says sour rice and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Htamin jin, https://en.wikipedia.org/wiki/Htamin_jin. The dish's own page calls it a Burmese dish.",
@@ -82567,7 +82582,10 @@
   {
     "id": "meeshay",
     "name": "Meeshay",
-    "name_variations": [],
+    "name_variations": [
+      "mi shay",
+      "mee shay"
+    ],
     "description": "rice noodles with pork or chicken, bean sprouts, rice flour gel, rice flour fritters, dressed with soy sauce, salted soybean, rice vinegar, fried peanut oil, chilli oil, and garnished with crisp fried onions, crushed garlic, coriander, and pickled white radish OR mustard greens",
     "cuisine": "Burmese",
     "category": "Unspecified",
@@ -82589,7 +82607,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Meeshay, https://en.wikipedia.org/wiki/Meeshay. The dish's own page calls it a Burmese cuisine dish.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Meeshay, https://en.wikipedia.org/wiki/Meeshay. The dish's own page calls it a Burmese cuisine dish. Pass 122 (2026-12-15): The lead calls it a dish of Burmese cuisine, a specialty of the Shan people of eastern Myanmar. A Yunnanese clay-pot version is also named, as a version, not a second origin of the dish. Cuisine stays Burmese. Score stays 4. Mi shay and mee shay added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Meeshay, https://en.wikipedia.org/wiki/Meeshay. The dish's own page calls it a Burmese cuisine dish."
@@ -82619,7 +82637,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82649,7 +82667,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82679,7 +82697,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82687,7 +82705,9 @@
   {
     "id": "talabaw",
     "name": "Talabaw",
-    "name_variations": [],
+    "name_variations": [
+      "talapaw"
+    ],
     "description": "120px",
     "cuisine": "Burmese",
     "category": "Unspecified",
@@ -82709,7 +82729,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Talabaw, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Talabaw, opened 2026-12-05. Pass 122 (2026-12-15): The lead says the soup originated in Karen cuisine and is a well-known soup of Myanmar. Karen is not a label. Myanmar is named, and Burmese is the stored label. Cuisine stays Burmese. Score stays 4. The name line already says great soup and stays. Also transliterated talapaw.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Talabaw, https://en.wikipedia.org/wiki/Talabaw",
@@ -82740,7 +82760,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82770,7 +82790,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82800,7 +82820,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82830,7 +82850,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82860,7 +82880,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82870,7 +82890,7 @@
     "name": "Halawa",
     "name_variations": [],
     "description": "A snack made of sticky rice, butter, coconut milk, from Indian dessert halwa. Burmese halawa is in a loose form, something like smashed potato, without baking into a hard or firmer cake in contrast to sanwin makin",
-    "cuisine": "Burmese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -82890,10 +82910,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Hālawa, Hawaii, an article on a place in Hawaii. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Hālawa, Hawaii, an article on a place in Hawaii. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Burmese dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 122 (2026-12-15): The opened page is Hālawa, a census place in Hawaii, not the sweet. Cuisine was Burmese. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Hālawa, Hawaii, an article on a place in Hawaii. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Hālawa, Hawaii, https://en.wikipedia.org/wiki/H%C4%81lawa,_Hawaii. The opened page is a place in Hawaii, not the sweet. Score 2. Score 2."
   },
   {
     "id": "phaluda",
@@ -82920,7 +82940,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -82950,7 +82970,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shwe yin aye, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shwe yin aye, opened 2026-12-05. Pass 122 (2026-12-15): The lead calls it a traditional Burmese dessert. Cuisine stays Burmese. Score stays 4. The name line already gives the Burmese words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Shwe yin aye, https://en.wikipedia.org/wiki/Shwe_yin_aye",
@@ -82961,7 +82981,7 @@
     "name": "Mont let saung",
     "name_variations": [],
     "description": "Tapioca balls, glutinous rice, grated coconut and toasted sesame with jaggery syrup in coconut milk",
-    "cuisine": "Burmese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -82981,10 +83001,10 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The title redirects to Cendol. The lead names that dessert in Brunei, Cambodia, Indonesia, Malaysia, Laos, Myanmar, Singapore, Thailand and Vietnam. Several countries are named. Cuisine was Burmese. Set to Unspecified. Score 2 to 3. Other-language names were not folded.",
     "from_scratch_notes": "",
-    "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes. The title redirects to Cendol, a dessert of several Southeast Asian countries, so the score is 3. Score 3."
   },
   {
     "id": "malaing-lone",
@@ -83011,7 +83031,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -83052,7 +83072,7 @@
         "note": "Wikidata Q4924455 (Dodol): Indonesian sweet toffee. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes Wikidata: https://www.wikidata.org/wiki/Q4924455"
@@ -83060,7 +83080,9 @@
   {
     "id": "ngapyaw-baung",
     "name": "Ngapyaw baung",
-    "name_variations": [],
+    "name_variations": [
+      "Ngapyaw paung"
+    ],
     "description": "Banana pudding dessert made from banana boiled in coconut milk and sugar",
     "cuisine": "Burmese",
     "category": "Unspecified",
@@ -83082,7 +83104,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ngapyaw baung, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ngapyaw baung, opened 2026-12-05. Pass 122 (2026-12-15): The lead calls it a traditional Burmese dessert. Cuisine stays Burmese. Score stays 4. The name line already says banana pudding and stays. Also transliterated Ngapyaw paung.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ngapyaw baung, https://en.wikipedia.org/wiki/Ngapyaw_baung",
@@ -83113,7 +83135,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): The lead calls it a seasonal Burmese snack. Cuisine stays Burmese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Htamanè, https://en.wikipedia.org/wiki/Htaman%C3%A8"
@@ -83143,7 +83165,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -83173,7 +83195,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -83203,7 +83225,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -83233,7 +83255,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -83263,7 +83285,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Burmese dishes, https://en.wikipedia.org/wiki/List_of_Burmese_dishes"
@@ -83293,7 +83315,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shwe htamin, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shwe htamin, opened 2026-12-05. Pass 122 (2026-12-15): The lead calls it a traditional Burmese dessert. Cuisine stays Burmese. Score stays 4. The name line already says golden rice and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Shwe htamin, https://en.wikipedia.org/wiki/Shwe_htamin",
@@ -83337,7 +83359,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Zhajiangmian, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Zhajiangmian, https://en.wikipedia.org/wiki/Zhajiangmian. The dish's own page calls it a dish of Chinese origin. Folded in Zhajiang mian (zhajiang-mian) on 2026-12-05: the same dish; the French page Zhajiang mian and the English page Zhajiangmian describe one dish.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Zhajiangmian, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Zhajiangmian, https://en.wikipedia.org/wiki/Zhajiangmian. The dish's own page calls it a dish of Chinese origin. Folded in Zhajiang mian (zhajiang-mian) on 2026-12-05: the same dish; the French page Zhajiang mian and the English page Zhajiangmian describe one dish. Pass 122 (2026-12-15): The lead says the noodles originated in Shandong, China, with later adaptations in Korea and Japan. Cuisine stays Chinese. Score stays 4. The name line already gives the usual translation and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Zhajiangmian, https://en.wikipedia.org/wiki/Zhajiangmian. The dish's own page calls it a dish of Chinese origin.",
