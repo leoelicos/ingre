@@ -636,5 +636,11 @@
     "previous": "前へ",
     "next": "次へ",
     "pageSize": "1ページの行数"
+  },
+  "cartExport": {
+    "copy": "テキストとしてコピー",
+    "csv": "CSVをダウンロード",
+    "copied": "リストをコピーしました",
+    "copyFailed": "リストをコピーできませんでした"
   }
 }

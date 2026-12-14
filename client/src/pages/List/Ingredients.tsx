@@ -5,6 +5,8 @@ import { Button } from 'react-aria-components'
 import type { LibraryIngredient } from '../../types/library'
 import { capitaliseFirst } from '../../utils/capitaliseFirst'
 import { HygieneNotes } from '../../components/HygieneNotes'
+import { CartExport } from './CartExport'
+import { useFlag } from '../../utils/flags/useFlag'
 import { focusById } from '../../utils/focus'
 import type { Chip } from '../../utils/chips/chips'
 import { groupChips } from '../../utils/chips/chips'
@@ -221,6 +223,7 @@ export const Ingredients: FC<{ state: IngredientsState }> = ({ state }) => {
   const { list, filter, setFilter } = state
   const [filterOpen, setFilterOpen] = useState(false)
   const [asking, setAsking] = useState(false)
+  const exportOn = useFlag('export')
   const shown = list.chips.filter((chip) => chipMatches(chip, filter))
   const view = chipView(state, INGREDIENTS_SCOPE, state.panel, chipAmount)
   return (
@@ -255,6 +258,7 @@ export const Ingredients: FC<{ state: IngredientsState }> = ({ state }) => {
           >
             {t('ingredients.refresh')}
           </Button>
+          {exportOn && <CartExport chips={list.chips} />}
         </ActionsRow>
         {asking && (
           <RefreshQuestion

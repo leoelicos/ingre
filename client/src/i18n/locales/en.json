@@ -649,5 +649,11 @@
     "previous": "Previous",
     "next": "Next",
     "pageSize": "Rows per page"
+  },
+  "cartExport": {
+    "copy": "Copy as text",
+    "csv": "Download CSV",
+    "copied": "List copied",
+    "copyFailed": "Couldn’t copy the list"
   }
 }
