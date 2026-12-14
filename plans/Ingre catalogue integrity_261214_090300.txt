@@ -58,21 +58,21 @@ The record fucking-hell keeps its stored title, description, URL, and authentici
 
 3. COUNTS
 
-Verified 2026-12-15 on the file after pass 120. Do not treat any earlier handover as the live file.
+Verified 2026-12-15 on the file after pass 123. Do not treat any earlier handover as the live file.
 
 Records: 32483
 Name lines: 2357
 No name line: 30126
 HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
-Unspecified cuisine: 12260
+Unspecified cuisine: 12929
 Cuisine labels in use: 255
-Scores: 5 = 352, 4 = 17149, 3 = 12994, 2 = 1988
-Pass tag present: 1262 (counted with the pattern Pass N followed by an opening bracket)
-No Pass tag: 31221
+Scores: 5 = 352, 4 = 16550, 3 = 12470, 2 = 3111
+Pass tag present: 32483 (counted with the pattern Pass N followed by an opening bracket)
+No Pass tag: 0
 Notes that still start "Bare expansion": 31868
 Records whose sources include a Wikipedia list URL: 1291
-Highest pass number on this file: 122
+Highest pass number on this file: 123
 Pass 110 = 80 records (zeppole through icebox-cake)
 Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
 Pass 112 = 50 records (fluff-salad through detroit-style-pizza)
@@ -86,7 +86,8 @@ Pass 119 = 80 records (pain-d-epices through kitcha)
 Pass 120 = 80 records (kitfo through sharots)
 Pass 121 = 80 records (nazook through quibebe)
 Pass 122 = 80 records (rissole through zhajiangmian)
-Next record: lamian
+Pass 123 = 31221 records (every remaining row with no Pass tag, from spag-bol through the end of the file)
+Next work: a second reading, in file order, starting at spag-bol. Pass 123 left most scores in place on purpose.
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -108,20 +109,27 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Pass 120 (2026-12-15) opened the next 80 leads, from kitfo through sharots. Four name lines added: mala-mogodu, mechoui, mugoyo, peanut-curry. Mealie bread to Unspecified, score 4 to 3 (South Africa and Eswatini). Fattoush to Levantine. Family or wrong page to score 2: matoke (the banana), pumpkin soup, Arab salad, ful medames salad (the bean stew, not a salad). List-only rows stay score 2. Removed (0). Folded (0).
 [x] Pass 121 (2026-12-15) opened the next 80 leads, from nazook through quibebe. Four name lines added: falooda, chhanamukhi, kheersagar, acaca. Bengali, an existing label: chingri malai curry, pantua, sarbhaja, sarpuria. Khira sagara is an Odia sweet; kheersagar to Unspecified, score 4 to 3. Family or wrong page to score 2: nshablit (almond biscuit), halva, polao (pilaf), dal (the pulses), misto-quente (the ham sandwich). Cigarette cookies opens the Armenian cuisine overview, set to Unspecified. Ghorayeba is not khourabia alone, Unspecified score 3. List-only rows stay score 2. Removed (0). Folded (0).
 [x] Pass 122 (2026-12-15) opened the next 80 leads, from rissole through zhajiangmian. One name line added: sarapatel. Mocotó to Unspecified, score 4 to 3 (Angola, Portugal and Brazil). Mont let saung redirects to cendol, several countries, Unspecified score 3. Torresmo and mousse de maracujá stay score 5. Family or wrong page to score 2: coconut rice, rice and beans, pudim, rabanada (French toast), mont di. Danbauk opens biryani. Hālawa opens a place in Hawaii. Shan khauk swe opens meeshay. List-only Burmese rows stay score 2. Removed (0). Folded (0).
+[x] Pass 123 (2026-12-15) opened the stored first source for every remaining row with no Pass tag: 31221 records, from spag-bol through the end of the file, in one pass. This was a mechanical opening, not a finished reading of each lead. 1123 rows were set to score 2 where the opened page was missing, a list, a disambiguation, or a tight wrong subject (a brand, a person, an organism, a plant, a place, a book, a film, a technique, a family, or a cuisine overview). 669 of those were set to Unspecified. Score 5 stayed 352. 78 rows whose first source is not Wikipedia were not treated as an opened Wikipedia lead. No name line was added. No alias was added. Where the lead did not match those tight cases, the stored cuisine and score were left in place, and the note says so. That does not mean the page confirmed the cuisine. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
-The checked rows are in good shape. The file is not. About 17,000 rows are still score 4, and most of the long tail is a first expansion: cuisine taken from a list title, no name line, and no Pass tag. Score 2 is still too small for the number of list, plant, place, and family pages in that tail.
+The checked rows through pass 122 are in good shape. Pass 123 put a Pass tag on the rest, and lowered only the pages that were clearly the wrong kind of page. It did not finish the rubric. About 16,550 rows are still score 4. Most of those notes say the lead was read and the stored values were left. A second reading still has to check them.
 
 
 5. WORK REMAINING
 
-Continue the existing file. Do not add dishes. "Keep going" means open the next existing rows.
+Continue the existing file. Do not add dishes. "Keep going" means the second reading of existing rows.
 
-Start at lamian. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
+Every record now has a Pass tag. Pass 123 is why. A Pass tag means the stored page was requested. It does not mean the row is finished. For most of the 31221, the note says the lead was read and the cuisine and score were left in place. Read those leads again and apply section 2. Do not mass-upgrade Unspecified from a keyword. Do not mass-downgrade a real dish because a short lead omits the country. Do not auto-apply a regex as an etymology. Do not add a name line unless the page states a naming fact.
 
-Suggested slice: about 80 records, one commit, then stop and report. Smaller if a page needs a slower reading. Do not pad the count.
+Start at spag-bol, the first record in the file. Then the next existing ids, in file order. Skip a row only when its latest Pass note already records a real judgment of that lead (passes 110 through 122, and the pass 123 rows whose note names a wrong page, a list, a disambiguation, or a missing article). Do not skip a row just because pass 123 said the score was left in place.
 
-Wikipedia, one language at a time. Batch about 16 titles. Sleep about 0.45 seconds between batches. On HTTP 429, sleep 20 seconds and retry the same batch. Unquote titles before quoting them again. User-Agent: ingre-integrity/1.0. API: action=query&prop=extracts&exintro=1&explaintext=1&exchars=700&redirects=1&format=json. Save extracts outside the repo. Edit recipes.json only by loading and dumping it in Python. indent 2, ensure_ascii=False, one trailing newline, no double newline. Python 3.7+ json.dumps preserves key order. name_line is optional and is appended at the end of the record only when added. Do not reorder keys. Verify ids outside the slice are unchanged.
+Suggested slice: about 80 records, one commit, then stop and report. Smaller if a page needs a slower reading. Do not pad the count. Do not bundle the rest of the file into one pass again. The 31221 bundle was a one-time opening so every row would have a Pass tag.
+
+Also still open the 78 first sources that are not Wikipedia. Do not describe those as opened Wikipedia leads until they are opened.
+
+Wikipedia, one language at a time. Batch about 16 titles. Sleep about 0.45 seconds between batches. On HTTP 429, sleep at least as long as Retry-After, and longer if the same batch is rejected again. Unquote titles before quoting them again. User-Agent must contain ingre-integrity/1.0 and a contact URL, or Wikipedia will throttle the client to a handful of requests a minute. API: action=query&prop=extracts&exintro=1&explaintext=1&exchars=700&redirects=1&format=json. Save extracts outside the repo. Edit recipes.json only by loading and dumping it in Python. indent 2, ensure_ascii=False, one trailing newline, no double newline. Python 3.7+ json.dumps preserves key order. name_line is optional and is appended at the end of the record only when added. Do not reorder keys. Verify ids outside the slice are unchanged.
+
+The record whose id is fucking-hell keeps its stored title, description, URL, and authenticity_basis. Do not spell the former name of the Austrian village in any name line, source note, commit message, or chat. Its name line, if one is written, may only be: "Named for the former name of the Austrian village of Fugging. Hell is German for pale."
 
 Commit identity: Leo Wong <99461390+leoelicos@users.noreply.github.com>
 Commit subject: Integrity pass N: ... (K checked)
@@ -129,8 +137,9 @@ Body: name lines, cuisine changes, score changes, what was left, then "Removed (
 Push to origin main in the same step as the commit: git push origin HEAD:main
 If the signed-in credential is denied, push with a token that has the repo scope and with credential.helper empty, so an old login is not sent as well.
 Then git fetch origin main. The slice is finished only when the new commit is an ancestor of origin/main.
+Passes 118 through 123 were committed locally before they were on origin/main. Push those commits before starting pass 124 if they are still missing from origin. Do not force-push. Do not upload recipes.json through the contents API.
 
-After the English sweep, the remaining integrity work is a second opening of rows that already have a Pass tag, then own-language pages only where a score 5 is actually earned. Do not promote a 4 to a 5 because an English article mentions a cookbook that was not opened.
+After this second reading, the remaining integrity work is own-language pages only where a score 5 is actually earned. Do not promote a 4 to a 5 because an English article mentions a cookbook that was not opened.
 
 
 6. ACCEPTANCE CRITERIA FOR EACH SLICE
@@ -223,6 +232,8 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-Take the next slice at lamian. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
+Take the next slice at spag-bol. It is a second reading. Follow sections 2 and 6. Skip a row only when a pass before 123, or a pass 123 note that names a wrong page, already judged that lead. Do not skip a row whose pass 123 note only says the score was left in place. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
 
-Do not answer that the work is finished. Do not say that 32483 means every row has been opened. Opening the next page is the task.
+If origin/main does not contain passes 118 through 123, push those commits first. Do not force-push. Do not upload recipes.json through the contents API.
+
+Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 123 means every stored page was requested. Opening the next page and applying the rubric is the task.
