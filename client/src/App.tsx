@@ -16,6 +16,8 @@ import {
 } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
 import { Header } from './components/Header'
+import { useServerFlags } from './utils/flags/useServerFlags'
+
 import { BottomNav } from './components/BottomNav/BottomNav'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { Login } from './pages/Admin/Login'
@@ -53,6 +55,11 @@ export function graphqlEndpoint(mode: string, override: string): string {
   return 'http://localhost:3001/graphql'
 }
 
+/** B.15: loads the server's feature flags once, inside ApolloProvider. */
+const ServerFlags = () => {
+  useServerFlags()
+  return null
+}
 /**
  * The Authorization header: the Firebase ID token when someone is signed in to Firebase,
  * else the legacy JWT (TRANSITION, Firebase Auth: until every session is a Firebase one).
@@ -117,6 +124,7 @@ export const Ingre: FC = () => {
   return (
     <LocaleBoundary locale={locale}>
       <ApolloProvider client={client}>
+        <ServerFlags />
         <Router>
           <AuthProvider>
             <StoreProvider>
