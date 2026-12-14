@@ -7,6 +7,7 @@ import { PageMain } from '../../components/SkipLink'
 import { SAVED_PATH } from '../../components/AccountMenu/accountItems'
 import { useAuth } from '../../hooks/useAuth'
 import { useAuthContext } from '../../utils/auth/AuthContext'
+import { useFlag } from '../../utils/flags/useFlag'
 import { changeTitle } from '../../utils/changeTitle'
 import { library } from '../../utils/library/recipeLibrary'
 import { useSaved } from '../../utils/saved/useSaved'
@@ -76,6 +77,21 @@ const Account: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
   )
 }
 
+/** Household list (A.3): behind its flag, for signed-in people. */
+const HouseholdLink: FC = () => {
+  const t = useT()
+  return (
+    <div>
+      <Link
+        to="/household"
+        className={LINK}
+      >
+        {t('household.open')}
+      </Link>
+    </div>
+  )
+}
+
 const Saved: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
   const t = useT()
   const names = savedNames(useSaved(loggedIn).ids)
@@ -126,6 +142,7 @@ export const ProfilePage: FC = () => {
   const t = useT()
   useEffect(() => changeTitle(t('profile.title')), [t])
   const loggedIn = useAuthContext()[0].loggedIn
+  const household = useFlag('household')
   return (
     <PageMain className="mx-auto flex w-full max-w-layout flex-col gap-6 px-gutter pb-8 pt-4">
       <h1 className="m-0 text-2xl font-semibold text-text">
@@ -133,6 +150,7 @@ export const ProfilePage: FC = () => {
       </h1>
       <Account loggedIn={loggedIn} />
       <Saved loggedIn={loggedIn} />
+      {household && loggedIn && <HouseholdLink />}
       <LanguageSection />
       <PreferencesForm />
     </PageMain>

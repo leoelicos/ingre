@@ -1,5 +1,7 @@
 import { gql } from '@apollo/client'
 import type {
+  Household,
+  HouseholdItem,
   Operation,
   Recipe,
   SavedRecipe,
@@ -113,6 +115,31 @@ export const GET_TIER: Operation<{ getUser: TierProfile }> = gql`
     getUser {
       _id
       tier
+    }
+  }
+`
+
+/** A.3: the household you are in, or null. Polled. */
+export const GET_HOUSEHOLD: Operation<{ getHousehold: Household | null }> = gql`
+  query GetHousehold {
+    getHousehold {
+      _id
+      inviteCode
+      memberCount
+    }
+  }
+`
+
+/** A.3: the household's shared list. Polled. */
+export const GET_HOUSEHOLD_ITEMS: Operation<{
+  getHouseholdItems: HouseholdItem[]
+}> = gql`
+  query GetHouseholdItems {
+    getHouseholdItems {
+      _id
+      name
+      ingredientId
+      checked
     }
   }
 `

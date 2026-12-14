@@ -25,6 +25,13 @@ export class ConflictError extends GraphQLError {
   }
 }
 
+export class InputError extends GraphQLError {
+  constructor(message: string) {
+    super(message, { extensions: { code: 'BAD_USER_INPUT' } })
+    this.name = 'InputError'
+  }
+}
+
 /** #314: store purchases can't be checked here: credentials for that store aren't set. */
 export class StoreNotConfiguredError extends GraphQLError {
   constructor(platform: string) {

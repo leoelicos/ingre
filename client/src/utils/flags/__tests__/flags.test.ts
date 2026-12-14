@@ -1,4 +1,5 @@
 import {
+  FLAGS,
   FLAGS_KEY,
   flagsFromSearch,
   isEnabled,
@@ -21,6 +22,12 @@ const memory = (): Storage => {
 }
 
 describe('feature flags (#208)', () => {
+  it('household is a known flag, off until named', () => {
+    expect(FLAGS).toContain('household')
+    expect(flagsFromSearch('?flags=household')).toEqual(['household'])
+    expect(isEnabled('household', resolveFlags('', memory()))).toBe(false)
+  })
+
   it('are all off until someone turns them on', () => {
     expect(isEnabled('tiers', resolveFlags('', memory()))).toBe(false)
   })
