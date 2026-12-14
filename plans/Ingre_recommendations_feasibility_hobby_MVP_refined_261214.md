@@ -289,9 +289,9 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## B.13 GraphQL Schema Evolution and Federation-Ready Design
 **Acceptance criteria:**
-- [ ] Schema modularized.
-- [ ] Existing tests still pass.
-- [ ] Deprecation comments where needed.
+- [x] Schema modularized. *(`server/src/schemas/typeDefs.ts` now joins four modules in `server/src/schemas/typeDefs/`: `base`, `recipe`, `session` and `user`. The schema itself is unchanged.)*
+- [x] Existing tests still pass. *(Server 46 suites, 315 tests; client 172 suites, 1578 tests. `modules.test.ts` checks the joined modules give the same schema the API serves.)*
+- [ ] Deprecation comments where needed. *(Partly: the legacy `login` mutation has a TRANSITION comment naming it a deprecation candidate. It is not marked `@deprecated`, because the native apps and preview builds still use it; see the open question.)*
 
 ## B.14 Modern Authentication (Passkeys + Sessions)
 **Acceptance criteria:**
