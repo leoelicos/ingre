@@ -434,8 +434,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.17 Meal-Planning Calendar
 **Acceptance criteria:**
-- [ ] Weekly grid; assignments persist.
-- [ ] State tests pass.
+- [ ] Weekly grid; assignments persist. *(A week-at-a-time list of seven days, add and remove, saved to one file on the device, behind `-IngrePlanner YES`. It is a list of days, not a drag-and-drop grid. Not yet confirmed by the `native` CI.)*
+- [ ] State tests pass. *(`PlannerTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.17): see the open questions in the PR.*
 
 ## C.18 Nutrition & Dietary Badges
 **Acceptance criteria:**
