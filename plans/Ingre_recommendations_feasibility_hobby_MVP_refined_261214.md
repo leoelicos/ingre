@@ -475,9 +475,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.3 Cross-Platform Account & Continuity
 **Acceptance criteria:**
-- [ ] Supabase Auth works on web and native.
-- [ ] Deep link / Universal Link opens recipe.
-- [ ] Deep-link parser tests pass.
+- [ ] Supabase Auth works on web and native. *(Blocked, not changed: this repo does not use Supabase. Web sign-in is Firebase Auth (see `docs/AUTH.md`) and the API checks Firebase ID tokens. Swapping auth providers is a product decision, so I left it. See the PR.)*
+- [ ] Deep link / Universal Link opens recipe. *(Not done. Only the link parser exists, `client/src/utils/deepLink/recipeLink.ts`. The web router has no recipe route yet, and the iOS and Android link files need values only the owner has. See the PR.)*
+- [x] Deep-link parser tests pass. *(`client/src/utils/deepLink/__tests__/recipeLink.test.ts`: 20 tests pass, 100% coverage; full client suite and 100% threshold pass.)*
+
+*Implementation note (D.3): see the open questions in the PR.*
 
 ## D.4 Platform-Specific Strengths, Shared Core
 **Acceptance criteria:**
