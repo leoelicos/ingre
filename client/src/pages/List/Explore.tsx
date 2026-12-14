@@ -53,6 +53,7 @@ import { computeExploreData } from '../../hooks/useExploreResults'
 import { copyLines, newCopy, usedLines } from '../../utils/balance/copies'
 import { catalogue } from '../../utils/library/recipeLibrary'
 import { bundledSuggestions } from '../../utils/suggest/suggest'
+import { useFlag } from '../../utils/flags/useFlag'
 import type { Suggestion } from '../../utils/suggest/suggest'
 import {
   BrowseIngredients,
@@ -301,6 +302,7 @@ const SuggestionsSection: FC<{
   const t = useT()
   const { selected, guidance } = useExplore()
   const [ack, setAck] = useState('')
+  const cookWith = useFlag('cookwith')
   const suggestions = bundledSuggestions(selected)
   const using = catalogue.filter((item) => selected.has(item.id))
   const add = (suggestion: Suggestion) => {
@@ -321,6 +323,7 @@ const SuggestionsSection: FC<{
             picked={controls.pickedIds.has(suggestion.recipe.id)}
             onAdd={() => add(suggestion)}
             primary={guidance === 'hand-held'}
+            showMatch={cookWith}
           />
         ),
         flagged: flaggedIds(suggestion.missing, guidance)
@@ -329,7 +332,7 @@ const SuggestionsSection: FC<{
   )
   return (
     <section
-      aria-label={t('suggest.title')}
+      aria-label={cookWith ? t('cookWith.title') : t('suggest.title')}
       className="flex flex-col gap-3"
     >
       <UsingBar items={using} />
@@ -343,7 +346,7 @@ const SuggestionsSection: FC<{
         <p className="m-0 text-text-secondary">{t('suggest.none')}</p>
       ) : (
         <RecipeGroup
-          title={t('suggest.title')}
+          title={cookWith ? t('cookWith.title') : t('suggest.title')}
           recipes={suggestions.map((suggestion) => suggestion.recipe)}
           controls={controls}
           saved={props.saved}

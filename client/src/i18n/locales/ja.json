@@ -636,5 +636,9 @@
     "previous": "前へ",
     "next": "次へ",
     "pageSize": "1ページの行数"
+  },
+  "cookWith": {
+    "title": "あるもので作る",
+    "uses_other": "{{total}}種類のうち{{count}}種類を使います"
   }
 }
