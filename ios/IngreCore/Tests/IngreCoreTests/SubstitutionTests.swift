@@ -47,7 +47,7 @@ final class SubstitutionTests: XCTestCase {
         let file = URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent().deletingLastPathComponent()
             .deletingLastPathComponent().deletingLastPathComponent()
-            .deletingLastPathComponent().deletingLastPathComponent()
+            .deletingLastPathComponent()
             .appendingPathComponent("client/src/data/substitutions.json")
         guard let text = try? String(contentsOf: file, encoding: .utf8) else {
             throw XCTSkip("client/src/data/substitutions.json is not in this checkout yet (A.5, PR #334)")
