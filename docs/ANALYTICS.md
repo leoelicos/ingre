@@ -32,3 +32,14 @@ Read the log in the browser console: `JSON.parse(localStorage['ingre.analytics.e
 - A remote sink belongs inside `track`, behind a consent decision from the owner; callers do not change.
 - Details are plain strings, numbers and booleans. Do not log names, emails, free text typed into
   account forms, or anything that identifies a person.
+
+## Privacy note
+
+A plain description of what the app records today. It is **not legal text** and is **not reviewed yet**: the owner decides the final wording and whether a formal privacy policy is needed.
+
+- **What is recorded.** One entry per event: its name, the time (ISO 8601, UTC) and a few plain values. The events are `ingredient_searched`, `suggestion_shown`, `ticket_added`, `mode_switched` and `war_room_item_added`. The table above says when each fires and what it holds.
+- **Where it stays.** In this browser's `localStorage` under `ingre.analytics.events`, newest 200 entries only. Nothing is sent anywhere, there are no cookies and no identifiers, and entries are not linked to an account.
+- **Text you typed.** Two events keep a short piece of text you typed: `ingredient_searched` keeps the Explore search text (`query`) and `war_room_item_added` keeps the captured item (`item`). They stay on the device like the rest. Names, emails and anything typed into account forms are never logged.
+- **Clearing it.** Clear the site's data in the browser, or call `clearEvents()`.
+- **Not covered here.** Vercel Web Analytics (production page views, #177) is a separate service and is not described by this note.
+- **Server events table: not built.** The plan (D.6) asks for key events to be written to a server events table. The owner's decision on #222 is local logging only, and a remote sink needs a consent decision first, so nothing was built. The repo also uses Express/Apollo on Postgres, not Supabase.
