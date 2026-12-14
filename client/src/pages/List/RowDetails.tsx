@@ -21,6 +21,7 @@ import { containsLine, itemsAllergens } from '../../utils/library/allergens'
 import { catalogue } from '../../utils/library/recipeLibrary'
 import type { SavedState } from '../../utils/saved/useSaved'
 import { focusById } from '../../utils/focus'
+import { useFlag } from '../../utils/flags/useFlag'
 import { amountText, displayName } from '../../utils/shopping/shoppingList'
 import type { ChipView } from './Chips'
 import { ChipList, edgeToneOf } from './Chips'
@@ -28,6 +29,7 @@ import { ChipAllergens, SourceFields, sourceMeasure } from './ChipDetails'
 import { chipChevronId, rowScope, sourceFieldId } from './chipText'
 import { MeasurementCheck } from './MeasurementAudit'
 import { PlusArea, PlusButton } from './PlusArea'
+import { ServingScaler } from './ServingScaler'
 import { Method, Notes, ROW_HEADING } from './RecipeRows'
 import { useFocusAfterRender, usePanel } from './usePanel'
 
@@ -254,25 +256,34 @@ export const CopyDetails: FC<{
   list: ChipsState
   saved: SavedState | null
   chips: Chip[]
-}> = ({ entry, title, list, saved, chips }) => (
-  <>
-    <Heart
-      saved={saved}
-      recipe={entry.recipe}
-      title={title}
-      input={() => saveInput(entry.recipe, entry.copy, catalogue)}
-    />
-    <PortionsField
-      value={entry.copy.portions}
-      onChange={(portions) => list.setPortions(entry.recipe.id, portions)}
-    />
-    <CopyChips
-      entry={entry}
-      list={list}
-      chips={chips}
-    />
-    <Customisations bullets={customisationBullets(entry.lines, entry.copy)} />
-    <Method recipe={entry.recipe} />
-    <Notes notes={recipeNotes(entry.lines)} />
-  </>
-)
+}> = ({ entry, title, list, saved, chips }) => {
+  const scaler = useFlag('scaler')
+  return (
+    <>
+      <Heart
+        saved={saved}
+        recipe={entry.recipe}
+        title={title}
+        input={() => saveInput(entry.recipe, entry.copy, catalogue)}
+      />
+      <PortionsField
+        value={entry.copy.portions}
+        onChange={(portions) => list.setPortions(entry.recipe.id, portions)}
+      />
+      {scaler && (
+        <ServingScaler
+          lines={entry.lines}
+          portions={entry.copy.portions}
+        />
+      )}
+      <CopyChips
+        entry={entry}
+        list={list}
+        chips={chips}
+      />
+      <Customisations bullets={customisationBullets(entry.lines, entry.copy)} />
+      <Method recipe={entry.recipe} />
+      <Notes notes={recipeNotes(entry.lines)} />
+    </>
+  )
+}

@@ -164,6 +164,11 @@
     "removeQuestion": "Remove {{name}} from {{source}}?",
     "amountSeparator": ", "
   },
+  "scaler": {
+    "title": "Serving scaler",
+    "servings": "Servings",
+    "line": "{{name}}: {{amount}}"
+  },
   "plus": {
     "add": "Add an ingredient",
     "addTo": "Add an ingredient to {{recipe}}",
