@@ -407,8 +407,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.12 Ingredient Substitution Suggestions
 **Acceptance criteria:**
-- [ ] Same static JSON as web.
-- [ ] Lookup tests pass.
+- [ ] Same static JSON as web. *(The Swift lookup reads the web file's shape, but `client/src/data/substitutions.json` is only in open PR #334 (A.5), so the iOS app does not bundle it yet.)*
+- [ ] Lookup tests pass. *(`SubstitutionTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.12): `IngreCore/Substitutions.swift` has `parseSubstitutions`, `hasSubstitutes` and `substitutesFor`. No screen yet; see the open questions in the PR.*
 
 ## C.13 Household Sharing & Real-Time Lists
 **Acceptance criteria:**
