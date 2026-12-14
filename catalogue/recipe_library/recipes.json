@@ -55280,10 +55280,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a staple of Louisiana Creole and Cajun cuisine, so two cuisines are named and no country. Cuisine was American. Set to Unspecified, with the old value kept here. Score stays 4. No name line.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a staple of Louisiana Creole and Cajun cuisine, so two cuisines are named and no country. Cuisine was American. Set to Unspecified, with the old value kept here. Score stays 4. No name line. Pass 113 (2026-12-15): Correction of the pass 112 score. The lead names Louisiana Creole and Cajun, so the cuisine is Unspecified and the score cannot stay 4. Score 4 to 3. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rice and gravy, https://en.wikipedia.org/wiki/Rice_and_gravy"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Rice and gravy, https://en.wikipedia.org/wiki/Rice_and_gravy. The lead names Louisiana Creole and Cajun, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "shrimp-creole",
@@ -56683,7 +56683,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead places the pizza in St. Louis, Missouri. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: St. Louis–style pizza, https://en.wikipedia.org/wiki/St._Louis%E2%80%93style_pizza"
@@ -56693,7 +56693,7 @@
     "name": "Dushbara",
     "name_variations": [],
     "description": "is a soup made of very small dumplings with ground meat inside which are boiled in lamb broth. Dushbara is usually served with vinegar",
-    "cuisine": "Azerbaijani",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56713,10 +56713,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Azerbaijani soups and stews."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Azerbaijani soups and stews. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Azerbaijani soups and stews. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The title Dushbara redirects to Joshpara. The lead calls it a dumpling popular in Central Asia, the South Caucasus and the Middle East, so no single country is named. Cuisine was Azerbaijani. Set to Unspecified. Score 4 to 3. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Joshpara, https://en.wikipedia.org/wiki/Joshpara"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Joshpara, https://en.wikipedia.org/wiki/Joshpara. Dushbara redirects here. The lead names Central Asia, the South Caucasus and the Middle East, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "ovdukh",
@@ -56754,7 +56754,7 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Azerbaijani soups and stews. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Azerbaijani soups and stews. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Ovdukh, looked up 2026-12-15. The stored source is still List of Azerbaijani soups and stews. Cuisine stays Azerbaijani. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Azerbaijani soups and stews, https://en.wikipedia.org/wiki/List_of_Azerbaijani_soups_and_stews news.az: https://news.az/recipes/24783. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
@@ -56784,10 +56784,11 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Folhado on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado, which says: the Portuguese page names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado. The dish's own page was opened. The Portuguese page names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado, which says: the Portuguese page names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado. The dish's own page was opened. The Portuguese page names no country, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The Portuguese lead describes savoury puff-pastry pastries and names no country. Cuisine stays Unspecified. Score stays 3. Name line added: the page says the name comes from the puff pastry.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado. The dish's own page was opened. The Portuguese page names no country, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Folhado, https://pt.wikipedia.org/wiki/Folhado. The dish's own page was opened. The Portuguese page names no country, so no single cuisine is stated and the score is 3.",
+    "name_line": "Named for the puff pastry (massa folhada) it is made from."
   },
   {
     "id": "caribeu",
@@ -56814,7 +56815,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Caribéu on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Caribéu, https://pt.wikipedia.org/wiki/Carib%C3%A9u. The dish's own page in its own language calls it a typical dish of the Pantanal of Mato Grosso do Sul, Brazil.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Caribéu, https://pt.wikipedia.org/wiki/Carib%C3%A9u. The dish's own page in its own language calls it a typical dish of the Pantanal of Mato Grosso do Sul, Brazil. Pass 113 (2026-12-15): The Portuguese page still calls it a typical dish of the Pantanal of Mato Grosso do Sul, of indigenous Terena origin. Cuisine stays Brazilian. Score stays 5. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Portuguese Wikipedia: Caribéu, https://pt.wikipedia.org/wiki/Carib%C3%A9u. The dish's own page in its own language calls it a typical dish of the Pantanal of Mato Grosso do Sul, Brazil."
@@ -56844,7 +56845,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Escondidinho, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Escondidinho, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a Northeastern Brazilian dish. Cuisine stays Brazilian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Escondidinho, https://en.wikipedia.org/wiki/Escondidinho",
@@ -56875,7 +56876,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Frango à passarinho on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho, which says: the Portuguese page calls it typical of Portugal and Brazil; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho. The dish's own page was opened. The Portuguese page calls it typical of Portugal and Brazil, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho, which says: the Portuguese page calls it typical of Portugal and Brazil; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho. The dish's own page was opened. The Portuguese page calls it typical of Portugal and Brazil, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The Portuguese lead calls it typical of Portugal and of Brazil, so two countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Frango à passarinho, https://pt.wikipedia.org/wiki/Frango_%C3%A0_passarinho. The dish's own page was opened. The Portuguese page calls it typical of Portugal and Brazil, so no single cuisine is stated and the score is 3."
@@ -56885,7 +56886,7 @@
     "name": "Pirão",
     "name_variations": [],
     "description": "Manoel Almeida Júnior (born December 31, 1985, in Campos dos Goytacazes), known by his nickname Pirão, is a Brazilian footballer who plays for Madureira as left back.",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56905,10 +56906,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The opened page is the footballer Manoel Almeida Júnior, nicknamed Pirão. Pirão (food) redirects to Funge, an African swallow, which is not this Brazilian dish and was not used. Cuisine was Brazilian. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pirão, https://en.wikipedia.org/wiki/Pir%C3%A3o"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pirão, https://en.wikipedia.org/wiki/Pir%C3%A3o. The opened page is a footballer, not the dish. Score 2."
   },
   {
     "id": "amanteigado",
@@ -56935,7 +56936,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -56943,7 +56944,9 @@
   {
     "id": "beijinho",
     "name": "Beijinho",
-    "name_variations": [],
+    "name_variations": [
+      "branquinho"
+    ],
     "description": "a common Brazilian birthday party candy",
     "cuisine": "Brazilian",
     "category": "dessert",
@@ -56965,7 +56968,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Beijinho, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Beijinho, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a typical Brazilian birthday sweet. Cuisine stays Brazilian. Score stays 4. Also known as branquinho, added to name_variations. The belief that it was once called Nun's kiss was not picked. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Beijinho, https://en.wikipedia.org/wiki/Beijinho",
@@ -56996,7 +56999,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57026,7 +57029,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a Brazilian cookie popular in Santa Catarina. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bijajica, https://en.wikipedia.org/wiki/Bijajica"
@@ -57056,7 +57059,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Biroró, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57086,7 +57089,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bolo de rolo, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bolo de rolo, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a cake from Pernambuco, recognized as a national dish in Brazilian law. Cuisine stays Brazilian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bolo de rolo, https://en.wikipedia.org/wiki/Bolo_de_rolo",
@@ -57117,7 +57120,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a cake from Pernambuco, recognized as cultural heritage of that state. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bolo Souza Leão, https://en.wikipedia.org/wiki/Bolo_Souza_Le%C3%A3o"
@@ -57147,10 +57150,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte, which says: it gives the German and Italian words and names no single cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte. The dish's own page was opened. It gives the German and Italian words and names no single cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte, which says: it gives the German and Italian words and names no single cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte. The dish's own page was opened. It gives the German and Italian words and names no single cuisine, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead describes a layered cake and names no single cuisine. Cuisine stays Unspecified. Score stays 3. Name line added: the page gives the word's path from German Torte and Italian torta.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte. The dish's own page was opened. It gives the German and Italian words and names no single cuisine, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Torte, https://en.wikipedia.org/wiki/Torte. The dish's own page was opened. It gives the German and Italian words and names no single cuisine, so no single cuisine is stated and the score is 3.",
+    "name_line": "From German Torte, in turn from Italian torta."
   },
   {
     "id": "broinha-de-coco",
@@ -57177,7 +57181,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57218,7 +57222,7 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts scc10.com.br: https://scc10.com.br/colunistas/gastronomia-tradicional-da-ilha-de-santa-catarina-acoriana-ou-manezinha/. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
@@ -57248,7 +57252,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Cajuzinho, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Cajuzinho, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a popular Brazilian party sweet. Cuisine stays Brazilian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cajuzinho, https://en.wikipedia.org/wiki/Cajuzinho",
@@ -57281,7 +57285,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Éclair, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Éclair, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead describes the pastry and names no country. Cuisine stays Unspecified. Score stays 3. The name line already says the reason for the name is disputed and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Éclair, https://en.wikipedia.org/wiki/%C3%89clair. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
@@ -57314,7 +57318,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada, which says: it names many countries in Latin America and Europe; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada. The dish's own page was opened. It names many countries in Latin America and Europe, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada, which says: it names many countries in Latin America and Europe; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada. The dish's own page was opened. It names many countries in Latin America and Europe, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead says the confection is found in many parts of Latin America and Europe and names many countries. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Cocada, https://en.wikipedia.org/wiki/Cocada. The dish's own page was opened. It names many countries in Latin America and Europe, so no single cuisine is stated and the score is 3."
@@ -57344,7 +57348,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57374,7 +57378,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57415,7 +57419,7 @@
         "note": "Wikidata Q2981212 (Cocada): traditional coconut confection found in Latin America. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts Wikidata: https://www.wikidata.org/wiki/Q2981212"
@@ -57423,7 +57427,9 @@
   {
     "id": "creme-de-papaya",
     "name": "Creme de papaya",
-    "name_variations": [],
+    "name_variations": [
+      "papaya mousse"
+    ],
     "description": "a frozen dessert",
     "cuisine": "Brazilian",
     "category": "dessert",
@@ -57445,7 +57451,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a Brazilian dessert. Cuisine stays Brazilian. Score stays 4. Also known as papaya mousse, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Creme de papaya, https://en.wikipedia.org/wiki/Creme_de_papaya"
@@ -57453,7 +57459,10 @@
   {
     "id": "curau",
     "name": "Curau",
-    "name_variations": [],
+    "name_variations": [
+      "corá",
+      "papa-de-milho"
+    ],
     "description": "a sweet custard-like dessert made from the pressed juice of unripe maize, cooked with milk and sugar",
     "cuisine": "Brazilian",
     "category": "dessert",
@@ -57475,7 +57484,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a Brazilian dessert and gives regional names. Cuisine stays Brazilian. Score stays 4. corá and papa-de-milho added to name_variations. Canjica was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Curau, https://en.wikipedia.org/wiki/Curau"
@@ -57505,7 +57514,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Cuscuz de tapioca on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Cuscuz de tapioca, https://pt.wikipedia.org/wiki/Cuscuz_de_tapioca. The dish's own page in its own language calls it a Brazilian dish from Bahia.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Portuguese Wikipedia: Cuscuz de tapioca, https://pt.wikipedia.org/wiki/Cuscuz_de_tapioca. The dish's own page in its own language calls it a Brazilian dish from Bahia. Pass 113 (2026-12-15): The Portuguese page still calls it a Brazilian dish of Bahian origin. Cuisine stays Brazilian. Score stays 5. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Portuguese Wikipedia: Cuscuz de tapioca, https://pt.wikipedia.org/wiki/Cuscuz_de_tapioca. The dish's own page in its own language calls it a Brazilian dish from Bahia."
@@ -57535,7 +57544,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57565,7 +57574,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57595,7 +57604,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Fatia de Braga, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57625,7 +57634,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fios de ovos, https://en.wikipedia.org/wiki/Fios_de_ovos. The dish's own page calls it a traditional Portuguese sweet food. The record was marked Brazilian. The page calls it Portuguese and says it spread to many countries. Name line from the etymology on Wikipedia: Fios de ovos, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fios de ovos, https://en.wikipedia.org/wiki/Fios_de_ovos. The dish's own page calls it a traditional Portuguese sweet food. The record was marked Brazilian. The page calls it Portuguese and says it spread to many countries. Name line from the etymology on Wikipedia: Fios de ovos, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a traditional Portuguese sweet that later spread to several Asian countries. Cuisine stays Portuguese. Score stays 4. Names used in Japan, Cambodia, Malaysia, Thailand and Kerala were not added: foi thong and keiran sōmen are already separate records, and the others were not folded. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fios de ovos, https://en.wikipedia.org/wiki/Fios_de_ovos. The dish's own page calls it a traditional Portuguese sweet food.",
@@ -57656,7 +57665,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a Brazilian confection of the Baixada Cuiabana and the Pantanal in Mato Grosso. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Furrundu, https://en.wikipedia.org/wiki/Furrundu"
@@ -57686,7 +57695,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Mané pança, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -57716,7 +57725,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Mané pelado, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Mané pelado, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a Brazilian cake traditional to Goiás and the Center-West. Cuisine stays Brazilian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mané pelado, https://en.wikipedia.org/wiki/Man%C3%A9_pelado",
@@ -57747,7 +57756,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a Brazilian coconut pudding and distinguishes the Portuguese manjar branco. Cuisine stays Brazilian. Score stays 4. Tembleque was not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Manjar branco, https://en.wikipedia.org/wiki/Manjar_branco"
@@ -57777,7 +57786,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Maria-mole, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Maria-mole, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a dessert popular in Brazil. Cuisine stays Brazilian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Maria-mole, https://en.wikipedia.org/wiki/Maria-mole",
@@ -57819,7 +57828,7 @@
         "note": "Wikidata Q10333224 (Munguzá): Brazilian sweet porridge. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Mugunzá or Mungunzá, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts Wikidata: https://www.wikidata.org/wiki/Q10333224"
@@ -57849,7 +57858,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Olho de sogra, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Olho de sogra, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a Brazilian candy and says the name comes from its eye-like shape. Cuisine stays Brazilian. Score stays 4. The name line already states that and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Olho de sogra, https://en.wikipedia.org/wiki/Olho_de_sogra",
@@ -57880,7 +57889,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Paçoca, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Paçoca, opened 2026-12-05. Pass 113 (2026-12-15): The lead describes the savory cassava-and-dried-meat dish of indigenous origin. Cuisine stays Brazilian. Score stays 4. The name line already states the Tupi origin and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Paçoca, https://en.wikipedia.org/wiki/Pa%C3%A7oca",
@@ -57911,7 +57920,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami, which says: it calls it an Italian and Portuguese dessert; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami. The dish's own page was opened. It calls it an Italian and Portuguese dessert, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami, which says: it calls it an Italian and Portuguese dessert; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami. The dish's own page was opened. It calls it an Italian and Portuguese dessert, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead calls it an Italian and Portuguese dessert. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Chocolate salami, https://en.wikipedia.org/wiki/Chocolate_salami. The dish's own page was opened. It calls it an Italian and Portuguese dessert, so no single cuisine is stated and the score is 3."
@@ -57941,7 +57950,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Pão de mel on pt Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel, which says: the Portuguese page gives a European origin and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel. The dish's own page was opened. The Portuguese page gives a European origin and names no single country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel, which says: the Portuguese page gives a European origin and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel. The dish's own page was opened. The Portuguese page gives a European origin and names no single country, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The Portuguese lead calls it a sweet of European origin and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pão de mel, https://pt.wikipedia.org/wiki/P%C3%A3o_de_mel. The dish's own page was opened. The Portuguese page gives a European origin and names no single country, so no single cuisine is stated and the score is 3."
@@ -57971,7 +57980,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Papo-de-anjo, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Papo-de-anjo, https://en.wikipedia.org/wiki/Papo-de-anjo. The dish's own page calls it a traditional Portuguese dessert. The stored cuisine was Brazilian.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Papo-de-anjo, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Papo-de-anjo, https://en.wikipedia.org/wiki/Papo-de-anjo. The dish's own page calls it a traditional Portuguese dessert. The stored cuisine was Brazilian. Pass 113 (2026-12-15): The lead calls it a traditional Portuguese dessert. Cuisine stays Portuguese. Score stays 4. The name line already gives the rough translation and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Papo-de-anjo, https://en.wikipedia.org/wiki/Papo-de-anjo. The dish's own page calls it a traditional Portuguese dessert. The stored cuisine was Brazilian.",
@@ -58002,7 +58011,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -58043,7 +58052,7 @@
         "note": "TasteAtlas page for this dish. Page title: Pastel de Santa Clara | Traditional Sweet Pastry From Coimbra, Portugal | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Pastel de Santa Clara, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts TasteAtlas: https://www.tasteatlas.com/pastel-de-santa-clara"
@@ -58073,7 +58082,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a mousse from Brazilian cuisine. Cuisine stays Brazilian. Score stays 4. Mousse de maracujá was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Passion fruit mousse, https://en.wikipedia.org/wiki/Passion_fruit_mousse"
@@ -58103,7 +58112,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pavê, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pavê, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a traditional Brazilian dessert of the south and southeast. Cuisine stays Brazilian. Score stays 4. The name line already gives the claimed French origin and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pavê, https://en.wikipedia.org/wiki/Pav%C3%AA",
@@ -58134,7 +58143,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pé de moleque, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pé de moleque, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a traditional candy of São Paulo cuisine. Cuisine stays Brazilian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pé de moleque, https://en.wikipedia.org/wiki/P%C3%A9_de_moleque",
@@ -58165,7 +58174,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Pudim de leite condensado, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -58195,7 +58204,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead says the tart originated in Brazil. Cuisine stays Brazilian. Score stays 4. Queijada de Sintra was not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Queijadinha, https://en.wikipedia.org/wiki/Queijadinha"
@@ -58203,7 +58212,9 @@
   {
     "id": "quindim",
     "name": "Quindim",
-    "name_variations": [],
+    "name_variations": [
+      "quindão"
+    ],
     "description": "a popular Brazilian baked custard dessert",
     "cuisine": "Brazilian",
     "category": "dessert",
@@ -58225,7 +58236,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Quindim, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Quindim, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a popular Brazilian dessert of Portuguese heritage. Cuisine stays Brazilian. Score stays 4. Quindão, the name for the same mixture in a ring mold, added to name_variations. The name line already states the Kikongo origin and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Quindim, https://en.wikipedia.org/wiki/Quindim",
@@ -58256,7 +58267,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Romeu e Julieta, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Romeu e Julieta, opened 2026-12-05. Pass 113 (2026-12-15): The lead calls it a traditional Brazilian dessert and says the name refers to the Shakespearean couple. Cuisine stays Brazilian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Romeu e Julieta, https://en.wikipedia.org/wiki/Romeu_e_Julieta",
@@ -58287,7 +58298,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Brazilian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian sweets and desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Torta alemã, looked up 2026-12-15. The stored source is still List of Brazilian sweets and desserts. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Brazilian_sweets_and_desserts"
@@ -58319,7 +58330,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead says it originates from the United Kingdom. Cuisine stays British. Score stays 4. Pikelet was not added: the lead says pikelets are a thinner bread. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Crumpet, https://en.wikipedia.org/wiki/Crumpet"
@@ -58349,7 +58360,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin, which says: its lead names no single country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin. The dish's own page was opened. Its lead names no single country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin, which says: its lead names no single country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin. The dish's own page was opened. Its lead names no single country of origin, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead describes the bread and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: English muffin, https://en.wikipedia.org/wiki/English_muffin. The dish's own page was opened. Its lead names no single country of origin, so no single cuisine is stated and the score is 3."
@@ -58359,7 +58370,7 @@
     "name": "Griddle scone",
     "name_variations": [],
     "description": "A scone ( SKON or SKOHN) is a traditional British and Irish baked good, popular in the United Kingdom, Ireland, Canada, Australia and New Zealand. In the US, scones are a different baked product from the rest of the world, usually sweeter, triangular in shape and served on their own. Scones are usually made of either wheat flour or oatmeal, with baking powder as a leavening agent, and baked on sheet pans, or fried in a frying pan. A scone can be either lightly sweetened...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58379,10 +58390,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Scone, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Scone, opened 2026-12-05. Pass 113 (2026-12-15): Griddle scone redirects to Scone. The lead calls the scone a traditional British and Irish baked good, so two countries are named. Cuisine was British. Set to Unspecified. Score 4 to 3. The name line already says the origin of the word is obscure and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Scone, https://en.wikipedia.org/wiki/Scone",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Scone, https://en.wikipedia.org/wiki/Scone. Griddle scone redirects here. The lead names Britain and Ireland, so no single cuisine is stated and the score is 3.",
     "name_line": "The origin of the word scone is obscure."
   },
   {
@@ -58390,7 +58401,7 @@
     "name": "Scotch pancake",
     "name_variations": [],
     "description": "also called pikelet (Australia and New Zealand) or drop scone (some areas of Scotland; Australian and New Zealand)",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58410,17 +58421,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Scotch pancake redirects to Pancake. The lead is the general pancake, eaten in many societies, and is not an article on the Scotch pancake. Cuisine was British. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pancake, https://en.wikipedia.org/wiki/Pancake"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pancake, https://en.wikipedia.org/wiki/Pancake. Scotch pancake redirects here. The opened page is the pancake family, not an article on the Scotch pancake. Score 2."
   },
   {
     "id": "staffordshire-oatcake",
     "name": "Staffordshire oatcake",
     "name_variations": [],
     "description": "called oat cakes by locals",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58451,17 +58462,17 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a local speciality of north Staffordshire in England. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Staffordshire oatcake, https://en.wikipedia.org/wiki/Staffordshire_oatcake"
+    "authenticity_basis": "Wikipedia: Staffordshire oatcake, https://en.wikipedia.org/wiki/Staffordshire_oatcake. The lead places it in England. Score 4."
   },
   {
     "id": "barley-bread",
     "name": "Barley bread",
     "name_variations": [],
     "description": "Barley bread is a type of bread made from barley flour derived from the grain of the barley plant. In the British Isles it is a bread which dates back to the Iron Age. Today, barley flour is commonly blended (in a smaller proportion) with wheat flour to make conventional breadmaking flour.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58481,10 +58492,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead says that in the British Isles it dates to the Iron Age. The British Isles are not one country. Cuisine was British. Set to Unspecified. Score 4 to 3. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barley bread, https://en.wikipedia.org/wiki/Barley_bread"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Barley bread, https://en.wikipedia.org/wiki/Barley_bread. The lead names the British Isles, not one country, so the score is 3."
   },
   {
     "id": "cockle-bread",
@@ -58511,7 +58522,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a British bread. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cockle bread, https://en.wikipedia.org/wiki/Cockle_bread"
@@ -58521,10 +58532,11 @@
     "name": "Rowie",
     "name_variations": [
       "Buttery",
-      "Buttery (bread)"
+      "Buttery (bread)",
+      "Aberdeen roll"
     ],
     "description": "A rowie, also known as a buttery or Aberdeen roll, is a savoury bread roll originating from Aberdeen, Scotland.",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58544,17 +58556,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Buttery (buttery-bread) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Buttery (buttery-bread) on 2026-12-05: the same dish on the same page. Pass 113 (2026-12-15): The lead says it originates from Aberdeen, Scotland. Cuisine British to Scottish, an existing label. Score stays 4. Also known as Aberdeen roll, added to name_variations. Buttery was already stored. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Buttery (bread), https://en.wikipedia.org/wiki/Buttery_(bread)"
+    "authenticity_basis": "Wikipedia: Buttery (bread), https://en.wikipedia.org/wiki/Buttery_(bread). The lead says the roll originates from Aberdeen, Scotland. Score 4."
   },
   {
     "id": "batch-loaf",
     "name": "Batch loaf",
     "name_variations": [],
     "description": "A plain loaf, slices of which are known in Scots as plain breid (pronounced [plen brid]), is a traditional style of loaf made chiefly in Scotland and Ireland. It has a dark, well-fired crust on the top and bottom of the bread. There is no crust on the sides due to the unbaked loaves being stuck together in batches, baked together then torn into individual loaves afterwards. The term batch loaf is sometimes used. This was once the more widely available style of loaf in...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58574,17 +58586,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The opened page is Plain loaf, which says the loaf is made chiefly in Scotland and Ireland and that batch loaf is sometimes used as the name. Two countries are named. Cuisine was British. Set to Unspecified. Score 4 to 3. The plain-loaf record was not folded. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf. The lead names Scotland and Ireland, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "cottage-loaf",
     "name": "Cottage loaf",
     "name_variations": [],
     "description": "A cottage loaf is a traditional type of bread originating in England. The loaf is characterised by its shape, which is essentially that of two round loaves, one on top of the other, with the upper one being smaller: the shape is similar to that of the French brioche à tête and the pain chapeau of Finistère. The origins of the name and shape are unknown but possibly extend back hundreds of years. Elizabeth David, who described the cottage loaf in her English Bread and...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58604,15 +58616,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead says the loaf originates in England and that the origins of the name are unknown. Cuisine British to English, an existing label. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cottage loaf, https://en.wikipedia.org/wiki/Cottage_loaf"
+    "authenticity_basis": "Wikipedia: Cottage loaf, https://en.wikipedia.org/wiki/Cottage_loaf. The lead says the loaf originates in England. Score 4.",
+    "name_line": "The origins of the name are unknown."
   },
   {
     "id": "manchet",
     "name": "Manchet",
-    "name_variations": [],
+    "name_variations": [
+      "manchette"
+    ],
     "description": "Manchet, manchette or michette is a wheaten, yeast-leavened bread of very good quality, or a small flat circular loaf. It is a bread that was small enough to be held in the hand.",
     "cuisine": "Unspecified",
     "category": "bread",
@@ -58634,7 +58649,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead describes the bread and names no country. Cuisine stays Unspecified. Score stays 3. Manchette added to name_variations. Michette was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Manchet, https://en.wikipedia.org/wiki/Manchet. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -58642,7 +58657,9 @@
   {
     "id": "milk-roll",
     "name": "Milk roll",
-    "name_variations": [],
+    "name_variations": [
+      "Blackpool roll"
+    ],
     "description": "also known as a 'Blackpool milk roll'",
     "cuisine": "British",
     "category": "bread",
@@ -58664,7 +58681,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a British bread associated with Blackpool. Cuisine stays British. Score stays 4. Also known as Blackpool roll, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Milk roll, https://en.wikipedia.org/wiki/Milk_roll"
@@ -58694,7 +58711,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead says the loaf was introduced in Britain in 1942. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: National Loaf, https://en.wikipedia.org/wiki/National_Loaf"
@@ -58724,7 +58741,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it the most common loaf in the United Kingdom. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pan loaf, https://en.wikipedia.org/wiki/Pan_loaf"
@@ -58732,7 +58749,9 @@
   {
     "id": "plain-loaf",
     "name": "Plain loaf",
-    "name_variations": [],
+    "name_variations": [
+      "plain breid"
+    ],
     "description": "A plain loaf, slices of which are known in Scots as plain breid (pronounced [plen brid]), is a traditional style of loaf made chiefly in Scotland and Ireland. It has a dark, well-fired crust on the top and bottom of the bread. There is no crust on the sides due to the unbaked loaves being stuck together in batches, baked together then torn into individual loaves afterwards. The term batch loaf is sometimes used. This was once the more widely available style of loaf in...",
     "cuisine": "Unspecified",
     "category": "bread",
@@ -58754,7 +58773,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf, which says: it says it is made chiefly in Scotland and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf. The dish's own page was opened. It says it is made chiefly in Scotland and Ireland, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf, which says: it says it is made chiefly in Scotland and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf. The dish's own page was opened. It says it is made chiefly in Scotland and Ireland, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead says the loaf is made chiefly in Scotland and Ireland. Cuisine stays Unspecified. Score stays 3. Plain breid, the Scots name for the slices, added to name_variations. Batch loaf was not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Plain loaf, https://en.wikipedia.org/wiki/Plain_loaf. The dish's own page was opened. It says it is made chiefly in Scotland and Ireland, so no single cuisine is stated and the score is 3."
@@ -58762,7 +58781,9 @@
   {
     "id": "tiger-bread",
     "name": "Tiger bread",
-    "name_variations": [],
+    "name_variations": [
+      "Dutch crunch"
+    ],
     "description": "Tiger bread (Dutch: Tijgerbrood), also known as Dutch crunch and under various brand names, is a bread of Dutch origin that has a mottled crust.",
     "cuisine": "Dutch",
     "category": "bread",
@@ -58795,7 +58816,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tiger bread, https://en.wikipedia.org/wiki/Tiger_bread. The dish's own page calls it a bread of Dutch origin. The stored cuisine was British.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Tiger bread, https://en.wikipedia.org/wiki/Tiger_bread. The dish's own page calls it a bread of Dutch origin. The stored cuisine was British. Pass 113 (2026-12-15): The lead calls it a bread of Dutch origin. Cuisine stays Dutch. Score stays 4. Also known as Dutch crunch, added to name_variations. Tijgerbrood was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tiger bread, https://en.wikipedia.org/wiki/Tiger_bread. The dish's own page calls it a bread of Dutch origin. The stored cuisine was British."
@@ -58805,7 +58826,7 @@
     "name": "Barm cake",
     "name_variations": [],
     "description": "A barm cake is a soft, round, flattish bread from North West England, traditionally leavened with barm. Bacon is often the filling for a barm cake, whether served at home or in cafes or bakers in Lancashire. Chips are also a popular filling, sold in most fish and chip shops in the North West of England and often called a chip barm. Another popular filling in the North West, particularly Bolton, is a pasty barm. In Wigan, a whole savoury pie is served in a barm cake,...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58825,10 +58846,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a bread from North West England. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barm cake, https://en.wikipedia.org/wiki/Barm_cake"
+    "authenticity_basis": "Wikipedia: Barm cake, https://en.wikipedia.org/wiki/Barm_cake. The lead places it in North West England. Score 4."
   },
   {
     "id": "bap",
@@ -58855,7 +58876,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: BAP, a disambiguation page that names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: BAP, https://en.wikipedia.org/wiki/BAP. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: BAP, a disambiguation page that names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: BAP, https://en.wikipedia.org/wiki/BAP. The dish is named only on a list page, not in an article of its own. Pass 113 (2026-12-15): The opened page is a disambiguation. Bap (bread) redirects to List of bread rolls, not an article on the bap. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: BAP, https://en.wikipedia.org/wiki/BAP. The dish is named only on a list page, not in an article of its own."
@@ -58865,7 +58886,7 @@
     "name": "Devonshire split",
     "name_variations": [],
     "description": "(traditionally part of a cream tea, rather than scones)",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58885,10 +58906,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Cream tea, an article on the afternoon tea service. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of British breads, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Cream tea, an article on the afternoon tea service. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of British breads, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 113 (2026-12-15): Devonshire split redirects to Cream tea, which describes the afternoon tea, not this bun. Cuisine was British. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Cream tea, an article on the afternoon tea service. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Cream tea, https://en.wikipedia.org/wiki/Cream_tea. Devonshire split redirects here. The opened page is the cream tea, not an article on the split. Score 2."
   },
   {
     "id": "scuffler",
@@ -58915,7 +58936,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a bread of the Pontefract, Featherstone and Castleford area of West Yorkshire. Yorkshire is not a cuisine label. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Scuffler, https://en.wikipedia.org/wiki/Scuffler"
@@ -58925,7 +58946,7 @@
     "name": "Stottie cake",
     "name_variations": [],
     "description": "A stottie/stotty (cake) is a type of bread from North East England.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -58945,10 +58966,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a bread from North East England. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Stottie cake, https://en.wikipedia.org/wiki/Stottie_cake"
+    "authenticity_basis": "Wikipedia: Stottie cake, https://en.wikipedia.org/wiki/Stottie_cake. The lead places it in North East England. Score 4."
   },
   {
     "id": "lancashire-oven-bottom",
@@ -58975,7 +58996,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Lancashire oven bottom, looked up 2026-12-15. The stored source is still List of British breads. Cuisine stays British. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of British breads, https://en.wikipedia.org/wiki/List_of_British_breads"
@@ -58985,7 +59006,7 @@
     "name": "Farl",
     "name_variations": [],
     "description": "A farl is any of various quadrant-shaped flatbreads and cakes, traditionally made by cutting a round into four pieces. In Ulster, the term generally refers to soda bread (soda farls) and, less commonly, potato bread (potato farls), which are also ingredients of an Ulster fry. It is made as farls (that is to say, flat rounds about 3/4 inch thick which are then cut into quarters). Modern commercially mass-produced potato farls, however, are often rectangular in form. In...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59005,10 +59026,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Farl, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Farl, opened 2026-12-05. Pass 113 (2026-12-15): The lead uses the word for flatbreads in Ulster and in Scotland, so two places with their own labels are named. Cuisine was British. Set to Unspecified. Score 4 to 3. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Farl, https://en.wikipedia.org/wiki/Farl",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Farl, https://en.wikipedia.org/wiki/Farl. The lead names Ulster and Scotland, so no single cuisine is stated and the score is 3.",
     "name_line": "A shorter form of fardel, a Lowland Scots word for a three-cornered cake, the fourth part of a round."
   },
   {
@@ -59036,7 +59057,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at Derbyshire oatcake, looked up 2026-12-15. The stored source is still List of British breads. Cuisine stays British. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of British breads, https://en.wikipedia.org/wiki/List_of_British_breads"
@@ -59077,7 +59098,7 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of British breads. Cuisine stays British. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of British breads, https://en.wikipedia.org/wiki/List_of_British_breads telegraph.co.uk: https://www.telegraph.co.uk/foodanddrink/foodanddrinkadvice/10690183/Eight-forgotten-British-bakes-that-deserve-a-comeback.html. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
@@ -59086,10 +59107,11 @@
     "id": "tattie-scone",
     "name": "Tattie scone",
     "name_variations": [
-      "Potato scone"
+      "Potato scone",
+      "tottie scone"
     ],
     "description": "A tattie scone (tottie scone) or potato scone is a regional variant of the savoury griddle scone which is especially popular in Scotland. Many variations of the recipe exist. They generally include liberal quantities of boiled potatoes, butter and salt.",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59109,10 +59131,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Potato scone (potato-scone) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Potato scone (potato-scone) on 2026-12-05: the same dish on the same page. Pass 113 (2026-12-15): The lead calls it a scone especially popular in Scotland. Cuisine British to Scottish, an existing label. Score stays 4. Also known as tottie scone, added to name_variations. Potato scone was already stored. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tattie scone, https://en.wikipedia.org/wiki/Tattie_scone"
+    "authenticity_basis": "Wikipedia: Tattie scone, https://en.wikipedia.org/wiki/Tattie_scone. The lead places it in Scotland. Score 4."
   },
   {
     "id": "potato-cake",
@@ -59150,17 +59172,17 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake, which says: it says the name is given to various potato dishes around the world; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake. The dish's own page was opened. It says the name is given to various potato dishes around the world, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake, which says: it says the name is given to various potato dishes around the world; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake. The dish's own page was opened. It says the name is given to various potato dishes around the world, so no single cuisine is stated and the score is 3. Pass 113 (2026-12-15): The lead says the name is given to various potato dishes around the world, including in Northern England, Australia and New Zealand. The opened page is a family of dishes. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake. The dish's own page was opened. It says the name is given to various potato dishes around the world, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Potato cake, https://en.wikipedia.org/wiki/Potato_cake. The lead says the name covers various dishes in several countries. Score 2."
   },
   {
     "id": "bara-brith",
     "name": "Bara brith",
     "name_variations": [],
     "description": "Bara brith (Welsh: [ˈba(ː)ra briːθ]) is a traditional Welsh tea bread flavoured with tea, dried fruits and spices. It is similar to fruitcake. It has been championed as a symbol of Welsh cookery by celebrity chefs such as Bryn Williams, especially in response to a decline in popularity in recent decades. In 2007, a survey showed that 36% of teenagers in Wales had never tried it, though far fewer were unaware of it, suggesting it still had a place of cultural significance...",
-    "cuisine": "British",
+    "cuisine": "Welsh",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59180,10 +59202,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 113 (2026-12-15): The lead calls it a traditional Welsh tea bread. Cuisine British to Welsh, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bara brith, https://en.wikipedia.org/wiki/Bara_brith"
+    "authenticity_basis": "Wikipedia: Bara brith, https://en.wikipedia.org/wiki/Bara_brith. The lead calls it a traditional Welsh tea bread. Score 4."
   },
   {
     "id": "bath-bun",
