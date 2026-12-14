@@ -429,8 +429,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.16 Haptic Feedback & Micro-Interactions
 **Acceptance criteria:**
-- [ ] UIImpactFeedbackGenerator on add/complete.
-- [ ] Mock feedback tests pass.
+- [ ] UIImpactFeedbackGenerator on add/complete. *(Add is wired (Extra and picking a recipe) behind `-IngreHaptics YES`; "complete" exists in the tests and code but the iOS app has nothing to tick off yet, so it is not wired. Not yet confirmed by the `native` CI.)*
+- [ ] Mock feedback tests pass. *(`HapticsTests` written with a recording stand-in, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.16): see the open questions in the PR.*
 
 ## C.17 Meal-Planning Calendar
 **Acceptance criteria:**
