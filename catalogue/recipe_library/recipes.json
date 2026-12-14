@@ -55026,7 +55026,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): Wikipedia has no article at this title, looked up 2026-12-14. The stored source is still List of American foods. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
@@ -55034,9 +55034,12 @@
   {
     "id": "calas",
     "name": "Calas",
-    "name_variations": [],
+    "name_variations": [
+      "Creole rice fritters",
+      "Rice doughnuts"
+    ],
     "description": "Calas may refer to: Calas (food), a popular breakfast food in New Orleans Calas (general), a general and satrap of Alexander the Great Calas (surname) CALAS, Canadian Association for Laboratory Animal Science",
-    "cuisine": "American",
+    "cuisine": "Creole",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55056,10 +55059,10 @@
         "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Calas (food), https://en.wikipedia.org/wiki/Calas_(food). The dish's own page describes it as a traditional breakfast dish of Creole cuisine, named in Creole cookbooks, with origins credited to enslaved people in New Orleans. The previously cited page, Calas, was a disambiguation page and was dropped.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Calas (food), https://en.wikipedia.org/wiki/Calas_(food). The dish's own page describes it as a traditional breakfast dish of Creole cuisine, named in Creole cookbooks, with origins credited to enslaved people in New Orleans. The previously cited page, Calas, was a disambiguation page and was dropped. Pass 112 (2026-12-14): The opened page is Calas (food). The lead calls it a traditional breakfast dish with a mention in most Creole cuisine cookbooks, and no country. Cuisine American to Creole, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Calas (food), https://en.wikipedia.org/wiki/Calas_(food). The dish's own page describes it as a traditional breakfast dish of Creole cuisine, named in Creole cookbooks, with origins credited to enslaved people in New Orleans. The previously cited page, Calas, was a disambiguation page and was dropped."
+    "authenticity_basis": "Wikipedia: Calas (food), https://en.wikipedia.org/wiki/Calas_(food). The dish's own page calls it a traditional breakfast dish mentioned in Creole cuisine cookbooks. Score 4."
   },
   {
     "id": "charleston-red-rice",
@@ -55086,7 +55089,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead places the dish on the southeastern coast of Georgia and South Carolina and says enslaved Africans from West Africa brought it to the U.S. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Charleston red rice, https://en.wikipedia.org/wiki/Charleston_red_rice"
@@ -55116,7 +55119,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a pilaf dish of Lowcountry cuisine, most popular in Horry County and Florence, South Carolina. Lowcountry is not a cuisine label in the file. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chicken bog, https://en.wikipedia.org/wiki/Chicken_bog"
@@ -55126,7 +55129,7 @@
     "name": "Dirty rice",
     "name_variations": [],
     "description": "Dirty rice is a traditional Louisiana Creole dish made from white rice which gets a \"dirty\" color from being cooked with small pieces of pork, beef or chicken, green bell pepper, celery, and onion, and spiced with cayenne and black pepper. Parsley and chopped green onions are common garnishes. Dirty rice is most common in the Creole regions of southern Louisiana; however, it can also be found in other areas of the American South and referenced as \"chicken and rice,\"...",
-    "cuisine": "American",
+    "cuisine": "Louisiana Creole",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55146,15 +55149,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a traditional Louisiana Creole dish, found mainly in southern Louisiana. Cuisine American to Louisiana Creole, an existing label. Score stays 4. Other names stated: chicken and rice, Cajun rice, rice dressing; the page lists them as references to it and they were not added. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dirty rice, https://en.wikipedia.org/wiki/Dirty_rice"
+    "authenticity_basis": "Wikipedia: Dirty rice, https://en.wikipedia.org/wiki/Dirty_rice. The dish's own page calls it a traditional Louisiana Creole dish. Score 4."
   },
   {
     "id": "hawaiian-haystack",
     "name": "Hawaiian haystack",
-    "name_variations": [],
+    "name_variations": [
+      "Chicken sundae",
+      "Snow on the mountain"
+    ],
     "description": "A Hawaiian haystack (also known as a \"chicken sundae\" or \"snow on the mountain\") is a type of haystack. It is not Hawaiian. It is a convenience cuisine dish composed of a rice base and several toppings. It is prepared by topping rice with chicken, chicken gravy, diced pineapple, diced tomatoes, Chinese noodles, cheese, celery, and coconut. Traditionally, each topping is prepared in its own dish and presented buffet-style, then added on top of the rice as desired. It is...",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -55176,7 +55182,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack, which says: it says the dish is not Hawaiian and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack. The dish's own page was opened. It says the dish is not Hawaiian and names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack, which says: it says the dish is not Hawaiian and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack. The dish's own page was opened. It says the dish is not Hawaiian and names no country, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead says it is a convenience cuisine dish, popular in the Western United States, and states that it is not Hawaiian. No origin country is named. Cuisine stays Unspecified. Score stays 3. Also known as chicken sundae and snow on the mountain, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Hawaiian haystack, https://en.wikipedia.org/wiki/Hawaiian_haystack. The dish's own page was opened. It says the dish is not Hawaiian and names no country, so no single cuisine is stated and the score is 3."
@@ -55184,7 +55190,9 @@
   {
     "id": "hoppin-john",
     "name": "Hoppin' John",
-    "name_variations": [],
+    "name_variations": [
+      "Carolina peas and rice"
+    ],
     "description": "Hoppin' John, also known as Carolina peas and rice, is a rice and beans dish of legendary origins associated with the cuisine of the Southern United States. Similar dishes are found in regions with a significant African-origin demographic like Louisiana red beans and rice. The Carolina version is known for the addition of bacon and other kinds of pork. The starchy long-grain Carolina rice that is used in this meal must be washed well and cooked in bacon fat with onions...",
     "cuisine": "American",
     "category": "Unspecified",
@@ -55206,7 +55214,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a rice and beans dish of legendary origins associated with the cuisine of the Southern United States. No origin story is picked. Cuisine stays American. Score stays 4. Also known as Carolina peas and rice, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hoppin' John, https://en.wikipedia.org/wiki/Hoppin%27_John"
@@ -55216,7 +55224,10 @@
     "name": "Mexican rice",
     "name_variations": [
       "Arroz rojo",
-      "Spanish rice"
+      "Spanish rice",
+      "Arroz a la mexicana",
+      "Arroz mexicano",
+      "Sopa de arroz"
     ],
     "description": "Mexican rice (sometimes referred to as Spanish rice or red rice in Tex–Mex cuisine), also known as arroz a la mexicana, arroz mexicano, sopa de arroz, or arroz rojo in Spanish, is a Mexican side dish made primarily with white rice, tomato, garlic, onion, and chicken broth. Mexican rice is almost always eaten as a complement to other dishes such as mole, refried beans, rotisserie chicken, carne asada, picadillo, tacos, fried fish, fried chicken, chiles rellenos, or...",
     "cuisine": "Mexican",
@@ -55239,7 +55250,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Arroz rojo (arroz-rojo) on 2026-12-05: the same dish on the same page. Folded in Spanish rice (spanish-rice) on 2026-12-05: the Mexican rice page gives Spanish rice as another name for it in Tex-Mex cuisine. Rechecked 2026-12-05. Wikipedia: Mexican rice, https://en.wikipedia.org/wiki/Mexican_rice. The dish's own page calls it a Mexican side dish. The stored cuisine was American.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Arroz rojo (arroz-rojo) on 2026-12-05: the same dish on the same page. Folded in Spanish rice (spanish-rice) on 2026-12-05: the Mexican rice page gives Spanish rice as another name for it in Tex-Mex cuisine. Rechecked 2026-12-05. Wikipedia: Mexican rice, https://en.wikipedia.org/wiki/Mexican_rice. The dish's own page calls it a Mexican side dish. The stored cuisine was American. Pass 112 (2026-12-14): The lead calls it a Mexican side dish and one of the most common preparations in Mexican cuisine. Cuisine stays Mexican. Score stays 4. Other Spanish names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mexican rice, https://en.wikipedia.org/wiki/Mexican_rice. The dish's own page calls it a Mexican side dish. The stored cuisine was American."
@@ -55249,7 +55260,7 @@
     "name": "Rice and gravy",
     "name_variations": [],
     "description": "Rice and gravy (French: du riz et de la sauce) is a staple of Louisiana Creole and Cajun cuisine, made by deglazing a pan to make brown gravy, simmering with extra seasonings, and serving over steamed or boiled rice.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55269,7 +55280,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a staple of Louisiana Creole and Cajun cuisine, so two cuisines are named and no country. Cuisine was American. Set to Unspecified, with the old value kept here. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Rice and gravy, https://en.wikipedia.org/wiki/Rice_and_gravy"
@@ -55279,7 +55290,7 @@
     "name": "Shrimp creole",
     "name_variations": [],
     "description": "Shrimp creole is a dish of Louisiana Creole origin (French, Spanish, and African heritage), consisting of cooked shrimp in a mixture of whole or diced tomatoes, the \"holy trinity\" of onion, celery and bell pepper, spiced with hot pepper sauce or cayenne-based seasoning, and served over steamed or boiled white rice. The shrimp may be cooked in the mixture or cooked separately and added at the end. Other \"creole\" dishes may be made by substituting some other meat or seafood...",
-    "cuisine": "American",
+    "cuisine": "Louisiana Creole",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55299,10 +55310,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a dish of Louisiana Creole origin, with French, Spanish and African heritage. Cuisine American to Louisiana Creole, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shrimp creole, https://en.wikipedia.org/wiki/Shrimp_creole"
+    "authenticity_basis": "Wikipedia: Shrimp creole, https://en.wikipedia.org/wiki/Shrimp_creole. The dish's own page calls it a dish of Louisiana Creole origin. Score 4."
   },
   {
     "id": "poke-dish",
@@ -55331,7 +55342,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Poke (dish), opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Poke (dish), https://en.wikipedia.org/wiki/Poke_(dish). The dish's own page gives the Hawaiian word poke and the Hawaiian pronunciation for the dish. The stored cuisine was American.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Poke (dish), opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Poke (dish), https://en.wikipedia.org/wiki/Poke_(dish). The dish's own page gives the Hawaiian word poke and the Hawaiian pronunciation for the dish. The stored cuisine was American. Pass 112 (2026-12-14): The lead calls it a dish of diced raw fish and gives the Hawaiian meaning of poke. Cuisine stays Hawaiian. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Poke (dish), https://en.wikipedia.org/wiki/Poke_(dish). The dish's own page gives the Hawaiian word poke and the Hawaiian pronunciation for the dish. The stored cuisine was American.",
@@ -55362,7 +55373,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead says it became a food trend in the 2010s, has appeared on cafe menus since at least the 1990s, and that where it first appeared is debated. No country is named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Avocado toast, https://en.wikipedia.org/wiki/Avocado_toast. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3."
@@ -55372,7 +55383,7 @@
     "name": "Barbecue sandwich",
     "name_variations": [],
     "description": "A barbecue sandwich is a sandwich that is commonly prepared with barbecued meats and typically served on a bun or Texas toast. Several types of meats are used to prepare barbecue sandwiches. Some varieties use cooked meats that are not barbecued, but include barbecue sauce. Many variations, including regional variations, exist, along with diverse types of cooking styles, preparations and ingredients.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55392,10 +55403,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead describes a sandwich of barbecued meats and names no country. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 3. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbecue sandwich, https://en.wikipedia.org/wiki/Barbecue_sandwich"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Barbecue sandwich, https://en.wikipedia.org/wiki/Barbecue_sandwich. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "blat-bacon-lettuce-tomato-and-avocado",
@@ -55422,7 +55433,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): Wikipedia has no article at this title, looked up 2026-12-14. The stored source is still List of American foods. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
@@ -55465,7 +55476,7 @@
         "note": "This file supplied the ingredient list (3 specific ingredients)."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Philly cheesesteak (philly-cheesesteak) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Philly cheesesteak (philly-cheesesteak) on 2026-12-05: the same dish on the same page. Pass 112 (2026-12-14): The lead says it has its roots in the American city of Philadelphia, Pennsylvania. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cheesesteak, https://en.wikipedia.org/wiki/Cheesesteak"
@@ -55473,7 +55484,9 @@
   {
     "id": "chopped-cheese",
     "name": "Chopped cheese",
-    "name_variations": [],
+    "name_variations": [
+      "Chop cheese"
+    ],
     "description": "The chopped cheese, also known as the chop cheese, is a type of sandwich originating from New York City. Found in bodegas throughout primarily uptown Manhattan and the Bronx, it is made on a grill with ground beef (typically pre-formed ground beef patties), onions, adobo or other seasonings, and cheese, all of which are chopped together on the grill as the meat and onions cook and the cheese melts. It is served with lettuce, tomatoes, and condiments on a hero roll.",
     "cuisine": "American",
     "category": "Unspecified",
@@ -55495,7 +55508,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a sandwich originating from New York City. Cuisine stays American. Score stays 4. Also known as chop cheese, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chopped cheese, https://en.wikipedia.org/wiki/Chopped_cheese"
@@ -55525,7 +55538,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): Wikipedia has no article at this title, looked up 2026-12-14. The stored source is still List of American foods. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
@@ -55535,7 +55548,7 @@
     "name": "Egg salad sandwich",
     "name_variations": [],
     "description": "An egg sandwich is a sandwich with a cooked egg filling. Fried eggs, scrambled eggs, omelette, sliced boiled eggs and egg salad (a mix of chopped cooked egg and mustard and mayonnaise) are popular options. In the last case, it is called an egg salad sandwich.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55555,15 +55568,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The opened page is Egg sandwich, a general page that mentions egg salad only as one filling. It names no country. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Egg sandwich, https://en.wikipedia.org/wiki/Egg_sandwich"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Egg sandwich, https://en.wikipedia.org/wiki/Egg_sandwich. The opened page is the egg sandwich family, not an article on the egg salad sandwich. Score 2."
   },
   {
     "id": "fluffernutter",
     "name": "Fluffernutter",
-    "name_variations": [],
+    "name_variations": [
+      "Peanut butter and marshmallow sandwich",
+      "Peanut butter and marshmallow fluff sandwich",
+      "Peanut butter and marshmallow stuff sandwich"
+    ],
     "description": "A fluffernutter (also called a \"peanut butter and marshmallow sandwich\", \"peanut butter and marshmallow fluff sandwich\", or \"peanut butter and marshmallow stuff sandwich\") is a sandwich made with peanut butter and marshmallow creme usually served on white bread. Variations of the sandwich include the substitution of wheat bread and the addition of various sweet, salty, and savory ingredients. The term fluffernutter can also be used to describe other food items, primarily...",
     "cuisine": "American",
     "category": "Unspecified",
@@ -55585,15 +55602,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says the sandwich was first created in the early 20th century after marshmallow creme was invented in Massachusetts. Cuisine stays American. Score stays 4. Name line added: the page states that the term was created by an advertising agency in 1960. Other names stated by the page added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fluffernutter, https://en.wikipedia.org/wiki/Fluffernutter"
+    "authenticity_basis": "Wikipedia: Fluffernutter, https://en.wikipedia.org/wiki/Fluffernutter",
+    "name_line": "The term was created by an advertising agency in 1960 to market the sandwich."
   },
   {
     "id": "french-dip",
     "name": "French dip",
-    "name_variations": [],
+    "name_variations": [
+      "Beef dip"
+    ],
     "description": "A French dip sandwich, also known as a beef dip, is a hot sandwich consisting of thinly sliced roast beef (or, sometimes, other meats) on a \"French roll\" or baguette. A popular variation is to top with Swiss cheese, onions, and a dipping container of beef broth produced from the cooking process (termed au jus, \"with juice\"). Beef stock, a light beef gravy, or beef consommé is sometimes substituted. The sandwich is most commonly served with a cup on the side, into which...",
     "cuisine": "American",
     "category": "Unspecified",
@@ -55615,10 +55635,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says the sandwich is an American invention and that the stories of its origin are legends. No story is picked. Cuisine stays American. Score stays 4. Name line added: the lead says the name seems to refer to the style of bread. Also known as beef dip, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: French dip, https://en.wikipedia.org/wiki/French_dip"
+    "authenticity_basis": "Wikipedia: French dip, https://en.wikipedia.org/wiki/French_dip",
+    "name_line": "The name seems to refer to the style of bread."
   },
   {
     "id": "green-chile-cheeseburger",
@@ -55667,7 +55688,7 @@
         "note": "TasteAtlas page for this dish. Page title: Green Chile Cheeseburger | Traditional Burger From New Mexico, United States of America | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): Wikipedia has no article at this title, looked up 2026-12-14. The stored source is still List of American foods. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods Wikidata: https://www.wikidata.org/wiki/Q135870257 TasteAtlas: https://www.tasteatlas.com/green-chile-cheeseburger"
@@ -55676,7 +55697,10 @@
     "id": "grilled-cheese",
     "name": "Grilled cheese",
     "name_variations": [
-      "grilled cheese sandwich"
+      "grilled cheese sandwich",
+      "Toasted cheese sandwich",
+      "Cheese toastie",
+      "Cheese jaffle"
     ],
     "description": "A grilled cheese, toasted cheese sandwich, cheese toastie (UK), cheese jaffle (NZ/AU) or toastie (AU) is a hot cheese sandwich typically prepared by placing cheese between slices of bread and cooking with butter or mayonnaise on a frying pan, griddle, or pie iron, until the bread browns and the cheese melts. Despite its name, it is rarely prepared through grilling.",
     "cuisine": "Unspecified",
@@ -55699,7 +55723,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in grilled cheese sandwich (grilled-cheese-sandwich) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese, which says: it gives US, UK, New Zealand and Australian names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese. The dish's own page was opened. It gives US, UK, New Zealand and Australian names and no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in grilled cheese sandwich (grilled-cheese-sandwich) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese, which says: it gives US, UK, New Zealand and Australian names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese. The dish's own page was opened. It gives US, UK, New Zealand and Australian names and no country of origin, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead lists regional names and names no origin country. Cuisine stays Unspecified. Score stays 3. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Grilled cheese, https://en.wikipedia.org/wiki/Grilled_cheese. The dish's own page was opened. It gives US, UK, New Zealand and Australian names and no country of origin, so no single cuisine is stated and the score is 3."
@@ -55729,7 +55753,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): Wikipedia has no article at this title, looked up 2026-12-14. The stored source is still List of American foods. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
@@ -55739,7 +55763,7 @@
     "name": "Ham and cheese",
     "name_variations": [],
     "description": "The ham sandwich is a type of sandwich with ham as a primary ingredient. The bread may be fresh or toasted, and it can be made with a variety of toppings including cheese and vegetables like lettuce, tomato, onion, sliced pickles, or sometimes potato chips. Various kinds of mustard and mayonnaise are also common. The main components of a ham sandwich—sliced bread and sliced cooked ham—are readily available in Western supermarkets. As a result, they are a common component...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -55759,10 +55783,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The opened page is Ham sandwich, a general page where cheese is one optional topping. It names no country. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ham sandwich, https://en.wikipedia.org/wiki/Ham_sandwich"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Ham sandwich, https://en.wikipedia.org/wiki/Ham_sandwich. The opened page is the ham sandwich, not an article on ham and cheese. Score 2."
   },
   {
     "id": "italian-beef",
@@ -55789,7 +55813,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says it is a sandwich of Chicago origin, traced to Italian-American immigrants in Chicago as early as the 1930s, and that the exact origin is unknown. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Italian beef, https://en.wikipedia.org/wiki/Italian_beef"
@@ -55821,10 +55845,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Melt sandwich, https://en.wikipedia.org/wiki/Melt_sandwich Folded in Melt (melt) on 2026-12-05: the record cited Melt, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Melt sandwich, https://en.wikipedia.org/wiki/Melt_sandwich Folded in Melt (melt) on 2026-12-05: the record cited Melt, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation. Pass 112 (2026-12-14): The lead calls the patty melt and tuna melt staples of the traditional American diner and says the name comes from the cheese melting. Cuisine stays American. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Melt sandwich, https://en.wikipedia.org/wiki/Melt_sandwich"
+    "authenticity_basis": "Wikipedia: Melt sandwich, https://en.wikipedia.org/wiki/Melt_sandwich",
+    "name_line": "Named for the cheese melting."
   },
   {
     "id": "monte-cristo-sandwich",
@@ -55853,7 +55878,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich, which says: it calls it a variation of the French croque monsieur and names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich. The dish's own page was opened. It calls it a variation of the French croque monsieur and names no country of origin, so no single cuisine is stated and the score is 3. Rechecked 2026-12-05. Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich. The dish's own page was opened. It calls it a variation of the French croque monsieur and names no country of origin, so no single cuisine is stated and the score is 3. Folded in Monte Cristo (monte-cristo) on 2026-12-05: the record cited Monte_Cristo, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich, which says: it calls it a variation of the French croque monsieur and names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich. The dish's own page was opened. It calls it a variation of the French croque monsieur and names no country of origin, so no single cuisine is stated and the score is 3. Rechecked 2026-12-05. Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich. The dish's own page was opened. It calls it a variation of the French croque monsieur and names no country of origin, so no single cuisine is stated and the score is 3. Folded in Monte Cristo (monte-cristo) on 2026-12-05: the record cited Monte_Cristo, a page that is not about the dish (disambiguation, place, word or person); the source was dropped and the name kept as a variation. Pass 112 (2026-12-14): The lead calls it a variation of the French croque monsieur and names no origin country for the sandwich. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Monte Cristo sandwich, https://en.wikipedia.org/wiki/Monte_Cristo_sandwich. The dish's own page was opened. It calls it a variation of the French croque monsieur and names no country of origin, so no single cuisine is stated and the score is 3."
@@ -55883,7 +55908,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says it was popularized in the Jewish delicatessens of New York City and was created in 1888 by a Lithuanian immigrant at his deli in Manhattan. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pastrami on rye, https://en.wikipedia.org/wiki/Pastrami_on_rye"
@@ -55893,7 +55918,9 @@
     "name": "Peanut butter and jelly sandwich",
     "name_variations": [
       "Peanut butter and jelly",
-      "PB & J"
+      "PB & J",
+      "PB&J",
+      "PBJ"
     ],
     "description": "A peanut butter and jelly sandwich (PB&J or PBJ) is a sandwich that consists of peanut butter and fruit preserves spread on sandwich bread. It is known for its popularity among children in the United States and is considered a comfort food. The earliest recorded mention of a peanut butter and jelly sandwich appeared in 1901, suggesting it as a tea sandwich. It was popularized in the United States after mass-production made peanut butter accessible. Its nutritional value...",
     "cuisine": "American",
@@ -55938,7 +55965,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Peanut butter and jelly (peanut-butter-and-jelly) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in PB & J (pb-and-j): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Peanut butter and jelly (peanut-butter-and-jelly) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in PB & J (pb-and-j): the same dish under another language's title. Pass 112 (2026-12-14): The lead says it is known for its popularity among children in the United States and was popularized there. Cuisine stays American. Score stays 4. Short names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Peanut butter and jelly sandwich, https://en.wikipedia.org/wiki/Peanut_butter_and_jelly_sandwich"
@@ -55968,7 +55995,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): Wikipedia has no article at this title, looked up 2026-12-14. The stored source is still List of American foods. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
@@ -55998,7 +56025,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead describes a sandwich and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sloppy joe, https://en.wikipedia.org/wiki/Sloppy_joe. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -56006,7 +56033,10 @@
   {
     "id": "chaudin",
     "name": "Chaudin",
-    "name_variations": [],
+    "name_variations": [
+      "Ponce",
+      "Southern Louisiana Ponce"
+    ],
     "description": "Chaudin (from the French word for stomach), also referred to as ponce or Southern Louisiana Ponce, is a meat dish from southern Louisiana, US, (primarily the southwestern portion of the state). It is a sausage-like variant made from ingredients sewn up in a pig's stomach. The stuffing includes spices, pork, rice (or it can be served over rice) and vegetables including onions and peppers. It can be prepared in a Dutch oven, crock pot, or baked in an oven and is often sold...",
     "cuisine": "American",
     "category": "Unspecified",
@@ -56028,10 +56058,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a meat dish from southern Louisiana, US, traditional in Cajun cuisine. Cuisine stays American. Score stays 4. Name line added: the lead says the word is from the French word for stomach. Other names stated by the page added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chaudin, https://en.wikipedia.org/wiki/Chaudin"
+    "authenticity_basis": "Wikipedia: Chaudin, https://en.wikipedia.org/wiki/Chaudin",
+    "name_line": "From the French word for stomach."
   },
   {
     "id": "half-smoke",
@@ -56058,7 +56089,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a type of hot dog found in Washington, D.C., and the surrounding region. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Half-smoke, https://en.wikipedia.org/wiki/Half-smoke"
@@ -56088,7 +56119,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a hot dog popular in New Jersey, United States. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Italian hot dog, https://en.wikipedia.org/wiki/Italian_hot_dog"
@@ -56118,7 +56149,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says the sandwich traces its origins to Chicago's Maxwell Street market. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Maxwell Street Polish, https://en.wikipedia.org/wiki/Maxwell_Street_Polish"
@@ -56148,7 +56179,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a sausage sandwich native to Cleveland, Ohio. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Polish Boy, https://en.wikipedia.org/wiki/Polish_Boy"
@@ -56180,7 +56211,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it an American hot dog dish from Philadelphia and says it was invented in the 1950s in Pottstown, Pennsylvania, despite the name. The lead does not say where the name comes from. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Texas Tommy (food), https://en.wikipedia.org/wiki/Texas_Tommy_(food)"
@@ -56210,7 +56241,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead describes a dip and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Artichoke dip, https://en.wikipedia.org/wiki/Artichoke_dip. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -56251,7 +56282,7 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead calls it a variety of baked beans and names no country. Cuisine stays American. Score stays 5 on The Boston Cooking-School Cook Book, which was not reopened in this pass; the English page is general. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Boston baked beans, https://en.wikipedia.org/wiki/Boston_baked_beans"
@@ -56259,7 +56290,10 @@
   {
     "id": "curly-fries",
     "name": "Curly fries",
-    "name_variations": [],
+    "name_variations": [
+      "Twisted fries",
+      "Spiral fries"
+    ],
     "description": "Curly fries, or twisted fries or spiral fries, are french fries cut into a spiral shape. Though they are sometimes said to have been invented by the Arby's restaurant chain, their actual origins are more complex; their existence can be traced back to the 19th century. The curly fry shape can also be produced with a spiral vegetable slicer, spiral scissors, or industrial means.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -56281,7 +56315,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries, which says: its lead names no country and says the origins are complex; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries. The dish's own page was opened. Its lead names no country and says the origins are complex, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries, which says: its lead names no country and says the origins are complex; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries. The dish's own page was opened. Its lead names no country and says the origins are complex, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead says the claim that Arby's invented them is disputed, as their origins are more complex and go back to the 19th century. No country is named. Cuisine stays Unspecified. Score stays 3. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Curly fries, https://en.wikipedia.org/wiki/Curly_fries. The dish's own page was opened. Its lead names no country and says the origins are complex, so no single cuisine is stated and the score is 3."
@@ -56289,7 +56323,10 @@
   {
     "id": "jalapeno-popper",
     "name": "Jalapeño popper",
-    "name_variations": [],
+    "name_variations": [
+      "Jalapeño bites",
+      "Armadillo eggs"
+    ],
     "description": "Jalapeño poppers, or jalapeño bites, are jalapeño peppers that have been hollowed out, stuffed with a mixture of cheese, spices, and sometimes ground meat, and breaded and deep-fried or wrapped with bacon and baked. They are a common dish on appetizer menus in chain restaurants in the United States. They are sometimes called armadillo eggs, especially if wrapped in bacon or sausage meat to give the appearance of an armadillo shell. The term has been used since around 1972...",
     "cuisine": "American",
     "category": "Unspecified",
@@ -56311,10 +56348,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says they are a common dish on appetizer menus in chain restaurants in the United States and are probably a Tex-Mex version of chile relleno. Tex-Mex is hedged and not a label in the file. Cuisine stays American. Score stays 4. Name line added: the lead says the term has been used since around 1972 in Texas. Other names stated by the page added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jalapeño popper, https://en.wikipedia.org/wiki/Jalape%C3%B1o_popper"
+    "authenticity_basis": "Wikipedia: Jalapeño popper, https://en.wikipedia.org/wiki/Jalape%C3%B1o_popper",
+    "name_line": "The term has been used since around 1972 in Texas, before the trademark Jalapeño Poppers."
   },
   {
     "id": "macaroni-and-cheese",
@@ -56367,7 +56405,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Mac and cheese (mac-and-cheese) on 2026-12-05: the same dish on the same page. Folded in Macaroni cheese (macaroni-cheese) on 2026-12-05: the same dish on the same page. Wikipedia: Macaroni and cheese traces its origins to cheese and pasta casseroles in medieval England; it does not support an American origin. The score 5 rests on the Boston Cooking-School Cook Book and the cuisine field is left as it was. Audited 2026-12-05 (pass 43b audit): folded in Maccheroni al formaggio (maccheroni-al-formaggio): the same dish under another language's title. The folded record said British (score 4); this record keeps American, and the disagreement is left for review.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Mac and cheese (mac-and-cheese) on 2026-12-05: the same dish on the same page. Folded in Macaroni cheese (macaroni-cheese) on 2026-12-05: the same dish on the same page. Wikipedia: Macaroni and cheese traces its origins to cheese and pasta casseroles in medieval England; it does not support an American origin. The score 5 rests on the Boston Cooking-School Cook Book and the cuisine field is left as it was. Audited 2026-12-05 (pass 43b audit): folded in Maccheroni al formaggio (maccheroni-al-formaggio): the same dish under another language's title. The folded record said British (score 4); this record keeps American, and the disagreement is left for review. Pass 112 (2026-12-14): The lead says its origins trace back to cheese and pasta casseroles in medieval England and names no single country for the dish. Cuisine stays American. Score stays 5 on The Boston Cooking-School Cook Book, which was not reopened in this pass; the English page is general. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Macaroni and cheese, https://en.wikipedia.org/wiki/Macaroni_and_cheese"
@@ -56375,7 +56413,12 @@
   {
     "id": "rocky-mountain-oysters",
     "name": "Rocky Mountain Oysters",
-    "name_variations": [],
+    "name_variations": [
+      "Mountain oysters",
+      "Prairie balls",
+      "Prairie oysters",
+      "Animelles"
+    ],
     "description": "Rocky Mountain oysters, mountain oysters, or prairie balls, also known as prairie oysters in Canada (French: animelles), is a dish made from bulls’ testicles. The organs are often deep-fried after being skinned, coated in flour, pepper and salt, and sometimes pounded flat. The dish is most often served as an appetizer.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -56397,7 +56440,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters, which says: it gives US and Canadian names and no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters. The dish's own page was opened. It gives US and Canadian names and no single country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters, which says: it gives US and Canadian names and no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters. The dish's own page was opened. It gives US and Canadian names and no single country, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead describes the dish and gives the Canadian name prairie oysters. No origin country is named. Cuisine stays Unspecified. Score stays 3. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Rocky Mountain oysters, https://en.wikipedia.org/wiki/Rocky_Mountain_oysters. The dish's own page was opened. It gives US and Canadian names and no single country, so no single cuisine is stated and the score is 3."
@@ -56407,7 +56450,7 @@
     "name": "Waffle fries",
     "name_variations": [],
     "description": "French fries, or simply fries, also known as French fried potatoes, chips, and finger chips, are batonnet or julienne-cut deep-fried potatoes of disputed origin. They are prepared by cutting potatoes into even strips, drying them, and frying them, usually in a deep fryer. Pre-cut, blanched, and frozen russet potatoes are widely used, and sometimes baked in a regular or convection oven, such as an air fryer. French fries are served hot, either soft or crispy, and are...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56427,17 +56470,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The opened page is French fries, which calls them of disputed origin and says nothing of waffle fries. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: French fries, https://en.wikipedia.org/wiki/French_fries"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: French fries, https://en.wikipedia.org/wiki/French_fries. The opened page is French fries, of disputed origin, not an article on waffle fries. Score 2."
   },
   {
     "id": "chili-cheese-fries",
     "name": "Chili cheese fries",
     "name_variations": [],
     "description": "Cheese fries (or in the United Kingdom cheesy chips) is a dish consisting of French fries covered in cheese, with the possible addition of various other toppings. Cheese fries are generally served as either a lunch or dinner dish. They can be found in fast food locations, diners, and grills mainly in English speaking countries.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -56457,10 +56500,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The opened page is Cheese fries, which says they are found mainly in English speaking countries and does not cover chili cheese fries. Cuisine was American, from the list title only. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cheese fries, https://en.wikipedia.org/wiki/Cheese_fries"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Cheese fries, https://en.wikipedia.org/wiki/Cheese_fries. The opened page is cheese fries, not an article on chili cheese fries. Score 2."
   },
   {
     "id": "parmesan-chips",
@@ -56487,7 +56530,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): Wikipedia has no article at this title, looked up 2026-12-14. The stored source is still List of American foods. Cuisine stays American. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of American foods, https://en.wikipedia.org/wiki/List_of_American_foods"
@@ -56495,7 +56538,10 @@
   {
     "id": "pot-liquor",
     "name": "Pot liquor",
-    "name_variations": [],
+    "name_variations": [
+      "Potlikker",
+      "Pot likker"
+    ],
     "description": "Pot liquor, sometimes spelled potlikker or pot likker, is the liquid that is left behind after boiling greens (collard greens, mustard greens, turnip greens) or beans. It is sometimes seasoned with salt and pepper, smoked pork or smoked turkey. Pot liquor contains high amounts of essential vitamins and minerals including iron, vitamin A and vitamin C. In the Canadian province of Newfoundland and Labrador, the term pot liquor is used to describe the broth left over from...",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -56517,7 +56563,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 112 (2026-12-14): The lead describes the liquid left after boiling greens or beans and mentions its use in Newfoundland and Labrador. No origin country is named. Cuisine stays Unspecified. Score stays 3. Spellings stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pot liquor, https://en.wikipedia.org/wiki/Pot_liquor. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -56547,7 +56593,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says its invention is generally attributed to chef Ed LaDou and Chez Panisse in Berkeley, California. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: California-style pizza, https://en.wikipedia.org/wiki/California-style_pizza"
@@ -56577,7 +56623,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The opened page is Deep-dish pizza, which it says is strongly associated with Chicago and sometimes called Chicago-style pizza. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Deep-dish pizza, https://en.wikipedia.org/wiki/Deep-dish_pizza"
@@ -56607,7 +56653,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says it was developed in the mid-20th century in Detroit, Michigan. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Detroit-style pizza, https://en.wikipedia.org/wiki/Detroit-style_pizza"

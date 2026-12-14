@@ -58,24 +58,25 @@ The record fucking-hell keeps its stored title, description, URL, and authentici
 
 3. COUNTS
 
-Verified 2026-12-14 on the local file after pass 111. Do not treat any earlier handover as the live file.
+Verified 2026-12-14 on the local file after pass 112. Do not treat any earlier handover as the live file.
 
 Records: 32483
-Name lines: 2314
-No name line: 30169
+Name lines: 2319
+No name line: 30164
 HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
-Unspecified cuisine: 12210
+Unspecified cuisine: 12216
 Cuisine labels in use: 255
-Scores: 5 = 352, 4 = 17162, 3 = 13045, 2 = 1924
-Pass tag present: 413
-No Pass tag: 32070
+Scores: 5 = 352, 4 = 17157, 3 = 13046, 2 = 1928
+Pass tag present: 462 (counted with the pattern Pass N followed by an opening bracket; the earlier figure of 413 is 412 by this count)
+No Pass tag: 32021
 Notes that still start "Bare expansion": 31868
 Records whose sources include a Wikipedia list URL: 1291
-Highest pass number on this file: 111
+Highest pass number on this file: 112
 Pass 110 = 80 records (zeppole through icebox-cake)
 Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
-Next record: fluff-salad
+Pass 112 = 50 records (fluff-salad through detroit-style-pizza)
+Next record: st-louis-style-pizza
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -86,6 +87,7 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Origin/main contains integrity passes through pass 109 (59d1535, 2026-12-06). Those passes removed non-dishes, folded only when the same dish was the same page, and walked the early catalogue for name lines. Pass 109 ended at yorkshire-pudding.
 [x] Pass 110 (74e07d6, 2026-12-14) opened the next 80 English Wikipedia leads, from zeppole through icebox-cake. Twenty name lines added. Four list-only "American" rows set to Unspecified score 2 because the opened page was a family or the wrong subject: hot-water-corn-bread, san-francisco-sourdough, fudge-cake, fruit-tart. Eight Fannie Farmer score-5 dishes kept at 5 where the English page is general or names several countries. Cranberry wild rice bread: origin unknown; Minnesota and Madeline Island were not picked. Haupia stays Unspecified: the Hawaiian name is for a pudding found throughout Polynesia. Removed (0). Folded (0).
 [x] Pass 111 (3ef19cb, 2026-12-14) opened the next 80 English Wikipedia leads, from jefferson-davis-pie through chiffon-cake. Eighteen name lines added. Tipsy cake set to English, score 3 to 4. Seven rows set to Unspecified where the page was the wrong subject or named no single country: jefferson-davis-pie, jelly-cream-pie, oatmeal-cookie, strawberry-rhubarb-pie, whole-wheat-bread, barbecue-chicken, pineapple-upside-down-cake. Score 2 for the wrong subject or a family: jefferson-davis-pie (Chess pie), oatmeal-cookie (the raisin cookie), shaved-ice, strawberry-rhubarb-pie, saltwater-taffy, pineapple-upside-down-cake. Whole wheat bread and barbecue chicken set to score 3. Tapioca pudding and Waldorf salad stay score 5 on Fannie Farmer. Red velvet cake stays Unspecified; the origin is unknown. Shave ice stays Unspecified; Hawaiian haukōhi and Japanese kakigōri are both stated. Removed (0). Folded (0).
+[x] Pass 112 (2026-12-14) opened the next 50 English Wikipedia leads, from fluff-salad through detroit-style-pizza. Five name lines added: fluffernutter, french-dip, melt-sandwich, chaudin, jalapeno-popper. Cuisine changes: calas to Creole, dirty-rice and shrimp-creole to Louisiana Creole (existing labels, one cuisine named); rice-and-gravy to Unspecified (Louisiana Creole and Cajun both named). Score and cuisine changes: barbecue-sandwich to Unspecified, score 4 to 3 (lead names no country); egg-salad-sandwich, ham-and-cheese, waffle-fries and chili-cheese-fries to Unspecified, score 4 to 2 (the opened page was the general sandwich or fries page). Seven rows with no Wikipedia article at the title stay American, score 2: fluff-salad, blat-bacon-lettuce-tomato-and-avocado, corned-beef-special, green-chile-cheeseburger, gobbler-thanksgiving-sandwich, philadelphia-roast-pork-sandwich, parmesan-chips. Boston baked beans and macaroni and cheese stay score 5 on Fannie Farmer, which was not reopened. Hoppin' John keeps legendary origins unpicked. Aliases stated by the pages went to name_variations on fourteen rows. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
 The checked rows are in good shape. The file is not. About 17,000 rows are still score 4, and most of the long tail is a first expansion: cuisine taken from a list title, no name line, and no Pass tag. Score 2 is still too small for the number of list, plant, place, and family pages in that tail.
@@ -95,7 +97,7 @@ The checked rows are in good shape. The file is not. About 17,000 rows are still
 
 Continue the existing file. Do not add dishes. "Keep going" means open the next existing rows.
 
-Start at fluff-salad. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
+Start at st-louis-style-pizza. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
 
 Suggested slice: about 80 records, one commit, then stop and report. Smaller if a page needs a slower reading. Do not pad the count.
 
@@ -201,6 +203,6 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-Take the next slice at fluff-salad. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
+Take the next slice at st-louis-style-pizza. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
 
 Do not answer that the work is finished. Do not say that 32483 means every row has been opened. Opening the next page is the task.
