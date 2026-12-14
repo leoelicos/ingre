@@ -486,9 +486,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.5 Shared Component & Icon Library
 **Acceptance criteria:**
-- [ ] SVG icon set used on web.
-- [ ] SF Symbols or exported equivalents on iOS.
-- [ ] Component tests pass.
+- [x] SVG icon set used on web. *(Already true: Font Awesome Free draws inline SVG, and the brand egg is an .svg file. `client/src/lib/icon/__tests__/iconSvg.test.tsx` now checks it for every `IngreIcon` export; 18 tests pass.)*
+- [ ] SF Symbols or exported equivalents on iOS. *(Not done. The iOS app uses no icons yet. Open question for Leo: SF Symbols are free to use in Apple apps but are not open source, which the plan's free/OSS rule may not allow; and which symbol matches which web icon is a design choice. See the PR.)*
+- [ ] Component tests pass. *(The web client suite passes: 173 suites, 100% coverage. There is no shared cross-platform component library, and nothing iOS-side to test, so left unticked.)*
+
+*Implementation note (D.5): see the open questions in the PR.*
 
 ## D.6 Unified Analytics & Attribution
 **Acceptance criteria:**
