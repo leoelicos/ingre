@@ -141,6 +141,23 @@
     "filter": "Filter extra",
     "empty": "Nothing extra yet. Add staples and anything else below."
   },
+  "cook": {
+    "close": "Close cook mode",
+    "open": "Open cook mode",
+    "step": "Step {{n}} of {{total}}",
+    "previous": "Previous",
+    "repeat": "Repeat",
+    "next": "Next",
+    "noSteps": "This recipe has no steps yet.",
+    "voiceStart": "Start voice commands",
+    "voiceStop": "Stop voice commands",
+    "voiceHint": "Listening. Say next, previous or repeat.",
+    "voiceUnsupported": "Voice commands need a browser with speech recognition. The buttons work everywhere.",
+    "voiceDenied": "The microphone is blocked, so voice commands are off. Use the buttons.",
+    "voiceNoSpeech": "Nothing was heard. Press Start voice commands to try again.",
+    "voiceFailed": "Voice commands are not working here. Use the buttons.",
+    "screenMayTurnOff": "Your screen may turn off while you cook."
+  },
   "fab": {
     "recipe": "Recipe",
     "pantry": "Pantry Item",

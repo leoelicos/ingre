@@ -65,14 +65,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.2 Immersive Hands-Free Cooking Mode
 **Acceptance criteria:**
-- [ ] Full-screen large-type step view.
-- [ ] Screen Wake Lock requested on enter.
-- [ ] Voice “next” / “previous” / “repeat” advances steps (Web Speech API).
-- [ ] Large buttons as fallback.
-- [ ] Works offline if recipe already loaded.
-- [ ] Component tests for button and mocked speech advance pass.
+- [x] Full-screen large-type step view.
+- [x] Screen Wake Lock requested on enter. (Tested with a mocked wake lock; not tried on a real phone.)
+- [x] Voice “next” / “previous” / “repeat” advances steps (Web Speech API). (Tested with a mocked recogniser; no real microphone yet. “Repeat” announces again to screen readers; it does not speak aloud.)
+- [x] Large buttons as fallback.
+- [x] Works offline if recipe already loaded. (No network request is made; a cold offline start needs A.11.)
+- [x] Component tests for button and mocked speech advance pass.
 
 **TDD:** Tests for advance on button and on mocked speech result; wake-lock mock assertion. Implement route `/cook/:id`.
+
+**Implementation notes (2026-12-14):** See `docs/COOK_MODE.md`. Flag `cookmode` (`?flags=cookmode`); route `/cook/:id`, reached from a recipe's Method. Built on the existing Web Speech engine in `utils/voice/speech.ts`. Not done here: an on-device speech model for Firefox, non-English commands, speaking steps aloud, a real-device and real-microphone check. Verification command: `npm test -- --testPathPatterns=cook` (Jest 30 renamed the option).
 
 ## A.3 Real-Time Collaborative Household Lists
 **Status:** Unblocked. Pure polling.
