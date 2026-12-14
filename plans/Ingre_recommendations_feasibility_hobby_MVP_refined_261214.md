@@ -281,6 +281,14 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] State machine tests pass.
 - [ ] Reuses queue from B.3.
 
+**Implementation notes (B.11):** No new code in this PR. The async recipe import pipeline is
+already built by A.4 (PR #333, open, not merged): `importRecipe(url)` inserts a `queued` job in
+#333's `import_jobs` table (the B.3 queue), an in-process worker moves it
+`queued -> running -> done` (with a draft) or `failed` (with a reason), and the client polls
+`importJob(_id)`. #333's `ImportApi` tests cover `queued -> done`, failures, stale running jobs
+and re-queueing after a restart. Building a separate pipeline or state machine on main would
+duplicate #333, so the boxes stay unticked until #333 is merged.
+
 ## B.12 Improved Inventory Data Model
 **Acceptance criteria:**
 - [ ] Migration adds quantity, unit, expiresAt, location.
