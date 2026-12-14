@@ -58,21 +58,21 @@ The record fucking-hell keeps its stored title, description, URL, and authentici
 
 3. COUNTS
 
-Verified 2026-12-15 on the file after pass 119. Do not treat any earlier handover as the live file.
+Verified 2026-12-15 on the file after pass 120. Do not treat any earlier handover as the live file.
 
 Records: 32483
-Name lines: 2348
-No name line: 30135
+Name lines: 2352
+No name line: 30131
 HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
-Unspecified cuisine: 12246
+Unspecified cuisine: 12248
 Cuisine labels in use: 255
-Scores: 5 = 352, 4 = 17160, 3 = 12997, 2 = 1974
-Pass tag present: 1022 (counted with the pattern Pass N followed by an opening bracket)
-No Pass tag: 31461
+Scores: 5 = 352, 4 = 17157, 3 = 12996, 2 = 1978
+Pass tag present: 1102 (counted with the pattern Pass N followed by an opening bracket)
+No Pass tag: 31381
 Notes that still start "Bare expansion": 31868
 Records whose sources include a Wikipedia list URL: 1291
-Highest pass number on this file: 119
+Highest pass number on this file: 120
 Pass 110 = 80 records (zeppole through icebox-cake)
 Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
 Pass 112 = 50 records (fluff-salad through detroit-style-pizza)
@@ -83,7 +83,8 @@ Pass 116 = 80 records (nam-ngiao through head-cheese)
 Pass 117 = 80 records (pickled-herring through jiaozi)
 Pass 118 = 80 records (kue-semprong through grittibanz)
 Pass 119 = 80 records (pain-d-epices through kitcha)
-Next record: kitfo
+Pass 120 = 80 records (kitfo through sharots)
+Next record: nazook
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -102,6 +103,7 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Pass 117 (2026-12-15) opened the next 80 leads, from pickled-herring through jiaozi. Two name lines added: klappertaart, ayam-rica-rica. Score 3 to 4 where the lead names one country: flæskesteg, rosolli, ganzeltopf, thirteen-desserts, calisson, lebkuchen, diples, abbacchio, agnolini, cappelletti, pandoro, panforte, mustacciuoli, struffoli, zelten, poffertjes, ayam-rica-rica, lampet, kafbikh, tamagoyaki. Yakiniku to Japanese, score 4. Ganzeltopf and the thirteen desserts to French. Gravlax and kissel to Unspecified, score 3. Family or wrong page to score 2: casserole, goose (the bird), nougat, fish soup, nabemono, bolo rei. The duck page is the bird. The steamboat page is the boat. Tsoureki is not christopsomo alone. Kabab koobideh is not nan-o-kabab. List-only rows stay score 2. Removed (0). Folded (0).
 [x] Pass 118 (2026-12-15) opened the next 80 leads, from kue-semprong through grittibanz. Four name lines added: buko-salad, kompot, polvo-a-lagareiro, bolo-de-mel. Score 3 to 4 where the lead names one country: buko salad, champorado, crema de fruta, puto bumbong, sapin-sapin, polvo à lagareiro, bolo de mel, knäck. Callos to Unspecified, score 4 to 3 (Spain and the Philippines). Lussekatter to Unspecified: the opened page is the Cornish saffron bun. Family or wrong page to score 2: riskrem (rice pudding), inihaw, leche flan (crème caramel), lumpia, pancit, fried fish, escabeche, morcilla (blood sausage), piftie (aspic), roscón de Reyes (king cake), julbord (smorgasbord). Pastitsio is not timpana. The band page is not the fish soup. Red cabbage is the plant. List-only rows stay score 2. Removed (0). Folded (0).
 [x] Pass 119 (2026-12-15) opened the next 80 leads, from pain-d-epices through kitcha. Eight name lines added: khao-khluk-kapi, devils-on-horseback, bun-thit-nuong, biltong, delele, eba, harira, kachumbari. Score 3 to 4: tirggel, beef Wellington, bún thịt nướng. Beef Wellington to British. Roast beef to English. Pan de jamón to Unspecified, score 4 to 3 (Venezuela and Madeira). Hawaiian bread to Unspecified: the opened page is Portuguese sweet bread. Family or wrong page to score 2: tom yum, deruny (potato pancake), makivnyk and Twelfth Night cake (the Christmas list), draw soup, kebab. List-only rows stay score 2. Removed (0). Folded (0).
+[x] Pass 120 (2026-12-15) opened the next 80 leads, from kitfo through sharots. Four name lines added: mala-mogodu, mechoui, mugoyo, peanut-curry. Mealie bread to Unspecified, score 4 to 3 (South Africa and Eswatini). Fattoush to Levantine. Family or wrong page to score 2: matoke (the banana), pumpkin soup, Arab salad, ful medames salad (the bean stew, not a salad). List-only rows stay score 2. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
 The checked rows are in good shape. The file is not. About 17,000 rows are still score 4, and most of the long tail is a first expansion: cuisine taken from a list title, no name line, and no Pass tag. Score 2 is still too small for the number of list, plant, place, and family pages in that tail.
@@ -111,7 +113,7 @@ The checked rows are in good shape. The file is not. About 17,000 rows are still
 
 Continue the existing file. Do not add dishes. "Keep going" means open the next existing rows.
 
-Start at kitfo. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
+Start at nazook. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
 
 Suggested slice: about 80 records, one commit, then stop and report. Smaller if a page needs a slower reading. Do not pad the count.
 
@@ -217,6 +219,6 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-Take the next slice at kitfo. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
+Take the next slice at nazook. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
 
 Do not answer that the work is finished. Do not say that 32483 means every row has been opened. Opening the next page is the task.

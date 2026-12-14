@@ -75676,7 +75676,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kitfo, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kitfo, https://en.wikipedia.org/wiki/Kitfo. The dish's own page calls it an Ethiopian traditional dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kitfo, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Kitfo, https://en.wikipedia.org/wiki/Kitfo. The dish's own page calls it an Ethiopian traditional dish. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it an Ethiopian dish of the Gurage people. Cuisine stays Ethiopian. Score stays 4. The name line already gives the root and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kitfo, https://en.wikipedia.org/wiki/Kitfo. The dish's own page calls it an Ethiopian traditional dish. The stored cuisine was African.",
@@ -75709,7 +75709,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Koeksister, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Koeksister, https://en.wikipedia.org/wiki/Koeksister. The dish's own page calls it a traditional Afrikaner confectionery. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Koeksister, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Koeksister, https://en.wikipedia.org/wiki/Koeksister. The dish's own page calls it a traditional Afrikaner confectionery. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional Afrikaner confection. Cuisine stays South African. Score stays 4. The name line already gives the Dutch and Afrikaans word and stays. Koesister was not added: the lead presents it as a different Cape Malay version.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Koeksister, https://en.wikipedia.org/wiki/Koeksister. The dish's own page calls it a traditional Afrikaner confectionery. The stored cuisine was African.",
@@ -75740,7 +75740,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Kuli-kuli, https://en.wikipedia.org/wiki/Kuli-kuli. The dish's own page calls it a Nigerian snack first made by the Nupe people. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Kuli-kuli, https://en.wikipedia.org/wiki/Kuli-kuli. The dish's own page calls it a Nigerian snack first made by the Nupe people. The stored cuisine was African. Pass 120 (2026-12-15): The lead says the peanut snack was first made by the Nupe people of Nigeria. Later popularity in Benin, Cameroon and Ghana is not a second origin. Cuisine stays Nigerian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kuli-kuli, https://en.wikipedia.org/wiki/Kuli-kuli. The dish's own page calls it a Nigerian snack first made by the Nupe people. The stored cuisine was African."
@@ -75748,7 +75748,9 @@
   {
     "id": "lablabi",
     "name": "Lablabi",
-    "name_variations": [],
+    "name_variations": [
+      "lablebi"
+    ],
     "description": "A Tunisian dish based on chick peas in a thin garlic and cumin-flavoured soup, served over small pieces of stale crusty bread",
     "cuisine": "Tunisian",
     "category": "Unspecified",
@@ -75770,7 +75772,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Lablabi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Lablabi, https://en.wikipedia.org/wiki/Lablabi. The dish's own page calls it a traditional Tunisian dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Lablabi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Lablabi, https://en.wikipedia.org/wiki/Lablabi. The dish's own page calls it a traditional Tunisian dish. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional Tunisian dish, also found in variations in Iraq. The origin named is Tunisian. Cuisine stays Tunisian. Score stays 4. The name line already gives the possible Turkish source and stays. Also spelled lablebi, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lablabi, https://en.wikipedia.org/wiki/Lablabi. The dish's own page calls it a traditional Tunisian dish. The stored cuisine was African.",
@@ -75779,7 +75781,10 @@
   {
     "id": "lahoh",
     "name": "Lahoh",
-    "name_variations": [],
+    "name_variations": [
+      "canjeero",
+      "canjeelo"
+    ],
     "description": "A spongy, pancake-like bread originating in Djibouti,Somaliland, Somalia and Yemen eaten in cafes with meat or sweet condiments a stable in eastern Africa foods. It is also popular in Israel, where it was introduced by Yemenite Jews who immigrated there",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75801,7 +75806,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Lahoh, https://en.wikipedia.org/wiki/Lahoh, which says: it names Somaliland, Somalia, Djibouti, Yemen and other places; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Lahoh, https://en.wikipedia.org/wiki/Lahoh. The dish's own page was opened. It names Somaliland, Somalia, Djibouti, Yemen and other places, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Lahoh, https://en.wikipedia.org/wiki/Lahoh, which says: it names Somaliland, Somalia, Djibouti, Yemen and other places; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Lahoh, https://en.wikipedia.org/wiki/Lahoh. The dish's own page was opened. It names Somaliland, Somalia, Djibouti, Yemen and other places, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead says the bread is eaten in Somaliland, Somalia, Djibouti, Kenya, Ethiopia, Yemen and Saudi Arabia. Several countries are named. Cuisine stays Unspecified. Score stays 3. Canjeero and canjeelo added to name_variations. Laxoox was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Lahoh, https://en.wikipedia.org/wiki/Lahoh. The dish's own page was opened. It names Somaliland, Somalia, Djibouti, Yemen and other places, so no single cuisine is stated and the score is 3."
@@ -75833,7 +75838,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lamington, https://en.wikipedia.org/wiki/Lamington. The dish's own page calls it an Australian cake. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lamington, https://en.wikipedia.org/wiki/Lamington. The dish's own page calls it an Australian cake. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it an Australian cake. Cuisine stays Australian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lamington, https://en.wikipedia.org/wiki/Lamington. The dish's own page calls it an Australian cake. The stored cuisine was African."
@@ -75841,7 +75846,9 @@
   {
     "id": "makroudh",
     "name": "Makroudh",
-    "name_variations": [],
+    "name_variations": [
+      "Makrout"
+    ],
     "description": "A pastry often filled with dates or almonds",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75863,7 +75870,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Makroudh, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Makroudh, https://en.wikipedia.org/wiki/Makroudh, which says: it calls it a cookie from the cuisine of the Maghreb; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Makroudh, https://en.wikipedia.org/wiki/Makroudh. The dish's own page was opened. It calls it a cookie from the cuisine of the Maghreb, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Makroudh, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Makroudh, https://en.wikipedia.org/wiki/Makroudh, which says: it calls it a cookie from the cuisine of the Maghreb; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Makroudh, https://en.wikipedia.org/wiki/Makroudh. The dish's own page was opened. It calls it a cookie from the cuisine of the Maghreb, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a cookie of the Maghreb and names Algeria and Tunisia. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the shape and stays. Also spelled Makrout, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Makroudh, https://en.wikipedia.org/wiki/Makroudh. The dish's own page was opened. It calls it a cookie from the cuisine of the Maghreb, so no single cuisine is stated and the score is 3.",
@@ -75894,15 +75901,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mala mogodu, https://en.wikipedia.org/wiki/Mala_mogodu, which says: it calls it a Southern African food; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mala mogodu, https://en.wikipedia.org/wiki/Mala_mogodu. The dish's own page was opened. It calls it a Southern African food, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mala mogodu, https://en.wikipedia.org/wiki/Mala_mogodu, which says: it calls it a Southern African food; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mala mogodu, https://en.wikipedia.org/wiki/Mala_mogodu. The dish's own page was opened. It calls it a Southern African food, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a Southern African food and does not name one country. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Mala mogodu, https://en.wikipedia.org/wiki/Mala_mogodu. The dish's own page was opened. It calls it a Southern African food, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Mala mogodu, https://en.wikipedia.org/wiki/Mala_mogodu. The dish's own page was opened. It calls it a Southern African food, so no single cuisine is stated and the score is 3.",
+    "name_line": "Mala, in Setswana and Sotho, is the insides."
   },
   {
     "id": "malawah",
     "name": "Malawah",
-    "name_variations": [],
+    "name_variations": [
+      "Malawax"
+    ],
     "description": "a sweet pancake Eaten in eastern Africa , Somalia , and Somaliland in Cafes , Hotels",
     "cuisine": "Somali",
     "category": "Unspecified",
@@ -75924,7 +75934,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Malawah, https://en.wikipedia.org/wiki/Malawah. The dish's own page says it has origins from Somalia. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Malawah, https://en.wikipedia.org/wiki/Malawah. The dish's own page says it has origins from Somalia. The stored cuisine was African. Pass 120 (2026-12-15): The lead says the pancake has origins in Somalia. Later eating in Djibouti, Ethiopia, Kenya and Yemen is not a second origin. Cuisine stays Somali. Score stays 4. Also known as Malawax, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Malawah, https://en.wikipedia.org/wiki/Malawah. The dish's own page says it has origins from Somalia. The stored cuisine was African."
@@ -75954,7 +75964,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Malva pudding, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Malva pudding, https://en.wikipedia.org/wiki/Malva_pudding. The dish's own page calls it a pudding of South African cuisine. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Malva pudding, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Malva pudding, https://en.wikipedia.org/wiki/Malva_pudding. The dish's own page calls it a pudding of South African cuisine. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a pudding of South African cuisine. Sale in Botswana is not a second origin. Cuisine stays South African. Score stays 4. The name line already says the theories are anecdotal and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Malva pudding, https://en.wikipedia.org/wiki/Malva_pudding. The dish's own page calls it a pudding of South African cuisine. The stored cuisine was African.",
@@ -75963,7 +75973,10 @@
   {
     "id": "mandazi",
     "name": "Mandazi",
-    "name_variations": [],
+    "name_variations": [
+      "bofrot",
+      "maandazi"
+    ],
     "description": "A fluffy fried bread snack, Mandazi is a form of fried bread that originated in Eastern Africa in the Swahili coastal areas of Kenya, Tanzania as well as Somali Regions (referred to in Somali as bur). It is still popular in the region, as it is convenient to make, can be",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75985,7 +75998,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mandazi, https://en.wikipedia.org/wiki/Mandazi, which says: it says it originated on the Swahili coast of East Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mandazi, https://en.wikipedia.org/wiki/Mandazi. The dish's own page was opened. It says it originated on the Swahili coast of East Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mandazi, https://en.wikipedia.org/wiki/Mandazi, which says: it says it originated on the Swahili coast of East Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mandazi, https://en.wikipedia.org/wiki/Mandazi. The dish's own page was opened. It says it originated on the Swahili coast of East Africa, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead says the fried bread originated on the Swahili coast and is a dish of the Swahili people of Kenya and Tanzania. Two countries are named. Cuisine stays Unspecified. Score stays 3. Also called bofrot and maandazi, added to name_variations. Puff-puff was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Mandazi, https://en.wikipedia.org/wiki/Mandazi. The dish's own page was opened. It says it originated on the Swahili coast of East Africa, so no single cuisine is stated and the score is 3."
@@ -75993,7 +76006,9 @@
   {
     "id": "marghi-special",
     "name": "Marghi special",
-    "name_variations": [],
+    "name_variations": [
+      "Kifi Kubakuba"
+    ],
     "description": "Fish with vegetables cooked together, seasoned with garlic and chili pepper",
     "cuisine": "Nigerian",
     "category": "Unspecified",
@@ -76015,7 +76030,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Marghi special, https://en.wikipedia.org/wiki/Marghi_special. The dish's own page calls it indigenous to the Margi people of northeastern Nigeria. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Marghi special, https://en.wikipedia.org/wiki/Marghi_special. The dish's own page calls it indigenous to the Margi people of northeastern Nigeria. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a Nigerian dish of the Margi people. Cuisine stays Nigerian. Score stays 4. Also called Kifi Kubakuba, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Marghi special, https://en.wikipedia.org/wiki/Marghi_special. The dish's own page calls it indigenous to the Margi people of northeastern Nigeria. The stored cuisine was African."
@@ -76047,7 +76062,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Matbukha (matbukha) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Matbucha, https://en.wikipedia.org/wiki/Matbucha, which says: it calls it a North African condiment or cooked salad; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Matbucha, https://en.wikipedia.org/wiki/Matbucha. The dish's own page was opened. It calls it a North African condiment or cooked salad, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Matbukha (matbukha) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Matbucha, https://en.wikipedia.org/wiki/Matbucha, which says: it calls it a North African condiment or cooked salad; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Matbucha, https://en.wikipedia.org/wiki/Matbucha. The dish's own page was opened. It calls it a North African condiment or cooked salad, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a North African cooked salad, served in Morocco and widespread in Israel. Several places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Matbucha, https://en.wikipedia.org/wiki/Matbucha. The dish's own page was opened. It calls it a North African condiment or cooked salad, so no single cuisine is stated and the score is 3."
@@ -76077,10 +76092,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Matoke, https://en.wikipedia.org/wiki/Matoke, which says: it names Uganda, Kenya and Tanzania; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Matoke, https://en.wikipedia.org/wiki/Matoke. The dish's own page was opened. It names Uganda, Kenya and Tanzania, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Matoke, https://en.wikipedia.org/wiki/Matoke, which says: it names Uganda, Kenya and Tanzania; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Matoke, https://en.wikipedia.org/wiki/Matoke. The dish's own page was opened. It names Uganda, Kenya and Tanzania, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The opened page is a group of banana cultivars, and the cooked meal is called a national dish of both Uganda and Rwanda. The page is the plant, and two countries are named. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Matoke, https://en.wikipedia.org/wiki/Matoke. The dish's own page was opened. It names Uganda, Kenya and Tanzania, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Matoke, https://en.wikipedia.org/wiki/Matoke. The opened page is the banana cultivar, and two countries are named for the meal. Score 2."
   },
   {
     "id": "mbongo-tchobi",
@@ -76107,7 +76122,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mbongo Tchobi, https://en.wikipedia.org/wiki/Mbongo_Tchobi. The dish's own page says it is made by the Bassa people of Cameroon. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mbongo Tchobi, https://en.wikipedia.org/wiki/Mbongo_Tchobi. The dish's own page says it is made by the Bassa people of Cameroon. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a black soup of the Bassa people of Cameroon. Cuisine stays Cameroonian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mbongo Tchobi, https://en.wikipedia.org/wiki/Mbongo_Tchobi. The dish's own page says it is made by the Bassa people of Cameroon. The stored cuisine was African."
@@ -76137,10 +76152,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Méchoui, https://en.wikipedia.org/wiki/M%C3%A9choui, which says: it names Maghrebi cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Méchoui, https://en.wikipedia.org/wiki/M%C3%A9choui. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Méchoui, https://en.wikipedia.org/wiki/M%C3%A9choui, which says: it names Maghrebi cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Méchoui, https://en.wikipedia.org/wiki/M%C3%A9choui. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a spit-roasted sheep of Maghrebi cuisine and names Algeria, Morocco and Tunisia. Several countries are named. Cuisine stays Unspecified. Score stays 3. Name line added. Meshwi was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Méchoui, https://en.wikipedia.org/wiki/M%C3%A9choui. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Méchoui, https://en.wikipedia.org/wiki/M%C3%A9choui. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3.",
+    "name_line": "From the Arabic shawā, grilling or roasting."
   },
   {
     "id": "melktert",
@@ -76167,7 +76183,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Melktert, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Melktert, https://en.wikipedia.org/wiki/Melktert. The dish's own page calls it a South African dessert. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Melktert, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Melktert, https://en.wikipedia.org/wiki/Melktert. The dish's own page calls it a South African dessert. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a South African dessert and gives the Afrikaans words. Cuisine stays South African. Score stays 4. The name line already gives those words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Melktert, https://en.wikipedia.org/wiki/Melktert. The dish's own page calls it a South African dessert. The stored cuisine was African.",
@@ -76176,7 +76192,10 @@
   {
     "id": "mesfouf",
     "name": "Mesfouf",
-    "name_variations": [],
+    "name_variations": [
+      "amekfoul",
+      "masfouf"
+    ],
     "description": "Similar to couscous, with butter added",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -76198,7 +76217,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mesfouf, https://en.wikipedia.org/wiki/Mesfouf, which says: it calls it an Algerian and Tunisian dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mesfouf, https://en.wikipedia.org/wiki/Mesfouf. The dish's own page was opened. It calls it an Algerian and Tunisian dish, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mesfouf, https://en.wikipedia.org/wiki/Mesfouf, which says: it calls it an Algerian and Tunisian dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mesfouf, https://en.wikipedia.org/wiki/Mesfouf. The dish's own page was opened. It calls it an Algerian and Tunisian dish, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it an Algerian and Tunisian dish. Two countries are named. Cuisine stays Unspecified. Score stays 3. Also called amekfoul and masfouf, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Mesfouf, https://en.wikipedia.org/wiki/Mesfouf. The dish's own page was opened. It calls it an Algerian and Tunisian dish, so no single cuisine is stated and the score is 3."
@@ -76206,9 +76225,11 @@
   {
     "id": "mealie-bread",
     "name": "Mealie bread",
-    "name_variations": [],
+    "name_variations": [
+      "sweetcorn bread"
+    ],
     "description": "A traditional sweetened bread baked with Sweet corn. Contrary to the name, it is normally baked with Wheat flour instead of Mielie-meal (as they do with Cornbread), the imbedded sweet corn provide much of the flavour",
-    "cuisine": "South African",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -76228,15 +76249,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mealie bread, https://en.wikipedia.org/wiki/Mealie_bread. The dish's own page calls it a type of South African cuisine. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mealie bread, https://en.wikipedia.org/wiki/Mealie_bread. The dish's own page calls it a type of South African cuisine. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it South African and also a traditional meal in Eswatini. Two countries are named. Cuisine was South African. Set to Unspecified. Score 4 to 3. Also called sweetcorn bread, added to name_variations.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mealie bread, https://en.wikipedia.org/wiki/Mealie_bread. The dish's own page calls it a type of South African cuisine. The stored cuisine was African."
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Mealie bread, https://en.wikipedia.org/wiki/Mealie_bread. The lead names South Africa and Eswatini, so the score is 3. Score 3."
   },
   {
     "id": "moambe-chicken",
     "name": "Moambe chicken",
-    "name_variations": [],
+    "name_variations": [
+      "poulet moambe",
+      "poulet à la moambe",
+      "moamba de galinha"
+    ],
     "description": "Chicken in a palm butter and spice stew",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -76258,7 +76283,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Moambe chicken, https://en.wikipedia.org/wiki/Moambe_chicken, which says: it calls it the national dish of Angola, the Republic of the Congo and the Democratic Republic of the Congo; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Moambe chicken, https://en.wikipedia.org/wiki/Moambe_chicken. The dish's own page was opened. It calls it the national dish of Angola, the Republic of the Congo and the Democratic Republic of the Congo, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Moambe chicken, https://en.wikipedia.org/wiki/Moambe_chicken, which says: it calls it the national dish of Angola, the Republic of the Congo and the Democratic Republic of the Congo; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Moambe chicken, https://en.wikipedia.org/wiki/Moambe_chicken. The dish's own page was opened. It calls it the national dish of Angola, the Republic of the Congo and the Democratic Republic of the Congo, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a national dish of Angola, the Republic of the Congo and the Democratic Republic of the Congo. Three countries are named. Cuisine stays Unspecified. Score stays 3. Poulet moambe, poulet à la moambe and moamba de galinha added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Moambe chicken, https://en.wikipedia.org/wiki/Moambe_chicken. The dish's own page was opened. It calls it the national dish of Angola, the Republic of the Congo and the Democratic Republic of the Congo, so no single cuisine is stated and the score is 3."
@@ -76266,7 +76291,10 @@
   {
     "id": "moin-moin",
     "name": "Moin moin",
-    "name_variations": [],
+    "name_variations": [
+      "moi-moi",
+      "olele"
+    ],
     "description": "A Yoruba steamed bean pudding made from a mixture of washed and peeled black-eyed beans, onions and fresh ground peppers (usually a combination of bell peppers and chilli or scotch bonnet)",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -76288,7 +76316,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Moin moin, https://en.wikipedia.org/wiki/Moin_moin, which says: it calls it a Yoruba food eaten across Yorubaland and nearby regions of West Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Moin moin, https://en.wikipedia.org/wiki/Moin_moin. The dish's own page was opened. It calls it a Yoruba food eaten across Yorubaland and nearby regions of West Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Moin moin, https://en.wikipedia.org/wiki/Moin_moin, which says: it calls it a Yoruba food eaten across Yorubaland and nearby regions of West Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Moin moin, https://en.wikipedia.org/wiki/Moin_moin. The dish's own page was opened. It calls it a Yoruba food eaten across Yorubaland and nearby regions of West Africa, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a Yoruba pudding eaten across Yorubaland in West Africa and names no one country. Cuisine stays Unspecified. Score stays 3. Also called moi-moi and olele, added to name_variations. Abará was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Moin moin, https://en.wikipedia.org/wiki/Moin_moin. The dish's own page was opened. It calls it a Yoruba food eaten across Yorubaland and nearby regions of West Africa, so no single cuisine is stated and the score is 3."
@@ -76296,7 +76324,9 @@
   {
     "id": "mrouzia",
     "name": "Mrouzia",
-    "name_variations": [],
+    "name_variations": [
+      "m'assal"
+    ],
     "description": "Sweet and salty tajine with honey, cinnamon and almonds",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -76318,7 +76348,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mrouzia, https://en.wikipedia.org/wiki/Mrouzia, which says: it names Maghrebi cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mrouzia, https://en.wikipedia.org/wiki/Mrouzia. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mrouzia, https://en.wikipedia.org/wiki/Mrouzia, which says: it names Maghrebi cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mrouzia, https://en.wikipedia.org/wiki/Mrouzia. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a dish of Maghrebi cuisine, attested as a dish of Ifriqiya and Egypt. Several places are named. Cuisine stays Unspecified. Score stays 3. Also known as m'assal, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Mrouzia, https://en.wikipedia.org/wiki/Mrouzia. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3."
@@ -76348,15 +76378,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mugoyo, https://en.wikipedia.org/wiki/Mugoyo. The dish's own page calls it a traditional main course dish in Uganda. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mugoyo, https://en.wikipedia.org/wiki/Mugoyo. The dish's own page calls it a traditional main course dish in Uganda. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional main dish in Uganda. Cuisine stays Ugandan. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mugoyo, https://en.wikipedia.org/wiki/Mugoyo. The dish's own page calls it a traditional main course dish in Uganda. The stored cuisine was African."
+    "authenticity_basis": "Wikipedia: Mugoyo, https://en.wikipedia.org/wiki/Mugoyo. The dish's own page calls it a traditional main course dish in Uganda. The stored cuisine was African.",
+    "name_line": "Defined as mingled."
   },
   {
     "id": "mukhbaza",
     "name": "Mukhbaza",
-    "name_variations": [],
+    "name_variations": [
+      "Moukhbaza",
+      "Mukhbasa"
+    ],
     "description": "Wheat flour bread with ghee, banana, honey, and other ingredients",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -76378,7 +76412,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mukhbaza, https://en.wikipedia.org/wiki/Mukhbaza, which says: it calls it a Middle Eastern and East African dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mukhbaza, https://en.wikipedia.org/wiki/Mukhbaza. The dish's own page was opened. It calls it a Middle Eastern and East African dish, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Mukhbaza, https://en.wikipedia.org/wiki/Mukhbaza, which says: it calls it a Middle Eastern and East African dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Mukhbaza, https://en.wikipedia.org/wiki/Mukhbaza. The dish's own page was opened. It calls it a Middle Eastern and East African dish, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead says the dish is a staple of Yemeni, Saudi and Djiboutian cuisines. Several countries are named. Cuisine stays Unspecified. Score stays 3. Also spelled Moukhbaza and Mukhbasa, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Mukhbaza, https://en.wikipedia.org/wiki/Mukhbaza. The dish's own page was opened. It calls it a Middle Eastern and East African dish, so no single cuisine is stated and the score is 3."
@@ -76408,7 +76442,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Ndolé, https://en.wikipedia.org/wiki/Ndol%C3%A9. The dish's own page calls it a Cameroonian dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Ndolé, https://en.wikipedia.org/wiki/Ndol%C3%A9. The dish's own page calls it a Cameroonian dish. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a Cameroonian dish and the national dish of Cameroon. Cuisine stays Cameroonian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ndolé, https://en.wikipedia.org/wiki/Ndol%C3%A9. The dish's own page calls it a Cameroonian dish. The stored cuisine was African."
@@ -76438,7 +76472,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Nkwobi, https://en.wikipedia.org/wiki/Nkwobi. The dish's own page calls it a Nigerian food of Igbo origin. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Nkwobi, https://en.wikipedia.org/wiki/Nkwobi. The dish's own page calls it a Nigerian food of Igbo origin. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a Nigerian soup of the Igbo people. Cuisine stays Nigerian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Nkwobi, https://en.wikipedia.org/wiki/Nkwobi. The dish's own page calls it a Nigerian food of Igbo origin. The stored cuisine was African."
@@ -76468,7 +76502,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ogbono soup, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ogbono soup, https://en.wikipedia.org/wiki/Ogbono_soup. The dish's own page calls it a staple soup in Nigerian cuisine. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ogbono soup, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ogbono soup, https://en.wikipedia.org/wiki/Ogbono_soup. The dish's own page calls it a staple soup in Nigerian cuisine. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a staple soup in Nigerian cuisine. Cuisine stays Nigerian. Score stays 4. The name line already gives the Igbo roots and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ogbono soup, https://en.wikipedia.org/wiki/Ogbono_soup. The dish's own page calls it a staple soup in Nigerian cuisine. The stored cuisine was African.",
@@ -76477,7 +76511,10 @@
   {
     "id": "okpa",
     "name": "Okpa",
-    "name_variations": [],
+    "name_variations": [
+      "ịgba",
+      "ntucha"
+    ],
     "description": "An Igbo Nigerian street food made with bambara nut which is wrapped up and boiled, similar to a tamale",
     "cuisine": "Nigerian",
     "category": "Unspecified",
@@ -76499,7 +76536,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Okpa, https://en.wikipedia.org/wiki/Okpa. The dish's own page calls it an Igbo dish of south-eastern Nigeria. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Okpa, https://en.wikipedia.org/wiki/Okpa. The dish's own page calls it an Igbo dish of south-eastern Nigeria. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional Igbo dish of southeastern Nigeria. Cuisine stays Nigerian. Score stays 4. Also called ịgba and ntucha, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Okpa, https://en.wikipedia.org/wiki/Okpa. The dish's own page calls it an Igbo dish of south-eastern Nigeria. The stored cuisine was African."
@@ -76529,7 +76566,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own. Pass 120 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of African dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own."
@@ -76559,7 +76596,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pampoenkoekies, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Pampoenkoekies, https://en.wikipedia.org/wiki/Pampoenkoekies. The dish's own page calls them traditional South African pumpkin fritters. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pampoenkoekies, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Pampoenkoekies, https://en.wikipedia.org/wiki/Pampoenkoekies. The dish's own page calls them traditional South African pumpkin fritters. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls them traditional South African pumpkin fritters. Cuisine stays South African. Score stays 4. The name line already gives the Afrikaans words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pampoenkoekies, https://en.wikipedia.org/wiki/Pampoenkoekies. The dish's own page calls them traditional South African pumpkin fritters. The stored cuisine was African.",
@@ -76570,7 +76607,8 @@
     "name": "Pastilla",
     "name_variations": [
       "Pastillas",
-      "Bisteeya"
+      "Bisteeya",
+      "bastilla"
     ],
     "description": "A traditional Moroccan dish, an elaborate meat pie traditionally made of squab (fledgling pigeons). As squabs are often hard to get, shredded chicken is more often used today; pastilla can also use fish or offal as a filling",
     "cuisine": "Unspecified",
@@ -76593,7 +76631,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Bisteeya (bisteeya) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Pastilla, https://en.wikipedia.org/wiki/Pastilla, which says: it names Maghrebi cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pastilla, https://en.wikipedia.org/wiki/Pastilla. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Bisteeya (bisteeya) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Pastilla, https://en.wikipedia.org/wiki/Pastilla, which says: it names Maghrebi cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pastilla, https://en.wikipedia.org/wiki/Pastilla. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a pie of Morocco, Algeria and Tunisia. Several countries are named. Cuisine stays Unspecified. Score stays 3. Also called bastilla, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pastilla, https://en.wikipedia.org/wiki/Pastilla. The dish's own page was opened. It names Maghrebi cuisine, so no single cuisine is stated and the score is 3."
@@ -76623,16 +76661,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Peanut curry, https://en.wikipedia.org/wiki/Peanut_curry. The dish's own page calls caril de amendoim a Mozambican dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Peanut curry, https://en.wikipedia.org/wiki/Peanut_curry. The dish's own page calls caril de amendoim a Mozambican dish. The stored cuisine was African. Pass 120 (2026-12-15): The opened page is caril de amendoim, a Mozambican dish, translated as peanut curry. Cuisine stays Mozambican. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Peanut curry, https://en.wikipedia.org/wiki/Peanut_curry. The dish's own page calls caril de amendoim a Mozambican dish. The stored cuisine was African."
+    "authenticity_basis": "Wikipedia: Peanut curry, https://en.wikipedia.org/wiki/Peanut_curry. The dish's own page calls caril de amendoim a Mozambican dish. The stored cuisine was African.",
+    "name_line": "From Portuguese caril de amendoim."
   },
   {
     "id": "peanut-stew",
     "name": "Peanut stew",
     "name_variations": [
-      "Maafe"
+      "Maafe",
+      "groundnut stew"
     ],
     "description": "A staple stew made of peanuts, meat, tomatoes, onions, garlic, and leaf or root vegetables",
     "cuisine": "Unspecified",
@@ -76655,7 +76695,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Maafe (maafe) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Peanut stew, https://en.wikipedia.org/wiki/Peanut_stew, which says: it calls it a staple of Western Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Peanut stew, https://en.wikipedia.org/wiki/Peanut_stew. The dish's own page was opened. It calls it a staple of Western Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Maafe (maafe) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Peanut stew, https://en.wikipedia.org/wiki/Peanut_stew, which says: it calls it a staple of Western Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Peanut stew, https://en.wikipedia.org/wiki/Peanut_stew. The dish's own page was opened. It calls it a staple of Western Africa, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a staple stew of Western Africa and gives a Senegalese name and a separate Malian stew. Several countries are named. Cuisine stays Unspecified. Score stays 3. Also called groundnut stew and maafe, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Peanut stew, https://en.wikipedia.org/wiki/Peanut_stew. The dish's own page was opened. It calls it a staple of Western Africa, so no single cuisine is stated and the score is 3."
@@ -76685,7 +76725,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own. Pass 120 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of African dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own."
@@ -76715,7 +76755,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own. Pass 120 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of African dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own."
@@ -76745,7 +76785,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Potbrood, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Potbrood, https://en.wikipedia.org/wiki/Potbrood. The dish's own page says it was first made by Boer settlers of what is now South Africa. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Potbrood, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Potbrood, https://en.wikipedia.org/wiki/Potbrood. The dish's own page says it was first made by Boer settlers of what is now South Africa. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it bread first made by Boer settlers in what is now South Africa. Cuisine stays South African. Score stays 4. The name line already gives the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Potbrood, https://en.wikipedia.org/wiki/Potbrood. The dish's own page says it was first made by Boer settlers of what is now South Africa. The stored cuisine was African.",
@@ -76776,7 +76816,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Potjiekos, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Potjiekos, https://en.wikipedia.org/wiki/Potjiekos. The dish's own page describes it as a dish of South Africa. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Potjiekos, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Potjiekos, https://en.wikipedia.org/wiki/Potjiekos. The dish's own page describes it as a dish of South Africa. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a South African outdoor dish and gives the translation. Cuisine stays South African. Score stays 4. The name line already gives the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Potjiekos, https://en.wikipedia.org/wiki/Potjiekos. The dish's own page describes it as a dish of South Africa. The stored cuisine was African.",
@@ -76809,15 +76849,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Squash soup (squash-soup) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Pumpkin soup, https://en.wikipedia.org/wiki/Pumpkin_soup, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pumpkin soup, https://en.wikipedia.org/wiki/Pumpkin_soup. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Squash soup (squash-soup) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Pumpkin soup, https://en.wikipedia.org/wiki/Pumpkin_soup, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pumpkin soup, https://en.wikipedia.org/wiki/Pumpkin_soup. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead describes pumpkin soup in general and names Europe, the United States, Asia and Australia. The opened page is not one country's dish. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pumpkin soup, https://en.wikipedia.org/wiki/Pumpkin_soup. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pumpkin soup, https://en.wikipedia.org/wiki/Pumpkin_soup. The lead describes pumpkin soup in general, across many regions. Score 2."
   },
   {
     "id": "qatayef",
     "name": "Qatayef",
-    "name_variations": [],
+    "name_variations": [
+      "katayef",
+      "qata'if"
+    ],
     "description": "An Arab dessert commonly served during the month of Ramadan, a sort of sweet dumpling filled with cream or nuts. It is usually prepared using Akkawi cheese as a filling",
     "cuisine": "Arab",
     "category": "Unspecified",
@@ -76850,7 +76893,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Qatayef, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Qatayef, https://en.wikipedia.org/wiki/Qatayef. The dish's own page calls it an Arabic dessert. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Qatayef, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Qatayef, https://en.wikipedia.org/wiki/Qatayef. The dish's own page calls it an Arabic dessert. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it an Arabic dessert. Jordan and Egypt are named as places it is eaten in Ramadan, not as a second origin. Cuisine stays Arab. Score stays 4. The name line already gives the Arabic root and stays. Also spelled katayef and qata'if, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Qatayef, https://en.wikipedia.org/wiki/Qatayef. The dish's own page calls it an Arabic dessert. The stored cuisine was African.",
@@ -76881,7 +76924,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Saka saka, https://en.wikipedia.org/wiki/Saka_saka, which says: it names Central Africa, West Africa and the Comoros; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Saka saka, https://en.wikipedia.org/wiki/Saka_saka. The dish's own page was opened. It names Central Africa, West Africa and the Comoros, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Saka saka, https://en.wikipedia.org/wiki/Saka_saka, which says: it names Central Africa, West Africa and the Comoros; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Saka saka, https://en.wikipedia.org/wiki/Saka_saka. The dish's own page was opened. It names Central Africa, West Africa and the Comoros, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead says the dish is from Central Africa, West Africa and the Comoros. Several places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Saka saka, https://en.wikipedia.org/wiki/Saka_saka. The dish's own page was opened. It names Central Africa, West Africa and the Comoros, so no single cuisine is stated and the score is 3."
@@ -76922,7 +76965,7 @@
         "note": "TasteAtlas page for this dish. Page title: Serobe | Traditional Offal Dish From Botswana | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own. Pass 120 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of African dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own."
@@ -76930,7 +76973,9 @@
   {
     "id": "seswaa",
     "name": "Seswaa",
-    "name_variations": [],
+    "name_variations": [
+      "loswao"
+    ],
     "description": "A traditional meat dish of Botswana, made of beef, goat or lamb meat. The fatty meat is generally boiled until tender in any pot, with \"just enough salt\", and shredded or pounded. It is often served with pap (maize meal) or sorghum meal porridge",
     "cuisine": "Botswanan",
     "category": "Unspecified",
@@ -76952,7 +76997,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Seswaa, https://en.wikipedia.org/wiki/Seswaa. The dish's own page calls it a traditional meat dish of Botswana. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Seswaa, https://en.wikipedia.org/wiki/Seswaa. The dish's own page calls it a traditional meat dish of Botswana. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional meat dish of Botswana. The southern name used in western South Africa is not a second origin. Cuisine stays Botswanan. Score stays 4. Also called loswao, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Seswaa, https://en.wikipedia.org/wiki/Seswaa. The dish's own page calls it a traditional meat dish of Botswana. The stored cuisine was African."
@@ -76982,7 +77027,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sfenj, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Sfenj, https://en.wikipedia.org/wiki/Sfenj, which says: it calls it a Maghrebi doughnut; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sfenj, https://en.wikipedia.org/wiki/Sfenj. The dish's own page was opened. It calls it a Maghrebi doughnut, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sfenj, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Sfenj, https://en.wikipedia.org/wiki/Sfenj, which says: it calls it a Maghrebi doughnut; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sfenj, https://en.wikipedia.org/wiki/Sfenj. The dish's own page was opened. It calls it a Maghrebi doughnut, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a Maghrebi doughnut and names Algeria, Libya and Morocco. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Arabic word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sfenj, https://en.wikipedia.org/wiki/Sfenj. The dish's own page was opened. It calls it a Maghrebi doughnut, so no single cuisine is stated and the score is 3.",
@@ -77013,7 +77058,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Shahan ful, https://en.wikipedia.org/wiki/Shahan_ful, which says: it names Sudan, South Sudan, Somalia, Ethiopia and the Horn of Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shahan ful, https://en.wikipedia.org/wiki/Shahan_ful. The dish's own page was opened. It names Sudan, South Sudan, Somalia, Ethiopia and the Horn of Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Shahan ful, https://en.wikipedia.org/wiki/Shahan_ful, which says: it names Sudan, South Sudan, Somalia, Ethiopia and the Horn of Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shahan ful, https://en.wikipedia.org/wiki/Shahan_ful. The dish's own page was opened. It names Sudan, South Sudan, Somalia, Ethiopia and the Horn of Africa, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead says the dish is common in Sudan, South Sudan, Somalia and Ethiopia, and that it is believed to come from Sudan. The origin is not stated as fact, and several countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Shahan ful, https://en.wikipedia.org/wiki/Shahan_ful. The dish's own page was opened. It names Sudan, South Sudan, Somalia, Ethiopia and the Horn of Africa, so no single cuisine is stated and the score is 3."
@@ -77056,7 +77101,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Shakshuka (shakshuka) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Shakshouka, https://en.wikipedia.org/wiki/Shakshouka, which says: the page calls it a Maghrebi dish, a multi-country region; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shakshouka, https://en.wikipedia.org/wiki/Shakshouka. The dish's own page was opened. The page calls it a Maghrebi dish, a multi-country region, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Shakshuka (shakshuka) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Shakshouka, https://en.wikipedia.org/wiki/Shakshouka, which says: the page calls it a Maghrebi dish, a multi-country region; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shakshouka, https://en.wikipedia.org/wiki/Shakshouka. The dish's own page was opened. The page calls it a Maghrebi dish, a multi-country region, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a Maghrebi dish popular throughout North Africa and the Middle East. Several regions are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Shakshouka, https://en.wikipedia.org/wiki/Shakshouka. The dish's own page was opened. The page calls it a Maghrebi dish, a multi-country region, so no single cuisine is stated and the score is 3.",
@@ -77087,7 +77132,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Shark chutney, https://en.wikipedia.org/wiki/Shark_chutney. The dish's own page calls it a dish eaten in the Seychelles. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Shark chutney, https://en.wikipedia.org/wiki/Shark_chutney. The dish's own page calls it a dish eaten in the Seychelles. The stored cuisine was African. Pass 120 (2026-12-15): The lead says the dish is eaten in the Seychelles. Cuisine stays Seychellois. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Shark chutney, https://en.wikipedia.org/wiki/Shark_chutney. The dish's own page calls it a dish eaten in the Seychelles. The stored cuisine was African."
@@ -77117,7 +77162,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shish taouk, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Shish taouk, https://en.wikipedia.org/wiki/Shish_taouk, which says: it names Arab, Armenian and Turkish cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shish taouk, https://en.wikipedia.org/wiki/Shish_taouk. The dish's own page was opened. It names Arab, Armenian and Turkish cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shish taouk, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Shish taouk, https://en.wikipedia.org/wiki/Shish_taouk, which says: it names Arab, Armenian and Turkish cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shish taouk, https://en.wikipedia.org/wiki/Shish_taouk. The dish's own page was opened. It names Arab, Armenian and Turkish cuisine, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a chicken kebab of Arab, Armenian and Turkish cuisine. Several cuisines are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Turkish word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Shish taouk, https://en.wikipedia.org/wiki/Shish_taouk. The dish's own page was opened. It names Arab, Armenian and Turkish cuisine, so no single cuisine is stated and the score is 3.",
@@ -77126,7 +77171,10 @@
   {
     "id": "skilpadjies",
     "name": "Skilpadjies",
-    "name_variations": [],
+    "name_variations": [
+      "muise",
+      "vlermuise"
+    ],
     "description": "A traditional South African food, also known by other names such as \"muise\", \"vlermuise\" and \"pofadder\". The dish is lamb's liver wrapped in netvet (caul fat), which is the fatty membrane that surrounds the kidneys. Most cooks mince the liver, add coriander, chopped onion,",
     "cuisine": "South African",
     "category": "Unspecified",
@@ -77148,7 +77196,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Skilpadjies, https://en.wikipedia.org/wiki/Skilpadjies. The dish's own page calls it a traditional South African food. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Skilpadjies, https://en.wikipedia.org/wiki/Skilpadjies. The dish's own page calls it a traditional South African food. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional South African food. Cuisine stays South African. Score stays 4. Also known as muise and vlermuise, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Skilpadjies, https://en.wikipedia.org/wiki/Skilpadjies. The dish's own page calls it a traditional South African food. The stored cuisine was African."
@@ -77178,7 +77226,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sosatie, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Sosatie, https://en.wikipedia.org/wiki/Sosatie. The dish's own page calls it a traditional South African dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sosatie, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Sosatie, https://en.wikipedia.org/wiki/Sosatie. The dish's own page calls it a traditional South African dish. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional South African skewer of Cape Malay origin. Cuisine stays South African. Score stays 4. The name line already gives the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sosatie, https://en.wikipedia.org/wiki/Sosatie. The dish's own page calls it a traditional South African dish. The stored cuisine was African.",
@@ -77220,7 +77268,7 @@
         "note": "Wikidata Q141248130: South African baked dish. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own. Pass 120 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of African dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own."
@@ -77250,7 +77298,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Ta'ameya, https://en.wikipedia.org/wiki/Ta'ameya. The dish's own page calls it an Egyptian fried fritter. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Ta'ameya, https://en.wikipedia.org/wiki/Ta'ameya. The dish's own page calls it an Egyptian fried fritter. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it an Egyptian fried fritter. Cuisine stays Egyptian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ta'ameya, https://en.wikipedia.org/wiki/Ta'ameya. The dish's own page calls it an Egyptian fried fritter. The stored cuisine was African."
@@ -77280,7 +77328,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Tomato bredie, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Tomato bredie, https://en.wikipedia.org/wiki/Tomato_bredie. The dish's own page calls it a South African stew. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Tomato bredie, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Tomato bredie, https://en.wikipedia.org/wiki/Tomato_bredie. The dish's own page calls it a South African stew. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a South African stew. Cuisine stays South African. Score stays 4. The name line already gives the word bredie and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tomato bredie, https://en.wikipedia.org/wiki/Tomato_bredie. The dish's own page calls it a South African stew. The stored cuisine was African.",
@@ -77289,7 +77337,9 @@
   {
     "id": "umngqusho",
     "name": "Umngqusho",
-    "name_variations": [],
+    "name_variations": [
+      "isitambu"
+    ],
     "description": "A Bantu dish with several variants",
     "cuisine": "South African",
     "category": "Unspecified",
@@ -77311,7 +77361,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Umngqusho, https://en.wikipedia.org/wiki/Umngqusho. The dish's own page calls it a South African dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Umngqusho, https://en.wikipedia.org/wiki/Umngqusho. The dish's own page calls it a South African dish. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a South African dish and a Xhosa staple. Cuisine stays South African. Score stays 4. Also called isitambu, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Umngqusho, https://en.wikipedia.org/wiki/Umngqusho. The dish's own page calls it a South African dish. The stored cuisine was African."
@@ -77319,7 +77369,12 @@
   {
     "id": "vetkoek",
     "name": "Vetkoek",
-    "name_variations": [],
+    "name_variations": [
+      "igwinya",
+      "amagwinya",
+      "legwinya",
+      "magwinya"
+    ],
     "description": "Dough deep-fried in cooking oil and either filled with cooked mince (ground beef) or spread with syrup, honey, or jam",
     "cuisine": "South African",
     "category": "Unspecified",
@@ -77341,7 +77396,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Vetkoek, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Vetkoek, https://en.wikipedia.org/wiki/Vetkoek. The dish's own page calls it a traditional South African fried dough bread. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Vetkoek, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Vetkoek, https://en.wikipedia.org/wiki/Vetkoek. The dish's own page calls it a traditional South African fried dough bread. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional South African fried dough. Cuisine stays South African. Score stays 4. The name line already gives the Afrikaans words and stays. Also called igwinya, amagwinya, legwinya and magwinya, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Vetkoek, https://en.wikipedia.org/wiki/Vetkoek. The dish's own page calls it a traditional South African fried dough bread. The stored cuisine was African.",
@@ -77372,7 +77427,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Waterblommetjiebredie, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Waterblommetjiebredie, https://en.wikipedia.org/wiki/Waterblommetjiebredie. The dish's own page calls it a traditional South African stew. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Waterblommetjiebredie, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Waterblommetjiebredie, https://en.wikipedia.org/wiki/Waterblommetjiebredie. The dish's own page calls it a traditional South African stew. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional South African stew of the Western Cape. Cuisine stays South African. Score stays 4. The name line already gives the Afrikaans words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Waterblommetjiebredie, https://en.wikipedia.org/wiki/Waterblommetjiebredie. The dish's own page calls it a traditional South African stew. The stored cuisine was African.",
@@ -77403,10 +77458,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Arab salad, https://en.wikipedia.org/wiki/Arab_salad. The dish's own page says it forms part of Arab cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Arab salad, https://en.wikipedia.org/wiki/Arab_salad. The dish's own page says it forms part of Arab cuisine. Pass 120 (2026-12-15): The lead says Arab salad is any of a variety of salad dishes in Arab cuisine. The opened page is a family of salads. Cuisine stays Arab. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Arab salad, https://en.wikipedia.org/wiki/Arab_salad. The dish's own page says it forms part of Arab cuisine."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Arab salad, https://en.wikipedia.org/wiki/Arab_salad. The lead says the name covers a variety of salads. Score 2."
   },
   {
     "id": "cucumber-and-yogurt-salad",
@@ -77433,7 +77488,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 120 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Arab salads. Cuisine stays Arab. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Arab salads, https://en.wikipedia.org/wiki/List_of_Arab_salads"
@@ -77445,7 +77500,7 @@
       "Fatoush"
     ],
     "description": "A bread salad made from toasted or fried pieces of pita bread (khubz 'arabi) combined with mixed greens and other vegetables",
-    "cuisine": "Arab",
+    "cuisine": "Levantine",
     "category": "salad",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -77465,10 +77520,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Fatoush (fatoush) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Fatoush (fatoush) on 2026-12-05: the same dish on the same page. Pass 120 (2026-12-15): The lead calls it a Levantine salad. Cuisine Arab to Levantine, an existing label. Score stays 4. The name line already gives the Arabic and Turkic source and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fattoush, https://en.wikipedia.org/wiki/Fattoush",
+    "authenticity_basis": "Wikipedia: Fattoush, https://en.wikipedia.org/wiki/Fattoush. The lead calls it a Levantine salad. Score 4.",
     "name_line": "From the Arabic fatt, crush, with a suffix of Turkic origin."
   },
   {
@@ -77476,7 +77531,7 @@
     "name": "Ful medames salad",
     "name_variations": [],
     "description": "Made of beans, chopped tomatoes, onion, parsley, lemon juice, olive oil, pepper and salt",
-    "cuisine": "Arab",
+    "cuisine": "Unspecified",
     "category": "salad",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -77496,10 +77551,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ful medames, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ful medames, opened 2026-12-05. Pass 120 (2026-12-15): The opened page is Ful medames, the Egyptian bean stew, not a salad. Cuisine was Arab. Set to Unspecified. Score 4 to 2. The name line already gives the Arabic words and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ful medames, https://en.wikipedia.org/wiki/Ful_medames",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Ful medames, https://en.wikipedia.org/wiki/Ful_medames. The opened page is the bean stew, not a salad. Score 2.",
     "name_line": "Ful medames means buried favas."
   },
   {
@@ -77527,7 +77582,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Malfouf salad, https://en.wikipedia.org/wiki/Malfouf_salad. The dish's own page calls it a Levantine salad. The stored cuisine was Arab.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Malfouf salad, https://en.wikipedia.org/wiki/Malfouf_salad. The dish's own page calls it a Levantine salad. The stored cuisine was Arab. Pass 120 (2026-12-15): The lead calls it a Levantine salad. Cuisine stays Levantine. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Malfouf salad, https://en.wikipedia.org/wiki/Malfouf_salad. The dish's own page calls it a Levantine salad. The stored cuisine was Arab."
@@ -77557,7 +77612,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mechouia salad, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mechouia salad, https://en.wikipedia.org/wiki/Mechouia_salad. The dish's own page calls it a Tunisian salad. The stored cuisine was Arab.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mechouia salad, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mechouia salad, https://en.wikipedia.org/wiki/Mechouia_salad. The dish's own page calls it a Tunisian salad. The stored cuisine was Arab. Pass 120 (2026-12-15): The lead calls it a Tunisian salad and gives the Arabic words. Cuisine stays Tunisian. Score stays 4. The name line already gives those words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mechouia salad, https://en.wikipedia.org/wiki/Mechouia_salad. The dish's own page calls it a Tunisian salad. The stored cuisine was Arab.",
@@ -77588,7 +77643,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Raheb, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Raheb, https://en.wikipedia.org/wiki/Raheb. The dish's own page calls it a Lebanese salad. The stored cuisine was Arab.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Raheb, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Raheb, https://en.wikipedia.org/wiki/Raheb. The dish's own page calls it a Lebanese salad. The stored cuisine was Arab. Pass 120 (2026-12-15): The lead calls it a Lebanese salad. Cuisine stays Lebanese. Score stays 4. The name line already gives the Arabic word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Raheb, https://en.wikipedia.org/wiki/Raheb. The dish's own page calls it a Lebanese salad. The stored cuisine was Arab.",
@@ -77597,7 +77652,9 @@
   {
     "id": "rubiyan-salad",
     "name": "Rubiyan salad",
-    "name_variations": [],
+    "name_variations": [
+      "jambariyy"
+    ],
     "description": "Is made of shrimp, tomato. mayonnaise, lettuce leaves, ketchup, hot sauce, mustard, lemon juice, and salt",
     "cuisine": "Arab",
     "category": "salad",
@@ -77619,7 +77676,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Rubiyan salad, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Rubiyan salad, https://en.wikipedia.org/wiki/Rubiyan_salad. The dish's own page calls it a type of Arab salad.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Rubiyan salad, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Rubiyan salad, https://en.wikipedia.org/wiki/Rubiyan_salad. The dish's own page calls it a type of Arab salad. Pass 120 (2026-12-15): The lead calls it a type of Arab salad and gives the Arabic words. Cuisine stays Arab. Score stays 4. The name line already gives those words and stays. Also called jambariyy, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Rubiyan salad, https://en.wikipedia.org/wiki/Rubiyan_salad. The dish's own page calls it a type of Arab salad.",
@@ -77628,7 +77685,9 @@
   {
     "id": "sh-ifurah",
     "name": "Shʿifurah",
-    "name_variations": [],
+    "name_variations": [
+      "jaʿifūra"
+    ],
     "description": "Shanklish cheese with chopped tomato and onion and olive oil",
     "cuisine": "Syrian",
     "category": "salad",
@@ -77650,7 +77709,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Shʿifurah, https://en.wikipedia.org/wiki/Sh%CA%BFifurah. The dish's own page calls it a Syrian salad. The stored cuisine was Arab.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Shʿifurah, https://en.wikipedia.org/wiki/Sh%CA%BFifurah. The dish's own page calls it a Syrian salad. The stored cuisine was Arab. Pass 120 (2026-12-15): The lead calls it a Syrian salad. Cuisine stays Syrian. Score stays 4. Jaʿifūra added to name_variations. Shaʿifūra was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Shʿifurah, https://en.wikipedia.org/wiki/Sh%CA%BFifurah. The dish's own page calls it a Syrian salad. The stored cuisine was Arab."
@@ -77680,7 +77739,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Arab salads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Wheat salad, https://en.wikipedia.org/wiki/Wheat_salad. The dish's own page calls it an Arab salad.",
+    "source_notes": "Bare expansion. Source opened: List of Arab salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Wheat salad, https://en.wikipedia.org/wiki/Wheat_salad. The dish's own page calls it an Arab salad. Pass 120 (2026-12-15): The lead calls it an Arab salad. Cuisine stays Arab. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Wheat salad, https://en.wikipedia.org/wiki/Wheat_salad. The dish's own page calls it an Arab salad."
@@ -77688,7 +77747,11 @@
   {
     "id": "chipa",
     "name": "Chipa",
-    "name_variations": [],
+    "name_variations": [
+      "chipita",
+      "chipá",
+      "chipacito"
+    ],
     "description": "small, baked, cheese-flavored rolls made with yucca. The use of yucca to make bread and cakes is traditional to the Guaraní people",
     "cuisine": "Unspecified",
     "category": "snack",
@@ -77710,7 +77773,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Chipa, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Chipa, https://en.wikipedia.org/wiki/Chipa, which says: it calls it a popular snack in Paraguay and names Bolivia and Argentina too; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chipa, https://en.wikipedia.org/wiki/Chipa. The dish's own page was opened. It calls it a popular snack in Paraguay and names Bolivia and Argentina too, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Chipa, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Chipa, https://en.wikipedia.org/wiki/Chipa, which says: it calls it a popular snack in Paraguay and names Bolivia and Argentina too; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chipa, https://en.wikipedia.org/wiki/Chipa. The dish's own page was opened. It calls it a popular snack in Paraguay and names Bolivia and Argentina too, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a popular snack in Paraguay and gives other names in Bolivia and Argentina. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Guarani word and stays. Chipita, chipá and chipacito added to name_variations. Cuñapé was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Chipa, https://en.wikipedia.org/wiki/Chipa. The dish's own page was opened. It calls it a popular snack in Paraguay and names Bolivia and Argentina too, so no single cuisine is stated and the score is 3.",
@@ -77741,7 +77804,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Picada, a page about a Catalan sauce, not the Rioplatense appetizer the record describes; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is Picada, an article about a Catalan sauce and culinary technique, while the record describes the Rioplatense appetizer spread. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Picada, a page about a Catalan sauce, not the Rioplatense appetizer the record describes; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is Picada, an article about a Catalan sauce and culinary technique, while the record describes the Rioplatense appetizer spread. It is not an article about this dish. Pass 120 (2026-12-15): The lead calls it a sauce and a cooking technique of Catalonia and Valencia, not one dish. Two places are named. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Picada, an article about a Catalan sauce and culinary technique, while the record describes the Rioplatense appetizer spread. It is not an article about this dish."
@@ -77771,7 +77834,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Choripán, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Choripán, https://en.wikipedia.org/wiki/Chorip%C3%A1n, which says: it names Argentina, Chile, Uruguay, Paraguay, Peru and other countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Choripán, https://en.wikipedia.org/wiki/Chorip%C3%A1n. The dish's own page was opened. It names Argentina, Chile, Uruguay, Paraguay, Peru and other countries, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Choripán, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Choripán, https://en.wikipedia.org/wiki/Chorip%C3%A1n, which says: it names Argentina, Chile, Uruguay, Paraguay, Peru and other countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Choripán, https://en.wikipedia.org/wiki/Chorip%C3%A1n. The dish's own page was opened. It names Argentina, Chile, Uruguay, Paraguay, Peru and other countries, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead says the sandwich is popular in Argentina, Chile, Uruguay, Paraguay, Peru, Ecuador, Bolivia and Venezuela. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Spanish words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Choripán, https://en.wikipedia.org/wiki/Chorip%C3%A1n. The dish's own page was opened. It names Argentina, Chile, Uruguay, Paraguay, Peru and other countries, so no single cuisine is stated and the score is 3.",
@@ -77781,7 +77844,10 @@
     "id": "sandwich-de-miga",
     "name": "Sándwich de miga",
     "name_variations": [
-      "Sandwiches de miga"
+      "Sandwiches de miga",
+      "triples",
+      "tostados",
+      "carlitos"
     ],
     "description": "a sandwich made with thinly sliced bread with no crust, the part of the bread called miga. It is filled with thin cold cuts, hard-boiled eggs, cheese, tomatoes, and various other ingredients. ===Main dishes===",
     "cuisine": "Unspecified",
@@ -77804,7 +77870,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Sandwiches de miga (sandwiches-de-miga) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Sándwich de miga, https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga, which says: it names Argentina and Uruguay; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sándwich de miga, https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga. The dish's own page was opened. It names Argentina and Uruguay, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Sandwiches de miga (sandwiches-de-miga) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Sándwich de miga, https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga, which says: it names Argentina and Uruguay; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sándwich de miga, https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga. The dish's own page was opened. It names Argentina and Uruguay, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead says the sandwiches are popular in Argentina and Uruguay. Two countries are named. Cuisine stays Unspecified. Score stays 3. Also called triples, tostados and carlitos, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sándwich de miga, https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga. The dish's own page was opened. It names Argentina and Uruguay, so no single cuisine is stated and the score is 3."
@@ -77834,7 +77900,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pollo al disco, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pollo al disco, opened 2026-12-05. Pass 120 (2026-12-15): The lead calls it an Argentine dish. Where it was first cooked is unknown, and no other country is picked. Cuisine stays Argentine. Score stays 4. The name line already gives the Spanish words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pollo al disco, https://en.wikipedia.org/wiki/Pollo_al_disco",
@@ -77865,7 +77931,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Revuelto Gramajo, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Revuelto Gramajo, https://en.wikipedia.org/wiki/Revuelto_Gramajo. The dish's own page calls it a common dish in Argentine cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Revuelto Gramajo, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Revuelto Gramajo, https://en.wikipedia.org/wiki/Revuelto_Gramajo. The dish's own page calls it a common dish in Argentine cuisine. Pass 120 (2026-12-15): The lead calls it a common dish in Argentine cuisine. Cuisine stays Argentine. Score stays 4. The name line already says the origin of the name is disputed and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Revuelto Gramajo, https://en.wikipedia.org/wiki/Revuelto_Gramajo. The dish's own page calls it a common dish in Argentine cuisine.",
@@ -77896,7 +77962,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 120 (2026-12-15): The lead calls them a type of Argentine ravioli. Cuisine stays Argentine. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sorrentinos, https://en.wikipedia.org/wiki/Sorrentinos"
@@ -77926,7 +77992,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Chocotorta, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Chocotorta, https://en.wikipedia.org/wiki/Chocotorta. The dish's own page calls it a typical dessert of Argentina.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Chocotorta, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Chocotorta, https://en.wikipedia.org/wiki/Chocotorta. The dish's own page calls it a typical dessert of Argentina. Pass 120 (2026-12-15): The lead calls it a typical dessert of Argentina. Cuisine stays Argentine. Score stays 4. The name line already gives the portmanteau and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chocotorta, https://en.wikipedia.org/wiki/Chocotorta. The dish's own page calls it a typical dessert of Argentina.",
@@ -77935,7 +78001,10 @@
   {
     "id": "dulce-de-batata",
     "name": "Dulce de batata",
-    "name_variations": [],
+    "name_variations": [
+      "dulce de boniatos",
+      "doce de batata doce"
+    ],
     "description": "A traditional dessert made of sweet potatoes. It is a sweet jelly, which resembles a marmalade because of its hard texture. It is often eaten with cheese, queso (Queso y Dulce). In some of the commercial versions of the food, chocolate is added to it",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -77957,7 +78026,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dulce de batata, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Dulce de batata, https://en.wikipedia.org/wiki/Dulce_de_batata, which says: it calls it a South American dessert; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dulce de batata, https://en.wikipedia.org/wiki/Dulce_de_batata. The dish's own page was opened. It calls it a South American dessert, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dulce de batata, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Dulce de batata, https://en.wikipedia.org/wiki/Dulce_de_batata, which says: it calls it a South American dessert; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dulce de batata, https://en.wikipedia.org/wiki/Dulce_de_batata. The dish's own page was opened. It calls it a South American dessert, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead calls it a traditional South American jelly eaten across the Southern Cone, including Brazil. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Spanish words and stays. Dulce de boniatos and doce de batata doce added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Dulce de batata, https://en.wikipedia.org/wiki/Dulce_de_batata. The dish's own page was opened. It calls it a South American dessert, so no single cuisine is stated and the score is 3.",
@@ -78001,7 +78070,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Crêpe, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Crêpe, https://en.wikipedia.org/wiki/Cr%C3%AApe, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Crêpe, https://en.wikipedia.org/wiki/Cr%C3%AApe. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Crêpe, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Crêpe, https://en.wikipedia.org/wiki/Cr%C3%AApe, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Crêpe, https://en.wikipedia.org/wiki/Cr%C3%AApe. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3. Pass 120 (2026-12-15): The lead describes the batter cooked on a griddle and names no country. Cuisine stays Unspecified. Score stays 3. The name line already gives the Latin source and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Crêpe, https://en.wikipedia.org/wiki/Cr%C3%AApe. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
@@ -78010,7 +78079,10 @@
   {
     "id": "pastafrola",
     "name": "Pastafrola",
-    "name_variations": [],
+    "name_variations": [
+      "pasta frolla",
+      "pastaflora"
+    ],
     "description": "A dulce de membrillo pie with a lattice-style crust. Pastafrolas can also be filled with dulce de batata, guava jelly or dulce de leche",
     "cuisine": "Italian",
     "category": "dessert",
@@ -78043,7 +78115,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pastafrola, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Pastafrola, https://en.wikipedia.org/wiki/Pastafrola. The dish's own page says it originated in Italy and is common in Argentina, Paraguay, Uruguay, Egypt and Greece. The stored cuisine was Argentine.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Pastafrola, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Pastafrola, https://en.wikipedia.org/wiki/Pastafrola. The dish's own page says it originated in Italy and is common in Argentina, Paraguay, Uruguay, Egypt and Greece. The stored cuisine was Argentine. Pass 120 (2026-12-15): The lead says the tart originated in Italy and is common in several other countries. The origin named is Italian. Cuisine stays Italian. Score stays 4. The name line already gives the Italian source and stays. Pasta frolla and pastaflora added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pastafrola, https://en.wikipedia.org/wiki/Pastafrola. The dish's own page says it originated in Italy and is common in Argentina, Paraguay, Uruguay, Egypt and Greece. The stored cuisine was Argentine.",
@@ -78052,7 +78124,10 @@
   {
     "id": "pastelitos-criollos",
     "name": "Pastelitos criollos",
-    "name_variations": [],
+    "name_variations": [
+      "pasteles dulces",
+      "pastelitos dulces"
+    ],
     "description": "Fried puff pastry commonly filled with dulce de membrillo, although dulce de batata is sometimes used. Traditionally eaten on Veinticinco de Mayo, Argentina's national day",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -78074,7 +78149,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Pastelitos criollos on es Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Pastelitos criollos, https://en.wikipedia.org/wiki/Pastelitos_criollos, which says: it names Argentina, Paraguay and Uruguay; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pastelitos criollos, https://en.wikipedia.org/wiki/Pastelitos_criollos. The dish's own page was opened. It names Argentina, Paraguay and Uruguay, so no single cuisine is stated and the score is 3. Rechecked 2026-12-05. Wikipedia: Pastelitos criollos, https://es.wikipedia.org/wiki/Pastelitos_criollos. The dish's own page was opened. It names Argentina, Paraguay and Uruguay, so no single cuisine is stated and the score is 3. Correction: the pass 25 basis linked the English Wikipedia; the opened page is the Spanish one.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Argentine not supported by Wikipedia: Pastelitos criollos, https://en.wikipedia.org/wiki/Pastelitos_criollos, which says: it names Argentina, Paraguay and Uruguay; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pastelitos criollos, https://en.wikipedia.org/wiki/Pastelitos_criollos. The dish's own page was opened. It names Argentina, Paraguay and Uruguay, so no single cuisine is stated and the score is 3. Rechecked 2026-12-05. Wikipedia: Pastelitos criollos, https://es.wikipedia.org/wiki/Pastelitos_criollos. The dish's own page was opened. It names Argentina, Paraguay and Uruguay, so no single cuisine is stated and the score is 3. Correction: the pass 25 basis linked the English Wikipedia; the opened page is the Spanish one. Pass 120 (2026-12-15): The Spanish lead says the pastries are of the cooking of Argentina, Paraguay and Uruguay. Several countries are named. Cuisine stays Unspecified. Score stays 3. Also called pasteles dulces and pastelitos dulces, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pastelitos criollos, https://es.wikipedia.org/wiki/Pastelitos_criollos. The dish's own page was opened. It names Argentina, Paraguay and Uruguay, so no single cuisine is stated and the score is 3."
@@ -78082,7 +78157,9 @@
   {
     "id": "zabaione",
     "name": "Zabaione",
-    "name_variations": [],
+    "name_variations": [
+      "sambayón"
+    ],
     "description": "An Italian dessert, or sometimes a beverage, made with egg yolks, sugar, and a sweet wine (usually Marsala wine, but in the original formula Moscato d'Asti). The dessert version is a light custard, whipped to incorporate a large amount of air. The dessert is popular in",
     "cuisine": "Italian",
     "category": "dessert",
@@ -78104,7 +78181,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Argentine sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Zabaione, https://en.wikipedia.org/wiki/Zabaione. The dish's own page calls it an Italian dessert. The stored cuisine was Argentine.",
+    "source_notes": "Bare expansion. Source opened: List of Argentine sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Zabaione, https://en.wikipedia.org/wiki/Zabaione. The dish's own page calls it an Italian dessert. The stored cuisine was Argentine. Pass 120 (2026-12-15): The lead calls it an Italian dessert, also popular in Argentina and Uruguay. The origin named is Italian. Cuisine stays Italian. Score stays 4. Sambayón added to name_variations. Zabaglione and sabayon were not added: they are other records.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Zabaione, https://en.wikipedia.org/wiki/Zabaione. The dish's own page calls it an Italian dessert. The stored cuisine was Argentine."
@@ -78134,7 +78211,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Armenian not supported by Wikipedia: Mikado, a disambiguation page with no cake on it; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Mikado, https://en.wikipedia.org/wiki/Mikado. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Armenian not supported by Wikipedia: Mikado, a disambiguation page with no cake on it; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Mikado, https://en.wikipedia.org/wiki/Mikado. The dish is named only on a list page, not in an article of its own. Pass 120 (2026-12-15): The opened page is a disambiguation, beginning with the emperor of Japan. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Mikado, https://en.wikipedia.org/wiki/Mikado. The dish is named only on a list page, not in an article of its own."
@@ -78175,7 +78252,7 @@
         "note": "Wikidata Q97314684: traditional Armenian confection. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 120 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Armenian sweets and desserts. Cuisine stays Armenian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Armenian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Armenian_sweets_and_desserts Wikidata: https://www.wikidata.org/wiki/Q97314684"
