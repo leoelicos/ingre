@@ -94,6 +94,14 @@ struct PhoneView: View {
             .padding(16)
         }
         .onAppear { open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false) }
+        .onChange(of: memory) {
+            // C.4: share the list with the list widget
+            let recipes = recipeCopies(memory)
+            ListWidgetSharing.publish(
+                recipeNames: recipes.map(\.name),
+                ingredientCount: shopLines(recipes, catalogueNames, catalogueCategories).count
+            )
+        }
     }
 
     @ViewBuilder private var exploreBody: some View {

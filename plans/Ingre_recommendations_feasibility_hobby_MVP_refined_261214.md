@@ -365,6 +365,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Provider tests pass.
 - [ ] App Group for data sharing.
 
+**Implementation notes (C.4 PR, iOS):**
+- New `IngreWidgets` widget extension in `ios/project.yml`, embedded in the app. `ListWidgetProvider` (a `TimelineProvider`) reads the shared snapshot and returns the entries from `listWidgetTimeline` in `IngreCore`, with reload policy `.never`; the app reloads it when the list changes.
+- The small Home Screen widget shows the recipe count ("No recipes yet", "1 recipe", "N recipes"), the next recipe (first by name) and the ingredient count. Lock Screen accessory inline, circular and rectangular families are supported.
+- App Group `group.com.leoelicos.ingre` is declared in `ios/Ingre/Ingre.entitlements` and `ios/IngreWidgets/IngreWidgets.entitlements`. The app writes the snapshot to the group's `UserDefaults` whenever the list changes (`ListWidgetSharing`). The privacy manifest now declares UserDefaults with reason 1C8F.1.
+- Provider logic tests: `ListWidgetTests` in `IngreCore`.
+- No flag: a widget extension is installed with the app and has no in-app behaviour to switch; with no shared data it shows an empty list.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. The App Group needs the Apple Developer account to register it before a signed build.
+- Boxes stay unticked until the `native` CI confirms the build and tests.
+
 ## C.5 Share Extension for Instant Recipe Import
 **Acceptance criteria:**
 - [ ] Share Extension accepts URL.

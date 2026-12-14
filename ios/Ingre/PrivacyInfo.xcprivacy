@@ -6,8 +6,8 @@
 	  What the iOS app does today: reads the bundled catalogue and keeps the list in memory.
 	  Plans (#314, behind the tiers flag) sign in with email and password and send App Store
 	  transactions to the Ingre server, so email and purchase history are collected, linked
-	  to the account, for app functionality only. No analytics, no tracking, and no
-	  required-reason APIs (no UserDefaults, file timestamps, disk space or boot time).
+	  to the account, for app functionality only. No analytics and no tracking. The list widget (C.4)
+	  shares a list snapshot through the App Group's UserDefaults (reason 1C8F.1).
 	  Update this file whenever that changes (see docs/MOBILE.md).
 	-->
 	<key>NSPrivacyTracking</key>
@@ -42,6 +42,16 @@
 		</dict>
 	</array>
 	<key>NSPrivacyAccessedAPITypes</key>
-	<array/>
+	<array>
+		<!-- C.4: the list snapshot is shared with the list widget through the App Group's UserDefaults -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>1C8F.1</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>
