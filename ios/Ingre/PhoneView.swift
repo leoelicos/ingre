@@ -17,6 +17,9 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.20: Handoff for the open recipe, only with the `-IngreHandoff YES` flag
+    var handoffOn = false
+    @State private var currentRecipe: String?
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -48,6 +51,13 @@ struct PhoneView: View {
                 ForEach(recipeCopies(memory), id: \.id) { recipe in
                     Button(recipe.name) {
                         if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
+                        currentRecipe = currentRecipeId(afterToggling: recipe.id, nowOpen: opened.contains(recipe.id), current: currentRecipe)
+                    }
+                    .userActivity(recipeActivityType, isActive: handoffOn && currentRecipe == recipe.id) { activity in
+                        let info = recipeActivity(id: recipe.id, name: recipe.name)
+                        activity.title = info.title
+                        activity.userInfo = info.userInfo
+                        activity.isEligibleForHandoff = info.isEligibleForHandoff
                     }
                     .frame(minHeight: 44)
                     if opened.contains(recipe.id) {
@@ -94,6 +104,13 @@ struct PhoneView: View {
             .padding(16)
         }
         .onAppear { open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false) }
+        .onContinueUserActivity(recipeActivityType) { activity in
+            guard handoffOn, let id = recipeId(fromUserInfo: activity.userInfo),
+                  let recipe = catalogueRecipes.first(where: { $0.id == id }) else { return }
+            memory = pickCatalogue(memory, recipe, catalogueNames)
+            opened.insert(id)
+            currentRecipe = id
+        }
     }
 
     @ViewBuilder private var exploreBody: some View {
@@ -118,6 +135,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_HANDOFF
+private let handoffCompiledIn = true
+#else
+private let handoffCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -128,13 +151,15 @@ private let tiersCompiledIn = false
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.20: off by default; `-IngreHandoff YES` or the INGRE_HANDOFF condition turns it on
+    private let handoffOn = handoffEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: handoffCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, handoffOn: handoffOn)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
