@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.5: shared recipe queue, only with the `shareimport` flag
+    var shareImport = false
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -76,6 +78,9 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if shareImport {
+                    SharedRecipeSection()
+                }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra).frame(minHeight: 44)
                 Button("Add") {
@@ -118,6 +123,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_SHARE_IMPORT
+private let shareImportCompiledIn = true
+#else
+private let shareImportCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -127,6 +138,11 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
+    private let shareImport = shareImportEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: shareImportCompiledIn
+    )
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
@@ -134,7 +150,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, shareImport: shareImport)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
