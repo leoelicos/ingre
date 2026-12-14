@@ -346,6 +346,13 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] NavigationSplitView or size-class conditional shows sidebar on iPad, stack on iPhone.
 - [ ] Simulator previews or tests confirm.
 
+**Implementation notes (C.1 PR, doc only):**
+- Nothing on main or in the open PRs (#327 to #366) adds an iPad layout.
+- The iOS app (`ios/project.yml`) is iPhone only: `TARGETED_DEVICE_FAMILY: "1"`, so it runs on iPad only in iPhone compatibility mode.
+- The iOS app is one scrolling page, `PhoneView` (Explore, Ingredients, Recipes, Extra), with no navigation stack and no sidebar. A `NavigationSplitView` would need a navigation model that does not exist yet.
+- Building it needs product decisions first: should the native apps support iPad/tablets at all, and what goes in the sidebar versus the detail column? So no code was changed and the boxes stay unticked.
+- The simulator job in `.github/workflows/native.yml` runs on an iPhone simulator only.
+
 ## C.2 Dedicated Hands-Free Cook Mode
 **Acceptance criteria:**
 - [ ] Full-screen large text; idle timer disabled.
