@@ -242,6 +242,14 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] FTS returns expected results.
 - [ ] Tests pass.
 
+**Implementation notes (B.5):** No code in this PR. B.5 is "FTS only for MVP. pgvector optional
+later." A.7 (PR #336, open, not merged) already adds Postgres full-text search: a `tsvector`
+column on `recipes` with a GIN index (migration `0005_recipe_search.sql`), `websearch_to_tsquery`
+ranked by `ts_rank`, and the signed-in `searchRecipes(query, limit)` query, with tests for
+"chicken tomatoes", stable ranking and the index. A second FTS implementation would duplicate
+#336 and claim another migration, so the boxes stay unticked until #336 is merged. No vector
+search is added, as the doc defers pgvector.
+
 ## B.6 Multi-Tenant Households with Row-Level Security
 **Acceptance criteria:**
 - [ ] All inventory/list queries filtered by household via Supabase RLS.
