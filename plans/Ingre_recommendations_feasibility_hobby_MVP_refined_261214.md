@@ -180,10 +180,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.17 Optimistic UI and Skeleton Loaders
 **Acceptance criteria:**
-- [ ] Add-to-list updates UI immediately.
-- [ ] Reverts on error.
-- [ ] Skeleton shown while loading.
-- [ ] Apollo optimisticResponse tests pass.
+- [x] Add-to-list updates UI immediately.
+- [x] Reverts on error.
+- [x] Skeleton shown while loading.
+- [x] Apollo optimisticResponse tests pass.
+
+**Implementation notes (PR `feat/a17-skeletons`):**
+- "Add to list" here is the heart that saves a recipe to the account (#182, F4), the only list add that goes to the server. Behind the `optimistic` flag (`?flags=optimistic`), `useSaved` sends an Apollo `optimisticResponse` for save and remove, and the cache `update` applies it straight away. Apollo rolls the cache back by itself when the request fails, and the existing "Couldn't update your saved recipes" message still shows.
+- Skeleton: the Profile page's saved recipes section shows three placeholder rows and "Loading saved recipes…" while the saved recipes load. This also covers the API's cold start. The pulse uses `motion-safe:animate-pulse`, so reduced motion is respected.
+- With the flag off, nothing changes. Tests cover both flag-on and flag-off.
 
 ## A.18 Retailer / Delivery Cart Export
 **Acceptance criteria:**
