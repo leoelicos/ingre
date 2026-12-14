@@ -1,6 +1,6 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { Parse } from './storage'
-import { readStored, writeStored } from './storage'
+import { readStored, subscribeStored, writeStored } from './storage'
 
 /** React state mirrored to localStorage under `key`. `encode` maps the value to JSON-safe data. */
 export const useStored = <T>(
@@ -16,6 +16,11 @@ export const useStored = <T>(
       writeStored(key, encode(next))
       return next
     })
+  useEffect(
+    () =>
+      subscribeStored(key, () => setValue(readStored(key, parse, fallback))),
+    [key, parse, fallback]
+  )
   return [value, update]
 }
 
