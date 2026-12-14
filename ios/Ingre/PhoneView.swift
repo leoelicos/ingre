@@ -118,6 +118,14 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_ONBOARDING
+private let onboardingCompiledIn = true
+#else
+private let onboardingCompiledIn = false
+#endif
+
+private let onboardingFile = URL.applicationSupportDirectory.appending(path: "onboarding-done")
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -128,13 +136,28 @@ private let tiersCompiledIn = false
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.19: off by default; `-IngreOnboarding YES` or the INGRE_ONBOARDING condition turns it on
+    @State private var showOnboarding = shouldShowOnboarding(
+        enabled: onboardingEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: onboardingCompiledIn),
+        seen: onboardingSeen(at: onboardingFile),
+        always: onboardingAlways(arguments: ProcessInfo.processInfo.arguments)
+    )
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            Group {
+                if showOnboarding {
+                    OnboardingView {
+                        markOnboardingSeen(at: onboardingFile)
+                        showOnboarding = false
+                    }
+                } else {
+                    PhoneView(plans: plans, account: tiers ? account : nil)
+                }
+            }
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
