@@ -223,8 +223,13 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Optional. Skip for MVP or use free Upstash.
 
 **Acceptance criteria (if implemented):**
-- [ ] Catalogue queries cached 5 min.
-- [ ] Cache wrapper tests pass (mock Redis).
+- [x] Catalogue queries cached 5 min. *(`getRecipe` in `server/src/datasources/recipe.ts` goes through `cachedCatalogueRead`, TTL 300 s. Only when `CATALOGUE_CACHE=on`; a deleted recipe is dropped from the cache.)*
+- [x] Cache wrapper tests pass (mock Redis). *(`server/src/cache/catalogueCache.test.ts`, with a mocked Redis-style store.)*
+
+**Implementation notes (B.2):** No Redis or Upstash added. The store is in memory in the API
+process (`MemoryStore`), behind a Redis-style interface (`get`, `set` with TTL, `del`) so a free
+Redis could be plugged in later. Server flag: `CATALOGUE_CACHE=on` (off by default). A store
+error falls back to the database; a not-found result is not cached. No migration.
 
 ## B.3 Background Job Queue
 **Acceptance criteria:**
