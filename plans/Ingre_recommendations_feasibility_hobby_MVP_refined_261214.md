@@ -377,6 +377,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] User confirms ingredients.
 - [ ] OCR wrapper tests pass.
 
+**Implementation notes (C.6 PR, iOS):**
+- Behind a native flag, off by default (`-IngreOCR YES` or the `INGRE_OCR` condition): a "Scan a photo for ingredients" section above Extra.
+- The photo is chosen from the photo library with `PhotosPicker`, which needs no photo library permission and no camera. The camera is not used, so no camera permission is requested.
+- `OCRScanner` runs Apple's Vision `VNRecognizeTextRequest` on the device. No model download, no server, no paid API.
+- `IngreCore` turns recognised lines into suggestions (`ocrIngredientSuggestions`: strips amounts, units and notes, maps to a catalogue name when the line contains one) and adds confirmed names to Extra without duplicates (`ocrConfirmedExtras`). Tested by `OCRTests`.
+- The suggestions appear as toggles, all on at first, under "Please confirm." Nothing is added to Extra until "Add confirmed to Extra" is pressed. Typing in Extra stays available.
+- `OCRVisionTests` (hosted unit tests, simulator) reads the fixture `ios/IngreTests/Fixtures/ocr-ingredients.png`. `OCRUITests` covers the flag off and the entry with the flag.
+- No app extension target added.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
+
 ## C.7 Barcode Scanning for Packaged Goods
 **Acceptance criteria:**
 - [ ] AVFoundation scan + Open Food Facts lookup returns name.
