@@ -44,15 +44,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. On-device first + optional Ollama.
 
 **Acceptance criteria:**
-- [ ] Camera or file upload works on desktop and mobile web.
-- [ ] On-device model (Transformers.js) or optional Ollama returns ingredient name suggestions.
-- [ ] User sees editable confirmation list and must explicitly confirm before save.
-- [ ] Confirmed items appear in inventory via GraphQL/Supabase mutation.
-- [ ] Manual text entry fallback always available.
-- [ ] No paid vision API is called.
-- [ ] Feature is behind a flag.
-- [ ] Unit + integration tests pass.
-- [ ] axe accessibility test passes on the sheet.
+- [ ] Camera or file upload works on desktop and mobile web. (Inputs and `capture` are tested in jsdom; not yet smoke-tested on a real phone or the Vercel preview.)
+- [ ] On-device model (Transformers.js) or optional Ollama returns ingredient name suggestions. (Wired and tested with a mocked model; the real CLIP download has not been run in a browser yet.)
+- [x] User sees editable confirmation list and must explicitly confirm before save.
+- [ ] Confirmed items appear in inventory via GraphQL/Supabase mutation. (Confirmed items go into Extra on the device, the app's inventory today; no server inventory mutation exists. Open question in the PR.)
+- [x] Manual text entry fallback always available.
+- [x] No paid vision API is called.
+- [x] Feature is behind a flag (`photoscan`).
+- [x] Unit + integration tests pass.
+- [x] axe accessibility test passes on the sheet.
 
 **TDD instructions:**
 1. Write component test for confirmation list (renders mock detections, allows edit/remove, emits confirmed payload).
@@ -62,6 +62,8 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 5. Verification: `cd client && npm test -- --testPathPattern=photo` and manual smoke on Vercel preview.
 
 **Guardrails:** Never auto-save detections. Never send images to a paid API. Always show confidence or “please confirm”.
+
+**Implementation notes (2026-12-14):** See `docs/PHOTO_SCAN.md`. Flag `photoscan` (`?flags=photoscan`). Panel in the Extra sheet: `client/src/components/PhotoScan/`; model, names and consent in `client/src/utils/photoscan/`. Model: CLIP ViT-B/32 (MIT, 8-bit, about 154 MB) via transformers.js, scoring the photo against catalogue names; the download needs a yes first. Not done here: the optional Ollama path, a live getUserMedia preview, a server inventory mutation, a real-browser smoke test. The verification command is `npm test -- --testPathPatterns=photo` (Jest 30 renamed the option).
 
 ## A.2 Immersive Hands-Free Cooking Mode
 **Acceptance criteria:**
