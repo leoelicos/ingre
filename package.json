@@ -14,6 +14,9 @@
     "test:e2e": "npm --prefix automation test",
     "test:firebase-live": "npm --prefix automation run test:firebase-live",
     "codegen": "graphql-codegen --config codegen.ts",
+    "build:tokens": "node design/build-tokens.mjs",
+    "check:tokens": "node design/build-tokens.mjs --check",
+    "test:tokens": "node --test \"design/__tests__/*.test.mjs\"",
     "build:catalogue": "node scripts/build-recipes-db.mjs && node scripts/copy-recipes-db.mjs",
     "prepare": "husky"
   },

@@ -463,9 +463,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.1 Shared Design-Token System
 **Acceptance criteria:**
-- [ ] tokens.json generates CSS variables and Swift color assets.
-- [ ] Generation snapshot tests pass.
-- [ ] Build script in monorepo.
+- [ ] tokens.json generates CSS variables and Swift color assets. *(`design/tokens.json` generates `design/generated/tokens.css` and eleven `Token*.colorset` assets in `ios/Ingre/Assets.xcassets`. Left unticked: the CSS output is tested, but Xcode has not compiled the asset catalogue yet; the `native` CI will show that. The web app does not import the generated CSS yet.)*
+- [x] Generation snapshot tests pass. *(`npm run test:tokens`: 7 tests pass locally, including a check that the committed files equal a fresh build and that the values match `client/src/styles/theme.css`.)*
+- [x] Build script in monorepo. *(`npm run build:tokens`, and `npm run check:tokens` in the main CI job.)*
+
+*Implementation note (D.1): see the open questions in the PR.*
 
 ## D.2 Unified Brand Voice & Messaging Guide
 **Acceptance criteria:**
