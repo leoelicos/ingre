@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.10: local expiry reminders, only with the `expiryalerts` flag
+    var expiryAlerts = false
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -76,6 +78,9 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if expiryAlerts {
+                    ExpiryAlertsSection()
+                }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra).frame(minHeight: 44)
                 Button("Add") {
@@ -118,6 +123,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_EXPIRY_ALERTS
+private let expiryAlertsCompiledIn = true
+#else
+private let expiryAlertsCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -127,6 +138,11 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.10: off by default; `-IngreExpiryAlerts YES` (UI tests) or the INGRE_EXPIRY_ALERTS condition turns it on
+    private let expiryAlerts = expiryNotificationsEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: expiryAlertsCompiledIn
+    )
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
@@ -134,7 +150,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, expiryAlerts: expiryAlerts)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account

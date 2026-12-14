@@ -400,6 +400,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Scheduler tests pass.
 - [ ] No remote push required for MVP.
 
+**Implementation notes (C.10 PR, iOS):**
+- Behind a native flag, off by default (`-IngreExpiryAlerts YES` or the `INGRE_EXPIRY_ALERTS` condition): an "Expiry reminders" section above Extra.
+- Items with a name and expiry date are added and kept in the app's `UserDefaults`; the privacy manifest declares UserDefaults (CA92.1). The iOS app had no expiry dates before.
+- `IngreCore` works out the plan: `expiryReminderDate` is 09:00 local time on the day before expiry; `expiryNotificationPlan` drops reminders already past and sorts the rest. Tested by `ExpiryNotificationTests`.
+- "Turn on expiry reminders" first asks in the app; only after "Allow notifications" does iOS ask for notification permission. Then `UNUserNotificationCenter` schedules one local notification per item (`UNCalendarNotificationTrigger`). No remote push, no server.
+- Low stock is not covered: the criteria only mention expiry.
+- `ExpiryAlertsUITests` covers the flag off, adding an item, and the in-app question before permission.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
+
 ## C.11 Serving Scaler with Unit Conversion
 **Acceptance criteria:**
 - [ ] Swift function matches web scaling math.
