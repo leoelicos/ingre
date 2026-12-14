@@ -70081,7 +70081,13 @@
     "id": "kue-semprong",
     "name": "Kue semprong",
     "name_variations": [
-      "Semprong"
+      "Semprong",
+      "sapit",
+      "sepit",
+      "kue Belanda",
+      "kapit",
+      "Asian egg roll",
+      "the love letter"
     ],
     "description": "Kue semprong, the Asian egg roll, the love letter, sapit, sepit, kue Belanda, or kapit is an Indonesian Chinese traditional wafer snack (kue or kuih) made by clasping egg batter using an iron mold (Waffle iron) which is heated up on a charcoal stove. It is commonly found in Indonesia, Malaysia, Singapore and Brunei. The mold has two plates clasped tightly together and attached to long handles for manipulating over a charcoal stove. The molds may be flat, corrugated, or...",
     "cuisine": "Indonesian",
@@ -70104,7 +70110,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Semprong (semprong) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Semprong (semprong) on 2026-12-05: the same dish on the same page. Pass 118 (2026-12-15): The lead calls it an Indonesian Chinese wafer, also found in Malaysia, Singapore and Brunei. The origin named is Indonesian. Cuisine stays Indonesian. Score stays 4. Also known as sapit, sepit, kue Belanda, kapit, the Asian egg roll and the love letter, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kue semprong, https://en.wikipedia.org/wiki/Kue_semprong"
@@ -70112,7 +70118,12 @@
   {
     "id": "pineapple-tart",
     "name": "Pineapple tart",
-    "name_variations": [],
+    "name_variations": [
+      "kuih tat nanas",
+      "kue nastar",
+      "kueh tae",
+      "kuih tair"
+    ],
     "description": "Pineapple tart is a small, bite-size tart filled or topped with pineapple jam, commonly found throughout different parts of Southeast Asia such as Malaysia (Baba Malay: kueh tae or kuih tair; Malay language: kuih tat nanas, Jawi: تت نانس), Indonesia (kue nastar), Brunei and Singapore in various forms. The pineapple tart may have been invented in the 16th century by the Peranakan people living in Malacca. This is around the time the pineapple, a fruit native to South...",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -70145,7 +70156,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Pineapple tart, https://en.wikipedia.org/wiki/Pineapple_tart, which says: it names several parts of Southeast Asia; blanked. Rechecked 2026-12-05. Wikipedia: Pineapple tart, https://en.wikipedia.org/wiki/Pineapple_tart. The dish's own page was opened. It names several parts of Southeast Asia, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Indonesian not supported by Wikipedia: Pineapple tart, https://en.wikipedia.org/wiki/Pineapple_tart, which says: it names several parts of Southeast Asia; blanked. Rechecked 2026-12-05. Wikipedia: Pineapple tart, https://en.wikipedia.org/wiki/Pineapple_tart. The dish's own page was opened. It names several parts of Southeast Asia, so no single cuisine is stated and the score is 3. Pass 118 (2026-12-15): The lead says the tart is found in Malaysia, Indonesia, Brunei and Singapore, and that it may have been invented by Peranakan people in Malacca. Several countries are named, and the invention is not stated as fact. Cuisine stays Unspecified. Score stays 3. Kuih tat nanas, kue nastar, kueh tae and kuih tair added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pineapple tart, https://en.wikipedia.org/wiki/Pineapple_tart. The dish's own page was opened. It names several parts of Southeast Asia, so no single cuisine is stated and the score is 3."
@@ -70175,7 +70186,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Pastitsio, an article on a different baked pasta dish. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Pastitsio, an article on a different baked pasta dish. It is not an article about this dish. Pass 118 (2026-12-15): The opened page is Pastitsio, a baked pasta from the Ionian Islands, not timpana. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Pastitsio, an article on a different baked pasta dish. It is not an article about this dish."
@@ -70205,7 +70216,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The title redirects to List of hams. The opened page is that list, not an article on glazed ham. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of hams, https://en.wikipedia.org/wiki/List_of_hams"
@@ -70237,7 +70248,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Suckling pig, an article on the piglet and the cut. It is not an article about this dish. Folded in Lechon asado (lechon-asado) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Suckling pig, an article on the piglet and the cut. It is not an article about this dish. Folded in Lechon asado (lechon-asado) on 2026-12-05: the same dish on the same page. Pass 118 (2026-12-15): The opened page is Suckling pig, a roast piglet of many countries. Lechón is named only as one variation. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Suckling pig, an article on the piglet and the cut. It is not an article about this dish."
@@ -70267,7 +70278,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Romeritos, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Romeritos, https://en.wikipedia.org/wiki/Romeritos. The dish's own page calls it a Mexican dish from Central Mexico.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Romeritos, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Romeritos, https://en.wikipedia.org/wiki/Romeritos. The dish's own page calls it a Mexican dish from Central Mexico. Pass 118 (2026-12-15): The lead calls it a Mexican dish from Central Mexico. Cuisine stays Mexican. Score stays 4. The name line already gives the Spanish meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Romeritos, https://en.wikipedia.org/wiki/Romeritos. The dish's own page calls it a Mexican dish from Central Mexico.",
@@ -70311,7 +70322,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Correction 2026-12-05: stored cuisine Spanish not supported by Wikipedia: Polvorón, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Correction 2026-12-05: stored cuisine Spanish not supported by Wikipedia: Polvorón, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 118 (2026-12-15): The opened page is Polvorón, a shortbread also called mantecado in other Spanish-speaking countries. Spain, Hispanic America and the Philippines are named. Cuisine stays Unspecified. Score stays 3. No name line: the powder etymology belongs to polvorón.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Polvorón, https://en.wikipedia.org/wiki/Polvor%C3%B3n"
@@ -70343,7 +70354,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan. The dish's own page was opened. It names many countries, including Germany, Finland and Mexico and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The folded record marsipan was marked Norwegian. The page does not state Norwegian. Folded in Marsipan (marsipan) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan. The dish's own page was opened. It names many countries, including Germany, Finland and Mexico and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. The folded record marsipan was marked Norwegian. The page does not state Norwegian. Folded in Marsipan (marsipan) on 2026-12-05: the same dish on the same page. Pass 118 (2026-12-15): The lead describes the almond confection and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Marzipan, https://en.wikipedia.org/wiki/Marzipan. The dish's own page was opened. It names many countries, including Germany, Finland and Mexico and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
@@ -70373,7 +70384,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Champurrado, https://en.wikipedia.org/wiki/Champurrado. The dish's own page calls it a warm and thick Mexican beverage.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Champurrado, https://en.wikipedia.org/wiki/Champurrado. The dish's own page calls it a warm and thick Mexican beverage. Pass 118 (2026-12-15): The lead calls it a chocolate-based atole, a Mexican beverage. Cuisine stays Mexican. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Champurrado, https://en.wikipedia.org/wiki/Champurrado. The dish's own page calls it a warm and thick Mexican beverage."
@@ -70381,7 +70392,11 @@
   {
     "id": "atole",
     "name": "Atole",
-    "name_variations": [],
+    "name_variations": [
+      "atolli",
+      "atol",
+      "atol de elote"
+    ],
     "description": "corn based drink",
     "cuisine": "Mexican",
     "category": "Unspecified",
@@ -70414,7 +70429,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Atole, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Atole, https://en.wikipedia.org/wiki/Atole. The dish's own page calls it a traditional hot masa-based beverage of Mexican origin.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Atole, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Atole, https://en.wikipedia.org/wiki/Atole. The dish's own page calls it a traditional hot masa-based beverage of Mexican origin. Pass 118 (2026-12-15): The lead calls it a traditional hot drink of Mexican origin. Cuisine stays Mexican. Score stays 4. The name line already gives the uncertain Nahuatl or Mayan source and stays. Also known as atolli, atol and atol de elote, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Atole, https://en.wikipedia.org/wiki/Atole. The dish's own page calls it a traditional hot masa-based beverage of Mexican origin.",
@@ -70445,7 +70460,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Ponche Navideño, https://en.wikipedia.org/wiki/Ponche_Navide%C3%B1o. The dish's own page calls it a Mexican Christmas punch.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Ponche Navideño, https://en.wikipedia.org/wiki/Ponche_Navide%C3%B1o. The dish's own page calls it a Mexican Christmas punch. Pass 118 (2026-12-15): The lead calls it a Mexican Christmas punch, also served in other Latin American countries. The origin named is Mexican. Cuisine stays Mexican. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ponche Navideño, https://en.wikipedia.org/wiki/Ponche_Navide%C3%B1o. The dish's own page calls it a Mexican Christmas punch."
@@ -70454,7 +70469,9 @@
     "id": "oliebol",
     "name": "Oliebol",
     "name_variations": [
-      "Oliebollen"
+      "Oliebollen",
+      "oaljebol",
+      "oaljekoek"
     ],
     "description": "(more widely considered as a New Years' classic)",
     "cuisine": "Dutch",
@@ -70488,7 +70505,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Oliebol, https://en.wikipedia.org/wiki/Oliebol. The dish's own page calls it a Dutch beignet. Folded in Oliebollen (oliebollen) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Oliebol, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Oliebol, https://en.wikipedia.org/wiki/Oliebol. The dish's own page calls it a Dutch beignet. Folded in Oliebollen (oliebollen) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Oliebol, opened 2026-12-05. Pass 118 (2026-12-15): The lead calls it a Dutch beignet eaten on New Year's Eve. Cuisine stays Dutch. Score stays 4. West Frisian oaljebol and oaljekoek added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Oliebol, https://en.wikipedia.org/wiki/Oliebol. The dish's own page calls it a Dutch beignet.",
@@ -70519,7 +70536,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -70549,7 +70566,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -70579,7 +70596,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pinnekjøtt, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pinnekjøtt, https://en.wikipedia.org/wiki/Pinnekj%C3%B8tt. The dish's own page calls it a traditional Norwegian main course.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pinnekjøtt, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pinnekjøtt, https://en.wikipedia.org/wiki/Pinnekj%C3%B8tt. The dish's own page calls it a traditional Norwegian main course. Pass 118 (2026-12-15): The lead calls it a traditional Norwegian dinner of lamb ribs, associated with Christmas. Cuisine stays Norwegian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pinnekjøtt, https://en.wikipedia.org/wiki/Pinnekj%C3%B8tt. The dish's own page calls it a traditional Norwegian main course.",
@@ -70610,7 +70627,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -70640,7 +70657,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Julekake, https://en.wikipedia.org/wiki/Julekake. The dish's own page calls it a Norwegian Christmas cake.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Julekake, https://en.wikipedia.org/wiki/Julekake. The dish's own page calls it a Norwegian Christmas cake. Pass 118 (2026-12-15): The lead calls it a Norwegian Christmas cake. Cuisine stays Norwegian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Julekake, https://en.wikipedia.org/wiki/Julekake. The dish's own page calls it a Norwegian Christmas cake."
@@ -70650,7 +70667,7 @@
     "name": "Lussekatter",
     "name_variations": [],
     "description": "St. Lucia Buns with saffron",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -70681,10 +70698,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Saffron bun, an article led by the Cornish saffron bun. It is not an article about this dish. The record says British. Lussekatter is a Swedish name, and the opened Saffron bun page does not name lussekatter in its lead.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Saffron bun, an article led by the Cornish saffron bun. It is not an article about this dish. The record says British. Lussekatter is a Swedish name, and the opened Saffron bun page does not name lussekatter in its lead. Pass 118 (2026-12-15): The opened page is Saffron bun, a Cornish bun. Lussekatt is named only as a similar Swedish or Norwegian bun. Cuisine was British. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Saffron bun, an article led by the Cornish saffron bun. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun. The opened page is the Cornish bun, not lussekatter. Score 2."
   },
   {
     "id": "multekrem",
@@ -70711,7 +70728,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Multekrem, https://en.wikipedia.org/wiki/Multekrem. The dish's own page calls it a traditional Norwegian dessert.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Multekrem, https://en.wikipedia.org/wiki/Multekrem. The dish's own page calls it a traditional Norwegian dessert. Pass 118 (2026-12-15): The lead calls it a traditional Norwegian dessert of cloudberries and cream. Cuisine stays Norwegian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Multekrem, https://en.wikipedia.org/wiki/Multekrem. The dish's own page calls it a traditional Norwegian dessert."
@@ -70741,10 +70758,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The opened page is Rice pudding, a dish found on many continents. It is not an article on riskrem. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Rice pudding, https://en.wikipedia.org/wiki/Rice_pudding"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Rice pudding, https://en.wikipedia.org/wiki/Rice_pudding. The opened page is rice pudding in general, not riskrem. Score 2."
   },
   {
     "id": "sopa-paraguaya",
@@ -70782,7 +70799,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Sopa paraguaya, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Sopa paraguaya, https://en.wikipedia.org/wiki/Sopa_paraguaya. The dish's own page calls it a traditional food in Paraguayan cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Sopa paraguaya, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Sopa paraguaya, https://en.wikipedia.org/wiki/Sopa_paraguaya. The dish's own page calls it a traditional food in Paraguayan cuisine. Pass 118 (2026-12-15): The lead calls it a traditional food in Paraguayan cuisine. Cuisine stays Paraguayan. Score stays 4. The name line already gives the Spanish words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sopa paraguaya, https://en.wikipedia.org/wiki/Sopa_paraguaya. The dish's own page calls it a traditional food in Paraguayan cuisine.",
@@ -70813,7 +70830,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The opened page is Meatball, the general ball of ground meat. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Meatball, https://en.wikipedia.org/wiki/Meatball. Score set to 2: the opened page is 'Meatball', which is not an article about Almondigas."
@@ -70822,7 +70839,8 @@
     "id": "bibingka",
     "name": "Bibingka",
     "name_variations": [
-      "Bibingka (Filipinas)"
+      "Bibingka (Filipinas)",
+      "bingka"
     ],
     "description": "traditional dessert made with rice flour, sugar, clarified butter and coconut milk; baked in layers and topped with butter and sugar",
     "cuisine": "Filipino",
@@ -70867,7 +70885,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bibingka, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Bibingka, https://en.wikipedia.org/wiki/Bibingka. The dish's own page calls it a baked rice cake in Filipino cuisine. The stored cuisine was Indonesian. Folded in Bibingka (Filipinas) (bibingka-filipinas) on 2026-12-05: the same Filipino rice cake; the Spanish page Bibingka (Filipinas) and the English page Bibingka describe one dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bibingka, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Bibingka, https://en.wikipedia.org/wiki/Bibingka. The dish's own page calls it a baked rice cake in Filipino cuisine. The stored cuisine was Indonesian. Folded in Bibingka (Filipinas) (bibingka-filipinas) on 2026-12-05: the same Filipino rice cake; the Spanish page Bibingka (Filipinas) and the English page Bibingka describe one dish. Pass 118 (2026-12-15): The lead calls it a baked rice cake in Filipino cuisine. Cuisine stays Filipino. Score stays 4. Also known as bingka, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bibingka, https://en.wikipedia.org/wiki/Bibingka. The dish's own page calls it a baked rice cake in Filipino cuisine. The stored cuisine was Indonesian.",
@@ -70876,7 +70894,9 @@
   {
     "id": "buko-salad",
     "name": "Buko salad",
-    "name_variations": [],
+    "name_variations": [
+      "young coconut salad"
+    ],
     "description": "(young coconut salad)",
     "cuisine": "Philippine",
     "category": "Unspecified",
@@ -70909,17 +70929,18 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The lead calls it a Filipino fruit salad dessert. Cuisine stays Philippine. Score 3 to 4. Name line added. Young coconut salad added to name_variations.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Buko salad, https://en.wikipedia.org/wiki/Buko_salad"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Buko salad, https://en.wikipedia.org/wiki/Buko_salad. The lead calls it a Filipino dessert. Score 4.",
+    "name_line": "Buko is the young coconut; the name is anglicized as young coconut salad."
   },
   {
     "id": "callos",
     "name": "Callos",
     "name_variations": [],
     "description": "Callos is a stew common across Spain, and is considered traditional to Madrid. It is also a traditional dish in the Philippines, usually cooked during special occasions, with a slight variations in ingredients such as adding potatoes, and carrots in the stew. In Madrid, it is referred to as callos a la madrileña. It contains beef tripe and chickpeas, blood sausage and peppers. Chorizo sausage may also be used. Another simple recipe of callos is boiling the tripe until...",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -70950,16 +70971,17 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Callos, https://en.wikipedia.org/wiki/Callos. The dish's own page calls it a stew common across Spain and traditional to Madrid. It also says it is cooked in the Philippines, as a place it is also eaten.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Callos, https://en.wikipedia.org/wiki/Callos. The dish's own page calls it a stew common across Spain and traditional to Madrid. It also says it is cooked in the Philippines, as a place it is also eaten. Pass 118 (2026-12-15): The lead says the stew is common across Spain and is also a traditional dish in the Philippines. Two countries are named. Cuisine was Spanish. Set to Unspecified. Score 4 to 3.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Callos, https://en.wikipedia.org/wiki/Callos. The dish's own page calls it a stew common across Spain and traditional to Madrid. It also says it is cooked in the Philippines, as a place it is also eaten."
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Callos, https://en.wikipedia.org/wiki/Callos. The lead names Spain and the Philippines, so the score is 3."
   },
   {
     "id": "champorado",
     "name": "Champorado",
     "name_variations": [
-      "Champurrado (gacha)"
+      "Champurrado (gacha)",
+      "tsampurado"
     ],
     "description": "Champorado or tsampurado is a sweet chocolate rice porridge in Filipino cuisine.",
     "cuisine": "Filipino",
@@ -71004,16 +71026,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Champorado, opened 2026-12-05. Folded in Champurrado (gacha) (champurrado-gacha) on 2026-12-05: the Spanish page Champurrado (gacha) describes the Filipino chocolate rice porridge (tsampurado), the same dish as champorado.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Champorado, opened 2026-12-05. Folded in Champurrado (gacha) (champurrado-gacha) on 2026-12-05: the Spanish page Champurrado (gacha) describes the Filipino chocolate rice porridge (tsampurado), the same dish as champorado. Pass 118 (2026-12-15): The lead calls it a sweet chocolate rice porridge in Filipino cuisine. Cuisine stays Filipino. Score 3 to 4. Also spelled tsampurado, added to name_variations.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Champorado, https://en.wikipedia.org/wiki/Champorado",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Champorado, https://en.wikipedia.org/wiki/Champorado. The lead calls it a porridge in Filipino cuisine. Score 4.",
     "name_line": "From the Spanish champurrado, from champurrar, to mix."
   },
   {
     "id": "chicken-galantina",
     "name": "Chicken galantina",
-    "name_variations": [],
+    "name_variations": [
+      "chicken relleno",
+      "relyenong manok"
+    ],
     "description": "Chicken galantina, also called as chicken relleno or Filipino relyenong manok, is a Filipino dish made from a steamed or oven-roasted whole chicken stuffed with ground pork, sausage, cheese, hard-boiled eggs, vegetables, and spices. It comes from the 19th-century Spanish dish galantina de pollo also known as pollo relleno in modern Latin America. It traces its roots further to traditional French galantine dishes. Families in the Philippines often serve it during Christmas...",
     "cuisine": "Filipino",
     "category": "Unspecified",
@@ -71035,7 +71060,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chicken galantina, https://en.wikipedia.org/wiki/Chicken_galantina. The dish's own page calls it a Filipino dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chicken galantina, https://en.wikipedia.org/wiki/Chicken_galantina. The dish's own page calls it a Filipino dish. Pass 118 (2026-12-15): The lead calls it a Filipino dish of stuffed chicken, served at Christmas. Cuisine stays Filipino. Score stays 4. Chicken relleno and relyenong manok added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chicken galantina, https://en.wikipedia.org/wiki/Chicken_galantina. The dish's own page calls it a Filipino dish."
@@ -71043,7 +71068,9 @@
   {
     "id": "chicken-pastel",
     "name": "Chicken pastel",
-    "name_variations": [],
+    "name_variations": [
+      "pastel de pollo"
+    ],
     "description": "Chicken pastel, also known as pastel de pollo, is a traditional stew or pie from the Philippines made with chicken, sausages, mushrooms, peas, carrots, potatoes, soy sauce, and various spices in a creamy sauce. The sausages used are usually dry chorizos like chorizo de Bilbao or chorizo de Macao, Vienna sausages, and/or hotdogs. It originates from the Spanish dish pastel de pollo, but differs in that Filipino chicken pastel is usually not baked into a pie, uses local...",
     "cuisine": "Filipino",
     "category": "Unspecified",
@@ -71065,7 +71092,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chicken pastel, https://en.wikipedia.org/wiki/Chicken_pastel. The dish's own page calls it a traditional stew or pie from the Philippines.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chicken pastel, https://en.wikipedia.org/wiki/Chicken_pastel. The dish's own page calls it a traditional stew or pie from the Philippines. Pass 118 (2026-12-15): The lead calls it a traditional stew from the Philippines. Cuisine stays Filipino. Score stays 4. Also known as pastel de pollo, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chicken pastel, https://en.wikipedia.org/wiki/Chicken_pastel. The dish's own page calls it a traditional stew or pie from the Philippines."
@@ -71106,16 +71133,18 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Crema de fruta, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Crema de fruta, opened 2026-12-05. Pass 118 (2026-12-15): The lead calls it a traditional Filipino fruitcake. Cuisine stays Philippine. Score 3 to 4. The name line already gives the literal words and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Crema de fruta, https://en.wikipedia.org/wiki/Crema_de_fruta",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Crema de fruta, https://en.wikipedia.org/wiki/Crema_de_fruta. The lead calls it a traditional Filipino fruitcake. Score 4.",
     "name_line": "Literally fruit cream."
   },
   {
     "id": "filipino-spaghetti",
     "name": "Filipino spaghetti",
-    "name_variations": [],
+    "name_variations": [
+      "sweet spaghetti"
+    ],
     "description": "Filipino spaghetti (also known as sweet spaghetti) is a Filipino adaptation of Italian spaghetti with Bolognese sauce. It has a distinctively sweet sauce, usually made from tomato sauce sweetened with brown sugar, banana ketchup, or condensed milk. It is typically topped with sliced hot dogs or smoked longganisa sausages, giniling (ground meat), and grated cheese. It is regarded as a comfort food in Philippine cuisine. It is typically served on almost any special...",
     "cuisine": "Philippine",
     "category": "Unspecified",
@@ -71148,7 +71177,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Filipino spaghetti, https://en.wikipedia.org/wiki/Filipino_spaghetti. The dish's own page calls it a Filipino adaptation of spaghetti with Bolognese sauce.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Filipino spaghetti, https://en.wikipedia.org/wiki/Filipino_spaghetti. The dish's own page calls it a Filipino adaptation of spaghetti with Bolognese sauce. Pass 118 (2026-12-15): The lead calls it a Filipino adaptation of spaghetti and a comfort food in Philippine cuisine. Cuisine stays Philippine. Score stays 4. Also known as sweet spaghetti, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Filipino spaghetti, https://en.wikipedia.org/wiki/Filipino_spaghetti. The dish's own page calls it a Filipino adaptation of spaghetti with Bolognese sauce."
@@ -71156,7 +71185,10 @@
   {
     "id": "hamonado",
     "name": "Hamonado",
-    "name_variations": [],
+    "name_variations": [
+      "jamonado",
+      "hamonada"
+    ],
     "description": "Hamonado (Spanish: jamonado), or hamonada, is a Filipino dish consisting of meat marinated and cooked in a sweet pineapple sauce. It is a popular dish during Christmas in Philippine regions where pineapples are commonly grown. Hamonado is also a general term for savory dishes marinated or cooked with pineapple in the Philippines.",
     "cuisine": "Philippine",
     "category": "Unspecified",
@@ -71189,7 +71221,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Hamonado, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Hamonado, https://en.wikipedia.org/wiki/Hamonado. The dish's own page calls it a Filipino dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Hamonado, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Hamonado, https://en.wikipedia.org/wiki/Hamonado. The dish's own page calls it a Filipino dish. Pass 118 (2026-12-15): The lead calls it a Filipino dish of meat in a sweet pineapple sauce. Cuisine stays Philippine. Score stays 4. Jamonado and hamonada added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hamonado, https://en.wikipedia.org/wiki/Hamonado. The dish's own page calls it a Filipino dish.",
@@ -71198,7 +71230,10 @@
   {
     "id": "inihaw",
     "name": "Inihaw",
-    "name_variations": [],
+    "name_variations": [
+      "sinugba",
+      "inasal"
+    ],
     "description": "Inihaw (pronounced [ɪˈni:haʊ] ee-NEE-how), also known as sinugba or inasal, are various types of grilled or spit-roasted barbecue dishes from the Philippines. They are usually made from pork or chicken and are served on bamboo skewers or in small cubes with a soy sauce and vinegar-based dip. The term can also refer to any meat or seafood dish cooked and served in a similar way. Inihaw are commonly sold as street food and are eaten with white rice or rice cooked in coconut...",
     "cuisine": "Filipino",
     "category": "Unspecified",
@@ -71220,10 +71255,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Inihaw, https://en.wikipedia.org/wiki/Inihaw. The dish's own page calls it grilled or spit-roasted dishes from the Philippines.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Inihaw, https://en.wikipedia.org/wiki/Inihaw. The dish's own page calls it grilled or spit-roasted dishes from the Philippines. Pass 118 (2026-12-15): The lead says inihaw, also known as sinugba or inasal, are various grilled dishes from the Philippines. The opened page is a family of grilled dishes. Cuisine stays Filipino. Score 4 to 2. Sinugba and inasal added to name_variations.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Inihaw, https://en.wikipedia.org/wiki/Inihaw. The dish's own page calls it grilled or spit-roasted dishes from the Philippines."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Inihaw, https://en.wikipedia.org/wiki/Inihaw. The lead says the name covers various grilled dishes. Score 2."
   },
   {
     "id": "leche-flan",
@@ -71250,15 +71285,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The opened page is Crème caramel, a custard dessert with variants called flan in several places. It is not an article on leche flan. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Crème caramel, https://en.wikipedia.org/wiki/Cr%C3%A8me_caramel"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Crème caramel, https://en.wikipedia.org/wiki/Cr%C3%A8me_caramel. The opened page is the general caramel custard, not leche flan. Score 2."
   },
   {
     "id": "lengua-estofado",
     "name": "Lengua estofado",
-    "name_variations": [],
+    "name_variations": [
+      "lengua estofada"
+    ],
     "description": "Lengua estofado (lit. \"tongue stew\" in Spanish), sometimes known as lengua estofada or simply lengua, is a Filipino dish consisting of braised beef tongue in a sweet sauce with saba bananas, potatoes, or mushrooms. It originates from the similar Spanish and Latin American dish estofado de lengua but differs significantly in the ingredients. The dish is prominent in the regional cuisines of the Kapampangan, Ilonggo, and Negrense people. It is usually prepared for Christmas...",
     "cuisine": "Filipino",
     "category": "Unspecified",
@@ -71280,7 +71317,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lengua estofado, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Lengua estofado, https://en.wikipedia.org/wiki/Lengua_estofado. The dish's own page calls it a Filipino dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lengua estofado, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Lengua estofado, https://en.wikipedia.org/wiki/Lengua_estofado. The dish's own page calls it a Filipino dish. Pass 118 (2026-12-15): The lead calls it a Filipino braised beef tongue. Cuisine stays Filipino. Score stays 4. The name line already gives the Spanish words and stays. Lengua estofada added to name_variations. Lengua was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lengua estofado, https://en.wikipedia.org/wiki/Lengua_estofado. The dish's own page calls it a Filipino dish.",
@@ -71311,16 +71348,21 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lumpia, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lumpia, opened 2026-12-05. Pass 118 (2026-12-15): The lead says lumpia are various spring rolls of Indonesian and Filipino cuisines. The opened page is a family of rolls, and two countries are named. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Lumpia, https://en.wikipedia.org/wiki/Lumpia",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Lumpia, https://en.wikipedia.org/wiki/Lumpia. The lead describes spring rolls of Indonesia and the Philippines. Score 2.",
     "name_line": "From the Hokkien lūn-piáⁿ. Lun means wet, moist or soft."
   },
   {
     "id": "mango-float",
     "name": "Mango float",
-    "name_variations": [],
+    "name_variations": [
+      "mango royale",
+      "mango refrigerator cake",
+      "mango graham float",
+      "mango icebox cake"
+    ],
     "description": "Mango float or crema de mangga is a Filipino icebox cake dessert made with layers of graham cracker crust, whipped cream, condensed milk, and ripe carabao mangoes. It is chilled for a few hours before serving, though it can also be frozen to give it an ice cream-like consistency. It is a modern variant of the traditional Filipino crema de fruta cake. It is also known by other names like mango refrigerator cake, mango graham float, mango royale, and mango icebox cake,...",
     "cuisine": "Filipino",
     "category": "Unspecified",
@@ -71342,7 +71384,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Mango float, https://en.wikipedia.org/wiki/Mango_float. The dish's own page calls it a Filipino icebox cake dessert.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Mango float, https://en.wikipedia.org/wiki/Mango_float. The dish's own page calls it a Filipino icebox cake dessert. Pass 118 (2026-12-15): The lead calls it a Filipino icebox cake. Cuisine stays Filipino. Score stays 4. Mango royale, mango refrigerator cake, mango graham float and mango icebox cake added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mango float, https://en.wikipedia.org/wiki/Mango_float. The dish's own page calls it a Filipino icebox cake dessert."
@@ -71350,7 +71392,9 @@
   {
     "id": "macaroni-salad",
     "name": "Macaroni salad",
-    "name_variations": [],
+    "name_variations": [
+      "mac salad"
+    ],
     "description": "Macaroni salad is a type of pasta salad also referred to as \"mac salad\", served cold, made with cooked elbow macaroni and usually prepared with mayonnaise. Much like potato salad or coleslaw in its use, it is often served as a side dish to barbecue, fried chicken, or other picnic-style dishes. Like any dish, national and regional variations abound but generally it is prepared with raw diced onions, dill or sweet pickles and celery and seasoned with salt and pepper.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -71372,7 +71416,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The lead describes the cold pasta salad and says national variations abound. No single cuisine is stated. Cuisine stays Unspecified. Score stays 3. Mac salad added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Macaroni salad, https://en.wikipedia.org/wiki/Macaroni_salad"
@@ -71402,7 +71446,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Mechado, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Mechado, https://en.wikipedia.org/wiki/Mechado. The dish's own page calls it a Filipino beef roulade or stew.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Mechado, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Mechado, https://en.wikipedia.org/wiki/Mechado. The dish's own page calls it a Filipino beef roulade or stew. Pass 118 (2026-12-15): The lead calls it a Filipino beef dish named from the larding wick. Cuisine stays Filipino. Score stays 4. The name line already states that and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mechado, https://en.wikipedia.org/wiki/Mechado. The dish's own page calls it a Filipino beef roulade or stew.",
@@ -71433,7 +71477,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -71463,7 +71507,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Morcon, https://en.wikipedia.org/wiki/Morcon. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Morcon, https://en.wikipedia.org/wiki/Morcon. The dish is named only on a list page, not in an article of its own. Pass 118 (2026-12-15): The opened page is a disambiguation: a Spanish sausage, a Filipino beef roulade, and a company. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Morcon, https://en.wikipedia.org/wiki/Morcon. The dish is named only on a list page, not in an article of its own."
@@ -71493,7 +71537,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Paelya, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Paelya, https://en.wikipedia.org/wiki/Paelya. The dish's own page calls it a Philippine rice dish adapted from Valencian paella.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Paelya, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Paelya, https://en.wikipedia.org/wiki/Paelya. The dish's own page calls it a Philippine rice dish adapted from Valencian paella. Pass 118 (2026-12-15): The lead calls it a Philippine rice dish adapted from Valencian paella. Cuisine stays Filipino. Score stays 4. Paella was not added: it is another record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Paelya, https://en.wikipedia.org/wiki/Paelya. The dish's own page calls it a Philippine rice dish adapted from Valencian paella.",
@@ -71502,7 +71546,9 @@
   {
     "id": "pancit",
     "name": "Pancit",
-    "name_variations": [],
+    "name_variations": [
+      "pansit"
+    ],
     "description": "Pancit (Tagalog pronunciation: [panˈsɪt] pan-SIT), also spelled pansit, is a general term referring to various traditional noodle dishes in Filipino cuisine. There are numerous types of pancit, often named based on the noodles used, method of cooking, place of origin or the ingredients. Most pancit dishes are served with calamansi, which adds a citrusy flavor. Noodles were introduced to the Philippines by Chinese immigrants. They have been fully adopted and nativized into...",
     "cuisine": "Philippine",
     "category": "Unspecified",
@@ -71535,10 +71581,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pancit, https://en.wikipedia.org/wiki/Pancit. The dish's own page calls it a general term for traditional noodle dishes in Filipino cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pancit, https://en.wikipedia.org/wiki/Pancit. The dish's own page calls it a general term for traditional noodle dishes in Filipino cuisine. Pass 118 (2026-12-15): The lead says pancit is a general term for various traditional noodle dishes in Filipino cuisine. The opened page is a family of noodle dishes. Cuisine stays Philippine. Score 4 to 2. Also spelled pansit, added to name_variations.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pancit, https://en.wikipedia.org/wiki/Pancit. The dish's own page calls it a general term for traditional noodle dishes in Filipino cuisine."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pancit, https://en.wikipedia.org/wiki/Pancit. The lead says the name is a general term for noodle dishes. Score 2."
   },
   {
     "id": "puto-bumbong",
@@ -71576,10 +71622,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Puto bumbong, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Puto bumbong, opened 2026-12-05. Pass 118 (2026-12-15): The lead calls it a Filipino purple rice cake steamed in bamboo, sold at Christmas. Cuisine stays Philippine. Score 3 to 4.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Puto bumbong, https://en.wikipedia.org/wiki/Puto_bumbong",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Puto bumbong, https://en.wikipedia.org/wiki/Puto_bumbong. The lead calls it a Filipino rice cake. Score 4.",
     "name_line": "Tagalog puto, steamed rice cake, plus bumbong, bamboo tube."
   },
   {
@@ -71618,10 +71664,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Sapin-sapin, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Sapin-sapin, opened 2026-12-05. Pass 118 (2026-12-15): The lead calls it a layered rice dessert in Philippine cuisine. Cuisine stays Philippine. Score 3 to 4. The name line already gives the Tagalog words and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Sapin-sapin, https://en.wikipedia.org/wiki/Sapin-sapin",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Sapin-sapin, https://en.wikipedia.org/wiki/Sapin-sapin. The lead calls it a dessert in Philippine cuisine. Score 4.",
     "name_line": "From the Tagalog sapin, underlayer. Doubled, it means having several layers."
   },
   {
@@ -71649,7 +71695,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tsokolate, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tsokolate, https://en.wikipedia.org/wiki/Tsokolate. The dish's own page calls it a native Filipino thick hot chocolate drink.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tsokolate, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tsokolate, https://en.wikipedia.org/wiki/Tsokolate. The dish's own page calls it a native Filipino thick hot chocolate drink. Pass 118 (2026-12-15): The lead calls it a native Filipino thick hot chocolate. Cuisine stays Filipino. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tsokolate, https://en.wikipedia.org/wiki/Tsokolate. The dish's own page calls it a native Filipino thick hot chocolate drink.",
@@ -71658,7 +71704,10 @@
   {
     "id": "ube-halaya",
     "name": "Ube halaya",
-    "name_variations": [],
+    "name_variations": [
+      "halayang ube",
+      "ube jam"
+    ],
     "description": "Ube halaya or halayang ube (also spelled halea, haleya; from Spanish jalea 'jelly') is a Filipino dessert made from boiled and mashed ube, cooked with coconut milk or cow's milk, butter and sugar. As plain boiled ube is nearly flavorless similar to kamote (sweet potato), taro (known as gabi locally) and other root crops, the \"ube flavor\" is really the flavor of ube halaya. Ube halaya is the main base in ube-flavored pastries and ube ice cream. It can also be incorporated...",
     "cuisine": "Philippine",
     "category": "Unspecified",
@@ -71691,7 +71740,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Ube halaya, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Ube halaya, https://en.wikipedia.org/wiki/Ube_halaya. The dish's own page calls it a Filipino dessert.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Ube halaya, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Ube halaya, https://en.wikipedia.org/wiki/Ube_halaya. The dish's own page calls it a Filipino dessert. Pass 118 (2026-12-15): The lead calls it a Filipino dessert. Cuisine stays Philippine. Score stays 4. The name line already gives the Spanish source of halaya and stays. Halayang ube and ube jam added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ube halaya, https://en.wikipedia.org/wiki/Ube_halaya. The dish's own page calls it a Filipino dessert.",
@@ -71735,10 +71784,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Kompot (bebida) (kompot-bebida) on 2026-12-05: the same fruit drink; the Spanish page Kompot (bebida) and the English page Kompot describe one dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Kompot (bebida) (kompot-bebida) on 2026-12-05: the same fruit drink; the Spanish page Kompot (bebida) and the English page Kompot describe one dish. Pass 118 (2026-12-15): The lead says kompot is prepared in Europe and West Asia and does not name one country. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kompot, https://en.wikipedia.org/wiki/Kompot"
+    "authenticity_basis": "Wikipedia: Kompot, https://en.wikipedia.org/wiki/Kompot",
+    "name_line": "The term comes from the French compote."
   },
   {
     "id": "go-abki",
@@ -71767,7 +71817,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Golabki (golabki) on 2026-12-05: the same dish on the same page; Gołąbki is the Polish name. Name line from the etymology on Wikipedia: Gołąbki, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Golabki (golabki) on 2026-12-05: the same dish on the same page; Gołąbki is the Polish name. Name line from the etymology on Wikipedia: Gołąbki, opened 2026-12-05. Pass 118 (2026-12-15): The lead says gołąbki is the Polish name of a cabbage roll popular in Central and Eastern Europe, with similar dishes farther south. Several regions are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Gołąbki, https://en.wikipedia.org/wiki/Go%C5%82%C4%85bki",
@@ -71798,7 +71848,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The lead calls them a traditional dish in Polish cuisine and characteristic of other national cuisines as well. Several cuisines are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Marinated mushrooms, https://en.wikipedia.org/wiki/Marinated_mushrooms"
@@ -71828,10 +71878,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The lead says fried fish is any fish or shellfish that has been fried, in many parts of the world. The opened page is a technique, not one dish. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Fried fish, https://en.wikipedia.org/wiki/Fried_fish"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Fried fish, https://en.wikipedia.org/wiki/Fried_fish. The lead describes frying fish in general. Score 2."
   },
   {
     "id": "amaniec",
@@ -71858,7 +71908,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -71899,15 +71949,20 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The lead calls it a Portuguese octopus dish, common in Trás-os-Montes, and explains the word lagareiro. Cuisine stays Portuguese. Score 3 to 4. Name line added.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Polvo à lagareiro, https://en.wikipedia.org/wiki/Polvo_%C3%A0_lagareiro"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Polvo à lagareiro, https://en.wikipedia.org/wiki/Polvo_%C3%A0_lagareiro. The lead calls it a Portuguese dish. Score 4.",
+    "name_line": "Lagareiro is someone who works in an olive-oil mill."
   },
   {
     "id": "carne-de-vinha-d-alhos",
     "name": "Carne de Vinha d' Alhos",
-    "name_variations": [],
+    "name_variations": [
+      "garlic pork",
+      "calvinadage",
+      "vinyoo dalyge"
+    ],
     "description": "mainly served in Madeira – pork dish",
     "cuisine": "Portuguese",
     "category": "Unspecified",
@@ -71940,7 +71995,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Carne de vinha d'alhos, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Carne de vinha d'alhos, https://en.wikipedia.org/wiki/Carne_de_vinha_d'alhos. The dish's own page calls it a Portuguese dish originating in Minho.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Carne de vinha d'alhos, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Carne de vinha d'alhos, https://en.wikipedia.org/wiki/Carne_de_vinha_d'alhos. The dish's own page calls it a Portuguese dish originating in Minho. Pass 118 (2026-12-15): The lead says the marinade dish originates in Minho and is served at Christmas in Madeira. Later names in Hawaii and the Caribbean are not a second origin. Cuisine stays Portuguese. Score stays 4. The name line already gives the Portuguese words and stays. Garlic pork, calvinadage and vinyoo dalyge added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Carne de vinha d'alhos, https://en.wikipedia.org/wiki/Carne_de_vinha_d'alhos. The dish's own page calls it a Portuguese dish originating in Minho.",
@@ -71982,10 +72037,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The lead calls it a traditional cake from the Madeira Islands and says it is popular in the Azores of Portugal. Cuisine stays Portuguese. Score 3 to 4. Name line added.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bolo de mel, https://en.wikipedia.org/wiki/Bolo_de_mel"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Bolo de mel, https://en.wikipedia.org/wiki/Bolo_de_mel. The lead places the cake in Madeira and the Azores of Portugal. Score 4.",
+    "name_line": "Portuguese for honey cake."
   },
   {
     "id": "escabeche",
@@ -72012,10 +72068,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Escabeche, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Escabeche, opened 2026-12-05. Pass 118 (2026-12-15): The lead says the name covers several dishes in Spanish, French, Portuguese, Italian, Filipino and Hispanic American cuisines. The opened page is a family of marinades, and several countries are named. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Escabeche, https://en.wikipedia.org/wiki/Escabeche",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Escabeche, https://en.wikipedia.org/wiki/Escabeche. The lead says the name covers several dishes in many cuisines. Score 2.",
     "name_line": "From the Andalusi Arabic es-scabéŷ, ultimately from the Persian sikbaj."
   },
   {
@@ -72043,15 +72099,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The opened page is Blood sausage, the general sausage made with blood. It is not an article on morcilla. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Blood sausage, https://en.wikipedia.org/wiki/Blood_sausage"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Blood sausage, https://en.wikipedia.org/wiki/Blood_sausage. The opened page is blood sausage in general, not morcilla. Score 2."
   },
   {
     "id": "pasteles",
     "name": "Pasteles",
-    "name_variations": [],
+    "name_variations": [
+      "pastelles"
+    ],
     "description": "Puerto Rican tamle made from milk, broth, root vegetables, squash, green banana, plantain dough, stuffed with meat, and wrapped in banana leaves",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -72073,7 +72131,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The lead says pasteles are a traditional dish in several Latin American and Caribbean countries. Several countries are named. Cuisine stays Unspecified. Score stays 3. Pastelles added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pasteles, https://en.wikipedia.org/wiki/Pasteles"
@@ -72114,7 +72172,7 @@
         "note": "Wikidata Q122842234: Puerto Rican dessert. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes Wikidata: https://www.wikidata.org/wiki/Q122842234"
@@ -72144,7 +72202,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -72196,7 +72254,7 @@
         "note": "TasteAtlas page for this dish. Page title: Majarete | Traditional Pudding From Venezuela | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes Wikidata: https://www.wikidata.org/wiki/Q5990243 TasteAtlas: https://www.tasteatlas.com/majarete"
@@ -72228,7 +72286,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in black cake (black-cake) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in black cake (black-cake) on 2026-12-05: the same dish on the same page. Pass 118 (2026-12-15): The lead says rum cake is a Caribbean holiday dessert and names Guyana, Trinidad and Tobago, and Jamaica. Several places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Rum cake, https://en.wikipedia.org/wiki/Rum_cake"
@@ -72269,7 +72327,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tembleque, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tembleque, https://en.wikipedia.org/wiki/Tembleque. The dish's own page calls it a coconut dessert pudding from Puerto Rico. The stored cuisine was American.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tembleque, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tembleque, https://en.wikipedia.org/wiki/Tembleque. The dish's own page calls it a coconut dessert pudding from Puerto Rico. The stored cuisine was American. Pass 118 (2026-12-15): The lead calls it a coconut dessert pudding from Puerto Rico. Cuisine stays Puerto Rican. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tembleque, https://en.wikipedia.org/wiki/Tembleque. The dish's own page calls it a coconut dessert pudding from Puerto Rico. The stored cuisine was American.",
@@ -72300,10 +72358,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The opened page is Aspic, a savory gelatin, not an article on piftie. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Aspic, https://en.wikipedia.org/wiki/Aspic"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Aspic, https://en.wikipedia.org/wiki/Aspic. The opened page is the gelatin, not piftie. Score 2."
   },
   {
     "id": "salata-de-boeuf",
@@ -72330,7 +72388,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Salată de boeuf, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Salată de boeuf, https://en.wikipedia.org/wiki/Salat%C4%83_de_boeuf. The dish's own page calls it a traditional Romanian dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Salată de boeuf, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Salată de boeuf, https://en.wikipedia.org/wiki/Salat%C4%83_de_boeuf. The dish's own page calls it a traditional Romanian dish. Pass 118 (2026-12-15): The lead calls it a traditional Romanian dish. Cuisine stays Romanian. Score stays 4. The name line already gives the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Salată de boeuf, https://en.wikipedia.org/wiki/Salat%C4%83_de_boeuf. The dish's own page calls it a traditional Romanian dish.",
@@ -72374,7 +72432,7 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Bustrengo, https://en.wikipedia.org/wiki/Bustrengo. The dish's own page was opened. It names Romagnol and Sammarinese cuisine and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Bustrèng (bustreng) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Italian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Bustrengo, https://en.wikipedia.org/wiki/Bustrengo. The dish's own page was opened. It names Romagnol and Sammarinese cuisine and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Bustrèng (bustreng) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Italian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 118 (2026-12-15): The lead calls it a cake in Romagnol and Sammarinese cuisine, in the Italian provinces of Forlì-Cesena and Rimini and in San Marino. Two countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bustrengo, https://en.wikipedia.org/wiki/Bustrengo. The dish's own page was opened. It names Romagnol and Sammarinese cuisine and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
@@ -72382,7 +72440,9 @@
   {
     "id": "cesnica",
     "name": "Česnica",
-    "name_variations": [],
+    "name_variations": [
+      "Božićna pogača"
+    ],
     "description": "Christmas soda bread with a silver coin to bring health and good luck baked in the bread",
     "cuisine": "Serbian",
     "category": "Unspecified",
@@ -72404,7 +72464,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Česnica, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Česnica, https://en.wikipedia.org/wiki/%C4%8Cesnica. The dish's own page calls it the ceremonial Serbian Christmas bread.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Česnica, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Česnica, https://en.wikipedia.org/wiki/%C4%8Cesnica. The dish's own page calls it the ceremonial Serbian Christmas bread. Pass 118 (2026-12-15): The lead calls it the ceremonial Christmas bread of Serbian tradition. Cuisine stays Serbian. Score stays 4. The name line already gives the derivation and stays. Božićna pogača added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Česnica, https://en.wikipedia.org/wiki/%C4%8Cesnica. The dish's own page calls it the ceremonial Serbian Christmas bread.",
@@ -72435,7 +72495,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Riblja Čorba, an article about a Yugoslav rock band. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Riblja Čorba, an article about a Yugoslav rock band. It is not an article about this dish. Pass 118 (2026-12-15): The opened page is Riblja Čorba, the Yugoslav rock band, not the soup. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Riblja Čorba, an article about a Yugoslav rock band. It is not an article about this dish."
@@ -72444,7 +72504,9 @@
     "id": "king-cake",
     "name": "King cake",
     "name_variations": [
-      "tortell"
+      "tortell",
+      "three kings cake",
+      "baby cake"
     ],
     "description": "A king cake, also known as a three kings cake or a baby cake, is a cake associated in many countries with the Epiphany, the celebration of the Twelfth Night after Christmas. Traditionally made with brioche dough, in most cases a fève (lit. 'fava bean'), such as a figurine representing Christ as a child, was hidden inside. After the cake is cut, whoever finds the fève in their slice wins a prize.",
     "cuisine": "Unspecified",
@@ -72467,7 +72529,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in tortell (tortell) on 2026-12-05: Wikipedia: Tortell (pastry) redirects to King cake. The cited Tortell disambiguation page was not carried over.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in tortell (tortell) on 2026-12-05: Wikipedia: Tortell (pastry) redirects to King cake. The cited Tortell disambiguation page was not carried over. Pass 118 (2026-12-15): The lead says the cake is associated with Epiphany in many countries. Several countries are named. Cuisine stays Unspecified. Score stays 3. Three kings cake and baby cake added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: King cake, https://en.wikipedia.org/wiki/King_cake"
@@ -72510,15 +72572,19 @@
         "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Spanish Wikipedia: Roscón de Reyes, https://es.wikipedia.org/wiki/Rosc%C3%B3n_de_Reyes. The dish's own page was opened. It names Spain and several Latin American countries, so no single cuisine is stated and the score is 3. The folded record rosca de reyes was marked Mexican. The page does not state Mexican alone. Folded in Rosca de reyes (rosca-de-reyes) on 2026-12-05: the Spanish page Roscón de Reyes says the bread is called rosca de Reyes in some Latin American countries.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Spanish Wikipedia: Roscón de Reyes, https://es.wikipedia.org/wiki/Rosc%C3%B3n_de_Reyes. The dish's own page was opened. It names Spain and several Latin American countries, so no single cuisine is stated and the score is 3. The folded record rosca de reyes was marked Mexican. The page does not state Mexican alone. Folded in Rosca de reyes (rosca-de-reyes) on 2026-12-05: the Spanish page Roscón de Reyes says the bread is called rosca de Reyes in some Latin American countries. Pass 118 (2026-12-15): The opened page is King cake, a cake of Epiphany in many countries, not an article on the Spanish roscón alone. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Spanish Wikipedia: Roscón de Reyes, https://es.wikipedia.org/wiki/Rosc%C3%B3n_de_Reyes. The dish's own page was opened. It names Spain and several Latin American countries, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: King cake, https://en.wikipedia.org/wiki/King_cake. The opened page is the king cake of many countries, not the Spanish roscón alone. Score 2."
   },
   {
     "id": "lamprais",
     "name": "Lamprais",
-    "name_variations": [],
+    "name_variations": [
+      "lumprice",
+      "lampraise",
+      "lumprais"
+    ],
     "description": "Lamprais, (Sinhala ලම්ප්‍රයිස් ; Tamil லம்ப்ரைஸ்), also transliterated in English as \"lumprice\", \"lampraise\" or \"lumprais\", is a Sri Lankan dish that was introduced by the country's Dutch Burgher population. Lamprais is an Anglicised derivative of the Dutch word lomprijst, which loosely translated means a packet or lump of rice, and it is also believed the dish has roots in the Indonesia dish lemper.",
     "cuisine": "Sri Lankan",
     "category": "Unspecified",
@@ -72540,7 +72606,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lamprais, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Lamprais, https://en.wikipedia.org/wiki/Lamprais. The dish's own page calls it a Sri Lankan dish introduced by the Dutch Burgher population.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lamprais, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Lamprais, https://en.wikipedia.org/wiki/Lamprais. The dish's own page calls it a Sri Lankan dish introduced by the Dutch Burgher population. Pass 118 (2026-12-15): The lead calls it a Sri Lankan dish of the Dutch Burgher population. Cuisine stays Sri Lankan. Score stays 4. The name line already gives the Dutch source and stays. Lumprice, lampraise and lumprais added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lamprais, https://en.wikipedia.org/wiki/Lamprais. The dish's own page calls it a Sri Lankan dish introduced by the Dutch Burgher population.",
@@ -72571,7 +72637,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -72601,10 +72667,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): The opened page is Smorgasbord, a Swedish buffet, not an article on the Christmas julbord. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Smorgasbord, https://en.wikipedia.org/wiki/Smorgasbord"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Smorgasbord, https://en.wikipedia.org/wiki/Smorgasbord. The opened page is the buffet, not julbord. Score 2."
   },
   {
     "id": "kottbullar",
@@ -72631,7 +72697,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Meatball, an article on meatballs in general, not on this dish. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Meatball, an article on meatballs in general, not on this dish. It is not an article about this dish. Pass 118 (2026-12-15): The opened page is Meatball, the general ball of ground meat, not köttbullar. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Meatball, an article on meatballs in general, not on this dish. It is not an article about this dish."
@@ -72661,7 +72727,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Spare ribs, an article on the cut of pork. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Spare ribs, an article on the cut of pork. It is not an article about this dish. Pass 118 (2026-12-15): The opened page is Spare ribs, a cut cooked in several cuisines, not an article on revbensspjäll. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Spare ribs, an article on the cut of pork. It is not an article about this dish."
@@ -72691,7 +72757,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Red cabbage, an article on the vegetable. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Red cabbage, an article on the vegetable. It is not an article about this dish. Pass 118 (2026-12-15): The opened page is Red cabbage, the plant, not a dish. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Red cabbage, an article on the vegetable. It is not an article about this dish."
@@ -72699,7 +72765,9 @@
   {
     "id": "knack",
     "name": "Knäck",
-    "name_variations": [],
+    "name_variations": [
+      "Christmas Butterscotch"
+    ],
     "description": "or – Christmas toffee",
     "cuisine": "Swedish",
     "category": "Unspecified",
@@ -72732,10 +72800,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Knäck, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Knäck, opened 2026-12-05. Pass 118 (2026-12-15): The lead calls it a traditional Swedish toffee prepared at Christmas. Cuisine stays Swedish. Score 3 to 4. The name line already translates the name and stays. Christmas Butterscotch added to name_variations.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Knäck, https://en.wikipedia.org/wiki/Kn%C3%A4ck",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Knäck, https://en.wikipedia.org/wiki/Kn%C3%A4ck. The lead calls it a traditional Swedish Christmas toffee. Score 4.",
     "name_line": "Swedish for snap, for its hard consistency."
   },
   {
@@ -72763,7 +72831,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 118 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -72771,7 +72839,10 @@
   {
     "id": "basler-lackerli",
     "name": "Basler Läckerli",
-    "name_variations": [],
+    "name_variations": [
+      "Leckerli",
+      "Läggerli"
+    ],
     "description": "The Basler Läckerli (also Leckerli or Läggerli, lecker meaning \"delicious\" in German and -li being a diminutive suffix) is a traditional hard spice biscuit originating from Basel, Switzerland. It is made of honey, hazelnuts, almonds, candied peel, and Kirsch. After baking in a thin layer, the still hot dough is topped with a sugar glaze and cut into rectangular pieces. Basler Läckerli were originally created by local spice merchants over 700 years ago and are available...",
     "cuisine": "Swiss",
     "category": "Unspecified",
@@ -72804,7 +72875,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Basler Läckerli, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Basler Läckerli, https://en.wikipedia.org/wiki/Basler_L%C3%A4ckerli. The dish's own page calls it a traditional hard spice biscuit originating from Basel.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Basler Läckerli, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Basler Läckerli, https://en.wikipedia.org/wiki/Basler_L%C3%A4ckerli. The dish's own page calls it a traditional hard spice biscuit originating from Basel. Pass 118 (2026-12-15): The lead calls it a traditional spice biscuit from Basel, Switzerland. Cuisine stays Swiss. Score stays 4. The name line already gives the German words and stays. Leckerli and Läggerli added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Basler Läckerli, https://en.wikipedia.org/wiki/Basler_L%C3%A4ckerli. The dish's own page calls it a traditional hard spice biscuit originating from Basel.",
@@ -72846,7 +72917,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Fondue, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Fondue, https://en.wikipedia.org/wiki/Fondue. The dish's own page calls it a Swiss dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Fondue, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Fondue, https://en.wikipedia.org/wiki/Fondue. The dish's own page calls it a Swiss dish. Pass 118 (2026-12-15): The lead calls it a Swiss dish of melted cheese, later promoted as a national dish. A later general use of the word is not a second origin. Cuisine stays Swiss. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fondue, https://en.wikipedia.org/wiki/Fondue. The dish's own page calls it a Swiss dish.",
@@ -72855,7 +72926,15 @@
   {
     "id": "grittibanz",
     "name": "Grittibänz",
-    "name_variations": [],
+    "name_variations": [
+      "Weckmann",
+      "Kiepenkerl",
+      "Klaaskerl",
+      "Stutenmann",
+      "Hefekerl",
+      "Boxemännchen",
+      "Grättimaa"
+    ],
     "description": "A Stutenkerl (German pronunciation: [ˈʃtuːtn̩ˌkɛʁl] ) belongs to the Saint Nicholas tradition in the German-speaking countries. It is a sweet bread made of Stuten, sweet leavened dough, in the form of a man (Kerl is German for 'lad' or 'fellow'). Stutenkerle are generally nationally available around Saint Nicholas Day (December 6), but also regionally around Saint Martin's Day in November in parts of the Rhineland. There are numerous regional names for the Stutenkerl,...",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -72888,7 +72967,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Correction 2026-12-05: stored cuisine Swiss not supported by Wikipedia: Stutenkerl, the dish's own page, which names several countries or regions or none for this dish; blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Correction 2026-12-05: stored cuisine Swiss not supported by Wikipedia: Stutenkerl, the dish's own page, which names several countries or regions or none for this dish; blanked. Pass 118 (2026-12-15): The opened page is Stutenkerl, a sweet bread of the German-speaking countries, with Grittibänz given as the Swiss name. Germany, Alsace, Luxembourg and Switzerland are named. Cuisine stays Unspecified. Score stays 3. Stutenkerl and Mannele were not added: they are other records. Mannala was not added: it is another record. Weckmann, Kiepenkerl, Klaaskerl, Stutenmann, Hefekerl, Boxemännchen and Grättimaa added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Stutenkerl, https://en.wikipedia.org/wiki/Stutenkerl"
