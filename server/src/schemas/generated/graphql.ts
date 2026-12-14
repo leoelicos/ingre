@@ -125,6 +125,7 @@ export type Query = {
   getRecipe: Recipe
   getSavedRecipes: Array<Recipe>
   getUser: User
+  searchRecipes: Array<Recipe>
 }
 
 export type QueryCheckEmailAlreadyExistsArgs = {
@@ -133,6 +134,11 @@ export type QueryCheckEmailAlreadyExistsArgs = {
 
 export type QueryGetRecipeArgs = {
   _id: Scalars['ID']['input']
+}
+
+export type QuerySearchRecipesArgs = {
+  limit?: InputMaybe<Scalars['Int']['input']>
+  query: Scalars['String']['input']
 }
 
 export type Recipe = {

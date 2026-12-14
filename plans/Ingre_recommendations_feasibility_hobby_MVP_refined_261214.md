@@ -114,10 +114,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. Postgres FTS first.
 
 **Acceptance criteria:**
-- [ ] Query “chicken tomatoes” returns matching fixture recipes via FTS.
-- [ ] Ranking stable.
-- [ ] GIN index present.
-- [ ] Resolver tests pass.
+- [x] Query “chicken tomatoes” returns matching fixture recipes via FTS.
+- [x] Ranking stable.
+- [x] GIN index present.
+- [x] Resolver tests pass.
+
+**Implementation notes (A.7, branch `feat/a7-semantic-search`):**
+- Postgres FTS only, as the status line says: no embeddings, no model download, no extension. `server/migrations/0005_recipe_search.sql` adds `recipes.search` (a `tsvector`: name at weight A, ingredient lines at weight B), kept current by triggers on `recipes` and `recipe_ingredients`, plus a GIN index `recipes_search_idx`.
+- Query: `searchRecipes(query: String!, limit: Int): [Recipe!]!`, signed-in users only, over their own saved recipes. `RecipeApi.searchSavedRecipes` uses `websearch_to_tsquery('english', ...)`, so every word is required and plurals match. Order: `ts_rank` descending, then name, then id, so ranking is stable. Limit defaults to 20 and is clamped to 1 to 50.
+- Fixture for "chicken tomatoes": `server/src/datasources/recipeSearch.test.ts` (PGlite); resolver tests in `server/src/schemas/resolvers/recipe/searchRecipes.test.ts`.
+- No client UI and no feature flag: the query is additive and unused until a client calls it. The existing client search is the keyword fallback.
+- Not done (outside the stated MVP): a client search box wired to the query, searching beyond a user's saved recipes or the static catalogue, typo tolerance, and the embeddings route.
 
 ## A.8 Serving Scaler with Automatic Quantity Adjustments
 **Acceptance criteria:**

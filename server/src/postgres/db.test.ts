@@ -21,7 +21,7 @@ describe('assertMigrated', () => {
   it('refuses an empty or behind schema, and passes a migrated one', async () => {
     const { db: client, close } = createTestDb()
     await expect(assertMigrated(client)).rejects.toThrow(
-      'Pending migrations: 0001_init.sql, 0002_firebase_uid.sql, 0003_cutover.sql (run npm run pg -- migrate)'
+      'Pending migrations: 0001_init.sql, 0002_firebase_uid.sql, 0003_cutover.sql, 0005_recipe_search.sql (run npm run pg -- migrate)'
     )
     const [first] = listMigrations()
     if (!first) throw new Error('no migrations')
