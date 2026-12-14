@@ -83,3 +83,19 @@ export type Operation<
 > = TypedDocumentNode<TData, TVariables>
 
 export type RecipeVariables = { input: RecipeInput }
+
+/** A.3: a household and its shared list. */
+export type Household = {
+  __typename: 'Household'
+  _id: string
+  inviteCode: string
+  memberCount: number
+}
+
+export type HouseholdItem = {
+  __typename: 'HouseholdItem'
+  _id: string
+  name: string
+  ingredientId: string | null
+  checked: boolean
+}

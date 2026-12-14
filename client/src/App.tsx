@@ -29,6 +29,7 @@ import { WarRoom } from './pages/WarRoom/WarRoom'
 import { DemoPage } from './pages/Demo/DemoPage'
 import { IdeasPage } from './pages/Ideas/IdeasPage'
 import { ProfilePage } from './pages/Profile/ProfilePage'
+import { HouseholdPage } from './pages/Household/HouseholdPage'
 
 import { FirstRun } from './pages/Welcome/FirstRun'
 import { Setup } from './pages/Welcome/Setup'
@@ -39,6 +40,7 @@ import { AuthProvider } from './utils/auth/AuthContext'
 import { firebaseIdToken } from './utils/auth/firebase'
 import { ExploreProvider } from './utils/explore/ExploreContext'
 import { GuestsProvider } from './utils/guests/GuestsContext'
+import { HOUSEHOLD_TYPE_POLICIES } from './utils/household/householdCache'
 
 import { changeTitle } from './utils/changeTitle'
 import { StoreProvider } from './utils/state/GlobalState'
@@ -80,7 +82,7 @@ const authLink = setContext(withAuthHeaders)
 const uri = graphqlEndpoint(APP_MODE, GRAPHQL_URL_OVERRIDE)
 const httpLink = createHttpLink({ uri })
 const link = authLink.concat(httpLink)
-const cache = new InMemoryCache()
+const cache = new InMemoryCache({ typePolicies: HOUSEHOLD_TYPE_POLICIES })
 const client = new ApolloClient({ link, cache })
 
 /** Old Saved links land on the page with the Saved filter on (#160). */
@@ -153,6 +155,10 @@ export const Ingre: FC = () => {
                       <Route
                         path="/profile"
                         element={<ProfilePage />}
+                      />
+                      <Route
+                        path="/household"
+                        element={<HouseholdPage />}
                       />
                       <Route
                         path="/saved"

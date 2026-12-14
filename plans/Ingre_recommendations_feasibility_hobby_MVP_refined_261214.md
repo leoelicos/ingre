@@ -78,13 +78,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. Pure polling.
 
 **Acceptance criteria:**
-- [ ] Shared list scoped by household_id (Supabase RLS).
-- [ ] Two clients see updates within 10 s via polling.
-- [ ] Optimistic updates with revert on error.
-- [ ] Invite via code or email (simple).
-- [ ] Server and client tests pass.
+- [x] Shared list scoped by household_id (Supabase RLS). (Scoped by household membership in the API's Postgres queries, with isolation tests; not Supabase and not Postgres row-level security. Open question.)
+- [x] Two clients see updates within 10 s via polling. (Polls every 5 s, tested with fake timers; not tried with two real devices.)
+- [x] Optimistic updates with revert on error.
+- [x] Invite via code or email (simple). (Code only; email is not built.)
+- [x] Server and client tests pass.
 
 **TDD:** Resolver/RLS isolation tests; client polling/optimistic test. Implement household table + membership + poll query.
+
+**Implementation notes (2026-12-14):** See `docs/HOUSEHOLD_LISTS.md`. Flag `household` (`?flags=household`); route `/household`, linked from Profile. Narrowest household model: one household per person, an 8-character invite code, no roles; migration `0004_households.sql`. Open questions: Supabase/RLS versus the repo's Postgres + Apollo, the fuller household model B.6/B.12 may want, invite by email, whether the recipe-built list should sync into it, polling cost. Verification commands: `cd server && npm test`; `cd client && npm test -- --testPathPatterns=household` (Jest 30 renamed the option).
 
 ## A.4 One-Tap Import from Social / Recipe Sites
 **Acceptance criteria:**

@@ -1,5 +1,7 @@
 import { gql } from '@apollo/client'
 import type {
+  Household,
+  HouseholdItem,
   Operation,
   RecipeVariables,
   SavedRecipe,
@@ -108,5 +110,73 @@ export const SAVE_RECIPE: Operation<
         }
       }
     }
+  }
+`
+
+/** A.3: start a household; you are its first member. */
+export const CREATE_HOUSEHOLD: Operation<{ createHousehold: Household }> = gql`
+  mutation CreateHousehold {
+    createHousehold {
+      _id
+      inviteCode
+      memberCount
+    }
+  }
+`
+
+/** A.3: join with an invite code. */
+export const JOIN_HOUSEHOLD: Operation<
+  { joinHousehold: Household },
+  { code: string }
+> = gql`
+  mutation JoinHousehold($code: String!) {
+    joinHousehold(code: $code) {
+      _id
+      inviteCode
+      memberCount
+    }
+  }
+`
+
+export const LEAVE_HOUSEHOLD: Operation<{ leaveHousehold: boolean }> = gql`
+  mutation LeaveHousehold {
+    leaveHousehold
+  }
+`
+
+export const ADD_HOUSEHOLD_ITEM: Operation<
+  { addHouseholdItem: HouseholdItem },
+  { name: string; ingredientId: string | null }
+> = gql`
+  mutation AddHouseholdItem($name: String!, $ingredientId: String) {
+    addHouseholdItem(name: $name, ingredientId: $ingredientId) {
+      _id
+      name
+      ingredientId
+      checked
+    }
+  }
+`
+
+export const SET_HOUSEHOLD_ITEM_CHECKED: Operation<
+  { setHouseholdItemChecked: HouseholdItem },
+  { itemId: string; checked: boolean }
+> = gql`
+  mutation SetHouseholdItemChecked($itemId: ID!, $checked: Boolean!) {
+    setHouseholdItemChecked(itemId: $itemId, checked: $checked) {
+      _id
+      name
+      ingredientId
+      checked
+    }
+  }
+`
+
+export const REMOVE_HOUSEHOLD_ITEM: Operation<
+  { removeHouseholdItem: boolean },
+  { itemId: string }
+> = gql`
+  mutation RemoveHouseholdItem($itemId: ID!) {
+    removeHouseholdItem(itemId: $itemId)
   }
 `

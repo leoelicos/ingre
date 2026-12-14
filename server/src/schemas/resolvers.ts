@@ -14,6 +14,16 @@ import { submitStorePurchase } from './resolvers/user/submitStorePurchase'
 import { saveRecipe } from './resolvers/recipe/saveRecipe'
 import { removeRecipe } from './resolvers/recipe/removeRecipe'
 import { login } from './resolvers/session/login'
+import {
+  addHouseholdItem,
+  createHousehold,
+  getHousehold,
+  getHouseholdItems,
+  joinHousehold,
+  leaveHousehold,
+  removeHouseholdItem,
+  setHouseholdItemChecked
+} from './resolvers/household/household'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -29,7 +39,9 @@ export const resolvers = {
     getUser,
     getRecipe,
     getNumSavedRecipes,
-    getSavedRecipes
+    getSavedRecipes,
+    getHousehold,
+    getHouseholdItems
   },
   Mutation: {
     addUser,
@@ -37,6 +49,12 @@ export const resolvers = {
     submitStorePurchase,
     saveRecipe,
     removeRecipe,
+    createHousehold,
+    joinHousehold,
+    leaveHousehold,
+    addHouseholdItem,
+    setHouseholdItemChecked,
+    removeHouseholdItem,
     login
   }
 }
