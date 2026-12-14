@@ -25,6 +25,13 @@ describe('feature flags (#208)', () => {
     expect(isEnabled('tiers', resolveFlags('', memory()))).toBe(false)
   })
 
+  it('cookmode (A.2) is a flag: off by default, on with ?flags=cookmode', () => {
+    expect(isEnabled('cookmode', resolveFlags('', memory()))).toBe(false)
+    expect(
+      isEnabled('cookmode', resolveFlags('?flags=cookmode', memory()))
+    ).toBe(true)
+  })
+
   it('parseFlags keeps the known flags and drops the rest', () => {
     expect(parseFlags(['tiers', 'nope', 3])).toEqual(['tiers'])
     expect(parseFlags('tiers')).toBeNull()
