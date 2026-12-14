@@ -3,6 +3,7 @@ import type { FC } from 'react'
 import { useEffect, useState } from 'react'
 import { Button } from 'react-aria-components'
 import { MOTION } from '../../components/Collapse'
+import { PRESS, useMicro } from '../../utils/motion/micro'
 
 /** What the FAB adds (#192): a recipe near the top, a pantry item once in Ingredients. */
 export type FabMode = 'recipe' | 'pantry'
@@ -51,6 +52,7 @@ export const Fab: FC<{ mode: FabMode; onPress: (mode: FabMode) => void }> = ({
   mode,
   onPress
 }) => {
+  const micro = useMicro()
   const t = useT()
   return (
     <Button
@@ -59,7 +61,7 @@ export const Fab: FC<{ mode: FabMode; onPress: (mode: FabMode) => void }> = ({
       aria-haspopup="dialog"
       aria-label={t(mode === 'pantry' ? 'fab.pantryLabel' : 'fab.recipeLabel')}
       onPress={() => onPress(mode)}
-      className={FAB}
+      className={micro ? FAB + ' ' + PRESS : FAB}
     >
       <span
         aria-hidden="true"
