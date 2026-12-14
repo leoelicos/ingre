@@ -412,9 +412,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.13 Household Sharing & Real-Time Lists
 **Acceptance criteria:**
-- [ ] Native client consumes Supabase/GraphQL shared list.
-- [ ] Polling updates visible.
-- [ ] Client query tests pass.
+- [ ] Native client consumes Supabase/GraphQL shared list. *(Swift requests and parsers for the A.3 GraphQL list are in `IngreCore/HouseholdList.swift`; no screen or network call yet, and the server is in open PR #329.)*
+- [ ] Polling updates visible. *(The 5 s poll interval and keep-last-list-on-failure rule exist; nothing polls on screen yet.)*
+- [ ] Client query tests pass. *(`HouseholdListTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.13): see the open questions in the PR.*
 
 ## C.14 Dynamic Type, VoiceOver & Accessibility
 **Acceptance criteria:**
