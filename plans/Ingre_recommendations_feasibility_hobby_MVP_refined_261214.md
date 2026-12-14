@@ -439,8 +439,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.18 Nutrition & Dietary Badges
 **Acceptance criteria:**
-- [ ] Badges render for tagged recipes.
-- [ ] Badge logic tests pass.
+- [ ] Badges render for tagged recipes. *(Only allergen badges ("Contains: milk"), from the catalogue's allergen tags, on picked recipes, behind `-IngreBadges YES`. Nutrition and diet badges are not built: see the PR's open questions. Not yet confirmed by the `native` CI.)*
+- [ ] Badge logic tests pass. *(`AllergenBadgeTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.18): see the open questions in the PR.*
 
 ## C.19 Onboarding Tailored to Mobile
 **Acceptance criteria:**

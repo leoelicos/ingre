@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.18: allergen badges on picked recipes, only with the `-IngreBadges YES` flag
+    var badgesOn = false
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -50,6 +52,17 @@ struct PhoneView: View {
                         if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
                     }
                     .frame(minHeight: 44)
+                    if badgesOn {
+                        let line = containsLine(recipeAllergens(
+                            ingredientIds: recipe.lines.filter { $0.quantity > 0 }.map(\.ingredientId),
+                            catalogue: catalogueIngredients
+                        ))
+                        if !line.isEmpty {
+                            Text(line)
+                                .font(.footnote)
+                                .accessibilityIdentifier("allergen-badge")
+                        }
+                    }
                     if opened.contains(recipe.id) {
                         HStack {
                             Text("Portions")
@@ -118,6 +131,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_BADGES
+private let badgesCompiledIn = true
+#else
+private let badgesCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -128,13 +147,15 @@ private let tiersCompiledIn = false
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.18: off by default; `-IngreBadges YES` or the INGRE_BADGES condition turns it on
+    private let badgesOn = badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, badgesOn: badgesOn)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
