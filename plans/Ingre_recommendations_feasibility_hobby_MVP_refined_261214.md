@@ -162,9 +162,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.14 Nutrition Insights and Dietary Filtering
 **Acceptance criteria:**
-- [ ] Filter by existing tags (vegetarian, etc.).
+- [x] Filter by existing tags (vegetarian, etc.).
 - [ ] Approximate nutrition from open data or static averages (with disclaimer).
-- [ ] Deterministic sum tests pass.
+- [x] Deterministic sum tests pass.
+
+**Implementation notes (PR `feat/a14-nutrition`):**
+- Diet filter: the repo already had diet locks (none, pescatarian, vegetarian, vegan) and FSANZ allergen tags from the profile (#224). Explore gets a "Diet" radio group in its Filter panel behind the `nutrition` flag, which adds a diet on top of the profile locks (the stricter wins) using the same `recipeLocked` rules. Code: `utils/diet/dietFilter.ts`, `RecipeFilterPanel`, `computeExploreData`.
+- Nutrition: `utils/nutrition/nutrition.ts` sums a per-100 g table over a recipe (grams via the shopping list's `toBase`/`convert`), gives total and per serving, and names every line it could not count. It holds no food figures and is not shown in the UI yet.
+- Data gap: the repo has no nutrition data (checked `catalogue/recipe_library`, `client/src/data`, the server). The "approximate nutrition" box stays unticked until the open question below is answered. Nothing was invented.
+- Open question: use USDA FoodData Central (public domain / CC0) per-100 g values mapped by hand to the catalogue's ingredient ids? Mapping each id is a judgement call, and the disclaimer wording and the nutrients shown (energy, protein, fat, carbs now) are product choices.
 
 ## A.15 Voice Commands for Search, Add, and Navigation
 **Acceptance criteria:**
