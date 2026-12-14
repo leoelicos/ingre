@@ -481,8 +481,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.4 Platform-Specific Strengths, Shared Core
 **Acceptance criteria:**
-- [ ] Matrix of desktop vs mobile strengths documented in brand guide.
-- [ ] Roadmap items tagged accordingly.
+- [ ] Matrix of desktop vs mobile strengths documented in brand guide. *(The matrix is in `docs/platforms.md`, built only from existing docs. Not in the brand guide: that is D.2, not on main yet. Not reviewed by Leo.)*
+- [ ] Roadmap items tagged accordingly. *(All 80 items have a tag in `docs/platforms.md`, checked by a test. The tag is just the plan section; whether it is the right one is Leo's call, so unticked.)*
+
+*Implementation note (D.4): see the open questions in the PR.*
 
 ## D.5 Shared Component & Icon Library
 **Acceptance criteria:**
