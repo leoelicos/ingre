@@ -636,5 +636,14 @@
     "previous": "前へ",
     "next": "次へ",
     "pageSize": "1ページの行数"
+  },
+  "ownerAnalytics": {
+    "title": "オーナー分析",
+    "local": "この端末のイベントログのみを集計します。どこにも送信されません。",
+    "event": "イベント",
+    "days7": "過去7日間",
+    "days30": "過去30日間",
+    "listsCreated": "作成したリスト",
+    "recipesViewed": "閲覧したレシピ"
   }
 }

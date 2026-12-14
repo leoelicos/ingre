@@ -201,10 +201,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. Simple Postgres/Supabase queries.
 
 **Acceptance criteria:**
-- [ ] Admin view shows counts (lists created, recipes viewed) for 7/30 days.
-- [ ] Aggregation tests pass.
-- [ ] Protected route.
-- [ ] No paid analytics.
+- [x] Admin view shows counts (lists created, recipes viewed) for 7/30 days.
+- [x] Aggregation tests pass.
+- [x] Protected route.
+- [x] No paid analytics.
+
+**Implementation notes (PR `feat/a20-owner-analytics`):**
+- Extends the local analytics log (#222, `utils/analytics/events.ts`), which stays on the device. No server analytics and no migration.
+- New `recipe_viewed` event, logged when a recipe is opened with "See recipe" in Explore. "Lists created" counts the existing `ticket_added` event (a recipe added to the list).
+- `utils/analytics/summary.ts`: `countSince` and `ownerSummary` give both counts for the last 7 and 30 days.
+- `/owner` (`pages/Admin/OwnerAnalytics.tsx`), behind the `analytics` flag (`?flags=analytics`): not found when the flag is off, redirected to `/login` when signed out, and a table of the counts when signed in.
+- There is no owner or admin role in the repo, so "protected" means signed in. The counts are only this device's log, not all users.
 
 ---
 
