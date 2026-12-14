@@ -17,6 +17,9 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.16: a short tap on add, only with the `-IngreHaptics YES` flag
+    var hapticsOn = false
+    private var haptics: HapticPlayer { HapticPlayer(enabled: hapticsOn, feedback: SystemHaptics()) }
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -83,6 +86,7 @@ struct PhoneView: View {
                     if !name.isEmpty {
                         extras.append(name)
                         extra = ""
+                        haptics.play(.added)
                     }
                 }
                 .frame(minHeight: 44)
@@ -112,11 +116,20 @@ struct PhoneView: View {
 
     private func recipeButtons(_ recipes: [CatalogRecipe]) -> some View {
         ForEach(recipes, id: \.id) { recipe in
-            Button(recipe.name) { memory = pickCatalogue(memory, recipe, catalogueNames) }
+            Button(recipe.name) {
+                memory = pickCatalogue(memory, recipe, catalogueNames)
+                haptics.play(.added)
+            }
                 .frame(minHeight: 44)
         }
     }
 }
+
+#if INGRE_HAPTICS
+private let hapticsCompiledIn = true
+#else
+private let hapticsCompiledIn = false
+#endif
 
 #if INGRE_TIERS
 private let tiersCompiledIn = true
@@ -128,13 +141,15 @@ private let tiersCompiledIn = false
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.16: off by default; `-IngreHaptics YES` or the INGRE_HAPTICS condition turns it on
+    private let hapticsOn = hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, hapticsOn: hapticsOn)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
