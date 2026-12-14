@@ -3,6 +3,11 @@
 <plist version="1.0">
 <dict>
 	<!-- Merged with the generated keys (GENERATE_INFOPLIST_FILE). Launch screen: the egg on the web page background. -->
+	<!-- C.20: the Handoff activity type for the recipe that is open (behind the handoff flag) -->
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>com.leoelicos.ingre.viewing-recipe</string>
+	</array>
 	<key>UILaunchScreen</key>
 	<dict>
 		<key>UIColorName</key>
