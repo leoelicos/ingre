@@ -418,9 +418,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.14 Dynamic Type, VoiceOver & Accessibility
 **Acceptance criteria:**
-- [ ] Dynamic Type supported.
-- [ ] VoiceOver labels present.
-- [ ] Xcode accessibility audit clean on key screens.
+- [ ] Dynamic Type supported. *(The phone page uses system text styles, and a UI test launches it at the largest accessibility size; not yet confirmed by the `native` CI.)*
+- [ ] VoiceOver labels present. *(Portions number and buttons now have a label and hints; the rest of the page already had text labels. Not yet confirmed by CI.)*
+- [ ] Xcode accessibility audit clean on key screens. *(`performAccessibilityAudit` runs on the phone page in `AccessibilityUITests`; not yet run, and it may find real issues. Other screens are not audited.)*
+
+*Implementation note (C.14): see the open questions in the PR.*
 
 ## C.15 Dark Mode & System Theming
 **Acceptance criteria:**
