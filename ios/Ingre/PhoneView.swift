@@ -17,6 +17,9 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
+    var appearanceOverride = false
+    @State private var appearance = AppearanceChoice.initial
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -90,9 +93,18 @@ struct PhoneView: View {
                 if let plans, let account {
                     PlansSection(model: plans, account: account)
                 }
+                if appearanceOverride {
+                    Text("Appearance").font(.title2).accessibilityAddTraits(.isHeader)
+                    Picker("Appearance", selection: $appearance) {
+                        ForEach(AppearanceChoice.allCases, id: \.self) { Text($0.label).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .frame(minHeight: 44)
+                }
             }
             .padding(16)
         }
+        .preferredColorScheme(colorScheme(appearance))
         .onAppear { open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false) }
     }
 
@@ -118,6 +130,21 @@ struct PhoneView: View {
     }
 }
 
+/// nil follows the system
+private func colorScheme(_ choice: AppearanceChoice) -> ColorScheme? {
+    switch choice.forcedScheme {
+    case .light: .light
+    case .dark: .dark
+    case nil: nil
+    }
+}
+
+#if INGRE_APPEARANCE
+private let appearanceCompiledIn = true
+#else
+private let appearanceCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -128,13 +155,18 @@ private let tiersCompiledIn = false
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.15: off by default; `-IngreAppearance YES` or the INGRE_APPEARANCE condition turns it on
+    private let appearanceOverride = appearanceOverrideEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: appearanceCompiledIn
+    )
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, appearanceOverride: appearanceOverride)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
