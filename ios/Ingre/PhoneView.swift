@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
+    var siri = false
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -93,7 +95,13 @@ struct PhoneView: View {
             }
             .padding(16)
         }
-        .onAppear { open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false) }
+        .onAppear {
+            open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
+            // C.9: show items added by shortcuts
+            if siri {
+                extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
+            }
+        }
     }
 
     @ViewBuilder private var exploreBody: some View {
@@ -118,6 +126,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_SIRI
+private let siriCompiledIn = true
+#else
+private let siriCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -127,6 +141,8 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
+    private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
@@ -134,7 +150,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
