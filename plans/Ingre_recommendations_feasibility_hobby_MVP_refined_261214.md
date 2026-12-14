@@ -327,9 +327,9 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## B.19 CI/CD Hardening and Preview Environments
 **Acceptance criteria:**
-- [ ] CI fails on lint/test failure.
-- [ ] Preview URL available on PR (Vercel).
-- [ ] Existing workflow green.
+- [x] CI fails on lint/test failure. *(Already true for the client: `.github/workflows/ci.yml` runs client typecheck, lint (`--max-warnings 0`), prettier, unit tests with 100% coverage, the build, server tests and e2e. This PR adds server typecheck, server lint (`--max-warnings 0`) and a server prettier check, which CI did not run before.)*
+- [x] Preview URL available on PR (Vercel). *(Already working: the Vercel GitHub integration posts a preview link on each PR, e.g. #361.)*
+- [ ] Existing workflow green. *(On main, CI was green on the latest commit (56f801ba). This PR's own CI run had not finished when the PR opened.)*
 
 ## B.20 Cost, Scaling, and Disaster-Recovery Plan
 **Acceptance criteria:**
