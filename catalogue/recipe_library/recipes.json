@@ -73008,7 +73008,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pain d'épices, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pain d'épices, https://en.wikipedia.org/wiki/Pain_d'%C3%A9pices. The dish's own page calls it a French cake.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pain d'épices, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pain d'épices, https://en.wikipedia.org/wiki/Pain_d'%C3%A9pices. The dish's own page calls it a French cake. Pass 119 (2026-12-15): The lead calls it a French spice cake. Cuisine stays French. Score stays 4. The name line already gives the French words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pain d'épices, https://en.wikipedia.org/wiki/Pain_d'%C3%A9pices. The dish's own page calls it a French cake.",
@@ -73050,15 +73050,17 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): The lead calls them traditional Christmas biscuits from Zürich, Switzerland. Cuisine stays Swiss. Score 3 to 4.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Tirggel, https://en.wikipedia.org/wiki/Tirggel"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Tirggel, https://en.wikipedia.org/wiki/Tirggel. The lead places the biscuits in Zürich, Switzerland. Score 4."
   },
   {
     "id": "khao-khluk-kapi",
     "name": "Khao khluk kapi",
-    "name_variations": [],
+    "name_variations": [
+      "khao kluk kapi"
+    ],
     "description": "Khao khluk kapi (Thai: ข้าวคลุกกะปิ, pronounced [kʰâːw kʰlúk kāpìʔ]; sometimes spelled as khao kluk kapi) is a flavorful dish in Thai cuisine that consists of the primary ingredients of fried rice mixed with shrimp paste, the latter of which is known as \"kapi\" in Thai. The dish is typically served with several side dishes or toppings, such as sliced cucumber, sliced shallot, onion or purple onion, deep-fried or fried shrimp, shredded or thinly sliced sour green mango,...",
     "cuisine": "Thai",
     "category": "Unspecified",
@@ -73080,10 +73082,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Khao khluk kapi, https://en.wikipedia.org/wiki/Khao_khluk_kapi. The dish's own page calls it a dish in Thai cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Khao khluk kapi, https://en.wikipedia.org/wiki/Khao_khluk_kapi. The dish's own page calls it a dish in Thai cuisine. Pass 119 (2026-12-15): The lead calls it a dish in Thai cuisine and says kapi is the shrimp paste. Cuisine stays Thai. Score stays 4. Name line added. Also spelled khao kluk kapi, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Khao khluk kapi, https://en.wikipedia.org/wiki/Khao_khluk_kapi. The dish's own page calls it a dish in Thai cuisine."
+    "authenticity_basis": "Wikipedia: Khao khluk kapi, https://en.wikipedia.org/wiki/Khao_khluk_kapi. The dish's own page calls it a dish in Thai cuisine.",
+    "name_line": "Kapi is shrimp paste."
   },
   {
     "id": "tom-yum",
@@ -73124,10 +73127,10 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Tom yam (tom-yam) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Tom yum, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Tom yam (tom-yam) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Tom yum, opened 2026-12-05. Pass 119 (2026-12-15): The lead says tom yum is a family of hot and sour Thai soups. The opened page is a family of soups. Cuisine stays Thai. Score 4 to 2. The name line already gives the Thai words and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tom yum, https://en.wikipedia.org/wiki/Tom_yum",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tom yum, https://en.wikipedia.org/wiki/Tom_yum. The lead says the name covers a family of soups. Score 2.",
     "name_line": "Thai. Tom is the boiling. Yam means mixed."
   },
   {
@@ -73168,7 +73171,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Kutia, opened 2026-12-05. Folded in Kutya (kutya) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Slavic not supported by Wikipedia: Kutia, https://en.wikipedia.org/wiki/Kutia, which says: the page names Belarusian, Lithuanian, Polish, Ukrainian and Russian cuisines; blanked. Rechecked 2026-12-05. Wikipedia: Kutia, https://en.wikipedia.org/wiki/Kutia. The dish's own page was opened. The page names Belarusian, Lithuanian, Polish, Ukrainian and Russian cuisines, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Kutia, opened 2026-12-05. Folded in Kutya (kutya) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Slavic not supported by Wikipedia: Kutia, https://en.wikipedia.org/wiki/Kutia, which says: the page names Belarusian, Lithuanian, Polish, Ukrainian and Russian cuisines; blanked. Rechecked 2026-12-05. Wikipedia: Kutia, https://en.wikipedia.org/wiki/Kutia. The dish's own page was opened. The page names Belarusian, Lithuanian, Polish, Ukrainian and Russian cuisines, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead names Belarusian, Lithuanian, Polish, Ukrainian and Russian tables. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Greek source and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kutia, https://en.wikipedia.org/wiki/Kutia. The dish's own page was opened. The page names Belarusian, Lithuanian, Polish, Ukrainian and Russian cuisines, so no single cuisine is stated and the score is 3.",
@@ -73199,7 +73202,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Kompot, an article on a different fruit drink. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Kompot, an article on a different fruit drink. It is not an article about this dish. Pass 119 (2026-12-15): The opened page is Kompot, boiled fruit in Europe and West Asia, not an article on uzvar. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is Kompot, an article on a different fruit drink. It is not an article about this dish."
@@ -73242,7 +73245,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Varenyky, https://en.wikipedia.org/wiki/Varenyky. The dish's own page calls them traditional Ukrainian dumplings. The folded record vareniki was marked Jewish. The page calls the dish Ukrainian. Folded in Vareniki (vareniki) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Varenyky, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Varenyky, https://en.wikipedia.org/wiki/Varenyky. The dish's own page calls them traditional Ukrainian dumplings. The folded record vareniki was marked Jewish. The page calls the dish Ukrainian. Folded in Vareniki (vareniki) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Varenyky, opened 2026-12-05. Pass 119 (2026-12-15): The lead calls them traditional Ukrainian dumplings. Cuisine stays Ukrainian. Score stays 4. The name line already gives the Ukrainian word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Varenyky, https://en.wikipedia.org/wiki/Varenyky. The dish's own page calls them traditional Ukrainian dumplings.",
@@ -73273,10 +73276,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): The opened page is Potato pancake, grated-potato pancakes in general, not deruny. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Potato pancake, https://en.wikipedia.org/wiki/Potato_pancake"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Potato pancake, https://en.wikipedia.org/wiki/Potato_pancake. The opened page is potato pancakes in general, not deruny. Score 2."
   },
   {
     "id": "makivnyk",
@@ -73314,17 +73317,17 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes books.google.com: https://books.google.com/books?id=DpggAAAAMAAJ&q=Poppy+seed+roll+ukraine+christmas"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes. The opened page is the Christmas list, not an article on makivnyk. Score 2."
   },
   {
     "id": "beef-wellington",
     "name": "Beef Wellington",
     "name_variations": [],
     "description": "(alternative main course)",
-    "cuisine": "Unspecified",
+    "cuisine": "British",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -73344,10 +73347,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Beef Wellington, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Beef Wellington, opened 2026-12-05. Pass 119 (2026-12-15): The lead calls it a classic British baked dish. Cuisine Unspecified to British, an existing label. Score 3 to 4. The name line already says the naming after the Duke is unclear and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Beef Wellington, https://en.wikipedia.org/wiki/Beef_Wellington",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Beef Wellington, https://en.wikipedia.org/wiki/Beef_Wellington. The lead calls it a classic British dish. Score 4.",
     "name_line": "Presumably named after the Duke of Wellington, but the precise origin of the name is unclear."
   },
   {
@@ -73386,10 +73389,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Devils on horseback, https://en.wikipedia.org/wiki/Devils_on_horseback, which says: its lead names no country; blanked. Rechecked 2026-12-05. Wikipedia: Devils on horseback, https://en.wikipedia.org/wiki/Devils_on_horseback. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Devils on horseback, https://en.wikipedia.org/wiki/Devils_on_horseback, which says: its lead names no country; blanked. Rechecked 2026-12-05. Wikipedia: Devils on horseback, https://en.wikipedia.org/wiki/Devils_on_horseback. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead describes the bacon-wrapped fruit and says the origin of the name is unclear. No country is stated. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Devils on horseback, https://en.wikipedia.org/wiki/Devils_on_horseback. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Devils on horseback, https://en.wikipedia.org/wiki/Devils_on_horseback. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "name_line": "The origin of the name is unclear."
   },
   {
     "id": "nut-roast",
@@ -73418,7 +73422,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Nut loaf (nut-loaf) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Nut loaf (nut-loaf) on 2026-12-05: the same dish on the same page. Pass 119 (2026-12-15): The lead ties the roast to a British Sunday dinner and also to Canadian and American tables. Several countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Nut roast, https://en.wikipedia.org/wiki/Nut_roast"
@@ -73427,7 +73431,8 @@
     "id": "pigs-in-blankets",
     "name": "Pigs in blankets",
     "name_variations": [
-      "Kilted sausages"
+      "Kilted sausages",
+      "kilted soldiers"
     ],
     "description": "Pigs in blankets (Chipolata sausages wrapped in bacon)",
     "cuisine": "Unspecified",
@@ -73450,7 +73455,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pigs in blankets, https://en.wikipedia.org/wiki/Pigs_in_blankets. The dish's own page was opened. It names the United Kingdom and Ireland, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kilted sausages (kilted-sausages) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pigs in blankets, https://en.wikipedia.org/wiki/Pigs_in_blankets. The dish's own page was opened. It names the United Kingdom and Ireland, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Kilted sausages (kilted-sausages) on 2026-12-05: the same dish on the same page. Pass 119 (2026-12-15): The lead says the bacon-wrapped sausages are served in the United Kingdom and Ireland. Two countries are named. Cuisine stays Unspecified. Score stays 3. Kilted sausages and kilted soldiers added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pigs in blankets, https://en.wikipedia.org/wiki/Pigs_in_blankets. The dish's own page was opened. It names the United Kingdom and Ireland, so the score is 3. The record's cuisine field is not stated alone by this page."
@@ -73480,7 +73485,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -73510,7 +73515,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): The lead describes the chocolate-topped cake and says the origin is thought to be Edwardian. It does not name one country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Tunis cake, https://en.wikipedia.org/wiki/Tunis_cake"
@@ -73551,10 +73556,10 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes nationaltrust.org.uk: https://www.nationaltrust.org.uk/stowe/recipes/twelfth-night-cake"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes. The opened page is the Christmas list, not an article on the cake. Score 2."
   },
   {
     "id": "yorkshire-christmas-pie",
@@ -73592,7 +73597,7 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): The lead describes a Yorkshire standing pie and does not say England. Cuisine stays British. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Yorkshire Christmas pie, https://en.wikipedia.org/wiki/Yorkshire_Christmas_pie"
@@ -73602,7 +73607,7 @@
     "name": "Hawaiian bread",
     "name_variations": [],
     "description": "Portuguese sweet bread refers to a group of enriched sweet breads or yeasted cakes originating from Portugal. Historically, these sweet breads were generally reserved for festive occasions such as Easter or Pentecost and were typically given as gifts. However, in contemporary times, many varieties are made and consumed year round. Outside of Portugal, Portuguese \"sweet bread\" translated as \"pão doce\" is often associated with Azorean \"massa sovada\" which are similar but...",
-    "cuisine": "Portuguese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -73633,10 +73638,10 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Portuguese sweet bread, an article on the Portuguese breads, which does not name Hawaiian bread. It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Portuguese sweet bread, an article on the Portuguese breads, which does not name Hawaiian bread. It is not an article about this dish. Pass 119 (2026-12-15): The opened page is Portuguese sweet bread, a group of festive breads from Portugal, not an article on Hawaiian bread. Cuisine was Portuguese. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Portuguese sweet bread, an article on the Portuguese breads, which does not name Hawaiian bread. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Portuguese sweet bread, https://en.wikipedia.org/wiki/Portuguese_sweet_bread. The opened page is Portuguese sweet bread, not Hawaiian bread. Score 2."
   },
   {
     "id": "oyster-stew",
@@ -73663,7 +73668,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): The lead says the stew is popular in the United States and in The Gambia. Two countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Oyster stew, https://en.wikipedia.org/wiki/Oyster_stew"
@@ -73673,7 +73678,7 @@
     "name": "Roast Beef",
     "name_variations": [],
     "description": "Roast beef is a dish of beef that is roasted, generally served as the main dish of a meal. In the Anglosphere, roast beef is one of the meats often served at Sunday lunch or dinner. Yorkshire pudding is a standard side dish. Sliced roast beef is also sold as a cold cut, and used as a sandwich filling. Leftover roast beef may be minced and made into hash. Roast beef is a characteristic national dish of England and holds cultural meaning for the English dating back to the...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -73693,16 +73698,20 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Roast beef, https://en.wikipedia.org/wiki/Roast_beef. The dish's own page calls it a characteristic national dish of England.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Roast beef, https://en.wikipedia.org/wiki/Roast_beef. The dish's own page calls it a characteristic national dish of England. Pass 119 (2026-12-15): The lead calls roast beef a national dish of England. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Roast beef, https://en.wikipedia.org/wiki/Roast_beef. The dish's own page calls it a characteristic national dish of England."
+    "authenticity_basis": "Wikipedia: Roast beef, https://en.wikipedia.org/wiki/Roast_beef. The lead calls it a national dish of England. Score 4."
   },
   {
     "id": "russian-tea-cake",
     "name": "Russian tea cake",
     "name_variations": [
-      "Russian tea cakes"
+      "Russian tea cakes",
+      "Mexican wedding cake",
+      "Mexican wedding cookie",
+      "snowball cookie",
+      "butterball"
     ],
     "description": "s",
     "cuisine": "Unspecified",
@@ -73736,7 +73745,7 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine cuisine of the United States not supported by Wikipedia: Russian tea cake, https://en.wikipedia.org/wiki/Russian_tea_cake, which says: it names the United States, Mexico and Russia in its names; blanked. Rechecked 2026-12-05. Wikipedia: Russian tea cake, https://en.wikipedia.org/wiki/Russian_tea_cake. The dish's own page was opened. It names the United States, Mexico and Russia in its names, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine cuisine of the United States not supported by Wikipedia: Russian tea cake, https://en.wikipedia.org/wiki/Russian_tea_cake, which says: it names the United States, Mexico and Russia in its names; blanked. Rechecked 2026-12-05. Wikipedia: Russian tea cake, https://en.wikipedia.org/wiki/Russian_tea_cake. The dish's own page was opened. It names the United States, Mexico and Russia in its names, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead lists Russian, Mexican and American names and says the pastry is often eaten at Christmas in the United States. No single origin is stated. Cuisine stays Unspecified. Score stays 3. Mexican wedding cake, Mexican wedding cookie, snowball cookie and butterball added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Russian tea cake, https://en.wikipedia.org/wiki/Russian_tea_cake. The dish's own page was opened. It names the United States, Mexico and Russia in its names, so no single cuisine is stated and the score is 3."
@@ -73746,7 +73755,7 @@
     "name": "Pan de jamón",
     "name_variations": [],
     "description": "ham-filled bread with olives and raisins and often sliced cheese",
-    "cuisine": "Venezuelan",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -73766,10 +73775,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pan de jamón, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pan de jamón, https://en.wikipedia.org/wiki/Pan_de_jam%C3%B3n. The dish's own page calls it a typical Venezuelan Christmas bread.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Pan de jamón, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Pan de jamón, https://en.wikipedia.org/wiki/Pan_de_jam%C3%B3n. The dish's own page calls it a typical Venezuelan Christmas bread. Pass 119 (2026-12-15): The lead calls it a Venezuelan Christmas bread and says it also became a Christmas tradition in Madeira. Two places are named. Cuisine was Venezuelan. Set to Unspecified. Score 4 to 3. The name line already gives the Spanish words and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pan de jamón, https://en.wikipedia.org/wiki/Pan_de_jam%C3%B3n. The dish's own page calls it a typical Venezuelan Christmas bread.",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Pan de jamón, https://en.wikipedia.org/wiki/Pan_de_jam%C3%B3n. The lead names Venezuela and Madeira, so the score is 3. Score 3.",
     "name_line": "Spanish for ham bread."
   },
   {
@@ -73797,7 +73806,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): The lead says the roast pork is common in Puerto Rico, the Dominican Republic, Cuba, Colombia, Venezuela and Ecuador. Several countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pernil, https://en.wikipedia.org/wiki/Pernil"
@@ -73827,7 +73836,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bò 7 món, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Bò 7 món, https://en.wikipedia.org/wiki/B%C3%B2_7_m%C3%B3n. The dish's own page calls it a set of beef dishes in Vietnamese cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bò 7 món, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Bò 7 món, https://en.wikipedia.org/wiki/B%C3%B2_7_m%C3%B3n. The dish's own page calls it a set of beef dishes in Vietnamese cuisine. Pass 119 (2026-12-15): The lead calls it a set of beef dishes in Vietnamese cuisine. Cuisine stays Vietnamese. Score stays 4. The name line already gives the Vietnamese words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bò 7 món, https://en.wikipedia.org/wiki/B%C3%B2_7_m%C3%B3n. The dish's own page calls it a set of beef dishes in Vietnamese cuisine.",
@@ -73869,10 +73878,11 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): The lead says the noodle dish originated in Southern Vietnam. Cuisine stays Vietnamese. Score 3 to 4. Name line added.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bún thịt nướng, https://en.wikipedia.org/wiki/B%C3%BAn_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng"
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Bún thịt nướng, https://en.wikipedia.org/wiki/B%C3%BAn_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng. The lead places the dish in Southern Vietnam. Score 4.",
+    "name_line": "Vietnamese for rice noodles with grilled meat."
   },
   {
     "id": "canh-chua",
@@ -73899,7 +73909,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Canh chua, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Canh chua, https://en.wikipedia.org/wiki/Canh_chua. The dish's own page calls it a Vietnamese sour soup of the Mekong Delta.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Canh chua, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Canh chua, https://en.wikipedia.org/wiki/Canh_chua. The dish's own page calls it a Vietnamese sour soup of the Mekong Delta. Pass 119 (2026-12-15): The lead calls it a Vietnamese sour soup of the Mekong Delta. Cuisine stays Vietnamese. Score stays 4. The name line already gives the Vietnamese words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Canh chua, https://en.wikipedia.org/wiki/Canh_chua. The dish's own page calls it a Vietnamese sour soup of the Mekong Delta.",
@@ -73908,7 +73918,9 @@
   {
     "id": "cha-gio",
     "name": "Chả giò",
-    "name_variations": [],
+    "name_variations": [
+      "fried spring roll"
+    ],
     "description": "Chả giò (Vietnamese: [ca˧ˀ˦˥ zɔ˨˩]), or nem rán (Vietnamese: [neʲm˧ ʐan˧˥]), also known as fried spring roll, is a popular dish in Vietnamese cuisine and usually served as an appetizer in Europe, North America, and Australia, where there are large communities of the Vietnamese diaspora. It is ground meat, usually pork, wrapped in rice paper and deep-fried.",
     "cuisine": "Vietnamese",
     "category": "Unspecified",
@@ -73941,7 +73953,7 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chả giò, https://en.wikipedia.org/wiki/Ch%E1%BA%A3_gi%C3%B2. The dish's own page calls it a popular dish in Vietnamese cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chả giò, https://en.wikipedia.org/wiki/Ch%E1%BA%A3_gi%C3%B2. The dish's own page calls it a popular dish in Vietnamese cuisine. Pass 119 (2026-12-15): The lead calls it a popular dish in Vietnamese cuisine. Cuisine stays Vietnamese. Score stays 4. Fried spring roll added to name_variations. Nem rán was not added: it is another record.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chả giò, https://en.wikipedia.org/wiki/Ch%E1%BA%A3_gi%C3%B2. The dish's own page calls it a popular dish in Vietnamese cuisine."
@@ -73971,7 +73983,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Chao, https://en.wikipedia.org/wiki/Chao. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. Wikipedia: Chao, https://en.wikipedia.org/wiki/Chao. The dish is named only on a list page, not in an article of its own. Pass 119 (2026-12-15): The opened page is a disambiguation. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Chao, https://en.wikipedia.org/wiki/Chao. The dish is named only on a list page, not in an article of its own."
@@ -74001,7 +74013,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -74031,7 +74043,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Christmas dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 119 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Christmas dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Christmas dishes, https://en.wikipedia.org/wiki/List_of_Christmas_dishes"
@@ -74061,7 +74073,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own. Pass 119 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of African dishes. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: List of African dishes, https://en.wikipedia.org/wiki/List_of_African_dishes. The dish is named only on a list page, not in an article of its own."
@@ -74093,7 +74105,7 @@
         "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Afang soup, https://en.wikipedia.org/wiki/Afang_soup. The dish's own page calls it a vegetable soup of the Ibibio people of Akwa Ibom State, Nigeria. The cited Afang page was a disambiguation page and was dropped.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Afang soup, https://en.wikipedia.org/wiki/Afang_soup. The dish's own page calls it a vegetable soup of the Ibibio people of Akwa Ibom State, Nigeria. The cited Afang page was a disambiguation page and was dropped. Pass 119 (2026-12-15): The lead calls it a vegetable soup of the Ibibio and Efik people in Nigeria. Cuisine stays Nigerian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Afang soup, https://en.wikipedia.org/wiki/Afang_soup. The dish's own page calls it a vegetable soup of the Ibibio people of Akwa Ibom State, Nigeria. The cited Afang page was a disambiguation page and was dropped."
@@ -74123,7 +74135,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Akara, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Akara, https://en.wikipedia.org/wiki/Akara, which says: it says it originated in Yorubaland and names Nigeria, Brazil and West Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Akara, https://en.wikipedia.org/wiki/Akara. The dish's own page was opened. It says it originated in Yorubaland and names Nigeria, Brazil and West Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Akara, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Akara, https://en.wikipedia.org/wiki/Akara, which says: it says it originated in Yorubaland and names Nigeria, Brazil and West Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Akara, https://en.wikipedia.org/wiki/Akara. The dish's own page was opened. It says it originated in Yorubaland and names Nigeria, Brazil and West Africa, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the fritter originated in Yorubaland, in Nigeria, Benin and Togo. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Yoruba word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Akara, https://en.wikipedia.org/wiki/Akara. The dish's own page was opened. It says it originated in Yorubaland and names Nigeria, Brazil and West Africa, so no single cuisine is stated and the score is 3.",
@@ -74154,7 +74166,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain, which is the general Fried plantain page, which names many regions, not an article about this dish; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is the general Fried plantain page, which names many regions (Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain). It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain, which is the general Fried plantain page, which names many regions, not an article about this dish; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is the general Fried plantain page, which names many regions (Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain). It is not an article about this dish. Pass 119 (2026-12-15): The opened page is Fried plantain, a snack of many regions. Alloco is not the subject of the page. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is the general Fried plantain page, which names many regions (Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain). It is not an article about this dish."
@@ -74162,7 +74174,9 @@
   {
     "id": "amala",
     "name": "Amala",
-    "name_variations": [],
+    "name_variations": [
+      "èlùbọ́"
+    ],
     "description": "A Yoruba Yam flour mold/\"Okele\", served with a variety of soups",
     "cuisine": "Nigerian",
     "category": "Unspecified",
@@ -74184,7 +74198,7 @@
         "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Amala (food), https://en.wikipedia.org/wiki/Amala_(food). The dish's own page says it originates from the Yoruba of southwestern Nigeria. The cited Amala page was a disambiguation page and was dropped.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Amala (food), https://en.wikipedia.org/wiki/Amala_(food). The dish's own page says it originates from the Yoruba of southwestern Nigeria. The cited Amala page was a disambiguation page and was dropped. Pass 119 (2026-12-15): The lead calls it a swallow from the Yoruba of southwestern Nigeria. Cuisine stays Nigerian. Score stays 4. Also called èlùbọ́, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Amala (food), https://en.wikipedia.org/wiki/Amala_(food). The dish's own page says it originates from the Yoruba of southwestern Nigeria. The cited Amala page was a disambiguation page and was dropped."
@@ -74225,7 +74239,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Asida, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Asida, https://en.wikipedia.org/wiki/Asida, which says: it calls it a common dish in the Arab world and names several countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Asida, https://en.wikipedia.org/wiki/Asida. The dish's own page was opened. It calls it a common dish in the Arab world and names several countries, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Asida, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Asida, https://en.wikipedia.org/wiki/Asida, which says: it calls it a common dish in the Arab world and names several countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Asida, https://en.wikipedia.org/wiki/Asida. The dish's own page was opened. It calls it a common dish in the Arab world and names several countries, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the dough is eaten across the Arab world and names Sudan, Morocco, Libya, Algeria, Tunisia, Yemen, Ethiopia and Eritrea. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Arabic root and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Asida, https://en.wikipedia.org/wiki/Asida. The dish's own page was opened. It calls it a common dish in the Arab world and names several countries, so no single cuisine is stated and the score is 3.",
@@ -74256,7 +74270,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Babute, https://en.wikipedia.org/wiki/Babute, which says: it calls it an African dish from the Babute region of the Congo and compares it to South African bobotie; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Babute, https://en.wikipedia.org/wiki/Babute. The dish's own page was opened. It calls it an African dish from the Babute region of the Congo and compares it to South African bobotie, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Babute, https://en.wikipedia.org/wiki/Babute, which says: it calls it an African dish from the Babute region of the Congo and compares it to South African bobotie; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Babute, https://en.wikipedia.org/wiki/Babute. The dish's own page was opened. It calls it an African dish from the Babute region of the Congo and compares it to South African bobotie, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it a meatloaf from the Babute region of the Congo. Congo is not a label. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Babute, https://en.wikipedia.org/wiki/Babute. The dish's own page was opened. It calls it an African dish from the Babute region of the Congo and compares it to South African bobotie, so no single cuisine is stated and the score is 3."
@@ -74286,7 +74300,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bariis iskukaris, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Bariis iskukaris, https://en.wikipedia.org/wiki/Bariis_iskukaris. The dish's own page calls it a traditional rice dish of Somali cuisine. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bariis iskukaris, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Bariis iskukaris, https://en.wikipedia.org/wiki/Bariis_iskukaris. The dish's own page calls it a traditional rice dish of Somali cuisine. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional rice dish of Somali cuisine. Cuisine stays Somali. Score stays 4. The name line already gives the Somali words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bariis iskukaris, https://en.wikipedia.org/wiki/Bariis_iskukaris. The dish's own page calls it a traditional rice dish of Somali cuisine. The stored cuisine was African.",
@@ -74317,7 +74331,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Bichak, https://en.wikipedia.org/wiki/Bichak, which says: it names Central Asian cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bichak, https://en.wikipedia.org/wiki/Bichak. The dish's own page was opened. It names Central Asian cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Bichak, https://en.wikipedia.org/wiki/Bichak, which says: it names Central Asian cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bichak, https://en.wikipedia.org/wiki/Bichak. The dish's own page was opened. It names Central Asian cuisine, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead names Uzbek, Tajik, Afghan, Middle Eastern and Moroccan tables, and a Jewish holiday use. Several places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bichak, https://en.wikipedia.org/wiki/Bichak. The dish's own page was opened. It names Central Asian cuisine, so no single cuisine is stated and the score is 3."
@@ -74347,15 +74361,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Biltong, https://en.wikipedia.org/wiki/Biltong, which says: it says it originated in Southern Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Biltong, https://en.wikipedia.org/wiki/Biltong. The dish's own page was opened. It says it originated in Southern Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Biltong, https://en.wikipedia.org/wiki/Biltong, which says: it says it originated in Southern Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Biltong, https://en.wikipedia.org/wiki/Biltong. The dish's own page was opened. It says it originated in Southern Africa, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the dried meat originated in Southern Africa and does not name one country. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Biltong, https://en.wikipedia.org/wiki/Biltong. The dish's own page was opened. It says it originated in Southern Africa, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Biltong, https://en.wikipedia.org/wiki/Biltong. The dish's own page was opened. It says it originated in Southern Africa, so no single cuisine is stated and the score is 3.",
+    "name_line": "Afrikaans bil, buttock, and tong, strip or tongue."
   },
   {
     "id": "braaibroodjie",
     "name": "Braaibroodjie",
-    "name_variations": [],
+    "name_variations": [
+      "Kaapse broodjie"
+    ],
     "description": "This is a popular South African variant of a toasted sandwich, where the sandwich is grilled (braaied) over an open charcoal or wood flame instead of in an electric sandwich toaster. The name translates directly as \"grilled-sandwich\"",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -74377,7 +74394,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Braaibroodjie, https://en.wikipedia.org/wiki/Braaibroodjie, which says: it names South African and Namibian cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Braaibroodjie, https://en.wikipedia.org/wiki/Braaibroodjie. The dish's own page was opened. It names South African and Namibian cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Braaibroodjie, https://en.wikipedia.org/wiki/Braaibroodjie, which says: it names South African and Namibian cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Braaibroodjie, https://en.wikipedia.org/wiki/Braaibroodjie. The dish's own page was opened. It names South African and Namibian cuisine, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the toasted sandwich is found in South African and Namibian cuisine. Two countries are named. Cuisine stays Unspecified. Score stays 3. Also called Kaapse broodjie, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Braaibroodjie, https://en.wikipedia.org/wiki/Braaibroodjie. The dish's own page was opened. It names South African and Namibian cuisine, so no single cuisine is stated and the score is 3."
@@ -74386,7 +74403,8 @@
     "id": "brik",
     "name": "Brik",
     "name_variations": [
-      "Brik (pieróg)"
+      "Brik (pieróg)",
+      "burek"
     ],
     "description": "Stuffed pastry",
     "cuisine": "Unspecified",
@@ -74420,7 +74438,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Brik, https://en.wikipedia.org/wiki/Brik, which says: it calls it the North African version of börek; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Brik, https://en.wikipedia.org/wiki/Brik. The dish's own page was opened. It calls it the North African version of börek, so no single cuisine is stated and the score is 3. Audited 2026-12-05 (pass 43b audit): folded in Brik (pieróg) (brik-pierog): page calls brik a speciality of Tunisian cuisine.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Brik, https://en.wikipedia.org/wiki/Brik, which says: it calls it the North African version of börek; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Brik, https://en.wikipedia.org/wiki/Brik. The dish's own page was opened. It calls it the North African version of börek, so no single cuisine is stated and the score is 3. Audited 2026-12-05 (pass 43b audit): folded in Brik (pieróg) (brik-pierog): page calls brik a speciality of Tunisian cuisine. Pass 119 (2026-12-15): The lead calls it the North African version of börek and does not name one country. Cuisine stays Unspecified. Score stays 3. Also called burek, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Brik, https://en.wikipedia.org/wiki/Brik. The dish's own page was opened. It calls it the North African version of börek, so no single cuisine is stated and the score is 3."
@@ -74428,7 +74446,10 @@
   {
     "id": "briouat",
     "name": "Briouat",
-    "name_variations": [],
+    "name_variations": [
+      "brioua",
+      "briwa"
+    ],
     "description": "Sweet puff pastry",
     "cuisine": "Moroccan",
     "category": "Unspecified",
@@ -74450,7 +74471,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Briouat, https://en.wikipedia.org/wiki/Briouat. The dish's own page calls it part of Moroccan cuisine. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Briouat, https://en.wikipedia.org/wiki/Briouat. The dish's own page calls it part of Moroccan cuisine. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a turnover of Moroccan cuisine. Cuisine stays Moroccan. Score stays 4. Brioua and briwa added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Briouat, https://en.wikipedia.org/wiki/Briouat. The dish's own page calls it part of Moroccan cuisine. The stored cuisine was African."
@@ -74458,7 +74479,9 @@
   {
     "id": "cachupa",
     "name": "Cachupa",
-    "name_variations": [],
+    "name_variations": [
+      "Katxupa"
+    ],
     "description": "Cape Verde, São Tomé and Príncipe",
     "cuisine": "Cape Verdean",
     "category": "Unspecified",
@@ -74480,7 +74503,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Cachupa, https://en.wikipedia.org/wiki/Cachupa. The dish's own page calls it a dish from the Cape Verde islands. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Cachupa, https://en.wikipedia.org/wiki/Cachupa. The dish's own page calls it a dish from the Cape Verde islands. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it the national dish of the Cape Verde islands. Cuisine stays Cape Verdean. Score stays 4. Also called Katxupa, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cachupa, https://en.wikipedia.org/wiki/Cachupa. The dish's own page calls it a dish from the Cape Verde islands. The stored cuisine was African."
@@ -74510,7 +74533,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Calulu, https://en.wikipedia.org/wiki/Calulu, which says: it names Angola and São Tomé and Príncipe; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Calulu, https://en.wikipedia.org/wiki/Calulu. The dish's own page was opened. It names Angola and São Tomé and Príncipe, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Calulu, https://en.wikipedia.org/wiki/Calulu, which says: it names Angola and São Tomé and Príncipe; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Calulu, https://en.wikipedia.org/wiki/Calulu. The dish's own page was opened. It names Angola and São Tomé and Príncipe, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the dish is typical of Angola and of São Tomé and Príncipe. Two countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Calulu, https://en.wikipedia.org/wiki/Calulu. The dish's own page was opened. It names Angola and São Tomé and Príncipe, so no single cuisine is stated and the score is 3."
@@ -74518,7 +74541,9 @@
   {
     "id": "chakhchoukha",
     "name": "Chakhchoukha",
-    "name_variations": [],
+    "name_variations": [
+      "chekhechoukha"
+    ],
     "description": "A stew of lamb, spices, tomatoes, and flatbread",
     "cuisine": "Algerian",
     "category": "Unspecified",
@@ -74540,7 +74565,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Chakhchoukha, https://en.wikipedia.org/wiki/Chakhchoukha. The dish's own page calls it a traditional Algerian dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Chakhchoukha, https://en.wikipedia.org/wiki/Chakhchoukha. The dish's own page calls it a traditional Algerian dish. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional Algerian dish. Cuisine stays Algerian. Score stays 4. Also spelled chekhechoukha, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chakhchoukha, https://en.wikipedia.org/wiki/Chakhchoukha. The dish's own page calls it a traditional Algerian dish. The stored cuisine was African."
@@ -74570,7 +74595,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Cocada amarela, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Cocada amarela, https://en.wikipedia.org/wiki/Cocada_amarela. The dish's own page calls it a traditional Angolan dessert. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Cocada amarela, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Cocada amarela, https://en.wikipedia.org/wiki/Cocada_amarela. The dish's own page calls it a traditional Angolan dessert. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional Angolan dessert. Cuisine stays Angolan. Score stays 4. The name line already gives the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cocada amarela, https://en.wikipedia.org/wiki/Cocada_amarela. The dish's own page calls it a traditional Angolan dessert. The stored cuisine was African.",
@@ -74601,7 +74626,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dabo kolo, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Dabo kolo, https://en.wikipedia.org/wiki/Dabo_kolo, which says: it calls it an Ethiopian and Eritrean snack; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dabo kolo, https://en.wikipedia.org/wiki/Dabo_kolo. The dish's own page was opened. It calls it an Ethiopian and Eritrean snack, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dabo kolo, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Dabo kolo, https://en.wikipedia.org/wiki/Dabo_kolo, which says: it calls it an Ethiopian and Eritrean snack; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dabo kolo, https://en.wikipedia.org/wiki/Dabo_kolo. The dish's own page was opened. It calls it an Ethiopian and Eritrean snack, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it an Ethiopian and Eritrean snack. Two countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Amharic words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Dabo kolo, https://en.wikipedia.org/wiki/Dabo_kolo. The dish's own page was opened. It calls it an Ethiopian and Eritrean snack, so no single cuisine is stated and the score is 3.",
@@ -74610,7 +74635,9 @@
   {
     "id": "dambou",
     "name": "Dambou",
-    "name_variations": [],
+    "name_variations": [
+      "dambu"
+    ],
     "description": "A semolina (or other grain) dish prepared with moringa leaves. Eaten at any time, but especially at outdoorings and weddings",
     "cuisine": "Nigerien",
     "category": "Unspecified",
@@ -74632,7 +74659,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Dambou, https://en.wikipedia.org/wiki/Dambou. The dish's own page calls it a dish native to the Zarma and Songhai of southwestern Niger. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Dambou, https://en.wikipedia.org/wiki/Dambou. The dish's own page calls it a dish native to the Zarma and Songhai of southwestern Niger. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a dish of the Zarma and Songhai of southwestern Niger. A later presence in Benin is not a second origin. Cuisine stays Nigerien. Score stays 4. Also called dambu, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Dambou, https://en.wikipedia.org/wiki/Dambou. The dish's own page calls it a dish native to the Zarma and Songhai of southwestern Niger. The stored cuisine was African."
@@ -74662,10 +74689,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Delele, https://en.wikipedia.org/wiki/Delele, which says: it names Zimbabwe, Zambia, Botswana and South Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Delele, https://en.wikipedia.org/wiki/Delele. The dish's own page was opened. It names Zimbabwe, Zambia, Botswana and South Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Delele, https://en.wikipedia.org/wiki/Delele, which says: it names Zimbabwe, Zambia, Botswana and South Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Delele, https://en.wikipedia.org/wiki/Delele. The dish's own page was opened. It names Zimbabwe, Zambia, Botswana and South Africa, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead names Zimbabwe, Zambia, Botswana and northern South Africa. Several countries are named. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Delele, https://en.wikipedia.org/wiki/Delele. The dish's own page was opened. It names Zimbabwe, Zambia, Botswana and South Africa, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Delele, https://en.wikipedia.org/wiki/Delele. The dish's own page was opened. It names Zimbabwe, Zambia, Botswana and South Africa, so no single cuisine is stated and the score is 3.",
+    "name_line": "The English word for the plant is okra."
   },
   {
     "id": "draw-soup",
@@ -74692,16 +74720,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Draw soup, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Draw soup, https://en.wikipedia.org/wiki/Draw_soup. The dish's own page names it for soups in parts of Nigeria. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Draw soup, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Draw soup, https://en.wikipedia.org/wiki/Draw_soup. The dish's own page names it for soups in parts of Nigeria. The stored cuisine was African. Pass 119 (2026-12-15): The lead says draw soup is the name of some Nigerian soups made from okra, ogbono or ewedu. The opened page is a category of soups. Cuisine stays Nigerian. Score 4 to 2. The name line already explains the word and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Draw soup, https://en.wikipedia.org/wiki/Draw_soup. The dish's own page names it for soups in parts of Nigeria. The stored cuisine was African.",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Draw soup, https://en.wikipedia.org/wiki/Draw_soup. The lead says the name covers some soups, not one dish. Score 2.",
     "name_line": "From the thick broth, which draws out of the bowl as it is eaten."
   },
   {
     "id": "eba",
     "name": "Eba",
-    "name_variations": [],
+    "name_variations": [
+      "Ebe",
+      "Pinon"
+    ],
     "description": "A cooked Yoruba named starchy vegetable food made from dried grated cassava (manioc) flour, commonly known as garri",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -74723,15 +74754,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Eba, https://en.wikipedia.org/wiki/Eba, which says: it names Nigeria, Togo and Benin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Eba, https://en.wikipedia.org/wiki/Eba. The dish's own page was opened. It names Nigeria, Togo and Benin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Eba, https://en.wikipedia.org/wiki/Eba, which says: it names Nigeria, Togo and Benin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Eba, https://en.wikipedia.org/wiki/Eba. The dish's own page was opened. It names Nigeria, Togo and Benin, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the swallow is from Nigeria, Togo and Benin. Several countries are named. Cuisine stays Unspecified. Score stays 3. Name line added. Also known as Ebe and Pinon, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Eba, https://en.wikipedia.org/wiki/Eba. The dish's own page was opened. It names Nigeria, Togo and Benin, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Eba, https://en.wikipedia.org/wiki/Eba. The dish's own page was opened. It names Nigeria, Togo and Benin, so no single cuisine is stated and the score is 3.",
+    "name_line": "The term originates from Yoruba."
   },
   {
     "id": "echicha",
     "name": "Echicha",
-    "name_variations": [],
+    "name_variations": [
+      "Achicha"
+    ],
     "description": "Cassava, pigeon pea, and palm oil",
     "cuisine": "Nigerian",
     "category": "Unspecified",
@@ -74753,7 +74787,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Echicha, https://en.wikipedia.org/wiki/Echicha. The dish's own page calls it a dish native to the Igbo part of Nigeria. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Echicha, https://en.wikipedia.org/wiki/Echicha. The dish's own page calls it a dish native to the Igbo part of Nigeria. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a dish of the Igbo part of Nigeria. Cuisine stays Nigerian. Score stays 4. Also called Achicha, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Echicha, https://en.wikipedia.org/wiki/Echicha. The dish's own page calls it a dish native to the Igbo part of Nigeria. The stored cuisine was African."
@@ -74783,7 +74817,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Edikang ikong, https://en.wikipedia.org/wiki/Edikang_ikong. The dish's own page says it originated among the Efik and Ibibio peoples in Nigeria. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Edikang ikong, https://en.wikipedia.org/wiki/Edikang_ikong. The dish's own page says it originated among the Efik and Ibibio peoples in Nigeria. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a vegetable soup of the Efik and Ibibio people in Nigeria. Cuisine stays Nigerian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Edikang ikong, https://en.wikipedia.org/wiki/Edikang_ikong. The dish's own page says it originated among the Efik and Ibibio peoples in Nigeria. The stored cuisine was African."
@@ -74813,7 +74847,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Efo riro, https://en.wikipedia.org/wiki/Efo_riro. The dish's own page calls it a native food of the Yoruba of South West Nigeria. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Efo riro, https://en.wikipedia.org/wiki/Efo_riro. The dish's own page calls it a native food of the Yoruba of South West Nigeria. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a vegetable soup of the Yoruba of southwestern Nigeria. Cuisine stays Nigerian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Efo riro, https://en.wikipedia.org/wiki/Efo_riro. The dish's own page calls it a native food of the Yoruba of South West Nigeria. The stored cuisine was African.",
@@ -74823,7 +74857,11 @@
   {
     "id": "ekwang",
     "name": "Ekwang",
-    "name_variations": [],
+    "name_variations": [
+      "Ekpang Nkukwo",
+      "Ekpang",
+      "Ekwang Coco"
+    ],
     "description": "A dish of grated cocoyams wrapped in cocoyam leaves and cooked in a spicy stew",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -74845,7 +74883,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Ekwang, https://en.wikipedia.org/wiki/Ekwang, which says: it calls it a Cameroonian and Nigerian dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ekwang, https://en.wikipedia.org/wiki/Ekwang. The dish's own page was opened. It calls it a Cameroonian and Nigerian dish, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Ekwang, https://en.wikipedia.org/wiki/Ekwang, which says: it calls it a Cameroonian and Nigerian dish; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Ekwang, https://en.wikipedia.org/wiki/Ekwang. The dish's own page was opened. It calls it a Cameroonian and Nigerian dish, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it a Cameroonian and Nigerian dish. Two countries are named. Cuisine stays Unspecified. Score stays 3. Ekpang Nkukwo, Ekpang and Ekwang Coco added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Ekwang, https://en.wikipedia.org/wiki/Ekwang. The dish's own page was opened. It calls it a Cameroonian and Nigerian dish, so no single cuisine is stated and the score is 3."
@@ -74875,7 +74913,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fesikh, https://en.wikipedia.org/wiki/Fesikh. The dish's own page calls it a traditional Egyptian dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fesikh, https://en.wikipedia.org/wiki/Fesikh. The dish's own page calls it a traditional Egyptian dish. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional Egyptian dish of the spring festival. Cuisine stays Egyptian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fesikh, https://en.wikipedia.org/wiki/Fesikh. The dish's own page calls it a traditional Egyptian dish. The stored cuisine was African."
@@ -74883,7 +74921,9 @@
   {
     "id": "fio-fio",
     "name": "Fio Fio",
-    "name_variations": [],
+    "name_variations": [
+      "Agbugbu"
+    ],
     "description": "An Igbo soup made from piguean pea and Achi",
     "cuisine": "Nigerian",
     "category": "Unspecified",
@@ -74905,7 +74945,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fio Fio, https://en.wikipedia.org/wiki/Fio_Fio. The dish's own page calls it an Igbo delicacy of south-eastern Nigeria. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Fio Fio, https://en.wikipedia.org/wiki/Fio_Fio. The dish's own page calls it an Igbo delicacy of south-eastern Nigeria. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it an Igbo dish of southeastern Nigeria. Cuisine stays Nigerian. Score stays 4. Also called Agbugbu, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fio Fio, https://en.wikipedia.org/wiki/Fio_Fio. The dish's own page calls it an Igbo delicacy of south-eastern Nigeria. The stored cuisine was African."
@@ -74913,7 +74953,10 @@
   {
     "id": "fit-fit",
     "name": "Fit-fit",
-    "name_variations": [],
+    "name_variations": [
+      "fir-fir",
+      "chechebsaa"
+    ],
     "description": "An Eritrean and Ethiopian food typically served for breakfast (though it can be served with other meals)",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -74935,7 +74978,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Fit-fit, https://en.wikipedia.org/wiki/Fit-fit, which says: it calls it an Ethiopian and Eritrean food; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fit-fit, https://en.wikipedia.org/wiki/Fit-fit. The dish's own page was opened. It calls it an Ethiopian and Eritrean food, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Fit-fit, https://en.wikipedia.org/wiki/Fit-fit, which says: it calls it an Ethiopian and Eritrean food; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Fit-fit, https://en.wikipedia.org/wiki/Fit-fit. The dish's own page was opened. It calls it an Ethiopian and Eritrean food, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it an Ethiopian and Eritrean breakfast. Two countries are named. Cuisine stays Unspecified. Score stays 3. Also called fir-fir and chechebsaa, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Fit-fit, https://en.wikipedia.org/wiki/Fit-fit. The dish's own page was opened. It calls it an Ethiopian and Eritrean food, so no single cuisine is stated and the score is 3."
@@ -74965,7 +75008,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Frejon, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Frejon, https://en.wikipedia.org/wiki/Frejon, which says: it names Christians across the world and several countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Frejon, https://en.wikipedia.org/wiki/Frejon. The dish's own page was opened. It names Christians across the world and several countries, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Frejon, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Frejon, https://en.wikipedia.org/wiki/Frejon, which says: it names Christians across the world and several countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Frejon, https://en.wikipedia.org/wiki/Frejon. The dish's own page was opened. It names Christians across the world and several countries, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the bean soup is eaten in Brazil, Nigeria and Sierra Leone. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Portuguese word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Frejon, https://en.wikipedia.org/wiki/Frejon. The dish's own page was opened. It names Christians across the world and several countries, so no single cuisine is stated and the score is 3.",
@@ -74996,7 +75039,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Frikkadel, https://en.wikipedia.org/wiki/Frikkadel. The dish's own page calls it a traditional Afrikaner dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Frikkadel, https://en.wikipedia.org/wiki/Frikkadel. The dish's own page calls it a traditional Afrikaner dish. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional Afrikaner dish, also popular in Sri Lanka by way of the Burghers. The origin named is South African. Cuisine stays South African. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Frikkadel, https://en.wikipedia.org/wiki/Frikkadel. The dish's own page calls it a traditional Afrikaner dish. The stored cuisine was African."
@@ -75004,7 +75047,9 @@
   {
     "id": "ful-medames",
     "name": "Ful medames",
-    "name_variations": [],
+    "name_variations": [
+      "foule mudammes"
+    ],
     "description": "Mashed fava beans with olive oil, chopped parsley, onion, garlic, and lemon juice",
     "cuisine": "Egyptian",
     "category": "Unspecified",
@@ -75026,7 +75071,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ful medames, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ful medames, https://en.wikipedia.org/wiki/Ful_medames. The dish's own page calls it an Egyptian dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ful medames, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ful medames, https://en.wikipedia.org/wiki/Ful_medames. The dish's own page calls it an Egyptian dish. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a staple of Egypt and a national dish. Cuisine stays Egyptian. Score stays 4. The name line already gives the Arabic words and stays. Also spelled foule mudammes, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ful medames, https://en.wikipedia.org/wiki/Ful_medames. The dish's own page calls it an Egyptian dish. The stored cuisine was African.",
@@ -75035,7 +75080,9 @@
   {
     "id": "funkaso",
     "name": "Funkaso",
-    "name_variations": [],
+    "name_variations": [
+      "Pinkaso"
+    ],
     "description": "A Nigerian dish of millet pancakes containing millet, butter and sugar",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75057,7 +75104,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Funkaso, https://en.wikipedia.org/wiki/Funkaso, which says: it calls it a Hausa dumpling and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Funkaso, https://en.wikipedia.org/wiki/Funkaso. The dish's own page was opened. It calls it a Hausa dumpling and names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Funkaso, https://en.wikipedia.org/wiki/Funkaso, which says: it calls it a Hausa dumpling and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Funkaso, https://en.wikipedia.org/wiki/Funkaso. The dish's own page was opened. It calls it a Hausa dumpling and names no country, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it a Hausa fried dumpling and names no country. Hausa was not applied: the lead does not say Hausa cuisine. Cuisine stays Unspecified. Score stays 3. Also called Pinkaso, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Funkaso, https://en.wikipedia.org/wiki/Funkaso. The dish's own page was opened. It calls it a Hausa dumpling and names no country, so no single cuisine is stated and the score is 3."
@@ -75065,7 +75112,9 @@
   {
     "id": "gored-gored",
     "name": "Gored gored",
-    "name_variations": [],
+    "name_variations": [
+      "gurguddaa"
+    ],
     "description": "A raw beef dish that is typically cubed and left unmarinated",
     "cuisine": "Ethiopian",
     "category": "Unspecified",
@@ -75087,7 +75136,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Gored gored, https://en.wikipedia.org/wiki/Gored_gored. The dish's own page calls it a raw beef dish eaten in Ethiopia. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Gored gored, https://en.wikipedia.org/wiki/Gored_gored. The dish's own page calls it a raw beef dish eaten in Ethiopia. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a raw beef dish eaten in Ethiopia and a national dish. Cuisine stays Ethiopian. Score stays 4. Also called gurguddaa, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gored gored, https://en.wikipedia.org/wiki/Gored_gored. The dish's own page calls it a raw beef dish eaten in Ethiopia. The stored cuisine was African."
@@ -75119,10 +75168,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Harira, https://en.wikipedia.org/wiki/Harira, which says: it calls it a North African soup prepared in Morocco and Algeria; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Harira, https://en.wikipedia.org/wiki/Harira. The dish's own page was opened. It calls it a North African soup prepared in Morocco and Algeria, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Harira, https://en.wikipedia.org/wiki/Harira, which says: it calls it a North African soup prepared in Morocco and Algeria; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Harira, https://en.wikipedia.org/wiki/Harira. The dish's own page was opened. It calls it a North African soup prepared in Morocco and Algeria, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the soup is prepared in Morocco and Algeria and that the origin is disputed. No country was picked. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Harira, https://en.wikipedia.org/wiki/Harira. The dish's own page was opened. It calls it a North African soup prepared in Morocco and Algeria, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Harira, https://en.wikipedia.org/wiki/Harira. The dish's own page was opened. It calls it a North African soup prepared in Morocco and Algeria, so no single cuisine is stated and the score is 3.",
+    "name_line": "The origin is disputed."
   },
   {
     "id": "xalwo",
@@ -75149,7 +75199,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva, which is the general Halva page, which names many regions, not an article about this dish; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is the general Halva page, which names many regions (Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva). It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva, which is the general Halva page, which names many regions, not an article about this dish; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is the general Halva page, which names many regions (Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva). It is not an article about this dish. Pass 119 (2026-12-15): The opened page is Halva, a confection found from North Africa to South Asia. It is a family of sweets, not an article on xalwo. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is the general Halva page, which names many regions (Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva). It is not an article about this dish."
@@ -75157,7 +75207,9 @@
   {
     "id": "hawawshi",
     "name": "Hawawshi",
-    "name_variations": [],
+    "name_variations": [
+      "hawwaoshi"
+    ],
     "description": "A traditional Egyptian food very similar to the Middle eastern pizza-like Lahmacun. It is meat minced and spiced with onions and pepper, parsley and sometimes hot peppers and chilies, placed between two circular layers of dough, then baked in the oven",
     "cuisine": "Egyptian",
     "category": "Unspecified",
@@ -75179,7 +75231,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Hawawshi, https://en.wikipedia.org/wiki/Hawawshi. The dish's own page calls it a traditional Egyptian dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Hawawshi, https://en.wikipedia.org/wiki/Hawawshi. The dish's own page calls it a traditional Egyptian dish. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional Egyptian dish. A later spread in the Middle East is not a second origin. Cuisine stays Egyptian. Score stays 4. Also spelled hawwaoshi, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hawawshi, https://en.wikipedia.org/wiki/Hawawshi. The dish's own page calls it a traditional Egyptian dish. The stored cuisine was African."
@@ -75187,7 +75239,10 @@
   {
     "id": "hertzoggie",
     "name": "Hertzoggie",
-    "name_variations": [],
+    "name_variations": [
+      "Hertzogkoekie",
+      "Hertzog cookie"
+    ],
     "description": "Mini jam and coconut tarts, usually filled with apricot-jam, that were named in honor of the South African Prime Minister (1929–1934), Gen. J.B.M. Hertzog, who noted that these tarts are his favourite tea-time treat. They play a significant part in the History of South Africa",
     "cuisine": "South African",
     "category": "Unspecified",
@@ -75209,7 +75264,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Hertzoggie, https://en.wikipedia.org/wiki/Hertzoggie. The dish's own page calls it a popular dessert in South Africa. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Hertzoggie, https://en.wikipedia.org/wiki/Hertzoggie. The dish's own page calls it a popular dessert in South Africa. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a popular dessert in South Africa. Cuisine stays South African. Score stays 4. Hertzogkoekie and Hertzog cookie added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hertzoggie, https://en.wikipedia.org/wiki/Hertzoggie. The dish's own page calls it a popular dessert in South Africa. The stored cuisine was African."
@@ -75217,7 +75272,9 @@
   {
     "id": "himbasha",
     "name": "Himbasha",
-    "name_variations": [],
+    "name_variations": [
+      "Ambasha"
+    ],
     "description": "An Ethiopian and Eritrean celebration bread, which is slightly sweet",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75239,7 +75296,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Himbasha, https://en.wikipedia.org/wiki/Himbasha, which says: it calls it an Ethiopian and Eritrean bread; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Himbasha, https://en.wikipedia.org/wiki/Himbasha. The dish's own page was opened. It calls it an Ethiopian and Eritrean bread, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Himbasha, https://en.wikipedia.org/wiki/Himbasha, which says: it calls it an Ethiopian and Eritrean bread; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Himbasha, https://en.wikipedia.org/wiki/Himbasha. The dish's own page was opened. It calls it an Ethiopian and Eritrean bread, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it an Ethiopian and Eritrean celebration bread. Two countries are named. Cuisine stays Unspecified. Score stays 3. Also called Ambasha, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Himbasha, https://en.wikipedia.org/wiki/Himbasha. The dish's own page was opened. It calls it an Ethiopian and Eritrean bread, so no single cuisine is stated and the score is 3."
@@ -75247,7 +75304,9 @@
   {
     "id": "injera",
     "name": "Injera",
-    "name_variations": [],
+    "name_variations": [
+      "taita"
+    ],
     "description": "A yeast-risen flatbread with a unique, slightly spongy texture. Traditionally made out of teff flour, it's a national dish in Ethiopia and Eritrea. A similar variant is eaten in Somalia (where it is called canjeelo or lahooh) and Yemen (where it is known as lahoh)",
     "cuisine": "Ethiopian",
     "category": "Unspecified",
@@ -75269,7 +75328,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Injera, https://en.wikipedia.org/wiki/Injera. The dish's own page says injera is a staple in Ethiopia and names no other country. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Injera, https://en.wikipedia.org/wiki/Injera. The dish's own page says injera is a staple in Ethiopia and names no other country. The stored cuisine was African. Pass 119 (2026-12-15): The lead says injera is a staple in Ethiopia. Cuisine stays Ethiopian. Score stays 4. Also known as taita, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Injera, https://en.wikipedia.org/wiki/Injera. The dish's own page says injera is a staple in Ethiopia and names no other country. The stored cuisine was African."
@@ -75299,7 +75358,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Isi ewu, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Isi ewu, https://en.wikipedia.org/wiki/Isi_ewu. The dish's own page calls it a traditional Igbo dish. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Isi ewu, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Isi ewu, https://en.wikipedia.org/wiki/Isi_ewu. The dish's own page calls it a traditional Igbo dish. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional Igbo dish. Cuisine stays Nigerian. Score stays 4. The name line already gives the English words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Isi ewu, https://en.wikipedia.org/wiki/Isi_ewu. The dish's own page calls it a traditional Igbo dish. The stored cuisine was African.",
@@ -75330,7 +75389,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Isidudu, https://en.wikipedia.org/wiki/Isidudu, which says: it names Xhosa and Zulu households and no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Isidudu, https://en.wikipedia.org/wiki/Isidudu. The dish's own page was opened. It names Xhosa and Zulu households and no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Isidudu, https://en.wikipedia.org/wiki/Isidudu, which says: it names Xhosa and Zulu households and no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Isidudu, https://en.wikipedia.org/wiki/Isidudu. The dish's own page was opened. It names Xhosa and Zulu households and no country, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it a breakfast porridge in Xhosa and Zulu households and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Isidudu, https://en.wikipedia.org/wiki/Isidudu. The dish's own page was opened. It names Xhosa and Zulu households and no country, so no single cuisine is stated and the score is 3."
@@ -75360,7 +75419,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pie iron, an article on the cooking appliance. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of African dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Pie iron, https://en.wikipedia.org/wiki/Pie_iron, which is the Pie iron page, about the appliance, not an article about this dish; blanked. Rechecked 2026-12-05. The only opened page is the Pie iron page, about the appliance (Wikipedia: Pie iron, https://en.wikipedia.org/wiki/Pie_iron). It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Pie iron, an article on the cooking appliance. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of African dishes, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Pie iron, https://en.wikipedia.org/wiki/Pie_iron, which is the Pie iron page, about the appliance, not an article about this dish; blanked. Rechecked 2026-12-05. The only opened page is the Pie iron page, about the appliance (Wikipedia: Pie iron, https://en.wikipedia.org/wiki/Pie_iron). It is not an article about this dish. Pass 119 (2026-12-15): The opened page is Pie iron, the cooking appliance, not the sealed sandwich. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is the Pie iron page, about the appliance (Wikipedia: Pie iron, https://en.wikipedia.org/wiki/Pie_iron). It is not an article about this dish."
@@ -75390,15 +75449,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kachumbari, https://en.wikipedia.org/wiki/Kachumbari, which says: it names the cuisines of the African Great Lakes region; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kachumbari, https://en.wikipedia.org/wiki/Kachumbari. The dish's own page was opened. It names the cuisines of the African Great Lakes region, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kachumbari, https://en.wikipedia.org/wiki/Kachumbari, which says: it names the cuisines of the African Great Lakes region; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kachumbari, https://en.wikipedia.org/wiki/Kachumbari. The dish's own page was opened. It names the cuisines of the African Great Lakes region, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the relish is eaten in Kenya, Tanzania, Rwanda, Uganda, Burundi, Malawi and Congo. Several countries are named. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kachumbari, https://en.wikipedia.org/wiki/Kachumbari. The dish's own page was opened. It names the cuisines of the African Great Lakes region, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Kachumbari, https://en.wikipedia.org/wiki/Kachumbari. The dish's own page was opened. It names the cuisines of the African Great Lakes region, so no single cuisine is stated and the score is 3.",
+    "name_line": "The Swahili word comes from the Indian word cachumber."
   },
   {
     "id": "kamounia",
     "name": "Kamounia",
-    "name_variations": [],
+    "name_variations": [
+      "kamouneya",
+      "kammounia"
+    ],
     "description": "A beef and liver stew prepared with cumin",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75420,7 +75483,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kamounia, https://en.wikipedia.org/wiki/Kamounia, which says: it names Sudanese, Egyptian, Algerian, Libyan and Tunisian cuisines; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kamounia, https://en.wikipedia.org/wiki/Kamounia. The dish's own page was opened. It names Sudanese, Egyptian, Algerian, Libyan and Tunisian cuisines, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kamounia, https://en.wikipedia.org/wiki/Kamounia, which says: it names Sudanese, Egyptian, Algerian, Libyan and Tunisian cuisines; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kamounia, https://en.wikipedia.org/wiki/Kamounia. The dish's own page was opened. It names Sudanese, Egyptian, Algerian, Libyan and Tunisian cuisines, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says the stew is part of Sudanese, Egyptian, Algerian, Libyan and Tunisian cuisines. Several countries are named. Cuisine stays Unspecified. Score stays 3. Also spelled kamouneya and kammounia, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kamounia, https://en.wikipedia.org/wiki/Kamounia. The dish's own page was opened. It names Sudanese, Egyptian, Algerian, Libyan and Tunisian cuisines, so no single cuisine is stated and the score is 3."
@@ -75428,7 +75491,10 @@
   {
     "id": "kebab",
     "name": "Kebab",
-    "name_variations": [],
+    "name_variations": [
+      "kabob",
+      "kabab"
+    ],
     "description": "A wide variety of grilled or barbecued meat dishes often skewered (Shish Kebabs) originating in the Middle East and later on adopted in Turkey, Azerbaijan, Southern Europe, South Asia and Asia Minor, now found worldwide",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75450,15 +75516,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kebab, https://en.wikipedia.org/wiki/Kebab, which says: it names Iran and the wider Middle East; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kebab, https://en.wikipedia.org/wiki/Kebab. The dish's own page was opened. It names Iran and the wider Middle East, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kebab, https://en.wikipedia.org/wiki/Kebab, which says: it names Iran and the wider Middle East; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kebab, https://en.wikipedia.org/wiki/Kebab. The dish's own page was opened. It names Iran and the wider Middle East, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead says kebab is a variety of roasted meat dishes from the Middle East. The opened page is a family of dishes, and no one country is named. Cuisine stays Unspecified. Score 3 to 2. Kabob and kabab added to name_variations. Kebap was not added: it is another record.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Kebab, https://en.wikipedia.org/wiki/Kebab. The dish's own page was opened. It names Iran and the wider Middle East, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Kebab, https://en.wikipedia.org/wiki/Kebab. The lead says the name covers a variety of roasted meat dishes. Score 2."
   },
   {
     "id": "kedjenou",
     "name": "Kedjenou",
-    "name_variations": [],
+    "name_variations": [
+      "Kedjenou poulet"
+    ],
     "description": "A spicy stew that is slow-cooked in a sealed canari (terra-cotta pot) over fire or coals and prepared with chicken or guinea hen and vegetables",
     "cuisine": "Ivorian",
     "category": "Unspecified",
@@ -75480,7 +75548,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Kedjenou, https://en.wikipedia.org/wiki/Kedjenou. The dish's own page calls it a traditional dish of the cuisine of Côte d'Ivoire. The stored cuisine was African.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Kedjenou, https://en.wikipedia.org/wiki/Kedjenou. The dish's own page calls it a traditional dish of the cuisine of Côte d'Ivoire. The stored cuisine was African. Pass 119 (2026-12-15): The lead calls it a traditional dish of the cuisine of Côte d'Ivoire. Cuisine stays Ivorian. Score stays 4. Kedjenou poulet added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kedjenou, https://en.wikipedia.org/wiki/Kedjenou. The dish's own page calls it a traditional dish of the cuisine of Côte d'Ivoire. The stored cuisine was African."
@@ -75510,7 +75578,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain, which is the general Fried plantain page, which names many regions, not an article about this dish; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is the general Fried plantain page, which names many regions (Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain). It is not an article about this dish.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain, which is the general Fried plantain page, which names many regions, not an article about this dish; blanked. Rechecked 2026-12-05: score 4 to 2. The only opened page is the general Fried plantain page, which names many regions (Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain). It is not an article about this dish. Pass 119 (2026-12-15): The opened page is Fried plantain, a snack of many regions. Kelewele is named only as a Ghanaian side dish on that page. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "The only opened page is the general Fried plantain page, which names many regions (Wikipedia: Fried plantain, https://en.wikipedia.org/wiki/Fried_plantain). It is not an article about this dish."
@@ -75518,7 +75586,13 @@
   {
     "id": "kenkey",
     "name": "Kenkey",
-    "name_variations": [],
+    "name_variations": [
+      "kɔmi",
+      "otim",
+      "kooboo",
+      "dorkunu",
+      "dokunu"
+    ],
     "description": "A staple dish similar to a sourdough dumpling from the Akan, Ga and Ewe inhabited regions of West Africa, usually served with a soup, stew, or sauce. The most widely known type of Kenkey is Ga Kenkey, but there is also Fante Kenkey",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75540,7 +75614,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kenkey, https://en.wikipedia.org/wiki/Kenkey, which says: it names Ga and Fante regions of West Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kenkey, https://en.wikipedia.org/wiki/Kenkey. The dish's own page was opened. It names Ga and Fante regions of West Africa, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kenkey, https://en.wikipedia.org/wiki/Kenkey, which says: it names Ga and Fante regions of West Africa; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kenkey, https://en.wikipedia.org/wiki/Kenkey. The dish's own page was opened. It names Ga and Fante regions of West Africa, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it a staple of the Ga and Fante regions of West Africa and names no country. Cuisine stays Unspecified. Score stays 3. Also known as kɔmi, otim, kooboo, dorkunu and dokunu, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kenkey, https://en.wikipedia.org/wiki/Kenkey. The dish's own page was opened. It names Ga and Fante regions of West Africa, so no single cuisine is stated and the score is 3."
@@ -75548,7 +75622,9 @@
   {
     "id": "kitcha",
     "name": "Kitcha",
-    "name_variations": [],
+    "name_variations": [
+      "Maxinoo"
+    ],
     "description": "A basic, thin, unleavened bread, cooked until slightly burned",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -75570,7 +75646,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kitcha, https://en.wikipedia.org/wiki/Kitcha, which says: it calls it typical of Ethiopian and Eritrean cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kitcha, https://en.wikipedia.org/wiki/Kitcha. The dish's own page was opened. It calls it typical of Ethiopian and Eritrean cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine African not supported by Wikipedia: Kitcha, https://en.wikipedia.org/wiki/Kitcha, which says: it calls it typical of Ethiopian and Eritrean cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Kitcha, https://en.wikipedia.org/wiki/Kitcha. The dish's own page was opened. It calls it typical of Ethiopian and Eritrean cuisine, so no single cuisine is stated and the score is 3. Pass 119 (2026-12-15): The lead calls it an unleavened bread of Ethiopian and Eritrean cuisine. Two countries are named. Cuisine stays Unspecified. Score stays 3. Also called Maxinoo, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Kitcha, https://en.wikipedia.org/wiki/Kitcha. The dish's own page was opened. It calls it typical of Ethiopian and Eritrean cuisine, so no single cuisine is stated and the score is 3."
