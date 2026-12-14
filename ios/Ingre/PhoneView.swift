@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.6: photo text scanning, only with the `ocr` flag
+    var ocr = false
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -76,6 +78,9 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if ocr {
+                    OCRScanSection(catalogueNames: catalogueIngredients.map(\.name), extras: $extras)
+                }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra).frame(minHeight: 44)
                 Button("Add") {
@@ -118,6 +123,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_OCR
+private let ocrCompiledIn = true
+#else
+private let ocrCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -127,6 +138,8 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
+    private let ocr = ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
@@ -134,7 +147,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, ocr: ocr)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
