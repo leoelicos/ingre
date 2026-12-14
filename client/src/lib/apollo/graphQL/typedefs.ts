@@ -83,3 +83,22 @@ export type Operation<
 > = TypedDocumentNode<TData, TVariables>
 
 export type RecipeVariables = { input: RecipeInput }
+
+/** A.4: a recipe import job and the draft it leaves; mirrors the server SDL. */
+export type ImportStatus = 'QUEUED' | 'RUNNING' | 'DONE' | 'FAILED'
+
+export type ImportDraft = {
+  name: string
+  portions: number
+  sourceUrl: string
+  ingredients: { name: string; quantity: number; measure: string }[]
+  steps: string[]
+}
+
+export type ImportJob = {
+  _id: string
+  url: string
+  status: ImportStatus
+  draft: ImportDraft | null
+  error: string | null
+}

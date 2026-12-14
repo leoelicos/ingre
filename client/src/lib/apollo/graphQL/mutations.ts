@@ -1,5 +1,6 @@
 import { gql } from '@apollo/client'
 import type {
+  ImportJob,
   Operation,
   RecipeVariables,
   SavedRecipe,
@@ -105,6 +106,32 @@ export const SAVE_RECIPE: Operation<
         ... on PortionsChange {
           fromPortions: from
           toPortions: to
+        }
+      }
+    }
+  }
+`
+
+/** A.4: queues the import of a recipe page; the job is polled with GET_IMPORT_JOB. */
+export const IMPORT_RECIPE: Operation<
+  { importRecipe: ImportJob },
+  { url: string }
+> = gql`
+  mutation ImportRecipe($url: String!) {
+    importRecipe(url: $url) {
+      _id
+      url
+      status
+      error
+      draft {
+        name
+        portions
+        sourceUrl
+        steps
+        ingredients {
+          name
+          quantity
+          measure
         }
       }
     }

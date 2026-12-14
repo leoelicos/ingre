@@ -1,5 +1,6 @@
 import { gql } from '@apollo/client'
 import type {
+  ImportJob,
   Operation,
   Recipe,
   SavedRecipe,
@@ -113,6 +114,32 @@ export const GET_TIER: Operation<{ getUser: TierProfile }> = gql`
     getUser {
       _id
       tier
+    }
+  }
+`
+
+/** A.4: where an import has got to. */
+export const GET_IMPORT_JOB: Operation<
+  { importJob: ImportJob },
+  { id: string }
+> = gql`
+  query GetImportJob($id: ID!) {
+    importJob(_id: $id) {
+      _id
+      url
+      status
+      error
+      draft {
+        name
+        portions
+        sourceUrl
+        steps
+        ingredients {
+          name
+          quantity
+          measure
+        }
+      }
     }
   }
 `

@@ -54,6 +54,33 @@ export type CustomisationsInput = {
   removed: Array<RemovedIngredientInput>
 }
 
+export type ImportDraft = {
+  ingredients: Array<ImportDraftIngredient>
+  name: Scalars['String']['output']
+  portions: Scalars['Int']['output']
+  /** the page it came from */
+  sourceUrl: Scalars['String']['output']
+  steps: Array<Scalars['String']['output']>
+}
+
+export type ImportDraftIngredient = {
+  measure: Scalars['String']['output']
+  name: Scalars['String']['output']
+  quantity: Scalars['Float']['output']
+}
+
+export type ImportJob = {
+  _id: Scalars['ID']['output']
+  /** set once DONE; nothing is saved as a recipe until the user confirms it */
+  draft?: Maybe<ImportDraft>
+  /** set once FAILED, in plain language */
+  error?: Maybe<Scalars['String']['output']>
+  status: ImportStatus
+  url: Scalars['String']['output']
+}
+
+export type ImportStatus = 'DONE' | 'FAILED' | 'QUEUED' | 'RUNNING'
+
 export type Ingredient = {
   _id: Scalars['ID']['output']
   category: Category
@@ -74,6 +101,8 @@ export type IngredientInput = {
 
 export type Mutation = {
   addUser: Auth
+  /** queues an import of a public recipe page; at most 3 in progress per user */
+  importRecipe: ImportJob
   login: Auth
   makeUserPro: User
   removeRecipe: Scalars['Boolean']['output']
@@ -84,6 +113,10 @@ export type Mutation = {
 
 export type MutationAddUserArgs = {
   input: UserInput
+}
+
+export type MutationImportRecipeArgs = {
+  url: Scalars['String']['input']
 }
 
 export type MutationLoginArgs = {
@@ -125,6 +158,7 @@ export type Query = {
   getRecipe: Recipe
   getSavedRecipes: Array<Recipe>
   getUser: User
+  importJob: ImportJob
 }
 
 export type QueryCheckEmailAlreadyExistsArgs = {
@@ -132,6 +166,10 @@ export type QueryCheckEmailAlreadyExistsArgs = {
 }
 
 export type QueryGetRecipeArgs = {
+  _id: Scalars['ID']['input']
+}
+
+export type QueryImportJobArgs = {
   _id: Scalars['ID']['input']
 }
 
