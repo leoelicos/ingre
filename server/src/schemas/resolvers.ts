@@ -22,6 +22,13 @@ export const resolveCustomisationType = ({
   kind: CustomisationKind
 }): CustomisationKind => kind
 
+import {
+  passkeyLogin,
+  passkeyLoginOptions,
+  passkeyRegister,
+  passkeyRegistrationOptions
+} from './resolvers/passkey/passkey'
+
 export const resolvers = {
   Customisation: { __resolveType: resolveCustomisationType },
   Query: {
@@ -37,6 +44,10 @@ export const resolvers = {
     submitStorePurchase,
     saveRecipe,
     removeRecipe,
-    login
+    login,
+    passkeyRegistrationOptions,
+    passkeyRegister,
+    passkeyLoginOptions,
+    passkeyLogin
   }
 }
