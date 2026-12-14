@@ -1,5 +1,6 @@
 import { gql } from '@apollo/client'
 import type {
+  MealPlanEntry,
   Operation,
   Recipe,
   SavedRecipe,
@@ -113,6 +114,20 @@ export const GET_TIER: Operation<{ getUser: TierProfile }> = gql`
     getUser {
       _id
       tier
+    }
+  }
+`
+
+/** The signed-in user's meal plan from one day to another, inclusive (A.13). */
+export const GET_MEAL_PLAN: Operation<
+  { getMealPlan: MealPlanEntry[] },
+  { from: string; to: string }
+> = gql`
+  query MealPlan($from: String!, $to: String!) {
+    getMealPlan(from: $from, to: $to) {
+      _id
+      day
+      libraryId
     }
   }
 `
