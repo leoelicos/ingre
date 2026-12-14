@@ -492,9 +492,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.6 Unified Analytics & Attribution
 **Acceptance criteria:**
-- [ ] Key events (recipe view, list add) written to Supabase events table.
-- [ ] Aggregation query tests pass.
-- [ ] Privacy note in docs.
+- [ ] Key events (recipe view, list add) written to Supabase events table. *(Blocked, not built. The owner's decision on #222 is local logging only, and a remote sink needs a consent decision first. The repo uses Postgres, not Supabase. See the PR.)*
+- [ ] Aggregation query tests pass. *(There is no server query. On-device counts and their tests are in the open A.20 PR #347.)*
+- [x] Privacy note in docs. *(`docs/ANALYTICS.md`, section "Privacy note": a plain description, tested against the code by `analyticsDoc.test.ts`. It is not legal text and Leo has not reviewed the wording.)*
+
+*Implementation note (D.6): see the open questions in the PR.*
 
 ## D.7 Consistent Onboarding & First-Value Moment
 **Acceptance criteria:**
