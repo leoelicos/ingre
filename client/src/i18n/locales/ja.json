@@ -103,7 +103,8 @@
     "failed": "保存したレシピを更新できませんでした。もう一度お試しください。",
     "save": "保存",
     "saveRecipe": "{{name}}を保存",
-    "unsaveRecipe": "{{name}}の保存を解除"
+    "unsaveRecipe": "{{name}}の保存を解除",
+    "loading": "保存したレシピを読み込み中…"
   },
   "ingredients": {
     "title": "材料",
