@@ -187,9 +187,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.18 Retailer / Delivery Cart Export
 **Acceptance criteria:**
-- [ ] “Copy as text” and “Download CSV” work.
-- [ ] Formatter unit tests pass.
-- [ ] No paid retailer API required.
+- [x] “Copy as text” and “Download CSV” work.
+- [x] Formatter unit tests pass.
+- [x] No paid retailer API required.
+
+**Implementation notes (PR `feat/a18-cart-export`):**
+- The repo had no existing export or order pad code, so this adds `utils/shopping/cartExport.ts`. It formats the Ingredients chips with their own display names, amounts (`chipAmount`) and shop sections, in shop order. Items removed from every recipe are left out; crossed-off items are kept.
+- Text: a heading per section, then "- item: amount". CSV: `section,item,amount`, with cells quoted when needed.
+- `pages/List/CartExport.tsx` adds "Copy as text" and "Download CSV" to the Ingredients actions row, behind the `export` flag (`?flags=export`). Copying uses the browser clipboard and announces "List copied" or a failure. The download saves `ingre-list.csv`.
+- No retailer API, no affiliate links, no server change.
 
 ## A.19 Personalized Recommendations from Inventory + History
 **Acceptance criteria:**
