@@ -78260,7 +78260,10 @@
   {
     "id": "nazook",
     "name": "Nazook",
-    "name_variations": [],
+    "name_variations": [
+      "nazuk",
+      "nazouk"
+    ],
     "description": "Rolled pastries traditionally made by rolling a dough that has a mixture of khoritz (butter, sugar and flour), and oftentimes fruits, or/and nuts spread on top of it before rolling. When baked, It is sometimes powdered with powdered sugar",
     "cuisine": "Armenian",
     "category": "dessert",
@@ -78282,7 +78285,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead calls it a rolled Armenian dessert. Cuisine stays Armenian. Score stays 4. Gata was not added: it is another record. Nazuk and nazouk added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Nazook, https://en.wikipedia.org/wiki/Nazook"
@@ -78292,7 +78295,7 @@
     "name": "Cigarette cookies",
     "name_variations": [],
     "description": "Soft cookies shaped as a cigarette, usually with the filling of lokum and/or spiced nuts",
-    "cuisine": "Armenian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -78312,17 +78315,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The title opens Armenian cuisine, the overview of the cooking, not an article on the cookies. Cuisine was Armenian. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Armenian cuisine, https://en.wikipedia.org/wiki/Armenian_cuisine. Score set to 2: the opened page is 'Armenian cuisine', a cuisine overview, not an article about Cigarette cookies."
+    "authenticity_basis": "Wikipedia: Armenian cuisine, https://en.wikipedia.org/wiki/Armenian_cuisine. The opened page is the Armenian cuisine overview, not the cookies. Score 2."
   },
   {
     "id": "nshablit",
     "name": "Nshablit",
     "name_variations": [],
     "description": "Armenian almond cookies",
-    "cuisine": "Armenian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -78342,10 +78345,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The opened page is Almond biscuit, a biscuit made in many cuisines. Armenian nshablit is only one type named there. Cuisine was Armenian. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Almond biscuit, https://en.wikipedia.org/wiki/Almond_biscuit"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Almond biscuit, https://en.wikipedia.org/wiki/Almond_biscuit. The opened page is the general almond biscuit, not nshablit alone. Score 2."
   },
   {
     "id": "bagharj",
@@ -78372,7 +78375,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead calls it a traditional Armenian bread. Cuisine stays Armenian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bagharj, https://en.wikipedia.org/wiki/Bagharj"
@@ -78402,7 +78405,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Armenian sweets and desserts. Cuisine stays Armenian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Armenian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Armenian_sweets_and_desserts"
@@ -78432,7 +78435,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Armenian sweets and desserts. Cuisine stays Armenian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Armenian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Armenian_sweets_and_desserts"
@@ -78462,7 +78465,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Armenian sweets and desserts. Cuisine stays Armenian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Armenian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Armenian_sweets_and_desserts"
@@ -78492,7 +78495,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Armenian sweets and desserts. Cuisine stays Armenian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Armenian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Armenian_sweets_and_desserts"
@@ -78525,10 +78528,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva. The dish's own page was opened. It names North Africa, East Africa, Eastern Europe, the Balkans and West, Central and South Asia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Wikipedia: Halva does not state Armenian, the record's cuisine, as the one cuisine. Folded in Halwa (halwa) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva. The dish's own page was opened. It names North Africa, East Africa, Eastern Europe, the Balkans and much of Asia, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Armenian. The page does not state Armenian. Folded in Halvah (halvah) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Armenian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Name line from the etymology on Wikipedia: Halva, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva. The dish's own page was opened. It names North Africa, East Africa, Eastern Europe, the Balkans and West, Central and South Asia and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Wikipedia: Halva does not state Armenian, the record's cuisine, as the one cuisine. Folded in Halwa (halwa) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva. The dish's own page was opened. It names North Africa, East Africa, Eastern Europe, the Balkans and much of Asia, so the score is 3. The record's cuisine field is not stated alone by this page. The record was marked Armenian. The page does not state Armenian. Folded in Halvah (halvah) on 2026-12-05: the same dish on the same page. Correction 2026-12-05: stored cuisine Armenian not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Name line from the etymology on Wikipedia: Halva, opened 2026-12-05. Pass 121 (2026-12-15): The lead says halva is a type of confection found across many regions. The opened page is a family of sweets. Cuisine stays Unspecified. Score 3 to 2. The name line already gives the word history and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva. The dish's own page was opened. It names North Africa, East Africa, Eastern Europe, the Balkans and much of Asia, so the score is 3. The record's cuisine field is not stated alone by this page.",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Halva, https://en.wikipedia.org/wiki/Halva. The lead says the name covers a broad variety of confections. Score 2.",
     "name_line": "From Romanian, from the Ottoman Turkish helva, ultimately from the Arabic ḥalwa."
   },
   {
@@ -78556,7 +78559,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Armenian sweets and desserts. Cuisine stays Armenian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Armenian sweets and desserts, https://en.wikipedia.org/wiki/List_of_Armenian_sweets_and_desserts"
@@ -78566,7 +78569,7 @@
     "name": "Khourabia",
     "name_variations": [],
     "description": "Butter cookie made with butter, sugar, flour, eggs, cinnamon, vanilla, finely chopped walnuts, and in some variations, armenian brandy. It is traditionally eaten during the easter, christmas and new years celebrations",
-    "cuisine": "Armenian",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -78586,10 +78589,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Armenian sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ghorayeba, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Armenian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ghorayeba, opened 2026-12-05. Pass 121 (2026-12-15): The opened page is Ghorayeba, shortbread of Arab, Balkan and Ottoman cuisines, not an Armenian biscuit alone. Several regions are named. Cuisine was Armenian. Set to Unspecified. Score 4 to 3. The name line already says the origin of the word is debated and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ghorayeba, https://en.wikipedia.org/wiki/Ghorayeba",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Ghorayeba, https://en.wikipedia.org/wiki/Ghorayeba. The opened page is Ghorayeba and names several regions, so the score is 3. Score 3.",
     "name_line": "The origin of the word is debated."
   },
   {
@@ -78617,7 +78620,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Azerbaijani soups and stews."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Azerbaijani soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bozbash, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Azerbaijani not supported by Wikipedia: Bozbash, https://en.wikipedia.org/wiki/Bozbash, which says: it names Armenia, Azerbaijan and Iran; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bozbash, https://en.wikipedia.org/wiki/Bozbash. The dish's own page was opened. It names Armenia, Azerbaijan and Iran, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Azerbaijani soups and stews. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bozbash, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Azerbaijani not supported by Wikipedia: Bozbash, https://en.wikipedia.org/wiki/Bozbash, which says: it names Armenia, Azerbaijan and Iran; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bozbash, https://en.wikipedia.org/wiki/Bozbash. The dish's own page was opened. It names Armenia, Azerbaijan and Iran, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead says the stew is popular in Armenia, Azerbaijan and Iran. Three countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Azerbaijani words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bozbash, https://en.wikipedia.org/wiki/Bozbash. The dish's own page was opened. It names Armenia, Azerbaijan and Iran, so no single cuisine is stated and the score is 3.",
@@ -78648,7 +78651,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes"
@@ -78678,7 +78681,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes"
@@ -78708,7 +78711,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes"
@@ -78738,7 +78741,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Ruti, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Ruti, https://en.wikipedia.org/wiki/Ruti. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Ruti, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Ruti, https://en.wikipedia.org/wiki/Ruti. The dish is named only on a list page, not in an article of its own. Pass 121 (2026-12-15): The opened page is a disambiguation: the title may refer to more than one subject. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Ruti, https://en.wikipedia.org/wiki/Ruti. The dish is named only on a list page, not in an article of its own."
@@ -78779,7 +78782,7 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes thedailystar.net: http://www.thedailystar.net/news/carbs. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
@@ -78787,7 +78790,9 @@
   {
     "id": "panta-bhat",
     "name": "Panta bhat",
-    "name_variations": [],
+    "name_variations": [
+      "poita bhat"
+    ],
     "description": "Panta bhat or poita bhat (Bengali: পান্তা ভাত pàntà bhàt; Assamese: পঁইতা ভাত poĩta bhat or পন্তা ভাত ponta bhat) consists of cooked rice soaked and fermented in water. The liquid part is known as Toraṇi in Odia. It is a rice-based dish prepared by soaking rice, generally leftover, in water overnight. Traditionally served in the morning with salt, onion, chili and Aloo Makha/Alu Pitika (mashed potato). It is consumed in Bangladesh and the eastern Indian states of West...",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -78809,7 +78814,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Panta bhat, https://en.wikipedia.org/wiki/Panta_bhat, which says: it names Bangladesh and several eastern Indian states; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Panta bhat, https://en.wikipedia.org/wiki/Panta_bhat. The dish's own page was opened. It names Bangladesh and several eastern Indian states, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Panta bhat, https://en.wikipedia.org/wiki/Panta_bhat, which says: it names Bangladesh and several eastern Indian states; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Panta bhat, https://en.wikipedia.org/wiki/Panta_bhat. The dish's own page was opened. It names Bangladesh and several eastern Indian states, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead says the soaked rice is eaten in Bangladesh and in several eastern Indian states. Several places are named. A hilsa version called the national dish of Bangladesh was not picked over the others. Cuisine stays Unspecified. Score stays 3. Also called poita bhat, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Panta bhat, https://en.wikipedia.org/wiki/Panta_bhat. The dish's own page was opened. It names Bangladesh and several eastern Indian states, so no single cuisine is stated and the score is 3."
@@ -78819,7 +78824,7 @@
     "name": "Polao",
     "name_variations": [],
     "description": "Pilaf (US: or pilau UK: ) is a rice dish, or in some regions, a wheat dish, whose recipe usually involves cooking in stock or broth, adding spices, and other ingredients such as vegetables and meat, and employing some technique for achieving cooked grains that do not adhere. During the Abbasid Caliphate, such methods of cooking rice first spread across a vast territory from South Asia to Spain, and eventually to a wider world. The Spanish paella, and the South Asian pilau...",
-    "cuisine": "Bangladeshi",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -78839,19 +78844,20 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The opened page is Pilaf, a rice dish of many regions, not Bangladeshi polao alone. Cuisine was Bangladeshi. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pilaf, https://en.wikipedia.org/wiki/Pilaf"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Pilaf, https://en.wikipedia.org/wiki/Pilaf. The opened page is Pilaf, a dish of many regions, not polao alone. Score 2."
   },
   {
     "id": "chingri-malai-curry",
     "name": "Chingri Malai curry",
     "name_variations": [
-      "Prawn malai curry"
+      "Prawn malai curry",
+      "malai chingri"
     ],
     "description": "Chingri malai curry or malai chingri, also known as prawn malai curry, is a Bengali curry made from tiger (bagda) and king prawns (chingri) and coconut milk flavoured with spices. The dish is popular throughout Bengal and is served during weddings and celebrations, or for guests, and was also very popular among the British in Calcutta. The term malai is usually associated with the coconut milk used in the preparation though it is also traced to historical trade and...",
-    "cuisine": "Bangladeshi",
+    "cuisine": "Bengali",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -78871,10 +78877,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Prawn malai curry (prawn-malai-curry) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Prawn malai curry (prawn-malai-curry) on 2026-12-05: the same dish on the same page. Pass 121 (2026-12-15): The lead calls it a Bengali curry, popular throughout Bengal, and mentions Calcutta. Bengali is an existing label. Cuisine Bangladeshi to Bengali. Score stays 4. The name line already gives the Bengali word and stays. Malai chingri and prawn malai curry added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chingri malai curry, https://en.wikipedia.org/wiki/Chingri_malai_curry",
+    "authenticity_basis": "Wikipedia: Chingri malai curry, https://en.wikipedia.org/wiki/Chingri_malai_curry. The lead calls it a Bengali curry. Score 4.",
     "name_line": "Chingri is the Bengali word for the prawns."
   },
   {
@@ -78902,7 +78908,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Machher jhol, https://en.wikipedia.org/wiki/Machher_jhol, which says: it names Nepalese, Bengali, Odia and Maithili names and several countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Machher jhol, https://en.wikipedia.org/wiki/Machher_jhol. The dish's own page was opened. It names Nepalese, Bengali, Odia and Maithili names and several countries, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Machher jhol, https://en.wikipedia.org/wiki/Machher_jhol, which says: it names Nepalese, Bengali, Odia and Maithili names and several countries; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Machher jhol, https://en.wikipedia.org/wiki/Machher_jhol. The dish's own page was opened. It names Nepalese, Bengali, Odia and Maithili names and several countries, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead names the fish curry in Nepalese, Indian and Bangladeshi cooking. Several places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Machher jhol, https://en.wikipedia.org/wiki/Machher_jhol. The dish's own page was opened. It names Nepalese, Bengali, Odia and Maithili names and several countries, so no single cuisine is stated and the score is 3."
@@ -78932,7 +78938,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes"
@@ -78962,7 +78968,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kala Bhuna, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Kala Bhuna, opened 2026-12-05. Pass 121 (2026-12-15): The lead says the curry originates in Chittagong, Bangladesh. Cuisine stays Bangladeshi. Score stays 4. The name line already gives the Bengali words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Kala Bhuna, https://en.wikipedia.org/wiki/Kala_Bhuna",
@@ -78993,7 +78999,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes"
@@ -79003,7 +79009,9 @@
     "name": "Dal",
     "name_variations": [
       "Dal (alimento)",
-      "Daal"
+      "Daal",
+      "dahl",
+      "dhal"
     ],
     "description": "Dal (also spelled daal, dahl or dhal; pronunciation: [d̪aːl]) are dried, split pulses (e.g., lentils, peas, and beans) that can require soaking before cooking. India is the largest producer of pulses in the world. These pulses are among the leading staple foods in South Asian countries, and form an important part of the cuisines of the Indian subcontinent.",
     "cuisine": "Unspecified",
@@ -79037,16 +79045,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dal, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Folded in Dal (alimento) (dal-alimento) on 2026-12-05: the same food; the Spanish page Dal (alimento) and the English page Dal describe one food. Rechecked 2026-12-05. Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Folded in Daal (daal) on 2026-12-05: the record cited Daal, a page that is not about the dish (disambiguation, place or a fish genus); the source was dropped and the name kept as a variation.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Dal, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Folded in Dal (alimento) (dal-alimento) on 2026-12-05: the same food; the Spanish page Dal (alimento) and the English page Dal describe one food. Rechecked 2026-12-05. Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Folded in Daal (daal) on 2026-12-05: the record cited Daal, a page that is not about the dish (disambiguation, place or a fish genus); the source was dropped and the name kept as a variation. Pass 121 (2026-12-15): The lead says dal is dried split pulses, a staple across South Asia, not one dish. Cuisine stays Unspecified. Score 3 to 2. The name line already gives the Sanskrit root and stays. The spellings daal, dahl and dhal added to name_variations.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3.",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Dal, https://en.wikipedia.org/wiki/Dal. The lead describes the split pulses, not one dish. Score 2.",
     "name_line": "From the Sanskrit root dal-, to split."
   },
   {
     "id": "haleem",
     "name": "Haleem",
-    "name_variations": [],
+    "name_variations": [
+      "halim"
+    ],
     "description": "Haleem or halim is a type of stew that is widely consumed in West Asia, Central Asia and South Asia. Although the dish varies from region to region, it optionally includes wheat or barley, dal, meat, and spices. It is made by slow cooking the meat in barley. It is served hot with flat breads or on its own. Popular variations of haleem include halim (in Iran, Afghanistan, Tajikistan, India, Mauritius, Pakistan and Bangladesh); keşkek (in Turkey, Uzbekistan, Azerbaijan and...",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -79068,7 +79078,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Haleem, https://en.wikipedia.org/wiki/Haleem, which says: it names West Asia, Central Asia and South Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Haleem, https://en.wikipedia.org/wiki/Haleem. The dish's own page was opened. It names West Asia, Central Asia and South Asia, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Haleem, https://en.wikipedia.org/wiki/Haleem, which says: it names West Asia, Central Asia and South Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Haleem, https://en.wikipedia.org/wiki/Haleem. The dish's own page was opened. It names West Asia, Central Asia and South Asia, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead calls it a stew eaten across West, Central and South Asia, and lists several countries. Cuisine stays Unspecified. Score stays 3. Also called halim, added to name_variations. No new name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Haleem, https://en.wikipedia.org/wiki/Haleem. The dish's own page was opened. It names West Asia, Central Asia and South Asia, so no single cuisine is stated and the score is 3."
@@ -79098,7 +79108,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead calls it a yoghurt drink from Bangladesh, served in Dhaka and Chittagong. Cuisine stays Bangladeshi. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Borhani, https://en.wikipedia.org/wiki/Borhani"
@@ -79107,7 +79117,8 @@
     "id": "chomchom",
     "name": "Chomchom",
     "name_variations": [
-      "Cham cham"
+      "Cham cham",
+      "chum chum"
     ],
     "description": "Cham cham, Chomchom or chum chum (Bengali: চমচম) is a traditional Bengali sweet, common throughout the Indian subcontinent. The sweet comes in a variety of colours, mainly light pink, light yellow, and white. It is made from chhena and coated with coconut or mawa flakes as a garnish.",
     "cuisine": "Bengali",
@@ -79130,7 +79141,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Cham cham (cham-cham) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Chomchom, https://en.wikipedia.org/wiki/Chomchom. The dish's own page calls it a traditional Bengali sweet. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Cham cham (cham-cham) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05. Wikipedia: Chomchom, https://en.wikipedia.org/wiki/Chomchom. The dish's own page calls it a traditional Bengali sweet. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it a traditional Bengali sweet, also found across the Indian subcontinent. The cuisine named is Bengali. Cuisine stays Bengali. Score stays 4. Cham cham and chum chum added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chomchom, https://en.wikipedia.org/wiki/Chomchom. The dish's own page calls it a traditional Bengali sweet. The stored cuisine was Bangladeshi."
@@ -79162,10 +79173,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Faluda (faluda) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Falooda, https://en.wikipedia.org/wiki/Falooda, which says: it calls it a Mughlai dessert with origins in the Persian faloodeh; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Falooda, https://en.wikipedia.org/wiki/Falooda. The dish's own page was opened. It calls it a Mughlai dessert with origins in the Persian faloodeh, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Faluda (faluda) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Falooda, https://en.wikipedia.org/wiki/Falooda, which says: it calls it a Mughlai dessert with origins in the Persian faloodeh; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Falooda, https://en.wikipedia.org/wiki/Falooda. The dish's own page was opened. It calls it a Mughlai dessert with origins in the Persian faloodeh, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead says it is a Mughlai dessert from the Persian faloodeh, with variants across several regions of Asia. Several places are named. Cuisine stays Unspecified. Score stays 3. Name line added. Also called faluda.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Falooda, https://en.wikipedia.org/wiki/Falooda. The dish's own page was opened. It calls it a Mughlai dessert with origins in the Persian faloodeh, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Falooda, https://en.wikipedia.org/wiki/Falooda. The dish's own page was opened. It calls it a Mughlai dessert with origins in the Persian faloodeh, so no single cuisine is stated and the score is 3.",
+    "name_line": "From the Persian faloodeh."
   },
   {
     "id": "laddu",
@@ -79206,7 +79218,7 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Ladoo (ladoo) on 2026-12-05: the same dish on the same page. Folded in Laddoo (laddoo) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Laddu, https://en.wikipedia.org/wiki/Laddu, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Laddu, https://en.wikipedia.org/wiki/Laddu. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Ladoo (ladoo) on 2026-12-05: the same dish on the same page. Folded in Laddoo (laddoo) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Laddu, https://en.wikipedia.org/wiki/Laddu, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Laddu, https://en.wikipedia.org/wiki/Laddu. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead calls it a sweet of the Indian subcontinent, not one country. Cuisine stays Unspecified. Score stays 3. Also spelled laddoo, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Laddu, https://en.wikipedia.org/wiki/Laddu. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3."
@@ -79236,7 +79248,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mishti doi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mishti doi, https://en.wikipedia.org/wiki/Mishti_doi. The dish's own page says it originates from the Bengal region. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mishti doi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mishti doi, https://en.wikipedia.org/wiki/Mishti_doi. The dish's own page says it originates from the Bengal region. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead says the sweet curd comes from the Bengal region and is popular in Bangladesh and in Indian Bengal. Bengali is the cuisine named. Cuisine stays Bengali. Score stays 4. The name line already says sweet curd and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mishti doi, https://en.wikipedia.org/wiki/Mishti_doi. The dish's own page says it originates from the Bengal region. The stored cuisine was Bangladeshi.",
@@ -79267,7 +79279,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Pera, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Pera, https://en.wikipedia.org/wiki/Pera. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Pera, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Pera, https://en.wikipedia.org/wiki/Pera. The dish is named only on a list page, not in an article of its own. Pass 121 (2026-12-15): The opened page is a disambiguation: the title may refer to more than one subject. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Pera, https://en.wikipedia.org/wiki/Pera. The dish is named only on a list page, not in an article of its own."
@@ -79297,7 +79309,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes"
@@ -79327,7 +79339,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Jhalmuri, https://en.wikipedia.org/wiki/Jhalmuri, which says: it names Bengali, Bihari, Bhojpuri, Odia and other cuisines; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Jhalmuri, https://en.wikipedia.org/wiki/Jhalmuri. The dish's own page was opened. It names Bengali, Bihari, Bhojpuri, Odia and other cuisines, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Jhalmuri, https://en.wikipedia.org/wiki/Jhalmuri, which says: it names Bengali, Bihari, Bhojpuri, Odia and other cuisines; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Jhalmuri, https://en.wikipedia.org/wiki/Jhalmuri. The dish's own page was opened. It names Bengali, Bihari, Bhojpuri, Odia and other cuisines, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead names Bengali, Bihari, Odia, Assamese and other cuisines, in India and in Bangladesh. Several places are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Jhalmuri, https://en.wikipedia.org/wiki/Jhalmuri. The dish's own page was opened. It names Bengali, Bihari, Bhojpuri, Odia and other cuisines, so no single cuisine is stated and the score is 3."
@@ -79357,7 +79369,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mughlai paratha, https://en.wikipedia.org/wiki/Mughlai_paratha. The dish's own page calls it a popular Bengali street food. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Mughlai paratha, https://en.wikipedia.org/wiki/Mughlai_paratha. The dish's own page calls it a popular Bengali street food. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it a Bengali street food. A believed origin in a Mughal court was not picked as fact. Cuisine stays Bengali. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mughlai paratha, https://en.wikipedia.org/wiki/Mughlai_paratha. The dish's own page calls it a popular Bengali street food. The stored cuisine was Bangladeshi."
@@ -79400,10 +79412,10 @@
         "note": "TasteAtlas page for this dish. Page title: Dal Puri | Traditional Flatbread From Northern India, India | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 2 to 3. Wikipedia: Dal puri, https://en.wikipedia.org/wiki/Dal_puri. The dish's own page was opened. It names South Asian cuisine, with Caribbean and Mauritian variants and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Dalpuri (dalpuri) on 2026-12-05: the same dish under its own page here; its cited page was Unleavened bread, a general article, and that source is not kept. Correction 2026-12-05: stored cuisine Bangladeshi not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 2 to 3. Wikipedia: Dal puri, https://en.wikipedia.org/wiki/Dal_puri. The dish's own page was opened. It names South Asian cuisine, with Caribbean and Mauritian variants and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Dalpuri (dalpuri) on 2026-12-05: the same dish under its own page here; its cited page was Unleavened bread, a general article, and that source is not kept. Correction 2026-12-05: stored cuisine Bangladeshi not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Dal puri, https://en.wikipedia.org/wiki/Dal_puri. The dish's own page was opened. It names South Asian cuisine, with Caribbean and Mauritian variants and no single cuisine, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: List of Bangladeshi dishes, https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes. Wikipedia has no article at this title. The stored source is the list. Score 2."
   },
   {
     "id": "bundiya",
@@ -79430,7 +79442,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79460,7 +79472,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bogurar doi, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bogurar doi, opened 2026-12-05. Pass 121 (2026-12-15): The lead calls it a yoghurt from Bogura in Bangladesh. Cuisine stays Bangladeshi. Score stays 4. The name line already says Bogura yogurt and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bogurar doi, https://en.wikipedia.org/wiki/Bogurar_doi",
@@ -79491,7 +79503,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79521,7 +79533,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79551,7 +79563,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79581,10 +79593,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead calls it a Bangladeshi sweet from Brahmanbaria, and says the name is from Bengali chana, cottage cheese. Cuisine stays Bangladeshi. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chhanamukhi, https://en.wikipedia.org/wiki/Chhanamukhi"
+    "authenticity_basis": "Wikipedia: Chhanamukhi, https://en.wikipedia.org/wiki/Chhanamukhi",
+    "name_line": "From Bengali chana, cottage cheese."
   },
   {
     "id": "chanar-payesh",
@@ -79611,7 +79624,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79641,7 +79654,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Jolbhora Sandesh, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Jolbhora Sandesh, https://en.wikipedia.org/wiki/Jolbhora_Sandesh. The dish's own page says it originates from Chandannagar in West Bengal, India. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Jolbhora Sandesh, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Jolbhora Sandesh, https://en.wikipedia.org/wiki/Jolbhora_Sandesh. The dish's own page says it originates from Chandannagar in West Bengal, India. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead places the sweet in Chandannagar, West Bengal, in India. Cuisine stays Indian. Score stays 4. The name line already gives the Bengali words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Jolbhora Sandesh, https://en.wikipedia.org/wiki/Jolbhora_Sandesh. The dish's own page says it originates from Chandannagar in West Bengal, India. The stored cuisine was Bangladeshi.",
@@ -79672,7 +79685,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79702,7 +79715,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79732,7 +79745,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79762,7 +79775,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79772,7 +79785,7 @@
     "name": "Kheersagar",
     "name_variations": [],
     "description": "Milk-based",
-    "cuisine": "Bangladeshi",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -79792,10 +79805,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The opened page is Khira sagara, an Odia sweet. Odia is not a label, and the lead does not say India. Cuisine was Bangladeshi. Set to Unspecified. Score 4 to 3. Name line added.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Khira sagara, https://en.wikipedia.org/wiki/Khira_sagara"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Khira sagara, https://en.wikipedia.org/wiki/Khira_sagara. The opened page is an Odia sweet and does not name Bangladesh or India, so the score is 3. Score 3.",
+    "name_line": "Odia for ocean of milk."
   },
   {
     "id": "komolabhog",
@@ -79822,7 +79836,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79852,7 +79866,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ledikeni, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ledikeni, https://en.wikipedia.org/wiki/Ledikeni. The dish's own page calls it a popular Bengali sweet. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Ledikeni, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Ledikeni, https://en.wikipedia.org/wiki/Ledikeni. The dish's own page calls it a popular Bengali sweet. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it a Bengali sweet eaten in West Bengal and in Bangladesh. Cuisine stays Bengali. Score stays 4. The name line already names Lady Canning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ledikeni, https://en.wikipedia.org/wiki/Ledikeni. The dish's own page calls it a popular Bengali sweet. The stored cuisine was Bangladeshi.",
@@ -79861,7 +79875,10 @@
   {
     "id": "lyangcha",
     "name": "Lyangcha",
-    "name_variations": [],
+    "name_variations": [
+      "Langcha",
+      "Lemcha"
+    ],
     "description": "Milk-based",
     "cuisine": "Indian",
     "category": "dessert",
@@ -79883,7 +79900,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lyangcha, https://en.wikipedia.org/wiki/Lyangcha. The dish's own page calls it an Indian sweet dish. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lyangcha, https://en.wikipedia.org/wiki/Lyangcha. The dish's own page calls it an Indian sweet dish. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it an Indian sweet whose origin is Bardhaman in West Bengal, also prepared in Bangladesh. The origin named is in India. Cuisine stays Indian. Score stays 4. Langcha and Lemcha added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lyangcha, https://en.wikipedia.org/wiki/Lyangcha. The dish's own page calls it an Indian sweet dish. The stored cuisine was Bangladeshi."
@@ -79913,7 +79930,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mihidana, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mihidana, https://en.wikipedia.org/wiki/Mihidana. The dish's own page calls it an Indian sweet from Burdwan, West Bengal. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mihidana, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Mihidana, https://en.wikipedia.org/wiki/Mihidana. The dish's own page calls it an Indian sweet from Burdwan, West Bengal. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it an Indian sweet from Burdwan in West Bengal. Cuisine stays Indian. Score stays 4. The name line already gives the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mihidana, https://en.wikipedia.org/wiki/Mihidana. The dish's own page calls it an Indian sweet from Burdwan, West Bengal. The stored cuisine was Bangladeshi.",
@@ -79944,7 +79961,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -79985,7 +80002,7 @@
         "note": "Wikidata Q61315167: Bengali sweet. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts Wikidata: https://www.wikidata.org/wiki/Q61315167"
@@ -79995,7 +80012,7 @@
     "name": "Pantua",
     "name_variations": [],
     "description": "Chhena, sugar, ghee",
-    "cuisine": "Unspecified",
+    "cuisine": "Bengali",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -80015,10 +80032,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Pantua, https://en.wikipedia.org/wiki/Pantua, which says: it names West Bengal, Eastern India and Bangladesh; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pantua, https://en.wikipedia.org/wiki/Pantua. The dish's own page was opened. It names West Bengal, Eastern India and Bangladesh, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Pantua, https://en.wikipedia.org/wiki/Pantua, which says: it names West Bengal, Eastern India and Bangladesh; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Pantua, https://en.wikipedia.org/wiki/Pantua. The dish's own page was opened. It names West Bengal, Eastern India and Bangladesh, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead calls it a traditional Bengali sweet, notable in West Bengal and in Bangladesh. Bengali is an existing label. Cuisine Unspecified to Bengali. Score 3 to 4. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Pantua, https://en.wikipedia.org/wiki/Pantua. The dish's own page was opened. It names West Bengal, Eastern India and Bangladesh, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Pantua, https://en.wikipedia.org/wiki/Pantua. The lead calls it a traditional Bengali sweet. Score 4."
   },
   {
     "id": "patisapta",
@@ -80045,7 +80062,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Patisapta, https://en.wikipedia.org/wiki/Patisapta. The dish's own page calls it a traditional Bengali sweet dish. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Patisapta, https://en.wikipedia.org/wiki/Patisapta. The dish's own page calls it a traditional Bengali sweet dish. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it a traditional Bengali sweet. Cuisine stays Bengali. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Patisapta, https://en.wikipedia.org/wiki/Patisapta. The dish's own page calls it a traditional Bengali sweet dish. The stored cuisine was Bangladeshi."
@@ -80075,7 +80092,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -80083,7 +80100,10 @@
   {
     "id": "rabri",
     "name": "Rabri",
-    "name_variations": [],
+    "name_variations": [
+      "rabdi",
+      "rabidi"
+    ],
     "description": "Milk-based",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -80105,7 +80125,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Rabri, https://en.wikipedia.org/wiki/Rabri, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rabri, https://en.wikipedia.org/wiki/Rabri. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Bangladeshi not supported by Wikipedia: Rabri, https://en.wikipedia.org/wiki/Rabri, which says: it names the Indian subcontinent; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rabri, https://en.wikipedia.org/wiki/Rabri. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead says the condensed milk comes from the Indian subcontinent, not one country. Cuisine stays Unspecified. Score stays 3. Also called rabdi and rabidi, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Rabri, https://en.wikipedia.org/wiki/Rabri. The dish's own page was opened. It names the Indian subcontinent, so no single cuisine is stated and the score is 3."
@@ -80157,7 +80177,7 @@
         "note": "TasteAtlas page for this dish. Page title: Rajbhog | Traditional Dessert From West Bengal, India | TasteAtlas. Page not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts Wikidata: https://www.wikidata.org/wiki/Q42400563 TasteAtlas: https://www.tasteatlas.com/rajbhog"
@@ -80187,7 +80207,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Rasabali, https://en.wikipedia.org/wiki/Rasabali. The dish's own page calls it a sweet dish from Odisha, India. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Rasabali, https://en.wikipedia.org/wiki/Rasabali. The dish's own page calls it a sweet dish from Odisha, India. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it a sweet from Odisha, in India. Cuisine stays Indian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Rasabali, https://en.wikipedia.org/wiki/Rasabali. The dish's own page calls it a sweet dish from Odisha, India. The stored cuisine was Bangladeshi."
@@ -80195,7 +80215,9 @@
   {
     "id": "roshkodom",
     "name": "Roshkodom",
-    "name_variations": [],
+    "name_variations": [
+      "raskadam"
+    ],
     "description": "Milk-based",
     "cuisine": "Bangladeshi",
     "category": "dessert",
@@ -80217,7 +80239,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Roshkodom, https://en.wikipedia.org/wiki/Roshkodom. The dish's own page calls it a specialty of Rajshahi, Bangladesh.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Roshkodom, https://en.wikipedia.org/wiki/Roshkodom. The dish's own page calls it a specialty of Rajshahi, Bangladesh. Pass 121 (2026-12-15): The lead calls it a specialty of Rajshahi in Bangladesh. Cuisine stays Bangladeshi. Score stays 4. Also called raskadam, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Roshkodom, https://en.wikipedia.org/wiki/Roshkodom. The dish's own page calls it a specialty of Rajshahi, Bangladesh."
@@ -80247,7 +80269,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -80277,7 +80299,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi sweets and desserts. Cuisine stays Bangladeshi. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Bangladeshi sweets and desserts, https://en.wikipedia.org/wiki/List_of_Bangladeshi_sweets_and_desserts"
@@ -80287,7 +80309,7 @@
     "name": "Sarbhaja",
     "name_variations": [],
     "description": "Layers of thickened milk cream, fried and then dipped in sugar syrup",
-    "cuisine": "Indian",
+    "cuisine": "Bengali",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -80307,10 +80329,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sarbhaja, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Sarbhaja, https://en.wikipedia.org/wiki/Sarbhaja. The dish's own page says it originated in West Bengal. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Sarbhaja, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Sarbhaja, https://en.wikipedia.org/wiki/Sarbhaja. The dish's own page says it originated in West Bengal. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it a Bengali sweet from West Bengal, famous throughout Bengal. Bengali is an existing label. Cuisine Indian to Bengali. Score stays 4. The name line already gives the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sarbhaja, https://en.wikipedia.org/wiki/Sarbhaja. The dish's own page says it originated in West Bengal. The stored cuisine was Bangladeshi.",
+    "authenticity_basis": "Wikipedia: Sarbhaja, https://en.wikipedia.org/wiki/Sarbhaja. The lead calls it a Bengali sweet. Score 4.",
     "name_line": "From sar, the creamy surface layer of milk, and bhaja, frying."
   },
   {
@@ -80318,7 +80340,7 @@
     "name": "Sarpuria",
     "name_variations": [],
     "description": "Sarpuria is a sweet originating from Bengal. It is a speciality of Krishnanagar, India. Sarpuria is a famous sweet in the rural areas of Bangladesh too.",
-    "cuisine": "Indian",
+    "cuisine": "Bengali",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -80338,10 +80360,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sarpuria, https://en.wikipedia.org/wiki/Sarpuria. The dish's own page calls it a speciality of Krishnanagar, India. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sarpuria, https://en.wikipedia.org/wiki/Sarpuria. The dish's own page calls it a speciality of Krishnanagar, India. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead says the sweet originates in Bengal, a speciality of Krishnanagar, and is also famous in Bangladesh. Bengali is an existing label. Cuisine Indian to Bengali. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sarpuria, https://en.wikipedia.org/wiki/Sarpuria. The dish's own page calls it a speciality of Krishnanagar, India. The stored cuisine was Bangladeshi."
+    "authenticity_basis": "Wikipedia: Sarpuria, https://en.wikipedia.org/wiki/Sarpuria. The lead says the sweet originates in Bengal. Score 4."
   },
   {
     "id": "shahi-jilapi",
@@ -80368,7 +80390,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shahi jilapi, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Shahi jilapi, opened 2026-12-05. Pass 121 (2026-12-15): The lead says the sweet originates in Old Dhaka, Bangladesh. Cuisine stays Bangladeshi. Score stays 4. The name line already says royal jalebi and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Shahi jilapi, https://en.wikipedia.org/wiki/Shahi_jilapi",
@@ -80399,7 +80421,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sitabhog, https://en.wikipedia.org/wiki/Sitabhog. The dish's own page calls it a sweet of Bardhaman, West Bengal, India. The stored cuisine was Bangladeshi.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sitabhog, https://en.wikipedia.org/wiki/Sitabhog. The dish's own page calls it a sweet of Bardhaman, West Bengal, India. The stored cuisine was Bangladeshi. Pass 121 (2026-12-15): The lead calls it a sweet of Bardhaman in West Bengal, India. Cuisine stays Indian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sitabhog, https://en.wikipedia.org/wiki/Sitabhog. The dish's own page calls it a sweet of Bardhaman, West Bengal, India. The stored cuisine was Bangladeshi."
@@ -80429,7 +80451,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Bangladeshi sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Bangladeshi sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead calls it a dessert from Sylhet in Bangladesh. Cuisine stays Bangladeshi. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tusha shinni, https://en.wikipedia.org/wiki/Tusha_shinni"
@@ -80437,7 +80459,9 @@
   {
     "id": "acaca",
     "name": "Acaçá",
-    "name_variations": [],
+    "name_variations": [
+      "ẹ̀kọ"
+    ],
     "description": "A steamed porridge of coconut milk and rice flour",
     "cuisine": "Brazilian",
     "category": "Unspecified",
@@ -80459,15 +80483,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead calls it a ritual food of Afro-Brazilian Candomblé, found in several Brazilian states, and gives the Fon source of the name. Cuisine stays Brazilian. Score stays 4. Name line added. Also called ẹ̀kọ, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Acaçá, https://en.wikipedia.org/wiki/Aca%C3%A7%C3%A1"
+    "authenticity_basis": "Wikipedia: Acaçá, https://en.wikipedia.org/wiki/Aca%C3%A7%C3%A1",
+    "name_line": "From the Fon àkàsà."
   },
   {
     "id": "arabu",
     "name": "Arabu",
-    "name_variations": [],
+    "name_variations": [
+      "Mujangué"
+    ],
     "description": "A typical Brazilian dish consisting of raw (or slightly cooked) turtle eggs, accompanied by cassava flour and seasoned with some salt",
     "cuisine": "Brazilian",
     "category": "Unspecified",
@@ -80489,7 +80516,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead calls it an indigenous dish from Acre, in Brazil. Cuisine stays Brazilian. Score stays 4. Also called Mujangué, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Arabu, https://en.wikipedia.org/wiki/Arabu"
@@ -80519,7 +80546,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Broa, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Broa, https://en.wikipedia.org/wiki/Broa, which says: it names Portugal and Galicia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Broa, https://en.wikipedia.org/wiki/Broa. The dish's own page was opened. It names Portugal and Galicia, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Broa, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Broa, https://en.wikipedia.org/wiki/Broa, which says: it names Portugal and Galicia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Broa, https://en.wikipedia.org/wiki/Broa. The dish's own page was opened. It names Portugal and Galicia, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead says the bread is traditionally made in Portugal and in Galicia, with other versions in several Portuguese-speaking countries. Two places of origin are named. Cuisine stays Unspecified. Score stays 3. The name line already says the etymology is debated and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Broa, https://en.wikipedia.org/wiki/Broa. The dish's own page was opened. It names Portugal and Galicia, so no single cuisine is stated and the score is 3.",
@@ -80550,7 +80577,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The lead places the dish in the northeast of Brazil. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cabeça de galo, https://en.wikipedia.org/wiki/Cabe%C3%A7a_de_galo"
@@ -80558,7 +80585,9 @@
   {
     "id": "cabidela",
     "name": "Cabidela",
-    "name_variations": [],
+    "name_variations": [
+      "arroz de cabidela"
+    ],
     "description": "Made with poultry or rabbit. After the fowl or rabbit is killed, they are hung up upside-down, so the blood may be captured as it drains out. The rice is then cooked together with the meat and the blood of the animal, which imparts a greyish-brown color to the dish",
     "cuisine": "Portuguese",
     "category": "Unspecified",
@@ -80580,7 +80609,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Cabidela, https://en.wikipedia.org/wiki/Cabidela. The dish's own page calls it a Portuguese dish. The stored cuisine was Brazilian.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Cabidela, https://en.wikipedia.org/wiki/Cabidela. The dish's own page calls it a Portuguese dish. The stored cuisine was Brazilian. Pass 121 (2026-12-15): The lead calls it a Portuguese dish of the Minho. Cuisine stays Portuguese. Score stays 4. Also called arroz de cabidela, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Cabidela, https://en.wikipedia.org/wiki/Cabidela. The dish's own page calls it a Portuguese dish. The stored cuisine was Brazilian."
@@ -80610,7 +80639,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Chana, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Chana, https://en.wikipedia.org/wiki/Chana. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Chana, a disambiguation page; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Chana, https://en.wikipedia.org/wiki/Chana. The dish is named only on a list page, not in an article of its own. Pass 121 (2026-12-15): The opened page is a disambiguation: the title may refer to more than one subject. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Chana, https://en.wikipedia.org/wiki/Chana. The dish is named only on a list page, not in an article of its own."
@@ -80618,7 +80647,9 @@
   {
     "id": "coxinha-de-farofa",
     "name": "Coxinha de farofa",
-    "name_variations": [],
+    "name_variations": [
+      "coxinha da Lapa"
+    ],
     "description": "A typical snack from Lapa, it is made by covering chicken meat farofa with pastel dough and molded in a shape that resembles a straw",
     "cuisine": "Unspecified",
     "category": "Unspecified",
@@ -80640,7 +80671,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Coxinha de farofa, https://en.wikipedia.org/wiki/Coxinha_de_farofa, which says: its lead names the town of Lapa and no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Coxinha de farofa, https://en.wikipedia.org/wiki/Coxinha_de_farofa. The dish's own page was opened. Its lead names the town of Lapa and no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Coxinha de farofa, https://en.wikipedia.org/wiki/Coxinha_de_farofa, which says: its lead names the town of Lapa and no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Coxinha de farofa, https://en.wikipedia.org/wiki/Coxinha_de_farofa. The dish's own page was opened. Its lead names the town of Lapa and no country, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead calls it a snack from Lapa and names no country. Lapa was not read as a country. Cuisine stays Unspecified. Score stays 3. Also called coxinha da Lapa, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Coxinha de farofa, https://en.wikipedia.org/wiki/Coxinha_de_farofa. The dish's own page was opened. Its lead names the town of Lapa and no country, so no single cuisine is stated and the score is 3."
@@ -80650,7 +80681,7 @@
     "name": "Misto-quente",
     "name_variations": [],
     "description": "It's a simple ham and cheese sandwich in sliced bread, with or without butter. Can be served quente (pressed hot) or frio (just mounted and served)",
-    "cuisine": "Brazilian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -80670,10 +80701,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): The opened page is Ham sandwich, a general sandwich, not the Brazilian misto-quente. Cuisine was Brazilian. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ham sandwich, https://en.wikipedia.org/wiki/Ham_sandwich"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Ham sandwich, https://en.wikipedia.org/wiki/Ham_sandwich. The opened page is the general ham sandwich, not misto-quente. Score 2."
   },
   {
     "id": "pamonha",
@@ -80700,7 +80731,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pamonha, https://en.wikipedia.org/wiki/Pamonha. The dish's own page calls it a traditional Brazilian food.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pamonha, https://en.wikipedia.org/wiki/Pamonha. The dish's own page calls it a traditional Brazilian food. Pass 121 (2026-12-15): The lead calls it a traditional Brazilian food. Cuisine stays Brazilian. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pamonha, https://en.wikipedia.org/wiki/Pamonha. The dish's own page calls it a traditional Brazilian food."
@@ -80741,7 +80772,7 @@
         "note": "Wikidata Q925437 (Minas cheese): type of cow's milk cheese from Minas Gerais in Brazil. Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Brazilian dishes. Cuisine stays Brazilian. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Brazilian dishes, https://en.wikipedia.org/wiki/List_of_Brazilian_dishes Wikidata: https://www.wikidata.org/wiki/Q925437"
@@ -80771,7 +80802,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Brazilian dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Quibebé, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Quibebé, https://en.wikipedia.org/wiki/Quibeb%C3%A9, which says: it names Argentina, Bolivia, Paraguay, Uruguay and Brazil; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Quibebé, https://en.wikipedia.org/wiki/Quibeb%C3%A9. The dish's own page was opened. It names Argentina, Bolivia, Paraguay, Uruguay and Brazil, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Brazilian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Quibebé, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Brazilian not supported by Wikipedia: Quibebé, https://en.wikipedia.org/wiki/Quibeb%C3%A9, which says: it names Argentina, Bolivia, Paraguay, Uruguay and Brazil; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Quibebé, https://en.wikipedia.org/wiki/Quibeb%C3%A9. The dish's own page was opened. It names Argentina, Bolivia, Paraguay, Uruguay and Brazil, so no single cuisine is stated and the score is 3. Pass 121 (2026-12-15): The lead names the squash stew in Paraguay, northeastern Brazil, northeastern Argentina, and also Bolivia and Uruguay. Several countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Guarani word and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Quibebé, https://en.wikipedia.org/wiki/Quibeb%C3%A9. The dish's own page was opened. It names Argentina, Bolivia, Paraguay, Uruguay and Brazil, so no single cuisine is stated and the score is 3.",
