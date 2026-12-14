@@ -59232,7 +59232,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead describes the bun and the London Bath bun. It does not name Bath as a place. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bath bun, https://en.wikipedia.org/wiki/Bath_bun"
@@ -59242,7 +59242,7 @@
     "name": "Chelsea bun",
     "name_variations": [],
     "description": "The Chelsea bun is a type of spiced bun that was first baked in the 18th century at the Bun House in Chelsea, London, an establishment favoured by Hanoverian royalty accustomed to similar pastries in their native cuisine. The shop was demolished in 1839. The bun is made of a rich yeast dough flavoured with lemon peel, cinnamon or mixed spice. The dough is rolled out, spread with a mixture of currants, brown sugar and butter, then formed into a square-sided log. The...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59262,17 +59262,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it was first baked at the Bun House in Chelsea, London. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chelsea bun, https://en.wikipedia.org/wiki/Chelsea_bun"
+    "authenticity_basis": "Wikipedia: Chelsea bun, https://en.wikipedia.org/wiki/Chelsea_bun. The lead places the first baking in Chelsea, London. Score 4."
   },
   {
     "id": "colston-bun",
     "name": "Colston bun",
     "name_variations": [],
     "description": "A Colston bun is a sweet bun made of a yeast dough flavoured with dried fruit such as currants, candied peel, and sweet spices. It is made in the city of Bristol, England, and named after Edward Colston, a local merchant and MP, who created the original recipe. There are two size categories: \"dinner plate\", with eight wedge marks on the surface, and \"ha'penny staver\", an individual-sized bun. The Colston bun is traditionally distributed to children on Colston Day (13...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59292,16 +59292,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Colston bun, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Colston bun, opened 2026-12-05. Pass 114 (2026-12-15): The lead says it is made in Bristol, England. Cuisine British to English, an existing label. Score stays 4. The name line already names Edward Colston and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Colston bun, https://en.wikipedia.org/wiki/Colston_bun",
+    "authenticity_basis": "Wikipedia: Colston bun, https://en.wikipedia.org/wiki/Colston_bun. The lead places it in Bristol, England. Score 4.",
     "name_line": "Named after Edward Colston, a Bristol merchant and MP, credited with the original recipe."
   },
   {
     "id": "dripping-cake",
     "name": "Dripping cake",
-    "name_variations": [],
+    "name_variations": [
+      "dripper"
+    ],
     "description": "A dripping cake, also known as a dripper, is a traditional bread from Great Britain. The main ingredients are dripping, flour, yeast, brown sugar, spices, currants and raisins. The ingredients are mixed thoroughly and baked in an oven. Variations of dripping cake can be found in Wales, and in parts of England including Gloucestershire and Yorkshire. In Gloucestershire the dripping is allowed to form a toffee-like layer at the base of the cake. It can be confused with the...",
     "cuisine": "British",
     "category": "bread",
@@ -59323,7 +59325,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional bread from Great Britain. Cuisine stays British. Score stays 4. Also known as a dripper, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Dripping cake, https://en.wikipedia.org/wiki/Dripping_cake"
@@ -59353,7 +59355,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it originated in Yorkshire. Yorkshire is not a cuisine label. Cuisine stays British. Score stays 4. The turf cake was not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Fat rascal, https://en.wikipedia.org/wiki/Fat_rascal"
@@ -59383,15 +59385,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it is traditionally eaten on Good Friday in the United Kingdom. Cuisine stays British. Score stays 4. Name line added: the page says the cross represents the crucifixion.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hot cross bun, https://en.wikipedia.org/wiki/Hot_cross_bun"
+    "authenticity_basis": "Wikipedia: Hot cross bun, https://en.wikipedia.org/wiki/Hot_cross_bun",
+    "name_line": "The cross represents the crucifixion of Jesus."
   },
   {
     "id": "iced-bun",
     "name": "Iced bun",
-    "name_variations": [],
+    "name_variations": [
+      "Swiss bun",
+      "iced finger"
+    ],
     "description": "An iced bun (also known as Swiss bun or iced finger) is a bread bun normally with a white or pink icing sugar glaze covering the top. The dough may be enriched (made with eggs, milk, and butter) or simply an oblong bread roll. In some bakeries or recipes, iced buns are garnished with additional sweets or are decorated as ballet slippers or other shapes. Iced buns can be filled. A \"raspberry bun\" contains a small amount of raspberry (or sometimes strawberry) jam filling,...",
     "cuisine": "British",
     "category": "bread",
@@ -59413,7 +59419,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead describes the bun and names no country. The short lead is not taken as a reason to drop a real bun. Cuisine stays British. Score stays 4. Also known as Swiss bun and iced finger, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Iced bun, https://en.wikipedia.org/wiki/Iced_bun"
@@ -59443,7 +59449,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of British breads. Cuisine stays British. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of British breads, https://en.wikipedia.org/wiki/List_of_British_breads"
@@ -59451,9 +59457,14 @@
   {
     "id": "lardy-cake",
     "name": "Lardy cake",
-    "name_variations": [],
+    "name_variations": [
+      "lardy bread",
+      "lardy Johns",
+      "dough cake",
+      "fourses cake"
+    ],
     "description": "Lardy cake, also known as lardy bread, lardy Johns, dough cake, and fourses cake, is a traditional spiced bread enriched with lard and found in several southern counties of England, including Sussex, Surrey, Hampshire, Berkshire, Wiltshire, Dorset, and Gloucestershire, each claiming to be the original source. It remains a popular weekend tea cake.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59473,10 +59484,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it is found in several southern counties of England. Cuisine British to English, an existing label. Score stays 4. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lardy cake, https://en.wikipedia.org/wiki/Lardy_cake"
+    "authenticity_basis": "Wikipedia: Lardy cake, https://en.wikipedia.org/wiki/Lardy_cake. The lead places it in southern England. Score 4."
   },
   {
     "id": "london-bun",
@@ -59503,7 +59514,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead describes the bun and does not state an origin beyond the name. Cuisine stays British. Score stays 4. The finger bun was not added: the page says it should not be confused with this bun. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: London bun, https://en.wikipedia.org/wiki/London_bun"
@@ -59546,7 +59557,7 @@
         "note": "This file supplied the ingredient list (2 specific ingredients)."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Baba au rhum (baba-au-rhum) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Baba au rhum (baba-au-rhum) on 2026-12-05: the same dish on the same page. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead describes the cake and names no country. Cuisine stays Unspecified. Score stays 3. Baba au rhum was already stored. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Rum baba, https://en.wikipedia.org/wiki/Rum_baba. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
@@ -59556,7 +59567,10 @@
   {
     "id": "saffron-bun",
     "name": "Saffron bun",
-    "name_variations": [],
+    "name_variations": [
+      "Cornish tea treat bun",
+      "revel bun"
+    ],
     "description": "A saffron bun, Cornish tea treat bun or revel bun is a rich, spiced yeast-leavened sweet bun that is flavoured with saffron and contains dried fruit including currants and raisins similar to a teacake. The main ingredients are plain flour, butter, yeast, caster sugar, currants and sultanas. Larger versions baked in a loaf tin are known as saffron cake. Similar buns are Swedish lussebulle or lussekatt and Norwegian lussekatt.",
     "cuisine": "Unspecified",
     "category": "bread",
@@ -59589,7 +59603,7 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun, which says: it gives Cornish and Scandinavian names and no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun. The dish's own page was opened. It gives Cornish and Scandinavian names and no single country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun, which says: it gives Cornish and Scandinavian names and no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun. The dish's own page was opened. It gives Cornish and Scandinavian names and no single country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead gives Cornish names and says similar buns exist in Sweden and Norway. No single country is stated as the origin. Cuisine stays Unspecified. Score stays 3. Cornish tea treat bun and revel bun added to name_variations. Saffron cake was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Saffron bun, https://en.wikipedia.org/wiki/Saffron_bun. The dish's own page was opened. It gives Cornish and Scandinavian names and no single country, so no single cuisine is stated and the score is 3."
@@ -59597,7 +59611,9 @@
   {
     "id": "soul-cake",
     "name": "Soul cake",
-    "name_variations": [],
+    "name_variations": [
+      "soulmass-cake"
+    ],
     "description": "A soul cake, also known as a soulmass-cake, is a small round cake with sweet spices, which resembles a shortbread biscuit. It is traditionally made for Halloween, All Saints' Day, and All Souls' Day to commemorate the dead in many Christian traditions. The cakes, often simply referred to as souls, are given out to soulers (mainly consisting of children and the poor) who go from door to door during the days of Allhallowtide, singing and saying prayers \"for the souls of the...",
     "cuisine": "Unspecified",
     "category": "bread",
@@ -59619,7 +59635,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake, which says: it ties it to many Christian traditions and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake. The dish's own page was opened. It ties it to many Christian traditions and names no single country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake, which says: it ties it to many Christian traditions and names no single country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake. The dish's own page was opened. It ties it to many Christian traditions and names no single country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead says the cake is made in many Christian traditions and names no country. Cuisine stays Unspecified. Score stays 3. Also known as a soulmass-cake, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Soul cake, https://en.wikipedia.org/wiki/Soul_cake. The dish's own page was opened. It ties it to many Christian traditions and names no single country, so no single cuisine is stated and the score is 3."
@@ -59649,17 +59665,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake, which says: it describes different baked goods in the UK, the USA and Sweden; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake. The dish's own page was opened. It describes different baked goods in the UK, the USA and Sweden, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake, which says: it describes different baked goods in the UK, the USA and Sweden; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake. The dish's own page was opened. It describes different baked goods in the UK, the USA and Sweden, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead says teacake is a term for a variety of baked goods in the UK, the USA, Sweden, India and Australia. The opened page is a family of different goods. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake. The dish's own page was opened. It describes different baked goods in the UK, the USA and Sweden, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Teacake, https://en.wikipedia.org/wiki/Teacake. The lead says the name covers different baked goods in several countries. Score 2."
   },
   {
     "id": "sally-lunn-bun",
     "name": "Sally Lunn bun",
     "name_variations": [],
     "description": "A Sally Lunn is a large bun or teacake, a type of batter bread, made with a yeast dough including cream and eggs, similar to the sweet brioche breads of France. Sometimes served warm and sliced, with butter, it was first recorded in 1780 in Bath in southwest England. As a tea cake, it is popular in Canada and England. There are many variations of Sally Lunn cake in American cuisine, some made with yeast, with variations that add cornmeal, sour cream or buttermilk to the...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59679,17 +59695,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British breads."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British breads. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it was first recorded in 1780 in Bath, in southwest England. Cuisine British to English, an existing label. Score stays 4. American variations were not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sally Lunn bun, https://en.wikipedia.org/wiki/Sally_Lunn_bun"
+    "authenticity_basis": "Wikipedia: Sally Lunn bun, https://en.wikipedia.org/wiki/Sally_Lunn_bun. The lead says it was first recorded in Bath, England. Score 4."
   },
   {
     "id": "apple-crumble",
     "name": "Apple crumble",
     "name_variations": [],
     "description": "A crumble (British English) or crisp (American English) is a baked fruit dessert with a streusel like topping, made with flour, sugar and fat (normally butter). They were simple dishes until after World War II, when they started to appear with recipes containing the addition of oats, nuts or coconut. With the popular fillings of apple and rhubarb for sweet dessert varieties, there are savoury fillings which contain meat, cheese or vegetables. As a dessert, crumbles and...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59709,10 +59725,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The opened page is Crumble, a British dessert also called a crisp in American English, with sweet and savoury fillings. It is not an article on apple crumble alone. Cuisine was British. Set to Unspecified. Score 4 to 2. Crisp was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble. The opened page is the crumble family, not an article on apple crumble. Score 2."
   },
   {
     "id": "arctic-roll",
@@ -59752,7 +59768,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Rollo Ártico (rollo-artico): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Rollo Ártico (rollo-artico): the same dish under another language's title. Pass 114 (2026-12-15): The lead calls it a British ice cream cake. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Arctic roll, https://en.wikipedia.org/wiki/Arctic_roll"
@@ -59762,7 +59778,7 @@
     "name": "Bakewell Pudding",
     "name_variations": [],
     "description": "Bakewell pudding is an English dessert consisting of a flaky pastry base with a layer of sieved jam topped with a filling made of egg and almond paste.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59782,17 +59798,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it an English dessert. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bakewell pudding, https://en.wikipedia.org/wiki/Bakewell_pudding"
+    "authenticity_basis": "Wikipedia: Bakewell pudding, https://en.wikipedia.org/wiki/Bakewell_pudding. The lead calls it an English dessert. Score 4."
   },
   {
     "id": "bakewell-tart",
     "name": "Bakewell tart",
     "name_variations": [],
     "description": "The Bakewell tart is a traditional English cake originating in the town of Bakewell, in the Derbyshire Dales district of Derbyshire. It consists of a shortcrust pastry shell filled with layers of raspberry jam and frangipane—a sweet sponge cake made with almond flour—topped with flaked almonds. This dessert is a variant of the earlier Bakewell pudding.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59812,17 +59828,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional English cake from Bakewell in Derbyshire, and a variant of the Bakewell pudding. Cuisine British to English, an existing label. Score stays 4. The pudding was not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bakewell tart, https://en.wikipedia.org/wiki/Bakewell_tart"
+    "authenticity_basis": "Wikipedia: Bakewell tart, https://en.wikipedia.org/wiki/Bakewell_tart. The lead places it in Bakewell, England. Score 4."
   },
   {
     "id": "banoffee-pie",
     "name": "Banoffee pie",
-    "name_variations": [],
+    "name_variations": [
+      "banoffi pie"
+    ],
     "description": "Banoffee pie or banoffi pie is an English dessert pie made from bananas, whipped cream, and a thick caramel sauce (made from boiled condensed milk or milk jam), combined either on a pastry base or one made from crumbled biscuits and butter. Some versions include chocolate, coffee, or both. The name is a portmanteau combining the words banana and toffee.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59842,10 +59860,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Banoffee pie, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Banoffee pie, opened 2026-12-05. Pass 114 (2026-12-15): The lead calls it an English dessert pie. Cuisine British to English, an existing label. Score stays 4. The name line already gives the portmanteau and stays. Also known as banoffi pie, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Banoffee pie, https://en.wikipedia.org/wiki/Banoffee_pie",
+    "authenticity_basis": "Wikipedia: Banoffee pie, https://en.wikipedia.org/wiki/Banoffee_pie. The lead calls it an English dessert. Score 4.",
     "name_line": "A portmanteau of banana and toffee."
   },
   {
@@ -59853,7 +59871,7 @@
     "name": "Blackberry cobbler",
     "name_variations": [],
     "description": "Cobbler is a dessert or savory dish consisting of a fruit or savoury filling poured into a large baking dish and covered with a batter, biscuit, or dumpling (in the United Kingdom) before being baked. Cobbler is part of the cuisine of the United Kingdom, Australia and United States. The Joy of Cooking said of the cobbler, \"while neither tidy or shapely, it is indisputably delicious\", while The Washington Post said the phrase \"as American as apple pie\" should really be \"as...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -59873,10 +59891,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The opened page is Cobbler, which it says is part of the cuisine of the United Kingdom, Australia and the United States. It is not an article on the blackberry cobbler. Cuisine was British. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cobbler (food), https://en.wikipedia.org/wiki/Cobbler_(food)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Cobbler (food), https://en.wikipedia.org/wiki/Cobbler_(food). The opened page is the cobbler family and names three countries. Score 2."
   },
   {
     "id": "bread-and-butter-pudding",
@@ -59916,7 +59934,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Budín de pan y mantequilla (budin-de-pan-y-mantequilla): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Budín de pan y mantequilla (budin-de-pan-y-mantequilla): the same dish under another language's title. Pass 114 (2026-12-15): The lead calls it a bread pudding in British cuisine. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bread and butter pudding, https://en.wikipedia.org/wiki/Bread_and_butter_pudding"
@@ -59946,7 +59964,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead describes the cake and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Carrot cake, https://en.wikipedia.org/wiki/Carrot_cake. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -59976,10 +59994,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee, which says: it credits the French chef Escoffier and Queen Victoria and names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee. The dish's own page was opened. It credits the French chef Escoffier and Queen Victoria and names no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee, which says: it credits the French chef Escoffier and Queen Victoria and names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee. The dish's own page was opened. It credits the French chef Escoffier and Queen Victoria and names no country of origin, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead credits the dish to Auguste Escoffier for a jubilee of Queen Victoria, and says which jubilee is widely thought rather than stated. No single cuisine is named. Cuisine stays Unspecified. Score stays 3. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee. The dish's own page was opened. It credits the French chef Escoffier and Queen Victoria and names no country of origin, so no single cuisine is stated and the score is 3."
+    "authenticity_basis": "Wikipedia: Cherries jubilee, https://en.wikipedia.org/wiki/Cherries_jubilee. The dish's own page was opened. It credits the French chef Escoffier and Queen Victoria and names no country of origin, so no single cuisine is stated and the score is 3.",
+    "name_line": "Named for a jubilee of Queen Victoria. Which jubilee is uncertain."
   },
   {
     "id": "chestnut-pudding",
@@ -60006,7 +60025,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding, which says: it calls it a pudding of European cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding. The dish's own page was opened. It calls it a pudding of European cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding, which says: it calls it a pudding of European cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding. The dish's own page was opened. It calls it a pudding of European cuisine, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead calls it a traditional pudding of European cuisine and names no country. European is not a label. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Chestnut pudding, https://en.wikipedia.org/wiki/Chestnut_pudding. The dish's own page was opened. It calls it a pudding of European cuisine, so no single cuisine is stated and the score is 3."
@@ -60036,7 +60055,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it is traditionally served at Christmas dinner in Britain. Cuisine stays British. Score stays 4. Plum pudding was not added: the page says that name can also mean other puddings. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Christmas pudding, https://en.wikipedia.org/wiki/Christmas_pudding"
@@ -60044,7 +60063,9 @@
   {
     "id": "coconut-ice",
     "name": "Coconut ice",
-    "name_variations": [],
+    "name_variations": [
+      "cocoanut ice"
+    ],
     "description": "Coconut ice (in obsolete spelling, cocoanut ice) is a British solid soft confectionery prepared using grated desiccated coconut or just grated coconut, condensed milk and sugar. It typically has a chewy, soft and mildly grainy texture; some versions are semi-hard. Coconut ice is also available in South Africa, some areas of Australia, and New Zealand. Pink food colouring is sometimes added, often on half of the sweet, resulting in pink and white colouration. This is done...",
     "cuisine": "British",
     "category": "dessert",
@@ -60066,7 +60087,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a British confection, also sold in South Africa, Australia and New Zealand. Cuisine stays British. Score stays 4. The obsolete spelling cocoanut ice added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Coconut ice, https://en.wikipedia.org/wiki/Coconut_ice"
@@ -60096,7 +60117,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble, which says: it gives British and American names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble. The dish's own page was opened. It gives British and American names and no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble, which says: it gives British and American names and no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble. The dish's own page was opened. It gives British and American names and no country of origin, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead gives crumble as the British English name and crisp as the American English name. Two countries are named. Cuisine stays Unspecified. Score stays 3. Crisp was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble. The dish's own page was opened. It gives British and American names and no country of origin, so no single cuisine is stated and the score is 3."
@@ -60126,7 +60147,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead describes the tart and names no country. Cuisine stays Unspecified. Score stays 3. Flan pâtissier was not added: it is a separate record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -60134,9 +60155,11 @@
   {
     "id": "ecclefechan-tart",
     "name": "Ecclefechan tart",
-    "name_variations": [],
+    "name_variations": [
+      "Ecclefechan butter tarts"
+    ],
     "description": "Ecclefechan tarts, also known as Ecclefechan butter tarts, are a traditional Scottish baked pastry consisting of an outer pastry crust filled with butter, muscovado sugar, dried fruit such as raisins and cherries, in addition to a small quantity of vinegar. The filling forms a treacle as it bakes. It can also contain chopped almonds and a mixture of spices. They are named after the village of Ecclefechan, located in Dumfries and Galloway in the south of Scotland, where it...",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60156,18 +60179,20 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Ecclefechan tart, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Ecclefechan tart, opened 2026-12-05. Pass 114 (2026-12-15): The lead calls it a traditional Scottish pastry, named after the village of Ecclefechan. Cuisine British to Scottish, an existing label. Score stays 4. The name line already states that and stays. Ecclefechan butter tarts added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ecclefechan tart, https://en.wikipedia.org/wiki/Ecclefechan_tart",
+    "authenticity_basis": "Wikipedia: Ecclefechan tart, https://en.wikipedia.org/wiki/Ecclefechan_tart. The lead calls it a traditional Scottish pastry. Score 4.",
     "name_line": "Named after the village of Ecclefechan in Dumfries and Galloway, Scotland."
   },
   {
     "id": "eton-mess",
     "name": "Eton mess",
-    "name_variations": [],
+    "name_variations": [
+      "Harrow mess"
+    ],
     "description": "Eton mess is a traditional English dessert consisting of a mixture of strawberries or other berries, meringue, and whipped cream. First mentioned in print in 1893, it is commonly believed to originate from Eton College and is served at the annual cricket match against the pupils of Harrow School. Eton mess is occasionally served at Harrow School, where it is called Harrow mess. Eton mess was served in the 1930s in the school's \"sock shop\" (tuck shop), and was originally...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60187,15 +60212,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional English dessert, commonly believed to come from Eton College. Cuisine British to English, an existing label. Score stays 4. Name line added. Also known at Harrow as Harrow mess, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eton mess, https://en.wikipedia.org/wiki/Eton_mess"
+    "authenticity_basis": "Wikipedia: Eton mess, https://en.wikipedia.org/wiki/Eton_mess. The lead calls it a traditional English dessert. Score 4.",
+    "name_line": "Commonly believed to come from Eton College."
   },
   {
     "id": "eve-s-pudding",
     "name": "Eve's pudding",
-    "name_variations": [],
+    "name_variations": [
+      "Mother Eve's pudding"
+    ],
     "description": "Eve's pudding, also known as Mother Eve's pudding, is a type of traditional British pudding made from apples baked under a Victoria sponge cake mixture. The name is a reference to the apple variety traditionally used (an eating apple) called Eve. The pudding can be served with custard, cream, or ice cream. It is a version of Duke of Cumberland's pudding, named after Prince William, Duke of Cumberland. The first known recipe is from 1824 and uses grated bread and grated suet.",
     "cuisine": "British",
     "category": "dessert",
@@ -60217,7 +60245,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Eve's pudding, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Eve's pudding, opened 2026-12-05. Pass 114 (2026-12-15): The lead calls it a traditional British pudding. Cuisine stays British. Score stays 4. The name line already names the Eve apple and stays. Also known as Mother Eve's pudding, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Eve's pudding, https://en.wikipedia.org/wiki/Eve%27s_pudding",
@@ -60248,7 +60276,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): Wikipedia has no article at English cake, looked up 2026-12-15. The stored source is still List of British desserts. Cuisine stays British. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of British desserts, https://en.wikipedia.org/wiki/List_of_British_desserts"
@@ -60278,7 +60306,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it originated in Great Britain. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Flummery, https://en.wikipedia.org/wiki/Flummery"
@@ -60290,7 +60318,7 @@
       "Fool"
     ],
     "description": "A fool is an English dessert. Traditionally, fruit fool is made by folding puréed stewed fruit (classically gooseberries) into sweet custard. Modern fool recipes often use whipped cream instead of custard. Additionally, a flavouring such as rose water may be added.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60310,10 +60338,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Fruit fool, opened 2026-12-05. Folded in Fool (fool) on 2026-12-05: the cited Fool page is a disambiguation page and was not carried over. Fruit fool is the dessert.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Fruit fool, opened 2026-12-05. Folded in Fool (fool) on 2026-12-05: the cited Fool page is a disambiguation page and was not carried over. Fruit fool is the dessert. Pass 114 (2026-12-15): The lead calls a fool an English dessert. Cuisine British to English, an existing label. Score stays 4. The name line already says the reason for the name is unclear and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fruit fool, https://en.wikipedia.org/wiki/Fruit_fool",
+    "authenticity_basis": "Wikipedia: Fruit fool, https://en.wikipedia.org/wiki/Fruit_fool. The lead calls it an English dessert. Score 4.",
     "name_line": "Why it is called a fool is unclear."
   },
   {
@@ -60341,7 +60369,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it originates from Kent. Kent is not a cuisine label. Cuisine stays British. Score stays 4. A legend about its invention was not picked. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gypsy tart, https://en.wikipedia.org/wiki/Gypsy_tart"
@@ -60371,7 +60399,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory, which says: it names Great Britain and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory. The dish's own page was opened. It names Great Britain and Ireland, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory, which says: it names Great Britain and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory. The dish's own page was opened. It names Great Britain and Ireland, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead says it is served particularly in Great Britain and Ireland. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Knickerbocker glory, https://en.wikipedia.org/wiki/Knickerbocker_glory. The dish's own page was opened. It names Great Britain and Ireland, so no single cuisine is stated and the score is 3."
@@ -60381,7 +60409,7 @@
     "name": "Manchester tart",
     "name_variations": [],
     "description": "Manchester tart is a traditional English baked tart consisting of a shortcrust pastry shell spread with raspberry jam, covered with a custard filling and topped with flakes of coconut and a maraschino cherry. A common variation has a layer of thinly sliced bananas under the custard.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60401,17 +60429,20 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional English baked tart. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Manchester tart, https://en.wikipedia.org/wiki/Manchester_tart"
+    "authenticity_basis": "Wikipedia: Manchester tart, https://en.wikipedia.org/wiki/Manchester_tart. The lead calls it a traditional English tart. Score 4."
   },
   {
     "id": "maids-of-honour-tart",
     "name": "Maids of honour tart",
-    "name_variations": [],
+    "name_variations": [
+      "maids of honour cake",
+      "Richmond maids of honour"
+    ],
     "description": "Maids of honour tart (also known as maids of honour cake and Richmond maids of honour) is a traditional English baked tart consisting of a puff pastry shell filled with cheese curds. A variation is to add jam or almonds and nutmeg. Traditionally the tart was a puff pastry filled with sweetened milk curds.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60431,10 +60462,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional English baked tart. Cuisine British to English, an existing label. Score stays 4. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maids of honour tart, https://en.wikipedia.org/wiki/Maids_of_honour_tart"
+    "authenticity_basis": "Wikipedia: Maids of honour tart, https://en.wikipedia.org/wiki/Maids_of_honour_tart. The lead calls it a traditional English tart. Score 4."
   },
   {
     "id": "mince-pie",
@@ -60444,7 +60475,7 @@
       "Minced pie"
     ],
     "description": "A mince pie is a sweet pie of English origin filled with mincemeat: a mixture of fruits, nuts, spices and a spirit—usually brandy—or vinegar. Also included is a fat, traditionally beef suet, although vegetable alternatives can be used. A mince pie is traditionally served during the Christmas season in much of the English-speaking world. Its history is a matter of debate but it dates back to the medieval period, possibly to the eleventh century, when returning European...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60464,17 +60495,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Minced pie (minced-pie) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Minced pie (minced-pie) on 2026-12-05: the same dish on the same page. Pass 114 (2026-12-15): The lead calls it a sweet pie of English origin. The history is a matter of debate, and no story was picked. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mince pie, https://en.wikipedia.org/wiki/Mince_pie"
+    "authenticity_basis": "Wikipedia: Mince pie, https://en.wikipedia.org/wiki/Mince_pie. The lead calls it a pie of English origin. Score 4."
   },
   {
     "id": "raspberry-ripple",
     "name": "Raspberry Ripple",
     "name_variations": [],
     "description": "Raspberry ripple is a popular flavour of ice cream particularly in Great Britain and also elsewhere . It consists of raspberry syrup injected into vanilla ice cream. \"Raspberry ripple\" was also the name given to other raspberry-flavoured food products in the 1920s. The term \"ripple\" in ice cream manufacture and consumption may have originated in the United States where from the 1930s, it was used to denote any type of ice cream ribboned through with coloured and flavoured...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60494,17 +60525,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it is particularly British and also eaten elsewhere, and that the word ripple may have originated in the United States. No single origin is stated. Cuisine was British. Set to Unspecified. Score 4 to 3. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Raspberry ripple, https://en.wikipedia.org/wiki/Raspberry_ripple"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Raspberry ripple, https://en.wikipedia.org/wiki/Raspberry_ripple. The lead names Britain and a possible United States origin for the word, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "rhubarb-crumble",
     "name": "Rhubarb crumble",
     "name_variations": [],
     "description": "A crumble (British English) or crisp (American English) is a baked fruit dessert with a streusel like topping, made with flour, sugar and fat (normally butter). They were simple dishes until after World War II, when they started to appear with recipes containing the addition of oats, nuts or coconut. With the popular fillings of apple and rhubarb for sweet dessert varieties, there are savoury fillings which contain meat, cheese or vegetables. As a dessert, crumbles and...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60524,10 +60555,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The opened page is Crumble, not an article on rhubarb crumble. The lead names the British crumble and the American crisp. Cuisine was British. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Crumble, https://en.wikipedia.org/wiki/Crumble. The opened page is the crumble family, not an article on rhubarb crumble. Score 2."
   },
   {
     "id": "shortcake",
@@ -60554,17 +60585,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead says shortcake has multiple variations, including British ones and a Chinese shortcake. The page is a family of shortcakes. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Shortcake, https://en.wikipedia.org/wiki/Shortcake. The lead describes several different shortcakes, including a Chinese one. Score 2."
   },
   {
     "id": "shrewsbury-cake",
     "name": "Shrewsbury cake",
-    "name_variations": [],
+    "name_variations": [
+      "Shrewsbury biscuit"
+    ],
     "description": "A Shrewsbury cake or Shrewsbury biscuit is a classic English dessert, named after Shrewsbury, the county town of Shropshire. They are made from dough that contains sugar, flour, egg, butter and lemon zest; dried fruit is also often added. Shrewsbury cakes can be small in size for serving several at a time, or large for serving as a dessert in themselves.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60584,10 +60617,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Shrewsbury cake, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Shrewsbury cake, opened 2026-12-05. Pass 114 (2026-12-15): The lead calls it a classic English dessert, named after Shrewsbury. Cuisine British to English, an existing label. Score stays 4. The name line already states that and stays. Also known as a Shrewsbury biscuit, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shrewsbury cake, https://en.wikipedia.org/wiki/Shrewsbury_cake",
+    "authenticity_basis": "Wikipedia: Shrewsbury cake, https://en.wikipedia.org/wiki/Shrewsbury_cake. The lead calls it a classic English dessert. Score 4.",
     "name_line": "Named after Shrewsbury, the county town of Shropshire."
   },
   {
@@ -60615,7 +60648,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Spoom, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Spoom, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom, which says: its lead names no country of origin; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead gives the Italian word for the name and distinguishes Italian spumoni. No country is named for this dish. Cuisine stays Unspecified. Score stays 3. The name line already gives the meaning and stays. Spumoni was not folded.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Spoom, https://en.wikipedia.org/wiki/Spoom. The dish's own page was opened. Its lead names no country of origin, so no single cuisine is stated and the score is 3.",
@@ -60646,7 +60679,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Spotted dick, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Spotted dick, opened 2026-12-05. Pass 114 (2026-12-15): The lead calls it a traditional British steamed pudding. Cuisine stays British. Score stays 4. The name line already explains the words and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Spotted dick, https://en.wikipedia.org/wiki/Spotted_dick",
@@ -60677,7 +60710,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says both the pudding and the drink were popular in British cuisine. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Syllabub, https://en.wikipedia.org/wiki/Syllabub"
@@ -60689,7 +60722,7 @@
       "Piskóta"
     ],
     "description": "Sponge cake is a light cake made with egg whites, flour and sugar, sometimes leavened with baking powder. Most sponge cakes contain egg yolks, but some do not, such as angel food cake. The sponge cake is thought to be one of the first non-yeasted cakes, and the earliest attested sponge cake recipe in English is found in a book by the poet Gervase Markham, The English Huswife (1615). The cake was more like a cracker: thin and crisp. The modern sponge cakes arose when...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60720,17 +60753,19 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Piskóta on hu Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Piskóta (piskota) on 2026-12-05: Hungarian Wikipedia: Piskóta is the article on sponge cake; it calls it a cake of European origin.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Piskóta (piskota) on 2026-12-05: Hungarian Wikipedia: Piskóta is the article on sponge cake; it calls it a cake of European origin. Pass 114 (2026-12-15): The lead describes the cake and gives an early recipe in English. It names no single cuisine. Cuisine was British. Set to Unspecified. Score 4 to 3. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sponge cake, https://en.wikipedia.org/wiki/Sponge_cake"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sponge cake, https://en.wikipedia.org/wiki/Sponge_cake. The lead names no single cuisine, so the score is 3."
   },
   {
     "id": "sussex-pond-pudding",
     "name": "Sussex pond pudding",
-    "name_variations": [],
+    "name_variations": [
+      "well pudding"
+    ],
     "description": "Sussex pond pudding, or well pudding, is a traditional English pudding from the southern county of Sussex. It is made of a suet pastry, filled with butter and sugar, and is boiled or steamed for several hours. Modern versions of the recipe often include a whole lemon enclosed in the pastry. The dish is first recorded in Hannah Woolley's 1672 book The Queen-Like Closet. The pudding has gone out of fashion over the years, perhaps due to diet consciousness, although the...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60750,10 +60785,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional English pudding from Sussex. Cuisine British to English, an existing label. Score stays 4. Also known as well pudding, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sussex pond pudding, https://en.wikipedia.org/wiki/Sussex_pond_pudding"
+    "authenticity_basis": "Wikipedia: Sussex pond pudding, https://en.wikipedia.org/wiki/Sussex_pond_pudding. The lead calls it a traditional English pudding. Score 4."
   },
   {
     "id": "treacle-tart",
@@ -60780,7 +60815,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a British tart. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Treacle tart, https://en.wikipedia.org/wiki/Treacle_tart"
@@ -60792,7 +60827,7 @@
       "Victoria sponge cake"
     ],
     "description": "Sponge cake is a light cake made with egg whites, flour and sugar, sometimes leavened with baking powder. Most sponge cakes contain egg yolks, but some do not, such as angel food cake. The sponge cake is thought to be one of the first non-yeasted cakes, and the earliest attested sponge cake recipe in English is found in a book by the poet Gervase Markham, The English Huswife (1615). The cake was more like a cracker: thin and crisp. The modern sponge cakes arose when...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60812,10 +60847,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Sponge cake, opened 2026-12-05. Folded in Victoria sponge cake (victoria-sponge-cake) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Sponge cake, opened 2026-12-05. Folded in Victoria sponge cake (victoria-sponge-cake) on 2026-12-05: the same dish on the same page. Pass 114 (2026-12-15): Victoria sponge redirects to Sponge cake. The lead describes sponge cake and does not mention this cake or the queen. Cuisine was British. Set to Unspecified. Score 4 to 3. The stored name line was not in this lead and was left.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sponge cake, https://en.wikipedia.org/wiki/Sponge_cake",
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Sponge cake, https://en.wikipedia.org/wiki/Sponge_cake. Victoria sponge redirects here. The lead names no single cuisine, so the score is 3.",
     "name_line": "Named after Queen Victoria."
   },
   {
@@ -60854,7 +60889,7 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): Wikipedia has no article at Yorkshire curd tart, looked up 2026-12-15. The stored source is still List of British desserts. Cuisine stays British. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of British desserts, https://en.wikipedia.org/wiki/List_of_British_desserts bbcgoodfood.com: https://www.bbcgoodfood.com/recipes/yorkshire-curd-tart. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
@@ -60862,9 +60897,11 @@
   {
     "id": "angel-cake",
     "name": "Angel cake",
-    "name_variations": [],
+    "name_variations": [
+      "Angel Layer Cake"
+    ],
     "description": "Angel Cake (or Angel Layer Cake) is a three-layered, loaf-shaped sponge cake. Its main ingredients are butter, sugar, eggs, flour, food colouring, and buttercream icing. White icing may be spread on top if wanted. It is normally served in rectangular slices. First appearing in England in the 1950s, it has become a popular cake sold in supermarkets across the United Kingdom, and is also sold in Ireland, Australia, New Zealand, and North America.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60884,17 +60921,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it first appeared in England in the 1950s. Cuisine British to English, an existing label. Score stays 4. Also known as Angel Layer Cake, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Angel cake, https://en.wikipedia.org/wiki/Angel_cake"
+    "authenticity_basis": "Wikipedia: Angel cake, https://en.wikipedia.org/wiki/Angel_cake. The lead says it first appeared in England. Score 4."
   },
   {
     "id": "banbury-cake",
     "name": "Banbury cake",
     "name_variations": [],
     "description": "A Banbury cake is a spiced, oval-shaped puff pastry filled with currants. Since the mid-19th century, Banbury cakes have grown increasingly similar to Eccles cakes, but the earlier versions were quite different from the modern pastry. Besides currants, the filling typically includes mixed peel, brown sugar, rum, and nutmeg. Banbury cakes are traditionally eaten with afternoon tea. Once made and sold exclusively in Banbury, England, Banbury cakes have been made in the...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60914,10 +60951,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it was made and sold in Banbury, England. Cuisine British to English, an existing label. Score stays 4. Eccles cake was not folded: the page says the earlier versions differed. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Banbury cake, https://en.wikipedia.org/wiki/Banbury_cake"
+    "authenticity_basis": "Wikipedia: Banbury cake, https://en.wikipedia.org/wiki/Banbury_cake. The lead places it in Banbury, England. Score 4."
   },
   {
     "id": "battenberg-cake",
@@ -60926,7 +60963,7 @@
       "Battenburg Cake"
     ],
     "description": "Battenberg or Battenburg cake is a light sponge cake with coloured sections held together with jam and covered in marzipan. In cross section, the cake has a distinctive pink-and-yellow check pattern. It originated in England. The chequered patterns on many emergency vehicles' liveries are officially referred to as Battenburg markings because of their resemblance to the cake.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -60946,10 +60983,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Battenburg Cake (battenburg-cake) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Battenburg Cake (battenburg-cake) on 2026-12-05: the same dish on the same page. Pass 114 (2026-12-15): The lead says it originated in England. Cuisine British to English, an existing label. Score stays 4. Also known as Battenburg cake, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Battenberg cake, https://en.wikipedia.org/wiki/Battenberg_cake"
+    "authenticity_basis": "Wikipedia: Battenberg cake, https://en.wikipedia.org/wiki/Battenberg_cake. The lead says it originated in England. Score 4."
   },
   {
     "id": "caraway-seed-cake",
@@ -60976,7 +61013,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The opened page is Seed cake, a traditional British cake flavoured with caraway or other seeds. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Caraway seed cake, https://en.wikipedia.org/wiki/Caraway_seed_cake"
@@ -60988,7 +61025,7 @@
       "Sad cake"
     ],
     "description": "Chorley cakes are flattened, fruit filled pastry cakes, traditionally associated with the town of Chorley in Lancashire, England.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61008,17 +61045,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sad cake (sad-cake) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sad cake (sad-cake) on 2026-12-05: the same dish on the same page. Pass 114 (2026-12-15): The lead associates it with Chorley in Lancashire, England. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chorley cake, https://en.wikipedia.org/wiki/Chorley_cake"
+    "authenticity_basis": "Wikipedia: Chorley cake, https://en.wikipedia.org/wiki/Chorley_cake. The lead places it in Chorley, England. Score 4."
   },
   {
     "id": "date-and-walnut-loaf",
     "name": "Date and walnut loaf",
     "name_variations": [],
     "description": "Date and walnut loaf is a traditional bread eaten in Britain, made using dates and walnuts. It is often made with treacle or tea to give it a dark brown colour. Traditionally from Scotland, date and walnut loaf remains enjoyed in many tea rooms around the country. It is also enjoyed in cafes, bakeries and tea rooms in Australia, New Zealand and across the Commonwealth. Date bread was first recorded as a recipe in 1939, and is most popular around holidays like Christmas...",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61038,17 +61075,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it is traditionally from Scotland, and is also eaten in Britain and in other Commonwealth countries. Cuisine British to Scottish, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Date and walnut loaf, https://en.wikipedia.org/wiki/Date_and_walnut_loaf"
+    "authenticity_basis": "Wikipedia: Date and walnut loaf, https://en.wikipedia.org/wiki/Date_and_walnut_loaf. The lead says it is traditionally from Scotland. Score 4."
   },
   {
     "id": "eccles-cake",
     "name": "Eccles cake",
     "name_variations": [],
     "description": "An Eccles cake is a small, round turnover, filled with currants and made from flaky pastry with butter, sometimes topped with brown sugar. It originated in Eccles, England.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61068,10 +61105,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Eccles cake, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Eccles cake, opened 2026-12-05. Pass 114 (2026-12-15): The lead says it originated in Eccles, England. Cuisine British to English, an existing label. Score stays 4. The name line already names the town and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Eccles cake, https://en.wikipedia.org/wiki/Eccles_cake",
+    "authenticity_basis": "Wikipedia: Eccles cake, https://en.wikipedia.org/wiki/Eccles_cake. The lead says it originated in Eccles, England. Score 4.",
     "name_line": "Named after the town of Eccles, historically in Lancashire."
   },
   {
@@ -61079,7 +61116,7 @@
     "name": "Madeira cake",
     "name_variations": [],
     "description": "Madeira cake is a sponge or butter cake in traditional English cookery.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61099,10 +61136,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a cake in traditional English cookery. Cuisine British to English, an existing label. Score stays 4. The lead does not say why it is called Madeira. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Madeira cake, https://en.wikipedia.org/wiki/Madeira_cake"
+    "authenticity_basis": "Wikipedia: Madeira cake, https://en.wikipedia.org/wiki/Madeira_cake. The lead calls it a cake in traditional English cookery. Score 4."
   },
   {
     "id": "malt-loaf",
@@ -61129,7 +61166,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead describes the bread and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Malt loaf, https://en.wikipedia.org/wiki/Malt_loaf. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -61139,7 +61176,7 @@
     "name": "Pink Wafer",
     "name_variations": [],
     "description": "A wafer is a crisp, often sweet, very thin, flat, light biscuit, often used to decorate ice cream, and also used as a garnish on some sweet dishes. They frequently have a waffle surface pattern but may also be patterned with insignia of the food's manufacturer or may be patternless. Some chocolate bars, such as Kit Kat and Toffee Crisp, are wafers with chocolate in and around them. This adds an extra layer of texture which makes the dish it Is served with have a slight...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61159,15 +61196,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The opened page is Wafer, a general thin biscuit, including bars such as Kit Kat. It is not an article on the pink wafer. Cuisine was British. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wafer, https://en.wikipedia.org/wiki/Wafer"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Wafer, https://en.wikipedia.org/wiki/Wafer. The opened page is the wafer family, not an article on the pink wafer. Score 2."
   },
   {
     "id": "rock-cake",
     "name": "Rock cake",
-    "name_variations": [],
+    "name_variations": [
+      "rock bun"
+    ],
     "description": "A rock cake, also called a rock bun, is a small cake with a rough surface resembling a rock. They were promoted by the British Ministry of Food during the Second World War since they required fewer eggs and less sugar than ordinary cakes, important savings in a time of strict rationing. Traditional recipes bulked them with oatmeal, which was more readily available than white flour.",
     "cuisine": "British",
     "category": "dessert",
@@ -61189,10 +61228,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says the cakes were promoted by the British Ministry of Food and are named for a rough surface like a rock. Cuisine stays British. Score stays 4. Name line added. Also known as a rock bun, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rock cake, https://en.wikipedia.org/wiki/Rock_cake"
+    "authenticity_basis": "Wikipedia: Rock cake, https://en.wikipedia.org/wiki/Rock_cake",
+    "name_line": "Named for a rough surface resembling a rock."
   },
   {
     "id": "simnel-cake",
@@ -61219,7 +61259,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake, which says: it names the United Kingdom and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake. The dish's own page was opened. It names the United Kingdom and Ireland, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake, which says: it names the United Kingdom and Ireland; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake. The dish's own page was opened. It names the United Kingdom and Ireland, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead says it is widely eaten in the United Kingdom, Ireland, and countries people moved to from them. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Simnel cake, https://en.wikipedia.org/wiki/Simnel_cake. The dish's own page was opened. It names the United Kingdom and Ireland, so no single cuisine is stated and the score is 3."
@@ -61251,7 +61291,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Strawberry shortcake (dessert), https://en.wikipedia.org/wiki/Strawberry_shortcake_(dessert). The dish's own page calls it an American dessert. The stored cuisine was British.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Strawberry shortcake (dessert), https://en.wikipedia.org/wiki/Strawberry_shortcake_(dessert). The dish's own page calls it an American dessert. The stored cuisine was British. Pass 114 (2026-12-15): The lead calls it an American dessert. Cuisine stays American. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Strawberry shortcake (dessert), https://en.wikipedia.org/wiki/Strawberry_shortcake_(dessert). The dish's own page calls it an American dessert. The stored cuisine was British."
@@ -61261,7 +61301,7 @@
     "name": "Tottenham cake",
     "name_variations": [],
     "description": "Tottenham ( TOT-nəm), is a district in north London, England, within the London Borough of Haringey. It is located in the ceremonial county of Greater London. Tottenham is centred 6 mi (10 km) north-northeast of Charing Cross, bordering Edmonton to the north, Walthamstow, across the River Lea, to the east, and Stamford Hill to the south, with Wood Green and Harringay to the west. The area rapidly expanded in the late 19th century, becoming a working-class suburb of London...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61281,19 +61321,26 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Tottenham, an article on the district in north London. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of British desserts, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Tottenham, an article on the district in north London. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of British desserts, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 114 (2026-12-15): Tottenham cake redirects to Tottenham, the district in north London, not a cake. Cuisine was British. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Tottenham, an article on the district in north London. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Tottenham, https://en.wikipedia.org/wiki/Tottenham. Tottenham cake redirects here. The opened page is a district, not a cake. Score 2."
   },
   {
     "id": "welsh-cake",
     "name": "Welsh cake",
     "name_variations": [
-      "Gâteaux gallois"
+      "Gâteaux gallois",
+      "bakestones",
+      "griddle cakes",
+      "pics",
+      "picau ar y maen",
+      "pice bach",
+      "cacennau cri",
+      "teisennau gradell"
     ],
     "description": "Welsh cakes (Welsh: picau ar y maen, pice bach, cacennau cri or teisennau gradell), also known as bakestones, griddle cakes, or pics, are a traditional sweet bread from Wales. They are small, round, spiced cakes that are cooked on a griddle or bakestone rather than baked in an oven, giving them a distinctive texture between a biscuit, scone, and pancake. Welsh cakes have been popular since the late 19th century and emerged from the addition of fat, sugar, and dried fruit...",
-    "cuisine": "British",
+    "cuisine": "Welsh",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61324,17 +61371,20 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Gâteaux gallois (gateaux-gallois): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Gâteaux gallois (gateaux-gallois): the same dish under another language's title. Pass 114 (2026-12-15): The lead calls them a traditional sweet bread from Wales. Cuisine British to Welsh, an existing label. Score stays 4. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Welsh cake, https://en.wikipedia.org/wiki/Welsh_cake"
+    "authenticity_basis": "Wikipedia: Welsh cake, https://en.wikipedia.org/wiki/Welsh_cake. The lead calls them a traditional sweet bread from Wales. Score 4."
   },
   {
     "id": "cabinet-pudding",
     "name": "Cabinet pudding",
-    "name_variations": [],
+    "name_variations": [
+      "chancellor's pudding",
+      "Newcastle pudding"
+    ],
     "description": "Cabinet pudding, also known as chancellor's pudding or Newcastle pudding, is a traditional English steamed, sweet, moulded pudding made from some combination of bread or sponge cake or similar ingredients in custard, cooked in a mould faced with decorative fruit pieces such as cherries or raisins, served with some form of sweet sauce. Other versions of cabinet pudding might use gelatin and whipped cream.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61354,10 +61404,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional English pudding. Cuisine British to English, an existing label. Score stays 4. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cabinet pudding, https://en.wikipedia.org/wiki/Cabinet_pudding"
+    "authenticity_basis": "Wikipedia: Cabinet pudding, https://en.wikipedia.org/wiki/Cabinet_pudding. The lead calls it a traditional English pudding. Score 4."
   },
   {
     "id": "figgy-pudding",
@@ -61384,15 +61434,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding, which says: it calls it any of many medieval Christmas dishes and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding. The dish's own page was opened. It calls it any of many medieval Christmas dishes and names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding, which says: it calls it any of many medieval Christmas dishes and names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding. The dish's own page was opened. It calls it any of many medieval Christmas dishes and names no country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead says figgy pudding is any of many medieval Christmas dishes. The opened page is a family of dishes and names no country. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding. The dish's own page was opened. It calls it any of many medieval Christmas dishes and names no country, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Figgy pudding, https://en.wikipedia.org/wiki/Figgy_pudding. The lead says the name covers many dishes. Score 2."
   },
   {
     "id": "jam-roly-poly",
     "name": "Jam Roly-Poly",
-    "name_variations": [],
+    "name_variations": [
+      "shirt-sleeve pudding",
+      "dead man's arm",
+      "dead man's leg"
+    ],
     "description": "Jam roly-poly, shirt-sleeve pudding, dead man's arm or dead man's leg is a traditional British pudding probably first created in the early 19th century. It is a flat-rolled suet pudding, which is spread with jam and rolled up, similar to a Swiss roll, then steamed or baked and traditionally served with custard. In days past, jam roly-poly was also known as shirt-sleeve pudding, because it was often steamed and served in an old shirt-sleeve, leading to the nicknames of...",
     "cuisine": "British",
     "category": "dessert",
@@ -61414,17 +61468,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional British pudding. Cuisine stays British. Score stays 4. Name line added. Other names stated by the page added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jam roly-poly, https://en.wikipedia.org/wiki/Jam_roly-poly"
+    "authenticity_basis": "Wikipedia: Jam roly-poly, https://en.wikipedia.org/wiki/Jam_roly-poly",
+    "name_line": "Called shirt-sleeve pudding because it was steamed in a shirt sleeve."
   },
   {
     "id": "malvern-pudding",
     "name": "Malvern pudding",
     "name_variations": [],
     "description": "Malvern pudding is a traditional pudding from the English town of Malvern in Worcestershire. It is a baked dish made with apples or other seasonal fruit and custard although variations exist. In 2010 it was listed as one of the ten most \"threatened puddings\" after a survey conducted by UKTV Food.",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61444,10 +61499,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional pudding from the English town of Malvern in Worcestershire. Cuisine British to English, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Malvern pudding, https://en.wikipedia.org/wiki/Malvern_pudding"
+    "authenticity_basis": "Wikipedia: Malvern pudding, https://en.wikipedia.org/wiki/Malvern_pudding. The lead places it in Malvern, England. Score 4."
   },
   {
     "id": "queen-of-puddings",
@@ -61474,7 +61529,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional British dessert. Cuisine stays British. Score stays 4. Monmouth pudding and Manchester pudding are similar recipes and were not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Queen of Puddings, https://en.wikipedia.org/wiki/Queen_of_Puddings"
@@ -61504,7 +61559,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says many variations are strongly associated with British cuisine. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Suet pudding, https://en.wikipedia.org/wiki/Suet_pudding"
@@ -61512,9 +61567,12 @@
   {
     "id": "summer-pudding",
     "name": "Summer pudding",
-    "name_variations": [],
+    "name_variations": [
+      "summer fruit pudding",
+      "hydropathic pudding"
+    ],
     "description": "Summer pudding or summer fruit pudding is an English dessert made of sliced white bread, layered in a deep bowl with fruit and fruit juice. It is left to soak overnight and turned out onto a plate. The dessert was most popular from the late 19th to the early 20th century. It first appears in print with its current name in 1904, but identical recipes for \"hydropathic pudding\" and \"Malvern summer pudding\" from as far back as 1868 have been found. Making summer pudding is...",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61534,10 +61592,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it an English dessert. Cuisine British to English, an existing label. Score stays 4. Summer fruit pudding and hydropathic pudding added to name_variations. Malvern summer pudding was an earlier name on this page and was not folded onto the Malvern pudding record. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Summer pudding, https://en.wikipedia.org/wiki/Summer_pudding"
+    "authenticity_basis": "Wikipedia: Summer pudding, https://en.wikipedia.org/wiki/Summer_pudding. The lead calls it an English dessert. Score 4."
   },
   {
     "id": "treacle-sponge-pudding",
@@ -61564,7 +61622,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional British dessert. Cuisine stays British. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Treacle sponge pudding, https://en.wikipedia.org/wiki/Treacle_sponge_pudding"
@@ -61594,7 +61652,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead calls it a digestive biscuit and names no country. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3."
@@ -61602,9 +61660,11 @@
   {
     "id": "black-bun",
     "name": "Black bun",
-    "name_variations": [],
+    "name_variations": [
+      "Scotch bun"
+    ],
     "description": "Black bun, sometimes known as Scotch bun, is a type of fruit cake completely covered with pastry. It is Scottish in origin, originally eaten on the Twelfth Night of Christmas, and now enjoyed at Hogmanay. The cake mixture typically contains raisins, currants, almonds, citrus peel, allspice, ginger, cinnamon and black pepper. It had originally been introduced following the return of Mary, Queen of Scots from France, but its original use at Twelfth Night ended with the...",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61624,17 +61684,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says it is Scottish in origin. Cuisine British to Scottish, an existing label. Score stays 4. Also known as Scotch bun, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Black bun, https://en.wikipedia.org/wiki/Black_bun"
+    "authenticity_basis": "Wikipedia: Black bun, https://en.wikipedia.org/wiki/Black_bun. The lead says it is Scottish in origin. Score 4."
   },
   {
     "id": "clootie-dumpling",
     "name": "Clootie dumpling",
     "name_variations": [],
     "description": "A clootie dumpling is a traditional Scottish pudding made with flour, breadcrumbs, dried fruit (currants, raisins, sultanas), suet, sugar and spices with some milk to bind it. Ingredients are mixed well into a dough, then wrapped up in a floured cloth (the clootie), placed in a large pan of boiling water and simmered for a few hours before being lifted out and dried near the fire or in an oven. Recipes vary from region to region. \"Clootie dumpling\" has also been used as a...",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61654,17 +61714,20 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional Scottish pudding boiled in a cloth. Cuisine British to Scottish, an existing label. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Clootie dumpling, https://en.wikipedia.org/wiki/Clootie_dumpling"
+    "authenticity_basis": "Wikipedia: Clootie dumpling, https://en.wikipedia.org/wiki/Clootie_dumpling. The lead calls it a traditional Scottish pudding. Score 4.",
+    "name_line": "Named for the cloth, the clootie, it is boiled in."
   },
   {
     "id": "cranachan",
     "name": "Cranachan",
-    "name_variations": [],
+    "name_variations": [
+      "Crannachan"
+    ],
     "description": "Cranachan (Scottish Gaelic: Crannachan pronounced [ˈkʰɾan̪ˠəxan]) is a traditional Scottish dessert. It was originally a celebration of harvest, made following the raspberry harvest in August. The dessert of cream and fresh seasonal raspberries is bolstered by Scottish oats and whisky. It has been called \"the uncontested king of Scottish desserts\". Cranachan owes its origins to crowdie, a popular breakfast in which crowdie cheese is combined with lightly toasted oatmeal,...",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61684,17 +61747,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead calls it a traditional Scottish dessert. Cuisine British to Scottish, an existing label. Score stays 4. The Gaelic name Crannachan added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cranachan, https://en.wikipedia.org/wiki/Cranachan"
+    "authenticity_basis": "Wikipedia: Cranachan, https://en.wikipedia.org/wiki/Cranachan. The lead calls it a traditional Scottish dessert. Score 4."
   },
   {
     "id": "deep-fried-mars-bar",
     "name": "Deep-fried Mars bar",
-    "name_variations": [],
+    "name_variations": [
+      "battered Mars bar"
+    ],
     "description": "A deep-fried Mars bar (also known as a battered Mars bar) is a Mars-brand chocolate bar covered in batter then deep fried in oil. The dish originated at a chip shop in Scotland as a novelty item. Since various mass media began reporting on the practice in the mid-1990s – often as a critical commentary on how unhealthy the Scottish diet was – the popularity of the dish has spread.",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61714,10 +61779,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 114 (2026-12-15): The lead says the dish originated at a chip shop in Scotland. Cuisine British to Scottish, an existing label. Score stays 4. Also known as a battered Mars bar, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Deep-fried Mars bar, https://en.wikipedia.org/wiki/Deep-fried_Mars_bar"
+    "authenticity_basis": "Wikipedia: Deep-fried Mars bar, https://en.wikipedia.org/wiki/Deep-fried_Mars_bar. The lead says it originated at a chip shop in Scotland. Score 4."
   },
   {
     "id": "dundee-cake",

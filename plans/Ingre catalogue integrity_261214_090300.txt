@@ -58,26 +58,27 @@ The record fucking-hell keeps its stored title, description, URL, and authentici
 
 3. COUNTS
 
-Verified 2026-12-15 on the file after pass 113. Do not treat any earlier handover as the live file.
+Verified 2026-12-15 on the file after pass 114. Do not treat any earlier handover as the live file.
 
 Records: 32483
-Name lines: 2322
-No name line: 30161
+Name lines: 2328
+No name line: 30155
 HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
-Unspecified cuisine: 12224
+Unspecified cuisine: 12232
 Cuisine labels in use: 255
-Scores: 5 = 352, 4 = 17149, 3 = 13051, 2 = 1931
-Pass tag present: 542 (counted with the pattern Pass N followed by an opening bracket)
-No Pass tag: 31941
+Scores: 5 = 352, 4 = 17142, 3 = 13051, 2 = 1938
+Pass tag present: 622 (counted with the pattern Pass N followed by an opening bracket)
+No Pass tag: 31861
 Notes that still start "Bare expansion": 31868
 Records whose sources include a Wikipedia list URL: 1291
-Highest pass number on this file: 113
+Highest pass number on this file: 114
 Pass 110 = 80 records (zeppole through icebox-cake)
 Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
 Pass 112 = 50 records (fluff-salad through detroit-style-pizza)
 Pass 113 = 80 records (st-louis-style-pizza through bara-brith), plus a score correction on rice-and-gravy
-Next record: bath-bun
+Pass 114 = 80 records (bath-bun through deep-fried-mars-bar)
+Next record: dundee-cake
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -90,6 +91,7 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Pass 111 (3ef19cb, 2026-12-14) opened the next 80 English Wikipedia leads, from jefferson-davis-pie through chiffon-cake. Eighteen name lines added. Tipsy cake set to English, score 3 to 4. Seven rows set to Unspecified where the page was the wrong subject or named no single country: jefferson-davis-pie, jelly-cream-pie, oatmeal-cookie, strawberry-rhubarb-pie, whole-wheat-bread, barbecue-chicken, pineapple-upside-down-cake. Score 2 for the wrong subject or a family: jefferson-davis-pie (Chess pie), oatmeal-cookie (the raisin cookie), shaved-ice, strawberry-rhubarb-pie, saltwater-taffy, pineapple-upside-down-cake. Whole wheat bread and barbecue chicken set to score 3. Tapioca pudding and Waldorf salad stay score 5 on Fannie Farmer. Red velvet cake stays Unspecified; the origin is unknown. Shave ice stays Unspecified; Hawaiian haukōhi and Japanese kakigōri are both stated. Removed (0). Folded (0).
 [x] Pass 112 (2026-12-14) opened the next 50 English Wikipedia leads, from fluff-salad through detroit-style-pizza. Five name lines added: fluffernutter, french-dip, melt-sandwich, chaudin, jalapeno-popper. Cuisine changes: calas to Creole, dirty-rice and shrimp-creole to Louisiana Creole (existing labels, one cuisine named); rice-and-gravy to Unspecified (Louisiana Creole and Cajun both named). Score and cuisine changes: barbecue-sandwich to Unspecified, score 4 to 3 (lead names no country); egg-salad-sandwich, ham-and-cheese, waffle-fries and chili-cheese-fries to Unspecified, score 4 to 2 (the opened page was the general sandwich or fries page). Seven rows with no Wikipedia article at the title stay American, score 2: fluff-salad, blat-bacon-lettuce-tomato-and-avocado, corned-beef-special, green-chile-cheeseburger, gobbler-thanksgiving-sandwich, philadelphia-roast-pork-sandwich, parmesan-chips. Boston baked beans and macaroni and cheese stay score 5 on Fannie Farmer, which was not reopened. Hoppin' John keeps legendary origins unpicked. Aliases stated by the pages went to name_variations on fourteen rows. Removed (0). Folded (0). rice-and-gravy was left at score 4 with Unspecified. Pass 113 corrected that score to 3.
 [x] Pass 113 (2026-12-15) opened the next 80 leads, from st-louis-style-pizza through bara-brith. Three name lines added: folhado, torte, cottage-loaf. Cuisine changes to an existing label: staffordshire-oatcake, cottage-loaf, barm-cake and stottie-cake to English; rowie and tattie-scone to Scottish; bara-brith to Welsh. Set to Unspecified where the page names more than one country or is the wrong page: dushbara, pirao, griddle-scone, batch-loaf, barley-bread, farl, devonshire-split. Score changes: dushbara 4 to 3; griddle-scone, batch-loaf, barley-bread and farl 4 to 3; pirao and scotch-pancake 4 to 2; potato-cake 3 to 2; devonshire-split stays 2. Pirão is a footballer. Scotch pancake redirects to the pancake family. Potato cake is a family of dishes. Caribéu and cuscuz de tapioca stay score 5. List-only rows with no article stay at score 2. Removed (0). Folded (0).
+[x] Pass 114 (2026-12-15) opened the next 80 leads, from bath-bun through deep-fried-mars-bar. Six name lines added: hot-cross-bun, cherries-jubilee, eton-mess, rock-cake, jam-roly-poly, clootie-dumpling. English where the lead says England: chelsea-bun, colston-bun, lardy-cake, sally-lunn-bun, bakewell-pudding, bakewell-tart, banoffee-pie, eton-mess, fruit-fool, manchester-tart, maids-of-honour-tart, mince-pie, shrewsbury-cake, sussex-pond-pudding, angel-cake, banbury-cake, battenberg-cake, chorley-cake, eccles-cake, madeira-cake, cabinet-pudding, malvern-pudding, summer-pudding. Scottish: ecclefechan-tart, date-and-walnut-loaf, black-bun, clootie-dumpling, cranachan, deep-fried-mars-bar. Welsh: welsh-cake. Family or wrong page to score 2 and Unspecified where needed: apple-crumble, blackberry-cobbler, rhubarb-crumble, pink-wafer, teacake, shortcake, figgy-pudding, tottenham-cake (the district). Sponge cake and victoria sponge, which redirects there, to Unspecified score 3. Raspberry ripple to Unspecified score 3. List-only rows stay British score 2. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
 The checked rows are in good shape. The file is not. About 17,000 rows are still score 4, and most of the long tail is a first expansion: cuisine taken from a list title, no name line, and no Pass tag. Score 2 is still too small for the number of list, plant, place, and family pages in that tail.
@@ -99,7 +101,7 @@ The checked rows are in good shape. The file is not. About 17,000 rows are still
 
 Continue the existing file. Do not add dishes. "Keep going" means open the next existing rows.
 
-Start at bath-bun. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
+Start at dundee-cake. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
 
 Suggested slice: about 80 records, one commit, then stop and report. Smaller if a page needs a slower reading. Do not pad the count.
 
@@ -205,6 +207,6 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-Take the next slice at bath-bun. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
+Take the next slice at dundee-cake. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
 
 Do not answer that the work is finished. Do not say that 32483 means every row has been opened. Opening the next page is the task.
