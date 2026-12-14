@@ -14,6 +14,7 @@ import { EntitlementApi } from './src/datasources/entitlement'
 import { revenueCatSync } from './src/payments/revenuecat'
 import { paddleWebhook } from './src/webhooks/paddle'
 import { revenueCatWebhook } from './src/webhooks/revenuecat'
+import { health } from './src/health'
 
 /**
  * The API: Express + Apollo on /graphql and the payment webhooks. Call it once the
@@ -27,6 +28,8 @@ export const startApi = async (port: string | number): Promise<void> => {
   const server = new ApolloServer<MyContext>({ typeDefs, resolvers })
   await server.start()
   // #314: App Store and Google Play subscription notices (verified with each store)
+  // B.1: liveness check for the host and for uptime pings
+  app.get('/health', health)
   const store = new StoreApi()
   app.post('/store/google/rtdn', json(), googleRtdn(store, new UserApi()))
   app.post(
