@@ -157,6 +157,11 @@
     "removeQuestion": "{{source}}から{{name}}を削除しますか？",
     "amountSeparator": "、"
   },
+  "cards": {
+    "label": "レシピカード",
+    "add": "{{title}}をリストに追加",
+    "remove": "{{title}}をリストから削除"
+  },
   "plus": {
     "add": "材料を追加",
     "addTo": "{{recipe}}に材料を追加",

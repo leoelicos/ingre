@@ -129,9 +129,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 ## A.9 High-Fidelity Visual Recipe Cards + Refreshed Masonry
 **Acceptance criteria:**
 - [ ] Responsive card grid (image, title, time, one-tap add).
-- [ ] Lazy-load images.
-- [ ] No major layout shift.
-- [ ] Component + axe tests pass.
+- [x] Lazy-load images.
+- [x] No major layout shift.
+- [x] Component + axe tests pass.
+
+**Implementation notes (A.9, branch `feat/a9-recipe-cards`):**
+- Existing coverage checked first: Explore and Recipes show recipe **rows** (a single column, or a sideways row of cards on phones in Recipes), and the War room has a poster grid. None is a card grid with image, title and one-tap add, so this adds cards, but extends Explore rather than adding a parallel page.
+- `client/src/pages/List/RecipeCards.tsx`: a responsive grid (2 columns, 3 from `sm`, 4 from `lg`). Each card has the recipe's SVG picture (`/recipes/<id>.svg`, lazy, async decoding, fixed width and height in an `aspect-square` box so the layout does not shift), the title, and one tap to add or remove it (a toggle button, pressed when on the list). A missing picture falls back to the recipe's initials.
+- Wired into Explore's recipe groups (`RecipeGroup` in `Explore.tsx`) behind the `cards` flag (`?flags=cards`); with the flag off the rows are unchanged. Groups that carry notes (the ingredient-first suggestions) keep their rows, so their notes and outlines stay.
+- **Time is not shown:** the library recipes have no time field (only id, name, portions, ingredients, method), and no time was invented. See the PR's open questions.
+- No server, migration, AI or network use beyond the bundled pictures.
 
 ## A.10 System-Aware Theming (Dark/Light)
 **Acceptance criteria:**

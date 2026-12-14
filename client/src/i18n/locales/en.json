@@ -164,6 +164,11 @@
     "removeQuestion": "Remove {{name}} from {{source}}?",
     "amountSeparator": ", "
   },
+  "cards": {
+    "label": "Recipe cards",
+    "add": "Add {{title}} to list",
+    "remove": "Remove {{title}} from list"
+  },
   "plus": {
     "add": "Add an ingredient",
     "addTo": "Add an ingredient to {{recipe}}",

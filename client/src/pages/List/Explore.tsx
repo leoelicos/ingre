@@ -47,7 +47,9 @@ import type { IngredientsState } from './Ingredients'
 import { noSavedHint } from './recipeFilter'
 import { filterOptions, recipeFilterCount } from './Recipes'
 import type { RowControls } from './RecipeRows'
+import { RecipeCards } from './RecipeCards'
 import { RecipeRows } from './RecipeRows'
+import { useFlag } from '../../utils/flags/useFlag'
 import { OriginalDetails } from './RowDetails'
 import { computeExploreData } from '../../hooks/useExploreResults'
 import { copyLines, newCopy, usedLines } from '../../utils/balance/copies'
@@ -265,29 +267,41 @@ const RecipeGroup: FC<{
   entries: readonly CopyEntry[]
   /** a note and outlines for some rows, by recipe id (#204) */
   notes?: ReadonlyMap<string, Annotation>
-}> = ({ title, recipes, controls, saved, entries, notes = NO_NOTES }) => (
-  <div>
-    <h3 className={GROUP_HEADING}>{title}</h3>
-    <RecipeRows
-      rows={recipes.map((recipe) => ({
-        recipe,
-        lines: usedLines(
-          copyLines(recipe, newCopy(recipe.id), DEFAULT_SOURCE.ingredients)
-        ),
-        details: (name) => (
-          <OriginalDetails
-            recipe={recipe}
-            title={name}
-            saved={saved}
-            listCopy={listCopyOf(entries, recipe.id)}
-          />
-        ),
-        ...noteFor(notes, recipe.id)
-      }))}
-      controls={controls}
-    />
-  </div>
-)
+}> = ({ title, recipes, controls, saved, entries, notes = NO_NOTES }) => {
+  /* A.9: the cards stand in for the plain rows; a group with notes (suggestions) keeps its rows */
+  const cards = useFlag('cards') && notes.size === 0
+  return (
+    <div>
+      <h3 className={GROUP_HEADING}>{title}</h3>
+      {cards ? (
+        <RecipeCards
+          recipes={recipes}
+          pickedIds={controls.pickedIds}
+          onTogglePicked={controls.onTogglePicked}
+        />
+      ) : (
+        <RecipeRows
+          rows={recipes.map((recipe) => ({
+            recipe,
+            lines: usedLines(
+              copyLines(recipe, newCopy(recipe.id), DEFAULT_SOURCE.ingredients)
+            ),
+            details: (name) => (
+              <OriginalDetails
+                recipe={recipe}
+                title={name}
+                saved={saved}
+                listCopy={listCopyOf(entries, recipe.id)}
+              />
+            ),
+            ...noteFor(notes, recipe.id)
+          }))}
+          controls={controls}
+        />
+      )}
+    </div>
+  )
+}
 
 /**
  * The ingredient-first loop (#204): the ingredients being cooked with, then up to three
