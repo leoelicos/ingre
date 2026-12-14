@@ -16,6 +16,7 @@ import {
 } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
 import { Header } from './components/Header'
+import { VoiceCommands } from './components/VoiceCommands'
 import { BottomNav } from './components/BottomNav/BottomNav'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { Login } from './pages/Admin/Login'
@@ -217,6 +218,7 @@ export const Ingre: FC = () => {
                       />
                     </Routes>
                   </FirstRun>
+                  <VoiceCommands />
                   <BottomNav />
                   <SiteAnalytics mode={APP_MODE} />
                 </GuestsProvider>
