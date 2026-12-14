@@ -649,5 +649,14 @@
     "previous": "Previous",
     "next": "Next",
     "pageSize": "Rows per page"
+  },
+  "ownerAnalytics": {
+    "title": "Owner analytics",
+    "local": "Counts from this device’s event log only. Nothing is sent anywhere.",
+    "event": "Event",
+    "days7": "Last 7 days",
+    "days30": "Last 30 days",
+    "listsCreated": "Lists created",
+    "recipesViewed": "Recipes viewed"
   }
 }
