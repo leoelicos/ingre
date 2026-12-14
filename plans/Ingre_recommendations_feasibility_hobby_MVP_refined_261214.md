@@ -314,10 +314,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## B.17 Secrets and Configuration Management
 **Acceptance criteria:**
-- [ ] All secrets in env vars.
-- [ ] `.env.example` complete.
-- [ ] Startup validation fails on missing required vars.
-- [ ] Config loader tests pass.
+- [x] All secrets in env vars. *(No secret is written in the server or client code; secrets are read from environment variables, and `.env` files with real values are git-ignored.)*
+- [x] `.env.example` complete. *(`server/.env.EXAMPLE` now also lists `PORT` and `HEROKU_JWT_SECRET`; `client/.env.example` now lists `VITE_GRAPHQL_URL`. A test checks every variable in `SERVER_ENV_VARS` is documented.)*
+- [x] Startup validation fails on missing required vars. *(`server.ts` runs `assertConfig()` before connecting: it stops with a message when `DATABASE_URL` is missing or not a postgres:// URL (as before), or when `PORT` is not a port number (new).)*
+- [x] Config loader tests pass. *(`server/src/config/env.test.ts`.)*
 
 ## B.18 Event-Driven Internal Architecture
 **Acceptance criteria:**
