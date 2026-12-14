@@ -308,9 +308,9 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## B.16 Database Indexing and Query Optimization
 **Acceptance criteria:**
-- [ ] Indexes on frequent filter columns.
-- [ ] EXPLAIN shows index use on key queries (documented).
-- [ ] Existing tests still pass.
+- [x] Indexes on frequent filter columns. *(Most were already indexed (primary keys, unique constraints, `recipes_library_id_idx`, `recipe_ingredients_ingredient_idx`, `users_email_lower_idx`). "the saves of one recipe" (`saved_recipes.recipe_id`) had none; `0009_saved_recipes_recipe_idx.sql` adds `saved_recipes_recipe_idx`.)*
+- [x] EXPLAIN shows index use on key queries (documented). *(`docs/INDEXES.md` lists each filter and its index, with EXPLAIN output from PGlite.)*
+- [x] Existing tests still pass. *(Server 46 suites, 314 tests, including `server/src/postgres/indexes.test.ts`.)*
 
 ## B.17 Secrets and Configuration Management
 **Acceptance criteria:**
