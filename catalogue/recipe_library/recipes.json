@@ -61789,7 +61789,7 @@
     "name": "Dundee cake",
     "name_variations": [],
     "description": "Dundee cake is a traditional Scottish fruit cake.",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61809,17 +61809,23 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional Scottish fruit cake. Cuisine British to Scottish, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dundee cake, https://en.wikipedia.org/wiki/Dundee_cake"
+    "authenticity_basis": "Wikipedia: Dundee cake, https://en.wikipedia.org/wiki/Dundee_cake. The lead calls it a traditional Scottish fruit cake. Score 4."
   },
   {
     "id": "empire-biscuit",
     "name": "Empire biscuit",
-    "name_variations": [],
+    "name_variations": [
+      "Imperial biscuit",
+      "Imperial cookie",
+      "German biscuit",
+      "Belgian biscuit",
+      "iced biscuit"
+    ],
     "description": "An Empire biscuit (also known as Imperial biscuit, Imperial cookie, German biscuit, Belgian biscuit and iced biscuit) is a sweet biscuit originating in Scotland and popular in the North East of England. It is also popular in Ireland, as well as Canada (particularly iconic in Winnipeg and Hamilton). Empire biscuits were originally known as German biscuits but were renamed during World War I due to anti-German sentiment. Other regional names include Belgian cookies,...",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61839,17 +61845,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says the biscuit originated in Scotland. Cuisine British to Scottish, an existing label. Score stays 4. Other names stated by the page added where they are not already separate records. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Empire biscuit, https://en.wikipedia.org/wiki/Empire_biscuit"
+    "authenticity_basis": "Wikipedia: Empire biscuit, https://en.wikipedia.org/wiki/Empire_biscuit. The lead says it originated in Scotland. Score 4."
   },
   {
     "id": "fudge-doughnut",
     "name": "Fudge doughnut",
     "name_variations": [],
     "description": "A doughnut or donut is a type of fried or baked good made from leavened dough. It is popular in many countries and is prepared in various forms as a sweet snack that can be homemade or purchased in bakeries, supermarkets, food stalls, and franchised specialty vendors. Doughnuts are usually deep fried from a leavened dough. Baked or cake doughnuts are made with a thick leavened batter. Various toppings and flavors are used for different types, such as sugar, chocolate or...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61880,17 +61886,17 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The opened page is Doughnut, popular in many countries and not an article on the fudge doughnut. Cuisine was British. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Doughnut, https://en.wikipedia.org/wiki/Doughnut. The opened page is the doughnut family. Score 2."
   },
   {
     "id": "tipsy-laird",
     "name": "Tipsy laird",
     "name_variations": [],
     "description": "Trifle is an English dessert consisting of ladyfingers or sponge cake, fruit (fresh or jelly), custard and whipped cream layered in a glass dish. The ingredients are variable. The fruit and sponge layers may be suspended in fruit-flavoured jelly arranged in three or four layers. The assembled dessert can be topped with whipped cream or, more traditionally, syllabub. The name trifle was used for a dessert like a fruit fool in the 16th century; by the 18th century, Hannah...",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61910,10 +61916,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The opened page is Trifle, an English dessert, not an article on tipsy laird. Cuisine was British. Set to Unspecified. Score 4 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Trifle, https://en.wikipedia.org/wiki/Trifle"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Trifle, https://en.wikipedia.org/wiki/Trifle. The opened page is trifle, not tipsy laird. Score 2."
   },
   {
     "id": "scottish-cake",
@@ -61940,7 +61946,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of British desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of British desserts. Cuisine stays British. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of British desserts, https://en.wikipedia.org/wiki/List_of_British_desserts"
@@ -61950,7 +61956,7 @@
     "name": "Aiwowo",
     "name_variations": [],
     "description": "艾窝窝 -- small, round glutinous rice dumplings filled with sugar and various nuts",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -61970,17 +61976,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional dessert from Beijing. Cuisine Chinese to Beijing, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aiwowo, https://en.wikipedia.org/wiki/Aiwowo"
+    "authenticity_basis": "Wikipedia: Aiwowo, https://en.wikipedia.org/wiki/Aiwowo. The lead places it in Beijing. Score 4."
   },
   {
     "id": "banana-roll",
     "name": "Banana roll",
     "name_variations": [],
     "description": "香蕉糕 -- nugget-sized glutinous rice cakes with the fragrance of banana oil",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62000,17 +62006,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese pastry found in Hong Kong. Cuisine Chinese to Hong Kong, an existing label. Score stays 4. Also known as banana cake, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Banana roll, https://en.wikipedia.org/wiki/Banana_roll"
+    "authenticity_basis": "Wikipedia: Banana roll, https://en.wikipedia.org/wiki/Banana_roll. The lead places it in Hong Kong. Score 4."
   },
   {
     "id": "black-sesame-roll",
     "name": "Black sesame roll",
-    "name_variations": [],
+    "name_variations": [
+      "film rolls"
+    ],
     "description": "芝麻卷",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62030,10 +62038,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it one of Hong Kong's signature desserts. Cuisine Chinese to Hong Kong, an existing label. Score stays 4. Also known as film rolls, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Black sesame roll, https://en.wikipedia.org/wiki/Black_sesame_roll"
+    "authenticity_basis": "Wikipedia: Black sesame roll, https://en.wikipedia.org/wiki/Black_sesame_roll. The lead places it in Hong Kong. Score 4."
   },
   {
     "id": "black-sesame-soup",
@@ -62060,7 +62068,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese dessert widely available throughout China, with a Cantonese form. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Black sesame soup, https://en.wikipedia.org/wiki/Black_sesame_soup"
@@ -62068,7 +62076,9 @@
   {
     "id": "bingfen",
     "name": "Bingfen",
-    "name_variations": [],
+    "name_variations": [
+      "ice jelly"
+    ],
     "description": "冰粉 -- clear jellies made from the seeds of Nicandra physalodes, usually served cold with brown sugar syrup and other toppings",
     "cuisine": "Chinese",
     "category": "dessert",
@@ -62090,7 +62100,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a dessert of Southwest China, naming Sichuan, Guizhou and Yunnan. Those are not separate labels here, and the country is China. Cuisine stays Chinese. Score stays 4. Also known as ice jelly, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Bingfen, https://en.wikipedia.org/wiki/Bingfen"
@@ -62122,7 +62132,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sâm bổ lượng (sam-bo-luong) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Ching bo leung, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sâm bổ lượng (sam-bo-luong) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Ching bo leung, opened 2026-12-05. Pass 115 (2026-12-15):The lead calls it a dessert soup of Chinese origin, served in Cantonese, Hainanese and Guangxi cooking. Cuisine stays Chinese. Score stays 4. The name line already gives the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ching bo leung, https://en.wikipedia.org/wiki/Ching_bo_leung",
@@ -62153,10 +62163,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional cake for the Chongyang Festival and says the word for cake sounds like the word for height. Cuisine stays Chinese. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chongyang cake, https://en.wikipedia.org/wiki/Chongyang_cake"
+    "authenticity_basis": "Wikipedia: Chongyang cake, https://en.wikipedia.org/wiki/Chongyang_cake",
+    "name_line": "The word for cake sounds like the word for height."
   },
   {
     "id": "rice-cake",
@@ -62185,10 +62196,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake, which says: it says rice cakes exist in many different cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake. The dish's own page was opened. It says rice cakes exist in many different cultures, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake, which says: it says rice cakes exist in many different cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake. The dish's own page was opened. It says rice cakes exist in many different cultures, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead says a rice cake may be any rice food shaped into one object, in many cultures. The opened page is a family of foods. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake. The dish's own page was opened. It says rice cakes exist in many different cultures, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Rice cake, https://en.wikipedia.org/wiki/Rice_cake. The lead says the name covers many foods in many cultures. Score 2."
   },
   {
     "id": "chongyang-day",
@@ -62215,7 +62226,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The opened page is List of Chinese desserts, not an article on Chongyang Day. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese desserts, https://en.wikipedia.org/wiki/List_of_Chinese_desserts"
@@ -62245,7 +62256,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Ciba, a disambiguation page that names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Ciba, https://en.wikipedia.org/wiki/Ciba. The dish is named only on a list page, not in an article of its own.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Ciba, a disambiguation page that names no cuisine; blanked. Rechecked 2026-12-05: score 4 to 2. Wikipedia: Ciba, https://en.wikipedia.org/wiki/Ciba. The dish is named only on a list page, not in an article of its own. Pass 115 (2026-12-15):The opened page is a disambiguation. Cuisine stays Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia: Ciba, https://en.wikipedia.org/wiki/Ciba. The dish is named only on a list page, not in an article of its own."
@@ -62253,7 +62264,9 @@
   {
     "id": "coconut-bar",
     "name": "Coconut bar",
-    "name_variations": [],
+    "name_variations": [
+      "coconut pudding"
+    ],
     "description": "椰汁糕 -- cold curds of coconut milk",
     "cuisine": "Unspecified",
     "category": "dessert",
@@ -62275,7 +62288,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar, which says: it names Hong Kong, Taiwan and Southern China; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar. The dish's own page was opened. It names Hong Kong, Taiwan and Southern China, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar, which says: it names Hong Kong, Taiwan and Southern China; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar. The dish's own page was opened. It names Hong Kong, Taiwan and Southern China, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead places the dessert in Hong Kong, Taiwan and southern China. Several places are named. Cuisine stays Unspecified. Score stays 3. Also known as coconut pudding, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Coconut bar, https://en.wikipedia.org/wiki/Coconut_bar. The dish's own page was opened. It names Hong Kong, Taiwan and Southern China, so no single cuisine is stated and the score is 3."
@@ -62305,7 +62318,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional dessert of Weinan in Shaanxi, China. Shaanxi is not a label. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Crystal cake, https://en.wikipedia.org/wiki/Crystal_cake"
@@ -62314,7 +62327,11 @@
     "id": "douhua",
     "name": "Douhua",
     "name_variations": [
-      "Doufuhua"
+      "Doufuhua",
+      "tau foo fah",
+      "doufunao",
+      "tofu pudding",
+      "soybean pudding"
     ],
     "description": "豆花 -- sweet bean curd",
     "cuisine": "Chinese",
@@ -62337,7 +62354,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Doufuhua (doufuhua) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Doufuhua (doufuhua) on 2026-12-05: the same dish on the same page. Pass 115 (2026-12-15):The lead calls it a Chinese snack of silken tofu. Cuisine stays Chinese. Score stays 4. Other names stated by the page added where they are not separate records. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Douhua, https://en.wikipedia.org/wiki/Douhua"
@@ -62345,7 +62362,9 @@
   {
     "id": "dragon-s-beard-candy",
     "name": "Dragon's beard candy",
-    "name_variations": [],
+    "name_variations": [
+      "Chinese cotton candy"
+    ],
     "description": "龙须糖",
     "cuisine": "Chinese",
     "category": "dessert",
@@ -62367,10 +62386,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional Chinese confection and gives the Chinese name for dragon's beard. Cuisine stays Chinese. Score stays 4. Name line added. Also known as Chinese cotton candy, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dragon's beard candy, https://en.wikipedia.org/wiki/Dragon%27s_beard_candy"
+    "authenticity_basis": "Wikipedia: Dragon's beard candy, https://en.wikipedia.org/wiki/Dragon%27s_beard_candy",
+    "name_line": "From the Chinese long xu tang, dragon's beard."
   },
   {
     "id": "double-skin-milk",
@@ -62397,10 +62417,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says it originated in Shunde, Guangdong, and is named for its two skins. Cuisine stays Chinese. Score stays 4. Name line added.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Double skin milk, https://en.wikipedia.org/wiki/Double_skin_milk"
+    "authenticity_basis": "Wikipedia: Double skin milk, https://en.wikipedia.org/wiki/Double_skin_milk",
+    "name_line": "Named for its two skins."
   },
   {
     "id": "ear-hole-fried-cake",
@@ -62427,7 +62448,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a street food of Tianjin. Tianjin is not a label. Cuisine stays Chinese. Score stays 4. The lead does not say why it is called ear-hole. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Ear-hole fried cake, https://en.wikipedia.org/wiki/Ear-hole_fried_cake"
@@ -62437,7 +62458,7 @@
     "name": "Egg custard tart",
     "name_variations": [],
     "description": "蛋挞-- is a popular pastry consisting of an outer pastry crust filled with egg custard and baked",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62457,17 +62478,20 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Custard tart, the general article on custard tarts, not on the Chinese egg tart. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Chinese desserts, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 2. The only opened page is Custard tart, the general article on custard tarts, not on the Chinese egg tart. It is not an article about this dish. Correction 2026-12-05: the cuisine field rests only on the list title List of Chinese desserts, opened in the original expansion (no URL kept). No article on this dish was opened, so the score stays 2. Pass 115 (2026-12-15):The opened page is Custard tart, which names no country and is not the Chinese egg tart. Cuisine was Chinese. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Custard tart, the general article on custard tarts, not on the Chinese egg tart. It is not an article about this dish."
+    "authenticity_basis": "Wikipedia: Custard tart, https://en.wikipedia.org/wiki/Custard_tart. The opened page is the general custard tart, not the Chinese egg tart. Score 2."
   },
   {
     "id": "egg-tong-sui",
     "name": "Egg tong sui",
-    "name_variations": [],
+    "name_variations": [
+      "daan tong sui",
+      "sweet egg soup"
+    ],
     "description": "蛋花糖水 -- sweet egg drop soup",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62487,10 +62511,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a classic tong sui of Cantonese cuisine. Cuisine Chinese to Cantonese, an existing label. Score stays 4. Also known as daan tong sui and sweet egg soup, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Egg tong sui, https://en.wikipedia.org/wiki/Egg_tong_sui"
+    "authenticity_basis": "Wikipedia: Egg tong sui, https://en.wikipedia.org/wiki/Egg_tong_sui. The lead calls it Cantonese. Score 4."
   },
   {
     "id": "egg-waffles",
@@ -62521,7 +62545,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Looked up the printed title Egg waffle."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Eggette (eggette) on 2026-12-05: the same dish on the same page. Folded in Eggies (eggies) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Eggette (eggette) on 2026-12-05: the same dish on the same page. Folded in Eggies (eggies) on 2026-12-05: the same dish on the same page. Pass 115 (2026-12-15):The lead calls it a waffle popular in Hong Kong and Macau. Macau is not a label, and both places are named. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Egg waffle, https://en.wikipedia.org/wiki/Egg_waffle"
@@ -62529,9 +62553,12 @@
   {
     "id": "fried-milk",
     "name": "Fried milk",
-    "name_variations": [],
+    "name_variations": [
+      "Daliang fried fresh milk",
+      "crispy milk curd"
+    ],
     "description": "炸鲜奶-- fried milk is a dessert made by coating solidified fresh milk paste with batter or breadcrumbs and then deep-frying it",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62551,17 +62578,21 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a dessert of Cantonese cuisine from Shunde, Guangdong. Cuisine Chinese to Cantonese, an existing label. Score stays 4. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fried milk, https://en.wikipedia.org/wiki/Fried_milk"
+    "authenticity_basis": "Wikipedia: Fried milk, https://en.wikipedia.org/wiki/Fried_milk. The lead calls it Cantonese, from Shunde. Score 4."
   },
   {
     "id": "ginger-milk-curd",
     "name": "Ginger milk curd",
-    "name_variations": [],
+    "name_variations": [
+      "ginger-juice milk curd",
+      "ginger milk pudding",
+      "ginger milk"
+    ],
     "description": "姜撞奶 - a Cantonese steamed dessert; ginger juice is used to curdle the sweetened milk",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62581,17 +62612,19 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says it originates from Shawan in Guangzhou, Guangdong. Cuisine Chinese to Cantonese, an existing label. Score stays 4. Other names stated by the page added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ginger milk curd, https://en.wikipedia.org/wiki/Ginger_milk_curd"
+    "authenticity_basis": "Wikipedia: Ginger milk curd, https://en.wikipedia.org/wiki/Ginger_milk_curd. The lead places it in Guangzhou. Score 4."
   },
   {
     "id": "grass-jelly",
     "name": "Grass jelly",
     "name_variations": [
       "Cincau",
-      "Grasgelee"
+      "Grasgelee",
+      "leaf jelly",
+      "herbal jelly"
     ],
     "description": "仙草",
     "cuisine": "Chinese",
@@ -62625,7 +62658,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Cincau (cincau) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Grasgelee (grasgelee): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Cincau (cincau) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Grasgelee (grasgelee): the same dish under another language's title. Pass 115 (2026-12-15):The lead says the jelly originated in China. Cuisine stays Chinese. Score stays 4. Also known as leaf jelly and herbal jelly, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Grass jelly, https://en.wikipedia.org/wiki/Grass_jelly"
@@ -62655,7 +62688,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese medicine also sold as a dessert. Cuisine stays Chinese. Score stays 4. Tortoise jelly was not added: the lead says that translation is not technically correct. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Guilinggao, https://en.wikipedia.org/wiki/Guilinggao"
@@ -62663,9 +62696,11 @@
   {
     "id": "hasma",
     "name": "Hasma",
-    "name_variations": [],
+    "name_variations": [
+      "snow frog fat"
+    ],
     "description": "雪蛤",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62685,10 +62720,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese and Central Asian ingredient. Two regions are named. Cuisine was Chinese. Set to Unspecified. Score 4 to 3. Also called snow frog fat, added to name_variations. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hasma, https://en.wikipedia.org/wiki/Hasma"
+    "authenticity_score": 3,
+    "authenticity_basis": "Wikipedia: Hasma, https://en.wikipedia.org/wiki/Hasma. The lead names China and Central Asia, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "hup-toh-soh",
@@ -62715,7 +62750,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Chinese desserts. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese desserts, https://en.wikipedia.org/wiki/List_of_Chinese_desserts"
@@ -62723,7 +62758,9 @@
   {
     "id": "jiuniang",
     "name": "Jiuniang",
-    "name_variations": [],
+    "name_variations": [
+      "sweet rice wine"
+    ],
     "description": "Jiuniang (酒酿) is a sweet, soup- or pudding-like dish in Chinese cuisine. It is also known as sweet wine or sweet rice wine. It consists of a mixture of partially digested rice grains floating in a sweet saccharified liquid, with small amounts of alcohol (1.5–2%) and lactic acid (0.5%). It is made by fermenting glutinous rice with a starter called jiuqu containing Rhizopus oryzae or Aspergillus oryzae and often yeast and bacteria.",
     "cuisine": "Chinese",
     "category": "dessert",
@@ -62745,7 +62782,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a dish in Chinese cuisine, also known as sweet wine. Cuisine stays Chinese. Score stays 4. Sweet rice wine added to name_variations. Sweet wine was not added: it is too broad a name. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Jiuniang, https://en.wikipedia.org/wiki/Jiuniang"
@@ -62775,7 +62812,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional Chinese dessert. Cuisine stays Chinese. Score stays 4. The lead's remark on the name is cut off in the extract and was not used. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tangyuan, https://en.wikipedia.org/wiki/Tangyuan"
@@ -62805,7 +62842,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a series of eight desserts from the Qing imperial kitchen. It is one named set, not a list of unrelated foods. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: JingBaJian, https://en.wikipedia.org/wiki/JingBaJian"
@@ -62815,7 +62852,8 @@
     "name": "Jian dui",
     "name_variations": [
       "Sesame ball",
-      "Jin deui"
+      "Jin deui",
+      "sesame balls"
     ],
     "description": "/ sesame balls 煎堆 -- fried glutinous rice balls with sweet fillings, covered with sesame seed",
     "cuisine": "Chinese",
@@ -62838,7 +62876,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sesame ball (sesame-ball) on 2026-12-05: the same dish on the same page. Folded in Jin deui (jin-deui) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Sesame ball (sesame-ball) on 2026-12-05: the same dish on the same page. Folded in Jin deui (jin-deui) on 2026-12-05: the same dish on the same page. Pass 115 (2026-12-15):The lead calls them a fried Chinese pastry, also sesame balls. Cuisine stays Chinese. Score stays 4. Sesame balls added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Jian dui, https://en.wikipedia.org/wiki/Jian_dui"
@@ -62868,7 +62906,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese baozi filled with lotus seed paste, served as dim sum. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lotus seed bun, https://en.wikipedia.org/wiki/Lotus_seed_bun"
@@ -62898,7 +62936,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lüdagun, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lüdagun, opened 2026-12-05. Pass 115 (2026-12-15):The lead calls it a traditional Manchu snack, later famous in Beijing, and gives the meaning rolling donkey. Manchu is not a label. Cuisine stays Chinese. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lüdagun, https://en.wikipedia.org/wiki/L%C3%BCdagun",
@@ -62911,7 +62949,7 @@
       "Mango Sago"
     ],
     "description": "Mango pomelo sago is a type of contemporary Hong Kong dessert. It usually includes diced mango, pomelo, sago, coconut milk, and milk. It can be found in many Chinese restaurants and dessert stores in Hong Kong, as well as in Singapore, Malaysia, Guangdong, Taiwan and Papua New Guinea. Over time, this dessert has evolved into many different variations; for example, it can serve as a flavor for other desserts and drinks.",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62942,17 +62980,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Mango Sago (mango-sago): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Mango Sago (mango-sago): the same dish under another language's title. Pass 115 (2026-12-15):The lead calls it a contemporary Hong Kong dessert. Cuisine Chinese to Hong Kong, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mango pomelo sago, https://en.wikipedia.org/wiki/Mango_pomelo_sago"
+    "authenticity_basis": "Wikipedia: Mango pomelo sago, https://en.wikipedia.org/wiki/Mango_pomelo_sago. The lead calls it a Hong Kong dessert. Score 4."
   },
   {
     "id": "mango-pudding",
     "name": "Mango pudding",
     "name_variations": [],
     "description": "芒果布丁-- a dessert made primarily from mango pulp, milk, sugar, and a coagulant",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -62972,10 +63010,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a popular dessert in Hong Kong, also found elsewhere. Cuisine Chinese to Hong Kong, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mango pudding, https://en.wikipedia.org/wiki/Mango_pudding"
+    "authenticity_basis": "Wikipedia: Mango pudding, https://en.wikipedia.org/wiki/Mango_pudding. The lead places it in Hong Kong. Score 4."
   },
   {
     "id": "malay-sponge-cake",
@@ -63002,7 +63040,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says the cake is popular in Guangdong and Hong Kong and does not place it in Malaya. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Malay sponge cake, https://en.wikipedia.org/wiki/Malay_sponge_cake"
@@ -63070,7 +63108,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Bánh trung thu (banh-trung-thu) on 2026-12-05: the same dish on the same page. Folded in Kue bulan (kue-bulan) on 2026-12-05: Indonesian Wikipedia: Kue bulan is the article on mooncake. Audited 2026-12-05 (pass 43b audit): folded in Gâteau de lune (gateau-de-lune): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Torta lunare (torta-lunare): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Bánh trung thu (banh-trung-thu) on 2026-12-05: the same dish on the same page. Folded in Kue bulan (kue-bulan) on 2026-12-05: Indonesian Wikipedia: Kue bulan is the article on mooncake. Audited 2026-12-05 (pass 43b audit): folded in Gâteau de lune (gateau-de-lune): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Torta lunare (torta-lunare): the same dish under another language's title. Pass 115 (2026-12-15):The lead calls it a Chinese baked item for the Mid-Autumn Festival. A legend is mentioned and not picked. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mooncake, https://en.wikipedia.org/wiki/Mooncake"
@@ -63100,7 +63138,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Chinese desserts. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese desserts, https://en.wikipedia.org/wiki/List_of_Chinese_desserts"
@@ -63130,7 +63168,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional Chinese pastry. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Osmanthus cake, https://en.wikipedia.org/wiki/Osmanthus_cake"
@@ -63140,7 +63178,7 @@
     "name": "Put chai ko",
     "name_variations": [],
     "description": "钵仔糕 -- steamed rice cakes in small bowls",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -63160,20 +63198,21 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional Hong Kong snack. Cuisine Chinese to Hong Kong, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Put chai ko, https://en.wikipedia.org/wiki/Put_chai_ko"
+    "authenticity_basis": "Wikipedia: Put chai ko, https://en.wikipedia.org/wiki/Put_chai_ko. The lead calls it a Hong Kong snack. Score 4."
   },
   {
     "id": "pineapple-bun",
     "name": "Pineapple bun",
     "name_variations": [
       "Buttered pineapple bun",
-      "Bollo de piña"
+      "Bollo de piña",
+      "polo bun"
     ],
     "description": "菠萝包 -- a no-filling bun characterized by a crispy, cookie-like top, visually resembling pineapple",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -63204,10 +63243,11 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Buttered pineapple bun (buttered-pineapple-bun) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Bollo de piña (bollo-de-pina): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Buttered pineapple bun (buttered-pineapple-bun) on 2026-12-05: the same dish on the same page. Audited 2026-12-05 (pass 43b audit): folded in Bollo de piña (bollo-de-pina): the same dish under another language's title. Pass 115 (2026-12-15):The lead says it is popular in Hong Kong and that the name refers to the look of the crust, not to pineapple. Cuisine Chinese to Hong Kong, an existing label. Score stays 4. Name line added. Also known as polo bun, added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pineapple bun, https://en.wikipedia.org/wiki/Pineapple_bun"
+    "authenticity_basis": "Wikipedia: Pineapple bun, https://en.wikipedia.org/wiki/Pineapple_bun. The lead places it in Hong Kong. Score 4.",
+    "name_line": "The name refers to the look of the crust, not to pineapple."
   },
   {
     "id": "pineapple-cake",
@@ -63270,7 +63310,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pineapple cake, https://en.wikipedia.org/wiki/Pineapple_cake. The dish's own page calls it a Taiwanese sweet traditional pastry. The stored cuisine was Chinese. Audited 2026-12-05 (pass 43b audit): folded in Gâteau à l'ananas (gateau-a-l-ananas): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Torta all'ananas (torta-all-ananas): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Pineapple cake, https://en.wikipedia.org/wiki/Pineapple_cake. The dish's own page calls it a Taiwanese sweet traditional pastry. The stored cuisine was Chinese. Audited 2026-12-05 (pass 43b audit): folded in Gâteau à l'ananas (gateau-a-l-ananas): the same dish under another language's title. Audited 2026-12-05 (pass 43b audit): folded in Torta all'ananas (torta-all-ananas): the same dish under another language's title. Pass 115 (2026-12-15):The lead calls it a Taiwanese pastry. Cuisine stays Taiwanese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Pineapple cake, https://en.wikipedia.org/wiki/Pineapple_cake. The dish's own page calls it a Taiwanese sweet traditional pastry. The stored cuisine was Chinese."
@@ -63278,7 +63318,9 @@
   {
     "id": "qingtuan",
     "name": "Qingtuan",
-    "name_variations": [],
+    "name_variations": [
+      "tsingtuan"
+    ],
     "description": "Qīngtuán (traditional Chinese: 青糰; simplified Chinese: 青团), also written as tsingtuan, is a green-colored dumpling originating from Jiangnan and common throughout China. It is made of glutinous rice mixed with Chinese mugwort or barley grass. It is usually filled with sweet red or black bean paste. The exact technique for making qingtuan is quite complicated and the grass involved is only edible in the early spring, so it is typically only available around the time of the...",
     "cuisine": "Chinese",
     "category": "dessert",
@@ -63300,7 +63342,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says the dumpling originates from Jiangnan and is common throughout China. Cuisine stays Chinese. Score stays 4. Also known as tsingtuan, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Qingtuan, https://en.wikipedia.org/wiki/Qingtuan"
@@ -63330,7 +63372,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese cake, with Taiwanese versions among others. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Red bean cake, https://en.wikipedia.org/wiki/Red_bean_cake"
@@ -63371,7 +63413,7 @@
         "note": "Wikidata Q15896447 (red bean paste bun). Matched this dish name. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Chinese desserts. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese desserts, https://en.wikipedia.org/wiki/List_of_Chinese_desserts Wikidata: https://www.wikidata.org/wiki/Q15896447"
@@ -63401,7 +63443,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says the snack originated in Manchuria and is now popular throughout China. Manchuria is not a label. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sachima, https://en.wikipedia.org/wiki/Sachima"
@@ -63431,7 +63473,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding, which says: it says it is made in many cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding. The dish's own page was opened. It says it is made in many cultures, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding, which says: it says it is made in many cultures; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding. The dish's own page was opened. It says it is made in many cultures, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead says the pudding is made in many cultures, especially Indonesia and Malaysia. Several countries are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Sago pudding, https://en.wikipedia.org/wiki/Sago_pudding. The dish's own page was opened. It says it is made in many cultures, so no single cuisine is stated and the score is 3."
@@ -63439,7 +63481,9 @@
   {
     "id": "shanzhagao",
     "name": "Shanzhagao",
-    "name_variations": [],
+    "name_variations": [
+      "hawthorn cake"
+    ],
     "description": "山楂糕 -- tangy cubes of curd made from hawthorns puree",
     "cuisine": "Chinese",
     "category": "dessert",
@@ -63461,7 +63505,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese snack of Chinese hawthorn. Cuisine stays Chinese. Score stays 4. Also known as hawthorn cake, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Shanzhagao, https://en.wikipedia.org/wiki/Shanzhagao"
@@ -63491,7 +63535,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Song gao, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Song gao, opened 2026-12-05. Pass 115 (2026-12-15):The lead calls it a Shanghai snack and gives the meaning loose cake. Shanghainese is not a label. Cuisine stays Chinese. Score stays 4. The name line already states the meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Song gao, https://en.wikipedia.org/wiki/Song_gao",
@@ -63522,7 +63566,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a dessert from southern China, especially the Cantonese region. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Sweet potato soup, https://en.wikipedia.org/wiki/Sweet_potato_soup"
@@ -63531,7 +63575,9 @@
     "id": "sweetheart-cake",
     "name": "Sweetheart cake",
     "name_variations": [
-      "Lao po bing"
+      "Lao po bing",
+      "wife cake",
+      "marriage pie"
     ],
     "description": "A sweetheart cake or wife cake or marriage pie is a traditional Chinese cake with a thin crust of Chinese flaky pastry, made with a filling of winter melon, almond paste, and sesame, and spiced with five spice powder. \"Wife cake\" is the translation of 老婆饼 from Chinese, and although the meaning is \"wife\", the literal translation is \"old lady cake\", paralleling the colloquial usage of \"old lady\" for \"wife\" in English. In Hong Kong, it is known as a specialty of the Yuen...",
     "cuisine": "Chinese",
@@ -63565,10 +63611,11 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Lao po bing (lao-po-bing): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Lao po bing (lao-po-bing): the same dish under another language's title. Pass 115 (2026-12-15):The lead calls it a traditional Chinese cake and says wife cake translates laopo bing, whose word means wife. Cuisine stays Chinese. Score stays 4. Name line added. Wife cake and marriage pie added to name_variations.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sweetheart cake, https://en.wikipedia.org/wiki/Sweetheart_cake"
+    "authenticity_basis": "Wikipedia: Sweetheart cake, https://en.wikipedia.org/wiki/Sweetheart_cake",
+    "name_line": "Wife cake translates laopo bing. The word means wife."
   },
   {
     "id": "tanghulu",
@@ -63595,7 +63642,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tanghulu, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tanghulu, opened 2026-12-05. Pass 115 (2026-12-15):The lead calls it a traditional Chinese snack named for its calabash-like shape. Cuisine stays Chinese. Score stays 4. The name line already states that and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tanghulu, https://en.wikipedia.org/wiki/Tanghulu",
@@ -63605,7 +63652,8 @@
     "id": "taro-puree",
     "name": "Taro purée",
     "name_variations": [
-      "Taro paste"
+      "Taro paste",
+      "taro mash"
     ],
     "description": "芋泥",
     "cuisine": "Chinese",
@@ -63628,7 +63676,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Taro paste (taro-paste) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Taro paste (taro-paste) on 2026-12-05: the same dish on the same page. Pass 115 (2026-12-15):The lead calls it a traditional dessert of Fujianese and Teochew cuisine. Neither is a label. Cuisine stays Chinese. Score stays 4. Taro mash and taro paste added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Taro purée, https://en.wikipedia.org/wiki/Taro_pur%C3%A9e"
@@ -63658,7 +63706,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Taro pastry, https://en.wikipedia.org/wiki/Taro_pastry. The dish's own page calls it a Taiwanese shortbread snack first made in Taichung. The stored cuisine was Chinese.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Taro pastry, https://en.wikipedia.org/wiki/Taro_pastry. The dish's own page calls it a Taiwanese shortbread snack first made in Taichung. The stored cuisine was Chinese. Pass 115 (2026-12-15):The lead says the snack first appeared in Taichung, Taiwan. Cuisine stays Taiwanese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Taro pastry, https://en.wikipedia.org/wiki/Taro_pastry. The dish's own page calls it a Taiwanese shortbread snack first made in Taichung. The stored cuisine was Chinese."
@@ -63668,7 +63716,7 @@
     "name": "Taro cake",
     "name_variations": [],
     "description": "芋头糕-- a savory pastry made primarily from taro, combined with glutinous rice flour, preserved meat, and other ingredients, and then steamed",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -63688,10 +63736,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Cantonese dish. Cuisine Chinese to Cantonese, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Taro cake, https://en.wikipedia.org/wiki/Taro_cake"
+    "authenticity_basis": "Wikipedia: Taro cake, https://en.wikipedia.org/wiki/Taro_cake. The lead calls it a Cantonese dish. Score 4."
   },
   {
     "id": "tong-sui",
@@ -63720,10 +63768,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tong sui, opened 2026-12-05. Folded in tongsui (tongsui) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Tong sui, opened 2026-12-05. Folded in tongsui (tongsui) on 2026-12-05: the same dish on the same page. Pass 115 (2026-12-15):The lead says tong sui is a general term for any sweet soup in Chinese cuisine. The opened page is a family of desserts. Cuisine stays Chinese. Score 4 to 2. The name line already gives the meaning and stays.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tong sui, https://en.wikipedia.org/wiki/Tong_sui",
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tong sui, https://en.wikipedia.org/wiki/Tong_sui. The lead says the name is a general term for sweet soups. Score 2.",
     "name_line": "Literally sugar water."
   },
   {
@@ -63731,7 +63779,7 @@
     "name": "Water chestnut cake",
     "name_variations": [],
     "description": "Water chestnut cake (traditional Chinese: 馬蹄糕; simplified Chinese: 马蹄糕; Cantonese Yale: máhtài gōu) is a sweet Cantonese dim sum dish made of shredded Chinese water chestnut. When served during dim sum, the cake is usually cut into square-shaped slices and pan-fried before serving. The cake is soft, but holds its shape after the frying. Sometimes the cake is made with chopped water chestnuts embedded into each square piece with the vegetable being visible. One of the main...",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -63751,15 +63799,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a sweet Cantonese dim sum dish. Cuisine Chinese to Cantonese, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Water chestnut cake, https://en.wikipedia.org/wiki/Water_chestnut_cake"
+    "authenticity_basis": "Wikipedia: Water chestnut cake, https://en.wikipedia.org/wiki/Water_chestnut_cake. The lead calls it Cantonese dim sum. Score 4."
   },
   {
     "id": "white-sugar-sponge-cake",
     "name": "White sugar sponge cake",
-    "name_variations": [],
+    "name_variations": [
+      "white sugar cake",
+      "white sugar pastry"
+    ],
     "description": "白糖糕 -- a Cantonese spongy, subtly sweet rice cake",
     "cuisine": "Chinese",
     "category": "dessert",
@@ -63781,7 +63832,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Chinese pastry. Cuisine stays Chinese. Score stays 4. White sugar cake and white sugar pastry added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: White sugar sponge cake, https://en.wikipedia.org/wiki/White_sugar_sponge_cake"
@@ -63790,7 +63841,8 @@
     "id": "zongzi",
     "name": "Zongzi",
     "name_variations": [
-      "Bakcang"
+      "Bakcang",
+      "rice dumplings"
     ],
     "description": "Zongzi (Chinese: 粽子; pinyin: zòngzi), simply zong (Chinese: 粽; pinyin: zòng; Jyutping: zung2) or translated as rice dumplings and, alternatively, as Chinese tamales, is a traditional Chinese rice dish made of glutinous rice stuffed with a range of fillings and wrapped in bamboo leaves. Fillings can be either sweet, such as red bean paste, or savory, such as pork belly or Chinese sausage. The bamboo for wrapping the zongzi is generally of the species Indocalamus...",
     "cuisine": "Chinese",
@@ -63813,7 +63865,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Bakcang (bakcang) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Bakcang (bakcang) on 2026-12-05: the same dish on the same page. Pass 115 (2026-12-15):The lead calls it a traditional Chinese rice dish. Cuisine stays Chinese. Score stays 4. Also translated as rice dumplings, added to name_variations. Chinese tamales was not added: the page offers it only as an alternative comparison. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Zongzi, https://en.wikipedia.org/wiki/Zongzi"
@@ -63843,7 +63895,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bak kut teh, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh, which says: it names Malaysia and Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh. The dish's own page was opened. It names Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Bak kut teh, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh, which says: it names Malaysia and Singapore; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh. The dish's own page was opened. It names Malaysia and Singapore, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead says the pork rib dish is popular in Malaysia and Singapore. Two countries are named. Cuisine stays Unspecified. Score stays 3. The name line already gives the Hokkien meaning and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Bak kut teh, https://en.wikipedia.org/wiki/Bak_kut_teh. The dish's own page was opened. It names Malaysia and Singapore, so no single cuisine is stated and the score is 3.",
@@ -63876,7 +63928,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Pan mee (pan-mee) on 2026-12-05: the same dish on the same page.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Folded in Pan mee (pan-mee) on 2026-12-05: the same dish on the same page. Pass 115 (2026-12-15):The lead calls it a Chinese noodle dish, also pan mee. Cuisine stays Chinese. Score stays 4. Pan mee added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Banmian, https://en.wikipedia.org/wiki/Banmian"
@@ -63906,7 +63958,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup, which says: it names Chinese, Taiwanese and Vietnamese versions; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup. The dish's own page was opened. It names Chinese, Taiwanese and Vietnamese versions, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup, which says: it names Chinese, Taiwanese and Vietnamese versions; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup. The dish's own page was opened. It names Chinese, Taiwanese and Vietnamese versions, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead describes beef noodle soup in general and then one old Chinese form, Lanzhou beef noodle soup. No single cuisine is stated for the whole page. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Beef noodle soup, https://en.wikipedia.org/wiki/Beef_noodle_soup. The dish's own page was opened. It names Chinese, Taiwanese and Vietnamese versions, so no single cuisine is stated and the score is 3."
@@ -63936,7 +63988,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Buddha Jumps Over the Wall, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Buddha Jumps Over the Wall, opened 2026-12-05. Pass 115 (2026-12-15):The lead calls it a variety of shark fin soup in Fujian cuisine. Fujian is not a label. Cuisine stays Chinese. Score stays 4. The name line already gives the allusion and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Buddha Jumps Over the Wall, https://en.wikipedia.org/wiki/Buddha_Jumps_Over_the_Wall",
@@ -63947,7 +63999,7 @@
     "name": "Cantonese seafood soup",
     "name_variations": [],
     "description": "Cantonese seafood soup is one of the main seafood soups within Cantonese cuisine. It is commonly found in Hong Kong, and is also available in Chinatowns in other nations. The soup is usually considered midrange to high-end in price, depending on the ingredients.",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -63967,10 +64019,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it one of the main seafood soups of Cantonese cuisine, commonly found in Hong Kong. Cuisine Chinese to Cantonese, an existing label. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cantonese seafood soup, https://en.wikipedia.org/wiki/Cantonese_seafood_soup"
+    "authenticity_basis": "Wikipedia: Cantonese seafood soup, https://en.wikipedia.org/wiki/Cantonese_seafood_soup. The lead calls it Cantonese. Score 4."
   },
   {
     "id": "carp-soup",
@@ -64008,7 +64060,7 @@
         "note": "External page cited by the Wikipedia list for this dish. The page was not copied. No ingredients invented."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Chinese soups. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese soups, https://en.wikipedia.org/wiki/List_of_Chinese_soups books.google.com: https://books.google.com/books?id=Jt6u8RZw51cC&pg=PA25. Score set to 2: the only Wikipedia source is a list page, not an article about the dish."
@@ -64038,7 +64090,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a Shanghainese soup. Shanghainese is not a label. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Chicken and duck blood soup, https://en.wikipedia.org/wiki/Chicken_and_duck_blood_soup"
@@ -64068,7 +64120,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup, which says: it names Chinese, American Chinese and Canadian Chinese cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup. The dish's own page was opened. It names Chinese, American Chinese and Canadian Chinese cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup, which says: it names Chinese, American Chinese and Canadian Chinese cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup. The dish's own page was opened. It names Chinese, American Chinese and Canadian Chinese cuisine, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead says the soup is found in Chinese cuisine, American Chinese cuisine and Canadian Chinese cuisine. Several cuisines are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Corn crab soup, https://en.wikipedia.org/wiki/Corn_crab_soup. The dish's own page was opened. It names Chinese, American Chinese and Canadian Chinese cuisine, so no single cuisine is stated and the score is 3."
@@ -64111,7 +64163,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Nouilles qui traversent le pont (nouilles-qui-traversent-le-pont): the same dish under another language's title.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Nouilles qui traversent le pont (nouilles-qui-traversent-le-pont): the same dish under another language's title. Pass 115 (2026-12-15):The lead says the noodles originate from Yunnan. Yunnan is not a label. Cuisine stays Chinese. Score stays 4. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Crossing-the-bridge noodles, https://en.wikipedia.org/wiki/Crossing-the-bridge_noodles"
@@ -64141,7 +64193,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead calls it a traditional dish of Nanjing. Cuisine stays Chinese. Score stays 4. The Polish, Belarusian and Lithuanian soup czernina was not folded. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Duck blood and vermicelli soup, https://en.wikipedia.org/wiki/Duck_blood_and_vermicelli_soup"
@@ -64171,7 +64223,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Chinese soups. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese soups, https://en.wikipedia.org/wiki/List_of_Chinese_soups"
@@ -64201,7 +64253,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Chinese soups. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese soups, https://en.wikipedia.org/wiki/List_of_Chinese_soups"
@@ -64231,7 +64283,7 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Chinese soups. Cuisine stays Chinese. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
     "authenticity_basis": "Wikipedia list: List of Chinese soups, https://en.wikipedia.org/wiki/List_of_Chinese_soups"
@@ -64239,7 +64291,10 @@
   {
     "id": "hulatang",
     "name": "Hulatang",
-    "name_variations": [],
+    "name_variations": [
+      "spicy soup",
+      "hot pepper soup"
+    ],
     "description": "Hulatang is a traditional Chinese spicy soup that includes cooked beef, wheat starch, and heavy amounts of pepper. Originating in Henan Province, it became popular in both Henan and Shaanxi Province. Chinese immigrants have introduced it to the United States, where it is known as spicy soup or hot pepper soup. It can be divided into two different versions in Henan: Xiaoyaozhen version (from a town near Zhoukou City) and Beiwudu version. The name literally means pepper...",
     "cuisine": "Chinese",
     "category": "soup",
@@ -64261,7 +64316,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says the soup originated in Henan and is also popular in Shaanxi. Cuisine stays Chinese. Score stays 4. Spicy soup and hot pepper soup, the names used in the United States, added to name_variations. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hulatang, https://en.wikipedia.org/wiki/Hulatang"
@@ -64291,7 +64346,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup, which says: it names French and Chinese cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup. The dish's own page was opened. It names French and Chinese cuisine, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup, which says: it names French and Chinese cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup. The dish's own page was opened. It names French and Chinese cuisine, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead says the soup is part of French cuisine and Chinese cuisine. Two cuisines are named. Cuisine stays Unspecified. Score stays 3. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Lettuce soup, https://en.wikipedia.org/wiki/Lettuce_soup. The dish's own page was opened. It names French and Chinese cuisine, so no single cuisine is stated and the score is 3."
@@ -64301,7 +64356,7 @@
     "name": "Liver soup",
     "name_variations": [],
     "description": "The liver of mammals, fowl, and fish is commonly eaten as food by humans (see offal). Pork, lamb, veal, beef, chicken, goose, and cod livers are widely available from butchers and supermarkets while stingray and burbot livers are common in some European countries.",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -64321,10 +64376,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The opened page is Liver as food, not an article on liver soup. Cuisine was Chinese. Set to Unspecified. Score stays 2. No name line.",
     "from_scratch_notes": "",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Liver as food, https://en.wikipedia.org/wiki/Liver_as_food. Score set to 2: the opened page is 'Liver as food', which is not an article about Liver soup."
+    "authenticity_basis": "Wikipedia: Liver as food, https://en.wikipedia.org/wiki/Liver_as_food. The opened page is the ingredient, not liver soup. Score 2."
   },
   {
     "id": "lung-fung-soup",
@@ -64351,7 +64406,7 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lung fung soup, opened 2026-12-05.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lung fung soup, opened 2026-12-05. Pass 115 (2026-12-15):The lead describes the soup and gives lung as dragon and fung as phoenix. Cuisine stays Chinese. Score stays 4. The name line already states that and stays.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Lung fung soup, https://en.wikipedia.org/wiki/Lung_fung_soup",
@@ -64384,10 +64439,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup, which says: it names East Asia, Southeast Asia and the Himalayan states of South Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup. The dish's own page was opened. It names East Asia, Southeast Asia and the Himalayan states of South Asia, so no single cuisine is stated and the score is 3.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese soups. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Chinese not supported by Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup, which says: it names East Asia, Southeast Asia and the Himalayan states of South Asia; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup. The dish's own page was opened. It names East Asia, Southeast Asia and the Himalayan states of South Asia, so no single cuisine is stated and the score is 3. Pass 115 (2026-12-15):The lead says noodle soup is a common dish across East Asia, Southeast Asia and the Himalayan states. The opened page is a family of soups. Cuisine stays Unspecified. Score 3 to 2. No name line.",
     "from_scratch_notes": "",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup. The dish's own page was opened. It names East Asia, Southeast Asia and the Himalayan states of South Asia, so no single cuisine is stated and the score is 3."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Noodle soup, https://en.wikipedia.org/wiki/Noodle_soup. The lead says the name covers soups across several regions. Score 2."
   },
   {
     "id": "nam-ngiao",
