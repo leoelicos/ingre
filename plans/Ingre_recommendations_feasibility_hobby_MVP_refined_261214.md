@@ -389,6 +389,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Survives relaunch; offline read works.
 - [ ] Store tests pass.
 
+**Implementation notes (C.8 PR, iOS):**
+- Behind a native flag, off by default (`-IngreLocalStore YES` or the `INGRE_LOCAL_STORE` condition).
+- With the flag on, the phone page restores the saved list (`ListMemory`) and extras from a SwiftData store on appear, and saves them whenever either changes. The bundled catalogue is already read offline. With the flag off, nothing is saved or restored, as before.
+- `ios/Ingre/LocalStore.swift`: a SwiftData `@Model` `SavedSnapshot` holding the snapshot as JSON, with `LocalStore.load()` and `save()`. Data stays on the device.
+- `IngreCore`: `LocalSnapshot` (Codable), with `Line`, `StoredRecipe` and `ListMemory` made Codable; missing or unreadable data gives nil. Tested by `LocalStoreTests`.
+- `LocalStoreUITests`: by default an extra is forgotten after relaunch; with the flag it survives relaunch.
+- No app extension target, no migration.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
+
 ## C.9 Siri & App Intents Shortcuts
 **Acceptance criteria:**
 - [ ] “Add milk to shopping list” intent calls domain function.

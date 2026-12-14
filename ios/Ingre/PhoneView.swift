@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.8: keep the list and extras on the device, only with the `localstore` flag
+    var localStore = false
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -93,7 +95,20 @@ struct PhoneView: View {
             }
             .padding(16)
         }
-        .onAppear { open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false) }
+        .onAppear {
+            open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
+            // C.8: restore the saved list and extras
+            if localStore, let saved = LocalStore.load() {
+                memory = saved.memory
+                extras = saved.extras
+            }
+        }
+        .onChange(of: memory) {
+            if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
+        }
+        .onChange(of: extras) {
+            if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
+        }
     }
 
     @ViewBuilder private var exploreBody: some View {
@@ -118,6 +133,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_LOCAL_STORE
+private let localStoreCompiledIn = true
+#else
+private let localStoreCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -127,6 +148,11 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.8: off by default; `-IngreLocalStore YES` (UI tests) or the INGRE_LOCAL_STORE condition turns it on
+    private let localStore = localStoreEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: localStoreCompiledIn
+    )
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
@@ -134,7 +160,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, localStore: localStore)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
