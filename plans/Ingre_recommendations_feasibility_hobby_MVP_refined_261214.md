@@ -98,10 +98,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.5 Intelligent Ingredient Substitution Engine
 **Acceptance criteria:**
-- [ ] Static JSON map returns 2–3 substitutes for known ingredients.
-- [ ] Unknown returns empty + message.
-- [ ] User can accept replacement.
-- [ ] Unit tests on map pass.
+- [x] Static JSON map returns 2–3 substitutes for known ingredients.
+- [x] Unknown returns empty + message.
+- [x] User can accept replacement.
+- [x] Unit tests on map pass.
+
+**Implementation notes (A.5, PR on branch `feat/a5-substitutions`):**
+- Map: `client/src/data/substitutions.json` (38 catalogue ids, 2 to 3 substitutes each, catalogue ids only). Lookup in `client/src/utils/substitutions/substitutions.ts`; unknown ids return no substitutes plus a message.
+- UI: a "Substitutes" area in the open ingredient details of a Recipes row (`client/src/pages/List/Substitutes.tsx`), behind the `substitutions` flag (`?flags=substitutions`). Accepting one removes the original from that recipe's copy and adds the substitute at the existing add-ingredient default; it never overwrites a substitute already in the recipe.
+- No AI, network or paid service is involved, so there is no model download or AI fallback to add; the map is the manual path.
+- Not done (outside the stated MVP): quantity conversion between substitutes, allergen or diet checks on the swap, and showing substitutes on the Ingredients list or in Explore.
 
 ## A.6 Expiry-Aware Pantry with Proactive Alerts
 **Acceptance criteria:**
