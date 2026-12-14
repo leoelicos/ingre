@@ -248,6 +248,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Negative isolation tests pass (user A cannot see user B).
 - [ ] JWT/claims or Supabase auth used.
 
+**Implementation notes (B.6):** No code in this PR. The repo is Postgres + Apollo with Firebase
+Auth and the legacy JWT, not Supabase, so there is no Supabase RLS or Supabase auth; callers are
+identified from the verified bearer token (`server/src/context.ts`). Households exist only in A.3
+(PR #329, open, not merged), which scopes every household query by the caller's membership in SQL
+and has negative isolation tests, but does not use Postgres row-level security. The server
+inventory exists only in B.12 (PR #331, open, not merged), scoped per user, not per household.
+On main there are no household or inventory tables, so RLS policies cannot be added without
+duplicating those migrations. Whether Postgres RLS is wanted at all, and whether inventory
+should be shared per household, are open product decisions recorded in #329 and #331. The boxes
+stay unticked.
+
 ## B.7 Observability Stack
 **Acceptance criteria:**
 - [ ] Structured JSON logs with requestId.
