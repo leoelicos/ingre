@@ -10,11 +10,14 @@ import {
   ListBox,
   ListBoxItem,
   Popover,
+  Radio,
+  RadioGroup,
   Tag,
   TagGroup,
   TagList
 } from 'react-aria-components'
 import { Collapse } from '../../components/Collapse'
+import { dietLabel } from '../Profile/PreferencesForm'
 import { categoryLabel } from '../../utils/chips/chips'
 import type {
   ChipFilter,
@@ -22,6 +25,8 @@ import type {
   RecipeFilter
 } from '../../utils/filters/filters'
 import { hiddenText, statusLabels } from '../../utils/filters/filters'
+import type { Diet } from '../../utils/profile/locks'
+import { DIETS } from '../../utils/profile/locks'
 import { SHOP_SECTIONS } from '../../utils/shopping/sections'
 import { displayName } from '../../utils/shopping/shoppingList'
 import { SavedFilter } from './SavedFilter'
@@ -245,7 +250,34 @@ const IngredientPicker: FC<{
   )
 }
 
-/** The recipe filter (#182): contains and excludes, plus Saved in Explore. */
+/** One diet at a time (A.14), from the same diets as the profile. */
+const DietChoice: FC<{ value: Diet; onChange: (diet: Diet) => void }> = ({
+  value,
+  onChange
+}) => (
+  <RadioGroup
+    value={value}
+    onChange={(next) => onChange(next as Diet)}
+    className="flex flex-col gap-1"
+  >
+    <Label className="text-sm font-semibold">
+      {translate('preferences.diet')}
+    </Label>
+    <div className="flex flex-wrap gap-2">
+      {DIETS.map((diet) => (
+        <Radio
+          key={diet}
+          value={diet}
+          className={BOX}
+        >
+          {dietLabel(diet)}
+        </Radio>
+      ))}
+    </div>
+  </RadioGroup>
+)
+
+/** The recipe filter (#182): contains and excludes, plus Saved in Explore, and a diet when asked (A.14). */
 export const RecipeFilterPanel: FC<{
   id: string
   open: boolean
@@ -255,7 +287,10 @@ export const RecipeFilterPanel: FC<{
   saved: boolean
   filter: RecipeFilter
   onChange: (filter: RecipeFilter) => void
-}> = ({ id, open, label, options, saved, filter, onChange }) => (
+  /** Explore with the nutrition flag on: the diet picked, and what to do when it changes */
+  diet?: Diet
+  onDiet?: (diet: Diet) => void
+}> = ({ id, open, label, options, saved, filter, onChange, diet, onDiet }) => (
   <Collapse
     id={id}
     open={open}
@@ -269,6 +304,12 @@ export const RecipeFilterPanel: FC<{
         <SavedFilter
           on={filter.savedOnly}
           onChange={(savedOnly) => onChange({ ...filter, savedOnly })}
+        />
+      )}
+      {diet !== undefined && onDiet !== undefined && (
+        <DietChoice
+          value={diet}
+          onChange={onDiet}
         />
       )}
       <IngredientPicker
