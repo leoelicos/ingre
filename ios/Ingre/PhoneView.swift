@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.3: cook timer Live Activity, only with the `cooktimer` flag
+    var cookTimer = false
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -76,6 +78,9 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if cookTimer {
+                    CookTimerControl()
+                }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra).frame(minHeight: 44)
                 Button("Add") {
@@ -118,6 +123,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_COOK_TIMER
+private let cookTimerCompiledIn = true
+#else
+private let cookTimerCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -127,6 +138,8 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
+    private let cookTimer = cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
@@ -134,7 +147,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, cookTimer: cookTimer)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
