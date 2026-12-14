@@ -260,7 +260,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] 100 req/min per IP.
 - [ ] GraphQL depth limit 10.
 - [ ] Excess returns 429.
-- [ ] Middleware tests pass.
+- [x] 100 req/min per IP. *(When `RATE_LIMIT=on`: fixed one-minute windows per IP, in memory.)*
+- [x] GraphQL depth limit 10. *(When `RATE_LIMIT=on`: a validation rule that counts fields through fragments and inline fragments.)*
+- [x] Excess returns 429. *(With `Retry-After: 60` and a plain JSON message.)*
+- [x] Middleware tests pass. *(`server/src/limits/limits.test.ts`.)*
+
+**Implementation notes (B.8):** `server/src/limits/limits.ts`, wired in `server/api.ts` (Express
+middleware first, Apollo `validationRules`). Server flag: `RATE_LIMIT=on` (off by default;
+documented in `server/.env.EXAMPLE`). No external service. The counters live in this server
+process and reset on restart. Express `trust proxy` is not set, so behind Render's proxy the IP
+may be the proxy's; see the PR's open questions. No migration.
 
 ## B.9 Offline-First Sync Protocol
 **Acceptance criteria:**
