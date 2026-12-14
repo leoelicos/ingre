@@ -164,6 +164,24 @@
     "removeQuestion": "Remove {{name}} from {{source}}?",
     "amountSeparator": ", "
   },
+  "pantry": {
+    "title": "Pantry expiry",
+    "empty": "Nothing in your pantry yet.",
+    "alert_one": "{{count}} item expires within {{days}} days: {{names}}",
+    "alert_other": "{{count}} items expire within {{days}} days: {{names}}",
+    "ingredient": "Ingredient",
+    "useBy": "Use by",
+    "add": "Add to pantry",
+    "remove": "Remove {{name}}",
+    "removeShort": "Remove",
+    "badge": {
+      "expired": "Expired",
+      "today": "Expires today",
+      "tomorrow": "Expires tomorrow",
+      "days_one": "Expires in {{count}} day",
+      "days_other": "Expires in {{count}} days"
+    }
+  },
   "plus": {
     "add": "Add an ingredient",
     "addTo": "Add an ingredient to {{recipe}}",

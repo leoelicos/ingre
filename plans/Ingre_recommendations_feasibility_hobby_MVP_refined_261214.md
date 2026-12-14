@@ -105,10 +105,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.6 Expiry-Aware Pantry with Proactive Alerts
 **Acceptance criteria:**
-- [ ] `expiresAt` field exists.
-- [ ] Items expiring in ≤3 days show badge and appear in alert query.
-- [ ] In-app banner or list of soon-to-expire items.
-- [ ] Tests for filter and badge pass.
+- [x] `expiresAt` field exists.
+- [x] Items expiring in ≤3 days show badge and appear in alert query.
+- [x] In-app banner or list of soon-to-expire items.
+- [x] Tests for filter and badge pass.
+
+**Implementation notes (A.6, branch `feat/a6-expiry-pantry`):**
+- Client-side and self-contained: a pantry of `{ id, ingredientId, name, expiresAt }` in localStorage (`ingre.pantry`), in `client/src/utils/pantry/expiry.ts`. `expiresAt` is a calendar day `YYYY-MM-DD`, null when not given.
+- Alert query: `expiringSoon(items, today)` returns dated items expiring in 3 days or fewer, expired ones included, soonest first. `expiryBadge` gives the badge (Expired, today, tomorrow, in N days).
+- UI: `client/src/pages/List/ExpiryPantry.tsx` under the list workspace, behind the `expiry` flag (`?flags=expiry`): an alert banner naming what is expiring, the items with badges, and a form to add (catalogue ingredient plus date) or remove.
+- B.12 wiring (not done here, since #331 is unmerged): B.12's `inventory_items.expires_at` is also a `YYYY-MM-DD` date, so `PantryItem` maps to an inventory row (`ingredientId` to `ingredient_id`, `expiresAt` to `expires_at`). Wiring means swapping `usePantry` for the inventory query and mutations; `expiringSoon` and `expiryBadge` stay as they are. No migration here.
+- Not done (outside the stated MVP): push or email alerts (needs B.3 and C.10), a quantity or location per pantry item, free-text items, and a server-side alert query.
 
 ## A.7 Natural-Language / Semantic Search
 **Status:** Unblocked. Postgres FTS first.
