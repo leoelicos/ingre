@@ -58,21 +58,21 @@ The record fucking-hell keeps its stored title, description, URL, and authentici
 
 3. COUNTS
 
-Verified 2026-12-15 on the file after pass 116. Do not treat any earlier handover as the live file.
+Verified 2026-12-15 on the file after pass 117. Do not treat any earlier handover as the live file.
 
 Records: 32483
-Name lines: 2334
-No name line: 30149
+Name lines: 2336
+No name line: 30147
 HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
 Unspecified cuisine: 12243
 Cuisine labels in use: 255
-Scores: 5 = 352, 4 = 17137, 3 = 13043, 2 = 1951
-Pass tag present: 782 (counted with the pattern Pass N followed by an opening bracket)
-No Pass tag: 31701
+Scores: 5 = 352, 4 = 17155, 3 = 13019, 2 = 1957
+Pass tag present: 862 (counted with the pattern Pass N followed by an opening bracket)
+No Pass tag: 31621
 Notes that still start "Bare expansion": 31868
 Records whose sources include a Wikipedia list URL: 1291
-Highest pass number on this file: 116
+Highest pass number on this file: 117
 Pass 110 = 80 records (zeppole through icebox-cake)
 Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
 Pass 112 = 50 records (fluff-salad through detroit-style-pizza)
@@ -80,7 +80,8 @@ Pass 113 = 80 records (st-louis-style-pizza through bara-brith), plus a score co
 Pass 114 = 80 records (bath-bun through deep-fried-mars-bar)
 Pass 115 = 80 records (dundee-cake through noodle-soup)
 Pass 116 = 80 records (nam-ngiao through head-cheese)
-Next record: pickled-herring
+Pass 117 = 80 records (pickled-herring through jiaozi)
+Next record: kue-semprong
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -96,6 +97,7 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Pass 114 (2026-12-15) opened the next 80 leads, from bath-bun through deep-fried-mars-bar. Six name lines added: hot-cross-bun, cherries-jubilee, eton-mess, rock-cake, jam-roly-poly, clootie-dumpling. English where the lead says England: chelsea-bun, colston-bun, lardy-cake, sally-lunn-bun, bakewell-pudding, bakewell-tart, banoffee-pie, eton-mess, fruit-fool, manchester-tart, maids-of-honour-tart, mince-pie, shrewsbury-cake, sussex-pond-pudding, angel-cake, banbury-cake, battenberg-cake, chorley-cake, eccles-cake, madeira-cake, cabinet-pudding, malvern-pudding, summer-pudding. Scottish: ecclefechan-tart, date-and-walnut-loaf, black-bun, clootie-dumpling, cranachan, deep-fried-mars-bar. Welsh: welsh-cake. Family or wrong page to score 2 and Unspecified where needed: apple-crumble, blackberry-cobbler, rhubarb-crumble, pink-wafer, teacake, shortcake, figgy-pudding, tottenham-cake (the district). Sponge cake and victoria sponge, which redirects there, to Unspecified score 3. Raspberry ripple to Unspecified score 3. List-only rows stay British score 2. Removed (0). Folded (0).
 [x] Pass 115 (2026-12-15) opened the next 80 leads, from dundee-cake through noodle-soup. Five name lines added: chongyang-cake, dragon-s-beard-candy, double-skin-milk, pineapple-bun, sweetheart-cake. Scottish: dundee-cake, empire-biscuit. Beijing: aiwowo. Hong Kong: banana-roll, black-sesame-roll, mango-pomelo-sago, mango-pudding, put-chai-ko, pineapple-bun. Cantonese: egg-tong-sui, fried-milk, ginger-milk-curd, taro-cake, water-chestnut-cake, cantonese-seafood-soup. Family or wrong page to score 2: fudge-doughnut, tipsy-laird, rice-cake, tong-sui, noodle-soup. Hasma to Unspecified score 3. Egg custard tart and liver soup are the wrong pages, score 2 and Unspecified. List-only rows stay score 2. Removed (0). Folded (0).
 [x] Pass 116 (2026-12-15) opened the next 80 leads, from nam-ngiao through head-cheese. One name line added: cougnou. Wonton noodles and sago soup to Cantonese. Kaiserschmarrn to Austrian, score 3 to 4. Farofa score 3 to 4. Pleah sach ko score 3 to 4. Knödel, nankhatai, French toast and head cheese to Unspecified. Family or wrong page to score 2: pan dulce, fruit salad, stuffing, custard, pitha, mousse, manjar blanco, cabbage soup. Buda is the city. Dzagikavan is a village. Ponche a la romana is the Chilean cuisine page. Puff pastry is not hojaldres. List-only Christmas rows stay Unspecified score 2. Removed (0). Folded (0).
+[x] Pass 117 (2026-12-15) opened the next 80 leads, from pickled-herring through jiaozi. Two name lines added: klappertaart, ayam-rica-rica. Score 3 to 4 where the lead names one country: flæskesteg, rosolli, ganzeltopf, thirteen-desserts, calisson, lebkuchen, diples, abbacchio, agnolini, cappelletti, pandoro, panforte, mustacciuoli, struffoli, zelten, poffertjes, ayam-rica-rica, lampet, kafbikh, tamagoyaki. Yakiniku to Japanese, score 4. Ganzeltopf and the thirteen desserts to French. Gravlax and kissel to Unspecified, score 3. Family or wrong page to score 2: casserole, goose (the bird), nougat, fish soup, nabemono, bolo rei. The duck page is the bird. The steamboat page is the boat. Tsoureki is not christopsomo alone. Kabab koobideh is not nan-o-kabab. List-only rows stay score 2. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
 The checked rows are in good shape. The file is not. About 17,000 rows are still score 4, and most of the long tail is a first expansion: cuisine taken from a list title, no name line, and no Pass tag. Score 2 is still too small for the number of list, plant, place, and family pages in that tail.
@@ -105,7 +107,7 @@ The checked rows are in good shape. The file is not. About 17,000 rows are still
 
 Continue the existing file. Do not add dishes. "Keep going" means open the next existing rows.
 
-Start at pickled-herring. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
+Start at kue-semprong. Then the next existing ids, in file order, that have no Pass tag. Skip nothing merely because a neighbour was already opened. A later second look starts again at the top only after this first sweep has a Pass tag on every row, or when the user names an id.
 
 Suggested slice: about 80 records, one commit, then stop and report. Smaller if a page needs a slower reading. Do not pad the count.
 
@@ -211,6 +213,6 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-Take the next slice at pickled-herring. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
+Take the next slice at kue-semprong. Follow sections 2 and 6. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, the next id, and the origin/main sha.
 
 Do not answer that the work is finished. Do not say that 32483 means every row has been opened. Opening the next page is the task.
