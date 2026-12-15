@@ -460825,23 +460825,6 @@
     ]
   },
   {
-    "id": "hatay",
-    "name": "Hatay",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Hatay, Türkiye'nin en güneyinde yer alıp Akdeniz Bölgesi'ndedir. Akdeniz'in doğu ucunda kıyıları ve şehir merkezi bulunmaktadır. Hatay ilinin merkezi Antakya'dır. Hatay ili, 2024 yılında 1.562.185 kişiden oluşan bir nüfusa sahipti. Akdeniz'in doğu şeridinde 35° 52' - 37° 4' kuzey enlemleri ile 35° 40' - 36° 35' boylamları arasında yer alan Hatay'ın doğusunda ve güneyinde Suriye, batısında Akdeniz, kuzeybatısında Adana, kuzeyinde Osmaniye ve kuzeydoğusunda Gaziantep...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Hatay",
-        "url": "https://tr.wikipedia.org/wiki/Hatay"
-      }
-    ]
-  },
-  {
     "id": "emine-s-beder",
     "name": "Emine S. Beder",
     "cuisine": "Turkish",
