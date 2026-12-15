@@ -511766,12 +511766,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Bourgogne aligoté",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000002741",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states French."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bourgogne aligoté. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q895221 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q895221 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q895221 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q895221 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q895221 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bourgogne aligoté. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bourgogne aligoté. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q895221 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q895221 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q895221 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q895221 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q895221 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bourgogne aligoté, https://fr.wikipedia.org/wiki/Bourgogne_aligot%C3%A9"
+    "authenticity_basis": "EU geographical indications register: Bourgogne aligoté, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000002741. The registered name is a Wine of French. The page states French. Score 4."
   },
   {
     "id": "schmirwurscht",
@@ -521504,12 +521515,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Haricot de Soissons",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000018270",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states French."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Haricot de Soissons. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16641312 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16641312 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16641312 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16641312 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Haricot de Soissons. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Haricot de Soissons. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16641312 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16641312 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16641312 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16641312 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Haricot de Soissons, https://fr.wikipedia.org/wiki/Haricot_de_Soissons"
+    "authenticity_basis": "EU geographical indications register: Haricot de Soissons, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000018270. The registered name is a Food of French. The page states French. Score 4."
   },
   {
     "id": "cugnot-patisserie",
@@ -530682,12 +530704,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Citron de Menton",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014561",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states French."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Citron de Menton. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Citron de Menton. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Citron de Menton. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Citron de Menton. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Citron de Menton. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q37970325 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q37970325 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q37970325 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q37970325 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q37970325 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Citron de Menton. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Citron de Menton. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Citron de Menton. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Citron de Menton. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Citron de Menton. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q37970325 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q37970325 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q37970325 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q37970325 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q37970325 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Citron de Menton, https://fr.wikipedia.org/wiki/Citron_de_Menton"
+    "authenticity_basis": "EU geographical indications register: Citron de Menton, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014561. The registered name is a Food of French. The page states French. Score 4."
   },
   {
     "id": "citron-galet",
@@ -725666,12 +725699,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Colline del Genovesato",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000005301",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Colline del Genovesato. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3683270 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3683270 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3683270 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3683270 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3683270 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Colline del Genovesato. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Colline del Genovesato. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3683270 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3683270 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3683270 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3683270 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3683270 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Colline del Genovesato, https://it.wikipedia.org/wiki/Colline_del_Genovesato"
+    "authenticity_basis": "EU geographical indications register: Colline del Genovesato, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000005301. The registered name is a Wine of Italian. The page states Italian. Score 4."
   },
   {
     "id": "colline-savonesi",
@@ -727406,12 +727450,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Moscato di Trani",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000005562",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Moscato di Trani. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Moscato di Trani. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Moscato di Trani. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Moscato di Trani. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Moscato di Trani. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3866027 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3866027 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3866027 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3866027 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3866027 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Moscato di Trani. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Moscato di Trani. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Moscato di Trani. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Moscato di Trani. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Moscato di Trani. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3866027 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3866027 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3866027 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3866027 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3866027 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Moscato di Trani, https://it.wikipedia.org/wiki/Moscato_di_Trani"
+    "authenticity_basis": "EU geographical indications register: Moscato di Trani, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000005562. The registered name is a Wine of Italian. The page states Italian. Score 4."
   },
   {
     "id": "ferretti-pasta",
@@ -786096,12 +786151,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Berenjena de Almagro",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013416",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Berenjena de Almagro. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5726314 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5726314 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5726314 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5726314 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5726314 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Berenjena de Almagro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Berenjena de Almagro. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5726314 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5726314 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5726314 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5726314 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5726314 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Berenjena de Almagro, https://es.wikipedia.org/wiki/Berenjena_de_Almagro"
+    "authenticity_basis": "EU geographical indications register: Berenjena de Almagro, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013416. The registered name is a Food of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "loreto-capella-olasagasti",
@@ -873966,12 +874032,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Cedro di Santa Maria del Cedro",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000018602",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine italienne. Pass 123 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cedro di Santa Maria del Cedro. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q125684878 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q125684878 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q125684878 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q125684878 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine italienne. Pass 123 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cedro di Santa Maria del Cedro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cedro di Santa Maria del Cedro. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q125684878 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q125684878 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q125684878 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q125684878 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cedro di Santa Maria del Cedro, https://fr.wikipedia.org/wiki/Cedro_di_Santa_Maria_del_Cedro"
+    "authenticity_basis": "EU geographical indications register: Cedro di Santa Maria del Cedro, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000018602. The registered name is a Food of Italian. The page states Italian. Score 4."
   },
   {
     "id": "focaccia-au-fromage",
@@ -903661,12 +903738,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Vernaccia di San Gimignano",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000004601",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Vernaccia di San Gimignano. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1401752 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1401752 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1401752 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1401752 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1401752 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vernaccia di San Gimignano. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Vernaccia di San Gimignano. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1401752 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1401752 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1401752 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1401752 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1401752 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vernaccia di San Gimignano, https://it.wikipedia.org/wiki/Vernaccia_di_San_Gimignano"
+    "authenticity_basis": "EU geographical indications register: Vernaccia di San Gimignano, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000004601. The registered name is a Wine of Italian. The page states Italian. Score 4."
   },
   {
     "id": "chianti-colli-aretini",
@@ -903901,12 +903989,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Montecucco Sangiovese",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006503",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Montecucco Sangiovese. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3862229 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3862229 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3862229 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3862229 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3862229 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montecucco Sangiovese. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Montecucco Sangiovese. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3862229 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3862229 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3862229 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3862229 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3862229 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Montecucco Sangiovese, https://it.wikipedia.org/wiki/Montecucco_Sangiovese"
+    "authenticity_basis": "EU geographical indications register: Montecucco Sangiovese, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006503. The registered name is a Wine of Italian. The page states Italian. Score 4."
   },
   {
     "id": "chianti-classico-vino",
@@ -904261,12 +904360,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Colli dell'Etruria Centrale",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006877",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Colli dell'Etruria Centrale. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3683192 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3683192 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3683192 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3683192 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3683192 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Colli dell'Etruria Centrale. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Colli dell'Etruria Centrale. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3683192 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3683192 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3683192 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3683192 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3683192 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Colli dell'Etruria Centrale, https://it.wikipedia.org/wiki/Colli_dell%27Etruria_Centrale"
+    "authenticity_basis": "EU geographical indications register: Colli dell'Etruria Centrale, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006877. The registered name is a Wine of Italian. The page states Italian. Score 4."
   },
   {
     "id": "colli-senesi",
@@ -904321,12 +904431,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Bolgheri Sassicaia",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000009022",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Bolgheri Sassicaia. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1422405 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1422405 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1422405 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1422405 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1422405 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina toscana. Pass 123 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bolgheri Sassicaia. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Bolgheri Sassicaia. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1422405 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1422405 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1422405 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1422405 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1422405 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bolgheri Sassicaia, https://it.wikipedia.org/wiki/Bolgheri_Sassicaia"
+    "authenticity_basis": "EU geographical indications register: Bolgheri Sassicaia, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000009022. The registered name is a Wine of Italian. The page states Italian. Score 4."
   },
   {
     "id": "vin-santo-toscano",
@@ -905851,12 +905972,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Steinhäger",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000015412",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Spirit drink. The register states German."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Steinhäger. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Steinhäger. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Steinhäger. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Steinhäger. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Steinhäger. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q174112 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q174112 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q174112 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q174112 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q174112 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Steinhäger. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Steinhäger. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Steinhäger. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Steinhäger. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Steinhäger. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q174112 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q174112 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q174112 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q174112 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q174112 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states German. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Steinhäger, https://de.wikipedia.org/wiki/Steinh%C3%A4ger"
+    "authenticity_basis": "EU geographical indications register: Steinhäger, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000015412. The registered name is a Spirit drink of German. The page states German. Score 4."
   },
   {
     "id": "wiener-wurstchen",
@@ -907112,12 +907244,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Meißner Fummel",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013293",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states German."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Meißner Fummel. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Meißner Fummel. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Meißner Fummel. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Meißner Fummel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Meißner Fummel. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q881763 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q881763 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q881763 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q881763 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q881763 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Meißner Fummel. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Meißner Fummel. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Meißner Fummel. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Meißner Fummel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Meißner Fummel. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q881763 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q881763 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q881763 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q881763 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q881763 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states German. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Meißner Fummel, https://de.wikipedia.org/wiki/Mei%C3%9Fner_Fummel"
+    "authenticity_basis": "EU geographical indications register: Meißner Fummel, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013293. The registered name is a Food of German. The page states German. Score 4."
   },
   {
     "id": "weinbau-in-deutschland",
@@ -911732,12 +911875,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Thüringer Leberwurst",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013530",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states German."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Thüringer Leberwurst. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2430850 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2430850 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2430850 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2430850 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2430850 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Thüringer Leberwurst. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Thüringer Leberwurst. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2430850 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2430850 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2430850 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2430850 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2430850 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states German. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thüringer Leberwurst, https://de.wikipedia.org/wiki/Th%C3%BCringer_Leberwurst"
+    "authenticity_basis": "EU geographical indications register: Thüringer Leberwurst, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013530. The registered name is a Food of German. The page states German. Score 4."
   },
   {
     "id": "heidesand",
@@ -970730,12 +970884,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Rossese di Dolceacqua",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000005110",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Italian."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina ligure. Pass 123 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Rossese di Dolceacqua. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q390634 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q390634 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q390634 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q390634 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q390634 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina ligure. Pass 123 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Rossese di Dolceacqua. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Rossese di Dolceacqua. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q390634 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q390634 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q390634 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q390634 it description does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q390634 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rossese di Dolceacqua, https://it.wikipedia.org/wiki/Rossese_di_Dolceacqua"
+    "authenticity_basis": "EU geographical indications register: Rossese di Dolceacqua, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000005110. The registered name is a Wine of Italian. The page states Italian. Score 4."
   },
   {
     "id": "val-polcevera-coronata",
@@ -973670,12 +973835,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Oecher Puttes",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000015922",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states German."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Wurstware. Pass 123 (2026-12-15): Opened Wikipedia: Oecher Puttes. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Oecher Puttes. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Oecher Puttes. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Oecher Puttes. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Oecher Puttes. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q58642840 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q58642840 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q58642840 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q58642840 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Wurstware. Pass 123 (2026-12-15): Opened Wikipedia: Oecher Puttes. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Oecher Puttes. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Oecher Puttes. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Oecher Puttes. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Oecher Puttes. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q58642840 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q58642840 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q58642840 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q58642840 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states German. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oecher Puttes, https://de.wikipedia.org/wiki/Oecher_Puttes"
+    "authenticity_basis": "EU geographical indications register: Oecher Puttes, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000015922. The registered name is a Food of German. The page states German. Score 4."
   },
   {
     "id": "aachener-weihnachts-leberwurst",
@@ -994927,12 +995103,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Štramberské uši",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013729",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Czech."
       }
     ],
-    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Štramberské uši. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Štramberské uši. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Štramberské uši. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Štramberské uši. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Štramberské uši. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3561928 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3561928 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3561928 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3561928 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3561928 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Štramberské uši. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Štramberské uši. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Štramberské uši. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Štramberské uši. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Štramberské uši. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3561928 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3561928 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3561928 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3561928 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3561928 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Czech. Cuisine stays Czech. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Štramberské uši, https://cs.wikipedia.org/wiki/%C5%A0trambersk%C3%A9_u%C5%A1i"
+    "authenticity_basis": "EU geographical indications register: Štramberské uši, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013729. The registered name is a Food of Czech. The page states Czech. Score 4."
   },
   {
     "id": "hermelin-syr",
@@ -996181,12 +996368,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Lomnické suchary",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013721",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Czech."
       }
     ],
-    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Lomnické suchary. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lomnické suchary. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lomnické suchary. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lomnické suchary. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Lomnické suchary. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q12033904 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q12033904 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q12033904 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q12033904 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Lomnické suchary. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lomnické suchary. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lomnické suchary. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lomnické suchary. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Lomnické suchary. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q12033904 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q12033904 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q12033904 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q12033904 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Czech. Cuisine stays Czech. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lomnické suchary, https://cs.wikipedia.org/wiki/Lomnick%C3%A9_suchary"
+    "authenticity_basis": "EU geographical indications register: Lomnické suchary, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013721. The registered name is a Food of Czech. The page states Czech. Score 4."
   },
   {
     "id": "kysane-zeli",
@@ -1021699,12 +1021897,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Figue de Solliès",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013947",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states French."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Figue de Solliès. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Figue de Solliès. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Figue de Solliès. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Figue de Solliès. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Figue de Solliès. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3071660 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3071660 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3071660 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3071660 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Figue de Solliès. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Figue de Solliès. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Figue de Solliès. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Figue de Solliès. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Figue de Solliès. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3071660 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3071660 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3071660 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3071660 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Figue de Solliès, https://fr.wikipedia.org/wiki/Figue_de_Solli%C3%A8s"
+    "authenticity_basis": "EU geographical indications register: Figue de Solliès, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013947. The registered name is a Food of French. The page states French. Score 4."
   },
   {
     "id": "vin-cuit-france",
@@ -1022179,12 +1022388,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Melon de Cavaillon",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000019189",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states French."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Melon de Cavaillon. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1063115 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1063115 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1063115 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1063115 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1063115 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Melon de Cavaillon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Melon de Cavaillon. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1063115 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1063115 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1063115 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1063115 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1063115 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Melon de Cavaillon, https://fr.wikipedia.org/wiki/Melon_de_Cavaillon"
+    "authenticity_basis": "EU geographical indications register: Melon de Cavaillon, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000019189. The registered name is a Food of French. The page states French. Score 4."
   },
   {
     "id": "saucisson-d-arles",
@@ -1022629,12 +1022849,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Marc de Provence",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014116",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Spirit drink. The register states French."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Marc de Provence. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Marc de Provence. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Marc de Provence. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Marc de Provence. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Marc de Provence. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16662874 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16662874 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16662874 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16662874 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Marc de Provence. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Marc de Provence. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Marc de Provence. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Marc de Provence. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Marc de Provence. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16662874 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16662874 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16662874 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16662874 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Marc de Provence, https://fr.wikipedia.org/wiki/Marc_de_Provence"
+    "authenticity_basis": "EU geographical indications register: Marc de Provence, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014116. The registered name is a Spirit drink of French. The page states French. Score 4."
   },
   {
     "id": "absente-absinthe",
@@ -1024039,12 +1024270,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Montilla-Moriles",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007201",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montilla-Moriles. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q13157 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q13157 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q13157 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q13157 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q13157 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montilla-Moriles. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montilla-Moriles. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q13157 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q13157 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q13157 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q13157 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q13157 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Montilla-Moriles, https://es.wikipedia.org/wiki/Montilla-Moriles"
+    "authenticity_basis": "EU geographical indications register: Montilla-Moriles, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007201. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "urta-a-la-rotena",
@@ -1024789,12 +1025031,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Laujar-Alpujarra",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007061",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Laujar-Alpujarra. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6498256 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6498256 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6498256 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6498256 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6498256 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Laujar-Alpujarra. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Laujar-Alpujarra. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6498256 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6498256 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6498256 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6498256 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6498256 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Laujar-Alpujarra, https://es.wikipedia.org/wiki/Laujar-Alpujarra"
+    "authenticity_basis": "EU geographical indications register: Laujar-Alpujarra, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007061. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "cumbres-del-guadalfeo",
@@ -1024819,12 +1025072,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Cumbres del Guadalfeo",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006869",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Cumbres del Guadalfeo. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5165777 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5165777 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5165777 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5165777 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5165777 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cumbres del Guadalfeo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Cumbres del Guadalfeo. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5165777 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5165777 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5165777 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5165777 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5165777 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cumbres del Guadalfeo, https://es.wikipedia.org/wiki/Cumbres_del_Guadalfeo"
+    "authenticity_basis": "EU geographical indications register: Cumbres del Guadalfeo, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006869. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "hornazo-de-san-marcos",
@@ -1025119,12 +1025383,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Laderas del Genil",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007005",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Laderas del Genil. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Laderas del Genil. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Laderas del Genil. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Laderas del Genil. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Laderas del Genil. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5594110 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5594110 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5594110 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5594110 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Laderas del Genil. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Laderas del Genil. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Laderas del Genil. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Laderas del Genil. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Laderas del Genil. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5594110 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5594110 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5594110 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5594110 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Laderas del Genil, https://es.wikipedia.org/wiki/Laderas_del_Genil"
+    "authenticity_basis": "EU geographical indications register: Laderas del Genil, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007005. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "los-palacios-vino",
@@ -1025179,12 +1025454,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Altiplano de Sierra Nevada",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006222",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Altiplano de Sierra Nevada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q585122 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q585122 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q585122 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q585122 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q585122 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Altiplano de Sierra Nevada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Altiplano de Sierra Nevada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q585122 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q585122 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q585122 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q585122 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q585122 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Altiplano de Sierra Nevada, https://es.wikipedia.org/wiki/Altiplano_de_Sierra_Nevada"
+    "authenticity_basis": "EU geographical indications register: Altiplano de Sierra Nevada, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006222. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "sierra-norte-de-sevilla-vino",
@@ -1025329,12 +1025615,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Montes de Granada",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013485",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Montes de Granada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montes de Granada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montes de Granada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montes de Granada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montes de Granada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6022723 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6022723 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6022723 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6022723 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6022723 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Montes de Granada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montes de Granada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montes de Granada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montes de Granada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montes de Granada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6022723 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6022723 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6022723 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6022723 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6022723 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Montes de Granada, https://es.wikipedia.org/wiki/Montes_de_Granada"
+    "authenticity_basis": "EU geographical indications register: Montes de Granada, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013485. The registered name is a Food of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "vino-de-andalucia",
@@ -1025389,12 +1025686,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Aceituna Aloreña de Málaga",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014016",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Aceituna Aloreña de Málaga. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5656396 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5656396 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5656396 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5656396 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5656396 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aceituna Aloreña de Málaga. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Aceituna Aloreña de Málaga. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5656396 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5656396 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5656396 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5656396 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5656396 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aceituna Aloreña de Málaga, https://es.wikipedia.org/wiki/Aceituna_Alore%C3%B1a_de_M%C3%A1laga"
+    "authenticity_basis": "EU geographical indications register: Aceituna Aloreña de Málaga, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014016. The registered name is a Food of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "sierras-de-malaga",
@@ -1025419,12 +1025727,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Sierras de Málaga",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007139",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Sierras de Málaga. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4353834 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4353834 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4353834 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q4353834 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4353834 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sierras de Málaga. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Sierras de Málaga. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4353834 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4353834 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4353834 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q4353834 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4353834 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sierras de Málaga, https://es.wikipedia.org/wiki/Sierras_de_M%C3%A1laga"
+    "authenticity_basis": "EU geographical indications register: Sierras de Málaga, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007139. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "norte-de-almeria",
@@ -1025449,12 +1025768,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Norte de Almería",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007105",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Norte de Almería. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Norte de Almería. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Norte de Almería. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Norte de Almería. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Norte de Almería. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7053503 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7053503 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7053503 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q7053503 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7053503 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Norte de Almería. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Norte de Almería. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Norte de Almería. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Norte de Almería. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Norte de Almería. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7053503 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7053503 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7053503 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q7053503 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7053503 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Norte de Almería, https://es.wikipedia.org/wiki/Norte_de_Almer%C3%ADa"
+    "authenticity_basis": "EU geographical indications register: Norte de Almería, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007105. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "sierras-de-las-estancias-y-los-filabres",
@@ -1025479,12 +1025809,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Sierras de Las Estancias y Los Filabres",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007128",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Sierras de las Estancias y los Filabres. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q388176 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q388176 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q388176 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q388176 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q388176 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sierras de las Estancias y los Filabres. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Sierras de las Estancias y los Filabres. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q388176 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q388176 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q388176 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q388176 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q388176 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sierras de las Estancias y los Filabres, https://es.wikipedia.org/wiki/Sierras_de_las_Estancias_y_los_Filabres"
+    "authenticity_basis": "EU geographical indications register: Sierras de Las Estancias y Los Filabres, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007128. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "villaviciosa-de-cordoba-vino",
@@ -1025599,12 +1025940,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Montoro-Adamuz",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013830",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montoro-Adamuz. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6022813 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6022813 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6022813 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6022813 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montoro-Adamuz. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montoro-Adamuz. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6022813 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6022813 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6022813 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6022813 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Montoro-Adamuz, https://es.wikipedia.org/wiki/Montoro-Adamuz"
+    "authenticity_basis": "EU geographical indications register: Montoro-Adamuz, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013830. The registered name is a Food of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "lucena-aceite",
@@ -1025839,12 +1026191,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Poniente de Granada",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013618",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Poniente de Granada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Poniente de Granada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Poniente de Granada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Poniente de Granada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Poniente de Granada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6082459 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6082459 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6082459 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6082459 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6082459 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Poniente de Granada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Poniente de Granada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Poniente de Granada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Poniente de Granada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Poniente de Granada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6082459 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6082459 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6082459 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6082459 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6082459 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Poniente de Granada, https://es.wikipedia.org/wiki/Poniente_de_Granada"
+    "authenticity_basis": "EU geographical indications register: Poniente de Granada, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000013618. The registered name is a Food of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "gajorro",
@@ -1027413,12 +1027776,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Vinagre de Montilla-Moriles",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014323",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Vinagre de Montilla-Moriles. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6163118 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6163118 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6163118 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6163118 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vinagre de Montilla-Moriles. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Vinagre de Montilla-Moriles. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6163118 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6163118 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6163118 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6163118 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vinagre de Montilla-Moriles, https://es.wikipedia.org/wiki/Vinagre_de_Montilla-Moriles"
+    "authenticity_basis": "EU geographical indications register: Vinagre de Montilla-Moriles, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014323. The registered name is a Food of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "moraga-de-sardinas",
@@ -1028855,12 +1029229,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Pan de Alfacar",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014271",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Food. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Pan de Alfacar. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q111737626 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q111737626 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q111737626 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q111737626 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pan de Alfacar. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Pan de Alfacar. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q111737626 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q111737626 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q111737626 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q111737626 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pan de Alfacar, https://es.wikipedia.org/wiki/Pan_de_Alfacar"
+    "authenticity_basis": "EU geographical indications register: Pan de Alfacar, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000014271. The registered name is a Food of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "pan-de-cantos",
@@ -1029155,12 +1029540,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Montsant",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007301",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Cataluña. Pass 123 (2026-12-15): Opened Wikipedia: Montsant. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montsant. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montsant. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montsant. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montsant. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1808846 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1808846 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1808846 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1808846 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1808846 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Cataluña. Pass 123 (2026-12-15): Opened Wikipedia: Montsant. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Montsant. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Montsant. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Montsant. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Montsant. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1808846 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1808846 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1808846 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1808846 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1808846 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Montsant, https://es.wikipedia.org/wiki/Montsant"
+    "authenticity_basis": "EU geographical indications register: Montsant, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007301. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "gastronomia-de-cataluna",
@@ -1029575,12 +1029971,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Costers del Segre",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007121",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Cataluña. Pass 123 (2026-12-15): Opened Wikipedia: Costers del Segre. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Costers del Segre. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Costers del Segre. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Costers del Segre. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Costers del Segre. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2998459 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2998459 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2998459 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2998459 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2998459 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Cataluña. Pass 123 (2026-12-15): Opened Wikipedia: Costers del Segre. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Costers del Segre. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Costers del Segre. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Costers del Segre. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Costers del Segre. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2998459 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2998459 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2998459 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2998459 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2998459 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Costers del Segre, https://es.wikipedia.org/wiki/Costers_del_Segre"
+    "authenticity_basis": "EU geographical indications register: Costers del Segre, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007121. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "pla-de-bages-vino",
@@ -1031915,12 +1032322,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Ribeiro",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006843",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Galicia. Pass 123 (2026-12-15): Opened Wikipedia: Ribeiro. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ribeiro. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ribeiro. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ribeiro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Ribeiro. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1473908 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1473908 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1473908 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1473908 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1473908 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Galicia. Pass 123 (2026-12-15): Opened Wikipedia: Ribeiro. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ribeiro. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ribeiro. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ribeiro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Ribeiro. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1473908 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1473908 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1473908 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1473908 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1473908 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ribeiro, https://es.wikipedia.org/wiki/Ribeiro"
+    "authenticity_basis": "EU geographical indications register: Ribeiro, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000006843. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "monterrei-vino",
@@ -1032125,12 +1032543,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Barbanza e Iria",
+        "author": "",
+        "year": "",
+        "url": "https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007008",
+        "publication": "European Commission, eAmbrosia",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Registered Wine. The register states Spanish."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Galicia. Pass 123 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Barbanza e Iria. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q534819 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q534819 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q534819 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q534819 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q534819 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Galicia. Pass 123 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Barbanza e Iria. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Barbanza e Iria. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q534819 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q534819 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q534819 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q534819 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q534819 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 161 (2026-12-15): the EU geographical indications register states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbanza e Iria, https://es.wikipedia.org/wiki/Barbanza_e_Iria"
+    "authenticity_basis": "EU geographical indications register: Barbanza e Iria, https://webgate.ec.europa.eu/eambrosia-api/api/geographical-indications/EUGI00000007008. The registered name is a Wine of Spanish. The page states Spanish. Score 4."
   },
   {
     "id": "filloa",
