@@ -321536,23 +321536,6 @@
     ]
   },
   {
-    "id": "tipi-di-pasta-italiana",
-    "name": "Tipi di pasta italiana",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "I diversi tipi di pasta italiana si distinguono soprattutto in base alla forma, al tipo di farina utilizzato, all'essere fresca o secca, al metodo di cottura preferibile (asciutta o in brodo) e alla presenza dell'uovo o del ripieno nell'impasto. Ciascun tipo è spesso associato a una preparazione speciale o a vari tipi di preparazioni, adeguati alla sua consistenza e capacità di trattenere i condimenti o, più semplicemente, alle tradizioni regionali a seconda della...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tipi di pasta italiana",
-        "url": "https://it.wikipedia.org/wiki/Tipi_di_pasta_italiana"
-      }
-    ]
-  },
-  {
     "id": "peperone-di-carmagnola",
     "name": "Peperone di Carmagnola",
     "cuisine": "Italian",
@@ -327947,23 +327930,6 @@
       {
         "title": "Birra Venezia",
         "url": "https://it.wikipedia.org/wiki/Birra_Venezia"
-      }
-    ]
-  },
-  {
-    "id": "storia-della-pizza",
-    "name": "Storia della pizza",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La storia della pizza è lunga, complessa e incerta. Le prime attestazioni scritte del termine risalgono al latino volgare di Gaeta nel, 997, come compenso per un contratto di affitto di un mulino situato nel territorio dell'attuale Comune di Castelforte e in un contratto di locazione con data sul retro 31 gennaio 1201 a Sulmona, e in seguito in quello di altre città italiane come Roma, L'Aquila, Pesaro, Penne, ecc. L'accezione non era però quella attuale, dacché ancora...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Storia della pizza",
-        "url": "https://it.wikipedia.org/wiki/Storia_della_pizza"
       }
     ]
   },
@@ -338904,23 +338870,6 @@
     ]
   },
   {
-    "id": "comal-cookware",
-    "name": "Comal (cookware)",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A comal is a smooth, flat griddle typically used in Mexico, Central America, and parts of South America, to cook tortillas and arepas, toast spices and nuts, sear meat, and generally prepare food. Similar cookware is called a budare in Venezuela. Some comals are concave and made of barro (clay). These are still made and used by the indigenous peoples of Mexico and Central America. Comals are similar to the American griddle or the Indian tawa, and are often used and named...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Comal (cookware)",
-        "url": "https://en.wikipedia.org/wiki/Comal_(cookware)"
-      }
-    ]
-  },
-  {
     "id": "vitrolero",
     "name": "Vitrolero",
     "cuisine": "Mexican",
@@ -342472,23 +342421,6 @@
       {
         "title": "Jonathan Safran Foer",
         "url": "https://en.wikipedia.org/wiki/Jonathan_Safran_Foer"
-      }
-    ]
-  },
-  {
-    "id": "unclean-animal",
-    "name": "Unclean animal",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "In some Abrahamic religions, an unclean animal is an animal whose consumption or handling is taboo. According to these religions, people who handle such animals may need to ritually purify themselves to get rid of their uncleanliness.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Unclean animal",
-        "url": "https://en.wikipedia.org/wiki/Unclean_animal"
       }
     ]
   },
@@ -359090,23 +359022,6 @@
       {
         "title": "Patatera",
         "url": "https://es.wikipedia.org/wiki/Patatera"
-      }
-    ]
-  },
-  {
-    "id": "portajamones",
-    "name": "Portajamones",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un portajamones o soporte jamonero es un soporte especial, de longitud adecuada (aproximadamente la de un jamón) empleado para cortar lonchas de jamón ('loncheado') o bien jamón en tacos. A veces se denomina simplemente como jamonero o también jamonera. Los expertos dicen que para degustar el jamón debe ser cortado a mano, con el empleo de un cuchillo jamonero, y afirman que el corte mecánico de algunas charcuterías hace que el jamón pierda propiedades organolépticas.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Portajamones",
-        "url": "https://es.wikipedia.org/wiki/Portajamones"
       }
     ]
   },
@@ -376225,23 +376140,6 @@
     ]
   },
   {
-    "id": "prunus-salicina",
-    "name": "Prunus salicina",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Prunus salicina (syn. Prunus triflora or Prunus thibetica), commonly called the Chinese plum or Japanese plum, is a small, deciduous tree native to China, Taiwan, and Southeast Asia. It is an introduced species in Korea, Japan, the United States, and Australia. Prunus salicina should not be confused with Prunus mume, a related species also commonly called Chinese plum; or the loquat, which is also known as the Japanese or Chinese plum. Prunus japonica is another tree that...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Prunus salicina",
-        "url": "https://en.wikipedia.org/wiki/Prunus_salicina"
-      }
-    ]
-  },
-  {
     "id": "pacific-rudderfish",
     "name": "Pacific rudderfish",
     "cuisine": "Japanese",
@@ -378703,23 +378601,6 @@
       {
         "title": "Tao Huabi",
         "url": "https://en.wikipedia.org/wiki/Tao_Huabi"
-      }
-    ]
-  },
-  {
-    "id": "yinshan-zhengyao",
-    "name": "Yinshan zhengyao",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Yinshan zhengyao is a Chinese cookbook and medical text written by Hu Sihui. It was first published in 1330, although the original manuscript is no longer extant; all modern editions of Yinshan zhengyao are based on the Ming dynasty edition published in 1456.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Yinshan zhengyao",
-        "url": "https://en.wikipedia.org/wiki/Yinshan_zhengyao"
       }
     ]
   },
@@ -381440,23 +381321,6 @@
       {
         "title": "Romorantin",
         "url": "https://en.wikipedia.org/wiki/Romorantin"
-      }
-    ]
-  },
-  {
-    "id": "le-viandier",
-    "name": "Le Viandier",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le Viandier (often called Le Viandier de Taillevent, pronounced [lə vjɑ̃dje də tajvɑ̃]) is a recipe collection generally credited to Guillaume Tirel, alias Taillevent. However, the earliest version of the work was written around 1300, about 10 years before Tirel's birth. The original author is unknown, but it was common for medieval recipe collections to be plagiarized, complemented with additional material and presented as the work of later authors. Le Viandier is one of...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Le Viandier",
-        "url": "https://en.wikipedia.org/wiki/Le_Viandier"
       }
     ]
   },
@@ -395936,23 +395800,6 @@
     ]
   },
   {
-    "id": "cuisine-regionale-chinoise",
-    "name": "Cuisine régionale chinoise",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Les cuisines régionales chinoises correspondent aux cuisines présentes dans les différentes régions de Chine, ainsi que dans les grandes communautés chinoises à l'étranger. Ces styles régionales diffèrent les uns des autres en raison de divers facteurs : ressources disponibles, climat, géographie, histoire, techniques de cuisson, mode de vie. La cuisine du Jiangsu, par exemple, privilégie le braisage tandis que la cuisine du Sichuan opte pour la cuisson à feu doux.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine régionale chinoise",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_r%C3%A9gionale_chinoise"
-      }
-    ]
-  },
-  {
     "id": "soupe-de-patates-douces",
     "name": "Soupe de patates douces",
     "cuisine": "Chinese",
@@ -399901,23 +399748,6 @@
     ]
   },
   {
-    "id": "chile-jalapeno",
-    "name": "Chile jalapeño",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El chile jalapeño —llamado así debido a su centro tradicional de producción: la ciudad de Xalapa, en Veracruz​— o chile cuaresmeño​ es una variedad de chiles cuya planta pertenece a la especie Capsicum annuum L. var. Annuum L,​ del género Capsicum más extensamente cultivadas y consumidas en América.[cita requerida] En México, se dedican más de 6000 hectáreas a su cultivo, principalmente en la región de la cuenca del río Papaloapan, al sur del puerto de Veracruz, en el...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Chile jalapeño",
-        "url": "https://es.wikipedia.org/wiki/Chile_jalape%C3%B1o"
-      }
-    ]
-  },
-  {
     "id": "capirotada-postre",
     "name": "Capirotada (postre)",
     "cuisine": "Mexican",
@@ -399941,23 +399771,6 @@
       {
         "title": "Capirotada",
         "url": "https://www.wikidata.org/wiki/Q368910"
-      }
-    ]
-  },
-  {
-    "id": "comal",
-    "name": "Comal",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La palabra comal (nahuatlismo de comalli) se utiliza en México y Centroamérica, para referirse a un utensilio de cocina tradicional usado como plancha para cocción. El comal tradicional de los nativos de México y América Central es una pieza de alfarería con forma de plato llano elaborado de barro cocido, que se coloca sobre tres o cuatro piedras (llamadas tenamaxtles), que sirven para darle soporte y para poder encender fuego y brasas debajo. Tradicionalmente se utiliza...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Comal",
-        "url": "https://es.wikipedia.org/wiki/Comal"
       }
     ]
   },
@@ -429961,23 +429774,6 @@
     ]
   },
   {
-    "id": "cuisine-ottomane",
-    "name": "Cuisine ottomane",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine ottomane est la gastronomie de l'Empire ottoman qui laissa un héritage dans les cuisines de Grèce, de Turquie, des Balkans, du Caucase, du Moyen-Orient et d'Afrique du Nord.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine ottomane",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_ottomane"
-      }
-    ]
-  },
-  {
     "id": "aubergine-frite",
     "name": "Aubergine frite",
     "cuisine": "Turkish",
@@ -431079,23 +430875,6 @@
       {
         "title": "Tilsit (fromage)",
         "url": "https://fr.wikipedia.org/wiki/Tilsit_(fromage)"
-      }
-    ]
-  },
-  {
-    "id": "biergarten",
-    "name": "Biergarten",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un Biergarten [ˈbiːɐ̯ˌɡaʁtn̩] brasserie en plein air, en allemand, est un lieu public traditionnel de consommation de bière allemande, dans un jardin ombragé ou sur une terrasse de restaurant-brasserie, avec jusqu'à 8000 places assises, originaire de Munich en Bavière, et répandu en Europe germanique.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Biergarten",
-        "url": "https://fr.wikipedia.org/wiki/Biergarten"
       }
     ]
   },
@@ -433279,23 +433058,6 @@
       {
         "title": "Chili (mélange d'épices)",
         "url": "https://fr.wikipedia.org/wiki/Chili_(m%C3%A9lange_d%27%C3%A9pices)"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-azteque",
-    "name": "Cuisine aztèque",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine aztèque, c'est-à-dire la préparation des aliments dans l'Empire aztèque avant les premiers contacts avec les Européens en 1519, se caractérisait par l'utilisation du maïs comme aliment de base principal présent à tous les repas, comme le blé en Europe ou le riz en Asie de l'Est, notamment sous la forme de tortillas, tamales, gruau ou atoles . La cuisson des grains de maïs dans des solutions alcalines, un processus appelé nixtamalisation, augmentait...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine aztèque",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_azt%C3%A8que"
       }
     ]
   },
@@ -461556,23 +461318,6 @@
     ]
   },
   {
-    "id": "osmanl-mutfag",
-    "name": "Osmanlı mutfağı",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Osmanlı mutfağı, Osmanlı dönemindeki mutfak kültürüdür. Kökeni Selçuklu mutfağına dayanır. Osmanlı mutfağını, Osmanlı saray mutfağı ve Osmanlı halk mutfağı şeklinde ikiye ayırmak doğru olacaktır. Halk mutfağı, saray mutfağı kadar gösterişli olmamasına rağmen lezzet ve çeşitlilik yönünden oldukça zengin bir menüye sahip olmuştur. Osmanlı mutfağı, Osmanlı İmparatorluğu'nun kuruluşundan çöküşüne kadar uzanan dönem boyunca gelişen ve değişen bir mutfak geleneğidir. Bu mutfak...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Osmanlı mutfağı",
-        "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_mutfa%C4%9F%C4%B1"
-      }
-    ]
-  },
-  {
     "id": "dilme",
     "name": "Dilme",
     "cuisine": "Turkish",
@@ -481999,23 +481744,6 @@
       {
         "title": "Tocai friulano (vitigno)",
         "url": "https://it.wikipedia.org/wiki/Tocai_friulano_(vitigno)"
-      }
-    ]
-  },
-  {
-    "id": "cucina-friulana",
-    "name": "Cucina friulana",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina friulana è una cucina regionale italiana che risente fortemente della morfologia della regione che va dal mare ai monti, della diversità delle culture e delle popolazioni che l'hanno abitata. Dal punto di vista economico, i principali distretti alimentari nel secondo decennio del 2000 sono quelli del settore vitivinicolo e quello del Prosciutto di San Daniele.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina friulana",
-        "url": "https://it.wikipedia.org/wiki/Cucina_friulana"
       }
     ]
   },
