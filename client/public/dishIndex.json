@@ -398545,23 +398545,6 @@
     ]
   },
   {
-    "id": "dotonbori",
-    "name": "Dōtonbori",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Dōtonbori (道頓堀) est l'une des principales destinations touristiques de la ville d'Osaka au Japon. C'est une rue unique, longeant le canal Dōtonbori entre le pont Dōtonbori (道頓堀橋, Dōtonbori bashi) et le pont Nipponbashi (日本橋), dans le quartier de Namba. Ancien quartier de plaisir, Dōtonbori est célèbre pour ses théâtres historiques (aujourd'hui tous disparus), ses magasins, ses restaurants et ses nombreuses enseignes lumineuses, comme celle du confiseur Ezaki Glico qui...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dōtonbori",
-        "url": "https://fr.wikipedia.org/wiki/D%C5%8Dtonbori"
-      }
-    ]
-  },
-  {
     "id": "karashi-moutarde",
     "name": "Karashi (moutarde)",
     "cuisine": "Japanese",
