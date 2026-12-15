@@ -6652,11 +6652,10 @@
         "note": "Infobox: Place of origin South Africa; Main ingredients minced meat. Type, course and associated-cuisine fields are blank. Lead: a South African dish of spiced minced meat baked with an egg-based topping; it says it is not a national dish. Body: today more likely beef or lamb, although pork can be used; early recipes used ginger, marjoram and lemon rind; curry powder simplified the recipe; some recipes add chopped onions and almonds; traditionally dried fruit such as raisins or sultanas, usually apricots and raisins or sultanas; often garnished with bay leaves, walnuts, chutney and bananas; baked egg mixture topping and milk-soaked bread; usually served with yellow rice (rice cooked with turmeric); often served with sambal. Leipoldt's 1933 book: minced meat, breadcrumbs, milk, onions, butter, a curry sauce of spices, sugar, lemon juice, chilli pepper and vinegar, baked with egg and milk. Tulleken 1923: mutton, almonds, bitter almond essence, onions, butter, bread, curry powder, lemon juice, eggs and sugar, custard topping of eggs and milk. No page author or page year is printed. 1923 and 1933 are years of cited recipe books, not of this page. Bay leaves, marjoram, apricots, sultanas, mutton and bitter almond essence have no matching ids and were not added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The page calls it a South African dish and does not print a course or type, so category is null. Catalogue already had minced-meat, curry-spices, egg-topping and raisins; those were not repeated. The page's general description adds egg, milk and milk-soaked bread. Onions, almonds, early-recipe ginger and lemon rind, the 1923/1933 recipe items, yellow rice with turmeric, and garnishes (walnut, chutney, banana, sambal) are optional on that page. Curry powder is already covered by curry-spices and was not given another id. Pass 81 (2026-12-06): The page hedges. Cuisine stays South African. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Opened Wikipedia only. The page calls it a South African dish and does not print a course or type, so category is null. Catalogue already had minced-meat, curry-spices, egg-topping and raisins; those were not repeated. The page's general description adds egg, milk and milk-soaked bread. Onions, almonds, early-recipe ginger and lemon rind, the 1923/1933 recipe items, yellow rice with turmeric, and garnishes (walnut, chutney, banana, sambal) are optional on that page. Curry powder is already covered by curry-spices and was not given another id. Pass 81 (2026-12-06): The page hedges. Cuisine stays South African. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays South African. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bobotie, https://en.wikipedia.org/wiki/Bobotie",
-    "name_line": "The page says the name likely comes from Malay boemboe, curry spices, or from Indonesian bobotok."
+    "authenticity_basis": "Wikipedia: Bobotie, https://en.wikipedia.org/wiki/Bobotie"
   },
   {
     "id": "bolon-de-verde",
@@ -18950,11 +18949,10 @@
         "note": "The page calls Andalusian gazpacho a cold soup of raw blended vegetables, associated with Andalusia, and eaten in Spain and Portugal. The infobox main ingredients are water, olive oil, vinegar, garlic, tomato, cucumber, and other vegetables. The other vegetables are not named, so none were added."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gazpacho an Andalusian cold soup and lists main ingredients as water, olive oil, vinegar, garlic, tomato, cucumber, and unnamed other vegetables. Those named items are the only ones recorded. The page also says it is eaten in Spain and Portugal. Cuisine is recorded as Spanish from the Andalusian and Spanish wording. No article publication year is printed. Folded in Gaspacho (gaspacho) on 2026-12-05: the same dish on the same page. Pass 89 (2026-12-06): Cuisine was Spanish. Set to Unspecified. Score 4 to 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gazpacho an Andalusian cold soup and lists main ingredients as water, olive oil, vinegar, garlic, tomato, cucumber, and unnamed other vegetables. Those named items are the only ones recorded. The page also says it is eaten in Spain and Portugal. Cuisine is recorded as Spanish from the Andalusian and Spanish wording. No article publication year is printed. Folded in Gaspacho (gaspacho) on 2026-12-05: the same dish on the same page. Pass 89 (2026-12-06): Cuisine was Spanish. Set to Unspecified. Score 4 to 3. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Gazpacho, https://en.wikipedia.org/wiki/Gazpacho. Own article opened. It names Spain and Portugal. The Latin gloss is given as possible. Score 3.",
-    "name_line": "The page says the name may come from Latin caccabaceus, a cauldron."
+    "authenticity_basis": "Wikipedia: Gazpacho, https://en.wikipedia.org/wiki/Gazpacho. Own article opened. It names Spain and Portugal. The Latin gloss is given as possible. Score 3."
   },
   {
     "id": "gelato",
@@ -19892,11 +19890,11 @@
         "note": "The infobox main ingredients are stock, roux, okra, filé powder, meat or shellfish, celery, onions, and bell peppers. The page calls it a Louisiana stew and names the Creole holy trinity as celery, bell peppers, and onions. It says gumbo is often categorized by okra or filé powder and can be made with or without either. Meat or shellfish is one or the other in that line, not a requirement for both."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gumbo a Louisiana stew. The infobox lists stock, roux, okra, filé powder, meat or shellfish, celery, onions, and bell peppers, and the page names that trio the Creole holy trinity. Okra and filé are recorded as optional because the page says gumbo can be made with or without them. Meat and shellfish are the page's alternatives, not two required proteins. No article publication year is printed. Name line from the etymology on Wikipedia: Gumbo, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Gumbo. The lead was read. Cuisine stays Creole. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gumbo. The lead does not name one origin. Cuisine stays Creole. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gumbo. The rest of the introduction does not name one origin. Cuisine stays Creole. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia calls gumbo a Louisiana stew. The infobox lists stock, roux, okra, filé powder, meat or shellfish, celery, onions, and bell peppers, and the page names that trio the Creole holy trinity. Okra and filé are recorded as optional because the page says gumbo can be made with or without them. Meat and shellfish are the page's alternatives, not two required proteins. No article publication year is printed. Name line from the etymology on Wikipedia: Gumbo, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Gumbo. The lead was read. Cuisine stays Creole. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gumbo. The lead does not name one origin. Cuisine stays Creole. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gumbo. The rest of the introduction does not name one origin. Cuisine stays Creole. Score stays 4. Pass 128 (2026-12-15): The stored name line mixed a guess with the page's statement on the origin. The name line is now only that statement. Cuisine stays Creole. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: holy trinity.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Gumbo, https://en.wikipedia.org/wiki/Gumbo",
-    "name_line": "The etymology is debated. It most likely comes from Africa by way of Louisiana French."
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "gyoza",
@@ -19977,11 +19975,10 @@
         "note": "Opened from the gyoza title, which is this article. The page says gyōza are a Japanese version of jiaozi, with a richer garlic flavor and thinner wrappers than the Chinese version. In that discussion it gives a common filling of minced pork, sometimes chicken or beef, cabbage, Asian chives, sesame oil, and garlic or ginger, wrapped in thinly rolled dough. A black-vinegar and soy dip is stated for jiaozi generally and was not added as a gyoza ingredient."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The gyoza page is the jiaozi article. It defines gyōza as the Japanese version and distinguishes it by a richer garlic flavor and thinner wrappers. The filling it states there is minced pork, sometimes chicken or beef, cabbage, Asian chives, sesame oil, and garlic or ginger, in thin dough. Ginger is optional because the page says garlic or ginger. The vinegar and soy dip is described for jiaozi in general and was not added. No article publication year is printed. Rechecked 2026-12-05: score 4 to 2. The only opened page is Jiaozi, the article on the Chinese dumpling, not an article on gyoza. The record calls the dish Japanese; the page is about Chinese jiaozi. Correction 2026-12-05: stored cuisine Japanese not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 90 (2026-12-06): Cuisine was Unspecified. Set to Japanese from the page. Score stays 2.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The gyoza page is the jiaozi article. It defines gyōza as the Japanese version and distinguishes it by a richer garlic flavor and thinner wrappers. The filling it states there is minced pork, sometimes chicken or beef, cabbage, Asian chives, sesame oil, and garlic or ginger, in thin dough. Ginger is optional because the page says garlic or ginger. The vinegar and soy dip is described for jiaozi in general and was not added. No article publication year is printed. Rechecked 2026-12-05: score 4 to 2. The only opened page is Jiaozi, the article on the Chinese dumpling, not an article on gyoza. The record calls the dish Japanese; the page is about Chinese jiaozi. Correction 2026-12-05: stored cuisine Japanese not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 90 (2026-12-06): Cuisine was Unspecified. Set to Japanese from the page. Score stays 2. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Japanese. Score stays 2.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Jiaozi, https://en.wikipedia.org/wiki/Jiaozi. Gyoza is a section of that article, not its own article, so the score stays 2. The page calls it a Japanese version.",
-    "name_line": "The page says gyōza was likely taken from the Manchu word giyose."
+    "authenticity_basis": "Wikipedia: Jiaozi, https://en.wikipedia.org/wiki/Jiaozi. Gyoza is a section of that article, not its own article, so the score stays 2. The page calls it a Japanese version."
   },
   {
     "id": "gyros",
@@ -21180,11 +21177,10 @@
         "note": "Opened page is about Hyderabadi biryani, also called Hyderabadi dum biryani. No author or article year is printed. No course is stated."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says Hyderabadi biryani is a style of biryani from Hyderabad, India, made with basmati rice and meat, mostly goat, and that it combines Hyderabadi and Mughlai cuisines and is a key dish in Hyderabadi cuisine. Cuisine is recorded as Hyderabadi. No course is stated. Base ingredients are basmati rice, meat (usually goat, but sometimes also chicken or beef), dahi, fried onion, and ghee. The spices sentence lists cinnamon, cloves, cardamom (elaichi), bay leaves, nutmeg, papaya paste, caraway (shahi jeera), mace flower (javitri), star anise, garam masala, (biryani flower), lemon, and saffron; biryani flower is kept as printed because of that punctuation. Chicken and beef are the stated sometimes meats. Mixed vegetables are the vegetable dum biryani, not the meat base. Accompaniments named on the page (dahi chutney, mirchi ka salan, baghaar-e-baingan, and a salad of onion, carrot, cucumber, and lemon wedges) were not added as ingredients. The dough used to seal the handi is a cooking step, not listed as an ingredient. No article year is printed. Pass 90 (2026-12-06): English Wikipedia places this biryani in Hyderabad and gives that derivation for biryani. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened Wikipedia page says Hyderabadi biryani is a style of biryani from Hyderabad, India, made with basmati rice and meat, mostly goat, and that it combines Hyderabadi and Mughlai cuisines and is a key dish in Hyderabadi cuisine. Cuisine is recorded as Hyderabadi. No course is stated. Base ingredients are basmati rice, meat (usually goat, but sometimes also chicken or beef), dahi, fried onion, and ghee. The spices sentence lists cinnamon, cloves, cardamom (elaichi), bay leaves, nutmeg, papaya paste, caraway (shahi jeera), mace flower (javitri), star anise, garam masala, (biryani flower), lemon, and saffron; biryani flower is kept as printed because of that punctuation. Chicken and beef are the stated sometimes meats. Mixed vegetables are the vegetable dum biryani, not the meat base. Accompaniments named on the page (dahi chutney, mirchi ka salan, baghaar-e-baingan, and a salad of onion, carrot, cucumber, and lemon wedges) were not added as ingredients. The dough used to seal the handi is a cooking step, not listed as an ingredient. No article year is printed. Pass 90 (2026-12-06): English Wikipedia places this biryani in Hyderabad and gives that derivation for biryani. Cuisine stays Indian. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: spiced protein.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hyderabadi biryani, https://en.wikipedia.org/wiki/Hyderabadi_biryani",
-    "name_line": "The page says biryani comes from Iranian pilaf."
+    "authenticity_basis": "Wikipedia: Hyderabadi biryani, https://en.wikipedia.org/wiki/Hyderabadi_biryani"
   },
   {
     "id": "ice-cream",
@@ -27462,11 +27458,11 @@
         "note": "Opened IBA official cocktail page, Contemporary Classics. Ingredients: 45 ml white Cuban rum, 20 ml fresh lime juice, 6 mint sprigs, 2 tsp white cane sugar, and soda water. Garnish: mint sprigs and a slice of lime. The method says 'mint springs'. The page does not state a cuisine. Footer © IBA 2026 is not a recipe year."
       }
     ],
-    "source_notes": "Cuban cocktail classic; standard bar menus IBA official page (opened 2026-11-17) supports rum, lime, mint, sugar and soda water, already on the record (sugar in the pantry). White Cuban rum names the spirit, not a cuisine, so cuisine stays unset. The mint and lime garnish are already core. No new ingredient ids. Pass 96 (2026-12-06): English Wikipedia names Havana and records the debate. Cuisine stays Cuban. Score stays 4.",
+    "source_notes": "Cuban cocktail classic; standard bar menus IBA official page (opened 2026-11-17) supports rum, lime, mint, sugar and soda water, already on the record (sugar in the pantry). White Cuban rum names the spirit, not a cuisine, so cuisine stays unset. The mint and lime garnish are already core. No new ingredient ids. Pass 96 (2026-12-06): English Wikipedia names Havana and records the debate. Cuisine stays Cuban. Score stays 4. Pass 128 (2026-12-15): The stored name line mixed a guess with the page's statement on the origin. The name line is now only that statement. Cuisine stays Cuban. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Mojito, https://en.wikipedia.org/wiki/Mojito International Bartenders Association: https://iba-world.com/iba-official-cocktail/mojito/",
-    "name_line": "The page says the name may come from mojadito, lightly wet, or from mojo. The origin is disputed."
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "mole-poblano",
@@ -33670,11 +33666,10 @@
         "note": "Po'boy redirects here. Short description is sandwich originally from Louisiana. Alternate names include po-boy and po boy. Country is New Orleans, Louisiana. Course is blank and main ingredient is listed as multiple. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 101 (2026-12-06): English Wikipedia places the sandwich in New Orleans and does not adopt the Martin brothers story as fact. Cuisine stays Creole. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 101 (2026-12-06): English Wikipedia places the sandwich in New Orleans and does not adopt the Martin brothers story as fact. Cuisine stays Creole. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Creole. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po%27_boy Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po'_boy",
-    "name_line": "The page gives a 1929 streetcar-strike story as a local theory."
+    "authenticity_basis": "Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po%27_boy Wikipedia: Po' boy, https://en.wikipedia.org/wiki/Po'_boy"
   },
   {
     "id": "polenta",
@@ -34261,11 +34256,11 @@
         "note": "Short description is Baked pastry shaped into a knot. Infobox type is Bread, pastry, course is Snack, and associated cuisine is blank. Region lists Germany, Austria, Switzerland, Italy (South Tyrol), France (Alsace), and the United States (Pennsylvania). Main ingredients are blank. No author or article year is printed. A September 2019 date template is not an article year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia names Germany and several other countries. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia names Germany and several other countries. Cuisine stays Unspecified. Score stays 3. Pass 128 (2026-12-15): The stored name line mixed a guess with the page's statement on the origin. The name line is now only that statement. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Pretzel, https://en.wikipedia.org/wiki/Pretzel",
-    "name_line": "The page says the name may come from Latin bracellus, a bracelet. The origin is disputed."
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "prosciutto-e-melone",
@@ -35042,11 +35037,10 @@
         "note": "Infobox country is France and region is Lorraine. Type is Savoury and no course is given. Main ingredients are a pastry case filled with egg, cream, and bacon. No author or article year is printed. Historical dates in the history section were not used as a publication year."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia places the tart in Lorraine and gives that as a possible gloss. Cuisine stays French. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 102 (2026-12-06): English Wikipedia places the tart in Lorraine and gives that as a possible gloss. Cuisine stays French. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_cheffy.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Quiche Lorraine, https://en.wikipedia.org/wiki/Quiche_Lorraine",
-    "name_line": "The page says the name may come from German Kuchen."
+    "authenticity_basis": "Wikipedia: Quiche Lorraine, https://en.wikipedia.org/wiki/Quiche_Lorraine"
   },
   {
     "id": "ramen",
@@ -39183,11 +39177,10 @@
         "note": "The title Seco de chivo redirects to this page. Short description is Stew typical of Ecuadorian cuisine. Infobox type is Stew, place of origin is Northern Peru, and main ingredient is meat and various seasonings. No course. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 105 (2026-12-06): The opened page is Seco (food). It names northern Peru and Ecuador. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 105 (2026-12-06): The opened page is Seco (food). It names northern Peru and Ecuador. Cuisine stays Unspecified. Score stays 3. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "No file in the traditional-world set lists specific ingredients for this dish. Placeholder tokens were not turned into ingredients.",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Seco (food), https://en.wikipedia.org/wiki/Seco_(food)",
-    "name_line": "The page says the name may come from cooking the liquid down. The English second-course story is a myth."
+    "authenticity_basis": "Wikipedia: Seco (food), https://en.wikipedia.org/wiki/Seco_(food)"
   },
   {
     "id": "seekh-kebab",
@@ -42228,11 +42221,11 @@
         "note": "French edition names « tartare a la ». Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Beef tartare (beef-tartare) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): Opened Wikipedia: Steak tartare. The lead was read. The score stays 5, and the cuisine stays French. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays French. This lead was not used to move a score 5.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Folded in Beef tartare (beef-tartare) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): Opened Wikipedia: Steak tartare. The lead was read. The score stays 5, and the cuisine stays French. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays French. This lead was not used to move a score 5. Pass 128 (2026-12-15): The stored name line included a guess or a legend beside a stated fact. The guess was removed. Cuisine stays French. Score stays 5.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 5,
     "authenticity_basis": "Auguste Escoffier, Le guide culinaire : aide-mémoire de cuisine pratique (1903), https://archive.org/details/bnf-bpt6k65768837 Wikipedia: Steak tartare, https://en.wikipedia.org/wiki/Steak_tartare",
-    "name_line": "Originally steak served with tartar sauce. The name is not from a people, and the saddle story is a myth.",
+    "name_line": "Originally steak served with tartar sauce.",
     "restaurant_score": 1,
     "restaurant_basis": "Searched 2026-11-30. La Poule au Pot, Paris. Menu lists tartare de boeuf prepared at the table. https://www.thefork.com/restaurant/la-poule-au-pot-r398725/menu"
   },
@@ -43523,11 +43516,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Tagliatelle bolognese."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Bolognese sauce, an article on the sauce, not on this dish. Correction 2026-12-05: stored cuisine Italian not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 107 (2026-12-06): Cuisine was Unspecified. Set to Italian. Score stays 2.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Rechecked 2026-12-05: score 4 to 2. The only opened page is Bolognese sauce, an article on the sauce, not on this dish. Correction 2026-12-05: stored cuisine Italian not supported by an opened page: the only opened page is not an article about this dish and does not name this dish with that cuisine; blanked. Pass 107 (2026-12-06): Cuisine was Unspecified. Set to Italian. Score stays 2. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Italian. Score stays 2.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: ragù.",
     "authenticity_score": 2,
-    "authenticity_basis": "Wikipedia: Bolognese sauce, https://en.wikipedia.org/wiki/Bolognese_sauce. The opened page is the sauce. It names tagliatelle al ragù as the pasta in Bologna. Score stays 2.",
-    "name_line": "The page says ragù is related to the French ragout."
+    "authenticity_basis": "Wikipedia: Bolognese sauce, https://en.wikipedia.org/wiki/Bolognese_sauce. The opened page is the sauce. It names tagliatelle al ragù as the pasta in Bologna. Score stays 2."
   },
   {
     "id": "taiyaki",
@@ -43993,11 +43985,11 @@
         "note": "Short description is a dish of finely chopped or minced ingredients. No infobox and no course. No author or article year is printed."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 123 (2026-12-15): Opened Wikipedia: Tartare. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tartare. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tartare. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 123 (2026-12-15): Opened Wikipedia: Tartare. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tartare. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tartare. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 128 (2026-12-15): The stored name line included a guess or a legend beside a stated fact. The guess was removed. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Tartare, https://en.wikipedia.org/wiki/Tartare",
-    "name_line": "Originally steak served with tartar sauce. The name is not from a people, and the saddle story is a myth."
+    "name_line": "Originally steak served with tartar sauce."
   },
   {
     "id": "tarte-tatin",
@@ -48919,11 +48911,10 @@
         "note": "The page title is Yuca Frita (Fried Cassava). The text says Yuca Fries or Yuca Frita. The byline is Apr 29, 2025 by Erica Dinho. The recipe card cuisine is Colombian and the category is Side Dish. The description also says Latin American cuisine and side dish or appetizer. Listed ingredients are fresh or frozen yuca (cassava), vegetable oil, and salt. Amounts and the frying temperature were not copied."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Name line from the etymology on Wikipedia: Cassava, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 2. The only opened page is Cassava, an article on the plant, not on this dish. Pass 123 (2026-12-15): Opened Wikipedia: Cassava. The lead was read. Cuisine stays Unspecified. Score stays 2. Pass 124 (2026-12-15): Opened Wikipedia: Cassava. The lead does not name one origin. Cuisine stays Unspecified. Score stays 2. Pass 125 (2026-12-15): The rest of the introduction was read. The score was already 2, so it was not raised. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Name line from the etymology on Wikipedia: Cassava, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 2. The only opened page is Cassava, an article on the plant, not on this dish. Pass 123 (2026-12-15): Opened Wikipedia: Cassava. The lead was read. Cuisine stays Unspecified. Score stays 2. Pass 124 (2026-12-15): Opened Wikipedia: Cassava. The lead does not name one origin. Cuisine stays Unspecified. Score stays 2. Pass 125 (2026-12-15): The rest of the introduction was read. The score was already 2, so it was not raised. Cuisine stays Unspecified. Score stays 2. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Unspecified. Score stays 2.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 2,
-    "authenticity_basis": "The only opened page is Cassava, an article on the plant, not on this dish.",
-    "name_line": "Yuca is most likely from Taíno, through Spanish."
+    "authenticity_basis": "The only opened page is Cassava, an article on the plant, not on this dish."
   },
   {
     "id": "zeppole",
@@ -51110,11 +51101,10 @@
         "note": "Revised cooking-school textbook, copyright printed 1896–1906. Names this dish. Existence only. No method or quantities copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English page says it emerged in the United States and that the name may refer to angel food cake. That is not settled, so it is not picked as fact beyond the hedge. Score stays 5 on Fannie Farmer. Cuisine stays American.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 110 (2026-12-07): The English page says it emerged in the United States and that the name may refer to angel food cake. That is not settled, so it is not picked as fact beyond the hedge. Score stays 5 on Fannie Farmer. Cuisine stays American. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays American. Score stays 5.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
-    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Devil's food cake, https://en.wikipedia.org/wiki/Devil%27s_food_cake",
-    "name_line": "The name may refer to angel food cake."
+    "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Devil's food cake, https://en.wikipedia.org/wiki/Devil%27s_food_cake"
   },
   {
     "id": "dirt-cake",
@@ -52909,11 +52899,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Shoofly pie, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Shoofly pie. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Shoofly pie. The lead names American and Dutch as origins. Cuisine was American. Set to Unspecified. Score 4 to 3.",
+    "source_notes": "Bare expansion. Source opened: List of American desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Shoofly pie, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Shoofly pie. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Shoofly pie. The lead names American and Dutch as origins. Cuisine was American. Set to Unspecified. Score 4 to 3. Pass 128 (2026-12-15): The stored name line included a guess or a legend beside a stated fact. The guess was removed. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Shoofly pie, https://en.wikipedia.org/wiki/Shoofly_pie. The lead names American and Dutch. Score 3.",
-    "name_line": "Named after Shoo-fly Molasses, a Philadelphia brand. The story about flies is a legend."
+    "name_line": "Named after Shoo-fly Molasses, a Philadelphia brand."
   },
   {
     "id": "s-more",
@@ -75774,11 +75764,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of African dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Lablabi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Lablabi, https://en.wikipedia.org/wiki/Lablabi. The dish's own page calls it a traditional Tunisian dish. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional Tunisian dish, also found in variations in Iraq. The origin named is Tunisian. Cuisine stays Tunisian. Score stays 4. The name line already gives the possible Turkish source and stays. Also spelled lablebi, added to name_variations.",
+    "source_notes": "Bare expansion. Source opened: List of African dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Lablabi, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Lablabi, https://en.wikipedia.org/wiki/Lablabi. The dish's own page calls it a traditional Tunisian dish. The stored cuisine was African. Pass 120 (2026-12-15): The lead calls it a traditional Tunisian dish, also found in variations in Iraq. The origin named is Tunisian. Cuisine stays Tunisian. Score stays 4. The name line already gives the possible Turkish source and stays. Also spelled lablebi, added to name_variations. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Tunisian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lablabi, https://en.wikipedia.org/wiki/Lablabi. The dish's own page calls it a traditional Tunisian dish. The stored cuisine was African.",
-    "name_line": "May derive from the Turkish leblebi, grilled chickpeas."
+    "authenticity_basis": "Wikipedia: Lablabi, https://en.wikipedia.org/wiki/Lablabi. The dish's own page calls it a traditional Tunisian dish. The stored cuisine was African."
   },
   {
     "id": "lahoh",
@@ -88317,11 +88306,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of French desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of French desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Clafoutis, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Clafoutis. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Clafoutis. The lead names French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of French desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Clafoutis, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Clafoutis. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Clafoutis. The lead names French. Cuisine stays French. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Clafoutis, https://en.wikipedia.org/wiki/Clafoutis",
-    "name_line": "Possibly from the Occitan clafotís, from clafir, to fill."
+    "authenticity_basis": "Wikipedia: Clafoutis, https://en.wikipedia.org/wiki/Clafoutis"
   },
   {
     "id": "compote",
@@ -91117,11 +91105,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of French dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of French dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Aligot, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Aligot. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aligot. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aligot. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of French dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Aligot, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Aligot. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aligot. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aligot. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Aligot, https://en.wikipedia.org/wiki/Aligot",
-    "name_line": "May derive from the Occitan alicouot, the Latin aliquid, or the Old French harigoter."
+    "authenticity_basis": "Wikipedia: Aligot, https://en.wikipedia.org/wiki/Aligot"
   },
   {
     "id": "tripoux",
@@ -117047,11 +117034,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Irish dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Irish dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Barmbrack, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Barmbrack. The lead was read. Cuisine stays Irish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Barmbrack. The lead does not name one origin. Cuisine stays Irish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Barmbrack. The rest of the introduction does not name one origin. Cuisine stays Irish. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Irish dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Barmbrack, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Barmbrack. The lead was read. Cuisine stays Irish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Barmbrack. The lead does not name one origin. Cuisine stays Irish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Barmbrack. The rest of the introduction does not name one origin. Cuisine stays Irish. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Irish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barmbrack, https://en.wikipedia.org/wiki/Barmbrack",
-    "name_line": "Possibly from the Irish bairín breac, speckled loaf, for its raisins."
+    "authenticity_basis": "Wikipedia: Barmbrack, https://en.wikipedia.org/wiki/Barmbrack"
   },
   {
     "id": "batter-burger",
@@ -117108,11 +117094,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Irish dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Irish dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Boxty, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Boxty. The lead was read. Cuisine stays Irish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Boxty. The lead does not name one origin. Cuisine stays Irish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Boxty. The rest of the introduction does not name one origin. Cuisine stays Irish. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Irish dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Boxty, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Boxty. The lead was read. Cuisine stays Irish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Boxty. The lead does not name one origin. Cuisine stays Irish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Boxty. The rest of the introduction does not name one origin. Cuisine stays Irish. Score stays 4. Pass 128 (2026-12-15): The stored name line mixed a guess with the page's statement on the origin. The name line is now only that statement. Cuisine stays Irish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Boxty, https://en.wikipedia.org/wiki/Boxty",
-    "name_line": "The origin is uncertain: likely Irish, possibly arán bocht tí, poor house bread, or bácús, bakehouse."
+    "name_line": "The origin of the name is uncertain."
   },
   {
     "id": "breakfast-roll",
@@ -123137,11 +123123,10 @@
         "note": "Filled only from statements on the linked Wikidata item."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gnocchi, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Gnocchi. The lead was read. The score stays 5, and the cuisine stays Italian. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays Italian. This lead was not used to move a score 5.",
+    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Gnocchi, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Gnocchi. The lead was read. The score stays 5, and the cuisine stays Italian. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays Italian. This lead was not used to move a score 5. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Italian. Score stays 5.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
-    "authenticity_basis": "Pellegrino Artusi, La scienza in cucina e l'arte di mangiar bene (1891), https://archive.org/details/artusi-1891 Wikipedia: Gnocchi, https://en.wikipedia.org/wiki/Gnocchi",
-    "name_line": "Possibly from nocchio, a knot in wood, or nocca, knuckle."
+    "authenticity_basis": "Pellegrino Artusi, La scienza in cucina e l'arte di mangiar bene (1891), https://archive.org/details/artusi-1891 Wikipedia: Gnocchi, https://en.wikipedia.org/wiki/Gnocchi"
   },
   {
     "id": "lasagna",
@@ -125837,11 +125822,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mondeghili, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Mondeghili. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mondeghili. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mondeghili. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Mondeghili, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Mondeghili. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mondeghili. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mondeghili. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mondeghili, https://en.wikipedia.org/wiki/Mondeghili",
-    "name_line": "Likely from the Spanish albóndiga, meatball, from the Arabic al-bunduq, the hazelnuts."
+    "authenticity_basis": "Wikipedia: Mondeghili, https://en.wikipedia.org/wiki/Mondeghili"
   },
   {
     "id": "o-pere-e-o-musso",
@@ -127494,11 +127478,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Italian foods and drinks."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Marocchino, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Marocchino. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Marocchino. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Marocchino. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Italian foods and drinks. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Marocchino, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Marocchino. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Marocchino. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Marocchino. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 128 (2026-12-15): The stored name line included a guess or a legend beside a stated fact. The guess was removed. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Marocchino, https://en.wikipedia.org/wiki/Marocchino",
-    "name_line": "Moroccan, in Italian. It is said to be named for the colour of Morocco leather, though some doubt this."
+    "name_line": "Moroccan, in Italian."
   },
   {
     "id": "bammy",
@@ -127889,11 +127873,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Jamaican dishes and foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jamaican dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Solomon Gundy, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Solomon Gundy. The lead was read. Cuisine stays Jamaican. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Solomon Gundy. The lead does not name one origin. Cuisine stays Jamaican. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Solomon Gundy. The rest of the introduction does not name one origin. Cuisine stays Jamaican. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Jamaican dishes and foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Solomon Gundy, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Solomon Gundy. The lead was read. Cuisine stays Jamaican. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Solomon Gundy. The lead does not name one origin. Cuisine stays Jamaican. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Solomon Gundy. The rest of the introduction does not name one origin. Cuisine stays Jamaican. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Jamaican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Solomon Gundy, https://en.wikipedia.org/wiki/Solomon_Gundy",
-    "name_line": "May derive from the British salmagundi, a salad of many ingredients, from the French salmigondis."
+    "authenticity_basis": "Wikipedia: Solomon Gundy, https://en.wikipedia.org/wiki/Solomon_Gundy"
   },
   {
     "id": "stamp-and-go",
@@ -170804,11 +170787,11 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Portuguese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Portuguese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Xarém, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Xarém, https://en.wikipedia.org/wiki/Xar%C3%A9m. The dish's own page says it is from the Algarve, Portugal, and also eaten in Cape Verde and Brazil. The page names Portugal as origin and Cape Verde and Brazil as places it is also eaten. Pass 123 (2026-12-15): Opened Wikipedia: Xarém. The lead was read. Cuisine stays Portuguese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Xarém. The lead does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Xarém. The rest of the introduction does not name one origin. Cuisine stays Portuguese. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Portuguese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Xarém, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Xarém, https://en.wikipedia.org/wiki/Xar%C3%A9m. The dish's own page says it is from the Algarve, Portugal, and also eaten in Cape Verde and Brazil. The page names Portugal as origin and Cape Verde and Brazil as places it is also eaten. Pass 123 (2026-12-15): Opened Wikipedia: Xarém. The lead was read. Cuisine stays Portuguese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Xarém. The lead does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Xarém. The rest of the introduction does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 128 (2026-12-15): The stored name line mixed a guess with the page's statement on the origin. The name line is now only that statement. Cuisine stays Portuguese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Xarém, https://en.wikipedia.org/wiki/Xar%C3%A9m. The dish's own page says it is from the Algarve, Portugal, and also eaten in Cape Verde and Brazil.",
-    "name_line": "The page says the name has no known origin; two hypotheses exist."
+    "name_line": "The origin of the name is unknown."
   },
   {
     "id": "pingado",
@@ -186832,11 +186815,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of bacon dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Luther Burger, https://en.wikipedia.org/wiki/Luther_Burger, which names no single country or cuisine for it; blanked. Rechecked 2026-12-05. Wikipedia: Luther Burger, https://en.wikipedia.org/wiki/Luther_Burger. The dish's own page was opened. The page says these burgers have a disputed origin so the score is 3. The record's cuisine field is not stated alone by this page. Pass 123 (2026-12-15): Opened Wikipedia: Luther Burger. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Luther Burger. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Luther Burger. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Luther Burger. The introduction states the name. A name line was added. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Bare expansion. Source opened: List of bacon dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: Luther Burger, https://en.wikipedia.org/wiki/Luther_Burger, which names no single country or cuisine for it; blanked. Rechecked 2026-12-05. Wikipedia: Luther Burger, https://en.wikipedia.org/wiki/Luther_Burger. The dish's own page was opened. The page says these burgers have a disputed origin so the score is 3. The record's cuisine field is not stated alone by this page. Pass 123 (2026-12-15): Opened Wikipedia: Luther Burger. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Luther Burger. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Luther Burger. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Luther Burger. The introduction states the name. A name line was added. Cuisine stays Unspecified. Score stays 3. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Luther Burger, https://en.wikipedia.org/wiki/Luther_Burger. The dish's own page was opened. The page says these burgers have a disputed origin so the score is 3. The record's cuisine field is not stated alone by this page.",
-    "name_line": "The page does not state one factual origin of the name."
+    "authenticity_basis": "Wikipedia: Luther Burger, https://en.wikipedia.org/wiki/Luther_Burger. The dish's own page was opened. The page says these burgers have a disputed origin so the score is 3. The record's cuisine field is not stated alone by this page."
   },
   {
     "id": "maple-bacon-donut",
@@ -191405,11 +191387,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of breads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Paximathia, opened 2026-12-05. Folded in Paximadi (paximadi) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): Opened Wikipedia: Paximathia. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Paximathia. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Paximathia. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of breads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Paximathia, opened 2026-12-05. Folded in Paximadi (paximadi) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): Opened Wikipedia: Paximathia. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Paximathia. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Paximathia. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 128 (2026-12-15): The stored name line included a guess or a legend beside a stated fact. The guess was removed. Cuisine stays Greek. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Paximathia, https://en.wikipedia.org/wiki/Paximathia",
-    "name_line": "From the Greek paximadion, which may come from Paxamus, a 1st-century Greek author."
+    "name_line": "From the Greek paximadion."
   },
   {
     "id": "pogaca",
@@ -197553,11 +197535,10 @@
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of crab dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bisque (food), opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Bisque (food). The lead was read. Cuisine stays French. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Bisque (food). The lead does not name one origin. Cuisine stays French. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Bisque (food). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 3.",
+    "source_notes": "Bare expansion. Source opened: List of crab dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Bisque (food), opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Bisque (food). The lead was read. Cuisine stays French. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Bisque (food). The lead does not name one origin. Cuisine stays French. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Bisque (food). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 3. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays French. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Bisque (food), https://en.wikipedia.org/wiki/Bisque_(food)",
-    "name_line": "Possibly from Biscay, as in the Bay of Biscay."
+    "authenticity_basis": "Wikipedia: Bisque (food), https://en.wikipedia.org/wiki/Bisque_(food)"
   },
   {
     "id": "crab-curry",
@@ -259611,11 +259592,11 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of veal dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Wallenbergare, https://en.wikipedia.org/wiki/Wallenbergare. The dish's own page calls it a Swedish dish. Pass 123 (2026-12-15): Opened Wikipedia: Wallenbergare. The lead was read. Cuisine stays Swedish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wallenbergare. The lead names Swedish. Cuisine stays Swedish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wallenbergare. The introduction states the name. A name line was added. Cuisine stays Swedish. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of veal dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Wallenbergare, https://en.wikipedia.org/wiki/Wallenbergare. The dish's own page calls it a Swedish dish. Pass 123 (2026-12-15): Opened Wikipedia: Wallenbergare. The lead was read. Cuisine stays Swedish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wallenbergare. The lead names Swedish. Cuisine stays Swedish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wallenbergare. The introduction states the name. A name line was added. Cuisine stays Swedish. Score stays 4. Pass 128 (2026-12-15): The stored name line mixed a guess with the page's statement on the origin. The name line is now only that statement. Cuisine stays Swedish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Wallenbergare, https://en.wikipedia.org/wiki/Wallenbergare. The dish's own page calls it a Swedish dish.",
-    "name_line": "The page gives more than one story for the name. No story was picked."
+    "name_line": "The origin of the name is disputed."
   },
   {
     "id": "zurcher-geschnetzeltes",
@@ -279177,11 +279158,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Vegetable dishes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Maque choux, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Maque choux, https://en.wikipedia.org/wiki/Maque_choux. The dish's own page calls it a traditional dish of Louisiana (US state convention). Pass 123 (2026-12-15): Opened Wikipedia: Maque choux. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Maque choux. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Maque choux. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion from opened category Category:Vegetable dishes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Maque choux, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Maque choux, https://en.wikipedia.org/wiki/Maque_choux. The dish's own page calls it a traditional dish of Louisiana (US state convention). Pass 123 (2026-12-15): Opened Wikipedia: Maque choux. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Maque choux. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Maque choux. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maque choux, https://en.wikipedia.org/wiki/Maque_choux. The dish's own page calls it a traditional dish of Louisiana (US state convention).",
-    "name_line": "Likely a French rendering of a Native American name."
+    "authenticity_basis": "Wikipedia: Maque choux, https://en.wikipedia.org/wiki/Maque_choux. The dish's own page calls it a traditional dish of Louisiana (US state convention)."
   },
   {
     "id": "ofe-achara",
@@ -301586,11 +301566,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Hungarian cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Hungarian cuisine. Folded in Székelygulyás (szekelygulyas) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Székelykáposzta, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Hungarian not supported by Wikipedia: Székelykáposzta, https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta, which says: it calls it a dish in Hungarian and Eastern European cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Székelykáposzta, https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta. The dish's own page was opened. It calls it a dish in Hungarian and Eastern European cuisine, so no single cuisine is stated and the score is 3. Pass 123 (2026-12-15): Opened Wikipedia: Székelykáposzta. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Székelykáposzta. The lead names Hungarian and also Slovenian, so no single origin was set. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Bare expansion from opened category Category:Hungarian cuisine. Folded in Székelygulyás (szekelygulyas) on 2026-12-05: the same dish on the same page. Name line from the etymology on Wikipedia: Székelykáposzta, opened 2026-12-05. Rechecked 2026-12-05: stored cuisine Hungarian not supported by Wikipedia: Székelykáposzta, https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta, which says: it calls it a dish in Hungarian and Eastern European cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Székelykáposzta, https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta. The dish's own page was opened. It calls it a dish in Hungarian and Eastern European cuisine, so no single cuisine is stated and the score is 3. Pass 123 (2026-12-15): Opened Wikipedia: Székelykáposzta. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Székelykáposzta. The lead names Hungarian and also Slovenian, so no single origin was set. Cuisine stays Unspecified. Score stays 3. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Székelykáposzta, https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta. The dish's own page was opened. It calls it a dish in Hungarian and Eastern European cuisine, so no single cuisine is stated and the score is 3.",
-    "name_line": "The page says the dish does not come from the Székely people; the name is tied only to a legend."
+    "authenticity_basis": "Wikipedia: Székelykáposzta, https://en.wikipedia.org/wiki/Sz%C3%A9kelyk%C3%A1poszta. The dish's own page was opened. It calls it a dish in Hungarian and Eastern European cuisine, so no single cuisine is stated and the score is 3."
   },
   {
     "id": "katuv-sleh",
@@ -309023,11 +309002,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Israeli cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Israeli cuisine. Name line from the etymology on Wikipedia: Apio (appetizer), opened 2026-12-06. Rechecked 2026-12-06: stored cuisine Israeli not supported by Wikipedia: Apio (appetizer), https://en.wikipedia.org/wiki/Apio_(appetizer), which says: it calls it a Balkan Jewish appetizer; blanked. Rechecked 2026-12-06: score 4 to 3. Wikipedia: Apio (appetizer), https://en.wikipedia.org/wiki/Apio_(appetizer). The dish's own page was opened. It calls it a Balkan Jewish appetizer, so no single cuisine is stated and the score is 3. The record said Israeli. Pass 123 (2026-12-15): Opened Wikipedia: Apio (appetizer). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Apio (appetizer). The lead names Jewish. Cuisine was Unspecified. Set to Jewish. Score 3 to 4.",
+    "source_notes": "Bare expansion from opened category Category:Israeli cuisine. Name line from the etymology on Wikipedia: Apio (appetizer), opened 2026-12-06. Rechecked 2026-12-06: stored cuisine Israeli not supported by Wikipedia: Apio (appetizer), https://en.wikipedia.org/wiki/Apio_(appetizer), which says: it calls it a Balkan Jewish appetizer; blanked. Rechecked 2026-12-06: score 4 to 3. Wikipedia: Apio (appetizer), https://en.wikipedia.org/wiki/Apio_(appetizer). The dish's own page was opened. It calls it a Balkan Jewish appetizer, so no single cuisine is stated and the score is 3. The record said Israeli. Pass 123 (2026-12-15): Opened Wikipedia: Apio (appetizer). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Apio (appetizer). The lead names Jewish. Cuisine was Unspecified. Set to Jewish. Score 3 to 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Jewish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Apio (appetizer), https://en.wikipedia.org/wiki/Apio_(appetizer). The lead names Jewish. Score 4.",
-    "name_line": "Likely from apium, given as the Spanish for celery."
+    "authenticity_basis": "Wikipedia: Apio (appetizer), https://en.wikipedia.org/wiki/Apio_(appetizer). The lead names Jewish. Score 4."
   },
   {
     "id": "corn-schnitzel",
@@ -323021,11 +322999,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Pastries. Rechecked 2026-12-06: score 3 to 4. Wikipedia: Holy Spina (sweet), https://en.wikipedia.org/wiki/Holy_Spina_(sweet). The dish's own page calls it a typical sweet of Caltanissetta, from a Benedictine monastery in Italy. Pass 123 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The introduction states the name. A name line was added. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Pastries. Rechecked 2026-12-06: score 3 to 4. Wikipedia: Holy Spina (sweet), https://en.wikipedia.org/wiki/Holy_Spina_(sweet). The dish's own page calls it a typical sweet of Caltanissetta, from a Benedictine monastery in Italy. Pass 123 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Holy Spina (sweet). The introduction states the name. A name line was added. Cuisine stays Italian. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Holy Spina (sweet), https://en.wikipedia.org/wiki/Holy_Spina_(sweet). The dish's own page calls it a typical sweet of Caltanissetta, from a Benedictine monastery in Italy.",
-    "name_line": "The page does not state one factual origin of the name."
+    "authenticity_basis": "Wikipedia: Holy Spina (sweet), https://en.wikipedia.org/wiki/Holy_Spina_(sweet). The dish's own page calls it a typical sweet of Caltanissetta, from a Benedictine monastery in Italy."
   },
   {
     "id": "raviola-di-ricotta-di-caltanissetta",
@@ -475484,11 +475461,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The introduction states the name. A name line was added. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Gambrinus (beer). The introduction states the name. A name line was added. Cuisine stays Unspecified. Score stays 3. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Gambrinus (beer), https://en.wikipedia.org/wiki/Gambrinus_(beer)",
-    "name_line": "The page does not state one factual origin of the name."
+    "authenticity_basis": "Wikipedia: Gambrinus (beer), https://en.wikipedia.org/wiki/Gambrinus_(beer)"
   },
   {
     "id": "peru-cola",
@@ -490749,11 +490725,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox cheese. Pass 123 (2026-12-15): Opened Wikipedia: Red Leicester. The lead was read. Cuisine stays British. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Red Leicester. The lead does not name one origin. Cuisine stays British. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Red Leicester. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Red Leicester. The introduction states the name. A name line was added. Cuisine stays British. Score stays 3.",
+    "source_notes": "Bare expansion. en Wikipedia. Infobox cheese. Pass 123 (2026-12-15): Opened Wikipedia: Red Leicester. The lead was read. Cuisine stays British. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Red Leicester. The lead does not name one origin. Cuisine stays British. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Red Leicester. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Red Leicester. The introduction states the name. A name line was added. Cuisine stays British. Score stays 3. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays British. Score stays 3.",
     "from_scratch_notes": "",
     "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Red Leicester, https://en.wikipedia.org/wiki/Red_Leicester",
-    "name_line": "The page names both Leicester and Leicestershire and does not choose one."
+    "authenticity_basis": "Wikipedia: Red Leicester, https://en.wikipedia.org/wiki/Red_Leicester"
   },
   {
     "id": "idiazabal-cheese",
@@ -722376,11 +722351,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Crauti. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Crauti. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Crauti. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Crauti. The introduction states the name. A name line was added. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Crauti. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Crauti. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Crauti. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Crauti. The introduction states the name. A name line was added. Cuisine stays Italian. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crauti, https://it.wikipedia.org/wiki/Crauti",
-    "name_line": "The page glosses German Sauerkraut as literally sour herb."
+    "authenticity_basis": "Wikipedia: Crauti, https://it.wikipedia.org/wiki/Crauti"
   },
   {
     "id": "mandarinetto",
@@ -847505,11 +847479,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category French cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Juliénas AOC. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Juliénas AOC. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Juliénas AOC. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Juliénas AOC. The introduction states the name. A name line was added. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category French cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Juliénas AOC. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Juliénas AOC. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Juliénas AOC. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Juliénas AOC. The introduction states the name. A name line was added. Cuisine stays French. Score stays 4. Pass 128 (2026-12-15): The stored name line was a guess, a legend, or a sentence that the page does not state a name. It was removed. No name line. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Juliénas AOC, https://en.wikipedia.org/wiki/Juli%C3%A9nas_AOC",
-    "name_line": "The page does not state one factual origin of the name."
+    "authenticity_basis": "Wikipedia: Juliénas AOC, https://en.wikipedia.org/wiki/Juli%C3%A9nas_AOC"
   },
   {
     "id": "guy-pierre-baumann",
