@@ -212521,7 +212521,7 @@
   {
     "id": "pain-coco",
     "name": "Pain coco",
-    "cuisine": "French",
+    "cuisine": "Jamaican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -212984,7 +212984,7 @@
   {
     "id": "banane-flambee",
     "name": "Banane flambée",
-    "cuisine": "French",
+    "cuisine": "American",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -335900,23 +335900,6 @@
     ]
   },
   {
-    "id": "museo-della-pasta",
-    "name": "Museo della pasta",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Il museo della pasta è uno spazio espositivo dedicato alla pasta, collocato all'interno della Corte di Giarola, tra Collecchio e Ozzano Taro, zona storicamente vocata alla lavorazione del grano, in provincia di Parma.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Museo della pasta",
-        "url": "https://it.wikipedia.org/wiki/Museo_della_pasta"
-      }
-    ]
-  },
-  {
     "id": "coniglio-all-ischitana",
     "name": "Coniglio all'ischitana",
     "cuisine": "Italian",
@@ -350200,7 +350183,7 @@
   {
     "id": "pet-de-s-ur",
     "name": "Pet de sœur",
-    "cuisine": "French",
+    "cuisine": "French Canadian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -357549,7 +357532,7 @@
   {
     "id": "salsa-diabla",
     "name": "Salsa diabla",
-    "cuisine": "Spanish",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -360008,23 +359991,6 @@
       {
         "title": "Abraham García Cano",
         "url": "https://es.wikipedia.org/wiki/Abraham_Garc%C3%ADa_Cano"
-      }
-    ]
-  },
-  {
-    "id": "idilia",
-    "name": "Idilia",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Idilia es un grupo alimentario español especializado en cacaos que controla las marcas Cola Cao, Nocilla y Okey, pertenece a la familia Ferrero. Fue fundado en 2015 a raíz de la escisión del grupo Nutrexpa en dos grupos alimentarios diferentes.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Idilia",
-        "url": "https://es.wikipedia.org/wiki/Idilia"
       }
     ]
   },
@@ -374266,7 +374232,7 @@
   {
     "id": "vlaams-stoofvlees",
     "name": "Vlaams Stoofvlees",
-    "cuisine": "Dutch",
+    "cuisine": "Belgian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -375411,7 +375377,7 @@
   {
     "id": "hazenpeper",
     "name": "Hazenpeper",
-    "cuisine": "Dutch",
+    "cuisine": "German",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -387972,7 +387938,7 @@
   {
     "id": "palacsinta-de-hortobagy",
     "name": "Palacsinta de Hortobágy",
-    "cuisine": "French",
+    "cuisine": "Hungarian",
     "category": "pastry",
     "score": 4,
     "nameLine": "",
@@ -402393,23 +402359,6 @@
     ]
   },
   {
-    "id": "porophyllum-linaria",
-    "name": "Porophyllum linaria",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La pipicha, pepicha o chepiche (Porophyllum linaria) es una planta herbácea anual perenne de la familia de las asteráceas y nativa de México, donde se usa como condimento. En algunos mercados mexicanos se vende tanto fresco como seco. También se utiliza como hierba medicinal.​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Porophyllum linaria",
-        "url": "https://es.wikipedia.org/wiki/Porophyllum_linaria"
-      }
-    ]
-  },
-  {
     "id": "sopa-de-guias",
     "name": "Sopa de guías",
     "cuisine": "Mexican",
@@ -404384,7 +404333,7 @@
   {
     "id": "tarta-de-limon-con-merengue",
     "name": "Tarta de limón con merengue",
-    "cuisine": "Argentine",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -408982,23 +408931,6 @@
     ]
   },
   {
-    "id": "cucina-napoletana",
-    "name": "Cucina napoletana",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina napoletana affonda le sue radici storiche nel periodo greco-romano; si è poi progressivamente arricchita nel corso dei secoli successivi, attraverso l'influsso delle differenti dinastie che si sono susseguite al governo della città e del territorio circostante. Poiché Napoli è stata stabilmente sede di una corte fin dal XIII secolo, nella sua cucina figurano numerose pietanze tipiche, che delineano una separazione ben definita tra una cucina prettamente...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina napoletana",
-        "url": "https://it.wikipedia.org/wiki/Cucina_napoletana"
-      }
-    ]
-  },
-  {
     "id": "allesse",
     "name": "Allesse",
     "cuisine": "Italian",
@@ -412922,23 +412854,6 @@
       {
         "title": "Poschweck",
         "url": "https://de.wikipedia.org/wiki/Poschweck"
-      }
-    ]
-  },
-  {
-    "id": "deutsche-kuche-in-den-vereinigten-staaten",
-    "name": "Deutsche Küche in den Vereinigten Staaten",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Die Deutsche Küche in den USA ist die Küche der deutschstämmigen Einwanderer in den Vereinigten Staaten, die Elemente der traditionellen Deutschen Küche enthält und sich in Regionen mit hohem deutschstämmigen Bevölkerungsanteil bis heute zumindest teilweise erhalten hat. Das ist vor allem bei der Bevölkerungsgruppe der Pennsylvania Dutch der Fall und in weniger ausgeprägter Form bei Russlanddeutschen, die seit dem 19. Jahrhundert aus Russland in die USA gekommen sind....",
-    "family": "",
-    "sources": [
-      {
-        "title": "Deutsche Küche in den Vereinigten Staaten",
-        "url": "https://de.wikipedia.org/wiki/Deutsche_K%C3%BCche_in_den_Vereinigten_Staaten"
       }
     ]
   },
@@ -420807,7 +420722,7 @@
   {
     "id": "far-i-kal",
     "name": "Får i kål",
-    "cuisine": "Swedish",
+    "cuisine": "Norwegian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -424073,23 +423988,6 @@
     ]
   },
   {
-    "id": "a-gift-to-young-housewives",
-    "name": "A Gift to Young Housewives",
-    "cuisine": "Russian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A Gift to Young Housewives (Russian: Пода́рок молоды́м хозя́йкам, romanized: Podarok molodym khozyaykam) is a Russian cookbook written and compiled by Elena Ivanovna Molokhovets and usually referred to as \"Molokhovets\" rather than its long title. It was the most successful book of its kind in the 19th and early 20th-century in Russia. Molokhovets revised the book continually between 1861 and 1917, a period of time falling between the emancipation of the serfs and the...",
-    "family": "",
-    "sources": [
-      {
-        "title": "A Gift to Young Housewives",
-        "url": "https://en.wikipedia.org/wiki/A_Gift_to_Young_Housewives"
-      }
-    ]
-  },
-  {
     "id": "vasily-lyovshin",
     "name": "Vasily Lyovshin",
     "cuisine": "Russian",
@@ -425915,7 +425813,7 @@
   {
     "id": "bsissa",
     "name": "Bsissa",
-    "cuisine": "Algerian",
+    "cuisine": "Tunisian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -429470,7 +429368,7 @@
   {
     "id": "cekdirme",
     "name": "Çekdirme",
-    "cuisine": "Turkish",
+    "cuisine": "Turkmen",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -431902,23 +431800,6 @@
       {
         "title": "Cuisine des îles Komandorski",
         "url": "https://fr.wikipedia.org/wiki/Cuisine_des_%C3%AEles_Komandorski"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-des-tatars-de-crimee",
-    "name": "Cuisine des Tatars de Crimée",
-    "cuisine": "Russian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine des Tatars de Crimée est sensiblement la même que les autres types de cuisine tatare. Cependant, les Tatars de Crimée ne consomment pas de viande de cheval et ne boivent pas de koumis. Ils ont également adopté des plats traditionnels ouzbeks lors de leur exil en Asie centrale en 1944. Les samoussas, les lagmans et le riz pilaf sont considérés comme des plats nationaux. Le naan est également couramment consommé.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine des Tatars de Crimée",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_des_Tatars_de_Crim%C3%A9e"
       }
     ]
   },
@@ -439341,7 +439222,7 @@
   {
     "id": "insalata-afgana",
     "name": "Insalata afgana",
-    "cuisine": "Italian",
+    "cuisine": "Afghan",
     "category": "appetizer",
     "score": 4,
     "nameLine": "",
@@ -439794,23 +439675,6 @@
       {
         "title": "Toma (formaggio)",
         "url": "https://it.wikipedia.org/wiki/Toma_(formaggio)"
-      }
-    ]
-  },
-  {
-    "id": "rigo-pastificio",
-    "name": "Rigo (pastificio)",
-    "cuisine": "Italian",
-    "category": "cheese",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Pastificio Rigo, conosciuto anche come Pasta Rigo è uno storico pastificio italiano con sede a Crespano del Grappa. L'azienda attualmente è presieduta da Arrigo Rigo, mentre l'amministratore delegato è Pierangelo Rigo.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Rigo (pastificio)",
-        "url": "https://it.wikipedia.org/wiki/Rigo_(pastificio)"
       }
     ]
   },
@@ -444094,7 +443958,7 @@
   {
     "id": "plettenpudding",
     "name": "Plettenpudding",
-    "cuisine": "German",
+    "cuisine": "French",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -450742,23 +450606,6 @@
     ]
   },
   {
-    "id": "mattilsynet",
-    "name": "Mattilsynet",
-    "cuisine": "Norwegian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Mattilsynet er den norske tilsynsmyndighet for planter, fisk, dyr og næringsmidler. Mattilsynet ble etablert i 2004 etter en sammenslåing av Statens næringsmiddeltilsyn, Statens dyrehelsetilsyn, Statens landbrukstilsyn samt Fiskeridirektoratets sjømatkontroll og 89 kommunale næringsmiddeltilsyn, og er dermed en stor tilsynsmyndighet med svært vidtfavnende ansvarsområder. Mattilsynet forvalter matloven, dyrevelferdsloven, husdyravlsloven, dyrehelsepersonelloven,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Mattilsynet",
-        "url": "https://no.wikipedia.org/wiki/Mattilsynet"
-      }
-    ]
-  },
-  {
     "id": "skillingsbolle",
     "name": "Skillingsbolle",
     "cuisine": "Norwegian",
@@ -455187,7 +455034,7 @@
   {
     "id": "joululimppu",
     "name": "Joululimppu",
-    "cuisine": "Finnish",
+    "cuisine": "Swedish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -456449,23 +456296,6 @@
       {
         "title": "Kysané zelí",
         "url": "https://cs.wikipedia.org/wiki/Kysan%C3%A9_zel%C3%AD"
-      }
-    ]
-  },
-  {
-    "id": "slezska-kuchyne",
-    "name": "Slezská kuchyně",
-    "cuisine": "Czech",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Slezská kuchyně (německy schlesische Küche; slezskoněmecky Schläsche Kiche; polsky kuchnia śląska; slezsky kuchńa ślůnsko) je regionální středoevropská, poměrně bohatá kuchyně, dnes vařená hlavně v Německu (protože původní slezskoněmecké obyvatelstvo bylo po 2. sv. válce vyhnáno na západ), částečně i v části Horního Slezska v dnešním Polsku a také v českém Slezsku (hlavně na Těšínsku). Počátky slezské kuchyně jsou spojeny s kuchyní polskou – odtud také její podobnost s...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Slezská kuchyně",
-        "url": "https://cs.wikipedia.org/wiki/Slezsk%C3%A1_kuchyn%C4%9B"
       }
     ]
   },
@@ -458133,7 +457963,7 @@
   {
     "id": "kvetova-spicka",
     "name": "Květová špička",
-    "cuisine": "Czech",
+    "cuisine": "Brazilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -460895,7 +460725,7 @@
   {
     "id": "cerkes-peyniri",
     "name": "Çerkes peyniri",
-    "cuisine": "Turkish",
+    "cuisine": "Circassian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -461280,23 +461110,6 @@
       {
         "title": "Kahramanmaraş ezmesi",
         "url": "https://tr.wikipedia.org/wiki/Kahramanmara%C5%9F_ezmesi"
-      }
-    ]
-  },
-  {
-    "id": "kurt-mutfag",
-    "name": "Kürt mutfağı",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kürt mutfağı (Kürtçe: چێشتی کوردی Çêştî Kurdî), Kürtler tarafından hazırlanan çok çeşitli yemeklerden oluşur. Kültürel yakınlıklarından dolayı, Kürt mutfağı İran, Türk, Irak, Suriye ve Ermeni mutfaklarına benzemekte ve tipik Batı Asya yemekleri kategorisine girmektedir. Ayrıca Biryanı gibi bazı geleneksel yemekler Hint altkıtasından gelmektedir. Nevruz süresince Kürtler kırsal alanlarda piknik yaparak dolma gibi geleneksel yemekleri tüketirler.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kürt mutfağı",
-        "url": "https://tr.wikipedia.org/wiki/K%C3%BCrt_mutfa%C4%9F%C4%B1"
       }
     ]
   },
@@ -464272,23 +464085,6 @@
       {
         "title": "Kavun reçeli",
         "url": "https://tr.wikipedia.org/wiki/Kavun_re%C3%A7eli"
-      }
-    ]
-  },
-  {
-    "id": "k-br-s-mutfag",
-    "name": "Kıbrıs mutfağı",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kıbrıs mutfağı, Kıbrıs'a özgü yemek pişirme tarzıdır. Kıbrıs mutfağı, Yunan, Türk ve Arap mutfaklarından büyük ölçüde etkilenirken, aynı zamanda İtalyan ve Fransız mutfaklarıyla benzerlikler paylaşmaktadır.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kıbrıs mutfağı",
-        "url": "https://tr.wikipedia.org/wiki/K%C4%B1br%C4%B1s_mutfa%C4%9F%C4%B1"
       }
     ]
   },
@@ -471569,23 +471365,6 @@
     ]
   },
   {
-    "id": "cuisine-basque",
-    "name": "Cuisine basque",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine basque est une cuisine dont les plats sont préparés avec des produits du Pays basque issus de l'océan, des montagnes et de ses vallées. Avec une agriculture traditionnelle faite de petites exploitations, un climat et une géographie propice, le Pays basque dispose d'un large éventail de produits du terroir. La cuisine basque est reconnue en France et en Espagne pour sa qualité et son raffinement. Cependant, des influences gasconnes et béarnaises se font sentir...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine basque",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_basque"
-      }
-    ]
-  },
-  {
     "id": "agour",
     "name": "Agour",
     "cuisine": "French",
@@ -476085,7 +475864,7 @@
   {
     "id": "costrada-de-puentedeume",
     "name": "Costrada de Puentedeume",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
