@@ -207117,23 +207117,6 @@
     ]
   },
   {
-    "id": "billig",
-    "name": "Billig",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un billig en breton, portant de nombreux autres noms en gallo ou en français, est une plaque épaisse circulaire en fonte d'une quarantaine de centimètres de diamètre, utilisée en cuisine bretonne pour faire cuire les crêpes de froment ou de sarrasin, et les galettes (en breton Krampouez). Anciennement chauffée au bois, la plaque est à présent chauffée au gaz ou à l'électricité. Elle s'utilise avec un rozell (petit râteau plat) et un spanell (spatule). La plaque et ses...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Billig",
-        "url": "https://fr.wikipedia.org/wiki/Billig"
-      }
-    ]
-  },
-  {
     "id": "farci-poitevin",
     "name": "Farci poitevin",
     "cuisine": "French",
@@ -209755,23 +209738,6 @@
       {
         "title": "Boucané",
         "url": "https://fr.wikipedia.org/wiki/Boucan%C3%A9"
-      }
-    ]
-  },
-  {
-    "id": "rue-merciere-lyon",
-    "name": "Rue Mercière (Lyon)",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La rue Mercière est une rue du quartier des Cordeliers dans le 2e arrondissement de Lyon, en France.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Rue Mercière (Lyon)",
-        "url": "https://fr.wikipedia.org/wiki/Rue_Merci%C3%A8re_(Lyon)"
       }
     ]
   },
@@ -216538,23 +216504,6 @@
     ]
   },
   {
-    "id": "maison-du-colombier",
-    "name": "Maison du Colombier",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La Maison du Colombier est un hôtel particulier de style médiéval du XVIe siècle avec échauguette, et tour octogonale à toiture en tuile vernissée de Bourgogne, à Beaune en Côte-d'Or (Bourgogne-Franche-Comté). Façade et toiture sont inscrites aux monuments historiques depuis le 17 septembre 1943, et l'échauguette d'angle est inscrite depuis le 29 décembre 1927.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Maison du Colombier",
-        "url": "https://fr.wikipedia.org/wiki/Maison_du_Colombier"
-      }
-    ]
-  },
-  {
     "id": "beurre-a-l-ail",
     "name": "Beurre à l'ail",
     "cuisine": "French",
@@ -217447,23 +217396,6 @@
       {
         "title": "Tuile d'Amiens au chocolat",
         "url": "https://fr.wikipedia.org/wiki/Tuile_d%27Amiens_au_chocolat"
-      }
-    ]
-  },
-  {
-    "id": "maison-des-tanneurs-strasbourg",
-    "name": "Maison des Tanneurs (Strasbourg)",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La Maison des Tanneurs est une maison à colombages alsacienne située dans le quartier de la Petite France à Strasbourg. Érigée en 1572, lors de la Renaissance strasbourgeoise, elle est classée aux monuments historiques depuis le 7 mars 1927. Elle accueille un Winstub alsacien depuis 1949.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Maison des Tanneurs (Strasbourg)",
-        "url": "https://fr.wikipedia.org/wiki/Maison_des_Tanneurs_(Strasbourg)"
       }
     ]
   },
@@ -234332,7 +234264,7 @@
   {
     "id": "arroz-al-curry",
     "name": "Arroz al curry",
-    "cuisine": "Indian",
+    "cuisine": "South Indian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -315045,23 +314977,6 @@
     ]
   },
   {
-    "id": "denominazione-di-origine-controllata-e-garantita",
-    "name": "Denominazione di origine controllata e garantita",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La denominazione di origine controllata e garantita, nota con la sigla DOCG, è un marchio italiano che indica al consumatore l'origine geografica di un vino. Il nome della DOCG è indicato obbligatoriamente in etichetta e consiste, o semplicemente nel nome geografico di una zona viticola (ad esempio Barolo, comune in provincia di Cuneo o Carmignano, comune in Provincia di Prato), o nella combinazione del nome storico di un prodotto e della relativa zona di produzione (ad...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Denominazione di origine controllata e garantita",
-        "url": "https://it.wikipedia.org/wiki/Denominazione_di_origine_controllata_e_garantita"
-      }
-    ]
-  },
-  {
     "id": "marsala-vino",
     "name": "Marsala (vino)",
     "cuisine": "Italian",
@@ -318849,23 +318764,6 @@
       {
         "title": "Mortadella di Campotosto",
         "url": "https://it.wikipedia.org/wiki/Mortadella_di_Campotosto"
-      }
-    ]
-  },
-  {
-    "id": "indicazione-geografica-tipica",
-    "name": "Indicazione geografica tipica",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "L'indicazione geografica tipica (IGT) è la terza delle cinque classificazioni dei vini recepite in Italia; indica vini prodotti in aree generalmente ampie, ma secondo dei requisiti specificati nei vari disciplinari.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Indicazione geografica tipica",
-        "url": "https://it.wikipedia.org/wiki/Indicazione_geografica_tipica"
       }
     ]
   },
@@ -329273,23 +329171,6 @@
     ]
   },
   {
-    "id": "pera-martin-sec",
-    "name": "Pera Martin Sec",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La pera Martin Sec è un'antica cultivar di pera parte dell'Arca del Gusto di Slow food e prodotto tradizionale piemontese (P.A.T.), segnalata tra le \"Pere tradizionali cuneesi adatte alla cottura\".",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pera Martin Sec",
-        "url": "https://it.wikipedia.org/wiki/Pera_Martin_Sec"
-      }
-    ]
-  },
-  {
     "id": "caci-figurati",
     "name": "Caci figurati",
     "cuisine": "Italian",
@@ -332475,23 +332356,6 @@
       {
         "title": "Fagiolo Gialét",
         "url": "https://it.wikipedia.org/wiki/Fagiolo_Gial%C3%A9t"
-      }
-    ]
-  },
-  {
-    "id": "pera-madernassa",
-    "name": "Pera madernassa",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La madernassa (anche madarnassa, o maderna) è una varietà di pera da cuocere, originaria del Piemonte, nella zona del Roero.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pera madernassa",
-        "url": "https://it.wikipedia.org/wiki/Pera_madernassa"
       }
     ]
   },
@@ -335972,23 +335836,6 @@
       {
         "title": "Grand cru (food and drink)",
         "url": "https://en.wikipedia.org/wiki/Grand_cru_(food_and_drink)"
-      }
-    ]
-  },
-  {
-    "id": "procyanidin-b5",
-    "name": "Procyanidin B5",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Procyanidin B5 is a B type proanthocyanidin. Procyanidin B5 is an epicatechin-(4β → 6)-epicatechin dimer.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Procyanidin B5",
-        "url": "https://en.wikipedia.org/wiki/Procyanidin_B5"
       }
     ]
   },
@@ -339722,23 +339569,6 @@
     ]
   },
   {
-    "id": "tav-hayosher",
-    "name": "Tav HaYosher",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tav HaYosher",
-        "url": "https://en.wikipedia.org/wiki/Tav_HaYosher"
-      }
-    ]
-  },
-  {
     "id": "tza-ar-ba-alei-chayim",
     "name": "Tza'ar ba'alei chayim",
     "cuisine": "Jewish",
@@ -340687,23 +340517,6 @@
       {
         "title": "Idol sa Kusina",
         "url": "https://en.wikipedia.org/wiki/Idol_sa_Kusina"
-      }
-    ]
-  },
-  {
-    "id": "legarda-ancestral-house",
-    "name": "Legarda Ancestral House",
-    "cuisine": "Philippine",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Legarda Ancestral House, or Legarda Mansion, is the home of Dr. Alejandro Legarda and Doña Ramona Hernandez. It is a historic house located in San Miguel, Manila, Philippines. It was one of the first Art Deco houses in Metro Manila built in 1937. In 2001, the house was converted into a restaurant called La Cocina de Tita Moning (lit. \"The kitchen of Tita Moning\", \"Tita Moning\" being the nickname of Doña Ramona Hernandez) as an adaptive reuse for the heritage...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Legarda Ancestral House",
-        "url": "https://en.wikipedia.org/wiki/Legarda_Ancestral_House"
       }
     ]
   },
@@ -341830,23 +341643,6 @@
     ]
   },
   {
-    "id": "goldener-adler",
-    "name": "Goldener Adler",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Goldener Adler is a traditional inn located in the historic center of Innsbruck city, Tyrol, Austria. Since its foundation in 1390, many drivers and merchants who were looking for rest and shelter on their journeys between Italy and Germany were welcome.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Goldener Adler",
-        "url": "https://en.wikipedia.org/wiki/Goldener_Adler"
-      }
-    ]
-  },
-  {
     "id": "schremser",
     "name": "Schremser",
     "cuisine": "Austrian",
@@ -342319,23 +342115,6 @@
       {
         "title": "Rejuvenation of dai pai dong",
         "url": "https://en.wikipedia.org/wiki/Rejuvenation_of_dai_pai_dong"
-      }
-    ]
-  },
-  {
-    "id": "tin-hau-food-square",
-    "name": "Tin Hau Food Square",
-    "cuisine": "Cantonese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Tin Hau Food Square is a new food colony that has sprung up in recent years in Hong Kong. As the name implies, it is located between Tin Hau station and Fortress Hill station, on Electric Road, Wing Hing Street and Tsing Fung Street. There are around 150 restaurants in the square serving many different styles of cuisine, including Chinese, Western, Thai, Japanese, and Korean.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tin Hau Food Square",
-        "url": "https://en.wikipedia.org/wiki/Tin_Hau_Food_Square"
       }
     ]
   },
@@ -346770,23 +346549,6 @@
       {
         "title": "Gâteau-semelle",
         "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau-semelle"
-      }
-    ]
-  },
-  {
-    "id": "poelon",
-    "name": "Poêlon",
-    "cuisine": "French",
-    "category": "dessert",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le poêlon est un ustensile de cuisine. Il est en terre ou en cuivre en général étamé pour la confiserie et peut ressembler à une russe au fond demi sphérique comme le wok oriental. Désigne également une casserole à manche dans le Nord de la France et en Belgique. Le poêlon est caractérisé par son fond épais, capable de faire mijoter sans brûler le contenu. Son manche est, le plus souvent, creux. En confiserie, le poêlon est utilisé pour la fabrication de sirop, de sucre...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Poêlon",
-        "url": "https://fr.wikipedia.org/wiki/Po%C3%AAlon"
       }
     ]
   },
@@ -352885,23 +352647,6 @@
     ]
   },
   {
-    "id": "dornajo",
-    "name": "Dornajo",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Dornajo se llama a varios recipientes de diferente tamaño, material y uso, desde una artesa de madera, piedra u obra de alfarería para dar de comer a los animales, hasta una vasija similar a una olla de barro o un lebrillo.​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dornajo",
-        "url": "https://es.wikipedia.org/wiki/Dornajo"
-      }
-    ]
-  },
-  {
     "id": "morcilla-dulce-de-soria",
     "name": "Morcilla dulce de Soria",
     "cuisine": "Spanish",
@@ -353306,40 +353051,6 @@
       {
         "title": "Encella",
         "url": "https://es.wikipedia.org/wiki/Encella"
-      }
-    ]
-  },
-  {
-    "id": "quesera",
-    "name": "Quesera",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El término quesera alude a un recipiente cerámico para el queso y también el lugar en donde se fabrican quesos y la industria correspondiente.​​ De variada tipología y morfología, la quesera pudo tener su origen en el uso como molde o contenedor para la fabricación y conservación de derivados lácteos.​ A lo largo de los siglos se ha fabricado en barro, madera, mimbre u otros materiales. Puede ir acompañada de un plato y en muchos casos presenta un cuerpo acampanado o...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Quesera",
-        "url": "https://es.wikipedia.org/wiki/Quesera"
-      }
-    ]
-  },
-  {
-    "id": "olla-castanera",
-    "name": "Olla castañera",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Olla castañera, calboche, calbochero,​​ y asador de castañas son términos comunes para nombrar una olla o puchero de barro para asar castañas.​ Como otros muchos objetos de la alfarería de la cocina tradicional, ha desaparecido del mobiliario de cocina del siglo xxi,​ siendo ocasionalmente sustituido por papel de aluminio y, para grandes cantidades de frutos, por los modernos asadores de castañas eléctricos.​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Olla castañera",
-        "url": "https://es.wikipedia.org/wiki/Olla_casta%C3%B1era"
       }
     ]
   },
@@ -360850,23 +360561,6 @@
     ]
   },
   {
-    "id": "kasestra-e-schleswig-holstein",
-    "name": "Käsestraße Schleswig-Holstein",
-    "cuisine": "German",
-    "category": "cheese",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Die Käsestraße ist eine Ferienstraße, die die käseproduzierenden Betriebe in Schleswig-Holstein als Reiseroute verbindet. Da die Betriebe über das ganze Land verteilt sind, geht die Käsestraße auf einer Länge von rund 500 Kilometer einmal rund um Schleswig-Holstein. Die erste Präsentation der Käsestraße erfolgte im Juli 1999. Anfang 2000 wurde der Verein „Käsestraße Schleswig-Holstein“ gegründet. Durch Burchard Bösche wurde auch ein Buch über die Idee und Gründung der...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Käsestraße Schleswig-Holstein",
-        "url": "https://de.wikipedia.org/wiki/K%C3%A4sestra%C3%9Fe_Schleswig-Holstein"
-      }
-    ]
-  },
-  {
     "id": "tirosalata",
     "name": "Tirosalata",
     "cuisine": "Greek",
@@ -360931,23 +360625,6 @@
       {
         "title": "Rügener Badejunge",
         "url": "https://de.wikipedia.org/wiki/R%C3%BCgener_Badejunge"
-      }
-    ]
-  },
-  {
-    "id": "kasestra-e-bregenzerwald",
-    "name": "Käsestraße Bregenzerwald",
-    "cuisine": "German",
-    "category": "cheese",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Die Käsestraße Bregenzerwald (Eigenschreibweise: KäseStrasse Bregenzerwald) ist ein Zusammenschluss von Herstellern und Vermarktern von Käse und anderen lokalen Spezialitäten im Bregenzerwald, Vorarlberg (Österreich). Das Ziel der Käsestraße es, die kleinstrukturierte Landwirtschaft im Bregenzerwald zu erhalten, die Vernetzung der Hersteller untereinander zu stärken und den Bregenzerwald als Genussregion zu vermarkten.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Käsestraße Bregenzerwald",
-        "url": "https://de.wikipedia.org/wiki/K%C3%A4sestra%C3%9Fe_Bregenzerwald"
       }
     ]
   },
@@ -368044,23 +367721,6 @@
     ]
   },
   {
-    "id": "hakata-gensuke",
-    "name": "Hakata Gensuke",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Hakata Gensuke is a Japanese ramen restaurant franchise headquartered in Melbourne, Australia. It is a subsidiary of the Japanese ramen brand Ikkousha and is owned by the restaurateur and chef Kousuke Yoshimura.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Hakata Gensuke",
-        "url": "https://en.wikipedia.org/wiki/Hakata_Gensuke"
-      }
-    ]
-  },
-  {
     "id": "nine-japanese-bistro",
     "name": "Nine Japanese Bistro",
     "cuisine": "Japanese",
@@ -369081,23 +368741,6 @@
     ]
   },
   {
-    "id": "alphonso-mango",
-    "name": "Alphonso mango",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Alphonso mango is a named mango cultivar that originates from India. In the UK in 2012, it was considered one of the most prized mangoes, known for its saffron-coloured flesh and culinary uses in various dishes and desserts.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Alphonso mango",
-        "url": "https://en.wikipedia.org/wiki/Alphonso_mango"
-      }
-    ]
-  },
-  {
     "id": "behram-contractor",
     "name": "Behram Contractor",
     "cuisine": "Indian",
@@ -369332,23 +368975,6 @@
       {
         "title": "Ambemohar rice",
         "url": "https://en.wikipedia.org/wiki/Ambemohar_rice"
-      }
-    ]
-  },
-  {
-    "id": "banganapalle-mango",
-    "name": "Banganapalle (mango)",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Banganapalle mangoes (also known as Benishan and Bernisha) is a mango variety produced in Banganapalle of Nandyal District in the Indian state of Andhra Pradesh and state fruit of Andhra. It alone occupies 70% percent of total mango cultivable area of the state and was first introduced by the farmers of Banaganapalli. It was registered as one of the geographical indication from Andhra Pradesh on 3 May 2017, under horticultural products by Geographical Indication Registry....",
-    "family": "",
-    "sources": [
-      {
-        "title": "Banganapalle (mango)",
-        "url": "https://en.wikipedia.org/wiki/Banganapalle_(mango)"
       }
     ]
   },
@@ -369744,23 +369370,6 @@
     ]
   },
   {
-    "id": "lakshmanbhog",
-    "name": "Lakshmanbhog",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Lakshmanbhog is a mango with very sweet taste, which is grown and harvested in the Indian state of West Bengal. Since 2008, the term Malda Laxman Bhog Mango is a registered geographical indication referring to the product—the Laxmanbhog mango—produced within Malda district. Apart from West Bengal, this mango is cultivated in Bihar and the neighboring country of Bangladesh. Mangoes are almost fibreless and agreeable in flavor; attractive orange yellow in color and very...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Lakshmanbhog",
-        "url": "https://en.wikipedia.org/wiki/Lakshmanbhog"
-      }
-    ]
-  },
-  {
     "id": "rasoi-show",
     "name": "Rasoi Show",
     "cuisine": "Indian",
@@ -370012,40 +369621,6 @@
       {
         "title": "Naga Mircha",
         "url": "https://en.wikipedia.org/wiki/Naga_Mircha"
-      }
-    ]
-  },
-  {
-    "id": "nanjanagud-banana",
-    "name": "Nanjanagud banana",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Nanjangud banana (Nanjanagudu rasabale) is a variety of banana from Nanjangud, Mysore district, Karnataka, India. This fruit has a unique taste and aroma, and is locally popular. It has been given Geographical Indication Tag Number 29.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Nanjanagud banana",
-        "url": "https://en.wikipedia.org/wiki/Nanjanagud_banana"
-      }
-    ]
-  },
-  {
-    "id": "kamalapur-red-banana",
-    "name": "Kamalapur Red Banana",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kamalapur Red Banana is a special variety of Red banana which is exclusively grown in the valley of Kamalapur village and its surrounding areas in Kalaburagi district of Karnataka, India. It is known as a \"rich man's fruit\" as it is marketed at a higher price compared to other varieties of banana due to greater inputs in farming with fertilizer (compost, in particular in large quantity), water, and workforce. While its skin is red coloured, the pulp is creamy in colour...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kamalapur Red Banana",
-        "url": "https://en.wikipedia.org/wiki/Kamalapur_Red_Banana"
       }
     ]
   },
@@ -370352,40 +369927,6 @@
       {
         "title": "Richa Hingle",
         "url": "https://en.wikipedia.org/wiki/Richa_Hingle"
-      }
-    ]
-  },
-  {
-    "id": "sirumalai-hill-banana",
-    "name": "Sirumalai Hill Banana",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Sirumalai Hill Banana is a type of banana grown in the Sirumalai region in the Palani Hills of the Western Ghats in the Indian state of Tamil Nadu. It was declared as a geographical indication in 2008–09.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Sirumalai Hill Banana",
-        "url": "https://en.wikipedia.org/wiki/Sirumalai_Hill_Banana"
-      }
-    ]
-  },
-  {
-    "id": "virupakshi-hill-banana",
-    "name": "Virupakshi Hill Banana",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Virupakshi Hill Banana is a type of banana grown in the Virupakshi region in the Palani Hills of Western Ghats in the Indian state of Tamil Nadu. It was declared as a Geographical indication in 2008–09.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Virupakshi Hill Banana",
-        "url": "https://en.wikipedia.org/wiki/Virupakshi_Hill_Banana"
       }
     ]
   },
@@ -371831,23 +371372,6 @@
       {
         "title": "Ito-Balmond Serpentine Pavilion",
         "url": "https://en.wikipedia.org/wiki/Ito-Balmond_Serpentine_Pavilion"
-      }
-    ]
-  },
-  {
-    "id": "villa-bethania",
-    "name": "Villa Bethania",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Villa Bethania was constructed in the French village of Rennes-le-Château between 1901 and 1905 as part of the former estate of the Abbé Bérenger Saunière, in the name of his maidservant Marie Dénarnaud.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Villa Bethania",
-        "url": "https://en.wikipedia.org/wiki/Villa_Bethania"
       }
     ]
   },
@@ -375584,23 +375108,6 @@
       {
         "title": "Clärchen's Ballroom",
         "url": "https://en.wikipedia.org/wiki/Cl%C3%A4rchen%27s_Ballroom"
-      }
-    ]
-  },
-  {
-    "id": "zum-schwan",
-    "name": "Zum Schwan",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Zum Schwan is one of the oldest inns in Saxony, founded in 1458 and located in the historic city center of Oschatz, Germany.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Zum Schwan",
-        "url": "https://en.wikipedia.org/wiki/Zum_Schwan"
       }
     ]
   },
@@ -384134,23 +383641,6 @@
     ]
   },
   {
-    "id": "kojibiose",
-    "name": "Kojibiose",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le kojibiose est un diholoside constitué de deux unités de glucose reliées par une liaison osidique α(1→2). Le kojibiose est présent dans les extraits de koji d'où il tire son nom. On en trouve aussi dans le saké, le miel et la membrane du Streptococcus faecalis. Le kojibiose a été la première fois découvert dans le saké en 1953. On obtient le kojibiose dans les résidus de la saccharification de l'amidon par l'action de l'enzyme glucosidase transglucolisation.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kojibiose",
-        "url": "https://fr.wikipedia.org/wiki/Kojibiose"
-      }
-    ]
-  },
-  {
     "id": "unagidon",
     "name": "Unagidon",
     "cuisine": "Japanese",
@@ -384266,23 +383756,6 @@
       {
         "title": "Steak Salisbury",
         "url": "https://fr.wikipedia.org/wiki/Steak_Salisbury"
-      }
-    ]
-  },
-  {
-    "id": "acide-kojique",
-    "name": "Acide kojique",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "L'acide kojique ou la 5-hydroxy-2-(hydroxyméthyl)-4-pyrone, de formule C6H6O4 est un agent de chélation (ligand) produit naturellement par plusieurs espèces de champignons (Fungi), spécialement Aspergillus oryzae dont le nom vernaculaire japonais est kōji-kin (麹菌). L'acide kojique est un sous-produit du processus de fermentation du malt de riz, utilisé pour fabriquer le saké, la bière de riz japonaise. C'est un inhibiteur modéré de la formation de pigment dans les tissus...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Acide kojique",
-        "url": "https://fr.wikipedia.org/wiki/Acide_kojique"
       }
     ]
   },
@@ -390400,23 +389873,6 @@
       {
         "title": "Bun (papas fritas)",
         "url": "https://es.wikipedia.org/wiki/Bun_(papas_fritas)"
-      }
-    ]
-  },
-  {
-    "id": "la-trastienda-club",
-    "name": "La Trastienda Club",
-    "cuisine": "Argentine",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La Trastienda es un local estilo café-concert en donde se realizan eventos artísticos, especialmente recitales musicales. Se encuentra en la calle Balcarce 460, en el barrio de Monserrat, ciudad de Buenos Aires, Argentina.",
-    "family": "",
-    "sources": [
-      {
-        "title": "La Trastienda Club",
-        "url": "https://es.wikipedia.org/wiki/La_Trastienda_Club"
       }
     ]
   },
@@ -400971,23 +400427,6 @@
     ]
   },
   {
-    "id": "karntner-brillenschaf",
-    "name": "Kärntner Brillenschaf",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Das Kärntner Brillenschaf, früher auch Seeländer Rasse oder auch Seeländerschaf genannt, ist eine seit dem 18. Jahrhundert bekannte Haustierrasse aus Slowenien (ehemals Kaisertum Österreich). Seinen Namen hat es von den schwarz gefärbten Ringen um die Augen. Des Weiteren sind auch die Ohren von den Spitzen her schwarz gefärbt. Die Schafrasse wird in Österreich, Deutschland, Slowenien – dort unter dem Rassenamen „Jezersko-solčavska ovca“ – und Italien gezüchtet. Das...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kärntner Brillenschaf",
-        "url": "https://de.wikipedia.org/wiki/K%C3%A4rntner_Brillenschaf"
-      }
-    ]
-  },
-  {
     "id": "vinschgauer",
     "name": "Vinschgauer",
     "cuisine": "Austrian",
@@ -401770,23 +401209,6 @@
     ]
   },
   {
-    "id": "alpines-steinschaf",
-    "name": "Alpines Steinschaf",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Das Alpine Steinschaf ist eine der ältesten Schafrassen überhaupt und bildet die historische Ausgangsrasse der Schafzucht in den Ostalpen. Es ist genetisch verwandt mit dem jungsteinzeitlichen Torfschaf. Mit dem Montafoner, dem Krainer und dem Tiroler Steinschaf gibt es neben dem Alpinen Steinschaf drei weitere eigenständige Rassen. Steinschafe sind hervorragend an Gelände und Klima des Hochgebirges angepasst. Farbe und Zeichnung des Alpinen Steinschafs sind recht...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Alpines Steinschaf",
-        "url": "https://de.wikipedia.org/wiki/Alpines_Steinschaf"
-      }
-    ]
-  },
-  {
     "id": "wachauer-laberl",
     "name": "Wachauer Laberl",
     "cuisine": "Austrian",
@@ -402042,23 +401464,6 @@
     ]
   },
   {
-    "id": "hirschbirne",
-    "name": "Hirschbirne",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Die Hirschbirne ist eine alte steirische Sorte der Birne, deren aktuelles Verbreitungsgebiet sich noch weitgehend mit dem historischen deckt. Dieses liegt in der Oststeiermark mit dem Schwerpunkt Pöllauer Tal.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Hirschbirne",
-        "url": "https://de.wikipedia.org/wiki/Hirschbirne"
-      }
-    ]
-  },
-  {
     "id": "steirerkase",
     "name": "Steirerkäse",
     "cuisine": "Austrian",
@@ -402089,23 +401494,6 @@
       {
         "title": "Räßkäse",
         "url": "https://de.wikipedia.org/wiki/R%C3%A4%C3%9Fk%C3%A4se"
-      }
-    ]
-  },
-  {
-    "id": "tiroler-bergschaf",
-    "name": "Tiroler Bergschaf",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Das Tiroler Bergschaf ist eine Hausschafrasse, die in den Tiroler Alpen gehalten wird. Die Rasse geht auf das Steinschaf und vor allem auf das norditalienische Bergamaskerschaf zurück. Seit den 1930er Jahren ist es eine einheitliche Rasse. Das Tiroler Bergschaf war seinerseits der Ausgang für die Züchtung des Braunen Bergschafs.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tiroler Bergschaf",
-        "url": "https://de.wikipedia.org/wiki/Tiroler_Bergschaf"
       }
     ]
   },
@@ -406742,57 +406130,6 @@
     ]
   },
   {
-    "id": "blowin",
-    "name": "BLOWIN'",
-    "cuisine": "Japanese",
-    "category": "dessert",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "「BLOWIN'」（ブローウィン）は、日本の音楽ユニット・B'zの楽曲。1992年5月27日にBMGルームスより10作目のシングルとして発売された。",
-    "family": "",
-    "sources": [
-      {
-        "title": "BLOWIN'",
-        "url": "https://ja.wikipedia.org/wiki/BLOWIN%27"
-      }
-    ]
-  },
-  {
-    "id": "88-love-story",
-    "name": "'88〜Love Story",
-    "cuisine": "Japanese",
-    "category": "dessert",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "「'88〜Love Story」（エイティエイト ラブ ストーリー）は、日本の音楽ユニットB'zの松本孝弘の楽曲。1991年9月25日にリリースした1作目のシングルとしてメルダックから発売された。",
-    "family": "",
-    "sources": [
-      {
-        "title": "'88〜Love Story",
-        "url": "https://ja.wikipedia.org/wiki/%2788%E3%80%9CLove_Story"
-      }
-    ]
-  },
-  {
-    "id": "body-and-soul",
-    "name": "Body & Soul",
-    "cuisine": "Japanese",
-    "category": "dessert",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "「Body & Soul」（ボディ・アンド・ソウル）は、日本の女性歌手グループ、SPEEDのデビューシングル 。",
-    "family": "",
-    "sources": [
-      {
-        "title": "Body & Soul",
-        "url": "https://ja.wikipedia.org/wiki/Body_%26_Soul"
-      }
-    ]
-  },
-  {
     "id": "soyjoy",
     "name": "SOYJOY",
     "cuisine": "Japanese",
@@ -406823,40 +406160,6 @@
       {
         "title": "Inゼリー",
         "url": "https://ja.wikipedia.org/wiki/In%E3%82%BC%E3%83%AA%E3%83%BC"
-      }
-    ]
-  },
-  {
-    "id": "lol",
-    "name": "LOL!",
-    "cuisine": "Japanese",
-    "category": "dessert",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "「LOL!」（エル・オー・エル）は日本のポップ歌手・黒木メイサの楽曲である。彼女の3枚目のシングルとして、2010年10月6日にgr8!recordsより発売された。カミカオルにより作詞され、JUNEによって作曲された本作は、音楽的にはダンスミュージックとされる。また、黒木がラップに初挑戦している。",
-    "family": "",
-    "sources": [
-      {
-        "title": "LOL!",
-        "url": "https://ja.wikipedia.org/wiki/LOL!"
-      }
-    ]
-  },
-  {
-    "id": "one-more-drama",
-    "name": "One More Drama",
-    "cuisine": "Japanese",
-    "category": "dessert",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "「One More Drama」（ワン・モア・ドラマ）は、日本のポップ歌手黒木メイサの楽曲である。彼女の4枚目のシングルとして2011年4月13日にgr8!recordsから発売された。この歌はカミカオル、JUNEによって書かれ、Jeff Miyaharaによってプロデュースされた。エレクトロを下地にフラメンコ音楽、R&Bの要素を含む。 「One More Drama」は批評家から肯定的な評価を受けた。久保茂昭が監督を務めたミュージック・ビデオでは黒木が青いボディースーツに身を包み、ダンスを披露している。",
-    "family": "",
-    "sources": [
-      {
-        "title": "One More Drama",
-        "url": "https://ja.wikipedia.org/wiki/One_More_Drama"
       }
     ]
   },
@@ -407458,23 +406761,6 @@
     ]
   },
   {
-    "id": "liquor-and-gaming-nsw",
-    "name": "Liquor & Gaming NSW",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Liquor & Gaming NSW is an agency of the Government of New South Wales, that is part of the Customer Service cluster. Liquor and Gaming NSW is responsible for the development, implementation and integrity of the regulatory framework for liquor sales, licensed clubs, gaming activities and casino regulation in the state of New South Wales, Australia. The agency reports to the Minister for Customer Service and Digital Government. Liquor and Gaming NSW also provides...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Liquor & Gaming NSW",
-        "url": "https://en.wikipedia.org/wiki/Liquor_%26_Gaming_NSW"
-      }
-    ]
-  },
-  {
     "id": "goon-of-fortune",
     "name": "Goon of Fortune",
     "cuisine": "Australian",
@@ -407505,23 +406791,6 @@
       {
         "title": "FADS Fun Sticks",
         "url": "https://en.wikipedia.org/wiki/FADS_Fun_Sticks"
-      }
-    ]
-  },
-  {
-    "id": "western-australian-alcohol-and-drug-authority",
-    "name": "Western Australian Alcohol and Drug Authority",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Western Australian Alcohol and Drug Authority is a Western Australian authority that commenced operation on 1 January 1974. The authority was established under the Western Australian Alcohol and Drug Authority Act 1974 for the treatment, management, care and rehabilitation of people suffering from alcohol and drug abuse in Western Australia. The authority has undertaken research and provided educational facilities directed at alcohol and drug abuse. Various members of...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Western Australian Alcohol and Drug Authority",
-        "url": "https://en.wikipedia.org/wiki/Western_Australian_Alcohol_and_Drug_Authority"
       }
     ]
   },
@@ -408892,23 +408161,6 @@
     ]
   },
   {
-    "id": "le-quartier-francais",
-    "name": "Le Quartier Français",
-    "cuisine": "South African",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le Quartier Français is a South African tourist complex located in the heart of Franschhoek village (Cape Winelands District Municipality, Western Cape). It includes a romantic boutique hotel and cottage, two restaurants - Protégé, a casual fine-dining-style eatery, and fine-dining establishment Épice, Everard Read Franschhoek Art Gallery, and the Great Heart Wine Boutique.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Le Quartier Français",
-        "url": "https://en.wikipedia.org/wiki/Le_Quartier_Fran%C3%A7ais"
-      }
-    ]
-  },
-  {
     "id": "cook-and-enjoy-it",
     "name": "Cook and Enjoy It",
     "cuisine": "South African",
@@ -408956,23 +408208,6 @@
       {
         "title": "Tot System",
         "url": "https://en.wikipedia.org/wiki/Tot_System"
-      }
-    ]
-  },
-  {
-    "id": "cafe-caprice",
-    "name": "Café Caprice",
-    "cuisine": "South African",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Café Caprice is a beach bar and restaurant located on Camps Bay Beach in Camps Bay, Cape Town, South Africa overlooking the Atlantic Ocean. The café is noted for its cocktails and for the celebrities that frequent it. South African rugby player and restaurateur, James Small, was an owner and founder of the club. On 17 April 2017 the café was the scene of a shooting that injured two people. The shooting was related to an organised crime turf war between competing bouncer...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Café Caprice",
-        "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Caprice"
       }
     ]
   },
@@ -409313,23 +408548,6 @@
       {
         "title": "Lin Heung Tea House",
         "url": "https://en.wikipedia.org/wiki/Lin_Heung_Tea_House"
-      }
-    ]
-  },
-  {
-    "id": "upstairs-cafes-in-hong-kong",
-    "name": "Upstairs cafés in Hong Kong",
-    "cuisine": "Hong Kong",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Upstairs cafés (Chinese: 樓上cafe) are cafés in Hong Kong that are located above street level. They became popular in the early 2000s and are mainly located in the upper floors of old commercial and mixed residential/commercial buildings in districts such as Mong Kok, Tsim Sha Tsui and Causeway Bay. Hong Kong’s dining guide websites such as OpenRice have a dedicated classification for these types of catering outlets. Most of them have themed decorations such as pets, teddy...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Upstairs cafés in Hong Kong",
-        "url": "https://en.wikipedia.org/wiki/Upstairs_caf%C3%A9s_in_Hong_Kong"
       }
     ]
   },
@@ -431973,23 +431191,6 @@
       {
         "title": "Maredsous (bier)",
         "url": "https://nl.wikipedia.org/wiki/Maredsous_(bier)"
-      }
-    ]
-  },
-  {
-    "id": "vlaams-centrum-voor-agro-en-visserijmarketing",
-    "name": "Vlaams Centrum voor Agro- en Visserijmarketing",
-    "cuisine": "Belgian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Het Vlaams Centrum voor Agro- en Visserijmarketing vzw (VLAM) is een extern verzelfstandigd agentschap (EVA) van het beleidsdomein Werk, Economie, Wetenschap, Innovatie, Landbouw en Sociale Economie van de Vlaamse overheid. VLAM werd opgericht in 1994 en is gevestigd in Brussel. De organisatie voert marketingcampagnes, marktonderzoek en exportondersteuning uit voor de Vlaamse agro- en visserijsector. VLAM ontvangt zijn inkomsten van de Vlaamse overheid, agrarische...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Vlaams Centrum voor Agro- en Visserijmarketing",
-        "url": "https://nl.wikipedia.org/wiki/Vlaams_Centrum_voor_Agro-_en_Visserijmarketing"
       }
     ]
   },
@@ -458501,23 +457702,6 @@
     ]
   },
   {
-    "id": "fachwerkhaus-auf-den-bergen-11-radebeul",
-    "name": "Fachwerkhaus Auf den Bergen 11 (Radebeul)",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Das Fachwerkhaus Auf den Bergen 11 ist ein unter Denkmalschutz stehendes, ehemaliges Nebengebäude der Goldschmidtvilla (Auf den Bergen 9) im Stadtteil Niederlößnitz der sächsischen Stadt Radebeul. Die derzeitigen Eigentümer, eine Winzerfamilie, betreiben dort die Besenwirtschaft Jägerhof im Paradies, benannt nach dem nahegelegenen ehemaligen Gasthaus „Zum Jägerhof“ sowie dem oberhalb gelegenen Weinberg Paradies. Haus und Grundstück liegen in der Weinbaulage Radebeuler...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Fachwerkhaus Auf den Bergen 11 (Radebeul)",
-        "url": "https://de.wikipedia.org/wiki/Fachwerkhaus_Auf_den_Bergen_11_(Radebeul)"
-      }
-    ]
-  },
-  {
     "id": "sunflower-seed",
     "name": "Sunflower seed",
     "cuisine": "Native American",
@@ -458926,23 +458110,6 @@
       {
         "title": "Florida arrowroot",
         "url": "https://en.wikipedia.org/wiki/Florida_arrowroot"
-      }
-    ]
-  },
-  {
-    "id": "the-dutch-house-brookline-massachusetts",
-    "name": "The Dutch House (Brookline, Massachusetts)",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Dutch House is a historic multi-unit residential building at 20 Netherlands Road in Brookline, Massachusetts. This four-story brick building was originally built as an exhibition hall at the 1893 World's Fair in Chicago, where it served as the Dutch Cocoa House. It is a close copy of the Franeker City Hall in Franeker, Netherlands. The door frame, embellished with stone animals, is a replica of the Enkhuizen Orphanage. The building's interior is highly ornate, with...",
-    "family": "",
-    "sources": [
-      {
-        "title": "The Dutch House (Brookline, Massachusetts)",
-        "url": "https://en.wikipedia.org/wiki/The_Dutch_House_(Brookline,_Massachusetts)"
       }
     ]
   },
