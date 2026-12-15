@@ -21307,7 +21307,7 @@
   {
     "id": "chicken-pastel",
     "name": "Chicken pastel",
-    "cuisine": "Filipino",
+    "cuisine": "Philippine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -24723,7 +24723,7 @@
   {
     "id": "jolbhora-sandesh",
     "name": "Jolbhora Sandesh",
-    "cuisine": "Indian",
+    "cuisine": "Bengali",
     "category": "dessert",
     "score": 4,
     "nameLine": "Bengali jol, water, and bhora, filled, for the liquid centre.",
@@ -28020,7 +28020,7 @@
   {
     "id": "gateau-a-la-broche",
     "name": "Gâteau à la broche",
-    "cuisine": "French",
+    "cuisine": "Lithuanian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -32525,7 +32525,7 @@
   {
     "id": "dum-aloo",
     "name": "Dum aloo",
-    "cuisine": "Indian",
+    "cuisine": "Kashmiri",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Dum means steam-cooked or slow-cooked, and aloo means potato.",
@@ -35883,7 +35883,7 @@
   {
     "id": "brengkes",
     "name": "Brengkes",
-    "cuisine": "Indonesian",
+    "cuisine": "Javanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -42811,7 +42811,7 @@
   {
     "id": "pasta-ca-nunnata",
     "name": "pasta ca nunnata",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -42828,7 +42828,7 @@
   {
     "id": "pasta-chi-vrocculi-arriminati",
     "name": "pasta chi vrocculi arriminati",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -42964,7 +42964,7 @@
   {
     "id": "spaghetti-alla-carrettiera",
     "name": "spaghetti alla carrettiera",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -47560,7 +47560,7 @@
   {
     "id": "fazuelos",
     "name": "Fazuelos",
-    "cuisine": "Jewish",
+    "cuisine": "Sephardic Jewish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -54766,7 +54766,7 @@
   {
     "id": "coconut-toffee",
     "name": "Coconut toffee",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -55089,7 +55089,7 @@
   {
     "id": "lokot-lokot",
     "name": "Lokot-lokot",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -67657,7 +67657,7 @@
   {
     "id": "throdkin",
     "name": "Throdkin",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -80114,7 +80114,7 @@
   {
     "id": "meat-and-potato-pie",
     "name": "Meat and potato pie",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -81136,7 +81136,7 @@
   {
     "id": "beef-ball",
     "name": "Beef ball",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -81303,7 +81303,7 @@
   {
     "id": "pork-ball",
     "name": "Pork ball",
-    "cuisine": "Chinese",
+    "cuisine": "Taiwanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -83421,7 +83421,7 @@
   {
     "id": "chewette",
     "name": "Chewette",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "The origin of the name is unclear.",
@@ -88190,7 +88190,7 @@
   {
     "id": "pasty-barm",
     "name": "Pasty barm",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "sandwich",
     "score": 4,
     "nameLine": "",
@@ -93637,7 +93637,7 @@
   {
     "id": "crappit-heid",
     "name": "Crappit heid",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -110006,7 +110006,7 @@
   {
     "id": "baked-pork-chop-rice",
     "name": "Baked pork chop rice",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -113327,7 +113327,7 @@
   {
     "id": "sucket",
     "name": "Sucket",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "Related to succade, a kind of dried fruit.",
@@ -117573,7 +117573,7 @@
   {
     "id": "swiss-wing",
     "name": "Swiss wing",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "The source of the name is disputed; the dish is unrelated to Switzerland.",
@@ -118261,7 +118261,7 @@
   {
     "id": "erachichor",
     "name": "Erachichor",
-    "cuisine": "Indian",
+    "cuisine": "Kerala",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Malayalam erachi, meat, and choru, cooked rice.",
@@ -118673,7 +118673,7 @@
   {
     "id": "travancore-biriyani",
     "name": "Travancore biriyani",
-    "cuisine": "Indian",
+    "cuisine": "Kerala",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -120731,7 +120731,7 @@
   {
     "id": "baba-dudu",
     "name": "Baba dudu",
-    "cuisine": "Nigerian",
+    "cuisine": "Yoruba",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Black or dark old man, in Yoruba.",
@@ -134027,23 +134027,6 @@
     ]
   },
   {
-    "id": "jimmy-john-s",
-    "name": "Jimmy John's",
-    "cuisine": "American",
-    "category": "sandwich",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Jimmy John's Franchise, LLC, commonly referred to as Jimmy John's, is an American multinational sandwich chain, headquartered in Champaign, Illinois. The business was founded by Jimmy John Liautaud in 1983. After Liautaud graduated from high school, his father gave him a choice to either join the military or start a business. Liautaud decided to start a hot dog business, which changed to sandwiches due to costs. The Jimmy John's chain has over 2,800 locations, with 98% of...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Jimmy John's",
-        "url": "https://en.wikipedia.org/wiki/Jimmy_John%27s"
-      }
-    ]
-  },
-  {
     "id": "blimpie",
     "name": "Blimpie",
     "cuisine": "Unspecified",
@@ -139805,23 +139788,6 @@
     ]
   },
   {
-    "id": "san-miguel-food-and-beverage",
-    "name": "San Miguel Food and Beverage",
-    "cuisine": "Filipino",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "San Miguel Food and Beverage, Inc., (formerly known as San Miguel Pure Foods Company, Inc.), is a Philippine food and beverage company headquartered in Pasig, Metro Manila. It is the largest food and beverage company in the Philippines, with nearly 3,000 employees deployed in a nationwide network of offices, farms, manufacturing, processing and distribution facilities. The company evolved from Pure Foods Corporation and is a subsidiary of San Miguel Corporation (SMC).",
-    "family": "",
-    "sources": [
-      {
-        "title": "San Miguel Food and Beverage",
-        "url": "https://en.wikipedia.org/wiki/San_Miguel_Food_and_Beverage"
-      }
-    ]
-  },
-  {
     "id": "lucban-longganisa",
     "name": "Lucban longganisa",
     "cuisine": "Philippine",
@@ -143303,7 +143269,7 @@
   {
     "id": "kilishi",
     "name": "Kilishi",
-    "cuisine": "Nigerian",
+    "cuisine": "Hausa",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -181440,7 +181406,7 @@
   {
     "id": "booyah-stew",
     "name": "Booyah (stew)",
-    "cuisine": "Belgian",
+    "cuisine": "American",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -338479,23 +338445,6 @@
     ]
   },
   {
-    "id": "mcdang",
-    "name": "McDang",
-    "cuisine": "Thai",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Mom Luang Sirichalerm Svasti (Thai: ศิริเฉลิม สวัสดิวัตน์; RTGS: Sirichaloem Sawatdiwat; born 31 February 1953), who is usually known by his nickname McDang (Thai: หมึกแดง; RTGS: Muek Daeng), is a Thai food expert, chef, and writer.",
-    "family": "",
-    "sources": [
-      {
-        "title": "McDang",
-        "url": "https://en.wikipedia.org/wiki/McDang"
-      }
-    ]
-  },
-  {
     "id": "khantok",
     "name": "Khantok",
     "cuisine": "Thai",
@@ -340230,23 +340179,6 @@
     ]
   },
   {
-    "id": "llibre-del-coch",
-    "name": "Llibre del Coch",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Libre del Coch, or Libre de doctrina per a ben servir, de tallar y del art de coch cs (ço es) de qualsevol manera, potatges y salses compost per lo diligent mestre Robert coch del Serenissimo senyor Don Ferrando Rey de Napols, is a Catalan recipe book written around 1490 by Master Robert de Nola. Its earliest preserved printed edition is from 1520, published in Catalan in Barcelona. It includes mainly recipes from the Catalan cuisine of the time, some of them...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Llibre del Coch",
-        "url": "https://en.wikipedia.org/wiki/Llibre_del_Coch"
-      }
-    ]
-  },
-  {
     "id": "maria-mestayer-de-echague",
     "name": "María Mestayer de Echagüe",
     "cuisine": "Spanish",
@@ -340311,23 +340243,6 @@
       {
         "title": "Tinto de Barrantes",
         "url": "https://en.wikipedia.org/wiki/Tinto_de_Barrantes"
-      }
-    ]
-  },
-  {
-    "id": "furancho",
-    "name": "Furancho",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A furancho is a seasonal food establishment found in Galicia, Spain, particularly common in the Rías Baixas region, where people gather to enjoy homemade wine accompanied by traditional tapas dishes. They are also known as loureiros, a name that comes from the laurel branches traditionally hung at the entrance of homes to signal that food was being served there. Furanchos started as an informal, semi-clandestine way for individuals to sell surplus wine produced for their...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Furancho",
-        "url": "https://en.wikipedia.org/wiki/Furancho"
       }
     ]
   },
@@ -341063,23 +340978,6 @@
     ]
   },
   {
-    "id": "crown-candy-kitchen",
-    "name": "Crown Candy Kitchen",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Crown Candy Kitchen is a fast food restaurant, ice cream fountain, and candy store located on St. Louis Avenue in the Old North St. Louis neighborhood of St. Louis, Missouri. This St. Louis landmark is the oldest operating soda fountain in the metropolitan area, and one of the oldest in the country. The restaurant has an old-fashioned decor with Coca-Cola memorabilia from the 1930s, an antique cash register, and four-person booths. It offers a simple menu with sandwiches,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Crown Candy Kitchen",
-        "url": "https://en.wikipedia.org/wiki/Crown_Candy_Kitchen"
-      }
-    ]
-  },
-  {
     "id": "archanes",
     "name": "Archanes",
     "cuisine": "Greek",
@@ -341518,23 +341416,6 @@
       {
         "title": "Aladdin's Eatery",
         "url": "https://en.wikipedia.org/wiki/Aladdin%27s_Eatery"
-      }
-    ]
-  },
-  {
-    "id": "eid-il-burbara",
-    "name": "Eid il-Burbara",
-    "cuisine": "Lebanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Eid il-Burbara or Saint Barbara's Day (Arabic: عيد البربارة), and also called the Feast of Saint Barbara, is a holiday annually celebrated on 17 December (Gregorian calendar) or 4 December (Julian calendar) amongst Middle Eastern Christians in Lebanon, Syria, Jordan, Palestine and Turkey (Hatay Province). It is also celebrated as Barbaroba (ბარბარობა) amongst Christians in Georgia. Beyond its observance within Christian communities, Eid il-Burbara is also celebrated among...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Eid il-Burbara",
-        "url": "https://en.wikipedia.org/wiki/Eid_il-Burbara"
       }
     ]
   },
@@ -342684,7 +342565,7 @@
   {
     "id": "hershey-bar",
     "name": "Hershey bar",
-    "cuisine": "Jewish",
+    "cuisine": "American",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -342763,23 +342644,6 @@
       {
         "title": "Passover Seder plate",
         "url": "https://en.wikipedia.org/wiki/Passover_Seder_plate"
-      }
-    ]
-  },
-  {
-    "id": "dallmayr",
-    "name": "Dallmayr",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Alois Dallmayr, usually abbreviated to Dallmayr, is the largest delicatessen business in Europe and one of the best-known German coffee brands: The company has a history of over 300 years and is still in family ownership today. The corporate group has meanwhile been divided into four business units: \"Delicatessen and Gastronomy\" (which includes the Stammhaus (original store) in Munich, attracting around 2.8 million visitors per year), \"Party & Catering,\" \"Coffee & Tea\"...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dallmayr",
-        "url": "https://en.wikipedia.org/wiki/Dallmayr"
       }
     ]
   },
@@ -347004,7 +346868,7 @@
   {
     "id": "one-bowl-with-two-pieces",
     "name": "One bowl with two pieces",
-    "cuisine": "Cantonese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -378792,23 +378656,6 @@
     ]
   },
   {
-    "id": "how-to-cook-and-eat-in-chinese",
-    "name": "How to Cook and Eat in Chinese",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "How to Cook and Eat in Chinese is a cookbook and introduction to Chinese cuisine and food culture by Buwei Yang Chao. It was first published in 1945, and appeared in revised and expanded editions in 1949 and 1956; the third and final edition appeared in 1968. It has been called \"the first truly insightful English-language Chinese cookbook\", Yang Chao introduced new dishes and recipes that she collected in China but adapted them for preparation in an American kitchen....",
-    "family": "",
-    "sources": [
-      {
-        "title": "How to Cook and Eat in Chinese",
-        "url": "https://en.wikipedia.org/wiki/How_to_Cook_and_Eat_in_Chinese"
-      }
-    ]
-  },
-  {
     "id": "winding-stream-party",
     "name": "Winding stream party",
     "cuisine": "Chinese",
@@ -383178,23 +383025,6 @@
     ]
   },
   {
-    "id": "wodey-suchard",
-    "name": "Wodey-Suchard",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Wodey-Suchard is a pâtisserie and confectionery in the pedestrian zone of Neuchâtel, Switzerland. Founded in 1825 by Philippe Suchard, it is one of the oldest in Switzerland and the oldest still operating in Neuchâtel.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Wodey-Suchard",
-        "url": "https://en.wikipedia.org/wiki/Wodey-Suchard"
-      }
-    ]
-  },
-  {
     "id": "maison-bertaux",
     "name": "Maison Bertaux",
     "cuisine": "French",
@@ -385401,23 +385231,6 @@
     ]
   },
   {
-    "id": "pimp-that-snack",
-    "name": "Pimp That Snack",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Pimp That Snack is a website which received media attention during April 2006. The website features guides on creating giant versions of everyday snacks. Articles are submitted by members of the public and a voting system allows people to rate each pimp from 1 to 100. Initially known as 'Pimp My Snack', the site changed name during May 2006 following contact from Viacom legal representatives, who claimed that the name of the website was an infringement on trademarks...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pimp That Snack",
-        "url": "https://en.wikipedia.org/wiki/Pimp_That_Snack"
-      }
-    ]
-  },
-  {
     "id": "comber-whiskey",
     "name": "Comber Whiskey",
     "cuisine": "British",
@@ -386132,23 +385945,6 @@
     ]
   },
   {
-    "id": "curry-in-the-crown-the-story-of-britain-s-favourite-dish",
-    "name": "Curry in the Crown: The Story of Britain's Favourite Dish",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Curry in the Crown: The Story of Britain's Favourite Dish is a book written by Shrabani Basu. It was originally published in India in 1999, and later published in the United Kingdom under the title Curry: The Story of the Nation's Favourite Dish. The book discusses how Indian food became a million dollar business in the United Kingdom. HarperCollins published the book in India, whilst Sutton Publishing published the book in the United Kingdom. The British version includes...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Curry in the Crown: The Story of Britain's Favourite Dish",
-        "url": "https://en.wikipedia.org/wiki/Curry_in_the_Crown:_The_Story_of_Britain%27s_Favourite_Dish"
-      }
-    ]
-  },
-  {
     "id": "neverseconds",
     "name": "NeverSeconds",
     "cuisine": "British",
@@ -386763,7 +386559,7 @@
   {
     "id": "fifteens",
     "name": "Fifteens",
-    "cuisine": "British",
+    "cuisine": "Northern Irish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -406218,23 +406014,6 @@
       {
         "title": "Harina tostada",
         "url": "https://es.wikipedia.org/wiki/Harina_tostada"
-      }
-    ]
-  },
-  {
-    "id": "oveja-chilota",
-    "name": "Oveja chilota",
-    "cuisine": "Chilean",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El ovino criollo chilote, cordero chilote u oveja chilota es una raza ovina criada de forma tradicional en el archipiélago de Chiloé (Chile). Son animales pequeños y rústicos, con resistencia a las condiciones de alta humedad que existen en la zona, baja aptitud cárnica y alta prolificidad. Su vellón es de lana gruesa y puede ser de color blanco, negro, gris o manchado de blanco y negro.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Oveja chilota",
-        "url": "https://es.wikipedia.org/wiki/Oveja_chilota"
       }
     ]
   },
@@ -428531,23 +428310,6 @@
     ]
   },
   {
-    "id": "l-art-culinaire-a-travers-l-algerie",
-    "name": "L'Art culinaire à travers l'Algérie",
-    "cuisine": "Algerian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "L'Art culinaire à travers l'Algérie est un livre référence de la cuisine algériennede Zineb Sekelli. Écrit à partir des années 1950 et édité en 1973 par la SNED, unique entreprise d'édition à cette période, il est le premier livre édité sur la gastronomie algérienne après la guerre d'Algérie. Fruit d'un long travail de transcription et de mémoire des recettes des différents plats et spécialités algériennes, il rassemble dans un ouvrage d'anthologie de plus de 450 pages,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "L'Art culinaire à travers l'Algérie",
-        "url": "https://fr.wikipedia.org/wiki/L%27Art_culinaire_%C3%A0_travers_l%27Alg%C3%A9rie"
-      }
-    ]
-  },
-  {
     "id": "kebda-mchermla",
     "name": "Kebda Mchermla",
     "cuisine": "Algerian",
@@ -436073,23 +435835,6 @@
       {
         "title": "Constante Ribalaigua",
         "url": "https://es.wikipedia.org/wiki/Constante_Ribalaigua"
-      }
-    ]
-  },
-  {
-    "id": "nuevo-manual-del-cocinero-cubano-y-espanol",
-    "name": "Nuevo manual del cocinero cubano y español",
-    "cuisine": "Cuban",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El Nuevo manual del cocinero cubano y español con un tratado escojido [sic] de dulcería, pastelería y botillería, al estilo de Cuba es un libro de cocina publicado en 1864 en La Habana, Cuba española que comprende recetas tradicionales cubanas, como el mondongo a la criolla, el buñuelo de ñame o la vaca frita, así como recetas españolas.​ Fue escrito por J. P. Legran y contiene 728 recetas. Es el segundo libro de cocina sobre gastronomía cubana, pues el primero fue Nuevo...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Nuevo manual del cocinero cubano y español",
-        "url": "https://es.wikipedia.org/wiki/Nuevo_manual_del_cocinero_cubano_y_espa%C3%B1ol"
       }
     ]
   },
@@ -475675,23 +475420,6 @@
     ]
   },
   {
-    "id": "libro-de-guisados-manjares-y-potajes",
-    "name": "Libro de guisados, manjares y potajes",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El Libro de guisados, manjares y potajes, Llibre de Coch o simplemente Libro de guisados, es un libro escrito por el cocinero real Ruperto de Nola en 1520, siendo uno de los recetarios más importantes escritos en idioma catalán. Este libro de cocina recoge más de 200 recetas de la cocina cortesana de la Corona de Aragón, reflejando las influencias árabes, mediterráneas y europeas de la época. Se considera una obra de gran valor para conocer la gastronomía histórica...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Libro de guisados, manjares y potajes",
-        "url": "https://es.wikipedia.org/wiki/Libro_de_guisados,_manjares_y_potajes"
-      }
-    ]
-  },
-  {
     "id": "coca-bamba",
     "name": "Coca bamba",
     "cuisine": "Spanish",
@@ -482050,23 +481778,6 @@
       {
         "title": "Haudenosaunee ethnobotany",
         "url": "https://en.wikipedia.org/wiki/Haudenosaunee_ethnobotany"
-      }
-    ]
-  },
-  {
-    "id": "kinoko-no-yama-vs-takenoko-no-sato",
-    "name": "Kinoko no yama vs Takenoko no sato",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kinoko vs Takenoko (Japanese: きのこたけのこ戦争, Hepburn: Kinoko-Takenoko Sensō; lit. 'Kinoko-Takenoko War') is a debate between consumers over which one of Kinoko no yama and Takenoko no sato (branded as Chocorooms and Chococones respectively in the United States), both made by Meiji Co., is better. This trend of comparing the two products began from the 1980s and has become an Internet meme in the 21st century. Meiji has held several votes to decide which chocolate is better,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kinoko no yama vs Takenoko no sato",
-        "url": "https://en.wikipedia.org/wiki/Kinoko_no_yama_vs_Takenoko_no_sato"
       }
     ]
   },
