@@ -323431,23 +323431,6 @@
     ]
   },
   {
-    "id": "prodotti-agroalimentari-tradizionali-lucani",
-    "name": "Prodotti agroalimentari tradizionali lucani",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "I Prodotti Agroalimentari Tradizionali lucani (PAT) riconosciuti dal Ministero delle politiche agricole alimentari e forestali, su proposta della Regione Basilicata sono i seguenti, aggiornati al 12 marzo 2019, data dell'ultima revisione dei P.A.T.:",
-    "family": "",
-    "sources": [
-      {
-        "title": "Prodotti agroalimentari tradizionali lucani",
-        "url": "https://it.wikipedia.org/wiki/Prodotti_agroalimentari_tradizionali_lucani"
-      }
-    ]
-  },
-  {
     "id": "vulture-olio-di-oliva",
     "name": "Vulture (olio di oliva)",
     "cuisine": "Italian",
@@ -349735,23 +349718,6 @@
     ]
   },
   {
-    "id": "cuisine-de-guyenne",
-    "name": "Cuisine de Guyenne",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine de Guyenne relève de la même tradition que la cuisine gasconne. Elle se caractérise par une cuisine à la graisse, notamment de volailles, typique du Bassin aquitain. Toutefois, elle se distingue par ses produits du terroir : elle privilégie le foie gras d'oie à celui de canard, la truffe y est plus présente qu'en Gascogne, la noix est plus utilisée, notamment dans les pâtisseries.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine de Guyenne",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_de_Guyenne"
-      }
-    ]
-  },
-  {
     "id": "histoire-de-la-cuisine-francaise",
     "name": "Histoire de la cuisine française",
     "cuisine": "French",
@@ -349820,23 +349786,6 @@
     ]
   },
   {
-    "id": "cuisine-mahoraise",
-    "name": "Cuisine mahoraise",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine mahoraise est une cuisine épicée et consistante. Elle privilégie les cuissons en fritures, mijotées ou grillées et s'articule autour de produits locaux. Grâce à son climat tropical, Mayotte est riche en épices, fruits et légumes. Sa grande barrière de corail et ses palétuviers en font un vivier piscicole foisonnant. Le reste de l'alimentation est fourni par l'élevage (zébus, poules, chèvres) et les cultures (banane, manioc, etc.) bien qu'une partie soit...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine mahoraise",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_mahoraise"
-      }
-    ]
-  },
-  {
     "id": "cuisine-minceur",
     "name": "Cuisine minceur",
     "cuisine": "French",
@@ -349867,23 +349816,6 @@
       {
         "title": "Cuisine bourgeoise",
         "url": "https://fr.wikipedia.org/wiki/Cuisine_bourgeoise"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-poitevine",
-    "name": "Cuisine poitevine",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine poitevine regroupe les traditions culinaires correspondant à la région historique du Poitou, qui comprend les actuels départements de la Vendée (Bas-Poitou), Deux-Sèvres et de la Vienne (Haut-Poitou). Elle se caractérise par des influences venues de la cuisine charentaise. C'est une cuisine rustique qui se base sur des produits du terroir comme par exemple le chou, les mogettes (haricots blancs secs), l'oseille, le beurre, l'agneau, le porc, les lumas...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine poitevine",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_poitevine"
       }
     ]
   },
@@ -362502,23 +362434,6 @@
     ]
   },
   {
-    "id": "cucina-italoamericana",
-    "name": "Cucina italoamericana",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina italoamericana è la cucina degli immigrati italiani negli Stati Uniti, modificata per l'influenza della cultura locale e di quella degli altri gruppi etnici lì presenti.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina italoamericana",
-        "url": "https://it.wikipedia.org/wiki/Cucina_italoamericana"
-      }
-    ]
-  },
-  {
     "id": "cucina-occitana",
     "name": "Cucina occitana",
     "cuisine": "Italian",
@@ -365774,23 +365689,6 @@
       {
         "title": "Casa del Brodo",
         "url": "https://it.wikipedia.org/wiki/Casa_del_Brodo"
-      }
-    ]
-  },
-  {
-    "id": "cucina-arbereshe",
-    "name": "Cucina arbëreshe",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina arbëreshe (in albanese kuzhina arbëreshe) è l'insieme delle tradizioni gastronomiche della storica comunità albanese d'Italia, insediata in gran numero nell'Italia meridionale e insulare tra il XV e il XVIII secolo, in seguito dell'esilio dai territori albanesi balcanici (Albania, Epiro-Ciamuria, Achea, Attica, Morea, isole Cicladi, etc.) e in generale dell'Oriente cristiano interessati dall'espansione ottomana. Costituisce una delle espressioni del patrimonio...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina arbëreshe",
-        "url": "https://it.wikipedia.org/wiki/Cucina_arb%C3%ABreshe"
       }
     ]
   },
@@ -373382,23 +373280,6 @@
     ]
   },
   {
-    "id": "culinaria-do-para",
-    "name": "Culinária do Pará",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Culinária do Pará apresenta como sua maior influência a cultura indígena e, um pouco da portuguesa, francesa, africana, árabes, sírio-libaneses e japoneses. Os ingredientes básicos são oriundos da exuberante natureza da Amazônia, como camarão, caranguejo, marisco, peixe, aves, caça, pato, todos temperados com folhas (maniva, chicória, coentro), pimentas de cheiro e ervas. Muitos pratos e algumas bebidas típicas deste local apresentam a adição de jambú, o qual causa uma...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária do Pará",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_do_Par%C3%A1"
-      }
-    ]
-  },
-  {
     "id": "giraffas",
     "name": "Giraffas",
     "cuisine": "Brazilian",
@@ -373480,23 +373361,6 @@
       {
         "title": "Beiju",
         "url": "https://pt.wikipedia.org/wiki/Beiju"
-      }
-    ]
-  },
-  {
-    "id": "culinaria-de-minas-gerais",
-    "name": "Culinária de Minas Gerais",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A culinária mineira é uma das mais diversificadas do Brasil e tem fortes raízes na cultura dos bandeirantes e tropeiros que saíram da região de São Paulo e levaram consigo ingredientes e técnicas que formaram a base da comida caipira, originária naquele estado, que, por sua vez, influenciou a culinária mineira. Fruto de um processo de fusão entre as culturas caipira, indígena, africana e europeia, especialmente portuguesa, esse processo teve início no século XVIII, quando...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária de Minas Gerais",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_de_Minas_Gerais"
       }
     ]
   },
@@ -373637,23 +373501,6 @@
     ]
   },
   {
-    "id": "culinaria-de-mato-grosso",
-    "name": "Culinária de Mato Grosso",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A culinária mato-grossense é a mais rica em peixes na Região Centro-Oeste do Brasil. Usa o pacu, a piraputanga, pacupeba, piabuçu, curimbatá e o jaú, entre outros, os mato-grossenses preparam diversos pratos, abusando da pimenta malagueta. Entre os doces, o furrundum e a banana não pode faltar em seus pratos. A culinária do Mato Grosso é uma celebração dos sabores e ingredientes únicos desta região do Brasil. Da riqueza dos peixes do Pantanal às frutas exóticas da...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária de Mato Grosso",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_de_Mato_Grosso"
-      }
-    ]
-  },
-  {
     "id": "mandiopa",
     "name": "Mandiopã",
     "cuisine": "Brazilian",
@@ -373718,40 +373565,6 @@
       {
         "title": "Farofa de içá",
         "url": "https://pt.wikipedia.org/wiki/Farofa_de_i%C3%A7%C3%A1"
-      }
-    ]
-  },
-  {
-    "id": "culinaria-do-rio-grande-do-sul",
-    "name": "Culinária do Rio Grande do Sul",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A culinária do Rio Grande do Sul tem como tradição a carne de charque, o churrasco e as influências sofridas pela Imigração italiana no Brasil e alemã ocorrida durante o século XIX. Da mistura entre a comida indígena, portuguesa e espanhola e do homem do campo surge a chamada cozinha da Campanha e, com características mais urbana, a cozinha da região missioneira. São muito populares pratos como o churrasco, o arroz de carreteiro e o galeto ao Primo Canto, além de receitas...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária do Rio Grande do Sul",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_do_Rio_Grande_do_Sul"
-      }
-    ]
-  },
-  {
-    "id": "culinaria-do-parana",
-    "name": "Culinária do Paraná",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A culinária do Paraná se caracteriza pelo preparo de alimentos e diferentes pratos e resulta de uma mistura de ingredientes indígenas, europeus, africanos e asiáticos típicos do estado do Paraná, no Brasil. A alimentação diária é feita basicamente em três refeições, envolve o consumo de café com leite, pão, frutas, bolos e doces no café da manhã, feijão com arroz no almoço - refeição básica do brasileiro, aos quais são somados, por vezes, massas (como o macarrão),...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária do Paraná",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_do_Paran%C3%A1"
       }
     ]
   },
@@ -374034,23 +373847,6 @@
     ]
   },
   {
-    "id": "culinaria-de-santa-catarina",
-    "name": "Culinária de Santa Catarina",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A gastronomia Catarinense é bastante diversificada pela forte influência dos povos europeus.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária de Santa Catarina",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_de_Santa_Catarina"
-      }
-    ]
-  },
-  {
     "id": "madalosso",
     "name": "Madalosso",
     "cuisine": "Brazilian",
@@ -374098,23 +373894,6 @@
       {
         "title": "Jiquitaia",
         "url": "https://pt.wikipedia.org/wiki/Jiquitaia"
-      }
-    ]
-  },
-  {
-    "id": "culinaria-do-amazonas",
-    "name": "Culinária do Amazonas",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A culinária do Estado do Amazonas, dentre as outras do Brasil, foi uma das que mais conservaram suas origens indígenas, com acréscimos da influência portuguesa (como nas muquecas, caldeiradas e peixe ao forno). Por ser uma das culinárias mais típicas e exóticas do país, a gastronomia amazonense exerce influência no Brasil e no mundo. O Amazonas é o maior estado do Brasil em extensão territorial, sendo cortado por rios gigantes que abrigam mais de duas mil espécies de...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária do Amazonas",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_do_Amazonas"
       }
     ]
   },
@@ -374323,23 +374102,6 @@
     ]
   },
   {
-    "id": "culinaria-de-mato-grosso-do-sul",
-    "name": "Culinária de Mato Grosso do Sul",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A gastronomia de Mato Grosso do Sul é o conjunto de manifestações gastronômicas desenvolvidas pela população sul-mato-grossense. A gastronomia tradicional estadual é uma mistura de várias contribuições das muitas migrações ocorridas em seu território.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária de Mato Grosso do Sul",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_de_Mato_Grosso_do_Sul"
-      }
-    ]
-  },
-  {
     "id": "culinaria-japonesa-no-brasil",
     "name": "Culinária japonesa no Brasil",
     "cuisine": "Brazilian",
@@ -374527,40 +374289,6 @@
     ]
   },
   {
-    "id": "culinaria-de-goias",
-    "name": "Culinária de Goiás",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A culinária de Goiás originou-se no rio Vermelho, numa reunião entre portugueses, mineiros e bandeirantes paulistas com índios goiases. Como as outras, essa culinária foi miscigenada trazida pelos bandeirantes com os seus costumes culinários no século XVII. As carnes eram conservadas pela gordura animal e assim faziam longas viagens até o destino, na capital. Essa culinária é umas das mais peculiares que existe, devido a essa mistura de culturas e com a falta de recursos...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária de Goiás",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_de_Goi%C3%A1s"
-      }
-    ]
-  },
-  {
-    "id": "culinaria-caicara",
-    "name": "Culinária caiçara",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A Culinária Caiçara é uma cozinha rústica que envolve um preparo e ingredientes simples. Foi desenvolvida em comunidades litorâneas da Mata Atlântica, nos estados de São Paulo, Paraná e do Rio de Janeiro. Ela é a base da culinária original local e possui especialidades como o lambe-lambe Caiçara feito com mariscos, casquinha de siri e o \"azul marinho\". O termo \"Caiçara\" surgiu da miscigenação genética entre o europeu, o índio e o negro. De origem tupi, corrupção de...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária caiçara",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_cai%C3%A7ara"
-      }
-    ]
-  },
-  {
     "id": "grupo-trigo",
     "name": "Grupo Trigo",
     "cuisine": "Brazilian",
@@ -374693,23 +374421,6 @@
       {
         "title": "Lancheria do Parque",
         "url": "https://pt.wikipedia.org/wiki/Lancheria_do_Parque"
-      }
-    ]
-  },
-  {
-    "id": "culinaria-do-maranhao",
-    "name": "Culinária do Maranhão",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A culinária do Maranhão recebeu contribuição dos povos que influenciaram a cultura do estado: indígenas, africanos e portugueses, mesclando sabores e originando uma gastronomia própria.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Culinária do Maranhão",
-        "url": "https://pt.wikipedia.org/wiki/Culin%C3%A1ria_do_Maranh%C3%A3o"
       }
     ]
   },
@@ -395035,40 +394746,6 @@
     ]
   },
   {
-    "id": "cuisine-arbereche",
-    "name": "Cuisine arberèche",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine arberèche (albanais : kuzhina arbëreshë ; italien : cucina arbëreshë) est la cuisine des Arberèches en Italie. Elle a été considérablement influencée par les cuisines albanaise et italienne.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine arberèche",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_arber%C3%A8che"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-des-pouilles",
-    "name": "Cuisine des Pouilles",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine des Pouilles est constituée des traditions et pratiques culinaires de la région des Pouilles, en Italie. À partir du Moyen Âge, la résidence permanente de la noblesse dans la région a progressivement diminué, ce qui a entraîné la disparition de leur cuisine noble au fil du temps. Comme les gens du peuple souffraient de la pauvreté, leur tradition culinaire s'est adaptée pour utiliser des aliments simples et bon marché. Le pain, les légumes et les pâtes occupent...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine des Pouilles",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_des_Pouilles"
-      }
-    ]
-  },
-  {
     "id": "crocetta-de-caltanissetta",
     "name": "Crocetta de Caltanissetta",
     "cuisine": "Italian",
@@ -395530,23 +395207,6 @@
     ]
   },
   {
-    "id": "cuisine-shanghaienne",
-    "name": "Cuisine shanghaienne",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine de Shanghai (chinois : 上海菜 ; pinyin : shànghǎi cài), appelée localement (本帮菜, běnbāng cài, en pinyin shanghaïen : benbangce, API : pə̄npɑ̃̋tsʼᴇ᷆), correspond à un raffinement des cuisines des régions avoisinantes : les régions côtières, Jiangsu et Zhejiang, et la région des grandes rivières, Anhui. Ces trois régions font partie des huit grandes cuisines régionales de la Chine, qui sont souvent regroupées en quatre régions géographiques dont le sud-est, avec...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine shanghaienne",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_shanghaienne"
-      }
-    ]
-  },
-  {
     "id": "cuisine-du-dongbei",
     "name": "Cuisine du Dongbei",
     "cuisine": "Chinese",
@@ -395887,23 +395547,6 @@
     ]
   },
   {
-    "id": "cuisine-du-fujian",
-    "name": "Cuisine du Fujian",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine du Fujian est l'une des huit grandes cuisines régionales de la Chine, groupées parfois en quatre familles, connue sous le nom de mincai (闽菜, mǐncài). Elle est connue pour sa présentation et ses goûts savoureux et légers, et pour ses soupes, sa plus grande caractéristique. Le Fujian (福建, fújiàn) est une province côtière située au sud-est de la Chine. À part les villes côtières, c’est une région montagneuse dont une grande partie est difficile d'accès. Le climat...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine du Fujian",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Fujian"
-      }
-    ]
-  },
-  {
     "id": "cuisine-de-pekin",
     "name": "Cuisine de Pékin",
     "cuisine": "Chinese",
@@ -395968,23 +395611,6 @@
       {
         "title": "Cuisine hainanaise",
         "url": "https://fr.wikipedia.org/wiki/Cuisine_hainanaise"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-du-hubei",
-    "name": "Cuisine du Hubei",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine du Hubei (湖北菜, húběi cài, plus généralement appelée 鄂菜, ècài) regroupe l'ensemble des cuisines de la province de Hubei (湖北, húběi). Hubei est une province du centre de la Chine, située au nord du lac Dongting. Le chef-lieu est Wuhan (武汉, wǔhàn). Le centre et l'est du Hubei sont dominés par la plaine de Jianghan tandis que l'ouest et les périphéries sont très montagneux. Le fleuve Yangtze entre dans le Hubei par l'ouest via les Trois Gorges. Mille lacs parsèment...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine du Hubei",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Hubei"
       }
     ]
   },
@@ -396342,23 +395968,6 @@
       {
         "title": "Mapo doufu",
         "url": "https://fr.wikipedia.org/wiki/Mapo_doufu"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-du-shaanxi",
-    "name": "Cuisine du Shaanxi",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine du Shaanxi, appelée shancai en Chine (chinois : 陕菜 ; pinyin : shǎncài), est la cuisine originaire de la province du Shaanxi (陕西省, shǎnxī shěng), dont la capitale est Xi'an. Parmi les plats les plus célèbres de la province, notamment renommée pour ses petits pains ronds et plats fourrés à la viande, on peut noter :",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine du Shaanxi",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Shaanxi"
       }
     ]
   },
@@ -396737,23 +396346,6 @@
     ]
   },
   {
-    "id": "cuisine-de-chaozhou",
-    "name": "Cuisine de Chaozhou",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine de Chaozhou (chinois : 潮州菜 ; pinyin : cháozhōu cài ; peng'im : dio7ziu1 cai3) ou cuisine de Chaoshan est originaire de la région de Chaoshan dans l'Est de la province du Guangdong. Elle ressemble à la cuisine du Fujian, certains plats sont d'ailleurs communs aux deux cuisines. Cela peut s'expliquer par les similitudes entre la culture et la langue de Chaoshan et celles du Fujian (langue min) ainsi que leur proximité géographique. Toutefois, elle est aussi...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine de Chaozhou",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_de_Chaozhou"
-      }
-    ]
-  },
-  {
     "id": "gateau-de-taro",
     "name": "Gâteau de taro",
     "cuisine": "Chinese",
@@ -396903,23 +396495,6 @@
       {
         "title": "Peau de tofu",
         "url": "https://fr.wikipedia.org/wiki/Peau_de_tofu"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-des-hui",
-    "name": "Cuisine des Hui",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine des Hui (chinois : 回族菜 ; pinyin : huízúcài), parfois simplement appelée en Chine simplement « cuisine halal » (清真菜, qīngzhēncài), désigne la cuisine de l'ethnie hui et des autres musulmans vivant en Chine.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine des Hui",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_des_Hui"
       }
     ]
   },
@@ -397474,23 +397049,6 @@
     ]
   },
   {
-    "id": "cuisine-du-xinjiang",
-    "name": "Cuisine du Xinjiang",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine du Xinjiang chinois : 新疆菜 ; pinyin : xīnjiāng cài) est variée à l'image de la taille de la région autonome chinoise. Elle comportant différentes groupes ethniques, trace de millénaires d'échanges dans cette région d'Asie centrale. Différents climats, paysages (désert, montagnes, vallées verdoyantes), et cultures y forment différentes cuisines. Les groupes ethniques les plus importants sont les Han, différents groupes turciques, dont les Ouïghours, les Kazakhs...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine du Xinjiang",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Xinjiang"
-      }
-    ]
-  },
-  {
     "id": "ganten",
     "name": "Ganten",
     "cuisine": "Chinese",
@@ -397776,23 +397334,6 @@
       {
         "title": "Gohan",
         "url": "https://fr.wikipedia.org/wiki/Gohan"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-d-okinawa",
-    "name": "Cuisine d'Okinawa",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine d'Okinawa se différencie de la cuisine japonaise par plusieurs aspects. La patate douce Satsamu y occupe traditionnellement la place principale, accompagnée de végétaux, dont des algues (en particulier le kombu), du soja et des plantes aromatiques, ainsi que de porc, puis de poisson, et de thé vert. Le mode de préparation longtemps privilégié a été le bouillon, permettant d'allier les composants des différents ingrédients. Le sucre brut est également consommé....",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine d'Okinawa",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_d%27Okinawa"
       }
     ]
   },
@@ -399346,23 +398887,6 @@
     ]
   },
   {
-    "id": "cuisine-regionale-d-osaka",
-    "name": "Cuisine régionale d'Osaka",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine régionale d'Ōsaka est célèbre pour ses spécificités. L'auteur Michael Booth et le critique gastronomique François Simon du Figaro ont déclaré qu'ils pensaient qu'Osaka est la capitale gastronomique du monde. L'amour des habitants d'Osaka pour la gastronomie a donné la naissance au dicton : « Les Kyotoites se ruinent en vêtements, les gens d'Osaka se ruinent en nourriture ». Dōtonbori, une rue typique, et plus généralement le quartier de Namba dans lequel elle...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine régionale d'Osaka",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_r%C3%A9gionale_d%27Osaka"
-      }
-    ]
-  },
-  {
     "id": "plecoglossus-altivelis",
     "name": "Plecoglossus altivelis",
     "cuisine": "Japanese",
@@ -399550,23 +399074,6 @@
     ]
   },
   {
-    "id": "cuisine-de-nagoya",
-    "name": "Cuisine de Nagoya",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine de Nagoya (名古屋めし, Nagoya meshi) est une cuisine régionale japonaise de la ville de Nagoya et de la région environnante, située au centre du Japon. En raison des différences de culture, de climat, d'ingrédients (notamment les légumes) et des relations historiques avec les autres régions, la cuisine de Nagoya possède des caractéristiques uniques.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine de Nagoya",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_de_Nagoya"
-      }
-    ]
-  },
-  {
     "id": "gateau-goutte-de-pluie",
     "name": "Gâteau goutte de pluie",
     "cuisine": "Japanese",
@@ -399682,23 +399189,6 @@
       {
         "title": "Ōryōki",
         "url": "https://fr.wikipedia.org/wiki/%C5%8Cry%C5%8Dki"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-ainou",
-    "name": "Cuisine aïnou",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine aïnoue est la manière dont les Aïnous préparent leur nourriture. Les Aïnous sont traditionnellement des chasseurs-cueilleurs, ce qui influe sur leur gastronomie. La cuisine aïnou a influencé la cuisine japonaise traditionnelle de l'ethnie majoritaire, notamment par l'usage de l'algue kombu et la sensation d'umami qui en résulte. Elle s'en distingue notamment par l'absence ou la rareté de consommation de riz et de poisson ou de viande crus, en général bouillis...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine aïnou",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_a%C3%AFnou"
       }
     ]
   },
@@ -411298,23 +410788,6 @@
       {
         "title": "Chianti Superiore",
         "url": "https://it.wikipedia.org/wiki/Chianti_Superiore"
-      }
-    ]
-  },
-  {
-    "id": "cucina-toscana",
-    "name": "Cucina toscana",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina toscana è costituita, principalmente, di piatti e dolci tradizionali che mantengono inalterata la loro preparazione da molti anni. Il pane senza sale è un'usanza che poche altre regioni hanno adottato (come l'Umbria). Pare che l'usanza risalga al XII secolo quando, al culmine della rivalità fra Pisa e Firenze, i pisani misero in pratica prezzi elevatissimi al prezioso cloruro di sodio. Esiste poi anche un'ipotesi che dice fossero gli stessi signori di Firenze ad...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina toscana",
-        "url": "https://it.wikipedia.org/wiki/Cucina_toscana"
       }
     ]
   },
@@ -432706,23 +432179,6 @@
     ]
   },
   {
-    "id": "cuisine-de-goa",
-    "name": "Cuisine de Goa",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine de Goa se compose d'aliments régionaux populaires à Goa, un État indien situé le long de la côte ouest de l'Inde sur les rives de la mer d'Oman. Le riz, les fruits de mer, la noix de coco, les légumes, la viande, dont le porc, et les épices locales sont quelques-uns des principaux ingrédients de la cuisine de Goa. La région est située dans un climat tropical, ce qui signifie que les épices et les saveurs sont intenses. L'utilisation de kokum est une autre...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine de Goa",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_de_Goa"
-      }
-    ]
-  },
-  {
     "id": "ada-plat",
     "name": "Ada (plat)",
     "cuisine": "Indian",
@@ -433195,23 +432651,6 @@
       {
         "title": "Cuisine allemande",
         "url": "https://fr.wikipedia.org/wiki/Cuisine_allemande"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-bavaroise",
-    "name": "Cuisine bavaroise",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine bavaroise est une gastronomie du terroir de la région de la Bavière (en Allemagne) tirant ses origines de la cuisine paysanne. La cuisine bavaroise se caractérise par son abondance. La viande épicée, souvent rôtie, les knödel et les pâtisseries y occupent une place importante.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine bavaroise",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_bavaroise"
       }
     ]
   },
@@ -442645,23 +442084,6 @@
     ]
   },
   {
-    "id": "cucina-piemontese",
-    "name": "Cucina piemontese",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina piemontese è ricca di piatti e prodotti tipici. Si va da prodotti in vendita, quali insaccati e formaggi, a piatti della tradizione culinaria.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina piemontese",
-        "url": "https://it.wikipedia.org/wiki/Cucina_piemontese"
-      }
-    ]
-  },
-  {
     "id": "cucina-torinese",
     "name": "Cucina torinese",
     "cuisine": "Italian",
@@ -443202,23 +442624,6 @@
       {
         "title": "Franciacorta (vino)",
         "url": "https://it.wikipedia.org/wiki/Franciacorta_(vino)"
-      }
-    ]
-  },
-  {
-    "id": "cucina-lombarda",
-    "name": "Cucina lombarda",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Per via delle diverse vicende storiche delle sue province e della varietà del suo territorio, la cucina lombarda presenta una tradizione culinaria molto variegata: per i primi piatti la cucina lombarda spazia da risotti, a zuppe e pasta ripiena, in brodo o meno, per una variegata scelta di secondi piatti di carne si aggiungono piatti di pesce della tradizione dei numerosi laghi e fiumi lombardi. In linea generale, la cucina delle varie province lombarde può essere...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina lombarda",
-        "url": "https://it.wikipedia.org/wiki/Cucina_lombarda"
       }
     ]
   },
@@ -444345,23 +443750,6 @@
     ]
   },
   {
-    "id": "cucina-veneta",
-    "name": "Cucina veneta",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina veneta è l'espressione dell'arte culinaria del Veneto.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina veneta",
-        "url": "https://it.wikipedia.org/wiki/Cucina_veneta"
-      }
-    ]
-  },
-  {
     "id": "barbusto",
     "name": "Barbusto",
     "cuisine": "Italian",
@@ -444668,23 +444056,6 @@
       {
         "title": "Torta russa",
         "url": "https://it.wikipedia.org/wiki/Torta_russa"
-      }
-    ]
-  },
-  {
-    "id": "cucina-ligure",
-    "name": "Cucina ligure",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina ligure è costituita dai piatti della tradizione culinaria della Liguria, regione che fa uso di ingredienti legati sia alla produzione locale (come il preboggion, miscuglio di erbe selvatiche), sia alle importazioni provenienti da zone con cui nei secoli, i liguri hanno avuto frequenti contatti (come il pecorino sardo, uno degli ingredienti del pesto). Una cucina composta prevalentemente da alimenti di umili origini, propria delle genti di campagna, dei montanari...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina ligure",
-        "url": "https://it.wikipedia.org/wiki/Cucina_ligure"
       }
     ]
   },
@@ -445267,23 +444638,6 @@
     ]
   },
   {
-    "id": "cucina-pugliese",
-    "name": "Cucina pugliese",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina pugliese si caratterizza soprattutto per il rilievo dato alla materia prima, sia di terra che di mare, e per il fatto che tutti gli ingredienti sono appunto finalizzati ad esaltare e a non alterare i sapori base dei prodotti usati. Pertanto, si troveranno tutte le verdure di stagione, dalla cima di rapa al cavolo verde, al cardo, ai peperoni, alle melanzane, ai carciofi, tutti i legumi, dai fagioli alle lenticchie, alle cicerchie e alle fave, e tutti i prodotti...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina pugliese",
-        "url": "https://it.wikipedia.org/wiki/Cucina_pugliese"
-      }
-    ]
-  },
-  {
     "id": "ipomoea-batatas",
     "name": "Ipomoea batatas",
     "cuisine": "Italian",
@@ -445522,23 +444876,6 @@
     ]
   },
   {
-    "id": "cucina-sarda",
-    "name": "Cucina sarda",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina sarda è l'espressione dell'arte culinaria sviluppata in Sardegna ed è caratterizzata dalla sua varietà, nonché dall'essersi arricchita nella storia attraverso apporti e contaminazioni da contatti e scambi fra diverse culture europee e mediterranee. Varia e diversificata, spazia dalle carni arrostite, al pane, i formaggi, i vini, a piatti di mare e di terra, sia di derivazione contadina che pastorale, di cacciagione, di pesca e di raccolta di erbe spontanee....",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina sarda",
-        "url": "https://it.wikipedia.org/wiki/Cucina_sarda"
-      }
-    ]
-  },
-  {
     "id": "porceddu",
     "name": "Porceddu",
     "cuisine": "Italian",
@@ -445637,23 +444974,6 @@
       {
         "title": "Greco di Bianco",
         "url": "https://it.wikipedia.org/wiki/Greco_di_Bianco"
-      }
-    ]
-  },
-  {
-    "id": "cucina-calabrese",
-    "name": "Cucina calabrese",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina calabrese è una cucina povera, di origine contadina, con numerosi piatti fortemente legati alle ricorrenze religiose: a Natale e all'Epifania era usanza mettere in tavola tredici portate, mentre a Carnevale si mangiano maccheroni, polpette e carne di maiale. La Pasqua si festeggia con l'arrosto d'agnello, i cudduraci e i pani spirituali e così per le altre feste. Una prodotto molto importante è la 'nduja, un salume piccante di consistenza morbida e cremosa che...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina calabrese",
-        "url": "https://it.wikipedia.org/wiki/Cucina_calabrese"
       }
     ]
   },
@@ -445943,23 +445263,6 @@
       {
         "title": "Liquore di genziana",
         "url": "https://it.wikipedia.org/wiki/Liquore_di_genziana"
-      }
-    ]
-  },
-  {
-    "id": "cucina-laziale",
-    "name": "Cucina laziale",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina laziale è l'espressione dell'arte culinaria del Lazio.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina laziale",
-        "url": "https://it.wikipedia.org/wiki/Cucina_laziale"
       }
     ]
   },
@@ -474025,23 +473328,6 @@
     ]
   },
   {
-    "id": "cuisine-bretonne",
-    "name": "Cuisine bretonne",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine bretonne conjugue produits de la terre et de la mer. Simple et roborative, elle met l'accent sur le poisson et les fruits de mer (huîtres belon, moules, homards, coquilles Saint-Jacques), les céréales et les féculents (crêpes et galettes de sarrasin), le beurre salé, le caramel au beurre salé et le cidre breton. Parmi les plats emblématiques de la région figurent le kig ha farz, le gâteau breton, le far breton, le kouign-amann, les crêpes bretonnes, les...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine bretonne",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_bretonne"
-      }
-    ]
-  },
-  {
     "id": "cuisine-alsacienne",
     "name": "Cuisine alsacienne",
     "cuisine": "French",
@@ -474212,23 +473498,6 @@
     ]
   },
   {
-    "id": "cuisine-normande",
-    "name": "Cuisine normande",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine normande est déterminée par sa position géographique, qui bénéficie des fertiles terroirs de la Normandie, qui lui fournissent à foison les produits agricoles, tandis que la mer la pourvoit généreusement en poissons et crustacés divers. Les Normands aiment la bonne chère et leur cuisine se distingue essentiellement par ses productions agricole et piscicole. La vache normande et la jersiaise sont connues pour la qualité de leur lait. Les produits laitiers de la...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine normande",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_normande"
-      }
-    ]
-  },
-  {
     "id": "cuisine-basque",
     "name": "Cuisine basque",
     "cuisine": "French",
@@ -474263,40 +473532,6 @@
     ]
   },
   {
-    "id": "cuisine-corse",
-    "name": "Cuisine corse",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine corse est une cuisine traditionnelle du terroir de Corse. Elle se caractérise par l'utilisation de produits issus de l'agriculture et de l'élevage insulaires, notamment la châtaigne, l'huile d'olive, les produits de l'élevage porcin, les fromages de brebis et de chèvre ainsi que les agrumes. Elle est marquée par les traditions pastorales et rurales de l'île et par la diversité de ses productions locales.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine corse",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_corse"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-gasconne",
-    "name": "Cuisine gasconne",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine gasconne est une cuisine traditionnelle régionale, qui allie divers produits et cuisines de Gascogne (cuisine de Guyenne, cuisine gersoise, cuisine basque, cuisine tarnaise, gastronomie des Landes, gastronomie bordelaise) avec une prédilection particulière pour les produits d'élevage d'anatidae (canards et oies) et pour son vignoble et vins de Gascogne.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine gasconne",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_gasconne"
-      }
-    ]
-  },
-  {
     "id": "cuisine-languedocienne",
     "name": "Cuisine languedocienne",
     "cuisine": "French",
@@ -474327,23 +473562,6 @@
       {
         "title": "Cuisine périgourdine",
         "url": "https://fr.wikipedia.org/wiki/Cuisine_p%C3%A9rigourdine"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-occitane",
-    "name": "Cuisine occitane",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine occitane regroupe celles d'Occitanie (région culturelle), autrement dit des provinces historiques de langue d'oc ou occitan, et des départements français ultérieurs (depuis 1790 correspondants. Il s'agit d'une cuisine diversifiée en raison de la taille de l'Occitanie et de la grande variété de ses terroirs, allant des Pyrénées aux Alpes, de la côte méditerranéenne au Massif central qu'elle englobe majoritairement. Cette cuisine très variée présente aussi,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine occitane",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_occitane"
       }
     ]
   },
