@@ -207839,7 +207839,7 @@
   {
     "id": "zembrocal",
     "name": "Zembrocal",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -211160,7 +211160,7 @@
   {
     "id": "bonbon-cravate",
     "name": "Bonbon cravate",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -211194,7 +211194,7 @@
   {
     "id": "bonbon-miel",
     "name": "Bonbon miel",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -211606,7 +211606,7 @@
   {
     "id": "bouchon-bouchee-de-viande",
     "name": "Bouchon (bouchée de viande)",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213594,23 +213594,6 @@
     ]
   },
   {
-    "id": "coupe-frites",
-    "name": "Coupe-frites",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le coupe-frites est un ustensile de cuisine conçu pour découper les pommes de terre en bâtonnets en vue de la préparation des frites. Cet ustensile manuel dispose généralement d'une presse à levier qui permet de minimiser l'effort de l'utilisateur. D'abord fabriqué en métal, le coupe-frites, souvent vendu avec plusieurs grilles interchangeables, de calibrage différents (et parfois, comme dans le cas du Vite-Frite, avec des accessoires pour couper les pommes en quartier et...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Coupe-frites",
-        "url": "https://fr.wikipedia.org/wiki/Coupe-frites"
-      }
-    ]
-  },
-  {
     "id": "bescoin",
     "name": "Bescoin",
     "cuisine": "French",
@@ -214781,7 +214764,7 @@
   {
     "id": "gratin-de-chouchou",
     "name": "Gratin de chouchou",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214900,7 +214883,7 @@
   {
     "id": "rougail-morue",
     "name": "Rougail morue",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -215342,7 +215325,7 @@
   {
     "id": "sosso-mais",
     "name": "Sosso maïs",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -215894,7 +215877,7 @@
   {
     "id": "grains",
     "name": "Grains",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -216234,7 +216217,7 @@
   {
     "id": "tisaneur",
     "name": "Tisaneur",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -216302,7 +216285,7 @@
   {
     "id": "lentille-de-cilaos",
     "name": "Lentille de Cilaos",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -216759,23 +216742,6 @@
       {
         "title": "Charcuterie pâtissière",
         "url": "https://fr.wikipedia.org/wiki/Charcuterie_p%C3%A2tissi%C3%A8re"
-      }
-    ]
-  },
-  {
-    "id": "kabarachois",
-    "name": "Kabarachois",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le Kabarachois Kréol est une animation culturelle, musicale et folklorique de l'île de La Réunion. Il se déroule tous les quatrièmes samedis du mois dans le quartier Le Barachois à Saint-Denis, situé sur le front de mer de Saint-Denis. Le Kabarachois kréol a été mis en place par la municipalité de la commune depuis 2010, et la première manifestation a eu lieu le 23 octobre 2010. L'appellation kabarachois (« kabar » ou « kabaré » qui décrit une fête créole et « Barachois »...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kabarachois",
-        "url": "https://fr.wikipedia.org/wiki/Kabarachois"
       }
     ]
   },
@@ -379069,23 +379035,6 @@
     ]
   },
   {
-    "id": "coton-a-fromage",
-    "name": "Coton à fromage",
-    "cuisine": "French",
-    "category": "cheese",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le coton à fromage est un morceau de tissu à mailles assez grossières utilisé en cuisine comme tamis. Employé à l'origine pour égoutter le lait caillé utilisé pour faire du fromage, il sert aujourd'hui de filtre pour séparer les liquides visqueux de la matière solide en suspension. Comme il est extrêmement absorbant, il est aussi utilisé pour appliquer certains produits de finition pour les bois tels que les teintures, les huiles et est idéal pour polir certaines cires,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Coton à fromage",
-        "url": "https://fr.wikipedia.org/wiki/Coton_%C3%A0_fromage"
-      }
-    ]
-  },
-  {
     "id": "confrerie-des-chevaliers-du-taste-fromage-de-france",
     "name": "Confrérie des chevaliers du taste-fromage de France",
     "cuisine": "French",
@@ -379309,23 +379258,6 @@
       {
         "title": "1608 (marque fromagère)",
         "url": "https://fr.wikipedia.org/wiki/1608_(marque_fromag%C3%A8re)"
-      }
-    ]
-  },
-  {
-    "id": "butyrometre",
-    "name": "Butyromètre",
-    "cuisine": "French",
-    "category": "cheese",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "",
-    "family": "",
-    "sources": [
-      {
-        "title": "Butyromètre",
-        "url": "https://fr.wikipedia.org/wiki/Butyrom%C3%A8tre"
       }
     ]
   },
@@ -383777,23 +383709,6 @@
     ]
   },
   {
-    "id": "choko",
-    "name": "Choko",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un choko (猪口, parfois aussi appelé choku ou inoguchi) ou o-choko (avec le préfixe honorifique « o ») est une petite coupe (de 2 à 4 cm de diamètre et de hauteur) en céramique ou porcelaine destinée au service du saké, l'alcool de riz du Japon. Historiquement, cette vaisselle contenait une sauce pour le service des soba, les nouilles japonaises, mais à la faveur de la popularité du saké durant la période d'Edo, elle fut peu à peu consacrée au seul service de l’alcool....",
-    "family": "",
-    "sources": [
-      {
-        "title": "Choko",
-        "url": "https://fr.wikipedia.org/wiki/Choko"
-      }
-    ]
-  },
-  {
     "id": "irori",
     "name": "Irori",
     "cuisine": "Japanese",
@@ -383913,76 +383828,6 @@
     ]
   },
   {
-    "id": "sakazuki",
-    "name": "Sakazuki",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un sakazuki (盃) est une petite coupe à saké très évasée, en porcelaine ou plus rarement en bois laqué, voire en métal. Il est destiné au service officiel ou cérémoniel du saké ou du toso (ou O-toso dans sa forme honorifique), notamment lors des mariages ou autres célébrations du shintoïsme, (particulièrement au Nouvel An). On y verse l'alcool, puis le sakazuki est échangé ou partagé entre les célébrants qui y boivent à trois reprises, cela symbolisant un lien, une...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Sakazuki",
-        "url": "https://fr.wikipedia.org/wiki/Sakazuki"
-      }
-    ]
-  },
-  {
-    "id": "guinomi",
-    "name": "Guinomi",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [
-      "Guinomis"
-    ],
-    "description": "Un guinomi (ぐい呑み) est une coupe en céramique destinée au service du saké, l'alcool de riz japonais. Il ressemble au choko, mais avec une plus grande taille (6 à 8 cm de diamètre et autant de hauteur), restant néanmoins plus petit qu'un chawan, destiné au service du thé. Il peut avoir un pied et même de petites anses. Il est destiné à la consommation personnelle du saké réchauffé à 50° au maximum qui doit se boire d’un trait, au contraire des choko et sakazuki, qui sont de...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Guinomi",
-        "url": "https://fr.wikipedia.org/wiki/Guinomi"
-      }
-    ]
-  },
-  {
-    "id": "choshi-recipient",
-    "name": "Chōshi (récipient)",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un chōshi (銚子) ou hisage (提子) est un pichet traditionnel destiné au service du saké, l'alcool de riz du Japon. Il peut être en métal, en céramique, en porcelaine ou en bois laqué. Contrairement au tokkuri, il a un bec verseur et une anse, et ressemble fort à une théière, mais peut ne pas avoir de couvercle. Un nagaechōshi (長柄銚子) ou sashinabe et sasunabe, désigne le même type de verseuse mais avec un très long manche au lieu d'une anse, et sans couvercle. Il est...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Chōshi (récipient)",
-        "url": "https://fr.wikipedia.org/wiki/Ch%C5%8Dshi_(r%C3%A9cipient)"
-      }
-    ]
-  },
-  {
-    "id": "shuki",
-    "name": "Shuki",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un shuki (酒器) est un service à saké, l'alcool de riz traditionnel japonais. Il se compose de différentes parties : bouteille, pichet, coupes et accessoires. Il est en céramique en général, mais peut aussi être en métal, en bois, en bambou, en verre ou en plastique, selon l'usage (saké servi glacé ou réchauffé) ou la destination (consommation personnelle, familiale, officielle, cérémonielle). Le service à saké varie en effet de celui du toso (saké du Nouvel An) par...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Shuki",
-        "url": "https://fr.wikipedia.org/wiki/Shuki"
-      }
-    ]
-  },
-  {
     "id": "komodaru",
     "name": "Komodaru",
     "cuisine": "Japanese",
@@ -384013,40 +383858,6 @@
       {
         "title": "Shirozake",
         "url": "https://fr.wikipedia.org/wiki/Shirozake"
-      }
-    ]
-  },
-  {
-    "id": "heishi",
-    "name": "Heishi",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un heishi (瓶子) est un type de bouteille très ancienne destinée au saké, un alcool traditionnel japonais, à base de riz fermenté. Il peut être en bois laqué, en métal, en porcelaine ou en céramique. Il a une forme inspiré à la fois du monde arabe et chinois (du meiping notamment), avec un col miniature, des épaules larges et un corps resserré près du pied. Sa taille est variable mais il peut mesurer jusqu'à 33 cm de haut et 24 cm de diamètre. En général, il est destiné à...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Heishi",
-        "url": "https://fr.wikipedia.org/wiki/Heishi"
-      }
-    ]
-  },
-  {
-    "id": "chirori",
-    "name": "Chirori",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un chirori (銚釐) ou tampo (湯婆) est un pichet traditionnel (d'origine chinoise) destiné au service du saké, la bière traditionnelle japonaise. Il est généralement en métal (mais existe en céramique et en bois laqué) et sa conductibilité thermique est utile pour réchauffer ou refroidir rapidement le saké afin de le servir ensuite à bonne température dans une coupe (choko). Il a une forme cylindrique avec une poignée située au bord de l'ouverture, et est doté d'un bec verseur...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Chirori",
-        "url": "https://fr.wikipedia.org/wiki/Chirori"
       }
     ]
   },
@@ -384931,23 +384742,6 @@
       {
         "title": "Mura-suzume",
         "url": "https://fr.wikipedia.org/wiki/Mura-suzume"
-      }
-    ]
-  },
-  {
-    "id": "cuiseur-vapeur-en-bambou",
-    "name": "Cuiseur vapeur en bambou",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le cuiseur vapeur en bambou (chinois : zhēnglóng, 蒸笼 ; 蒸笼蒸籠) est un ustensile de cuisine originaire de la dynastie Han, dans la région de Canton. Le cuiseur à vapeur en bambou est utilisé dans la cuisine chinoise, et depuis 5 000 ans dans le sud de la Chine. Sa fabrication se fait en enlevant la peau du bambou, en le trempant dans l'eau, en le façonnant en cercle et en le martelant avec des clous. La base est composée de lamelles de bambou tressées et la fabrication peut...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuiseur vapeur en bambou",
-        "url": "https://fr.wikipedia.org/wiki/Cuiseur_vapeur_en_bambou"
       }
     ]
   },
@@ -396638,7 +396432,7 @@
   {
     "id": "liegnitzer-bombe",
     "name": "Liegnitzer Bombe",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -397862,7 +397656,7 @@
   {
     "id": "wassersuppe-gericht",
     "name": "Wassersuppe (Gericht)",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -397930,7 +397724,7 @@
   {
     "id": "wellwurst",
     "name": "Wellwurst",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -398814,7 +398608,7 @@
   {
     "id": "neisser-konfekt",
     "name": "Neisser Konfekt",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -398967,7 +398761,7 @@
   {
     "id": "grunberger-sekt",
     "name": "Grünberger Sekt",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399103,7 +398897,7 @@
   {
     "id": "ratiborer-pfefferkuchen",
     "name": "Ratiborer Pfefferkuchen",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399171,7 +398965,7 @@
   {
     "id": "warthaer-pfefferkuchen",
     "name": "Warthaer Pfefferkuchen",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399188,7 +398982,7 @@
   {
     "id": "warmbrunner-geback",
     "name": "Warmbrunner Gebäck",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399715,7 +399509,7 @@
   {
     "id": "schlesischer-mohnstriezel",
     "name": "Schlesischer Mohnstriezel",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -413259,23 +413053,6 @@
       {
         "title": "Ada (plat)",
         "url": "https://fr.wikipedia.org/wiki/Ada_(plat)"
-      }
-    ]
-  },
-  {
-    "id": "tiffin-objet",
-    "name": "Tiffin (objet)",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Un tiffin, porteur tiffin (anglais : tiffin carrier, de tiffin, qui désigne en Inde un repas léger, et qui vient de l'argot anglais to tiff signifie siroter un alcool), dabba ou Henkelmann sont des boîtes à déjeuner utilisées en Asie et dans les Caraïbes, assemblages de gamelles formant une sorte de tour, avec le compartiment du bas contenant généralement le riz",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tiffin (objet)",
-        "url": "https://fr.wikipedia.org/wiki/Tiffin_(objet)"
       }
     ]
   },

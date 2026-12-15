@@ -503519,7 +503519,7 @@
     "name": "Zembrocal",
     "name_variations": [],
     "description": "Le zembrocal est un plat de riz épicé de La Réunion qu’on trouve comme accompagnement ou comme plat principal.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -503539,10 +503539,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Zembrocal. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Zembrocal. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Zembrocal. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Zembrocal. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Zembrocal. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3575170 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3575170 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3575170 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Zembrocal. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Zembrocal. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Zembrocal. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Zembrocal. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Zembrocal. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3575170 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3575170 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3575170 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Zembrocal, https://fr.wikipedia.org/wiki/Zembrocal"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Zembrocal. Score 4."
   },
   {
     "id": "achard-cuisine",
@@ -509745,7 +509745,7 @@
     "name": "Bonbon cravate",
     "name_variations": [],
     "description": "Le bonbon cravate est une friandise croustillante consommée sur l'île de La Réunion. Fabriquée à partir d'une pâte à base de farine, de riz et de sucre à laquelle on fait subir une friture à l'huile, elle est vendue dans les boulangeries et les épiceries de quartier, notamment dans les boutiques chinoises. Son nom lui vient de sa forme : celle d'une fine feuille rectangulaire torsadée en son centre pour ressembler à un nœud papillon.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -509765,10 +509765,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bonbon cravate. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bonbon cravate. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bonbon cravate. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bonbon cravate. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bonbon cravate. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2909960 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2909960 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2909960 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2909960 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2909960 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bonbon cravate. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bonbon cravate. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bonbon cravate. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bonbon cravate. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bonbon cravate. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2909960 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2909960 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2909960 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2909960 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2909960 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bonbon cravate, https://fr.wikipedia.org/wiki/Bonbon_cravate"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Bonbon_cravate. Score 4."
   },
   {
     "id": "bonbon-la-rouroute",
@@ -509805,7 +509805,7 @@
     "name": "Bonbon miel",
     "name_variations": [],
     "description": "Le bonbon miel est une petite pâtisserie au miel consommée à La Réunion.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -509825,10 +509825,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bonbon miel. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bonbon miel. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bonbon miel. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bonbon miel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bonbon miel. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2909962 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2909962 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2909962 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2909962 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2909962 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bonbon miel. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bonbon miel. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bonbon miel. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bonbon miel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bonbon miel. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2909962 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2909962 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2909962 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2909962 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2909962 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bonbon miel, https://fr.wikipedia.org/wiki/Bonbon_miel"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Bonbon_miel. Score 4."
   },
   {
     "id": "croute-aux-champignons",
@@ -510537,7 +510537,7 @@
     "name": "Bouchon (bouchée de viande)",
     "name_variations": [],
     "description": "Un bouchon est une petite bouchée de viande de porc ou de poulet, entourée de pâte cuite à la vapeur, que l'on sert généralement en tant qu'apéritif chaud sur l'île de La Réunion, département d'outre-mer français dans l'océan Indien.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -510557,10 +510557,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bouchon (bouchée de viande). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q20898093 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q20898093 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q20898093 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q20898093 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q20898093 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bouchon (bouchée de viande). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bouchon (bouchée de viande). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q20898093 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q20898093 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q20898093 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q20898093 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q20898093 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bouchon (bouchée de viande), https://fr.wikipedia.org/wiki/Bouchon_(bouch%C3%A9e_de_viande)"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Bouchon_(bouch%C3%A9e_de_viande). Score 4."
   },
   {
     "id": "salade-de-pissenlit",
@@ -510971,10 +510971,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine French matched the language of the cited page, not what it says. French Wikipedia: Bonbon coco (au coco râpé), https://fr.wikipedia.org/wiki/Bonbon_coco_(au_coco_r%C3%A2p%C3%A9) names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it a sweet from Réunion. Cuisine restored as Réunion, score 4 (before the sweep: French, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The lead was read. Cuisine stays Réunion. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The lead does not name one origin. Cuisine stays Réunion. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The rest of the introduction does not name one origin. Cuisine stays Réunion. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Réunion. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bonbon coco (au coco râpé). No tight frame naming one cuisine was applied. Cuisine stays Réunion. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2909959 states no country of origin. Cuisine stays Réunion. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2909959 states no cuisine. Cuisine stays Réunion. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2909959 description also states Malagasy, which was not applied. Cuisine stays Réunion. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Réunion. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2909959 fr description does not state one cuisine. Cuisine stays Réunion. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2909959 part of or subclass does not state one cuisine. Cuisine stays Réunion. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Réunion. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine French matched the language of the cited page, not what it says. French Wikipedia: Bonbon coco (au coco râpé), https://fr.wikipedia.org/wiki/Bonbon_coco_(au_coco_r%C3%A2p%C3%A9) names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it a sweet from Réunion. Cuisine restored as Réunion, score 4 (before the sweep: French, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The lead was read. Cuisine stays Réunion. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The lead does not name one origin. Cuisine stays Réunion. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The rest of the introduction does not name one origin. Cuisine stays Réunion. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bonbon coco (au coco râpé). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Réunion. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bonbon coco (au coco râpé). No tight frame naming one cuisine was applied. Cuisine stays Réunion. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2909959 states no country of origin. Cuisine stays Réunion. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2909959 states no cuisine. Cuisine stays Réunion. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2909959 description also states Malagasy, which was not applied. Cuisine stays Réunion. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Réunion. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2909959 fr description does not state one cuisine. Cuisine stays Réunion. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2909959 part of or subclass does not state one cuisine. Cuisine stays Réunion. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Réunion. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine stays Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "French Wikipedia: Bonbon coco (au coco râpé), https://fr.wikipedia.org/wiki/Bonbon_coco_(au_coco_r%C3%A2p%C3%A9). The dish's own page; its lead, re-read 2026-12-05, names Réunion as the only cuisine or country of origin, so the score is 4."
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Bonbon_coco_(au_coco_r%C3%A2p%C3%A9). Score 4."
   },
   {
     "id": "soupe-au-caillou",
@@ -514125,7 +514125,7 @@
     "name": "Coupe-frites",
     "name_variations": [],
     "description": "Le coupe-frites est un ustensile de cuisine conçu pour découper les pommes de terre en bâtonnets en vue de la préparation des frites. Cet ustensile manuel dispose généralement d'une presse à levier qui permet de minimiser l'effort de l'utilisateur. D'abord fabriqué en métal, le coupe-frites, souvent vendu avec plusieurs grilles interchangeables, de calibrage différents (et parfois, comme dans le cas du Vite-Frite, avec des accessoires pour couper les pommes en quartier et...",
-    "cuisine": "French",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -514145,10 +514145,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Coupe-frites. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coupe-frites. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coupe-frites. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coupe-frites. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coupe-frites. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2999035 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2999035 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2999035 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Coupe-frites. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coupe-frites. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coupe-frites. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coupe-frites. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coupe-frites. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2999035 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2999035 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2999035 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was French, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coupe-frites, https://fr.wikipedia.org/wiki/Coupe-frites"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Coupe-frites, https://fr.wikipedia.org/wiki/Coupe-frites. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "bescoin",
@@ -516343,7 +516343,7 @@
     "name": "Gratin de chouchou",
     "name_variations": [],
     "description": "Le gratin de chouchou, couramment appelé gratin chouchou, est un gratin très populaire tant à l'île Maurice que dans l'île de La Réunion, à base de chouchou.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -516363,10 +516363,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gratin de chouchou. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3115700 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3115700 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3115700 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gratin de chouchou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gratin de chouchou. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3115700 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3115700 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3115700 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gratin de chouchou, https://fr.wikipedia.org/wiki/Gratin_de_chouchou"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Gratin_de_chouchou. Score 4."
   },
   {
     "id": "escargots-a-la-provencale",
@@ -516583,7 +516583,7 @@
     "name": "Rougail morue",
     "name_variations": [],
     "description": "Le rougail morue est une variante du rougail à base de morue séchée et dessalée. Le rougail est un plat épicé à base de tomates coupées en petits dés, d'oignons émincés et de piments (de préférence des piments oiseau), éventuellement de gingembre pilé (parfois on utilise aussi du curcuma et un peu de thym). Il existe aussi une variante dans laquelle on utilise de l'ail. Le tout est accompagné de riz. Ces plats sont très appréciés des créoles et des Français...",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -516603,10 +516603,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Rougail morue. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Rougail morue. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Rougail morue. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Rougail morue. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Rougail morue. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3443153 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3443153 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3443153 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3443153 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3443153 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Rougail morue. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Rougail morue. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Rougail morue. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Rougail morue. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Rougail morue. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3443153 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3443153 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3443153 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3443153 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3443153 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Rougail morue, https://fr.wikipedia.org/wiki/Rougail_morue"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Rougail_morue. Score 4."
   },
   {
     "id": "knack-saucisse",
@@ -517363,7 +517363,7 @@
     "name": "Sosso maïs",
     "name_variations": [],
     "description": "Le sosso maïs est un plat de la cuisine réunionnaise constituant en une bouillie de farine de maïs. Il est généralement servi chaud dans une assiette creuse.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -517383,10 +517383,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Sosso maïs. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sosso maïs. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sosso maïs. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sosso maïs. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sosso maïs. The introduction names Réunion, which was not applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3491360 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3491360 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3491360 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Sosso maïs. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sosso maïs. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sosso maïs. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sosso maïs. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sosso maïs. The introduction names Réunion, which was not applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3491360 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3491360 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3491360 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sosso maïs, https://fr.wikipedia.org/wiki/Sosso_ma%C3%AFs"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Sosso_ma%C3%AFs. Score 4."
   },
   {
     "id": "haricots-rouges-a-la-vigneronne",
@@ -518346,7 +518346,7 @@
     "name": "Grains",
     "name_variations": [],
     "description": "Les « grains » sont les légumes secs utilisés pour l'alimentation humaine sur l'île de La Réunion. Ils accompagnent traditionnellement le riz et le carri dans un même plat. Il est appelé « lo grin » localement. Haricots rouges, haricots blancs, pois du Cap et lentilles sont le plus souvent consommés.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -518366,10 +518366,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Grains. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Grains. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Grains. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Grains. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Grains. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3113314 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3113314 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3113314 description also states Réunion, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3113314 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Grains. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Grains. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Grains. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Grains. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Grains. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3113314 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3113314 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3113314 description also states Réunion, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3113314 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grains, https://fr.wikipedia.org/wiki/Grains"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Grains. Score 4."
   },
   {
     "id": "bardatte",
@@ -518976,7 +518976,7 @@
     "name": "Tisaneur",
     "name_variations": [],
     "description": "À La Réunion, le tisaneur est une personne qui fabrique des tisanes. Connu de tous, il guérit les individus uniquement à base de plantes. C'est celui tout d'abord, qui cueille et vend ce qu'il a récolté. Mais encore, celui qui vend les plantes achetées à une tierce personne. Barat, un anthropologue, en donne sa propre définition : pour lui, les tisaneurs « désignent ceux qui connaissent les vertus médicinales des plantes ou sont capables de guérir par des massages...",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -518996,10 +518996,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Tisaneur. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tisaneur. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tisaneur. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tisaneur. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Tisaneur. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3529414 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3529414 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3529414 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3529414 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3529414 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Tisaneur. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tisaneur. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tisaneur. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tisaneur. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Tisaneur. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3529414 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3529414 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3529414 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3529414 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3529414 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tisaneur, https://fr.wikipedia.org/wiki/Tisaneur"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Tisaneur. Score 4."
   },
   {
     "id": "castor-et-pollux-elephants",
@@ -519096,7 +519096,7 @@
     "name": "Lentille de Cilaos",
     "name_variations": [],
     "description": "La lentille de Cilaos est un type de lentilles cultivé sur l'île de La Réunion. Comme son nom l'indique, elle est produite dans le cirque naturel de Cilaos, sur le territoire de la commune du même nom, où sa culture est traditionnelle. Elle est de petite taille et traditionnellement servie avec du riz.",
-    "cuisine": "French",
+    "cuisine": "Réunion",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -519116,10 +519116,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Lentille de Cilaos. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3229521 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3229521 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3229521 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3229521 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lentille de Cilaos. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Lentille de Cilaos. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3229521 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3229521 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3229521 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3229521 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lentille de Cilaos, https://fr.wikipedia.org/wiki/Lentille_de_Cilaos"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Réunion. https://fr.wikipedia.org/wiki/Lentille_de_Cilaos. Score 4."
   },
   {
     "id": "rapee",
@@ -520007,7 +520007,7 @@
     "name": "Kabarachois",
     "name_variations": [],
     "description": "Le Kabarachois Kréol est une animation culturelle, musicale et folklorique de l'île de La Réunion. Il se déroule tous les quatrièmes samedis du mois dans le quartier Le Barachois à Saint-Denis, situé sur le front de mer de Saint-Denis. Le Kabarachois kréol a été mis en place par la municipalité de la commune depuis 2010, et la première manifestation a eu lieu le 23 octobre 2010. L'appellation kabarachois (« kabar » ou « kabaré » qui décrit une fête créole et « Barachois »...",
-    "cuisine": "French",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -520027,10 +520027,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Kabarachois. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kabarachois. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kabarachois. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kabarachois. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Kabarachois. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3191636 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3191636 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3191636 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3191636 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Kabarachois. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kabarachois. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kabarachois. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kabarachois. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Kabarachois. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3191636 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3191636 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3191636 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3191636 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on fr.wikipedia.org states Réunion. Cuisine was French, now Réunion. Score stays 4. Pass 152 (2026-12-15): The opened page is literature, not a dish. Cuisine was Réunion, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kabarachois, https://fr.wikipedia.org/wiki/Kabarachois"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Kabarachois, https://fr.wikipedia.org/wiki/Kabarachois. The opened page is literature, not a dish. Score 2."
   },
   {
     "id": "boite-b-uf",
@@ -870059,7 +870059,7 @@
     "name": "Coton à fromage",
     "name_variations": [],
     "description": "Le coton à fromage est un morceau de tissu à mailles assez grossières utilisé en cuisine comme tamis. Employé à l'origine pour égoutter le lait caillé utilisé pour faire du fromage, il sert aujourd'hui de filtre pour séparer les liquides visqueux de la matière solide en suspension. Comme il est extrêmement absorbant, il est aussi utilisé pour appliquer certains produits de finition pour les bois tels que les teintures, les huiles et est idéal pour polir certaines cires,...",
-    "cuisine": "French",
+    "cuisine": "Unspecified",
     "category": "cheese",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -870079,10 +870079,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Coton à fromage. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coton à fromage. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coton à fromage. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coton à fromage. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coton à fromage. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2621157 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2621157 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2621157 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2621157 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2621157 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Coton à fromage. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coton à fromage. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coton à fromage. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coton à fromage. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coton à fromage. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2621157 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2621157 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2621157 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2621157 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2621157 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was French, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coton à fromage, https://fr.wikipedia.org/wiki/Coton_%C3%A0_fromage"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Coton à fromage, https://fr.wikipedia.org/wiki/Coton_%C3%A0_fromage. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "confrerie-des-chevaliers-du-taste-fromage-de-france",
@@ -870554,7 +870554,7 @@
     "name": "Butyromètre",
     "name_variations": [],
     "description": "Le butyromètre est un instrument de mesure utilisé pour déterminer la teneur en matière grasse du lait ou des produits laitiers par la méthode Gerber, inventée par le chimiste Suisse Niklaus Gerber. Pour l'utiliser il faut tout d'abord ajouter 10 ml d'acide sulfurique, 11ml de la solution testé et 2ml d'alcool amylique, cela produira une forte réaction exothermique, homogénéiser avent de faire passer à la centrifugeuse pour 5 minutes, une fois les 5 minutes écouler...",
-    "cuisine": "French",
+    "cuisine": "Unspecified",
     "category": "cheese",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -870574,10 +870574,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Butyromètre. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Butyromètre. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Butyromètre. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Butyromètre. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Butyromètre. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q900769 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q900769 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q900769 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q900769 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q900769 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Butyromètre. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Butyromètre. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Butyromètre. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Butyromètre. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Butyromètre. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q900769 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q900769 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q900769 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q900769 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q900769 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was French, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Butyromètre, https://fr.wikipedia.org/wiki/Butyrom%C3%A8tre"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Butyromètre, https://fr.wikipedia.org/wiki/Butyrom%C3%A8tre. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "fleurine",
@@ -879670,7 +879670,7 @@
     "name": "Choko",
     "name_variations": [],
     "description": "Un choko (猪口, parfois aussi appelé choku ou inoguchi) ou o-choko (avec le préfixe honorifique « o ») est une petite coupe (de 2 à 4 cm de diamètre et de hauteur) en céramique ou porcelaine destinée au service du saké, l'alcool de riz du Japon. Historiquement, cette vaisselle contenait une sauce pour le service des soba, les nouilles japonaises, mais à la faveur de la popularité du saké durant la période d'Edo, elle fut peu à peu consacrée au seul service de l’alcool....",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -879690,10 +879690,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Choko. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Choko. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Choko. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Choko. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Choko. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2964374 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2964374 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2964374 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2964374 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Choko. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Choko. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Choko. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Choko. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Choko. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2964374 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2964374 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2964374 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2964374 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Choko, https://fr.wikipedia.org/wiki/Choko"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Choko, https://fr.wikipedia.org/wiki/Choko. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "irori",
@@ -879970,7 +879970,7 @@
     "name": "Sakazuki",
     "name_variations": [],
     "description": "Un sakazuki (盃) est une petite coupe à saké très évasée, en porcelaine ou plus rarement en bois laqué, voire en métal. Il est destiné au service officiel ou cérémoniel du saké ou du toso (ou O-toso dans sa forme honorifique), notamment lors des mariages ou autres célébrations du shintoïsme, (particulièrement au Nouvel An). On y verse l'alcool, puis le sakazuki est échangé ou partagé entre les célébrants qui y boivent à trois reprises, cela symbolisant un lien, une...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -879990,10 +879990,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Sakazuki. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sakazuki. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sakazuki. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sakazuki. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sakazuki. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3469363 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3469363 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3469363 description is not a statement of one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3469363 fr description does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3469363 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Sakazuki. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sakazuki. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sakazuki. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sakazuki. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sakazuki. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3469363 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3469363 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3469363 description is not a statement of one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3469363 fr description does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3469363 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sakazuki, https://fr.wikipedia.org/wiki/Sakazuki"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Sakazuki, https://fr.wikipedia.org/wiki/Sakazuki. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "guinomi",
@@ -880002,7 +880002,7 @@
       "Guinomis"
     ],
     "description": "Un guinomi (ぐい呑み) est une coupe en céramique destinée au service du saké, l'alcool de riz japonais. Il ressemble au choko, mais avec une plus grande taille (6 à 8 cm de diamètre et autant de hauteur), restant néanmoins plus petit qu'un chawan, destiné au service du thé. Il peut avoir un pied et même de petites anses. Il est destiné à la consommation personnelle du saké réchauffé à 50° au maximum qui doit se boire d’un trait, au contraire des choko et sakazuki, qui sont de...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -880022,17 +880022,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Guinomi. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Guinomi. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Guinomi. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Guinomi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Guinomi. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3120633 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3120633 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3120633 description is not a statement of one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3120633 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Guinomi. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Guinomi. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Guinomi. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Guinomi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Guinomi. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3120633 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3120633 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3120633 description is not a statement of one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3120633 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Guinomi, https://fr.wikipedia.org/wiki/Guinomi"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Guinomi, https://fr.wikipedia.org/wiki/Guinomi. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "choshi-recipient",
     "name": "Chōshi (récipient)",
     "name_variations": [],
     "description": "Un chōshi (銚子) ou hisage (提子) est un pichet traditionnel destiné au service du saké, l'alcool de riz du Japon. Il peut être en métal, en céramique, en porcelaine ou en bois laqué. Contrairement au tokkuri, il a un bec verseur et une anse, et ressemble fort à une théière, mais peut ne pas avoir de couvercle. Un nagaechōshi (長柄銚子) ou sashinabe et sasunabe, désigne le même type de verseuse mais avec un très long manche au lieu d'une anse, et sans couvercle. Il est...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -880052,17 +880052,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Chōshi (récipient). No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110880024 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110880024 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110880024 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110880024 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chōshi (récipient). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Chōshi (récipient). No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110880024 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110880024 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110880024 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110880024 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chōshi (récipient), https://fr.wikipedia.org/wiki/Ch%C5%8Dshi_(r%C3%A9cipient)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Chōshi (récipient), https://fr.wikipedia.org/wiki/Ch%C5%8Dshi_(r%C3%A9cipient). The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "shuki",
     "name": "Shuki",
     "name_variations": [],
     "description": "Un shuki (酒器) est un service à saké, l'alcool de riz traditionnel japonais. Il se compose de différentes parties : bouteille, pichet, coupes et accessoires. Il est en céramique en général, mais peut aussi être en métal, en bois, en bambou, en verre ou en plastique, selon l'usage (saké servi glacé ou réchauffé) ou la destination (consommation personnelle, familiale, officielle, cérémonielle). Le service à saké varie en effet de celui du toso (saké du Nouvel An) par...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -880082,10 +880082,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Shuki. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Shuki. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Shuki. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Shuki. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Shuki. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1096365 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1096365 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1096365 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1096365 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Shuki. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Shuki. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Shuki. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Shuki. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Shuki. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1096365 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1096365 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1096365 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1096365 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Shuki, https://fr.wikipedia.org/wiki/Shuki"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Shuki, https://fr.wikipedia.org/wiki/Shuki. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "komodaru",
@@ -880153,7 +880153,7 @@
     "name": "Heishi",
     "name_variations": [],
     "description": "Un heishi (瓶子) est un type de bouteille très ancienne destinée au saké, un alcool traditionnel japonais, à base de riz fermenté. Il peut être en bois laqué, en métal, en porcelaine ou en céramique. Il a une forme inspiré à la fois du monde arabe et chinois (du meiping notamment), avec un col miniature, des épaules larges et un corps resserré près du pied. Sa taille est variable mais il peut mesurer jusqu'à 33 cm de haut et 24 cm de diamètre. En général, il est destiné à...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -880173,17 +880173,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Heishi. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Heishi. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Heishi. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Heishi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Heishi. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3129558 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3129558 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3129558 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3129558 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Heishi. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Heishi. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Heishi. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Heishi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Heishi. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3129558 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3129558 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3129558 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3129558 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Heishi, https://fr.wikipedia.org/wiki/Heishi"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Heishi, https://fr.wikipedia.org/wiki/Heishi. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "chirori",
     "name": "Chirori",
     "name_variations": [],
     "description": "Un chirori (銚釐) ou tampo (湯婆) est un pichet traditionnel (d'origine chinoise) destiné au service du saké, la bière traditionnelle japonaise. Il est généralement en métal (mais existe en céramique et en bois laqué) et sa conductibilité thermique est utile pour réchauffer ou refroidir rapidement le saké afin de le servir ensuite à bonne température dans une coupe (choko). Il a une forme cylindrique avec une poignée située au bord de l'ouverture, et est doté d'un bec verseur...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -880203,10 +880203,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Chirori. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chirori. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chirori. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chirori. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Chirori. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2963961 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2963961 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2963961 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2963961 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Chirori. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chirori. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chirori. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chirori. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Chirori. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2963961 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2963961 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2963961 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2963961 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chirori, https://fr.wikipedia.org/wiki/Chirori"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Chirori, https://fr.wikipedia.org/wiki/Chirori. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "mikado-biscuit",
@@ -882044,7 +882044,7 @@
     "name": "Cuiseur vapeur en bambou",
     "name_variations": [],
     "description": "Le cuiseur vapeur en bambou (chinois : zhēnglóng, 蒸笼 ; 蒸笼蒸籠) est un ustensile de cuisine originaire de la dynastie Han, dans la région de Canton. Le cuiseur à vapeur en bambou est utilisé dans la cuisine chinoise, et depuis 5 000 ans dans le sud de la Chine. Sa fabrication se fait en enlevant la peau du bambou, en le trempant dans l'eau, en le façonnant en cercle et en le martelant avec des clous. La base est composée de lamelles de bambou tressées et la fabrication peut...",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -882064,10 +882064,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cuiseur vapeur en bambou. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3267901 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3267901 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3267901 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3267901 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cuiseur vapeur en bambou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cuiseur vapeur en bambou. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3267901 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3267901 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3267901 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3267901 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cuiseur vapeur en bambou, https://fr.wikipedia.org/wiki/Cuiseur_vapeur_en_bambou"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Cuiseur vapeur en bambou, https://fr.wikipedia.org/wiki/Cuiseur_vapeur_en_bambou. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "natsuko-no-sake",
@@ -907715,7 +907715,7 @@
     "name": "Liegnitzer Bombe",
     "name_variations": [],
     "description": "Die Liegnitzer Bombe ist eine Pfefferkuchen-Spezialität aus Liegnitz in Niederschlesien. Es handelt sich um kleine runde Kuchen aus braunem Lebkuchenteig mit einer Frucht-Marzipan-Füllung. Die Füllung kann zum Beispiel kandierte Kirschen, Orangeat, Rosinen und gehackte Mandeln enthalten. Die Rezeptur wird mit Rosenwasser verfeinert, und das Endprodukt mit Schokoladenguss überzogen. „Liegnitzer Bombe“ ist keine geschützte Herkunftsangabe. Das Gebäck ist seit 1853 in...",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -907735,10 +907735,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Liegnitzer Bombe. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1287602 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1287602 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1287602 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1287602 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1287602 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Liegnitzer Bombe. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Liegnitzer Bombe. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1287602 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1287602 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1287602 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1287602 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1287602 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Liegnitzer Bombe, https://de.wikipedia.org/wiki/Liegnitzer_Bombe"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Liegnitzer_Bombe. Score 4."
   },
   {
     "id": "hanseat-geback",
@@ -909905,7 +909905,7 @@
     "name": "Wassersuppe (Gericht)",
     "name_variations": [],
     "description": "Wassersuppen ist ein allgemeiner Oberbegriff für Suppen, die auf der Grundlage von Wasser und nicht auf der Basis von Brühen, Fonds oder Milch hergestellt werden. Für die Zubereitung kocht man im Wasser stärkehaltige Produkte wie Brot, Reis, Haferflocken, Graupen oder Grieß zu dünnflüssigem Brei. Dieser wird je nach Rezept mit Salz und Gewürzen abgeschmeckt oder mit Zucker und Honig gesüßt. Typische Einlagen sind Trockenfrüchte (Rosinen, Trockenpflaume) und frische...",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -909925,10 +909925,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Wassersuppe (Gericht). No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2551579 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2551579 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2551579 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2551579 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wassersuppe (Gericht). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Wassersuppe (Gericht). No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2551579 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2551579 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2551579 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2551579 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wassersuppe (Gericht), https://de.wikipedia.org/wiki/Wassersuppe_(Gericht)"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Wassersuppe_(Gericht). Score 4."
   },
   {
     "id": "leipziger-rabchen",
@@ -910055,7 +910055,7 @@
     "name": "Wellwurst",
     "name_variations": [],
     "description": "Wellwurst (schlesisch: Wellwurscht) ist eine Brühwurst bzw. Kochwurst aus Schweinefleisch. Sie gilt als Spezialität der Schlesischen Küche, jedoch gibt es ähnliche Würste auch anderswo in Deutschland. Für die Zubereitung kocht man Schwarten und Schweinebauch, anschließend weicht man Weißbrot oder Brötchen in der Fleischbrühe ein. Die Zutaten werden mit einem Fleischwolf fein zerkleinert, und mit Schmalz gebunden, in dem zuvor Zwiebeln angebraten wurden. Typische Gewürze...",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -910075,10 +910075,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Wellwurst. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wellwurst. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wellwurst. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wellwurst. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Wellwurst. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16634750 states Polish, which was not applied. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16634750 cuisine states Silesian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16634750 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16634750 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Wellwurst. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wellwurst. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wellwurst. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wellwurst. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Wellwurst. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16634750 states Polish, which was not applied. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16634750 cuisine states Silesian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16634750 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16634750 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wellwurst, https://de.wikipedia.org/wiki/Wellwurst"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Wellwurst. Score 4."
   },
   {
     "id": "bratspatzlesuppe",
@@ -911675,7 +911675,7 @@
     "name": "Neisser Konfekt",
     "name_variations": [],
     "description": "Neisser Konfekt oder Neisser Pfefferkuchen ist eine Pfefferkuchenspezialität, deren Ursprung in der schlesischen Stadt Neisse liegt.",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -911695,10 +911695,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Neisser Konfekt. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1691624 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1691624 cuisine states Silesian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1691624 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1691624 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Neisser Konfekt. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Neisser Konfekt. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1691624 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1691624 cuisine states Silesian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1691624 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1691624 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Neisser Konfekt, https://de.wikipedia.org/wiki/Neisser_Konfekt"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Neisser_Konfekt. Score 4."
   },
   {
     "id": "schinkenbegrabnis",
@@ -911945,7 +911945,7 @@
     "name": "Grünberger Sekt",
     "name_variations": [],
     "description": "Grünberger Sekt war ein deutscher Sekt. Hergestellt wurde er von 1826 bis 1944 in Grünberg in Schlesien, dem heutigen polnischen Zielona Góra.",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -911965,10 +911965,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Grünberger Sekt. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q15818525 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q15818525 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q15818525 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q15818525 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Grünberger Sekt. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Grünberger Sekt. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q15818525 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q15818525 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q15818525 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q15818525 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grünberger Sekt, https://de.wikipedia.org/wiki/Gr%C3%BCnberger_Sekt"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Gr%C3%BCnberger_Sekt. Score 4."
   },
   {
     "id": "bofflamot",
@@ -912215,7 +912215,7 @@
     "name": "Ratiborer Pfefferkuchen",
     "name_variations": [],
     "description": "Ratiborer Pfefferkuchen (polnisch Raciborskie pierniki, schlesisch Ratteborer Pfafferkucha) sind eine traditionell handwerklich hergestellte Lebkuchenvariante in verschiedenen Sorten, die aus dem oberschlesischen Ratibor (Racibórz) kommen. Er unterscheidet sich prinzipiell durch eine längere Lagerung und Reifung des Grundteiges vor dem Backen von anderen Leb- und Honigkuchenvarianten. Der Ratiborer Pfefferkuchen war und ist dabei kein typisches Saisonprodukt. Er wird auch...",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -912235,10 +912235,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Ratiborer Pfefferkuchen. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q23785743 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q23785743 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q23785743 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q23785743 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ratiborer Pfefferkuchen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Ratiborer Pfefferkuchen. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q23785743 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q23785743 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q23785743 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q23785743 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ratiborer Pfefferkuchen, https://de.wikipedia.org/wiki/Ratiborer_Pfefferkuchen"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Ratiborer_Pfefferkuchen. Score 4."
   },
   {
     "id": "grie-nockerlsuppe",
@@ -912335,7 +912335,7 @@
     "name": "Warthaer Pfefferkuchen",
     "name_variations": [],
     "description": "Warthaer Pfefferkuchen (polnisch Bardzkie Pierniki, schlesisch Woarther Pfafferkucha) waren traditionell handwerklich hergestellte Lebkuchenplätzchen in verschiedenen Sorten, die aus dem niederschlesischen Wallfahrtsort Wartha (seit 1945 Bardo) stammten. Im Gegensatz zu anderen Leb- und Honigkuchenvarianten unterschieden sich das Warthaer Rezept durch eine längere Lagerung und Reifung des Grundteiges vor dem Backen. Die Pfefferkuchentradition in Wartha reichte bis ins...",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -912355,10 +912355,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Warthaer Pfefferkuchen. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q24711750 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q24711750 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q24711750 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q24711750 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Warthaer Pfefferkuchen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Warthaer Pfefferkuchen. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q24711750 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q24711750 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q24711750 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q24711750 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Warthaer Pfefferkuchen, https://de.wikipedia.org/wiki/Warthaer_Pfefferkuchen"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Warthaer_Pfefferkuchen. Score 4."
   },
   {
     "id": "pulsnitzer-lebkuchenfabrik",
@@ -912395,7 +912395,7 @@
     "name": "Warmbrunner Gebäck",
     "name_variations": [],
     "description": "Das Warmbrunner Gebäck (schlesisch Wormboader Gebäck) ist ein Teegebäck aus Warmbrunn (seit 1945 Cieplice Śląskie-Zdrój). „Warmbrunner Gebäck“ ist keine geschützte Herkunftsangabe. Vor 1945 wurde dieses Gebäck in Warmbrunn und Umgebung hergestellt und von dort aus vertrieben. Rezept aus dem schlesischen Kochbuch von 1918 Verlag Gottlieb Korn in Breslau 125 g Butter 150 g Zucker 450 g Mehl 2 Eier 1 TL Backpulver 1 EL Arak Butter und Zucker gründlich verrühren, nach und...",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -912415,10 +912415,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Warmbrunner Gebäck. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q25388871 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q25388871 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q25388871 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q25388871 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Warmbrunner Gebäck. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Warmbrunner Gebäck. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q25388871 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q25388871 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q25388871 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q25388871 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Warmbrunner Gebäck, https://de.wikipedia.org/wiki/Warmbrunner_Geb%C3%A4ck"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Warmbrunner_Geb%C3%A4ck. Score 4."
   },
   {
     "id": "praglsaalz",
@@ -913325,7 +913325,7 @@
     "name": "Schlesischer Mohnstriezel",
     "name_variations": [],
     "description": "Schlesischer Mohnstriezel oder Schlesischer Mohnstrietzel (schlesisch Schläscher Mohstriezel oder Schläscher Mohstrietzel, ostlausitzisch Schläscher Mohstriezl) sind ein traditionelles Gebäck der schlesischen Küche und werden in Schlesien traditionellerweise zur Weihnachtszeit und Ostern gegessen. Der Teig wird aus Mehl, Eigelb, Milch, Butter und Hefe zubereitet. Die Mohnfüllung besteht aus gemahlenem Mohn, Rosinen, Rum und Vanille; die Mandelfüllung aus Rosinen, Rum,...",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -913345,10 +913345,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Schlesischer Mohnstriezel. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q86846384 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q86846384 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q86846384 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q86846384 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Schlesischer Mohnstriezel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Schlesischer Mohnstriezel. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q86846384 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q86846384 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q86846384 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q86846384 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 152 (2026-12-15): Wikipedia category on de.wikipedia.org states Silesian. Cuisine was German, now Silesian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Schlesischer Mohnstriezel, https://de.wikipedia.org/wiki/Schlesischer_Mohnstriezel"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Silesian. https://de.wikipedia.org/wiki/Schlesischer_Mohnstriezel. Score 4."
   },
   {
     "id": "nusstorte",
@@ -948556,7 +948556,7 @@
     "name": "Tiffin (objet)",
     "name_variations": [],
     "description": "Un tiffin, porteur tiffin (anglais : tiffin carrier, de tiffin, qui désigne en Inde un repas léger, et qui vient de l'argot anglais to tiff signifie siroter un alcool), dabba ou Henkelmann sont des boîtes à déjeuner utilisées en Asie et dans les Caraïbes, assemblages de gamelles formant une sorte de tour, avec le compartiment du bas contenant généralement le riz",
-    "cuisine": "Indian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -948576,10 +948576,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine indienne. Pass 123 (2026-12-15): Opened Wikipedia: Tiffin (objet). The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tiffin (objet). The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tiffin (objet). The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tiffin (objet). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Tiffin (objet). No tight frame naming one cuisine was applied. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7801287 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7801287 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7801287 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7801287 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine indienne. Pass 123 (2026-12-15): Opened Wikipedia: Tiffin (objet). The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tiffin (objet). The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tiffin (objet). The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tiffin (objet). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Tiffin (objet). No tight frame naming one cuisine was applied. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7801287 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7801287 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7801287 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7801287 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 152 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Indian, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tiffin (objet), https://fr.wikipedia.org/wiki/Tiffin_(objet)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Tiffin (objet), https://fr.wikipedia.org/wiki/Tiffin_(objet). The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "ram-kand-mool",
