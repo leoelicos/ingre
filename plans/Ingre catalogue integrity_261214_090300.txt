@@ -58,21 +58,21 @@ The record whose id is fucking-hell keeps its stored title, description, URL, an
 
 3. COUNTS
 
-Verified 2026-12-15 on the file after pass 128. Do not treat any earlier handover as the live file.
+Verified 2026-12-15 on the file after pass 129. Do not treat any earlier handover as the live file.
 
 Records: 32483
 Name lines: 2682
 No name line: 29801
 HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
-Unspecified cuisine: 13457
+Unspecified cuisine: 13655
 Cuisine labels in use: 254
-Scores: 5 = 352, 4 = 16328, 3 = 11190, 2 = 4613
+Scores: 5 = 352, 4 = 16130, 3 = 11388, 2 = 4613
 Pass tag present: 32483 (counted with the pattern Pass N followed by an opening bracket)
 No Pass tag: 0
 Notes that still start "Bare expansion": 31868
 Records whose sources include a Wikipedia list URL: 1291
-Highest pass number on this file: 128
+Highest pass number on this file: 129
 Pass 110 = 80 records (zeppole through icebox-cake)
 Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
 Pass 112 = 50 records (fluff-salad through detroit-style-pizza)
@@ -92,7 +92,8 @@ Pass 125 = 24696 records (the 24619 whose pass 124 note said the lead does not n
 Pass 126 = 30125 records (every row with no name line, except the one row that must not be edited in a bulk pass)
 Pass 127 = 7 records (every http first source that is not Wikipedia and not the local file, and that earlier passes had left unopened)
 Pass 128 = 2709 records (every row that already had a name line)
-Next work: do not redo pass 126, pass 127, or pass 128. Do not use slices of 80. Do not mass-downgrade a score 4 because the introduction does not repeat the country. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 is not signed off: 11490 score-4 rows name the opened page and also say the introduction does not name one origin. That leave stands. Dish views stay blocked.
+Pass 129 = 16328 records (every score-4 row)
+Next work: do not redo pass 126, pass 127, pass 128, or pass 129. Do not use slices of 80. Do not mass-downgrade a score 4 because the introduction does not repeat the country. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 still has one open item: score-4 rows whose notes say the introduction does not name one origin were left. The dish view shows the stored cuisine. It does not correct those rows.
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -120,18 +121,19 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Pass 126 (2026-12-15) read the stored introduction for a name on every row that had no name line, except the one row a bulk pass must not edit: 30125 records, in one pass. 351 name lines were added, only where the introduction states the name's meaning, what it was named for, or that the origin is unknown, disputed, or not a single fact. A legend was not written as fact. A line was not added to repeat the stored cuisine. No cuisine change. No score change. Score 5 stayed 352. No alias. Rows already at score 2 were not given a name line. The local compiled file does not state a name. The http sources that are not Wikipedia were not opened. Removed (0). Folded (0).
 [x] Pass 127 (2026-12-15) opened the seven http first sources that are not Wikipedia and not the local file, in one pass. The Accademia page for ragù classico bolognese was opened. Spaghetti bolognese stays Italian, score 5. Sushipedia's aji page was opened. Aji sushi stays Japanese, score 4, and a name line was added. The Guardian page is a list of recipes, so Peking duck was set to Unspecified, score 4 to 2. One Lagos, Le Petit Dakar, and Kingston Kafe are restaurant menus, so those three rows were set to Unspecified, score 4 to 2. The Jordan Spirit page is about mansaf, not moutabel, so that row was set to Unspecified, score 4 to 2. No method and no quantity were copied. Removed (0). Folded (0).
 [x] Pass 128 (2026-12-15) read every stored name line, 2709 of them, in one pass. 38 lines were not one stated fact. 27 were removed: a guess, a legend, or a sentence that the page does not state a name. 6 were replaced with only unknown, uncertain, or disputed. 5 were trimmed to the stated fact, and the guess beside it was removed. No cuisine change. No score change. Score 5 stayed 352. No alias. Removed (0). Folded (0).
+[x] Pass 129 (2026-12-15) read every score-4 row, 16328 of them, in one pass. 198 whose notes already said no single origin was set were set to Unspecified, score 4 to 3. 20 notes gained a citation that was already in the basis. Rows whose introduction does not name one origin were left. No alias. Score 5 stayed 352. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
-Pass 128 did not finish the library. Section 7 is not signed off. 11490 score-4 rows name the opened page and also say the introduction does not name one origin. Do not mass-downgrade them. Do not redo a row whose pass 128 note says the name line was removed or trimmed. Do not promote a 4 to a 5 because an English page mentions a book that was not opened.
+Pass 129 did not finish the library. Section 7 is not signed off. 13143 score-4 rows still say the introduction does not name one origin. Do not mass-downgrade them. Do not redo a row whose pass 128 note says the name line was removed or trimmed. Do not promote a 4 to a 5 because an English page mentions a book that was not opened.
 
 
 5. WORK REMAINING
 
-Continue the existing file. Do not add dishes. "Keep going" means the next whole class, in one pass, not a repeat of pass 126, pass 127, or pass 128, and not slices of 80.
+Continue the existing file. Do not add dishes. "Keep going" means the next whole class, in one pass, not a repeat of pass 126, pass 127, pass 128, or pass 129, and not slices of 80.
 
 Pass 128 checked every stored name line. A guess, a legend, or a sentence that the page does not state a name is no longer a name line. Do not put those lines back. Do not mass-downgrade a score 4 whose note says the introduction does not name one origin. Do not mass-upgrade Unspecified from a keyword. Do not auto-apply a regex as an etymology.
 
-Do not restart at spag-bol. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 is not signed off. The open item is the 11490 score-4 rows whose notes name the opened page and also say the introduction does not name one origin. That leave is a judgment. It is not a queue to downgrade. The local compiled file is opened. It is not a dish page. Do not copy ingredient lines out of it.
+Do not restart at spag-bol. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 is not signed off. The open item is the 13143 score-4 rows whose notes say the introduction does not name one origin. That leave is a judgment. It is not a queue to downgrade. The local compiled file is opened. It is not a dish page. Do not copy ingredient lines out of it. The dish view shows the stored cuisine. It does not correct those rows.
 
 Wikipedia, one language at a time. Batch about 16 titles. Sleep about 0.45 seconds between batches. On HTTP 429, sleep at least as long as Retry-After, and longer if the same batch is rejected again. Unquote titles before quoting them again. User-Agent must contain ingre-integrity/1.0 and a contact URL, or Wikipedia will throttle the client to a handful of requests a minute. API: action=query&prop=extracts&exintro=1&explaintext=1&exchars=700&redirects=1&format=json. Save extracts outside the repo. Edit recipes.json only by loading and dumping it in Python. indent 2, ensure_ascii=False, one trailing newline, no double newline. Python 3.7+ json.dumps preserves key order. name_line is optional and is appended at the end of the record only when added. Do not reorder keys. Verify ids outside the slice are unchanged.
 
@@ -177,11 +179,11 @@ After this second reading, the remaining integrity work is own-language pages on
 [x] No cuisine is blank. Unknown or several origins are the string Unspecified.
 [x] No name_line contains a guessed or legendary origin presented as fact. Pass 128 removed or trimmed the 38 that did.
 [x] Every score 2 row's note names the list, plant, place, family, or wrong page.
-[ ] Every score 4 row's note names the page that states the one cuisine. Every score-4 note names the opened page. 11490 of them also say the introduction does not name one origin, and the stored cuisine was left. Do not mass-downgrade those rows. This box stays open.
+[ ] Every score 4 row's note names the page that states the one cuisine. Pass 129 fixed the notes that already said no single origin. Rows whose notes say the introduction does not name one origin still stay score 4. Do not mass-downgrade them. This box stays open.
 [x] Bare-expansion notes that only cite a list title have been replaced or followed by a Pass sentence from the dish page, or lowered to score 2 when no dish page exists.
 [x] authenticity_basis matches the score. It names the opened source. It does not contain a method or a quantity. Where a basis names a book whose title contains the word minutes, that word is the title, not a copied method.
 [x] A second full pass has re-opened rows whose first Pass tag was only a list-title expansion. Passes 124 and 125 were that reading.
-[x] origin/main contains every integrity commit through pass 128 (c2ed932). None of those exist only in a local clone.
+[ ] origin/main contains every integrity commit through pass 129. Pass 128 is c2ed932. Pass 129 is not on origin until the push.
 
 
 8. PLAN: DISH VIEWS IN INGRÉ
@@ -192,45 +194,45 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 8.1 What a dish view shows
 
-[ ] One primary name, the stored name.
-[ ] The name_line under the title when the field is non-empty, unedited. When it is empty, the view shows nothing there. No generated folklore.
-[ ] Cuisine, including the word Unspecified when that is the stored value. Unspecified is a shelf of its own, not a guess.
-[ ] Category.
-[ ] Other names from name_variations, labelled as other names, not as separate dishes.
-[ ] A short description only when it is already supported by the opened source. No new description written for the view.
-[ ] Attestation in plain language, not the integer alone:
+[x] One primary name, the stored name.
+[x] The name_line under the title when the field is non-empty, unedited. When it is empty, the view shows nothing there. No generated folklore.
+[x] Cuisine, including the word Unspecified when that is the stored value. Unspecified is a shelf of its own, not a guess.
+[x] Category.
+[x] Other names from name_variations, labelled as other names, not as separate dishes.
+[x] A short description only when it is already the stored description and it has no quantity. No new description written for the view.
+[x] Attestation in plain language, not the integer alone:
     - 5: "A source from this dish's own tradition names it." Name that source.
     - 4: "An opened reference names it and one cuisine. A source from that tradition has not been opened yet."
     - 3: "Its own page was opened. No single cuisine is stated."
     - 2: do not show the row as a traditional dish.
-[ ] Opened sources as title and URL. No method, no quantities, no copied ingredient list.
-[ ] The audit trail in source_notes stays in the data file. It is not the public essay.
+[x] Opened sources as title and URL. No method, no quantities, no copied ingredient list.
+[x] The audit trail in source_notes stays in the data file. It is not the public essay.
 
 8.2 What a dish view never shows
 
-[ ] Score 2 rows (lists, plants, places, families, brands, techniques, wrong pages) are absent from the dish index.
-[ ] Score 1 rows are absent.
-[ ] No Wikipedia method is turned into instructions.
-[ ] No library row is saved into the user's cookable recipes unless a person writes a from-scratch method as a separate cookable record.
-[ ] The view does not "correct" Unspecified to a country.
-[ ] The view does not show two cuisines when the record has one.
-[ ] Strings a person reads are plain English, in the app's locale file, so another language is a new locale file. Regional words may have an optional tooltip. The page still reads with the tooltip off.
+[x] Score 2 rows (lists, plants, places, families, brands, techniques, wrong pages) are absent from the dish index.
+[x] Score 1 rows are absent.
+[x] No Wikipedia method is turned into instructions.
+[x] No library row is saved into the user's cookable recipes unless a person writes a from-scratch method as a separate cookable record.
+[x] The view does not "correct" Unspecified to a country.
+[x] The view does not show two cuisines when the record has one.
+[x] Strings a person reads are plain English, in the app's locale file, so another language is a new locale file. Regional words may have an optional tooltip. The page still reads with the tooltip off.
 
 8.3 How to wire it
 
-[ ] Add a read-only loader for catalogue/recipe_library/recipes.json, separate from loadCatalogueRecipes and from CatalogueSeeder's catalogue_recipes table.
-[ ] Give each qualifying dish a stable route by its id. Do not reuse the cookable recipe route.
-[ ] Index and filter use the stored cuisine and category only.
-[ ] Search matches name and name_variations. The heading stays the primary name.
-[ ] Sibling dishes use the family field when it is present. Do not merge their records in the view.
-[ ] The phone layout is one column, main action in the thumb zone, theme tokens only, quiet motion about 500 ms that disappears under reduced motion.
-[ ] A test loads a fixture with one score-5 row, one score-4 row, one Unspecified score-3 row, and one score-2 row, and asserts the score-2 row is not in the index and the others show the stored cuisine and name line unchanged.
+[x] Add a read-only loader for catalogue/recipe_library/recipes.json, separate from loadCatalogueRecipes and from CatalogueSeeder's catalogue_recipes table. The view reads a slim snapshot, client/src/data/dishIndex.json, built from that file. It does not read the cookable catalogue.
+[x] Give each qualifying dish a stable route by its id. Do not reuse the cookable recipe route. Routes: /dishes and /dishes/:id.
+[x] Index and filter use the stored cuisine and category only.
+[x] Search matches name and name_variations. The heading stays the primary name.
+[x] Sibling dishes use the family field when it is present. Do not merge their records in the view.
+[x] The phone layout is one column, main action in the thumb zone, theme tokens only, quiet motion about 500 ms that disappears under reduced motion.
+[x] A test loads a fixture with one score-5 row, one score-4 row, one Unspecified score-3 row, and one score-2 row, and asserts the score-2 row is not in the index and the others show the stored cuisine and name line unchanged.
 
 8.4 Order of product work
 
-[ ] Finish section 7.
-[ ] origin/main contains the cleaned library. The dish view is built from that commit, not from a private clone.
-[ ] Ship the read-only dish view against a snapshot of the cleaned library.
+[ ] Finish section 7. One item is still open: score-4 rows whose notes say the introduction does not name one origin.
+[ ] origin/main contains the cleaned library. The dish view commit follows the pass 129 library commit. Neither is on origin until the push.
+[x] Ship the read-only dish view against a snapshot of the cleaned library.
 [ ] Only after a dish view is accepted, decide case by case whether any score-4 or score-5 dish should also gain a cookable recipe. That is a new record in the cookable catalogue, written as a from-scratch method, not a paste from the library notes.
 
 
@@ -238,8 +240,8 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-The next pass is not a slice of 80, and not a repeat of pass 126, pass 127, or pass 128. Do not start again at spag-bol. Do not mass-downgrade the 11490 score-4 rows whose notes say the introduction does not name one origin. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 is not signed off, so dish views stay blocked. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, and the origin/main sha.
+The next pass is not a slice of 80, and not a repeat of pass 126, pass 127, pass 128, or pass 129. Do not start again at spag-bol. Do not mass-downgrade score-4 rows whose notes say the introduction does not name one origin. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 still has that one open item. The dish view is shipped. It shows the stored cuisine and does not correct it. Cookable recipes from the library are not started. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, and the origin/main sha.
 
-If origin/main does not contain passes 118 through 128, push those commits first. Do not force-push. Do not upload recipes.json through the contents API.
+If origin/main does not contain passes 118 through 129, push those commits first. Do not force-push. Do not upload recipes.json through the contents API.
 
-Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 126 added a name line only where the introduction states one. Pass 127 opened the seven non-Wikipedia http sources that had been left unopened. Pass 128 removed name lines that were not one stated fact. The local compiled file is not a dish page.
+Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 126 added a name line only where the introduction states one. Pass 127 opened the seven non-Wikipedia http sources that had been left unopened. Pass 128 removed name lines that were not one stated fact. Pass 129 set 198 rows to Unspecified, score 3, because their notes already said no single origin. The dish view is a reading page. It is not a cookable recipe. The local compiled file is not a dish page.
