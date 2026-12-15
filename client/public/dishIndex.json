@@ -27004,7 +27004,7 @@
   {
     "id": "devilled-kidneys",
     "name": "Devilled kidneys",
-    "cuisine": "English",
+    "cuisine": "British",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -54448,7 +54448,7 @@
   {
     "id": "balikucha",
     "name": "Balikucha",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -55216,7 +55216,7 @@
   {
     "id": "nilagang-saging",
     "name": "Nilagang saging",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -55802,7 +55802,7 @@
   {
     "id": "piaparan",
     "name": "Piaparan",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Shredded coconut, in Maranao.",
@@ -65191,7 +65191,7 @@
   {
     "id": "beef-bun",
     "name": "Beef bun",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -80894,7 +80894,7 @@
   {
     "id": "qingtang-wanzi",
     "name": "Qingtang wanzi",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -93387,7 +93387,7 @@
   {
     "id": "tteok-kkochi",
     "name": "Tteok-kkochi",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Tteok means rice cakes and kkochi skewer.",
@@ -101392,7 +101392,7 @@
   {
     "id": "balmoral-chicken",
     "name": "Balmoral chicken",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Named after Balmoral Castle in Aberdeenshire.",
@@ -115612,7 +115612,7 @@
   {
     "id": "crempog",
     "name": "Crempog",
-    "cuisine": "British",
+    "cuisine": "Welsh",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -178800,7 +178800,7 @@
   {
     "id": "imbrucciata",
     "name": "Imbrucciata",
-    "cuisine": "Italian",
+    "cuisine": "Corsican",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -210778,7 +210778,7 @@
   {
     "id": "ttoro",
     "name": "Ttoro",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -222007,7 +222007,7 @@
   {
     "id": "poulet-a-la-bayonnaise",
     "name": "Poulet à la bayonnaise",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -224202,7 +224202,7 @@
   {
     "id": "chipirons-a-la-basquaise",
     "name": "Chipirons à la basquaise",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -338844,23 +338844,6 @@
     ]
   },
   {
-    "id": "mit-ko-yuan",
-    "name": "Mit Ko Yuan",
-    "cuisine": "Thai",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Mit Ko Yuan (Thai: มิตรโกหย่วน, pronounced [mít koː jùan]) is a small single-unit shophouse restaurant located on Dinso Road, opposite Bangkok City Hall and near the Giant Swing, Bangkok. It is a Hainanese Chinese restaurant in the \"cookshop\" style (a type of Chinese eatery owned and operated by Chinese proprietors and chefs, serving Chinese cuisine influenced by Western recipes).",
-    "family": "",
-    "sources": [
-      {
-        "title": "Mit Ko Yuan",
-        "url": "https://en.wikipedia.org/wiki/Mit_Ko_Yuan"
-      }
-    ]
-  },
-  {
     "id": "cocoa-bean",
     "name": "Cocoa bean",
     "cuisine": "Mexican",
@@ -376403,23 +376386,6 @@
     ]
   },
   {
-    "id": "bamboo-steamer",
-    "name": "Bamboo steamer",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Bamboo steamers, called zhēnglóng (蒸籠) in Chinese, are a type of food steamer made of bamboo. They are used commonly in Chinese cuisine, especially dim sum, and usually come in two or more layers. Bamboo steamers have also spread to other East Asian and Southeast Asian countries.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Bamboo steamer",
-        "url": "https://en.wikipedia.org/wiki/Bamboo_steamer"
-      }
-    ]
-  },
-  {
     "id": "otoshi-buta",
     "name": "Otoshi buta",
     "cuisine": "Japanese",
@@ -378547,7 +378513,7 @@
   {
     "id": "mizhi-hulu",
     "name": "Mizhi hulu",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -378836,7 +378802,7 @@
   {
     "id": "jingjiang-rousi",
     "name": "Jingjiang rousi",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -384948,23 +384914,6 @@
     ]
   },
   {
-    "id": "orjuwan",
-    "name": "Orjuwan",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Orjuwan is an upscale restaurant and nightclub in Ramallah. Orjuwan is located in the \"fashionable\" Ramallah neighborhood of Al-Masyoun. The restaurant was opened in 2009 by two brothers and a sister from the well-known Sakakini family, Sari, Salim; their sister, Katia. It offers an Italian-Palestinian fusion cuisine. Co-owner Sari Sakakini told the New York Times, “We wanted to make five-star gourmet Palestinian food.” The restaurant's Italian-trained chefs, Iad Abu...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Orjuwan",
-        "url": "https://en.wikipedia.org/wiki/Orjuwan"
-      }
-    ]
-  },
-  {
     "id": "south-tyrolean-apple",
     "name": "South Tyrolean Apple",
     "cuisine": "Italian",
@@ -385864,23 +385813,6 @@
       {
         "title": "Weetabix",
         "url": "https://en.wikipedia.org/wiki/Weetabix"
-      }
-    ]
-  },
-  {
-    "id": "fish-and-chip-shop",
-    "name": "Fish-and-chip shop",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A fish-and-chip shop, sometimes referred to as a chippy or chipper, is a business which specialises in selling fish and chips. Usually, fish-and-chip shops provide takeaway service, although some have seating facilities. Fish-and-chip shops may also sell other foods, including variations on their core offering such as battered sausage, pizza and burgers, to regional cuisine such as Indian food.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Fish-and-chip shop",
-        "url": "https://en.wikipedia.org/wiki/Fish-and-chip_shop"
       }
     ]
   },
@@ -392598,7 +392530,7 @@
   {
     "id": "tete-de-moine",
     "name": "Tête de moine",
-    "cuisine": "French",
+    "cuisine": "Swiss",
     "category": "cheese",
     "score": 4,
     "nameLine": "",
@@ -392836,7 +392768,7 @@
   {
     "id": "salade-grecque",
     "name": "Salade grecque",
-    "cuisine": "French",
+    "cuisine": "Greek",
     "category": "cheese",
     "score": 4,
     "nameLine": "Literally peasant salad.",
@@ -427640,7 +427572,7 @@
   {
     "id": "slata-mechouia",
     "name": "Slata méchouia",
-    "cuisine": "Algerian",
+    "cuisine": "Tunisian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Literally grilled salad.",
@@ -435318,7 +435250,7 @@
   {
     "id": "sofregit",
     "name": "Sofregit",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -445677,7 +445609,7 @@
   {
     "id": "wintersalami",
     "name": "Wintersalami",
-    "cuisine": "German",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -473243,23 +473175,6 @@
     ]
   },
   {
-    "id": "cuisine-monegasque",
-    "name": "Cuisine monégasque",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine monégasque met en valeur la gastronomie méditerranéenne spécifique de la principauté de Monaco dont les mets ont été tout autant influencés par la cuisine provençale et la cuisine italienne voisines.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine monégasque",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_mon%C3%A9gasque"
-      }
-    ]
-  },
-  {
     "id": "pastis-duval",
     "name": "Pastis Duval",
     "cuisine": "French",
@@ -483112,23 +483027,6 @@
       {
         "title": "Bistorta bistortoides",
         "url": "https://en.wikipedia.org/wiki/Bistorta_bistortoides"
-      }
-    ]
-  },
-  {
-    "id": "blue-corn",
-    "name": "Blue corn",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Blue corn (also known as Hopi maize, Yoeme Blue, Tarahumara Maiz Azul, and Rio Grande Blue) is a group of several closely related varieties of flint corn grown in Mexico, the Southwestern United States, and the Southeastern United States. It is one of the main types of corn used for the traditional Southern and Central Mexican food known as tlacoyo. It was originally developed by the Hopi, the Pueblo peoples of the Rio Grande, and several Southeastern tribes, including...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Blue corn",
-        "url": "https://en.wikipedia.org/wiki/Blue_corn"
       }
     ]
   },

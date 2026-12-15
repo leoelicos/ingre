@@ -86356,7 +86356,7 @@
     "name": "Devilled kidneys",
     "name_variations": [],
     "description": "Lamb’s kidneys cooked in a spiced sauce",
-    "cuisine": "English",
+    "cuisine": "British",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -86376,10 +86376,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of English dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of English dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Devilled kidneys, https://en.wikipedia.org/wiki/Devilled_kidneys. The dish's own page calls it a Victorian British breakfast dish. Pass 123 (2026-12-15): Opened Wikipedia: Devilled kidneys. The lead was read. Cuisine stays English. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Devilled kidneys. The lead does not name one origin. Cuisine stays English. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Devilled kidneys. The rest of the introduction does not name one origin. Cuisine stays English. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Devilled kidneys. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays English. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5267373 states British, which was not applied. Cuisine stays English. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5267373 states no cuisine. Cuisine stays English. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5267373 description does not state one cuisine. Cuisine stays English. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays English. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5267373 part of or subclass does not state one cuisine. Cuisine stays English. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only English. Cuisine stays English. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of English dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Devilled kidneys, https://en.wikipedia.org/wiki/Devilled_kidneys. The dish's own page calls it a Victorian British breakfast dish. Pass 123 (2026-12-15): Opened Wikipedia: Devilled kidneys. The lead was read. Cuisine stays English. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Devilled kidneys. The lead does not name one origin. Cuisine stays English. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Devilled kidneys. The rest of the introduction does not name one origin. Cuisine stays English. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Devilled kidneys. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays English. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5267373 states British, which was not applied. Cuisine stays English. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5267373 states no cuisine. Cuisine stays English. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5267373 description does not state one cuisine. Cuisine stays English. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays English. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5267373 part of or subclass does not state one cuisine. Cuisine stays English. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only English. Cuisine stays English. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states British. Cuisine was English, now British. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Devilled kidneys, https://en.wikipedia.org/wiki/Devilled_kidneys. The dish's own page calls it a Victorian British breakfast dish."
+    "authenticity_basis": "Wikipedia: Devilled kidneys, https://en.wikipedia.org/wiki/Devilled_kidneys. The lead names British. Score 4."
   },
   {
     "id": "game-pie",
@@ -159073,7 +159073,7 @@
     "name": "Balikucha",
     "name_variations": [],
     "description": "Balikucha, also spelled balicucha or balikutsa, is a type of traditional sun-dried Filipino pulled sugar candy. It is both eaten as it is, and also used as a sweetener in hot drinks and other foods.",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -159093,10 +159093,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Balikucha. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Balikucha. The lead does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Balikucha. The rest of the introduction does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Balikucha. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q124408659 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q124408659 states no cuisine. Cuisine stays Philippine. Score stays 4. Pass 133 (2026-12-15): Wikidata Q124408659 description also states Filipino, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q124408659 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Balikucha. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Balikucha. The lead does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Balikucha. The rest of the introduction does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Balikucha. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q124408659 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q124408659 states no cuisine. Cuisine stays Philippine. Score stays 4. Pass 133 (2026-12-15): Wikidata Q124408659 description also states Filipino, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q124408659 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Filipino. Cuisine was Philippine, now Filipino. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Balikucha, https://en.wikipedia.org/wiki/Balikucha"
+    "authenticity_basis": "Wikipedia: Balikucha, https://en.wikipedia.org/wiki/Balikucha. The lead names Filipino. Score 4."
   },
   {
     "id": "banana-cue",
@@ -160532,7 +160532,7 @@
     "name": "Nilagang saging",
     "name_variations": [],
     "description": "Nilagang saging, sometimes also known simply as boiled bananas, is a simple Filipino dish consisting of boiled saba bananas (or cardava bananas) commonly dipped in fermented fish paste (bagoong na isda, also called ginamos in Cebuano). The bananas are typically unripe or just about to ripen, when they are still starchy. Nilagang saging is regarded as a comfort food and is a common savory snack in rural areas of the Philippines, usually eaten for merienda. It is sometimes...",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -160552,10 +160552,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Nilagang saging. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Nilagang saging. The lead names Philippine. Cuisine stays Philippine. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Nilagang saging. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q124397405 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q124397405 states no cuisine. Cuisine stays Philippine. Score stays 4. Pass 133 (2026-12-15): Wikidata Q124397405 description also states Filipino, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q124397405 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Nilagang saging. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Nilagang saging. The lead names Philippine. Cuisine stays Philippine. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Nilagang saging. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q124397405 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q124397405 states no cuisine. Cuisine stays Philippine. Score stays 4. Pass 133 (2026-12-15): Wikidata Q124397405 description also states Filipino, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q124397405 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Filipino. Cuisine was Philippine, now Filipino. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nilagang saging, https://en.wikipedia.org/wiki/Nilagang_saging"
+    "authenticity_basis": "Wikipedia: Nilagang saging, https://en.wikipedia.org/wiki/Nilagang_saging. The lead names Filipino. Score 4."
   },
   {
     "id": "nilupak",
@@ -161735,7 +161735,7 @@
     "name": "Piaparan",
     "name_variations": [],
     "description": "A popular spicy Maranao main dish made of palapa, grated coconut, bell peppers, poultry or fish, turmeric, chilli, and vegetables. Served with a soup made of the same ingredients and served over white rice",
-    "cuisine": "Philippine",
+    "cuisine": "Filipino",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -161755,10 +161755,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Philippine dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Piaparan, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Piaparan. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Piaparan. The lead names Philippine. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65080144 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65080144 cuisine states Filipino, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q65080144 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Philippine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Piaparan, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Piaparan. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Piaparan. The lead names Philippine. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65080144 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65080144 cuisine states Filipino, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q65080144 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Filipino. Cuisine was Philippine, now Filipino. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Piaparan, https://en.wikipedia.org/wiki/Piaparan",
+    "authenticity_basis": "Wikipedia: Piaparan, https://en.wikipedia.org/wiki/Piaparan. The lead names Filipino. Score 4.",
     "name_line": "Shredded coconut, in Maranao."
   },
   {
@@ -187729,7 +187729,7 @@
     "name": "Beef bun",
     "name_variations": [],
     "description": "A type of Hong Kong pastry; one of the most standard pastries in Hong Kong and can also be found in most Chinatown bakery shops; has a ground beef filling, sometimes including pieces of onions",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -187749,10 +187749,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of bread rolls."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of bread rolls. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Beef bun, https://en.wikipedia.org/wiki/Beef_bun. The dish's own page calls it a type of Hong Kong bun. Pass 123 (2026-12-15): Opened Wikipedia: Beef bun. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Beef bun. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Beef bun. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Beef bun. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4879755 states Hong Kong, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4879755 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4879755 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4879755 part of or subclass does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of bread rolls. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Beef bun, https://en.wikipedia.org/wiki/Beef_bun. The dish's own page calls it a type of Hong Kong bun. Pass 123 (2026-12-15): Opened Wikipedia: Beef bun. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Beef bun. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Beef bun. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Beef bun. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4879755 states Hong Kong, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4879755 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4879755 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4879755 part of or subclass does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Hong Kong. Cuisine was Chinese, now Hong Kong. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Beef bun, https://en.wikipedia.org/wiki/Beef_bun. The dish's own page calls it a type of Hong Kong bun."
+    "authenticity_basis": "Wikipedia: Beef bun, https://en.wikipedia.org/wiki/Beef_bun. The lead names Hong Kong. Score 4."
   },
   {
     "id": "belfast-bap",
@@ -224136,7 +224136,7 @@
     "name": "Qingtang wanzi",
     "name_variations": [],
     "description": "Qingtang wanzi (Chinese: 清汤丸子; pinyin: qīngtāng wánzi) is a traditional meatball soup found in Beijing cuisine.",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -224156,10 +224156,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of meat dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of meat dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Qingtang wanzi, https://en.wikipedia.org/wiki/Qingtang_wanzi. The dish's own page calls it a traditional meatball soup of Beijing cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7267861 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7267861 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7267861 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of meat dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Qingtang wanzi, https://en.wikipedia.org/wiki/Qingtang_wanzi. The dish's own page calls it a traditional meatball soup of Beijing cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Qingtang wanzi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7267861 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7267861 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7267861 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Beijing. Cuisine was Chinese, now Beijing. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Qingtang wanzi, https://en.wikipedia.org/wiki/Qingtang_wanzi. The dish's own page calls it a traditional meatball soup of Beijing cuisine."
+    "authenticity_basis": "Wikipedia: Qingtang wanzi, https://en.wikipedia.org/wiki/Qingtang_wanzi. The lead names Beijing. Score 4."
   },
   {
     "id": "rat-on-a-stick",
@@ -257001,7 +257001,7 @@
     "name": "Tteok-kkochi",
     "name_variations": [],
     "description": "A street food consisting of skewered and fried tteok (rice cakes) brushed with spicy gochujang-based sauce",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -257032,10 +257032,10 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of street foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Tteok-kkochi, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tteok-kkochi, https://en.wikipedia.org/wiki/Tteok-kkochi. The dish's own page calls it a popular South Korean street food. Pass 123 (2026-12-15): Opened Wikipedia: Tteok-kkochi. The lead was read. Cuisine stays Korean. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tteok-kkochi. The lead does not name one origin. Cuisine stays Korean. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tteok-kkochi. The rest of the introduction does not name one origin. Cuisine stays Korean. Score stays 4. Pass 131 (2026-12-15): Wikidata Q59613628 states South Korean, which was not applied. Cuisine stays Korean. Score stays 4. Pass 132 (2026-12-15): Wikidata Q59613628 states no cuisine. Cuisine stays Korean. Score stays 4. Pass 133 (2026-12-15): Wikidata Q59613628 description does not state one cuisine. Cuisine stays Korean. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Korean. Score stays 4. Pass 137 (2026-12-15): Wikidata Q59613628 part of or subclass does not state one cuisine. Cuisine stays Korean. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Korean. Cuisine stays Korean. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of street foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Tteok-kkochi, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tteok-kkochi, https://en.wikipedia.org/wiki/Tteok-kkochi. The dish's own page calls it a popular South Korean street food. Pass 123 (2026-12-15): Opened Wikipedia: Tteok-kkochi. The lead was read. Cuisine stays Korean. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tteok-kkochi. The lead does not name one origin. Cuisine stays Korean. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tteok-kkochi. The rest of the introduction does not name one origin. Cuisine stays Korean. Score stays 4. Pass 131 (2026-12-15): Wikidata Q59613628 states South Korean, which was not applied. Cuisine stays Korean. Score stays 4. Pass 132 (2026-12-15): Wikidata Q59613628 states no cuisine. Cuisine stays Korean. Score stays 4. Pass 133 (2026-12-15): Wikidata Q59613628 description does not state one cuisine. Cuisine stays Korean. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Korean. Score stays 4. Pass 137 (2026-12-15): Wikidata Q59613628 part of or subclass does not state one cuisine. Cuisine stays Korean. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Korean. Cuisine stays Korean. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states South Korean. Cuisine was Korean, now South Korean. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tteok-kkochi, https://en.wikipedia.org/wiki/Tteok-kkochi. The dish's own page calls it a popular South Korean street food.",
+    "authenticity_basis": "Wikipedia: Tteok-kkochi, https://en.wikipedia.org/wiki/Tteok-kkochi. The lead names South Korean. Score 4.",
     "name_line": "Tteok means rice cakes and kkochi skewer."
   },
   {
@@ -272702,7 +272702,7 @@
     "name": "Balmoral chicken",
     "name_variations": [],
     "description": "Balmoral chicken is a popular Scottish dish featuring chicken breast stuffed with haggis, wrapped in bacon and served with a whisky or peppercorn sauce. Balmoral chicken is named after Balmoral Castle in Aberdeenshire. As a dish featuring haggis it is a popular choice for a Burns supper, a national holiday to celebrate the life of poet Robert Burns.",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -272722,10 +272722,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Chicken dishes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Balmoral chicken, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Balmoral chicken, https://en.wikipedia.org/wiki/Balmoral_chicken. The dish's own page calls it a popular Scottish dish (Scottish counts as British). Pass 123 (2026-12-15): Opened Wikipedia: Balmoral chicken. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Balmoral chicken. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Balmoral chicken. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q115801829 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q115801829 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q115801829 description does not state one cuisine. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q115801829 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4.",
+    "source_notes": "Bare expansion from opened category Category:Chicken dishes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Balmoral chicken, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Balmoral chicken, https://en.wikipedia.org/wiki/Balmoral_chicken. The dish's own page calls it a popular Scottish dish (Scottish counts as British). Pass 123 (2026-12-15): Opened Wikipedia: Balmoral chicken. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Balmoral chicken. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Balmoral chicken. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q115801829 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q115801829 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q115801829 description does not state one cuisine. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q115801829 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Scottish. Cuisine was British, now Scottish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Balmoral chicken, https://en.wikipedia.org/wiki/Balmoral_chicken. The dish's own page calls it a popular Scottish dish (Scottish counts as British).",
+    "authenticity_basis": "Wikipedia: Balmoral chicken, https://en.wikipedia.org/wiki/Balmoral_chicken. The lead names Scottish. Score 4.",
     "name_line": "Named after Balmoral Castle in Aberdeenshire."
   },
   {
@@ -299942,7 +299942,7 @@
     "name": "Crempog",
     "name_variations": [],
     "description": "A crempog (plural: crempogau) is a Welsh pancake made with flour, buttermilk, eggs, vinegar and salted butter. Traditionally made on bakestones or griddles, the crempog is one of the oldest recipes in Wales. They are also known as ffroes, pancos and cramoth and are normally served thickly piled into a stack and spread with butter. It is traditionally served at celebrations in Wales, such as Shrove Tuesday and birthdays.",
-    "cuisine": "British",
+    "cuisine": "Welsh",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -299962,10 +299962,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Welsh cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Welsh cuisine. Rechecked 2026-12-05. Wikipedia: Crempog, https://en.wikipedia.org/wiki/Crempog. The dish's own page calls it a Welsh pancake (Welsh as British). Pass 123 (2026-12-15): Opened Wikipedia: Crempog. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Crempog. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Crempog. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Crempog. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2022222 states Welsh, which was not applied. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2022222 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2022222 description also states Welsh, which was not applied. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2022222 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4.",
+    "source_notes": "Bare expansion from opened category Category:Welsh cuisine. Rechecked 2026-12-05. Wikipedia: Crempog, https://en.wikipedia.org/wiki/Crempog. The dish's own page calls it a Welsh pancake (Welsh as British). Pass 123 (2026-12-15): Opened Wikipedia: Crempog. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Crempog. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Crempog. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Crempog. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2022222 states Welsh, which was not applied. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2022222 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2022222 description also states Welsh, which was not applied. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2022222 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Welsh. Cuisine was British, now Welsh. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crempog, https://en.wikipedia.org/wiki/Crempog. The dish's own page calls it a Welsh pancake (Welsh as British)."
+    "authenticity_basis": "Wikipedia: Crempog, https://en.wikipedia.org/wiki/Crempog. The lead names Welsh. Score 4."
   },
   {
     "id": "glamorgan-sausage",
@@ -437306,7 +437306,7 @@
     "name": "Imbrucciata",
     "name_variations": [],
     "description": "Imbrucciata (pl.: imbrucciate) is a typical Corsican dessert, similar to a small fiadone but, unlike this, it has a bottom layer of shortcrust pastry. The ingredients of the filling are brocciu cheese, sugar, eggs and lemon zest. The cake has a round shape with small bits of pasta around the edge: these result from pinching the dough during the preparation. Its diameter ranges from 8 to 10 cm, and is 2 to 3 cm. thick. After being baked in oven with moderate heat, the cake...",
-    "cuisine": "Italian",
+    "cuisine": "Corsican",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -437326,10 +437326,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Italian desserts. Pass 123 (2026-12-15): Opened Wikipedia: Imbrucciata. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Imbrucciata. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Imbrucciata. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Imbrucciata. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16942808 states French, which was not applied. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16942808 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16942808 description also states Corsican, which was not applied. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16942808 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Italian. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Italian desserts. Pass 123 (2026-12-15): Opened Wikipedia: Imbrucciata. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Imbrucciata. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Imbrucciata. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Imbrucciata. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16942808 states French, which was not applied. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16942808 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16942808 description also states Corsican, which was not applied. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16942808 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Corsican. Cuisine was Italian, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Imbrucciata, https://en.wikipedia.org/wiki/Imbrucciata"
+    "authenticity_basis": "Wikipedia: Imbrucciata, https://en.wikipedia.org/wiki/Imbrucciata. The lead names Corsican. Score 4."
   },
   {
     "id": "strenna",
@@ -507918,7 +507918,7 @@
     "name": "Ttoro",
     "name_variations": [],
     "description": "Le ttoro ou ttoro basque ou soupe de poissons des pêcheurs de Saint-Jean-de-Luz (prononcer tioro) est une spécialité culinaire traditionnelle de la cuisine du Pays basque, à base de soupe de poisson de merlu, crustacés, et coquillages, variante entre autres des merlu koxkera, morue au pil pil, ou morue à la biscayenne...",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -507938,10 +507938,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Ttoro. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ttoro. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ttoro. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ttoro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Ttoro. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3541706 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3541706 cuisine states Basque, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3541706 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3541706 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Ttoro. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ttoro. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ttoro. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ttoro. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Ttoro. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3541706 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3541706 cuisine states Basque, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3541706 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3541706 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Basque. Cuisine was French, now Basque. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ttoro, https://fr.wikipedia.org/wiki/Ttoro"
+    "authenticity_basis": "Wikipedia: Ttoro, https://fr.wikipedia.org/wiki/Ttoro. The lead names Basque. Score 4."
   },
   {
     "id": "sauce-tartare",
@@ -528035,7 +528035,7 @@
     "name": "Poulet à la bayonnaise",
     "name_variations": [],
     "description": "Le poulet à la bayonnaise est une recette de cuisine traditionnelle de cuisine basque, de Bayonne au Pays basque, à base de poulet, vin rouge, et lardon (ou jambon de Bayonne), variante du poulet basquaise au jambon de Bayonne, ou de côtes de veau à la bayonnaise.",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -528055,10 +528055,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Poulet à la bayonnaise. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q104863574 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q104863574 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q104863574 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q104863574 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Poulet à la bayonnaise. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Poulet à la bayonnaise. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q104863574 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q104863574 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q104863574 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q104863574 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Basque. Cuisine was French, now Basque. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Poulet à la bayonnaise, https://fr.wikipedia.org/wiki/Poulet_%C3%A0_la_bayonnaise"
+    "authenticity_basis": "Wikipedia: Poulet à la bayonnaise, https://fr.wikipedia.org/wiki/Poulet_%C3%A0_la_bayonnaise. The lead names Basque. Score 4."
   },
   {
     "id": "escalope-a-la-normande",
@@ -532060,7 +532060,7 @@
     "name": "Chipirons à la basquaise",
     "name_variations": [],
     "description": "Les chipirons à la basquaise ou calmars à la basquaise sont une spécialité culinaire traditionnelle de la cuisine basque du Pays basque, à base de chipirons (petits calmars, en gascon-occitan) et de piperade, variante du poulpe à la provençale.",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -532080,10 +532080,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Chipirons à la basquaise. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q140420122 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q140420122 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q140420122 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q140420122 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q140420122 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chipirons à la basquaise. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Chipirons à la basquaise. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q140420122 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q140420122 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q140420122 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q140420122 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q140420122 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Basque. Cuisine was French, now Basque. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chipirons à la basquaise, https://fr.wikipedia.org/wiki/Chipirons_%C3%A0_la_basquaise"
+    "authenticity_basis": "Wikipedia: Chipirons à la basquaise, https://fr.wikipedia.org/wiki/Chipirons_%C3%A0_la_basquaise. The lead names Basque. Score 4."
   },
   {
     "id": "pate-de-houdan",
@@ -745305,7 +745305,7 @@
     "name": "Mit Ko Yuan",
     "name_variations": [],
     "description": "Mit Ko Yuan (Thai: มิตรโกหย่วน, pronounced [mít koː jùan]) is a small single-unit shophouse restaurant located on Dinso Road, opposite Bangkok City Hall and near the Giant Swing, Bangkok. It is a Hainanese Chinese restaurant in the \"cookshop\" style (a type of Chinese eatery owned and operated by Chinese proprietors and chefs, serving Chinese cuisine influenced by Western recipes).",
-    "cuisine": "Thai",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -745325,10 +745325,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Thai cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The lead was read. Cuisine stays Thai. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The lead does not name one origin. Cuisine stays Thai. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The rest of the introduction does not name one origin. Cuisine stays Thai. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Thai. Score stays 4. Pass 131 (2026-12-15): Wikidata Q139499658 states no country of origin. Cuisine stays Thai. Score stays 4. Pass 132 (2026-12-15): Wikidata Q139499658 states no cuisine. Cuisine stays Thai. Score stays 4. Pass 133 (2026-12-15): Wikidata Q139499658 description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 137 (2026-12-15): Wikidata Q139499658 part of or subclass does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Thai. Cuisine stays Thai. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Thai cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The lead was read. Cuisine stays Thai. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The lead does not name one origin. Cuisine stays Thai. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The rest of the introduction does not name one origin. Cuisine stays Thai. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mit Ko Yuan. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Thai. Score stays 4. Pass 131 (2026-12-15): Wikidata Q139499658 states no country of origin. Cuisine stays Thai. Score stays 4. Pass 132 (2026-12-15): Wikidata Q139499658 states no cuisine. Cuisine stays Thai. Score stays 4. Pass 133 (2026-12-15): Wikidata Q139499658 description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 137 (2026-12-15): Wikidata Q139499658 part of or subclass does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Thai. Cuisine stays Thai. Score stays 4. Pass 139 (2026-12-15): The opened page is a restaurant, not a dish. Cuisine was Thai, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mit Ko Yuan, https://en.wikipedia.org/wiki/Mit_Ko_Yuan"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Mit Ko Yuan, https://en.wikipedia.org/wiki/Mit_Ko_Yuan. The opened page is a restaurant, not a dish. Score 2."
   },
   {
     "id": "chotechitr",
@@ -822185,7 +822185,7 @@
     "name": "Bamboo steamer",
     "name_variations": [],
     "description": "Bamboo steamers, called zhēnglóng (蒸籠) in Chinese, are a type of food steamer made of bamboo. They are used commonly in Chinese cuisine, especially dim sum, and usually come in two or more layers. Bamboo steamers have also spread to other East Asian and Southeast Asian countries.",
-    "cuisine": "Japanese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -822205,10 +822205,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Japanese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Bamboo steamer. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bamboo steamer. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bamboo steamer. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bamboo steamer. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3267901 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3267901 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3267901 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3267901 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Japanese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Bamboo steamer. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bamboo steamer. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bamboo steamer. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bamboo steamer. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3267901 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3267901 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3267901 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3267901 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 139 (2026-12-15): The opened page is a tool, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bamboo steamer, https://en.wikipedia.org/wiki/Bamboo_steamer"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Bamboo steamer, https://en.wikipedia.org/wiki/Bamboo_steamer. The opened page is a tool, not a dish. Score 2."
   },
   {
     "id": "otoshi-buta",
@@ -828340,7 +828340,7 @@
     "name": "Mizhi hulu",
     "name_variations": [],
     "description": "Mizhi hulu (Chinese: 蜜汁葫芦; lit. 'honey juice calabash') is a popular traditional dish in Beijing cuisine consisting of pork fat with a flour wrapping glazed in honey. The traditional preparation method of this dish begins with mixing the pork fat with flour and then rolling it into circular forms. Flour is mixed with warm water to form spheres, which are then soaked in boiling water. After the flour sphere is taken out of the boiling water, the process is repeated three...",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -828360,10 +828360,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Chinese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Mizhi hulu. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mizhi hulu. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mizhi hulu. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mizhi hulu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6827082 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6827082 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6827082 description also states Beijing, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6827082 part of or subclass does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Chinese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Mizhi hulu. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mizhi hulu. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mizhi hulu. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mizhi hulu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6827082 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6827082 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6827082 description also states Beijing, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6827082 part of or subclass does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Beijing. Cuisine was Chinese, now Beijing. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mizhi hulu, https://en.wikipedia.org/wiki/Mizhi_hulu"
+    "authenticity_basis": "Wikipedia: Mizhi hulu, https://en.wikipedia.org/wiki/Mizhi_hulu. The lead names Beijing. Score 4."
   },
   {
     "id": "ruanzha-liji",
@@ -828941,7 +828941,7 @@
     "name": "Jingjiang rousi",
     "name_variations": [],
     "description": "Jingjiang rousi (simplified Chinese: 京酱肉丝; traditional Chinese: 京醬肉絲; pinyin: Jīngjiàng ròusī), or sauteed shredded pork in sweet bean sauce, is a traditional dish in Beijing. Its main ingredient is pork tenderloin, which is stir-fried with soya paste or sweet soya paste for flavour. The dish is served with shredded leek (only using its white stalk) and doupi (dried tofu layer) to wrap. A vegetarian variant uses fried tofu puffs in place of pork. It may be prepared and...",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -828961,10 +828961,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Chinese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q549081 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q549081 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q549081 description also states Beijing, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q549081 part of or subclass does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Chinese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Jingjiang rousi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q549081 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q549081 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q549081 description also states Beijing, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q549081 part of or subclass does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Beijing. Cuisine was Chinese, now Beijing. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jingjiang rousi, https://en.wikipedia.org/wiki/Jingjiang_rousi"
+    "authenticity_basis": "Wikipedia: Jingjiang rousi, https://en.wikipedia.org/wiki/Jingjiang_rousi. The lead names Beijing. Score 4."
   },
   {
     "id": "chinese-spoon",
@@ -850574,7 +850574,7 @@
     "name": "Orjuwan",
     "name_variations": [],
     "description": "Orjuwan is an upscale restaurant and nightclub in Ramallah. Orjuwan is located in the \"fashionable\" Ramallah neighborhood of Al-Masyoun. The restaurant was opened in 2009 by two brothers and a sister from the well-known Sakakini family, Sari, Salim; their sister, Katia. It offers an Italian-Palestinian fusion cuisine. Co-owner Sari Sakakini told the New York Times, “We wanted to make five-star gourmet Palestinian food.” The restaurant's Italian-trained chefs, Iad Abu...",
-    "cuisine": "Italian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -850594,10 +850594,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Orjuwan. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Orjuwan. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Orjuwan. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Orjuwan. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7102917 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7102917 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7102917 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7102917 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Italian. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Italian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Orjuwan. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Orjuwan. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Orjuwan. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Orjuwan. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7102917 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7102917 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7102917 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7102917 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 139 (2026-12-15): The opened page is a restaurant, not a dish. Cuisine was Italian, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Orjuwan, https://en.wikipedia.org/wiki/Orjuwan"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Orjuwan, https://en.wikipedia.org/wiki/Orjuwan. The opened page is a restaurant, not a dish. Score 2."
   },
   {
     "id": "south-tyrolean-apple",
@@ -853819,7 +853819,7 @@
     "name": "Fish-and-chip shop",
     "name_variations": [],
     "description": "A fish-and-chip shop, sometimes referred to as a chippy or chipper, is a business which specialises in selling fish and chips. Usually, fish-and-chip shops provide takeaway service, although some have seating facilities. Fish-and-chip shops may also sell other foods, including variations on their core offering such as battered sausage, pizza and burgers, to regional cuisine such as Indian food.",
-    "cuisine": "British",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -853839,10 +853839,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16980934 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16980934 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16980934 description is not a statement of one cuisine. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16980934 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category British cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fish-and-chip shop. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16980934 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16980934 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16980934 description is not a statement of one cuisine. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16980934 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4. Pass 139 (2026-12-15): The opened page is a business, not a dish. Cuisine was British, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fish-and-chip shop, https://en.wikipedia.org/wiki/Fish-and-chip_shop"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Fish-and-chip shop, https://en.wikipedia.org/wiki/Fish-and-chip_shop. The opened page is a business, not a dish. Score 2."
   },
   {
     "id": "masterchef-british-tv-series",
@@ -869759,7 +869759,7 @@
     "name": "Tête de moine",
     "name_variations": [],
     "description": "La tête de moine est une appellation suisse préservée par une AOP suisse désignant un fromage à base de lait de vache cru et entier. Ce fromage est unique par son mode de consommation sous forme de rosettes obtenues à l'aide de la « girolle ».",
-    "cuisine": "French",
+    "cuisine": "Swiss",
     "category": "cheese",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -869779,10 +869779,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Tête de moine. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tête de moine. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tête de moine. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tête de moine. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Tête de moine. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q687579 names more than one country of origin, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q687579 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q687579 description also states Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q687579 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q687579 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Tête de moine. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tête de moine. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tête de moine. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tête de moine. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Tête de moine. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q687579 names more than one country of origin, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q687579 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q687579 description also states Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q687579 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q687579 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Swiss. Cuisine was French, now Swiss. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tête de moine, https://fr.wikipedia.org/wiki/T%C3%AAte_de_moine"
+    "authenticity_basis": "Wikipedia: Tête de moine, https://fr.wikipedia.org/wiki/T%C3%AAte_de_moine. The lead names Swiss. Score 4."
   },
   {
     "id": "types-de-pates-de-fromage",
@@ -870179,7 +870179,7 @@
     "name": "Salade grecque",
     "name_variations": [],
     "description": "La salade grecque (en grec moderne : χωριάτικη σαλάτα, choriátiki saláta, littéralement « salade paysanne », « de campagne » ou simplement « rustique » ; ou χωριάτικη, choriátiki) est une recette de cuisine traditionnelle et emblématique de salade composée de la cuisine grecque, à base de tomate, concombre, huile d'olive, origan, feta, olives, oignon, poivron vert, et câpres.",
-    "cuisine": "French",
+    "cuisine": "Greek",
     "category": "cheese",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -870199,10 +870199,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Salade grecque. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Salade grecque. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Salade grecque. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Salade grecque. The introduction states the name. A name line was added. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Salade grecque. The introduction names Greek, which was not applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q240801 states Greek, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q240801 cuisine states Greek, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q240801 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q240801 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Salade grecque. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Salade grecque. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Salade grecque. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Salade grecque. The introduction states the name. A name line was added. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Salade grecque. The introduction names Greek, which was not applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q240801 states Greek, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q240801 cuisine states Greek, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q240801 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q240801 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Greek. Cuisine was French, now Greek. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Salade grecque, https://fr.wikipedia.org/wiki/Salade_grecque",
+    "authenticity_basis": "Wikipedia: Salade grecque, https://fr.wikipedia.org/wiki/Salade_grecque. The lead names Greek. Score 4.",
     "name_line": "Literally peasant salad."
   },
   {
@@ -940477,7 +940477,7 @@
     "name": "Slata méchouia",
     "name_variations": [],
     "description": "La slata mechouia, slada mechouiya (arabe : سلاطة مشويّة, littéralement « salade grillée »), salade méchouia, ou méchouia tout court, est une salade traditionnelle de la cuisine tunisienne, variante de la matboukha maghrébine, composée de tomates, de poivrons, piments et oignons (et parfois d'aubergines) grillés et hachés après cuisson. Elle est assaisonnée avec du sel, du poivre, de l'ail, de la poudre de coriandre et de carvi et arrosée d'huile d'olive. Ceux qui aiment...",
-    "cuisine": "Algerian",
+    "cuisine": "Tunisian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -940497,10 +940497,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine algérienne. Pass 123 (2026-12-15): Opened Wikipedia: Slata méchouia. The lead was read. Cuisine stays Algerian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Slata méchouia. The lead does not name one origin. Cuisine stays Algerian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Slata méchouia. The rest of the introduction does not name one origin. Cuisine stays Algerian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Slata méchouia. The introduction states the name. A name line was added. Cuisine stays Algerian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Slata méchouia. The introduction names Tunisian, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3469471 states Tunisian, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3469471 states no cuisine. Cuisine stays Algerian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3469471 description also states Tunisian, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3469471 fr description does not state one cuisine. Cuisine stays Algerian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3469471 part of or subclass does not state one cuisine. Cuisine stays Algerian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Algerian. Cuisine stays Algerian. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine algérienne. Pass 123 (2026-12-15): Opened Wikipedia: Slata méchouia. The lead was read. Cuisine stays Algerian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Slata méchouia. The lead does not name one origin. Cuisine stays Algerian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Slata méchouia. The rest of the introduction does not name one origin. Cuisine stays Algerian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Slata méchouia. The introduction states the name. A name line was added. Cuisine stays Algerian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Slata méchouia. The introduction names Tunisian, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3469471 states Tunisian, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3469471 states no cuisine. Cuisine stays Algerian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3469471 description also states Tunisian, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Algerian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3469471 fr description does not state one cuisine. Cuisine stays Algerian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3469471 part of or subclass does not state one cuisine. Cuisine stays Algerian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Algerian. Cuisine stays Algerian. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Tunisian. Cuisine was Algerian, now Tunisian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Slata méchouia, https://fr.wikipedia.org/wiki/Slata_m%C3%A9chouia",
+    "authenticity_basis": "Wikipedia: Slata méchouia, https://fr.wikipedia.org/wiki/Slata_m%C3%A9chouia. The lead names Tunisian. Score 4.",
     "name_line": "Literally grilled salad."
   },
   {
@@ -954223,7 +954223,7 @@
     "name": "Sofregit",
     "name_variations": [],
     "description": "Le sofregit, ou sofrit (salsa de tomàquet en catalan), est une sauce chaude de la cuisine catalane à base de tomates râpées et d'oignons revenus dans de l'huile d'olive. Elle se mange avec de la viande, du poisson, des fruits de mer, des pâtes, du riz, des légumes, etc. Typiquement, on y ajoute une picada vers la fin de la cuisson. Le sofregit peut être une sauce servie à part mais, généralement, elle est intégrée dans l'élaboration d'un plat, où le reste des ingrédients...",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -954243,10 +954243,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Sofregit. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sofregit. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sofregit. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sofregit. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sofregit. The introduction names Catalan, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1147677 states Italian, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1147677 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1147677 description also states Portuguese, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1147677 fr description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1147677 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Spanish. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Sofregit. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sofregit. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sofregit. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sofregit. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sofregit. The introduction names Catalan, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1147677 states Italian, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1147677 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1147677 description also states Portuguese, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1147677 fr description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1147677 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Spanish. Cuisine stays Spanish. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Catalan. Cuisine was Spanish, now Catalan. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sofregit, https://fr.wikipedia.org/wiki/Sofregit"
+    "authenticity_basis": "Wikipedia: Sofregit, https://fr.wikipedia.org/wiki/Sofregit. The lead names Catalan. Score 4."
   },
   {
     "id": "mahonesa",
@@ -973613,7 +973613,7 @@
     "name": "Wintersalami",
     "name_variations": [],
     "description": "Die Wintersalami (ungarisch: téliszalámi) ist die bekannteste ungarische trocken fermentierte Wurst. Der Name stammt aus der Tradition, diese Salami nur in den Wintermonaten herzustellen, wenn die Wetterbedingungen für langsames Trocknen, Reifung bei niedrigen Temperaturen und die Entwicklung einer Edelschimmelschicht optimal sind. In Ungarn kommen nur spezielle Schweinerassen für die Salamiproduktion in Betracht; in Szeged werden sie szalámisertések (deutsch:...",
-    "cuisine": "German",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -973633,10 +973633,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Wurstware. Pass 123 (2026-12-15): Opened Wikipedia: Wintersalami. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wintersalami. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wintersalami. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wintersalami. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Wintersalami. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q148052 states Hungarian, which was not applied. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q148052 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q148052 description also states Hungarian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q148052 de description does not state only German. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q148052 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state only German. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Wurstware. Pass 123 (2026-12-15): Opened Wikipedia: Wintersalami. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wintersalami. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wintersalami. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wintersalami. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Wintersalami. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q148052 states Hungarian, which was not applied. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q148052 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q148052 description also states Hungarian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q148052 de description does not state only German. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q148052 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state only German. Cuisine stays German. Score stays 4. Pass 139 (2026-12-15): Wikipedia lead states Hungarian. Cuisine was German, now Hungarian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wintersalami, https://de.wikipedia.org/wiki/Wintersalami"
+    "authenticity_basis": "Wikipedia: Wintersalami, https://de.wikipedia.org/wiki/Wintersalami. The lead names Hungarian. Score 4."
   },
   {
     "id": "salam-de-sibiu",
@@ -1022632,7 +1022632,7 @@
     "name": "Cuisine monégasque",
     "name_variations": [],
     "description": "La cuisine monégasque met en valeur la gastronomie méditerranéenne spécifique de la principauté de Monaco dont les mets ont été tout autant influencés par la cuisine provençale et la cuisine italienne voisines.",
-    "cuisine": "French",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -1022652,10 +1022652,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cuisine monégasque. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q22936031 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q22936031 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q22936031 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q22936031 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q22936031 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cuisine monégasque. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cuisine monégasque. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q22936031 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q22936031 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q22936031 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q22936031 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q22936031 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 139 (2026-12-15): The opened page is a cuisine overview, not a dish. Cuisine was French, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cuisine monégasque, https://fr.wikipedia.org/wiki/Cuisine_mon%C3%A9gasque"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Cuisine monégasque, https://fr.wikipedia.org/wiki/Cuisine_mon%C3%A9gasque. The opened page is a cuisine overview, not a dish. Score 2."
   },
   {
     "id": "pastis-duval",
@@ -1045214,7 +1045214,7 @@
     "name": "Blue corn",
     "name_variations": [],
     "description": "Blue corn (also known as Hopi maize, Yoeme Blue, Tarahumara Maiz Azul, and Rio Grande Blue) is a group of several closely related varieties of flint corn grown in Mexico, the Southwestern United States, and the Southeastern United States. It is one of the main types of corn used for the traditional Southern and Central Mexican food known as tlacoyo. It was originally developed by the Hopi, the Pueblo peoples of the Rio Grande, and several Southeastern tribes, including...",
-    "cuisine": "Native American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -1045234,10 +1045234,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Native American cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Blue corn. The lead was read. Cuisine stays Native American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Blue corn. The lead does not name one origin. Cuisine stays Native American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Blue corn. The rest of the introduction does not name one origin. Cuisine stays Native American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Blue corn. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Native American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4930073 states no country of origin. Cuisine stays Native American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4930073 states no cuisine. Cuisine stays Native American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4930073 description does not state one cuisine. Cuisine stays Native American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Native American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4930073 part of or subclass does not state one cuisine. Cuisine stays Native American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Native American. Cuisine stays Native American. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Native American cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Blue corn. The lead was read. Cuisine stays Native American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Blue corn. The lead does not name one origin. Cuisine stays Native American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Blue corn. The rest of the introduction does not name one origin. Cuisine stays Native American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Blue corn. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Native American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4930073 states no country of origin. Cuisine stays Native American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4930073 states no cuisine. Cuisine stays Native American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4930073 description does not state one cuisine. Cuisine stays Native American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Native American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4930073 part of or subclass does not state one cuisine. Cuisine stays Native American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Native American. Cuisine stays Native American. Score stays 4. Pass 139 (2026-12-15): The opened page is a crop, not a dish. Cuisine was Native American, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Blue corn, https://en.wikipedia.org/wiki/Blue_corn"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Blue corn, https://en.wikipedia.org/wiki/Blue_corn. The opened page is a crop, not a dish. Score 2."
   },
   {
     "id": "ceanothus-americanus",
