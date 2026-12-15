@@ -5714,7 +5714,7 @@
   {
     "id": "korean-fried-chicken",
     "name": "Korean fried chicken",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "main",
     "score": 4,
     "nameLine": "Chikin is from the English word chicken.",
@@ -16679,7 +16679,7 @@
   {
     "id": "gypsy-tart",
     "name": "Gypsy tart",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -17696,7 +17696,7 @@
   {
     "id": "egg-waffles",
     "name": "Egg Waffles",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -48432,7 +48432,7 @@
   {
     "id": "dak-galbi",
     "name": "Dak galbi",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -49135,7 +49135,7 @@
   {
     "id": "yangnyeom-chicken",
     "name": "Yangnyeom chicken",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -65321,7 +65321,7 @@
   {
     "id": "cocktail-bun",
     "name": "Cocktail bun",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -65542,7 +65542,7 @@
   {
     "id": "morning-roll",
     "name": "Morning roll",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -65616,7 +65616,7 @@
   {
     "id": "penny-bun",
     "name": "Penny bun",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -65871,7 +65871,7 @@
   {
     "id": "tuna-bun",
     "name": "Tuna bun",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -69827,7 +69827,7 @@
   {
     "id": "butterscotch",
     "name": "Butterscotch",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "The origin of the name is disputed.",
@@ -71687,7 +71687,7 @@
   {
     "id": "pontefract-cake",
     "name": "Pontefract cake",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "Originally Pomfret cake, after the old Norman name for the town of Pontefract.",
@@ -81324,7 +81324,7 @@
   {
     "id": "steamed-meatball",
     "name": "Steamed meatball",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -93278,7 +93278,7 @@
   {
     "id": "so-tteok-so-tteok",
     "name": "So-tteok-so-tteok",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -98366,7 +98366,7 @@
   {
     "id": "dorset-knob",
     "name": "Dorset knob",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "Named for its resemblance to Dorset knob buttons.",
@@ -98849,7 +98849,7 @@
   {
     "id": "dock-pudding",
     "name": "Dock pudding",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -102034,7 +102034,7 @@
   {
     "id": "curry-beef-turnover",
     "name": "Curry beef turnover",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -112844,7 +112844,7 @@
   {
     "id": "triple-cooked-chips",
     "name": "Triple-cooked chips",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -114953,7 +114953,7 @@
   {
     "id": "arbroath-smokie",
     "name": "Arbroath smokie",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Named after the town of Arbroath in Angus, Scotland.",
@@ -115209,7 +115209,7 @@
   {
     "id": "coventry-godcake",
     "name": "Coventry Godcake",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -115468,7 +115468,7 @@
   {
     "id": "finnan-haddie",
     "name": "Finnan haddie",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -115502,7 +115502,7 @@
   {
     "id": "munchy-box",
     "name": "Munchy box",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -115536,7 +115536,7 @@
   {
     "id": "partan-bree",
     "name": "Partan bree",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Crab soup.",
@@ -118108,7 +118108,7 @@
   {
     "id": "rabokki",
     "name": "Rabokki",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "A portmanteau of ramyeon and tteokbokki.",
@@ -123038,7 +123038,7 @@
   {
     "id": "windsor-soup",
     "name": "Windsor soup",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "soup",
     "score": 4,
     "nameLine": "",
@@ -123613,7 +123613,7 @@
   {
     "id": "star-rock",
     "name": "Star rock",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -170877,7 +170877,7 @@
   {
     "id": "saang-mein",
     "name": "Saang mein",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -179221,7 +179221,7 @@
   {
     "id": "yellowman-candy",
     "name": "Yellowman (candy)",
-    "cuisine": "British",
+    "cuisine": "Northern Irish",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -179238,7 +179238,7 @@
   {
     "id": "humbug-sweet",
     "name": "Humbug (sweet)",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -222444,7 +222444,7 @@
   {
     "id": "brioche-au-beurre-de-cacahuete",
     "name": "Brioche au beurre de cacahuète",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -353006,7 +353006,7 @@
   {
     "id": "gai-daan-jai",
     "name": "Gai daan jai",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -378624,7 +378624,7 @@
   {
     "id": "jin-xuan-tea",
     "name": "Jin Xuan tea",
-    "cuisine": "Chinese",
+    "cuisine": "Taiwanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -385078,40 +385078,6 @@
     ]
   },
   {
-    "id": "herdwick",
-    "name": "Herdwick",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Herdwick is a breed of domestic sheep native to the Lake District in North West England. The name \"Herdwick\" is derived from the Old Norse herdvyck, meaning sheep pasture. Though low in lambing capacity and perceived wool quality when compared to more common commercial breeds, Herdwicks are prized for their robust health, their ability to live solely on forage, and their tendency to be territorial and not to stray over the difficult upland terrain of the Lake...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Herdwick",
-        "url": "https://en.wikipedia.org/wiki/Herdwick"
-      }
-    ]
-  },
-  {
-    "id": "north-ronaldsay-sheep",
-    "name": "North Ronaldsay sheep",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The North Ronaldsay or Orkney is a breed of sheep from North Ronaldsay, the northernmost island of Orkney, off the north coast of Scotland. It belongs to the Northern European short-tailed sheep group of breeds, and has evolved without much cross-breeding with modern breeds. It is a smaller sheep than most, with the rams (males) horned and ewes (females) mostly hornless. It was formerly kept primarily for wool, but now the two largest flocks are feral, one on North...",
-    "family": "",
-    "sources": [
-      {
-        "title": "North Ronaldsay sheep",
-        "url": "https://en.wikipedia.org/wiki/North_Ronaldsay_sheep"
-      }
-    ]
-  },
-  {
     "id": "india-pale-ale",
     "name": "India pale ale",
     "cuisine": "British",
@@ -385707,23 +385673,6 @@
     ]
   },
   {
-    "id": "shetland-sheep",
-    "name": "Shetland sheep",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Shetland is a small, wool-producing breed of sheep originating in the Shetland Isles, Scotland, but is now also kept in many other parts of the world. It is part of the Northern European short-tailed sheep group, and it is closely related to the extinct Scottish Dunface. This breed is kept for its very fine wool, for meat, and for conservation grazing. Shetlands are small and slow-growing compared to commercial breeds. However, the Shetland breed has been able to...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Shetland sheep",
-        "url": "https://en.wikipedia.org/wiki/Shetland_sheep"
-      }
-    ]
-  },
-  {
     "id": "geographically-indicated-foods-of-the-united-kingdom",
     "name": "Geographically indicated foods of the United Kingdom",
     "cuisine": "British",
@@ -386060,23 +386009,6 @@
       {
         "title": "Brewing methods",
         "url": "https://en.wikipedia.org/wiki/Brewing_methods"
-      }
-    ]
-  },
-  {
-    "id": "a-new-system-of-domestic-cookery",
-    "name": "A New System of Domestic Cookery",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A New System of Domestic Cookery, first published in 1806 by Maria Rundell, was the most popular English cookery book of the first half of the nineteenth century; it is often referred to simply as Mrs Rundell, but its full title is A New System of Domestic Cookery: Formed Upon Principles of Economy; and Adapted to the Use of Private Families. Mrs Rundell has been called \"the original domestic goddess\" and her book \"a publishing sensation\" and \"the most famous cookery book...",
-    "family": "",
-    "sources": [
-      {
-        "title": "A New System of Domestic Cookery",
-        "url": "https://en.wikipedia.org/wiki/A_New_System_of_Domestic_Cookery"
       }
     ]
   },
@@ -386468,23 +386400,6 @@
       {
         "title": "First Class Chefs",
         "url": "https://en.wikipedia.org/wiki/First_Class_Chefs"
-      }
-    ]
-  },
-  {
-    "id": "back-in-time-for",
-    "name": "Back in Time for...",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Back in Time for... is a British factual entertainment television series produced by Wall to Wall and broadcast on BBC Two from 17 March 2015 to 23 June 2022. Each series takes one \"typical\" family or multiple individuals relating to the topic (e.g., factory workers in Back in Time for the Factory) and immerses them in life of past decades.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Back in Time for...",
-        "url": "https://en.wikipedia.org/wiki/Back_in_Time_for..."
       }
     ]
   },
@@ -390738,7 +390653,7 @@
   {
     "id": "saucisse-de-glamorgan",
     "name": "Saucisse de Glamorgan",
-    "cuisine": "British",
+    "cuisine": "Welsh",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -391825,7 +391740,7 @@
   {
     "id": "nouilles-de-charrette",
     "name": "Nouilles de charrette",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "soup",
     "score": 4,
     "nameLine": "",
@@ -395337,7 +395252,7 @@
   {
     "id": "brioche-ananas",
     "name": "Brioche-ananas",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -395728,7 +395643,7 @@
   {
     "id": "sauce-xo",
     "name": "Sauce XO",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -407414,7 +407329,7 @@
   {
     "id": "scone-de-patata",
     "name": "Scone de patata",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -407465,7 +407380,7 @@
   {
     "id": "bollo-de-buey",
     "name": "Bollo de buey",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -407703,7 +407618,7 @@
   {
     "id": "bollo-de-cola-de-gallo",
     "name": "Bollo de cola de gallo",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -407958,7 +407873,7 @@
   {
     "id": "tarta-gitana",
     "name": "Tarta gitana",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "bread",
     "score": 4,
     "nameLine": "",
