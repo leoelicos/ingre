@@ -67,7 +67,7 @@ HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
 Unspecified cuisine: 13655
 Cuisine labels in use: 254
-Scores: 5 = 854, 4 = 13965, 3 = 11305, 2 = 6359
+Scores: 5 = 854, 4 = 13952, 3 = 11305, 2 = 6372
 Pass tag present: 32483 (counted with the pattern Pass N followed by an opening bracket)
 No Pass tag: 0
 Notes that still start "Bare expansion": 31868
@@ -93,7 +93,7 @@ Pass 126 = 30125 records (every row with no name line, except the one row that m
 Pass 127 = 7 records (every http first source that is not Wikipedia and not the local file, and that earlier passes had left unopened)
 Pass 128 = 2709 records (every row that already had a name line)
 Pass 129 = 16328 records (every score-4 row)
-Next work: do not redo pass 126 through pass 149. Do not use slices of 80. Do not mass-downgrade a score 4 because no opened page states the one cuisine. Score 5 is 854. Score 4 is 13965. Section 7 still has one open item. The dish view shows the stored cuisine. It does not correct those rows.
+Next work: do not redo pass 126 through pass 150. Do not use slices of 80. Do not mass-downgrade a score 4 because no opened page states the one cuisine. Score 5 is 854. Score 4 is 13952. Section 7 still has one open item. The dish view shows the stored cuisine. It does not correct those rows.
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -142,6 +142,7 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Pass 147 (2026-12-15) read a Wikipedia category that names one regional cuisine, and only when that label already exists. 36 cuisines were changed (16 to Guyanese, 9 to Corsican, 4 to Neapolitan, and one each to Acadian, Catalan, Bavarian, Okinawan, Jewish, Andalusian, and Galician). A page with two cuisine categories was not changed. 3 notes cite a category that states the stored cuisine. Blair's Sauces and Snacks is a business and was set to Unspecified, score 2. The dish index drops it and updates the 36. No name line. Score 5 stays 854. Removed (0). Folded (0).
 [x] Pass 148 (2026-12-15) read Wikidata instance of. 1274 items were set to Unspecified, score 2, because every instance is not a dish: 454 people, 204 species, 195 businesses, 98 cultivars, 88 restaurants, 38 cuisine overviews, 34 lists, 24 books, 18 museums, 15 events, 14 wine regions, 12 paintings, 11 buildings, 8 films, 8 breeds, 7 television series, and 46 other non-dishes. An item that is also a food or a dish was not changed. The dish index drops those 1274. No name line. Score 5 stays 854. Removed (0). Folded (0).
 [x] Pass 149 (2026-12-15) read country of origin for four countries the earlier map missed: China, Korea, the Levant, and the Yoruba. 9 notes cite a country that states the stored cuisine and no other. A different country was not applied. 13 pages are not dishes (businesses, two books, a theme park) and were set to Unspecified, score 2. The dish index drops those 13. No name line. Score 5 stays 854. Removed (0). Folded (0).
+[x] Pass 150 (2026-12-15) read the row's own Wikipedia categories again, and kept a row only when every cuisine category names the same label. A portal, a stub, and a second cuisine category were not used. 49 notes cite a category that states the stored cuisine and no other. 70 cuisines were changed to the one more specific label that category names, because that label already exists. Two Palatine sausages were not called Bavarian. 13 pages are not dishes (books, businesses, a species, cultivars, an overview, an event, a building) and were set to Unspecified, score 2. The dish index drops those 13 and updates the 70. No name line. Score 5 stays 854. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
 Pass 129 did not finish the library. Section 7 is not signed off. 13143 score-4 rows still say the introduction does not name one origin. Do not mass-downgrade them. Do not redo a row whose pass 128 note says the name line was removed or trimmed. Do not promote a 4 to a 5 because an English page mentions a book that was not opened.
@@ -199,7 +200,7 @@ Pass 130 was the own-language reading. Do not promote another 4 to a 5 because a
 [x] No cuisine is blank. Unknown or several origins are the string Unspecified.
 [x] No name_line contains a guessed or legendary origin presented as fact. Pass 128 removed or trimmed the 38 that did.
 [x] Every score 2 row's note names the list, plant, place, family, or wrong page.
-[ ] Every score 4 row's note names the page that states the one cuisine. Pass 131 cited 5910. Pass 132 cited 252. Pass 133 cited 1073. Pass 134 cited 1458. Pass 135 cited 94. Pass 136 cited 498. Pass 137 cited 102. Pass 138 cited 157. Pass 139 changed 20. Pass 140 set 79 pages that are not dishes to score 2. Pass 141 narrowed 39. Pass 142 cited 84 and changed 29. Pass 143 cited 78. Pass 144 changed 10 to Basque. Pass 145 cited 10 and changed 124. Pass 146 cited 12 and changed 17. Pass 147 changed 36 and cited 3. Pass 148 set 1274 items that are not dishes to score 2. Pass 149 cited 9. Rows with no such page still stay score 4. Do not mass-downgrade them. This box stays open.
+[ ] Every score 4 row's note names the page that states the one cuisine. Pass 131 cited 5910. Pass 132 cited 252. Pass 133 cited 1073. Pass 134 cited 1458. Pass 135 cited 94. Pass 136 cited 498. Pass 137 cited 102. Pass 138 cited 157. Pass 139 changed 20. Pass 140 set 79 pages that are not dishes to score 2. Pass 141 narrowed 39. Pass 142 cited 84 and changed 29. Pass 143 cited 78. Pass 144 changed 10 to Basque. Pass 145 cited 10 and changed 124. Pass 146 cited 12 and changed 17. Pass 147 changed 36 and cited 3. Pass 148 set 1274 items that are not dishes to score 2. Pass 149 cited 9. Pass 150 cited 49 and changed 70. Rows with no such page still stay score 4. Do not mass-downgrade them. This box stays open.
 [x] Bare-expansion notes that only cite a list title have been replaced or followed by a Pass sentence from the dish page, or lowered to score 2 when no dish page exists.
 [x] authenticity_basis matches the score. It names the opened source. It does not contain a method or a quantity. Where a basis names a book whose title contains the word minutes, that word is the title, not a copied method.
 [x] A second full pass has re-opened rows whose first Pass tag was only a list-title expansion. Passes 124 and 125 were that reading.
@@ -260,8 +261,8 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-The next pass is not a slice of 80, and not a repeat of pass 126 through pass 149. Do not start again at spag-bol. Do not mass-downgrade score-4 rows whose notes do not name a page that states the one cuisine. Score 5 is 854. Score 4 is 13965. Section 7 still has that one open item. The dish view is shipped. It shows the stored cuisine and does not correct it. Cookable recipes from the library are not started. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, and the origin/main sha.
+The next pass is not a slice of 80, and not a repeat of pass 126 through pass 150. Do not start again at spag-bol. Do not mass-downgrade score-4 rows whose notes do not name a page that states the one cuisine. Score 5 is 854. Score 4 is 13952. Section 7 still has that one open item. The dish view is shipped. It shows the stored cuisine and does not correct it. Cookable recipes from the library are not started. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, and the origin/main sha.
 
 If origin/main does not contain passes 118 through 129, push those commits first. Pass 129 is da4ecd7. The dish view is 9bf44ac. Do not force-push. Do not upload recipes.json through the contents API.
 
-Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 149 cited 9 countries of origin that state the stored cuisine, and set 13 pages that are not dishes to score 2. Do not mass-downgrade the rows that still have no page stating one cuisine. The dish view is a reading page. It is not a cookable recipe. The local compiled file is not a dish page.
+Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 150 cited 49 categories that state the stored cuisine and no other, changed 70 cuisines to the one more specific label, and set 13 pages that are not dishes to score 2. Do not mass-downgrade the rows that still have no page stating one cuisine. The dish view is a reading page. It is not a cookable recipe. The local compiled file is not a dish page.

@@ -34217,7 +34217,7 @@
   {
     "id": "ada-pradhaman",
     "name": "Ada pradhaman",
-    "cuisine": "Indian",
+    "cuisine": "Kerala",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -36713,7 +36713,7 @@
   {
     "id": "nasi-goreng-jawa",
     "name": "Nasi goreng jawa",
-    "cuisine": "Indonesian",
+    "cuisine": "Javanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Javanese fried rice: nasi is cooked rice, goreng fried, Jawa Java.",
@@ -77648,7 +77648,7 @@
   {
     "id": "achappam",
     "name": "Achappam",
-    "cuisine": "Indian",
+    "cuisine": "Kerala",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Achh is the mould in Malayalam; appam is food made with flour.",
@@ -79119,7 +79119,7 @@
   {
     "id": "instant-boiled-mutton",
     "name": "Instant-boiled mutton",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -80059,7 +80059,7 @@
   {
     "id": "lobby",
     "name": "Lobby",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "stew",
     "score": 4,
     "nameLine": "",
@@ -97195,7 +97195,7 @@
   {
     "id": "raised-pie",
     "name": "Raised pie",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -103199,7 +103199,7 @@
   {
     "id": "cabbie-claw",
     "name": "Cabbie claw",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "From cabillaud, the French name for cod.",
@@ -109280,7 +109280,7 @@
   {
     "id": "zajiangmian",
     "name": "Zajiangmian",
-    "cuisine": "Chinese",
+    "cuisine": "Sichuan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Noodles with zajiang, a mixed meat sauce.",
@@ -109736,7 +109736,7 @@
   {
     "id": "muchi",
     "name": "Muchi",
-    "cuisine": "Japanese",
+    "cuisine": "Okinawan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Rice cake, in the Okinawan language.",
@@ -110487,7 +110487,7 @@
   {
     "id": "roulong",
     "name": "Roulong",
-    "cuisine": "Chinese",
+    "cuisine": "Beijing",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -115148,7 +115148,7 @@
   {
     "id": "bloater-herring",
     "name": "Bloater (herring)",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -115275,7 +115275,7 @@
   {
     "id": "meat-fruit",
     "name": "Meat fruit",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -115309,7 +115309,7 @@
   {
     "id": "pope-ladies",
     "name": "Pope Ladies",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -115464,7 +115464,7 @@
   {
     "id": "king-rib",
     "name": "King rib",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -122533,7 +122533,7 @@
   {
     "id": "bread-of-alfacar",
     "name": "Bread of Alfacar",
-    "cuisine": "Spanish",
+    "cuisine": "Andalusian",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -210956,7 +210956,7 @@
   {
     "id": "xingar",
     "name": "Xingar",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -210973,7 +210973,7 @@
   {
     "id": "repas-basques",
     "name": "Repas basques",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213392,7 +213392,7 @@
   {
     "id": "lukinke",
     "name": "Lukinke",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213934,23 +213934,6 @@
     ]
   },
   {
-    "id": "premiers-entrepreneurs-du-chocolat-au-pays-basque",
-    "name": "Premiers entrepreneurs du chocolat au Pays basque",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Les premiers entrepreneurs du chocolat au Pays basque se sont installés après 1609, dans le bourg de Saint-Esprit, aux portes de Bayonne, sur les bords de l'Adour. Ils ont importé d’Espagne le savoir-faire chocolatier, et fabriquaient au domicile de leurs clients des breuvages réputés pour leurs vertus médicinales et aphrodisiaques.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Premiers entrepreneurs du chocolat au Pays basque",
-        "url": "https://fr.wikipedia.org/wiki/Premiers_entrepreneurs_du_chocolat_au_Pays_basque"
-      }
-    ]
-  },
-  {
     "id": "pompe-aux-grattons",
     "name": "Pompe aux grattons",
     "cuisine": "French",
@@ -214059,7 +214042,7 @@
   {
     "id": "civelles-a-la-bilbayenne",
     "name": "Civelles à la bilbayenne",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214076,7 +214059,7 @@
   {
     "id": "morue-a-la-biscayenne",
     "name": "Morue à la biscayenne",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214110,7 +214093,7 @@
   {
     "id": "poivron-de-piquillo",
     "name": "Poivron de piquillo",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214180,7 +214163,7 @@
   {
     "id": "piment-d-ibarra",
     "name": "Piment d'Ibarra",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214403,7 +214386,7 @@
   {
     "id": "txikiteo",
     "name": "Txikiteo",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -215928,7 +215911,7 @@
   {
     "id": "piment-d-anglet",
     "name": "Piment d'Anglet",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -217946,7 +217929,7 @@
   {
     "id": "poulet-basquaise",
     "name": "Poulet basquaise",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -219170,7 +219153,7 @@
   {
     "id": "mondeju",
     "name": "Mondeju",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -220139,7 +220122,7 @@
   {
     "id": "txilindron",
     "name": "Txilindron",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -220941,7 +220924,7 @@
   {
     "id": "riz-gaxuxa",
     "name": "Riz Gaxuxa",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -315336,7 +315319,7 @@
   {
     "id": "mandorla",
     "name": "Mandorla",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -322966,7 +322949,7 @@
   {
     "id": "tavolate-di-san-giuseppe",
     "name": "Tavolate di San Giuseppe",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -326366,23 +326349,6 @@
     ]
   },
   {
-    "id": "creso-grano",
-    "name": "Creso (grano)",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La Creso è una cultivar di frumento duro (Triticum durum) autunno-primaverile medio-precoce. Questa varietà ha portato la produzione di grano duro in Italia da 1,83 t/ha nel 1974, a 2,54 t/ha nel 1994; con un incremento rispetto al Capeiti del 20-30%, sostituendolo rapidamente. A sua volta il Creso venne sostituito dal Simeto a partire del 1994. Buona parte della produzione mondiale di frumento duro è ottenuta da varietà derivate dal Creso.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Creso (grano)",
-        "url": "https://it.wikipedia.org/wiki/Creso_(grano)"
-      }
-    ]
-  },
-  {
     "id": "coratella",
     "name": "Coratella",
     "cuisine": "Italian",
@@ -328731,7 +328697,7 @@
   {
     "id": "nucatuli",
     "name": "Nucàtuli",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -332022,7 +331988,7 @@
   {
     "id": "grani-antichi-siciliani",
     "name": "Grani antichi siciliani",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -333656,7 +333622,7 @@
   {
     "id": "pesto-di-pistacchi",
     "name": "Pesto di pistacchi",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -335298,7 +335264,7 @@
   {
     "id": "toomba-shin-ramyun",
     "name": "Toomba Shin Ramyun",
-    "cuisine": "Korean",
+    "cuisine": "South Korean",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -336522,7 +336488,7 @@
   {
     "id": "bota-bag",
     "name": "Bota bag",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -342223,7 +342189,7 @@
   {
     "id": "dundun",
     "name": "Dundun",
-    "cuisine": "Nigerian",
+    "cuisine": "Yoruba",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -345901,7 +345867,7 @@
   {
     "id": "spoum",
     "name": "Spoum",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -349077,7 +349043,7 @@
   {
     "id": "aceitunas-alinadas",
     "name": "Aceitunas aliñadas",
-    "cuisine": "Spanish",
+    "cuisine": "Andalusian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -349963,7 +349929,7 @@
   {
     "id": "empanada-gallega",
     "name": "Empanada gallega",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -350490,7 +350456,7 @@
   {
     "id": "empanadilla",
     "name": "Empanadilla",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -356548,7 +356514,7 @@
   {
     "id": "mafalda-cucina",
     "name": "Mafalda (cucina)",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -370256,7 +370222,7 @@
   {
     "id": "theenmura",
     "name": "Theenmura",
-    "cuisine": "Indian",
+    "cuisine": "Kerala",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -370460,7 +370426,7 @@
   {
     "id": "marayoor-jaggery",
     "name": "Marayoor jaggery",
-    "cuisine": "Indian",
+    "cuisine": "Kerala",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -373427,23 +373393,6 @@
     ]
   },
   {
-    "id": "acunto-forni",
-    "name": "Acunto Forni",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Acunto Forni is an Italian artisanal pizza oven manufacturer based in Naples, Italy. It was founded in 1892 by Vincenzo Acunto and is currently operated by Gianni Acunto. The company's brick ovens continue to be built by hand according to Neapolitan tradition. They are approved by the Associazione Verace Pizza Napoletana non-profit organization for the protection and preservation of the Neapolitan pizza heritage supported by the Neapolitan and Italian government.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Acunto Forni",
-        "url": "https://en.wikipedia.org/wiki/Acunto_Forni"
-      }
-    ]
-  },
-  {
     "id": "sorana-bean",
     "name": "Sorana bean",
     "cuisine": "Italian",
@@ -373684,23 +373633,6 @@
     ]
   },
   {
-    "id": "old-bushmills-distillery",
-    "name": "Old Bushmills Distillery",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Old Bushmills Distillery is an Irish whiskey distillery in Bushmills, County Antrim, Northern Ireland, established in 1784 and owned by Proximo Spirits. Bushmills Distillery uses water drawn from Saint Columb's Rill, which is a tributary of the River Bush. The distillery is a popular tourist attraction, with around 120,000 visitors per year. It produces the Bushmills brand of Irish whiskey. The company that originally built the distillery was formed in 1784, although...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Old Bushmills Distillery",
-        "url": "https://en.wikipedia.org/wiki/Old_Bushmills_Distillery"
-      }
-    ]
-  },
-  {
     "id": "two-fat-ladies",
     "name": "Two Fat Ladies",
     "cuisine": "British",
@@ -373839,7 +373771,7 @@
   {
     "id": "comber-whiskey",
     "name": "Comber Whiskey",
-    "cuisine": "British",
+    "cuisine": "Northern Irish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -374734,23 +374666,6 @@
       {
         "title": "1900 English beer poisoning",
         "url": "https://en.wikipedia.org/wiki/1900_English_beer_poisoning"
-      }
-    ]
-  },
-  {
-    "id": "comber-earlies",
-    "name": "Comber Earlies",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Comber Earlies, also called new season Comber potatoes, are potatoes grown around the town of Comber, County Down, Northern Ireland. They enjoy the status of protected geographical indication (PGI) since 2012 and are grown by the Comber Earlies Growers Co-Operative Society Limited. The term applies to immature potatoes harvested between early May and late July in the area surrounding Comber. This area, sheltered by the Mourne Mountains and Ards Peninsula and protected...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Comber Earlies",
-        "url": "https://en.wikipedia.org/wiki/Comber_Earlies"
       }
     ]
   },
@@ -394052,23 +393967,6 @@
     ]
   },
   {
-    "id": "cucina-agrigentina",
-    "name": "Cucina agrigentina",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cucina agrigentina si riferisce alle caratteristiche e abitudini alimentari che traggono origine da questa zona di Sicilia.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cucina agrigentina",
-        "url": "https://it.wikipedia.org/wiki/Cucina_agrigentina"
-      }
-    ]
-  },
-  {
     "id": "cremovo",
     "name": "Cremovo",
     "cuisine": "Italian",
@@ -394343,7 +394241,7 @@
   {
     "id": "amaro-dell-etna",
     "name": "Amaro dell'Etna",
-    "cuisine": "Italian",
+    "cuisine": "Sicilian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -394354,23 +394252,6 @@
       {
         "title": "Amaro dell'Etna",
         "url": "https://it.wikipedia.org/wiki/Amaro_dell%27Etna"
-      }
-    ]
-  },
-  {
-    "id": "triticum-aestivum-aestivum",
-    "name": "Triticum aestivum aestivum",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Il maiorcone o maiurcuni o mairca aristata (Triticum aestivum subsp. aestivum) è un grano antico siciliano di tipo tenero con chicco bianco a maturazione media, da secoli coltivato in Sicilia soprattutto in terreni aridi e marginali, da sempre considerato sinonimo del grano tenero per la farina per dolci.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Triticum aestivum aestivum",
-        "url": "https://it.wikipedia.org/wiki/Triticum_aestivum_aestivum"
       }
     ]
   },
@@ -394456,23 +394337,6 @@
       {
         "title": "Viennese (dolce)",
         "url": "https://it.wikipedia.org/wiki/Viennese_(dolce)"
-      }
-    ]
-  },
-  {
-    "id": "resilienza-dei-grani-antichi-siciliani",
-    "name": "Resilienza dei grani antichi siciliani",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "In biologia e in ecologia la resilienza esprime la capacità di un sistema di ritornare a uno stato di equilibrio in seguito ad un evento perturbante; in altri termini è la capacità di autoripararsi dopo uno stress ambientale e la capacità di riuscire a riorganizzare positivamente la propria vita nonostante situazioni difficili. Le varietà antiche di grano hanno un contenuto nutrizionale migliore rispetto a quelle moderne, anche se presentano minori proprietà reologiche e...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Resilienza dei grani antichi siciliani",
-        "url": "https://it.wikipedia.org/wiki/Resilienza_dei_grani_antichi_siciliani"
       }
     ]
   },
@@ -396196,7 +396060,7 @@
   {
     "id": "stockwurst",
     "name": "Stockwurst",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -397471,7 +397335,7 @@
   {
     "id": "hefeklo",
     "name": "Hefekloß",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399171,7 +399035,7 @@
   {
     "id": "stuck-geback",
     "name": "Stuck (Gebäck)",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399715,7 +399579,7 @@
   {
     "id": "schwarzer-kipferl",
     "name": "Schwarzer-Kipferl",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399777,23 +399641,6 @@
       {
         "title": "Nordhessische Ahle Wurscht",
         "url": "https://de.wikipedia.org/wiki/Nordhessische_Ahle_Wurscht"
-      }
-    ]
-  },
-  {
-    "id": "bayerisches-kochbuch",
-    "name": "Bayerisches Kochbuch",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Das Bayerische Kochbuch ist ein seit 1931 in mehr als 50 Auflagen erschienenes klassisches Kochbuch. Zusammen mit den Vorgängern des Titels kommt es auf eine Laufzeit von mehr als hundert Jahren. Es ist weniger ein Abbild einer traditionellen altbayerischen Küche als eine Zusammenstellung von in Bayern beliebten und bewährten Gerichten und einer laufend erneuerten Küchen- und Ernährungslehre, die nach wie vor auch in hauswirtschaftlichen Ausbildungen verwendet wird.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Bayerisches Kochbuch",
-        "url": "https://de.wikipedia.org/wiki/Bayerisches_Kochbuch"
       }
     ]
   },
@@ -400378,7 +400225,7 @@
   {
     "id": "lakefleisch",
     "name": "Lakefleisch",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -400463,7 +400310,7 @@
   {
     "id": "rieser-bauerntorte",
     "name": "Rieser Bauerntorte",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -400491,23 +400338,6 @@
       {
         "title": "Gefüllte Kohlrabi",
         "url": "https://de.wikipedia.org/wiki/Gef%C3%BCllte_Kohlrabi"
-      }
-    ]
-  },
-  {
-    "id": "regensburger-kochbuch",
-    "name": "Regensburger Kochbuch",
-    "cuisine": "German",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Das Regensburger Kochbuch der Marie Schandri aus Regensburg ist ein seit dem Jahre 1866 in 99 Auflagen erschienenes klassisches Kochbuch. Zusammen mit den Nachfolgern des Titels (etwa als Das berühmte Regensburger Kochbuch vom Münchener Verlag Carl Gerber) kommt es auf eine Laufzeit von mehr als 150 Jahren. Es ist weniger ein Abbild einer traditionellen bayerischen Küche als eine Zusammenstellung von in Bayern beliebten und bewährten Gerichten der bürgerlichen Küche und...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Regensburger Kochbuch",
-        "url": "https://de.wikipedia.org/wiki/Regensburger_Kochbuch"
       }
     ]
   },
@@ -417201,7 +417031,7 @@
   {
     "id": "balandra",
     "name": "Balandra",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -417235,7 +417065,7 @@
   {
     "id": "mahonesa",
     "name": "Mahonesa",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -421177,7 +421007,7 @@
   {
     "id": "peres-de-lleida",
     "name": "Peres de Lleida",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -452340,7 +452170,7 @@
   {
     "id": "panizas",
     "name": "Panizas",
-    "cuisine": "Spanish",
+    "cuisine": "Andalusian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -454389,7 +454219,7 @@
   {
     "id": "cocido-andaluz",
     "name": "Cocido andaluz",
-    "cuisine": "Spanish",
+    "cuisine": "Andalusian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -454914,23 +454744,6 @@
     ]
   },
   {
-    "id": "pasteleria-escriba",
-    "name": "Pastelería Escribà",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La pastelería Escribá o «Pastissería Escribà» es un local de repostería histórico de la ciudad de Barcelona (España). Fue fundada el 25 de julio de 1906, cuando Mateu Serra i Carbonell (1876-1945) abrió el “Forn Serra”, una panadería en el número 546 de la Gran Vía de Barcelona. La Exposición Universal de Barcelona de 1929 motivó a la contratación de un pastelero (Antoni Escribà i Cases, 1917-1987), que luego se casaría con Pepita Serra, dando inicio en 1933 a la segunda...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pastelería Escribà",
-        "url": "https://es.wikipedia.org/wiki/Pasteler%C3%ADa_Escrib%C3%A0"
-      }
-    ]
-  },
-  {
     "id": "alella-vino",
     "name": "Alella (vino)",
     "cuisine": "Spanish",
@@ -455171,7 +454984,7 @@
   {
     "id": "coca-de-recapte",
     "name": "Coca de recapte",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455239,7 +455052,7 @@
   {
     "id": "aceite-les-garrigues",
     "name": "Aceite Les Garrigues",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455256,7 +455069,7 @@
   {
     "id": "licor-de-crema-catalana",
     "name": "Licor de crema catalana",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455443,7 +455256,7 @@
   {
     "id": "ensalada-catalana",
     "name": "Ensalada catalana",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455492,26 +455305,9 @@
     ]
   },
   {
-    "id": "ii-congreso-catalan-de-cocina",
-    "name": "II Congreso Catalán de Cocina",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El II Congreso Catalán de Cocina​ se celebró entre mayo de 1994 y el febrero de 1995 a varias sedes (Barcelona, Olot, Balaguer, Manresa y San Carlos de la Rápita).​ El Congreso, organizado por el Departamento de Comercio, Consumo y Turismo de la Generalidad de Cataluña -que entonces dirigía el consejero Lluís Alegre y Selga- por medio del Consorcio de Promoción Turística, tuvo como lema “la cocina de un país es su paisaje puesto en la cazuela”, una frase atribuida al...",
-    "family": "",
-    "sources": [
-      {
-        "title": "II Congreso Catalán de Cocina",
-        "url": "https://es.wikipedia.org/wiki/II_Congreso_Catal%C3%A1n_de_Cocina"
-      }
-    ]
-  },
-  {
     "id": "guisante-negro",
     "name": "Guisante negro",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455528,7 +455324,7 @@
   {
     "id": "maiz-escuadrado",
     "name": "Maíz escuadrado",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455545,7 +455341,7 @@
   {
     "id": "trigo-escuadrado",
     "name": "Trigo escuadrado",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455579,7 +455375,7 @@
   {
     "id": "aceite-de-terra-alta",
     "name": "Aceite de Terra Alta",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -456599,7 +456395,7 @@
   {
     "id": "orejas-de-carnaval",
     "name": "Orejas de carnaval",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -456786,7 +456582,7 @@
   {
     "id": "calleiro",
     "name": "Calleiro",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -456803,7 +456599,7 @@
   {
     "id": "unto",
     "name": "Unto",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -456939,7 +456735,7 @@
   {
     "id": "changurro",
     "name": "Changurro",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -457143,7 +456939,7 @@
   {
     "id": "cococha",
     "name": "Cococha",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -457358,23 +457154,6 @@
       {
         "title": "Olla ferroviaria",
         "url": "https://es.wikipedia.org/wiki/Olla_ferroviaria"
-      }
-    ]
-  },
-  {
-    "id": "mercado-de-abastos-vitoria",
-    "name": "Mercado de Abastos (Vitoria)",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El Mercado de Abastos actual es un edificio ubicado en la calle Jesús Guridi de la ciudad española de Vitoria (Álava), junto a la plaza de Santa Bárbara. El anterior, edificado en 1899 en la hoy llamada Plaza de los Fueros, se derribó en 1975.​ Propiedad del consistorio desde su creación en 1975, se ha cedido la explotación a una empresa privada que desde 2011 ha acristalado y acondicionado el edificio antiguo, remodelándolo y añadiéndole ocho gastrobares,​ que lo hacen...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Mercado de Abastos (Vitoria)",
-        "url": "https://es.wikipedia.org/wiki/Mercado_de_Abastos_(Vitoria)"
       }
     ]
   },
@@ -458571,7 +458350,7 @@
   {
     "id": "tarta-de-queso-vasca",
     "name": "Tarta de queso vasca",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
