@@ -652,7 +652,7 @@
       "dairy",
       "nuts"
     ],
-    "source_notes": "Tomato and butter chicken associated with Moti Mahal. Wikipedia's ingredient summary lists butter, tomato, chicken, garam masala, and kasuri methi. It does not list cashew. Cashew stays in this record as a restaurant-sauce ingredient and is not confirmed by the pages opened. Pass 80 (2026-12-06): English Wikipedia gives a Delhi Moti Mahal account and a disputed earlier Peshawar account. The name line stops at the dispute. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Tomato and butter chicken associated with Moti Mahal. Wikipedia's ingredient summary lists butter, tomato, chicken, garam masala, and kasuri methi. It does not list cashew. Cashew stays in this record as a restaurant-sauce ingredient and is not confirmed by the pages opened. Pass 80 (2026-12-06): English Wikipedia gives a Delhi Moti Mahal account and a disputed earlier Peshawar account. The name line stops at the dispute. Cuisine stays Indian. Score stays 4. Pass 160 (2026-12-15): Allrecipes states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Sauce made from tomato, cream, and spices; cashew paste from whole nuts",
     "sources": [
       {
@@ -676,10 +676,21 @@
         "note": "Encyclopedia summary, not a recipe. Infobox main ingredients: butter, tomatoes, chicken, garam masala, kasuri methi. Cashew is not in that list. This record lists cashew as core. Origin is attributed to Kundan Lal Gujral and Kundan Lal Jaggi at Moti Mahal, Delhi, in the 1950s, with a later disagreement from Monish Gujral.",
         "kind": "opened-page",
         "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Chicken Makhani (Indian Butter Chicken)",
+        "author": "",
+        "year": "",
+        "url": "https://www.allrecipes.com/recipe/45957/chicken-makhani-indian-butter-chicken/",
+        "publication": "Allrecipes",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Allrecipes states Indian."
       }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Butter chicken, https://en.wikipedia.org/wiki/Butter_chicken The National: https://www.thenationalnews.com/lifestyle/food/2021/11/03/butter-chicken-from-moti-mahal-a-scrumptious-recipe-and-storied-history/",
+    "authenticity_basis": "Allrecipes: Chicken Makhani (Indian Butter Chicken), https://www.allrecipes.com/recipe/45957/chicken-makhani-indian-butter-chicken/. The page states Indian. Score 4.",
     "name_line": "The origin is disputed."
   },
   {
@@ -23656,12 +23667,23 @@
         "accessed": "2026-11-30",
         "verified": true,
         "note": "TasteAtlas page for this dish. Page title: Gong Bao | Traditional Stir-fry From Sichuan, China | TasteAtlas. Page not copied. No ingredients invented."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Kung Pao chicken",
+        "author": "",
+        "year": "",
+        "url": "https://www.allrecipes.com/recipe/9027/kung-pao-chicken/",
+        "publication": "Allrecipes",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Allrecipes states Chinese."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia gives that and places the dish in Sichuan. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): The local source file was opened. It is a compiled list of dishes with ingredient lines, not a dish page. Cuisine stays Chinese. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 92 (2026-12-06): English Wikipedia gives that and places the dish in Sichuan. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): The local source file was opened. It is a compiled list of dishes with ingredient lines, not a dish page. Cuisine stays Chinese. Score stays 4. Pass 160 (2026-12-15): Allrecipes states Chinese. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kung Pao chicken, https://en.wikipedia.org/wiki/Kung_Pao_chicken TasteAtlas: https://www.tasteatlas.com/kung-pao-chicken",
+    "authenticity_basis": "Allrecipes: Kung Pao chicken, https://www.allrecipes.com/recipe/9027/kung-pao-chicken/. The page states Chinese. Score 4.",
     "name_line": "From the title Gongbao, palace guardian, of Ding Baozhen."
   },
   {
@@ -39074,12 +39096,23 @@
         "accessed": "2026-11-30",
         "verified": true,
         "note": "BBC Good Food page for this dish. Matched the dish name in the page address. Page not copied. No ingredients invented."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Seafood paella",
+        "author": "",
+        "year": "",
+        "url": "https://www.allrecipes.com/seafood-paella-recipe-8727168",
+        "publication": "Allrecipes",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Allrecipes states Spanish."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says paella is a Spanish rice dish and a main course. For seafood paella specifically it says paella de marisco replaces meat with seafood, omits beans and green vegetables, and is served with the seafood in the shell. It does not name particular seafood, nor saffron, tomato, oil or salt, for that version. Those appear in the paella valenciana list, which the page says should not include fish or shellfish, so they were not added here. Name line from the etymology on Wikipedia: Paella, opened 2026-12-05. Pass 123 (2026-12-15): The first source is a local file path, not a Wikipedia page. It was not opened in this pass. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): The local source file was opened. It is a compiled list of dishes with ingredient lines, not a dish page. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Wikipedia says paella is a Spanish rice dish and a main course. For seafood paella specifically it says paella de marisco replaces meat with seafood, omits beans and green vegetables, and is served with the seafood in the shell. It does not name particular seafood, nor saffron, tomato, oil or salt, for that version. Those appear in the paella valenciana list, which the page says should not include fish or shellfish, so they were not added here. Name line from the etymology on Wikipedia: Paella, opened 2026-12-05. Pass 123 (2026-12-15): The first source is a local file path, not a Wikipedia page. It was not opened in this pass. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): The local source file was opened. It is a compiled list of dishes with ingredient lines, not a dish page. Cuisine stays Spanish. Score stays 4. Pass 160 (2026-12-15): Allrecipes states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: sofrito.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Paella, https://en.wikipedia.org/wiki/Paella BBC Good Food: https://www.bbcgoodfood.com/recipes/seafood-paella",
+    "authenticity_basis": "Allrecipes: Seafood paella, https://www.allrecipes.com/seafood-paella-recipe-8727168. The page states Spanish. Score 4.",
     "name_line": "Paella is the Valencian word for a frying pan, which gives the dish its name."
   },
   {
@@ -88776,12 +88809,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of French desserts."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Galette des rois",
+        "author": "",
+        "year": "",
+        "url": "https://www.allrecipes.com/recipe/80734/galette-des-rois/",
+        "publication": "Allrecipes",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Allrecipes states French."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of French desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: King cake. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: King cake. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: King cake. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: King cake. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q177166 states Spanish and Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q177166 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q177166 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q177166 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of French desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: King cake. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: King cake. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: King cake. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: King cake. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q177166 states Spanish and Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q177166 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q177166 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q177166 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 160 (2026-12-15): Allrecipes states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: King cake, https://en.wikipedia.org/wiki/King_cake"
+    "authenticity_basis": "Allrecipes: Galette des rois, https://www.allrecipes.com/recipe/80734/galette-des-rois/. The page states French. Score 4."
   },
   {
     "id": "gateau-a-la-broche",
@@ -93171,12 +93215,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of German dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Apfelkuchen",
+        "author": "",
+        "year": "",
+        "url": "https://www.allrecipes.com/recipe/221383/apfelkuchen-apple-cake/",
+        "publication": "Allrecipes",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Allrecipes states German."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of German dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Apple cake. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Apple cake. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Apple cake. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Apple cake. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3276353 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3276353 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3276353 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3276353 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of German dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Apple cake. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Apple cake. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Apple cake. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Apple cake. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3276353 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3276353 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3276353 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3276353 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 160 (2026-12-15): Allrecipes states German. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Apple cake, https://en.wikipedia.org/wiki/Apple_cake"
+    "authenticity_basis": "Allrecipes: Apfelkuchen, https://www.allrecipes.com/recipe/221383/apfelkuchen-apple-cake/. The page states German. Score 4."
   },
   {
     "id": "fischbrotchen",
@@ -506674,12 +506729,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Coq au vin jaune",
+        "author": "",
+        "year": "",
+        "url": "https://www.tasteatlas.com/coq-au-vin-jaune",
+        "publication": "TasteAtlas",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "TasteAtlas states French."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coq au vin jaune. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2996891 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2996891 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2996891 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2996891 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coq au vin jaune. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coq au vin jaune. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2996891 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2996891 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2996891 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2996891 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 160 (2026-12-15): TasteAtlas states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coq au vin jaune, https://fr.wikipedia.org/wiki/Coq_au_vin_jaune"
+    "authenticity_basis": "TasteAtlas: Coq au vin jaune, https://www.tasteatlas.com/coq-au-vin-jaune. The page states French. Score 4."
   },
   {
     "id": "poulet-a-la-cancoillotte",
@@ -508380,12 +508446,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Gâteau breton",
+        "author": "",
+        "year": "",
+        "url": "https://www.tasteatlas.com/gateau-breton",
+        "publication": "TasteAtlas",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "TasteAtlas states French."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gâteau breton. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gâteau breton. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gâteau breton. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gâteau breton. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gâteau breton. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16640733 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16640733 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16640733 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16640733 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16640733 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gâteau breton. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gâteau breton. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gâteau breton. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gâteau breton. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gâteau breton. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16640733 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16640733 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16640733 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16640733 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16640733 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 160 (2026-12-15): TasteAtlas states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gâteau breton, https://fr.wikipedia.org/wiki/G%C3%A2teau_breton"
+    "authenticity_basis": "TasteAtlas: Gâteau breton, https://www.tasteatlas.com/gateau-breton. The page states French. Score 4."
   },
   {
     "id": "concorde-patisserie",
@@ -818676,12 +818753,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Canjica",
+        "author": "",
+        "year": "",
+        "url": "https://www.allrecipes.com/recipe/283785/canjica-brazilian-hominy-pudding/",
+        "publication": "Allrecipes",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Allrecipes states Brazilian."
       }
     ],
-    "source_notes": "Bare expansion from pt.wikipedia category Culinária do Brasil. Pass 123 (2026-12-15): Opened Wikipedia: Canjica (grão). The lead was read. Cuisine stays Brazilian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Canjica (grão). The lead does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Canjica (grão). The rest of the introduction does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Canjica (grão). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Brazilian. Score stays 4. Pass 130 (2026-12-15): Opened pt Wikipedia: Canjica (grão). No tight frame naming one cuisine was applied. Cuisine stays Brazilian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2394051 states no country of origin. Cuisine stays Brazilian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2394051 states no cuisine. Cuisine stays Brazilian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2394051 description does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Brazilian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2394051 part of or subclass does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pt.wikipedia.org does not state one cuisine. Cuisine stays Brazilian. Score stays 4.",
+    "source_notes": "Bare expansion from pt.wikipedia category Culinária do Brasil. Pass 123 (2026-12-15): Opened Wikipedia: Canjica (grão). The lead was read. Cuisine stays Brazilian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Canjica (grão). The lead does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Canjica (grão). The rest of the introduction does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Canjica (grão). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Brazilian. Score stays 4. Pass 130 (2026-12-15): Opened pt Wikipedia: Canjica (grão). No tight frame naming one cuisine was applied. Cuisine stays Brazilian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2394051 states no country of origin. Cuisine stays Brazilian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2394051 states no cuisine. Cuisine stays Brazilian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2394051 description does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Brazilian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2394051 part of or subclass does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pt.wikipedia.org does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 160 (2026-12-15): Allrecipes states Brazilian. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Canjica (grão), https://pt.wikipedia.org/wiki/Canjica_(gr%C3%A3o)"
+    "authenticity_basis": "Allrecipes: Canjica, https://www.allrecipes.com/recipe/283785/canjica-brazilian-hominy-pudding/. The page states Brazilian. Score 4."
   },
   {
     "id": "mingau-de-tapioca",
@@ -895894,12 +895982,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Colombian ají",
+        "author": "",
+        "year": "",
+        "url": "https://www.allrecipes.com/recipe/142528/colombian-aji/",
+        "publication": "Allrecipes",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Allrecipes states Colombian."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Colombia. Pass 123 (2026-12-15): Opened Wikipedia: Ají (salsa). The lead was read. Cuisine stays Colombian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ají (salsa). The lead does not name one origin. Cuisine stays Colombian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ají (salsa). The rest of the introduction does not name one origin. Cuisine stays Colombian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ají (salsa). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Colombian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Ají (salsa). No tight frame naming one cuisine was applied. Cuisine stays Colombian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4699717 states Peruvian, which was not applied. Cuisine stays Colombian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4699717 states no cuisine. Cuisine stays Colombian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4699717 description does not state one cuisine. Cuisine stays Colombian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Colombian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q4699717 es description does not state one cuisine. Cuisine stays Colombian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4699717 part of or subclass does not state only Colombian. Cuisine stays Colombian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Colombian. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Colombia. Pass 123 (2026-12-15): Opened Wikipedia: Ají (salsa). The lead was read. Cuisine stays Colombian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ají (salsa). The lead does not name one origin. Cuisine stays Colombian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ají (salsa). The rest of the introduction does not name one origin. Cuisine stays Colombian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ají (salsa). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Colombian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Ají (salsa). No tight frame naming one cuisine was applied. Cuisine stays Colombian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4699717 states Peruvian, which was not applied. Cuisine stays Colombian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4699717 states no cuisine. Cuisine stays Colombian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4699717 description does not state one cuisine. Cuisine stays Colombian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Colombian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q4699717 es description does not state one cuisine. Cuisine stays Colombian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4699717 part of or subclass does not state only Colombian. Cuisine stays Colombian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Colombian. Score stays 4. Pass 160 (2026-12-15): Allrecipes states Colombian. Cuisine stays Colombian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ají (salsa), https://es.wikipedia.org/wiki/Aj%C3%AD_(salsa)"
+    "authenticity_basis": "Allrecipes: Colombian ají, https://www.allrecipes.com/recipe/142528/colombian-aji/. The page states Colombian. Score 4."
   },
   {
     "id": "hector-jimenez-bravo",
