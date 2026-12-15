@@ -40,6 +40,10 @@ const normalize = (row: RawDish): IndexedDish => ({
 
 let indexCache: Promise<IndexedDish[]> | null = null
 
+export const clearDishIndexCache = (): void => {
+  indexCache = null
+}
+
 const loadDishIndex = (): Promise<IndexedDish[]> => {
   if (!indexCache) {
     indexCache = fetch('/dishIndex.json')
