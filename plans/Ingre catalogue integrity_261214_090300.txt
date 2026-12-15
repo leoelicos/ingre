@@ -183,7 +183,7 @@ After this second reading, the remaining integrity work is own-language pages on
 [x] Bare-expansion notes that only cite a list title have been replaced or followed by a Pass sentence from the dish page, or lowered to score 2 when no dish page exists.
 [x] authenticity_basis matches the score. It names the opened source. It does not contain a method or a quantity. Where a basis names a book whose title contains the word minutes, that word is the title, not a copied method.
 [x] A second full pass has re-opened rows whose first Pass tag was only a list-title expansion. Passes 124 and 125 were that reading.
-[ ] origin/main contains every integrity commit through pass 129. Pass 128 is c2ed932. Pass 129 is not on origin until the push.
+[x] origin/main contains every integrity commit through pass 129. Pass 128 is c2ed932. Pass 129 is da4ecd7. The dish view is 9bf44ac. None of those exist only in a local clone.
 
 
 8. PLAN: DISH VIEWS IN INGRÉ
@@ -231,7 +231,7 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 8.4 Order of product work
 
 [ ] Finish section 7. One item is still open: score-4 rows whose notes say the introduction does not name one origin.
-[ ] origin/main contains the cleaned library. The dish view commit follows the pass 129 library commit. Neither is on origin until the push.
+[x] origin/main contains the cleaned library (da4ecd7) and the dish view (9bf44ac).
 [x] Ship the read-only dish view against a snapshot of the cleaned library.
 [ ] Only after a dish view is accepted, decide case by case whether any score-4 or score-5 dish should also gain a cookable recipe. That is a new record in the cookable catalogue, written as a from-scratch method, not a paste from the library notes.
 
@@ -242,6 +242,6 @@ Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm th
 
 The next pass is not a slice of 80, and not a repeat of pass 126, pass 127, pass 128, or pass 129. Do not start again at spag-bol. Do not mass-downgrade score-4 rows whose notes say the introduction does not name one origin. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 still has that one open item. The dish view is shipped. It shows the stored cuisine and does not correct it. Cookable recipes from the library are not started. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, and the origin/main sha.
 
-If origin/main does not contain passes 118 through 129, push those commits first. Do not force-push. Do not upload recipes.json through the contents API.
+If origin/main does not contain passes 118 through 129, push those commits first. Pass 129 is da4ecd7. The dish view is 9bf44ac. Do not force-push. Do not upload recipes.json through the contents API.
 
 Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 126 added a name line only where the introduction states one. Pass 127 opened the seven non-Wikipedia http sources that had been left unopened. Pass 128 removed name lines that were not one stated fact. Pass 129 set 198 rows to Unspecified, score 3, because their notes already said no single origin. The dish view is a reading page. It is not a cookable recipe. The local compiled file is not a dish page.
