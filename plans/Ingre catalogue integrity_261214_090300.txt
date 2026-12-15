@@ -220,7 +220,7 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 8.3 How to wire it
 
-[x] Add a read-only loader for catalogue/recipe_library/recipes.json, separate from loadCatalogueRecipes and from CatalogueSeeder's catalogue_recipes table. The view reads a slim snapshot, client/src/data/dishIndex.json, built from that file. It does not read the cookable catalogue.
+[x] Add a read-only loader for catalogue/recipe_library/recipes.json, separate from loadCatalogueRecipes and from CatalogueSeeder's catalogue_recipes table. The view fetches a slim snapshot, client/public/dishIndex.json, built from that file. It does not read the cookable catalogue.
 [x] Give each qualifying dish a stable route by its id. Do not reuse the cookable recipe route. Routes: /dishes and /dishes/:id.
 [x] Index and filter use the stored cuisine and category only.
 [x] Search matches name and name_variations. The heading stays the primary name.

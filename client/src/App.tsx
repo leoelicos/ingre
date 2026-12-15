@@ -29,18 +29,6 @@ import { WarRoom } from './pages/WarRoom/WarRoom'
 import { DemoPage } from './pages/Demo/DemoPage'
 import { IdeasPage } from './pages/Ideas/IdeasPage'
 import { ProfilePage } from './pages/Profile/ProfilePage'
-
-const DishesPage = lazy(() =>
-  import('./pages/Dishes/DishesPage').then((mod) => ({
-    default: mod.DishesPage
-  }))
-)
-const DishDetailPage = lazy(() =>
-  import('./pages/Dishes/DishesPage').then((mod) => ({
-    default: mod.DishDetailPage
-  }))
-)
-
 import { FirstRun } from './pages/Welcome/FirstRun'
 import { Setup } from './pages/Welcome/Setup'
 import { SAVED_PATH } from './components/AccountMenu/accountItems'
@@ -53,6 +41,17 @@ import { GuestsProvider } from './utils/guests/GuestsContext'
 
 import { changeTitle } from './utils/changeTitle'
 import { StoreProvider } from './utils/state/GlobalState'
+
+const DishesPage = lazy(() =>
+  import('./pages/Dishes/DishesPage').then((mod) => ({
+    default: mod.DishesPage
+  }))
+)
+const DishDetailPage = lazy(() =>
+  import('./pages/Dishes/DishesPage').then((mod) => ({
+    default: mod.DishDetailPage
+  }))
+)
 
 addFontAwesome()
 

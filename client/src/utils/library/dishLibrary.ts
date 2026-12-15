@@ -26,8 +26,7 @@ export type IndexedDish = {
   sources: { title: string; url: string }[]
 }
 
-const QUANTITY =
-  /\b\d+\s*(?:g|kg|ml|l|tsp|tbsp|cups?|minutes?|hours?)\b/i
+const QUANTITY = /\b\d+\s*(?:g|kg|ml|l|tsp|tbsp|cups?|minutes?|hours?)\b/i
 
 const showDescription = (description: string | undefined): string => {
   if (!description) return ''
@@ -35,9 +34,7 @@ const showDescription = (description: string | undefined): string => {
   return description
 }
 
-const sourcesOf = (
-  sources: LibraryRow['sources']
-): IndexedDish['sources'] => {
+const sourcesOf = (sources: LibraryRow['sources']): IndexedDish['sources'] => {
   const out: IndexedDish['sources'] = []
   for (const source of sources ?? []) {
     const title = source.title?.trim() ?? ''

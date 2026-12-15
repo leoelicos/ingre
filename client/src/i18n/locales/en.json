@@ -669,6 +669,8 @@
     "attest4": "An opened reference names it and one cuisine. A source from that tradition has not been opened yet.",
     "attest3": "Its own page was opened. No single cuisine is stated.",
     "missing": "This dish is not in the library view.",
+    "loading": "Loading dishes.",
+    "loadFailed": "The dish index did not load.",
     "count": "{{count}} dishes"
   }
 }

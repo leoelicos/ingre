@@ -126,15 +126,15 @@ describe('dish library index', () => {
       'one-cuisine',
       'no-single'
     ])
-    expect(
-      filterDishes(index, 'French', '').map((dish) => dish.id)
-    ).toEqual(['one-cuisine'])
-    expect(
-      filterDishes(index, '', 'stew').map((dish) => dish.id)
-    ).toEqual(['no-single'])
-    expect(filterDishes(index, 'French', 'soup').map((dish) => dish.id)).toEqual([
+    expect(filterDishes(index, 'French', '').map((dish) => dish.id)).toEqual([
       'one-cuisine'
     ])
+    expect(filterDishes(index, '', 'stew').map((dish) => dish.id)).toEqual([
+      'no-single'
+    ])
+    expect(
+      filterDishes(index, 'French', 'soup').map((dish) => dish.id)
+    ).toEqual(['one-cuisine'])
     expect(filterDishes(index, 'French', 'stew')).toEqual([])
   })
 
