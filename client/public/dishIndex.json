@@ -2637,7 +2637,7 @@
   {
     "id": "accras-de-morue",
     "name": "Accras de morue",
-    "cuisine": "French",
+    "cuisine": "Creole",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -56835,7 +56835,7 @@
   {
     "id": "bratkartofle",
     "name": "Bratkartofle",
-    "cuisine": "Polish",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -126940,23 +126940,6 @@
     ]
   },
   {
-    "id": "dicionario-do-doceiro-brasileiro",
-    "name": "Dicionário do Doceiro Brasileiro",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Dicionário do Doceiro Brasileiro é uma compilação de receitas culinárias escritas em 1892 com foco na área da confeitaria de autoria de Antonio José de Souza Rego e organizado por Raul Giovanni da Motta Lody lançado pela Editora Senac São Paulo em 2010.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dicionário do Doceiro Brasileiro",
-        "url": "https://pt.wikipedia.org/wiki/Dicion%C3%A1rio_do_Doceiro_Brasileiro"
-      }
-    ]
-  },
-  {
     "id": "dielectroforesis",
     "name": "Dielectroforesis",
     "cuisine": "Unspecified",
@@ -130766,23 +130749,6 @@
       {
         "title": "Don Pedro (postre)",
         "url": "https://es.wikipedia.org/wiki/Don_Pedro_(postre)"
-      }
-    ]
-  },
-  {
-    "id": "dona-benta-comer-bem",
-    "name": "Dona Benta: Comer Bem",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Dona Benta: Comer Bem é um livro gastronômico elaborado por vários editores e lançado pela Companhia Editora Nacional em 1940.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dona Benta: Comer Bem",
-        "url": "https://pt.wikipedia.org/wiki/Dona_Benta:_Comer_Bem"
       }
     ]
   },
@@ -149196,23 +149162,6 @@
     ]
   },
   {
-    "id": "feijao-angu-e-couve",
-    "name": "Feijão, Angu e Couve",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Feijão, angu e couve: ensaio sobre a comida dos mineiros é um livro escrito pelo professor e escritor brasileiro Eduardo Frieiro e publicado pela primeira vez em 1966 em Belo Horizonte MG. A obra, escrita em forma de ensaio, é um dos escritos mais valorizados pelos críticos da área de culinária e também mais conhecidos pelo público. O Prêmio Eduardo Frieiro, o mais importante premiação do setor gastronômico no estado de Minas Gerais, foi criado em homenagem a Frieiro por...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Feijão, Angu e Couve",
-        "url": "https://pt.wikipedia.org/wiki/Feij%C3%A3o,_Angu_e_Couve"
-      }
-    ]
-  },
-  {
     "id": "feijao-prato",
     "name": "Feijão (prato)",
     "cuisine": "Portuguese",
@@ -155813,23 +155762,6 @@
       {
         "title": "Fogão a lenha",
         "url": "https://pt.wikipedia.org/wiki/Fog%C3%A3o_a_lenha"
-      }
-    ]
-  },
-  {
-    "id": "fogao-de-lenha-livro",
-    "name": "Fogão de Lenha (livro)",
-    "cuisine": "Brazilian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Fogão de Lenha é um livro da culinarista e escritora brasileira Stella Libânio, publicado pela primeira vez no ano de 1977.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Fogão de Lenha (livro)",
-        "url": "https://pt.wikipedia.org/wiki/Fog%C3%A3o_de_Lenha_(livro)"
       }
     ]
   },
@@ -186520,7 +186452,7 @@
   {
     "id": "hekele",
     "name": "Hekele",
-    "cuisine": "Polish",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -187488,7 +187420,7 @@
   {
     "id": "herbstmilch",
     "name": "Herbstmilch",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -225363,7 +225295,7 @@
   {
     "id": "kopa-deser",
     "name": "Kopa (deser)",
-    "cuisine": "Polish",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -363248,7 +363180,7 @@
   {
     "id": "sa-atka-ziemniaczana",
     "name": "Sałatka ziemniaczana",
-    "cuisine": "Polish",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -408058,7 +407990,7 @@
   {
     "id": "szpecle",
     "name": "Szpecle",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -457532,7 +457464,7 @@
   {
     "id": "zielona-zupa",
     "name": "Zielona zupa",
-    "cuisine": "Polish",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
