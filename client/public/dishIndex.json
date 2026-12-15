@@ -1990,31 +1990,6 @@
     ]
   },
   {
-    "id": "callaloo",
-    "name": "Callaloo",
-    "cuisine": "Jamaican",
-    "category": "main",
-    "score": 4,
-    "nameLine": "The origin of the name is disputed.",
-    "aliases": [],
-    "description": "Callaloo — in the traditional-world catalogue, with no specific publication named.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Callaloo",
-        "url": "https://en.wikipedia.org/wiki/Callaloo"
-      },
-      {
-        "title": "Callaloo",
-        "url": "file:///workspace/artifacts/traditional_world_recipes_with_ingredients.txt"
-      },
-      {
-        "title": "Callaloo",
-        "url": "https://en.wikipedia.org/wiki/Callaloo"
-      }
-    ]
-  },
-  {
     "id": "cannelloni",
     "name": "Cannelloni",
     "cuisine": "Italian",
@@ -207486,23 +207461,6 @@
     ]
   },
   {
-    "id": "cynara-cardunculus",
-    "name": "Cynara cardunculus",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Cynara cardunculus est une espèce de plantes herbacées bisannuelles, de la famille des Astéracées. Originaire du bassin méditerranéen, il en existe une variété sauvage et plusieurs variétés cultivées (principalement l'artichaut et le cardon cultivé) qui présentent elles-mêmes de nombreux cultivars. C. cardunculus var. sylvestris est le cardon sauvage. L'artichaut (C. cardunculus var. scolymus, syn. = C. scolymus L.) est une plante potagère cultivée pour sa « tête »,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cynara cardunculus",
-        "url": "https://fr.wikipedia.org/wiki/Cynara_cardunculus"
-      }
-    ]
-  },
-  {
     "id": "mont-d-or-fromage",
     "name": "Mont d'Or (fromage)",
     "cuisine": "French",
@@ -207686,23 +207644,6 @@
       {
         "title": "Fondue savoyarde",
         "url": "https://fr.wikipedia.org/wiki/Fondue_savoyarde"
-      }
-    ]
-  },
-  {
-    "id": "creperie",
-    "name": "Crêperie",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Une crêperie est un restaurant spécialisé dans la fabrication et la vente de crêpes ou de galettes. Les crêperies, ou ti-krampouezh en breton, sont très répandues en Bretagne où les crêpes sont une spécialité régionale. Les chiffres concernant les établissements varient. En 2015, 3 000 « établissements produisant crêpes et galettes » existent en Bretagne. En 2020, il existait en France métropolitaine un peu plus de 4 000 crêperies. La Bretagne compterait 1 800 crêperies...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Crêperie",
-        "url": "https://fr.wikipedia.org/wiki/Cr%C3%AAperie"
       }
     ]
   },
@@ -208478,23 +208419,6 @@
       {
         "title": "Poularde",
         "url": "https://fr.wikipedia.org/wiki/Poularde"
-      }
-    ]
-  },
-  {
-    "id": "hoffe-plante",
-    "name": "Hoffe (plante)",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "L'hoffe (Dioscorea bulbifera), igname bulbifère, pomme-en-l'air à l'île de La Réunion, masako en Guyane, koko-bourik ou koko-milé en Martinique, \"adò\" en Guadeloupe, ou encore pomme Edward aux Seychelles, est une espèce de plantes de la famille des Dioscoreaceae. Cette plante grimpante originaire d'Afrique de l'Est et proche de l'igname (même genre botanique), donne des tubercules aériens comestibles, d'où son nom vernaculaire. Elle s'est répandue sur toutes les côtes est...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Hoffe (plante)",
-        "url": "https://fr.wikipedia.org/wiki/Hoffe_(plante)"
       }
     ]
   },
@@ -214299,23 +214223,6 @@
       {
         "title": "Bescoin",
         "url": "https://fr.wikipedia.org/wiki/Bescoin"
-      }
-    ]
-  },
-  {
-    "id": "truffe-noire",
-    "name": "Truffe noire",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Tuber melanosporum, la Truffe à spore noire, Truffe du Périgord ou Truffe noire, est une espèce de champignons comestibles de la famille des Tuberaceae dans la classe des ascomycètes. Ce champignon est hypogé et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc mycorhizé, ce qui veut dire qu'il a besoin d'un arbre hôte, et saprophyte car il se nourrit de matières organiques de végétaux en décomposition. La récolte des truffes, appelée cavage, a...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Truffe noire",
-        "url": "https://fr.wikipedia.org/wiki/Truffe_noire"
       }
     ]
   },
@@ -221763,23 +221670,6 @@
       {
         "title": "Ti Jos",
         "url": "https://fr.wikipedia.org/wiki/Ti_Jos"
-      }
-    ]
-  },
-  {
-    "id": "bistrot-des-lavandieres",
-    "name": "Bistrot des Lavandières",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le Bistrot des Lavandières est un restaurant gastronomique situé dans le centre historique de la ville de Colmar. Fondé en 2015, celui-ci a servi de cadre à la très populaire émission Chinese Restaurant, produite et diffusée par la chaîne de télévision privée chinoise Hunan Télévision.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Bistrot des Lavandières",
-        "url": "https://fr.wikipedia.org/wiki/Bistrot_des_Lavandi%C3%A8res"
       }
     ]
   },
@@ -235203,23 +235093,6 @@
       {
         "title": "Campana para el queso",
         "url": "https://es.wikipedia.org/wiki/Campana_para_el_queso"
-      }
-    ]
-  },
-  {
-    "id": "cuchara-para-espaguetis",
-    "name": "Cuchara para espaguetis",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuchara para espaguetis es una especie de cuchara muy empleada en la cocina italiana para recoger la pasta o los espaguetis recién cocidos. A diferencia de la pinza para espaguetis, la cuchara para espaguetis se emplea con las pastas de texturas delicadas que suelen aplastarse por presión, mayormente las llamadas \"pastas largas\" como el espagueti, vermicelli, linguine y fettuccine.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuchara para espaguetis",
-        "url": "https://es.wikipedia.org/wiki/Cuchara_para_espaguetis"
       }
     ]
   },
@@ -337943,23 +337816,6 @@
     ]
   },
   {
-    "id": "codonopsis-lanceolata",
-    "name": "Codonopsis lanceolata",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Codonopsis lanceolata, also called deodeok (더덕), todok, or lance asiabell, is a flowering plant native to East Asia (China, Japan, Korea, and the Russian Far East). It is a variety of bonnet bellflower.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Codonopsis lanceolata",
-        "url": "https://en.wikipedia.org/wiki/Codonopsis_lanceolata"
-      }
-    ]
-  },
-  {
     "id": "jumak",
     "name": "Jumak",
     "cuisine": "Korean",
@@ -338347,23 +338203,6 @@
       {
         "title": "Korean Dishes",
         "url": "https://en.wikipedia.org/wiki/Korean_Dishes"
-      }
-    ]
-  },
-  {
-    "id": "crepidiastrum-sonchifolium",
-    "name": "Crepidiastrum sonchifolium",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Crepidiastrum sonchifolium, the sonchus-leaf crepidiastrum, is a flowering plant in the family Asteraceae. It is native to East Asia (China, Korea, Mongolia), and is cultivated in Korea. Crepidiastrum sonchifolium is an annual or biennial herb that grows 20–100 cm (7.9–39.4 in) tall. It grows in a variety of habitats including grasslands on mountain slopes, thickets, rocky stream beds, cliffs, and roadsides.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Crepidiastrum sonchifolium",
-        "url": "https://en.wikipedia.org/wiki/Crepidiastrum_sonchifolium"
       }
     ]
   },
@@ -339575,23 +339414,6 @@
     ]
   },
   {
-    "id": "bean-to-bar",
-    "name": "Bean-to-bar",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Bean-to-bar is a business model in which a chocolate manufacturer controls the entire manufacturing process from procuring cocoa beans to creating the end product of consumer chocolate.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Bean-to-bar",
-        "url": "https://en.wikipedia.org/wiki/Bean-to-bar"
-      }
-    ]
-  },
-  {
     "id": "borracho-beans",
     "name": "Borracho beans",
     "cuisine": "Mexican",
@@ -339928,23 +339750,6 @@
       {
         "title": "Bota bag",
         "url": "https://en.wikipedia.org/wiki/Bota_bag"
-      }
-    ]
-  },
-  {
-    "id": "cafe-del-mar",
-    "name": "Café del Mar",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Café del Mar (Spanish pronunciation: [kaˈfe ðel ˈmaɾ], Catalan: [kəˈfe ðəl ˈma]; \"Sea Café\") is a bar located in Sant Antoni de Portmany, Ibiza, established in 1980. In 1999, it founded the record label Café del Mar Music, known for its series of chillout CDs.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Café del Mar",
-        "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_del_Mar"
       }
     ]
   },
@@ -342601,23 +342406,6 @@
     ]
   },
   {
-    "id": "flickorna-lundgren",
-    "name": "Flickorna Lundgren",
-    "cuisine": "Swedish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Flickorna Lundgren (English: The Lundgren Girls) is a café and restaurant that was started in 1938 by the sisters Greta, Anna, Ebba, Marta, Rut, Britt-Marie, and Ella Lundgren. Flickorna Lundgren lies in Skäret between Arild and Jonstorp in Höganäs municipality, Sweden. Several famous guest have visited the café through the years, with the most famous, king Gustaf VI Adolf, who was a regular between 1945 and 1973. The business have received Gastronomiska akademien's...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Flickorna Lundgren",
-        "url": "https://en.wikipedia.org/wiki/Flickorna_Lundgren"
-      }
-    ]
-  },
-  {
     "id": "arthur-lundblom",
     "name": "Arthur Lundblom",
     "cuisine": "Swedish",
@@ -344014,23 +343802,6 @@
       {
         "title": "Prohibition against slaughtering an animal and its offspring on the same day",
         "url": "https://en.wikipedia.org/wiki/Prohibition_against_slaughtering_an_animal_and_its_offspring_on_the_same_day"
-      }
-    ]
-  },
-  {
-    "id": "hoffman-s-chocolate",
-    "name": "Hoffman's Chocolate",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Hoffman's Chocolates is a manufacturer of chocolates in Florida. The business is based in Greenacres, Florida and includes several retail locations in South Florida. Hoffman's has been a favorite local brand for residents of Palm Beach County and is especially popular with the substantial Jewish population as a source of Kosher O-U chocolates.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Hoffman's Chocolate",
-        "url": "https://en.wikipedia.org/wiki/Hoffman%27s_Chocolate"
       }
     ]
   },
@@ -347176,23 +346947,6 @@
       {
         "title": "Café Riche",
         "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Riche"
-      }
-    ]
-  },
-  {
-    "id": "el-fishawy-cafe",
-    "name": "El-Fishawy Café",
-    "cuisine": "Egyptian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "",
-    "family": "",
-    "sources": [
-      {
-        "title": "El-Fishawy Café",
-        "url": "https://en.wikipedia.org/wiki/El-Fishawy_Caf%C3%A9"
       }
     ]
   },
@@ -376607,23 +376361,6 @@
     ]
   },
   {
-    "id": "juglans-ailantifolia",
-    "name": "Juglans ailantifolia",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Juglans ailantifolia (synonyms J. cordiformis and J. sieboldiana and J. mandshurica var. sachalinensis), the Japanese walnut (Japanese: 鬼胡桃, romanized: oni-gurumi), is a species of walnut native to Japan and Sakhalin.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Juglans ailantifolia",
-        "url": "https://en.wikipedia.org/wiki/Juglans_ailantifolia"
-      }
-    ]
-  },
-  {
     "id": "prunus-salicina",
     "name": "Prunus salicina",
     "cuisine": "Japanese",
@@ -379378,23 +379115,6 @@
     ]
   },
   {
-    "id": "curry-tree",
-    "name": "Curry tree",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Bergera koenigii, synonym Murraya koenigii, and commonly known in English as curry tree, curry bush or sweet neem, is a tree in the citrus family Rutaceae, cultivated and used for millennia in South Asian cuisine. It was first described taxonomically by Carl Linnaeus in 1767. It is native to the Indian subcontinent, southern China and mainland Southeast Asia, and it has been introduced to other parts of Southeast Asia and to Australia. Its leaves are used in many culinary...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Curry tree",
-        "url": "https://en.wikipedia.org/wiki/Curry_tree"
-      }
-    ]
-  },
-  {
     "id": "behram-contractor",
     "name": "Behram Contractor",
     "cuisine": "Indian",
@@ -379442,23 +379162,6 @@
       {
         "title": "Phyllanthus emblica",
         "url": "https://en.wikipedia.org/wiki/Phyllanthus_emblica"
-      }
-    ]
-  },
-  {
-    "id": "psammogeton-involucratus",
-    "name": "Psammogeton involucratus",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Psammogeton involucratus, or radhuni' in Bengali (Bengali: রাধুনি), is a flowering plant in the family Apiaceae. It is grown extensively in South Asia, Southeast Asia, and Indonesia. Its aromatic dried fruits are often used in Bengali cuisine including that of Bangladesh and West Bengal in India. It is sometimes used as one of the key ingredients of \"Panch phoron\" replacing the mustard seeds in Indian cuisine. The fresh leaves are used as an herb in Thailand and it is...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Psammogeton involucratus",
-        "url": "https://en.wikipedia.org/wiki/Psammogeton_involucratus"
       }
     ]
   },
@@ -383934,74 +383637,6 @@
     ]
   },
   {
-    "id": "nuvrei",
-    "name": "Nuvrei",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Nuvrei (also known as Nuvrei Bakery, Nuvrei Patisserie and Cafe, and Nuvrei Pastries) is a bakery in Portland, Oregon, United States.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Nuvrei",
-        "url": "https://en.wikipedia.org/wiki/Nuvrei"
-      }
-    ]
-  },
-  {
-    "id": "jinju-patisserie",
-    "name": "JinJu Patisserie",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "JinJu Patisserie is a bakery in Portland, Oregon, United States. Established in 2019, the business operates in the north Portland part of the Boise neighborhood.",
-    "family": "",
-    "sources": [
-      {
-        "title": "JinJu Patisserie",
-        "url": "https://en.wikipedia.org/wiki/JinJu_Patisserie"
-      }
-    ]
-  },
-  {
-    "id": "pix-patisserie",
-    "name": "Pix Pâtisserie",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Pix Pâtisserie is a bakery in Portland, Oregon, United States.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pix Pâtisserie",
-        "url": "https://en.wikipedia.org/wiki/Pix_P%C3%A2tisserie"
-      }
-    ]
-  },
-  {
-    "id": "farina-bakery",
-    "name": "Farina Bakery",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Farina Bakery is a bakery and cafe in Portland, Oregon, United States.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Farina Bakery",
-        "url": "https://en.wikipedia.org/wiki/Farina_Bakery"
-      }
-    ]
-  },
-  {
     "id": "lea-bidaut",
     "name": "Léa Bidaut",
     "cuisine": "French",
@@ -384070,23 +383705,6 @@
     ]
   },
   {
-    "id": "le-panier",
-    "name": "Le Panier",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le Panier is a bakery and pasty shop at Seattle's Pike Place Market, in the U.S. state of Washington. The business was established in 1983.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Le Panier",
-        "url": "https://en.wikipedia.org/wiki/Le_Panier"
-      }
-    ]
-  },
-  {
     "id": "pierre-adrian",
     "name": "Pierre Adrian",
     "cuisine": "French",
@@ -384117,23 +383735,6 @@
       {
         "title": "Tuber canaliculatum",
         "url": "https://en.wikipedia.org/wiki/Tuber_canaliculatum"
-      }
-    ]
-  },
-  {
-    "id": "pistacia-vera",
-    "name": "Pistacia Vera",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Pistacia Vera is a bakery and café in the German Village neighborhood of Columbus, Ohio. The building contributes to the city-listed and National Register-listed district of the same name.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pistacia Vera",
-        "url": "https://en.wikipedia.org/wiki/Pistacia_Vera"
       }
     ]
   },
@@ -384372,23 +383973,6 @@
       {
         "title": "Orange & Blossom",
         "url": "https://en.wikipedia.org/wiki/Orange_%26_Blossom"
-      }
-    ]
-  },
-  {
-    "id": "champagne-poetry-patisserie",
-    "name": "Champagne Poetry Patisserie",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Champagne Poetry Patisserie is a bakery and restaurant with two locations in Portland, Oregon, United States. The original location opened on Hawthorne Boulevard in southeast Portland's Sunnyside neighborhood in 2022 and a subsequent location opened in the Slabtown district of Northwest Portland's Northwest District in 2025.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Champagne Poetry Patisserie",
-        "url": "https://en.wikipedia.org/wiki/Champagne_Poetry_Patisserie"
       }
     ]
   },
@@ -387394,23 +386978,6 @@
       {
         "title": "Pubs in Ipswich",
         "url": "https://en.wikipedia.org/wiki/Pubs_in_Ipswich"
-      }
-    ]
-  },
-  {
-    "id": "mary-eales",
-    "name": "Mary Eales",
-    "cuisine": "British",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Mary Eales (died c. 1718) was a writer of the cookery and confectionery book Mrs Mary Eales's Receipts, published in 1718. The little that is known about her life is from the title pages of the various editions of her book. It is possible she died in 1718, but it is certain she was dead by 1733, when editions of her book referred to her as \"the late ingenious Mrs Eales\". Although her book stated she was the confectioner to King William and Queen Anne, there is no record...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Mary Eales",
-        "url": "https://en.wikipedia.org/wiki/Mary_Eales"
       }
     ]
   },
@@ -394814,23 +394381,6 @@
     ]
   },
   {
-    "id": "harry-s-bar-rome",
-    "name": "Harry's Bar (Rome)",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Harry's Bar Roma est un établissement historique situé à Rome sur la célèbre via Vittorio Veneto. Fondé en 1918, il a acquis une renommée internationale après avoir été immortalisé dans le film La Dolce Vita de 1960 du réalisateur Federico Fellini. Aujourd'hui, c'est un restaurant et un bar branché qui attire un public national et international, notamment des célébrités du monde du cinéma et de la culture. Il n'est pas connecté aux autres Harry's Bars de Venise, Florence,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Harry's Bar (Rome)",
-        "url": "https://fr.wikipedia.org/wiki/Harry%27s_Bar_(Rome)"
-      }
-    ]
-  },
-  {
     "id": "sauce-napolitaine",
     "name": "Sauce napolitaine",
     "cuisine": "Italian",
@@ -395560,23 +395110,6 @@
       {
         "title": "Trionyx de Chine",
         "url": "https://fr.wikipedia.org/wiki/Trionyx_de_Chine"
-      }
-    ]
-  },
-  {
-    "id": "fruit-du-moine",
-    "name": "Fruit du moine",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Le fruit de moine (Siraitia grosvenorii), est une espèce de plantes à fleurs du genre Siraitia et de la famille des cucurbitacées. C'est une plante grimpante pérenne originaire du sud de la Chine.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Fruit du moine",
-        "url": "https://fr.wikipedia.org/wiki/Fruit_du_moine"
       }
     ]
   },
@@ -396535,23 +396068,6 @@
       {
         "title": "Bing (pain)",
         "url": "https://fr.wikipedia.org/wiki/Bing_(pain)"
-      }
-    ]
-  },
-  {
-    "id": "amomum-tsao-ko",
-    "name": "Amomum tsao-ko",
-    "cuisine": "Chinese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Amomum tsao-ko, ou Amomum tsaoko, ou la cardamome tsao-ko, est une espèce de plantes de la famille des Zingibéracées. Elle a été décrite scientifiquement par Crevost et Lemarié en 1917. Son nom vient du chinois cao guo. Cette plante pousse en altitude à quatre endroits sur une superficie estimée à 7,989 km2 dans le sud de la Chine (Yunnan), des provinces du nord du Laos et du nord du Vietnam. , Si Amomum tsao-ko est classée dans la catégorie « quasi menacée » par l'Union...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Amomum tsao-ko",
-        "url": "https://fr.wikipedia.org/wiki/Amomum_tsao-ko"
       }
     ]
   },
@@ -398666,23 +398182,6 @@
     ]
   },
   {
-    "id": "dioscorea-polystachya",
-    "name": "Dioscorea polystachya",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Dioscorea polystachya, appelé plus communément nagaimo, igname de Chine ou encore igname de Corée, est une espèce de plantes de la famille des Dioscoreaceae. Le tubercule de cet igname peut être mangé cru.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dioscorea polystachya",
-        "url": "https://fr.wikipedia.org/wiki/Dioscorea_polystachya"
-      }
-    ]
-  },
-  {
     "id": "creme-glacee-frite",
     "name": "Crème glacée frite",
     "cuisine": "Japanese",
@@ -398781,40 +398280,6 @@
       {
         "title": "Bœuf Ōmi",
         "url": "https://fr.wikipedia.org/wiki/B%C5%93uf_%C5%8Cmi"
-      }
-    ]
-  },
-  {
-    "id": "parribacus-japonicus",
-    "name": "Parribacus japonicus",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Parribacus japonicus, zouri-ebi (ゾウリエビ, crevettes sandales), est une espèce de cigales de mer consommée au Japon. Elle vit en mer, en eaux peu profondes, au sud du Japon, autour de la péninsule de Boso dans le Kyūshū sur les rives de l'océan Pacifique et autour des îles Ryūkyū ou encore autour de Taiwan. Souvent capturée en même temps que le homard car friande des mêmes aliments, elle peut atteindre une quinzaine de centimètres de long ; sa forme rappelle la sandale...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Parribacus japonicus",
-        "url": "https://fr.wikipedia.org/wiki/Parribacus_japonicus"
-      }
-    ]
-  },
-  {
-    "id": "plecoglossus-altivelis",
-    "name": "Plecoglossus altivelis",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Plecoglossus altivelis, l’Ayu, est une espèce de poissons, la seule du genre Plecoglossus et de la famille Plecoglossidae. Originaire de l'écozone Paléarctique, il est présent dans les rivières, les lacs, et les eaux côtières à l'ouest d'Hokkaidō au Japon, au sud de la péninsule de Corée, en Chine, à Taiwan ou encore à Hong Kong. Le nom vernaculaire anglais Ayu sweetfish (« poisson sucré Ayu ») est dû à la douceur et au sucré de leur chair. En référence à leur durée de...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Plecoglossus altivelis",
-        "url": "https://fr.wikipedia.org/wiki/Plecoglossus_altivelis"
       }
     ]
   },
@@ -401160,23 +400625,6 @@
     ]
   },
   {
-    "id": "aegiale-hesperiaris",
-    "name": "Aegiale hesperiaris",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Aegiale hesperiaris es una especie de lepidóptero papilionoideo de la familia Hesperiidae, que crece en las hojas, pencas y raíces del maguey. La oruga es conocida como gusano de maguey; este nombre también se refiere a las orugas Comadia redtenbacheri y Xyleutes redtenbacheri, gusano blanco de maguey o meocuilin.​ Es la única especie del género Aegiale de la familia Hesperiidae. La oruga es blanca (excepto la cabeza y las extremidades pardas) y, en México, se come frita....",
-    "family": "",
-    "sources": [
-      {
-        "title": "Aegiale hesperiaris",
-        "url": "https://es.wikipedia.org/wiki/Aegiale_hesperiaris"
-      }
-    ]
-  },
-  {
     "id": "queso-de-cuajo",
     "name": "Queso de cuajo",
     "cuisine": "Mexican",
@@ -401479,23 +400927,6 @@
       {
         "title": "Pepeto (México)",
         "url": "https://es.wikipedia.org/wiki/Pepeto_(M%C3%A9xico)"
-      }
-    ]
-  },
-  {
-    "id": "gran-cafe-de-la-parroquia",
-    "name": "Gran Café de La Parroquia",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El Gran Café de la Parroquia es un restaurante y cafetería mexicana, ícono del puerto de Veracruz, Veracruz, México, fundado en el año 1808 por los hermanos Juan y Martín Urdapilleta. Es famoso por sus tradiciones, ambiente familiar y por su café lechero. Se encuentra ubicado en el paseo del Malecón y Valentín Gómez Farías n.º 34, en el centro histórico de la ciudad homónima. Se le considera el café-restaurante más famoso de la República Mexicana. Su lema es «El café como...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Gran Café de La Parroquia",
-        "url": "https://es.wikipedia.org/wiki/Gran_Caf%C3%A9_de_La_Parroquia"
       }
     ]
   },
@@ -402023,23 +401454,6 @@
       {
         "title": "Borrachitos",
         "url": "https://es.wikipedia.org/wiki/Borrachitos"
-      }
-    ]
-  },
-  {
-    "id": "casa-de-la-virreina",
-    "name": "Casa de la Virreina",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La Casa de la Virreina es un restaurante ubicado en la Plaza de Armas de la ciudad de San Luis Potosí, San Luis Potosí, México. El inmueble es catalogado como monumento histórico por el Instituto Nacional de Antropología e Historia (INAH) para su preservación.​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Casa de la Virreina",
-        "url": "https://es.wikipedia.org/wiki/Casa_de_la_Virreina"
       }
     ]
   },
@@ -402639,40 +402053,6 @@
     ]
   },
   {
-    "id": "agave-marmorata",
-    "name": "Agave marmorata",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El maguey tepeztate (Agave marmorata)​ también conocido como pichomel, pitzometl, pichometl, maguey curandero, huiscole es una especie de plantas de la familia Asparagaceae. Es un maguey solitario, rara vez se ve en grupo de hasta seis individuos. Alcanza 2 metros de alto por 2.5 de diámetro. Tiene hasta 50 hojas por roseta de 1 x 0.4 metros, creciendo en varias direcciones, onduladas, acanaladas, verde amarillentas con bandas transversales blanquecinas. El margen de las...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Agave marmorata",
-        "url": "https://es.wikipedia.org/wiki/Agave_marmorata"
-      }
-    ]
-  },
-  {
-    "id": "agave-kerchovei",
-    "name": "Agave kerchovei",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El maguey rabo de león (Agave kerchovei) es una especie de plantas de la familia Asparagaceae.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Agave kerchovei",
-        "url": "https://es.wikipedia.org/wiki/Agave_kerchovei"
-      }
-    ]
-  },
-  {
     "id": "gorditas-dona-tota",
     "name": "Gorditas Doña Tota",
     "cuisine": "Mexican",
@@ -403251,23 +402631,6 @@
     ]
   },
   {
-    "id": "atta-mexicana",
-    "name": "Atta mexicana",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La hormiga chicatana u hormiga arriera (Atta mexicana) es una especie de hormiga cortadora de hojas americana, de la subfamilia Myrmicinae del género Atta. Esta especie pertenece a uno de los dos géneros de atinas, tribu de hormigas productoras de hongos. En algunos estados del sur de México y el norte de Guatemala, las chicatanas se consideran un insecto comestible.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Atta mexicana",
-        "url": "https://es.wikipedia.org/wiki/Atta_mexicana"
-      }
-    ]
-  },
-  {
     "id": "salsa-de-chicatanas",
     "name": "Salsa de chicatanas",
     "cuisine": "Mexican",
@@ -403519,23 +402882,6 @@
       {
         "title": "Caballero pobre",
         "url": "https://es.wikipedia.org/wiki/Caballero_pobre"
-      }
-    ]
-  },
-  {
-    "id": "liometopum-apiculatum",
-    "name": "Liometopum apiculatum",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Liometopum apiculatum es una especie de hormigas de la subfamilia Dolichoderinae. Liometopum apiculatum se encuentra en las regiones semiáridas de sudoeste norteamericano y en México, hasta Quintana Roo.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Liometopum apiculatum",
-        "url": "https://es.wikipedia.org/wiki/Liometopum_apiculatum"
       }
     ]
   },
@@ -404288,23 +403634,6 @@
     ]
   },
   {
-    "id": "la-gruta",
-    "name": "La Gruta",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La Gruta es un restaurante mexicano ubicado en el interior de una cavidad natural de origen volcánico en el municipio de San Juan Teotihuacán, en el Estado de México, adyacente a la zona arqueológica de Teotihuacán. La cueva fue utilizada para banquetes privados ofrecidos por el presidente Porfirio Díaz durante el rescate arqueológico de Teotihuacán a principios del siglo XX, comenzando el 9 de abril de 1906.​ Abrió como restaurante público en 1926 y ofrece comida...",
-    "family": "",
-    "sources": [
-      {
-        "title": "La Gruta",
-        "url": "https://es.wikipedia.org/wiki/La_Gruta"
-      }
-    ]
-  },
-  {
     "id": "animalon",
     "name": "Animalón",
     "cuisine": "Mexican",
@@ -404318,23 +403647,6 @@
       {
         "title": "Animalón",
         "url": "https://es.wikipedia.org/wiki/Animal%C3%B3n"
-      }
-    ]
-  },
-  {
-    "id": "olivea",
-    "name": "Olivea",
-    "cuisine": "Mexican",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Olivea, también conocido como Olivea Farm to Table, es un restaurante mexicano con estrella Michelin ubicado en Valle de Guadalupe, en Ensenada, Baja California. Abrió sus puertas en 2023 y ofrece un menú degustación de temporada, con productos de la granja a la mesa, basado en la cocina mexicana.​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Olivea",
-        "url": "https://es.wikipedia.org/wiki/Olivea"
       }
     ]
   },
@@ -404628,23 +403940,6 @@
     ]
   },
   {
-    "id": "lithraea-caustica",
-    "name": "Lithraea caustica",
-    "cuisine": "Argentine",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El litre (Lithraea caustica) es una especie leñosa de la familia de las anacardiáceas, endémica de Chile, distribuido entre las regiones de Coquimbo y Biobío.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Lithraea caustica",
-        "url": "https://es.wikipedia.org/wiki/Lithraea_caustica"
-      }
-    ]
-  },
-  {
     "id": "palmera-bolleria",
     "name": "Palmera (bollería)",
     "cuisine": "Argentine",
@@ -404760,23 +404055,6 @@
       {
         "title": "Fiesta Regional del Fiambre Casero",
         "url": "https://es.wikipedia.org/wiki/Fiesta_Regional_del_Fiambre_Casero"
-      }
-    ]
-  },
-  {
-    "id": "schinus-polygamus",
-    "name": "Schinus polygamus",
-    "cuisine": "Argentine",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Schinus polygama (huingán del mapudungún huingan)​​​ es una especie botánica de árboles perteneciente a la familia de las anacardiáceas, comúnmente se nombra como S. polygamus, pero es un nombre inválido.​​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Schinus polygamus",
-        "url": "https://es.wikipedia.org/wiki/Schinus_polygamus"
       }
     ]
   },
@@ -405988,23 +405266,6 @@
     ]
   },
   {
-    "id": "pulperia-quilapan",
-    "name": "Pulpería Quilapán",
-    "cuisine": "Argentine",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La pulpería Quilapán es un restaurante de Buenos Aires, Argentina, que funciona en la casa más antigua del barrio de San Telmo.​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pulpería Quilapán",
-        "url": "https://es.wikipedia.org/wiki/Pulper%C3%ADa_Quilap%C3%A1n"
-      }
-    ]
-  },
-  {
     "id": "mermelada-de-yatay",
     "name": "Mermelada de yatay",
     "cuisine": "Argentine",
@@ -406596,23 +405857,6 @@
       {
         "title": "Hamburguesas El Corral",
         "url": "https://es.wikipedia.org/wiki/Hamburguesas_El_Corral"
-      }
-    ]
-  },
-  {
-    "id": "la-puerta-falsa",
-    "name": "La puerta falsa",
-    "cuisine": "Colombian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La puerta falsa es un restaurante ubicado a un costado de la Catedral Primada de Colombia, a unos pasos de la Plaza de Bolívar, fundado en el siglo XIX. Es un establecimiento con más de doscientos años de historia​, considerado un referente cultural tradiconal por su consolidación empresarial en el tiempo y por su mantenimiento de la identidad regional bogotana​. Destaca por su preparación del chocolate santafereño.​​​",
-    "family": "",
-    "sources": [
-      {
-        "title": "La puerta falsa",
-        "url": "https://es.wikipedia.org/wiki/La_puerta_falsa"
       }
     ]
   },
@@ -423008,40 +422252,6 @@
     ]
   },
   {
-    "id": "terminalia-ferdinandiana",
-    "name": "Terminalia ferdinandiana",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Terminalia ferdinandiana, most commonly known as the Kakadu plum and also called the gubinge, billygoat plum, green plum, salty plum, murunga, mador and other names, is a flowering plant in the family Combretaceae, native to Australia, widespread throughout the tropical woodlands from north-western Australia to eastern Arnhem Land. Used as a traditional bush food and bush medicine for centuries, the fruit has especially high levels of vitamin C.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Terminalia ferdinandiana",
-        "url": "https://en.wikipedia.org/wiki/Terminalia_ferdinandiana"
-      }
-    ]
-  },
-  {
-    "id": "acacia-victoriae",
-    "name": "Acacia victoriae",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Acacia victoriae, commonly known as elegant wattle, bramble wattle, prickly wattle, gundabluey, gundabluie or bardi bush, is a shrub-like tree native to Australia. There is a single subspecies: A. victoriae subsp. arida Pedley.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Acacia victoriae",
-        "url": "https://en.wikipedia.org/wiki/Acacia_victoriae"
-      }
-    ]
-  },
-  {
     "id": "musk-stick",
     "name": "Musk stick",
     "cuisine": "Australian",
@@ -423212,23 +422422,6 @@
     ]
   },
   {
-    "id": "kunzea-pomifera",
-    "name": "Kunzea pomifera",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kunzea pomifera, commonly known as muntries, emu apples, native cranberries, munthari, muntaberry or monterry (from Tanganekald Ngarrindjeri mantari), is a flowering plant in the myrtle family, Myrtaceae and is endemic to the south-east of continental Australia. It is a low-growing or prostrate shrub with hairy stems, small, mostly egg-shaped leaves, groups of white flowers on the ends of the branches and fleshy, more or less spherical, edible fruit.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kunzea pomifera",
-        "url": "https://en.wikipedia.org/wiki/Kunzea_pomifera"
-      }
-    ]
-  },
-  {
     "id": "bush-tomato",
     "name": "Bush tomato",
     "cuisine": "Australian",
@@ -423242,23 +422435,6 @@
       {
         "title": "Bush tomato",
         "url": "https://en.wikipedia.org/wiki/Bush_tomato"
-      }
-    ]
-  },
-  {
-    "id": "tetragonia-tetragonioides",
-    "name": "Tetragonia tetragonioides",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Tetragonia tetragonioides, commonly called New Zealand spinach, warrigal greens or by its Māori name of Kōkihi, is a flowering plant in the fig-marigold family (Aizoaceae). It is often cultivated as a leafy vegetable. It is a widespread species, native to eastern Asia, Australia, and New Zealand. It has been introduced and is an invasive species in many parts of Africa, Europe, North America, and South America. Its natural habitat is sandy shorelines and bluffs, often in...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tetragonia tetragonioides",
-        "url": "https://en.wikipedia.org/wiki/Tetragonia_tetragonioides"
       }
     ]
   },
@@ -423327,23 +422503,6 @@
       {
         "title": "Vic Cherikoff",
         "url": "https://en.wikipedia.org/wiki/Vic_Cherikoff"
-      }
-    ]
-  },
-  {
-    "id": "tasmannia-stipitata",
-    "name": "Tasmannia stipitata",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Tasmannia stipitata, commonly known as northern pepperbush is a flowering plant in the family Winteraceae and is endemic to eastern Australia. It has narrowly lance-shaped to narrowly elliptic leaves and male and female flowers on separate plants, the male flowers with 21 to 65 stamens and the female flowers with 2 to 9 carpels. The fruit is bluish-violet and contains 12 to 15 seeds.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tasmannia stipitata",
-        "url": "https://en.wikipedia.org/wiki/Tasmannia_stipitata"
       }
     ]
   },
@@ -423654,23 +422813,6 @@
     ]
   },
   {
-    "id": "citrus-australis",
-    "name": "Citrus australis",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Citrus australis, the dooja, round lime, Australian lime or Australian round lime, is a large shrub or small tree producing an edible fruit. It grows in forest margins in the Beenleigh area and northwards, in Queensland, Australia. Citrus australis is a tree up to 20 m (66 ft) tall. Fruits are spherical or slightly pear-shaped, 25–50 mm (0.98–1.97 in) across, with a thick green or yellow skin and pale green pulp. The 1889 book The Useful Native Plants of Australia records...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Citrus australis",
-        "url": "https://en.wikipedia.org/wiki/Citrus_australis"
-      }
-    ]
-  },
-  {
     "id": "the-english-and-australian-cookery-book",
     "name": "The English and Australian Cookery Book",
     "cuisine": "Australian",
@@ -423790,23 +422932,6 @@
     ]
   },
   {
-    "id": "enchylaena-tomentosa",
-    "name": "Enchylaena tomentosa",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Enchylaena tomentosa commonly known as barrier saltbush or ruby saltbush,is a flowering plant in the family Amaranthaceae. It is a small shrub with greyish soft leaves, small flowers and fleshy berries.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Enchylaena tomentosa",
-        "url": "https://en.wikipedia.org/wiki/Enchylaena_tomentosa"
-      }
-    ]
-  },
-  {
     "id": "davidsonia-johnsonii",
     "name": "Davidsonia johnsonii",
     "cuisine": "Australian",
@@ -423854,23 +422979,6 @@
       {
         "title": "Ficus platypoda",
         "url": "https://en.wikipedia.org/wiki/Ficus_platypoda"
-      }
-    ]
-  },
-  {
-    "id": "archirhodomyrtus-beckleri",
-    "name": "Archirhodomyrtus beckleri",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Archirhodomyrtus beckleri, known as small-leaved myrtle or rose myrtle, is a shrub or small tree native to rainforest areas of New South Wales and Queensland in eastern Australia. Rose myrtle leaves are 2–8 cm long and 1.5-2.5 cm wide, lanceolate, glossy and pleasantly fragrant when crushed. Flowers are 1 cm across, white, mauve or pink. The edible berry is 0.5-0.8 cm across, globular, yellow orange or red, containing numerous small seeds.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Archirhodomyrtus beckleri",
-        "url": "https://en.wikipedia.org/wiki/Archirhodomyrtus_beckleri"
       }
     ]
   },
@@ -423943,23 +423051,6 @@
     ]
   },
   {
-    "id": "eugenia-reinwardtiana",
-    "name": "Eugenia reinwardtiana",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Eugenia reinwardtiana is a shrub to small tree in the family Myrtaceae. Native to tropical forests in Indonesia, the Australian state of Queensland, and many Pacific Islands, its common names include Cedar Bay cherry, beach cherry, Australian beach cherry, mountain stopper, nīoi (Hawaiian), and a'abang (Chamorro). They are typically 2 to 6 m (6.6 to 19.7 ft) in height. The tree is particularly common around the Cedar Bay National Park in northern Australia and the edible...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Eugenia reinwardtiana",
-        "url": "https://en.wikipedia.org/wiki/Eugenia_reinwardtiana"
-      }
-    ]
-  },
-  {
     "id": "buchanania-obovata",
     "name": "Buchanania obovata",
     "cuisine": "Australian",
@@ -423990,23 +423081,6 @@
       {
         "title": "Mimusops elengi",
         "url": "https://en.wikipedia.org/wiki/Mimusops_elengi"
-      }
-    ]
-  },
-  {
-    "id": "syzygium-suborbiculare",
-    "name": "Syzygium suborbiculare",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Syzygium suborbiculare, the red bush apple or lady apple, is a shrub or small understorey tree native to northern Australia (the Northern Territory, Queensland, and northern Western Australia) and New Guinea.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Syzygium suborbiculare",
-        "url": "https://en.wikipedia.org/wiki/Syzygium_suborbiculare"
       }
     ]
   },
@@ -424232,40 +423306,6 @@
     ]
   },
   {
-    "id": "diospyros-australis",
-    "name": "Diospyros australis",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Diospyros australis is the most southerly of the group of some 450 ebonies and persimmons. It is a shrub or small tree growing in rainforests of seaward eastern Australia. Common names include black plum and yellow persimmon. \"Grey plum\", sometimes used for this species, usually denotes its northern relative D. pentamera. Junior synonyms of D. australis are: Cargillia australis R.Br. Diospyros cargillia F.Muell. Diospyros microcarpa Gürke Maba cargilia F.Muell.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Diospyros australis",
-        "url": "https://en.wikipedia.org/wiki/Diospyros_australis"
-      }
-    ]
-  },
-  {
-    "id": "parinari-nonda",
-    "name": "Parinari nonda",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Parinari nonda is a shrub or small tree in the family Chrysobalanaceae. It occurs in northern Australia and New Guinea. The edible fruits are harvested in the wild. Common names include nonda plum, nonda tree, nunda plum and parinari.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Parinari nonda",
-        "url": "https://en.wikipedia.org/wiki/Parinari_nonda"
-      }
-    ]
-  },
-  {
     "id": "sarah-wilson-journalist",
     "name": "Sarah Wilson (journalist)",
     "cuisine": "Australian",
@@ -424432,23 +423472,6 @@
       {
         "title": "Solanum vescum",
         "url": "https://en.wikipedia.org/wiki/Solanum_vescum"
-      }
-    ]
-  },
-  {
-    "id": "decaspermum-humile",
-    "name": "Decaspermum humile",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Decaspermum humile, commonly known as the silky myrtle, is a tree from Australia and Asia. It can be used as bush food, as indicated by the alternate common name of currant myrtle. The tree features an attractive dark glossy crown. The new pink leaves with silvery hairs are particularly appealing.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Decaspermum humile",
-        "url": "https://en.wikipedia.org/wiki/Decaspermum_humile"
       }
     ]
   },
@@ -424657,23 +423680,6 @@
     ]
   },
   {
-    "id": "citrus-warburgiana",
-    "name": "Citrus warburgiana",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Citrus warburgiana, the kakamadu or New Guinea wild lime, grows on the south coast of the Papuan Peninsula near Alotau in Papua-New Guinea. It is a poorly known tree species. It has dark green, spherical fruits about 30 millimetres (1.2 in) in diameter. It is taxonomically an Australian lime: This wild lime is a species of Microcitrus according to the Swingle system, called Microcitrus warburgiana, and according to the classification of David Mabberley, it is to be called...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Citrus warburgiana",
-        "url": "https://en.wikipedia.org/wiki/Citrus_warburgiana"
-      }
-    ]
-  },
-  {
     "id": "rough-lemon",
     "name": "Rough lemon",
     "cuisine": "Australian",
@@ -424772,40 +423778,6 @@
       {
         "title": "Alcoholism in rural Australia",
         "url": "https://en.wikipedia.org/wiki/Alcoholism_in_rural_Australia"
-      }
-    ]
-  },
-  {
-    "id": "exocarpos-aphyllus",
-    "name": "Exocarpos aphyllus",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Exocarpos aphyllus commonly known as leafless ballart,or chuk, chukk, dtulya and merrinby Noongar people, is a flowering plant in the family Santalaceae. It is a much-branched perennial with small, yellow-green flowers and is endemic to Australia.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Exocarpos aphyllus",
-        "url": "https://en.wikipedia.org/wiki/Exocarpos_aphyllus"
-      }
-    ]
-  },
-  {
-    "id": "exocarpos-syrticola",
-    "name": "Exocarpos syrticola",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Exocarpos syrticola (common name coastal ballart, coast ballart) belongs to the sandalwood plant family (Santalaceae). It is a species endemic to Australia and found on the coastal fringes of Victoria, Tasmania, and South Australia. It was first described in 1856 by Ferdinand von Mueller as Exocarpos strictus var. syrticola, and given species status in 1959 by Hans Ulrich Stauffer.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Exocarpos syrticola",
-        "url": "https://en.wikipedia.org/wiki/Exocarpos_syrticola"
       }
     ]
   },
@@ -427277,23 +426249,6 @@
       {
         "title": "Dah Chong Hong",
         "url": "https://en.wikipedia.org/wiki/Dah_Chong_Hong"
-      }
-    ]
-  },
-  {
-    "id": "hui-lau-shan",
-    "name": "Hui Lau Shan",
-    "cuisine": "Hong Kong",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Hui Lau Shan (Chinese: 許留山; Jyutping: heoi2 lau4 saan1; pinyin: Xǔliú Shān) is a chain of dessert shops based in Hong Kong. Founded in the 1960s as a herbal tea outlet, the chain evolved into a restaurant chain specializing in sweets, snacks and dessert soups called tong sui. Since the introduction of mango pomelo sago in the early 1990s, Hui Lau Shan has additionally been known for its mango-themed desserts. The chain was acquired by Royal Dynasty International Holding...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Hui Lau Shan",
-        "url": "https://en.wikipedia.org/wiki/Hui_Lau_Shan"
       }
     ]
   },
@@ -432281,23 +431236,6 @@
     ]
   },
   {
-    "id": "prunus-mahaleb",
-    "name": "Prunus mahaleb",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Prunus mahaleb, le Cerisier de Sainte-Lucie, Bois de Sainte-Lucie ou Faux merisier, est une espèce de plantes à fleurs de la famille des Rosaceae et du genre Prunus. C'est un arbuste assez commun dans toute l'Europe occidentale, autour de la Méditerranée, au Maroc, au Moyen-Orient et en Asie centrale. Il pousse dans les fourrés arbustifs, les bois clairs ou les garrigues, de préférence sur les sols calcaires. Parmi ses noms vulgaires, on rencontre également quénot, canot,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Prunus mahaleb",
-        "url": "https://fr.wikipedia.org/wiki/Prunus_mahaleb"
-      }
-    ]
-  },
-  {
     "id": "briam",
     "name": "Briam",
     "cuisine": "Greek",
@@ -433155,23 +432093,6 @@
     ]
   },
   {
-    "id": "huso-huso",
-    "name": "Huso huso",
-    "cuisine": "Russian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "",
-    "family": "",
-    "sources": [
-      {
-        "title": "Huso huso",
-        "url": "https://fr.wikipedia.org/wiki/Huso_huso"
-      }
-    ]
-  },
-  {
     "id": "cuisine-russe",
     "name": "Cuisine russe",
     "cuisine": "Russian",
@@ -433784,23 +432705,6 @@
     ]
   },
   {
-    "id": "prunier-marque",
-    "name": "Prunier (marque)",
-    "cuisine": "Russian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Prunier est une marque française spécialisée dans le caviar, l'épicerie fine et les produits de la mer. Fondée en 1872 par Alfred Prunier, la maison est d'abord reconnue pour ses restaurants parisiens avant de devenir une référence dans l'univers du caviar.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Prunier (marque)",
-        "url": "https://fr.wikipedia.org/wiki/Prunier_(marque)"
-      }
-    ]
-  },
-  {
     "id": "kotlety",
     "name": "Kotlety",
     "cuisine": "Russian",
@@ -433865,23 +432769,6 @@
       {
         "title": "Nem rán",
         "url": "https://fr.wikipedia.org/wiki/Nem_r%C3%A1n"
-      }
-    ]
-  },
-  {
-    "id": "houttuynia-cordata",
-    "name": "Houttuynia cordata",
-    "cuisine": "Vietnamese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Houttuynia cordata, le Poivre de Chine ou Herbe à poivre, est une espèce de plantes à fleurs de la famille des Saururacées.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Houttuynia cordata",
-        "url": "https://fr.wikipedia.org/wiki/Houttuynia_cordata"
       }
     ]
   },
@@ -476754,23 +475641,6 @@
     ]
   },
   {
-    "id": "otala-punctata",
-    "name": "Otala punctata",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cabrilla (Otala punctata) es una especie de molusco gasterópodo terrestre de la familia Helicidae endémica del Mediterráneo occidental. Como especie nativa, es frecuente en torno al sector occidental del Mar Mediterráneo, en particular en España. Se la encuentra como especie introducida en diferentes lugares del mundo.​",
-    "family": "",
-    "sources": [
-      {
-        "title": "Otala punctata",
-        "url": "https://es.wikipedia.org/wiki/Otala_punctata"
-      }
-    ]
-  },
-  {
     "id": "coca-de-llanda",
     "name": "Coca de llanda",
     "cuisine": "Spanish",
@@ -476818,23 +475688,6 @@
       {
         "title": "Can Fabes",
         "url": "https://es.wikipedia.org/wiki/Can_Fabes"
-      }
-    ]
-  },
-  {
-    "id": "el-celler-de-can-roca",
-    "name": "El Celler de Can Roca",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El Celler de Can Roca es un restaurante situado en Gerona, fundado en 1986 y especializado en cocina tradicional catalana, que en 2013 y en 2015 fue considerado el mejor del mundo en la lista «The S.Pellegrino The World's 50 Best Restaurants», elaborada por la revista Restaurant y tiene tres estrellas Michelín.​ La cocina es de 210 m² y la cava de 250 m², con más de 40.000 botellas de unas 1.600 referencias. El comedor tiene capacidad para unas 70-80 personas y el...",
-    "family": "",
-    "sources": [
-      {
-        "title": "El Celler de Can Roca",
-        "url": "https://es.wikipedia.org/wiki/El_Celler_de_Can_Roca"
       }
     ]
   },
@@ -477277,23 +476130,6 @@
       {
         "title": "Pan de tramontana",
         "url": "https://es.wikipedia.org/wiki/Pan_de_tramontana"
-      }
-    ]
-  },
-  {
-    "id": "hostal-de-pinos",
-    "name": "Hostal de Pinós",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "El Hostal de Pinós es un restaurante en el municipio de Pinós, comarca Solsonés, Lérida, Cataluña, España. Fue fundado en 1524.​ El mesón nunca ha cerrado sus puertas desde que abrió.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Hostal de Pinós",
-        "url": "https://es.wikipedia.org/wiki/Hostal_de_Pin%C3%B3s"
       }
     ]
   },
@@ -481841,23 +480677,6 @@
     ]
   },
   {
-    "id": "claytonia-perfoliata",
-    "name": "Claytonia perfoliata",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Claytonia perfoliata, commonly known as miner's lettuce, rooreh, or winter purslane, is a flowering plant in the family Montiaceae. It is an edible, fleshy, herbaceous, annual plant native to the western mountain and coastal regions of North America.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Claytonia perfoliata",
-        "url": "https://en.wikipedia.org/wiki/Claytonia_perfoliata"
-      }
-    ]
-  },
-  {
     "id": "pinus-cembroides",
     "name": "Pinus cembroides",
     "cuisine": "Native American",
@@ -481922,23 +480741,6 @@
       {
         "title": "Capsella bursa-pastoris",
         "url": "https://en.wikipedia.org/wiki/Capsella_bursa-pastoris"
-      }
-    ]
-  },
-  {
-    "id": "robinia-neomexicana",
-    "name": "Robinia neomexicana",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Robinia neomexicana, the New Mexican, New Mexico, Southwest, desert, pink, or rose locust, is a shrub or small tree in the subfamily Faboideae of the family Fabaceae.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Robinia neomexicana",
-        "url": "https://en.wikipedia.org/wiki/Robinia_neomexicana"
       }
     ]
   },
@@ -482402,23 +481204,6 @@
     ]
   },
   {
-    "id": "rosa-acicularis",
-    "name": "Rosa acicularis",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Rosa acicularis is a flowering plant in the Rosaceae family. It is commonly known as the prickly wild rose, prickly rose, bristly rose, wild rose or Arctic rose. It is a species of wild rose with a Holarctic distribution in northern regions of Asia, Europe, and North America.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Rosa acicularis",
-        "url": "https://en.wikipedia.org/wiki/Rosa_acicularis"
-      }
-    ]
-  },
-  {
     "id": "opuntia-engelmannii",
     "name": "Opuntia engelmannii",
     "cuisine": "Native American",
@@ -482585,23 +481370,6 @@
       {
         "title": "Oemleria cerasiformis",
         "url": "https://en.wikipedia.org/wiki/Oemleria_cerasiformis"
-      }
-    ]
-  },
-  {
-    "id": "cardamine-diphylla",
-    "name": "Cardamine diphylla",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Cardamine diphylla (broadleaf toothwort, crinkle root, crinkle-root, crinkleroot, pepper root, twin-leaved toothwort, twoleaf toothwort, toothwort) is a flowering plant in the family Brassicaceae. It is a spring flowering woodland plant that is native to eastern North America.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cardamine diphylla",
-        "url": "https://en.wikipedia.org/wiki/Cardamine_diphylla"
       }
     ]
   },
@@ -482861,23 +481629,6 @@
     ]
   },
   {
-    "id": "saguaro",
-    "name": "Saguaro",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The saguaro ( sə-(G)WAR-oh, Spanish: [saˈɣwaɾo]; Carnegiea gigantea) is a tree-like cactus species in the monotypic genus Carnegiea that can grow to be over 12 meters (40 feet) tall. It is native to the Sonoran Desert in Arizona, the Mexican state of Sonora, and the Whipple Mountains and Imperial County areas of California. Saguaro typically grow at elevations ranging from sea level to 4,500 feet (1,400 m), although they may be found at up to 5,000 feet (1,500 m). The...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Saguaro",
-        "url": "https://en.wikipedia.org/wiki/Saguaro"
-      }
-    ]
-  },
-  {
     "id": "amphicarpaea-bracteata",
     "name": "Amphicarpaea bracteata",
     "cuisine": "Native American",
@@ -482891,23 +481642,6 @@
       {
         "title": "Amphicarpaea bracteata",
         "url": "https://en.wikipedia.org/wiki/Amphicarpaea_bracteata"
-      }
-    ]
-  },
-  {
-    "id": "calochortus-amabilis",
-    "name": "Calochortus amabilis",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Calochortus amabilis (syn. C. pulchellus var. amabilis) is a species of the genus Calochortus in the family Liliaceae. It is also known by the common names Diogenes' lantern, yellow globe-tulip, golden globe-tulip, yellow globe lily, golden fairy lantern, golden lily-bell, Chinese lantern, and short lily.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Calochortus amabilis",
-        "url": "https://en.wikipedia.org/wiki/Calochortus_amabilis"
       }
     ]
   },
@@ -483133,40 +481867,6 @@
     ]
   },
   {
-    "id": "asclepias-subverticillata",
-    "name": "Asclepias subverticillata",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Asclepias subverticillata is a plant found in the southwestern United States and Mexico. Common names include horsetail milkweed, poison milkweed and whorled milkweed.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Asclepias subverticillata",
-        "url": "https://en.wikipedia.org/wiki/Asclepias_subverticillata"
-      }
-    ]
-  },
-  {
-    "id": "atriplex-powellii",
-    "name": "Atriplex powellii",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Atriplex powellii, or Powell's saltweed, is a plant found in the United States and Canada.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Atriplex powellii",
-        "url": "https://en.wikipedia.org/wiki/Atriplex_powellii"
-      }
-    ]
-  },
-  {
     "id": "saxidomus-gigantea",
     "name": "Saxidomus gigantea",
     "cuisine": "Native American",
@@ -483180,40 +481880,6 @@
       {
         "title": "Saxidomus gigantea",
         "url": "https://en.wikipedia.org/wiki/Saxidomus_gigantea"
-      }
-    ]
-  },
-  {
-    "id": "dalea-lasiathera",
-    "name": "Dalea lasiathera",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Dalea lasiathera, or the purple prairie clover, is a plant from the Southwestern United States.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dalea lasiathera",
-        "url": "https://en.wikipedia.org/wiki/Dalea_lasiathera"
-      }
-    ]
-  },
-  {
-    "id": "oenothera-triloba",
-    "name": "Oenothera triloba",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Oenothera triloba, with common names stemless evening primrose and sessile evening primrose is a flowering plant in the primrose family. It is native to North America, where it is primarily found in northern Mexico and in the south-central United States. It is found in dry, open areas such as glades, prairies, and sometimes even lawns. It appears to respond positively to soil disturbance. It is a winter annual that produces large yellow flowers in the spring. The flowers...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Oenothera triloba",
-        "url": "https://en.wikipedia.org/wiki/Oenothera_triloba"
       }
     ]
   },
@@ -483248,23 +481914,6 @@
       {
         "title": "Prehistoric agriculture on the Great Plains",
         "url": "https://en.wikipedia.org/wiki/Prehistoric_agriculture_on_the_Great_Plains"
-      }
-    ]
-  },
-  {
-    "id": "berberis-dictyota",
-    "name": "Berberis dictyota",
-    "cuisine": "Native American",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Berberis dictyota, now reclassified as Berberis aquifolium var. dictyota, with the common names Jepson's oregon grape and shining netvein barberry, is a flowering plant in the Barberry family.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Berberis dictyota",
-        "url": "https://en.wikipedia.org/wiki/Berberis_dictyota"
       }
     ]
   },
