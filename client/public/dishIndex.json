@@ -8837,7 +8837,7 @@
   {
     "id": "akhni",
     "name": "Akhni",
-    "cuisine": "Bangladeshi",
+    "cuisine": "Bengali",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "From the Arabic yakhni, stew.",
@@ -24588,23 +24588,6 @@
     ]
   },
   {
-    "id": "auslese",
-    "name": "Auslese",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Auslese (German: [ˈaʊ̯sˌleːzə] , lit. 'selected harvest'; plural form is Auslesen) is a German language wine term for a late harvest wine and is a riper category than Spätlese in the Prädikatswein category of the Austrian and German wine classification.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Auslese",
-        "url": "https://en.wikipedia.org/wiki/Auslese"
-      }
-    ]
-  },
-  {
     "id": "aussiemite",
     "name": "AussieMite",
     "cuisine": "Unspecified",
@@ -30138,23 +30121,6 @@
       {
         "title": "Bal mithai",
         "url": "https://en.wikipedia.org/wiki/Bal_mithai"
-      }
-    ]
-  },
-  {
-    "id": "bal-tashchit",
-    "name": "Bal tashchit",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Bal tashchit (Hebrew: בַּל תַּשְׁחִית, lit. 'do not destroy') is an ethical principle in Jewish law (Halakha). The principle is derived from a law revealed by God to Moses recorded in Deuteronomy 20:19–20: When in your war against a city you have to besiege it a long time in order to capture it, you must not destroy its trees, wielding the ax against them. You may eat of them, but you must not cut them down. Are trees of the field human to withdraw before you into the...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Bal tashchit",
-        "url": "https://en.wikipedia.org/wiki/Bal_tashchit"
       }
     ]
   },
@@ -45966,7 +45932,7 @@
   {
     "id": "bitter-beer",
     "name": "Bitter (beer)",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -64660,23 +64626,6 @@
     ]
   },
   {
-    "id": "byeonggyul",
-    "name": "Byeonggyul",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Byeonggyul (병귤; [pʲʌŋ.ɡʲul]) in standard Korean and benjul (벤줄; [pen.dʑul]) in Jeju, Citrus platymamma, is a Korean citrus fruit native to Jeju Island.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Byeonggyul",
-        "url": "https://en.wikipedia.org/wiki/Byeonggyul"
-      }
-    ]
-  },
-  {
     "id": "c-c-lang-and-son",
     "name": "C.C. Lang & Son",
     "cuisine": "Unspecified",
@@ -79155,7 +79104,7 @@
   {
     "id": "central-travancore-jaggery",
     "name": "Central Travancore jaggery",
-    "cuisine": "Indian",
+    "cuisine": "Kerala",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -100787,7 +100736,7 @@
   {
     "id": "cock-ale",
     "name": "Cock ale",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -120338,23 +120287,6 @@
     ]
   },
   {
-    "id": "dai-pai-dong",
-    "name": "Dai pai dong",
-    "cuisine": "Cantonese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A dai pai dong is a type of open-air food stall associated with Hong Kong. The Cantonese name means \"big licence stall\", referring to the unusually large licences issued to such vendors. Although the term is commonly used more broadly for roadside food stalls, in legal usage it applies only to stalls holding these \"big licences\". Dai pai dong are associated with informal, inexpensive dining, traditionally operating in open-air premises and serving food cooked quickly in...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dai pai dong",
-        "url": "https://en.wikipedia.org/wiki/Dai_pai_dong"
-      }
-    ]
-  },
-  {
     "id": "daifuku",
     "name": "Daifuku",
     "cuisine": "Japanese",
@@ -121514,23 +121446,6 @@
       {
         "title": "Dango",
         "url": "https://en.wikipedia.org/wiki/Dango"
-      }
-    ]
-  },
-  {
-    "id": "dangyuja",
-    "name": "Dangyuja",
-    "cuisine": "Korean",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Dangyuja (Korean: 당유자 [taŋ.ju.dʑa]) is a Korean citrus fruit that is a specialty of Jeju Island. In Jeju language, it is called daengyuji (댕유지 [tɛŋ.ju.dʑi]). Dangyuja has a similar shape and flavour to yuzu, but is genealogically a variety of pomelo. Dangyuja has been included in the Ark of Taste, an international catalogue of endangered heritage foods.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Dangyuja",
-        "url": "https://en.wikipedia.org/wiki/Dangyuja"
       }
     ]
   },
@@ -135751,23 +135666,6 @@
       {
         "title": "Eggedosis",
         "url": "https://no.wikipedia.org/wiki/Eggedosis"
-      }
-    ]
-  },
-  {
-    "id": "eggenberg-castle-vorchdorf",
-    "name": "Eggenberg Castle, Vorchdorf",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Eggenberg Castle (German: Schloss Eggenberg) is a castle located in Vorchdorf, Upper Austria. It is famous for its brewery.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Eggenberg Castle, Vorchdorf",
-        "url": "https://en.wikipedia.org/wiki/Eggenberg_Castle,_Vorchdorf"
       }
     ]
   },
@@ -151878,23 +151776,6 @@
       {
         "title": "Fire cider",
         "url": "https://en.wikipedia.org/wiki/Fire_cider"
-      }
-    ]
-  },
-  {
-    "id": "fire-stick-farming",
-    "name": "Fire-stick farming",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Fire-stick farming, also known as cool burning, is a cultural burning practice whereby Aboriginal Australians regularly use fire to burn vegetation, a management technique which has been utilized for thousands of years. There are a number of purposes for doing this special type of controlled burning, including to facilitate hunting, to change the composition of plant and animal species in an area, weed control, hazard reduction, and increase of biodiversity. While it had...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Fire-stick farming",
-        "url": "https://en.wikipedia.org/wiki/Fire-stick_farming"
       }
     ]
   },
@@ -189350,7 +189231,7 @@
   {
     "id": "hokkien-fried-rice",
     "name": "Hokkien fried rice",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -198871,23 +198752,6 @@
     ]
   },
   {
-    "id": "irani-cafe",
-    "name": "Irani café",
-    "cuisine": "Pakistani",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Irani cafés are Iranian-style cafés in the Indian subcontinent. They were originally opened by Zoroastrian Irani immigrants to British India in the 19th century, fleeing Qajar persecution or looking for better economic prospects. In India, Mumbai, Pune and Hyderabad have a number of Irani cafés, which are popular for Irani chai (tea). In the 1950s, there were 350 Irani cafés in Mumbai; only 25 remained in the city as of 2005. Meanwhile, in Hyderabad, it is estimated that...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Irani café",
-        "url": "https://en.wikipedia.org/wiki/Irani_caf%C3%A9"
-      }
-    ]
-  },
-  {
     "id": "iranian-pizza",
     "name": "Iranian pizza",
     "cuisine": "Iranian",
@@ -205239,23 +205103,6 @@
     ]
   },
   {
-    "id": "joha-rice",
-    "name": "Joha rice",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Joha (zoha saul) is a variety of rice grown in India, notable for its aroma and delicate taste. Assam is the largest cultivator of this rice; it is primarily grown through paddy field farming. In Garo Hills it is widely cultivated and known as jaha rice or locally known as mi jaha.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Joha rice",
-        "url": "https://en.wikipedia.org/wiki/Joha_rice"
-      }
-    ]
-  },
-  {
     "id": "johad",
     "name": "Johad",
     "cuisine": "Unspecified",
@@ -208039,23 +207886,6 @@
     ]
   },
   {
-    "id": "kabinett",
-    "name": "Kabinett",
-    "cuisine": "Austrian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The word kabinett (German pronunciation: [kabiˈnɛt] , literal meaning: cabinet), or sometimes kabinettwein (German pronunciation: [kabiˈnɛtˌvaɪn], literal meaning: a wine set aside in a cabinet), is a German language wine term for a wine made from fully ripened grapes of the main harvest, typically picked in September, and are usually made in a light style. In the German wine classification system, kabinett is the lowest level of prädikatswein, lower in ripeness than...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kabinett",
-        "url": "https://en.wikipedia.org/wiki/Kabinett"
-      }
-    ]
-  },
-  {
     "id": "kabinettpudding",
     "name": "Kabinettpudding",
     "cuisine": "Unspecified",
@@ -209813,23 +209643,6 @@
       {
         "title": "Kalamay",
         "url": "https://en.wikipedia.org/wiki/Kalamay"
-      }
-    ]
-  },
-  {
-    "id": "kalanamak-rice",
-    "name": "Kalanamak rice",
-    "cuisine": "Indian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "The name means black husk: kala is black and namak is salt.",
-    "aliases": [],
-    "description": "Kalanamak is a scented rice of Nepal and India. Its name means black husk (kala = black; the suffix 'namak' means salt). This variety has been in cultivation since the original Buddhist period (600 BC). It is popular in Himalayan Tarai of Nepal i.e., Kapilvastu, and eastern Uttar Pradesh, where it is known as the scented black pearl. It was featured in the book Speciality rices of the world by Food and Agriculture Organization of the United Nations. In 2012, it was...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kalanamak rice",
-        "url": "https://en.wikipedia.org/wiki/Kalanamak_rice"
       }
     ]
   },
@@ -214245,23 +214058,6 @@
       {
         "title": "Kavut çorbası",
         "url": "https://tr.wikipedia.org/wiki/Kavut_%C3%A7orbas%C4%B1"
-      }
-    ]
-  },
-  {
-    "id": "kawachi-bankan",
-    "name": "Kawachi bankan",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kawachi bankan (Citrus kawachiensis), also called Mishokan and Uwa Gold, is a Citrus hybrid cultivated for its edible fruit.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kawachi bankan",
-        "url": "https://en.wikipedia.org/wiki/Kawachi_bankan"
       }
     ]
   },
@@ -220723,23 +220519,6 @@
     ]
   },
   {
-    "id": "kiyomi",
-    "name": "Kiyomi",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kiyomi (清見, kiyomi) (Citrus unshiu × sinensis) is a Japanese, sweet citrus fruit that is a hybrid of a Miyagawa Wase mikan and an orange. The new breed was the first tangor created in Japan in 1949. It was named Kiyomi after the temple Seiken-ji (清見寺) and the lagoon Kiyomi-gata (清見潟) near its experiment station in Shizuoka city and registered as \"Tangor Nōrin No.1\" in 1979. Kiyomi are sweet. Sugar content is normally 11–12 °Bx and reaches even 13 °Bx if conditions are...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kiyomi",
-        "url": "https://en.wikipedia.org/wiki/Kiyomi"
-      }
-    ]
-  },
-  {
     "id": "kj-ttkake",
     "name": "Kjøttkake",
     "cuisine": "Unspecified",
@@ -223743,23 +223522,6 @@
     ]
   },
   {
-    "id": "komikan-fruit",
-    "name": "Komikan (fruit)",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The komikan (小みかん, 小蜜柑) is a type of mandarin orange grown in Japan. \"Ko\" means \"little\", and \"mikan\" a type of citrus cultivar; komikans are unusually small. It is almost the same as the kishumikan. It is sometimes called a Sakurajima komikan orange (桜島小みかん, Sakurajima komikan) grown on Sakurajima, an active composite volcano in Kagoshima Prefecture, Japan. The same cultivar is also grown in Fukuyama in Kirishima along Kagoshima Bay, and this is simply called komikan...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Komikan (fruit)",
-        "url": "https://en.wikipedia.org/wiki/Komikan_(fruit)"
-      }
-    ]
-  },
-  {
     "id": "kommissbrot",
     "name": "Kommissbrot",
     "cuisine": "German",
@@ -224788,23 +224550,6 @@
     ]
   },
   {
-    "id": "kosher-animals",
-    "name": "Kosher animals",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kosher animals are animals that comply with the regulations of kashrut and are considered kosher foods. These dietary laws ultimately derive from various passages in the Torah with various modifications, additions and clarifications added to these rules by halakha. Various other animal-related rules are contained in the 613 commandments.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kosher animals",
-        "url": "https://en.wikipedia.org/wiki/Kosher_animals"
-      }
-    ]
-  },
-  {
     "id": "kosher-australia",
     "name": "Kosher Australia",
     "cuisine": "Jewish",
@@ -224873,23 +224618,6 @@
     ]
   },
   {
-    "id": "kosher-foods",
-    "name": "Kosher foods",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Kosher foods are foods that conform to the Jewish dietary regulations of kashrut (dietary law). The laws of kashrut apply to food derived from living creatures and kosher foods are restricted to certain types of mammals, birds and fish meeting specific criteria; the flesh of any animals that do not meet these criteria is forbidden by the dietary laws. Furthermore, kosher mammals and birds must be slaughtered according to a process known as shechita and their blood may...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kosher foods",
-        "url": "https://en.wikipedia.org/wiki/Kosher_foods"
-      }
-    ]
-  },
-  {
     "id": "kosher-locust",
     "name": "Kosher locust",
     "cuisine": "Jewish",
@@ -224920,23 +224648,6 @@
       {
         "title": "Kosher salt",
         "url": "https://en.wikipedia.org/wiki/Kosher_salt"
-      }
-    ]
-  },
-  {
-    "id": "kosher-slaughterer",
-    "name": "Kosher slaughterer",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A kosher slaughterer or kosher butcher, also known as shochet (Hebrew: שוחט, plural shochtim, feminine plural shohatot) is a butcher of cattle and poultry, one of the professions associated with the religious traditions of the Jewish community (along with the professions of rabbi, mohel, scribe). In the Jewish community, a butcher slaughters livestock and poultry intended for food in accordance with the requirements of kashrut (in particular, the animal must be killed...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Kosher slaughterer",
-        "url": "https://en.wikipedia.org/wiki/Kosher_slaughterer"
       }
     ]
   },
@@ -244526,7 +244237,7 @@
   {
     "id": "lucky-tattie",
     "name": "Lucky tattie",
-    "cuisine": "British",
+    "cuisine": "Scottish",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -253964,7 +253675,7 @@
   {
     "id": "maque-choux",
     "name": "Maque choux",
-    "cuisine": "American",
+    "cuisine": "Creole",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -257424,23 +257135,6 @@
       {
         "title": "Mashed pumpkin",
         "url": "https://en.wikipedia.org/wiki/Mashed_pumpkin"
-      }
-    ]
-  },
-  {
-    "id": "mashgiach",
-    "name": "Mashgiach",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "A mashgiach (Hebrew: משגיח, lit. \"supervisor\"; pl. משגיחים, mashgichim) or mashgicha (pl. mashgichot) is a Jew who supervises the kashrut status of a kosher establishment. Mashgichim may supervise any type of food service establishment, including slaughterhouses, food manufacturers, hotels, caterers, nursing homes, restaurants, butchers, groceries, or cooperatives. Mashgichim usually work as on-site supervisors and inspectors, representing a kosher certification agency or...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Mashgiach",
-        "url": "https://en.wikipedia.org/wiki/Mashgiach"
       }
     ]
   },
@@ -269803,23 +269497,6 @@
       {
         "title": "Miyeokguk",
         "url": "https://it.wikipedia.org/wiki/Miyeokguk"
-      }
-    ]
-  },
-  {
-    "id": "miyoko-s-creamery",
-    "name": "Miyoko's Creamery",
-    "cuisine": "American",
-    "category": "cheese",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Miyoko's Creamery, formerly Miyoko's Kitchen, is an American food producer.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Miyoko's Creamery",
-        "url": "https://en.wikipedia.org/wiki/Miyoko%27s_Creamery"
       }
     ]
   },
@@ -291430,23 +291107,6 @@
     ]
   },
   {
-    "id": "ok-kosher-certification",
-    "name": "OK Kosher Certification",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "OK Kosher Certification is a major kosher certification agency based out of Brooklyn, New York. It is one of the \"Big Five,\" the five largest kosher certifying agencies in the United States. OK also has a large kosher presence in Asia.",
-    "family": "",
-    "sources": [
-      {
-        "title": "OK Kosher Certification",
-        "url": "https://en.wikipedia.org/wiki/OK_Kosher_Certification"
-      }
-    ]
-  },
-  {
     "id": "ok-soda",
     "name": "OK Soda",
     "cuisine": "Unspecified",
@@ -291502,23 +291162,6 @@
       {
         "title": "粥",
         "url": "https://ja.wikipedia.org/wiki/%E7%B2%A5"
-      }
-    ]
-  },
-  {
-    "id": "okazuya",
-    "name": "Okazuya",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Okazuya (御菜屋 or おかずや) or okazu-ya are a Japanese-style delicatessen common in Hawaii. \"Okazu\" refers to a side dish to accompany rice, while \"ya\" refers to a retail establishment. In Hawaii, an okazuya offers an array of okazu, food items that are sold à la carte, often by the piece, which can be combined to create a meal. Many of the dishes may also be offered in the form of ready-to-go bento. It is often considered the precursor to the plate lunch.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Okazuya",
-        "url": "https://en.wikipedia.org/wiki/Okazuya"
       }
     ]
   },
@@ -294285,23 +293928,6 @@
     ]
   },
   {
-    "id": "opsophagos",
-    "name": "Opsophagos",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Opsophagos (Ancient Greek: ὀψοφάγος) was a type of ancient Greek person who exhibited a seemingly uncontrollable desire for opson, or relishes. The vice of the opsophagos was opsophagia, for which the closest English equivalent is gourmandise. However, because fish/seafood was considered by far the most desirable opson, an opsophagos in ancient Greek literature is almost always a man obsessed with fish or seafood. Tales of infamous opsophagoi (plural form) focussed on men...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Opsophagos",
-        "url": "https://en.wikipedia.org/wiki/Opsophagos"
-      }
-    ]
-  },
-  {
     "id": "or-lam",
     "name": "Or lam",
     "cuisine": "Laotian",
@@ -295293,23 +294919,6 @@
       {
         "title": "Ortenauer Wein",
         "url": "https://de.wikipedia.org/wiki/Ortenauer_Wein"
-      }
-    ]
-  },
-  {
-    "id": "orthodox-union-kosher",
-    "name": "Orthodox Union Kosher",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Orthodox Union Kosher, known as OU Kosher or OUK, is an American kosher certification agency based in New York City. It was founded in 1923 by Abraham Goldstein. It is the certification agency of about 70% of kosher food worldwide, and is the largest of the \"Big Five\" major certification agencies, which include OK, Kof-K, Star-K, and CRC.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Orthodox Union Kosher",
-        "url": "https://en.wikipedia.org/wiki/Orthodox_Union_Kosher"
       }
     ]
   },
@@ -321825,23 +321434,6 @@
     ]
   },
   {
-    "id": "pier-to-pub",
-    "name": "Pier to Pub",
-    "cuisine": "Australian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The Lorne Pier to Pub is an annual, 1.2 km (0.75 mi) open water swimming race held in January at Lorne, a town located on the Great Ocean Road in Victoria, Australia.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Pier to Pub",
-        "url": "https://en.wikipedia.org/wiki/Pier_to_Pub"
-      }
-    ]
-  },
-  {
     "id": "pierog-bi-gorajski",
     "name": "Pieróg biłgorajski",
     "cuisine": "Polish",
@@ -332393,23 +331985,6 @@
     ]
   },
   {
-    "id": "ponkan",
-    "name": "Ponkan",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Ponkan (Hokkien Chinese: 椪柑; Pe̍h-ōe-jī: phòng-kam); Citrus poonensis; \"Chinese Honey Orange\") is a high-yield sweet Citrus cultivar with large fruits in the size of an orange. It is a citrus hybrid (mandarin × pomelo), though it was once thought to be a pure mandarin.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Ponkan",
-        "url": "https://en.wikipedia.org/wiki/Ponkan"
-      }
-    ]
-  },
-  {
     "id": "pont-en-spaghetti",
     "name": "Pont en spaghetti",
     "cuisine": "Italian",
@@ -336472,23 +336047,6 @@
     ]
   },
   {
-    "id": "pran-rfl-group",
-    "name": "PRAN-RFL Group",
-    "cuisine": "Bangladeshi",
-    "category": "snack",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "PRAN-RFL Group (Bengali: প্রাণ-আরএফএল গ্রুপ) is a Bangladeshi conglomerate, founded in 1981 by Amjad Khan Chowdhury. It is one of the largest conglomerates in Bangladesh Pran-RFL Group is headquartered in Dhaka, Bangladesh, and employs over 100,000 people worldwide making it the largest employer brand in the country. The group operates under several subsidiaries, including Pran Foods, RFL Plastics, Pran-RFL Healthcare, and many others. Pran Foods is the flagship company...",
-    "family": "",
-    "sources": [
-      {
-        "title": "PRAN-RFL Group",
-        "url": "https://en.wikipedia.org/wiki/PRAN-RFL_Group"
-      }
-    ]
-  },
-  {
     "id": "prarion",
     "name": "Prarion",
     "cuisine": "French",
@@ -337871,23 +337429,6 @@
       {
         "title": "Prjanik",
         "url": "https://it.wikipedia.org/wiki/Prjanik"
-      }
-    ]
-  },
-  {
-    "id": "prjsc-mhp",
-    "name": "PrJSC MHP",
-    "cuisine": "Ukrainian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "PrJSC MHP (Ukrainian: ПрАТ МХП; PrJSC «MHP») is a Ukrainian food and agritech company, employing over 32,000 people in Ukraine and abroad, MHP is ranked among the top 10 employers in Ukraine, according to Forbes Ukraine in 2024. MHP, headquartered in Kyiv, operates in agriculture, food production, and retail, with manufacturing facilities in Ukraine and the Balkans, as well as subsidiaries in the Netherlands, the UK, the UAE, Saudi Arabia, and other EU countries. In 2008,...",
-    "family": "",
-    "sources": [
-      {
-        "title": "PrJSC MHP",
-        "url": "https://en.wikipedia.org/wiki/PrJSC_MHP"
       }
     ]
   },
@@ -356177,23 +355718,6 @@
       {
         "title": "Rodez (marque fromagère)",
         "url": "https://fr.wikipedia.org/wiki/Rodez_(marque_fromag%C3%A8re)"
-      }
-    ]
-  },
-  {
-    "id": "rodi-ermionis",
-    "name": "Rodi Ermionis",
-    "cuisine": "Greek",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Rodi Ermionis (Greek: Ρόδι Ερμιόνης) is a pomegranate, fruit of the Ermioni pomegranate tree, a local variety grown in the Ermionida area in the Peloponnese, Greece, which has been granted a Protected Designation of Origin designation.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Rodi Ermionis",
-        "url": "https://en.wikipedia.org/wiki/Rodi_Ermionis"
       }
     ]
   },
@@ -375653,23 +375177,6 @@
     ]
   },
   {
-    "id": "schmidt-s-candy",
-    "name": "Schmidt's Candy",
-    "cuisine": "German",
-    "category": "dessert",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Schmidt's Candy is a chocolatery selling hand crafted and hand dipped chocolates and confections. It began as a soda fountain in 1925 under the elevated train on Jamaica Ave in Woodhaven, Queens.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Schmidt's Candy",
-        "url": "https://en.wikipedia.org/wiki/Schmidt%27s_Candy"
-      }
-    ]
-  },
-  {
     "id": "schmierwurst",
     "name": "Schmierwurst",
     "cuisine": "German",
@@ -380027,23 +379534,6 @@
       {
         "title": "Seswaa",
         "url": "https://en.wikipedia.org/wiki/Seswaa"
-      }
-    ]
-  },
-  {
-    "id": "setoka",
-    "name": "Setoka",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "",
-    "family": "",
-    "sources": [
-      {
-        "title": "Setoka",
-        "url": "https://en.wikipedia.org/wiki/Setoka"
       }
     ]
   },
@@ -385547,7 +385037,7 @@
   {
     "id": "singapore-style-noodles",
     "name": "Singapore-style noodles",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -406812,23 +406302,6 @@
       {
         "title": "Tacchino alla canzanese",
         "url": "https://it.wikipedia.org/wiki/Tacchino_alla_canzanese"
-      }
-    ]
-  },
-  {
-    "id": "tachibana-orange",
-    "name": "Tachibana orange",
-    "cuisine": "Japanese",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "The tachibana orange (Citrus × tachibana, or Citrus reticulata subsp. tachibana) is a variety of mandarin orange, a citrus fruit. They grow wild in the forests of Japan and are referred to in the poetry of the early Japanese and Ryukyu Islands kingdoms. The Tanaka System assigns them their own species, while the Swingle System places them in the same species with other mandarin oranges. Genomic analysis has shown tachibana oranges to be a constellation of distinct natural...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tachibana orange",
-        "url": "https://en.wikipedia.org/wiki/Tachibana_orange"
       }
     ]
   },
@@ -434770,23 +434243,6 @@
       {
         "title": "Tyurya",
         "url": "https://en.wikipedia.org/wiki/Tyurya"
-      }
-    ]
-  },
-  {
-    "id": "tza-ar-ba-alei-chayim",
-    "name": "Tza'ar ba'alei chayim",
-    "cuisine": "Jewish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Tza'ar ba'alei chayim (Hebrew: צער בעלי חיים), literally \"suffering of living creatures\", is a Jewish commandment that bans causing unnecessary suffering to animals. This concept is not clearly enunciated in the written Torah but was accepted by rabbinic scholars as being a biblical mandate (Genesis 9:4). In the Talmud, the injunction against causing harm to animals derived from the biblical law requiring people to assist in unloading burdens from animals (Exodus 23:5)....",
-    "family": "",
-    "sources": [
-      {
-        "title": "Tza'ar ba'alei chayim",
-        "url": "https://en.wikipedia.org/wiki/Tza%27ar_ba%27alei_chayim"
       }
     ]
   },
