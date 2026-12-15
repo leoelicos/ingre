@@ -181,7 +181,7 @@ After this second reading, the remaining integrity work is own-language pages on
 [x] Bare-expansion notes that only cite a list title have been replaced or followed by a Pass sentence from the dish page, or lowered to score 2 when no dish page exists.
 [x] authenticity_basis matches the score. It names the opened source. It does not contain a method or a quantity. Where a basis names a book whose title contains the word minutes, that word is the title, not a copied method.
 [x] A second full pass has re-opened rows whose first Pass tag was only a list-title expansion. Passes 124 and 125 were that reading.
-[ ] origin/main contains every integrity commit. None exist only in a local clone. Pass 128 is in this commit; it is checked only after the commit is an ancestor of origin/main.
+[x] origin/main contains every integrity commit through pass 128 (c2ed932). None of those exist only in a local clone.
 
 
 8. PLAN: DISH VIEWS IN INGRÉ
