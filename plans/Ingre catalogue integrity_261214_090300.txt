@@ -58,21 +58,21 @@ The record whose id is fucking-hell keeps its stored title, description, URL, an
 
 3. COUNTS
 
-Verified 2026-12-15 on the file after pass 126. Do not treat any earlier handover as the live file.
+Verified 2026-12-15 on the file after pass 127. Do not treat any earlier handover as the live file.
 
 Records: 32483
-Name lines: 2708
-No name line: 29775
+Name lines: 2709
+No name line: 29774
 HTTP source on every record: 32483
 Blank cuisine: 0 (the string is "Unspecified", never "")
-Unspecified cuisine: 13452
+Unspecified cuisine: 13457
 Cuisine labels in use: 254
-Scores: 5 = 352, 4 = 16333, 3 = 11190, 2 = 4608
+Scores: 5 = 352, 4 = 16328, 3 = 11190, 2 = 4613
 Pass tag present: 32483 (counted with the pattern Pass N followed by an opening bracket)
 No Pass tag: 0
 Notes that still start "Bare expansion": 31868
 Records whose sources include a Wikipedia list URL: 1291
-Highest pass number on this file: 126
+Highest pass number on this file: 127
 Pass 110 = 80 records (zeppole through icebox-cake)
 Pass 111 = 80 records (jefferson-davis-pie through chiffon-cake)
 Pass 112 = 50 records (fluff-salad through detroit-style-pizza)
@@ -90,7 +90,8 @@ Pass 123 = 31221 records (every remaining row with no Pass tag, from spag-bol th
 Pass 124 = 28896 records (every row pass 123 had left unresolved, from spag-bol through the end of that set)
 Pass 125 = 24696 records (the 24619 whose pass 124 note said the lead does not name one origin, plus 77 whose first source is the local compiled file)
 Pass 126 = 30125 records (every row with no name line, except the one row that must not be edited in a bulk pass)
-Next work: the http first sources that are not Wikipedia and not the local file. Do not redo pass 126. A pass 126 note that says no name line was added is a judgment. Do not use slices of 80.
+Pass 127 = 7 records (every http first source that is not Wikipedia and not the local file, and that earlier passes had left unopened)
+Next work: do not redo pass 126 or pass 127. Do not use slices of 80. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 is not signed off.
 
 A handover written for a later local checkout described pass 134, 3253 name lines, 14022 Unspecified, and scores 5 = 352, 4 = 15635, 3 = 11229, 2 = 5267. That checkout was not on this machine and was not on origin. It is not done. Do not invent rows to match those counts.
 
@@ -116,20 +117,19 @@ A handover written for a later local checkout described pass 134, 3253 name line
 [x] Pass 124 (2026-12-15) read those unresolved leads again, all 28896 of them, in one pass. Not in batches of 80. 1859 rows changed cuisine or score or both (1298 cuisine changes, 1703 score changes). Score 5 stayed 352. No name line. No alias. A stored regional label was not replaced by a broader label. People, restaurants, chains, plants, books, prizes, fairs, lists, and cuisine overviews went to Unspecified score 2. Where the lead names two places, cuisine is Unspecified and the score was not raised. Where the lead does not name one origin, cuisine and score were left, and the note says so. That leave is a judgment, not an unfinished opening. 78 non-Wikipedia first sources were still not opened. Removed (0). Folded (0).
 [x] Pass 125 (2026-12-15) read the rest of the introduction, not only the first sentence, for every row whose pass 124 note said the lead does not name one origin: 24619 records, in one pass. 419 pages that are a company, a chain, a brand, a species, or another wrong subject were set to Unspecified score 2. 271 cuisine changes and 456 score changes in total, only where a later sentence names one cuisine in a tight frame (originated in, national dish of, typical of that cuisine) or confirms the stored cuisine. A broader label did not replace a stored regional label. A later sentence that names a different country did not replace the stored cuisine. No name line. Score 5 stayed 352. The local compiled file was opened for 77 rows. It is a list of dishes with ingredient lines, not a dish page, so those cuisine and score values stayed. Removed (0). Folded (0).
 [x] Pass 126 (2026-12-15) read the stored introduction for a name on every row that had no name line, except the one row a bulk pass must not edit: 30125 records, in one pass. 351 name lines were added, only where the introduction states the name's meaning, what it was named for, or that the origin is unknown, disputed, or not a single fact. A legend was not written as fact. A line was not added to repeat the stored cuisine. No cuisine change. No score change. Score 5 stayed 352. No alias. Rows already at score 2 were not given a name line. The local compiled file does not state a name. The http sources that are not Wikipedia were not opened. Removed (0). Folded (0).
+[x] Pass 127 (2026-12-15) opened the seven http first sources that are not Wikipedia and not the local file, in one pass. The Accademia page for ragù classico bolognese was opened. Spaghetti bolognese stays Italian, score 5. Sushipedia's aji page was opened. Aji sushi stays Japanese, score 4, and a name line was added. The Guardian page is a list of recipes, so Peking duck was set to Unspecified, score 4 to 2. One Lagos, Le Petit Dakar, and Kingston Kafe are restaurant menus, so those three rows were set to Unspecified, score 4 to 2. The Jordan Spirit page is about mansaf, not moutabel, so that row was set to Unspecified, score 4 to 2. No method and no quantity were copied. Removed (0). Folded (0).
 [x] Passes 110 and 111 are on origin/main, with this plan. They are not left only in a local clone.
 
-Pass 126 did not finish the library. It did not open the handful of http sources that are not Wikipedia and not the local file. Do not redo a row whose pass 126 note says no name line was added.
+Pass 127 did not finish the library. Section 7 is not signed off. Do not redo a row whose pass 127 note names the page that was opened. Do not promote a 4 to a 5 because an English page mentions a book that was not opened.
 
 
 5. WORK REMAINING
 
-Continue the existing file. Do not add dishes. "Keep going" means the next whole class, in one pass, not a repeat of pass 124, pass 125, or pass 126, and not slices of 80.
+Continue the existing file. Do not add dishes. "Keep going" means the next whole class, in one pass, not a repeat of pass 126 or pass 127, and not slices of 80.
 
-Pass 126 already read the introduction for a name on every row that had none, except the one row a bulk pass must not edit. Skip a row whose pass 126 note says no name line was added. Do not mass-upgrade Unspecified from a keyword. Do not mass-downgrade a real dish because a short lead omits the country. Do not auto-apply a regex as an etymology.
+Pass 127 opened the seven http first sources that earlier passes had left unopened. Do not describe them as unopened. Do not mass-upgrade Unspecified from a keyword. Do not mass-downgrade a real dish because a short lead omits the country. Do not auto-apply a regex as an etymology.
 
-Do not restart at spag-bol. The next class is the http first sources that are not Wikipedia and not the local file, in one pass. Open each page. Do not copy a method, a quantity, or an ingredient list into the note. Do not describe a page as opened until it is opened.
-
-The local compiled file is opened. Still unopened: the Accademia page, the Guardian piece, the sushi page, and the restaurant pages. Do not describe those as opened until they are opened. Do not copy ingredient lines out of the local file.
+Do not restart at spag-bol. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 is not signed off. The local compiled file is opened. It is not a dish page. Do not copy ingredient lines out of it.
 
 Wikipedia, one language at a time. Batch about 16 titles. Sleep about 0.45 seconds between batches. On HTTP 429, sleep at least as long as Retry-After, and longer if the same batch is rejected again. Unquote titles before quoting them again. User-Agent must contain ingre-integrity/1.0 and a contact URL, or Wikipedia will throttle the client to a handful of requests a minute. API: action=query&prop=extracts&exintro=1&explaintext=1&exchars=700&redirects=1&format=json. Save extracts outside the repo. Edit recipes.json only by loading and dumping it in Python. indent 2, ensure_ascii=False, one trailing newline, no double newline. Python 3.7+ json.dumps preserves key order. name_line is optional and is appended at the end of the record only when added. Do not reorder keys. Verify ids outside the slice are unchanged.
 
@@ -236,8 +236,8 @@ The cookable catalogue (client/src/data/recipes.json and catalogue/recipes.db) s
 
 Read this file. Open catalogue/recipe_library/recipes.json in Python. Confirm the counts in section 3 before editing. If they differ, trust the file and update this document's counts after the commit.
 
-The next pass is the http first sources that are not Wikipedia and not the local file, in one pass. Not 80 rows. Not another name-line pass. Do not redo pass 126. Do not start again at spag-bol. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, and the origin/main sha.
+The next pass is not a slice of 80, and not a repeat of pass 126 or pass 127. Those seven http sources are opened. Score 5 stays 352 unless an own-tradition source that was opened shows a real change. Section 7 is not signed off. Do not start again at spag-bol. Commit and push to origin main. Report the pass number, the commit, how many were checked, what changed, what was left, and the origin/main sha.
 
-If origin/main does not contain passes 118 through 126, push those commits first. Do not force-push. Do not upload recipes.json through the contents API.
+If origin/main does not contain passes 118 through 127, push those commits first. Do not force-push. Do not upload recipes.json through the contents API.
 
-Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 126 added a name line only where the introduction states one. It left the others empty on purpose. The http sources that are not Wikipedia are still unopened, except the local compiled file, which is not a dish page.
+Do not answer that the work is finished. Do not say that 32483 means every row has been judged. Pass 126 added a name line only where the introduction states one. Pass 127 opened the seven non-Wikipedia http sources that had been left unopened. The local compiled file is not a dish page.

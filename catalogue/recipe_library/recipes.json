@@ -89,7 +89,7 @@
       "gluten",
       "dairy"
     ],
-    "source_notes": "Restaurant plate of ragù with spaghetti. The deposited Accademia recipe (20 April 2023) uses beef, pancetta, soffritto, wine, tomato, optional milk, and no garlic, and it does not put the sauce on spaghetti. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.accademiaitalianadellacucina.it). It was not opened in this pass. Cuisine stays Italian. Score stays 5. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Italian. Score stays 5. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Italian. Score stays 5.",
+    "source_notes": "Restaurant plate of ragù with spaghetti. The deposited Accademia recipe (20 April 2023) uses beef, pancetta, soffritto, wine, tomato, optional milk, and no garlic, and it does not put the sauce on spaghetti. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.accademiaitalianadellacucina.it). It was not opened in this pass. Cuisine stays Italian. Score stays 5. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Italian. Score stays 5. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Italian. Score stays 5. Pass 127 (2026-12-15): Opened the Accademia Italiana della Cucina page for ragù classico bolognese. It is the academy's own page. Cuisine stays Italian. Score stays 5.",
     "from_scratch_notes": "Soffritto and ragù made from scratch; tomato paste is the pantry exception",
     "sources": [
       {
@@ -522,7 +522,7 @@
       "Peking roast duck"
     ],
     "description": "Crispy skin duck served with pancakes",
-    "cuisine": "Chinese",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [
       {
@@ -552,7 +552,7 @@
       "soy",
       "gluten"
     ],
-    "source_notes": "Duck served with pancakes, hoisin, spring onion, and cucumber, which is the restaurant plate. Yan-kit So uses those. Tim Hayward separates that plate from banquet Peking duck, where the skin is served first and plum sauce may replace hoisin. Folded in Peking roast duck (peking-roast-duck) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.theguardian.com). It was not opened in this pass. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Chinese. Score stays 4.",
+    "source_notes": "Duck served with pancakes, hoisin, spring onion, and cucumber, which is the restaurant plate. Yan-kit So uses those. Tim Hayward separates that plate from banquet Peking duck, where the skin is served first and plum sauce may replace hoisin. Folded in Peking roast duck (peking-roast-duck) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.theguardian.com). It was not opened in this pass. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Chinese. Score stays 4. Pass 127 (2026-12-15): Opened The Guardian, 20 best Chinese recipes: part 2. The page is a list. This dish is one item on it. Cuisine was Chinese. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "Duck roasted; pancakes can be made from scratch",
     "sources": [
       {
@@ -589,8 +589,8 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Peking roast duck."
       }
     ],
-    "authenticity_score": 4,
-    "authenticity_basis": "The Guardian: https://www.theguardian.com/lifeandstyle/2016/may/03/20-best-chinese-recipes-yan-kit-so-hunan-mr-peng The Guardian: https://www.theguardian.com/lifeandstyle/wordofmouth/2012/jan/17/how-to-make-peking-duck",
+    "authenticity_score": 2,
+    "authenticity_basis": "The Guardian, 20 best Chinese recipes: part 2, https://www.theguardian.com/lifeandstyle/2016/may/03/20-best-chinese-recipes-yan-kit-so-hunan-mr-peng. The opened page is a list of recipes, not this dish's own page. Score 2.",
     "name_line": "Named for Beijing, formerly romanised as Peking."
   },
   {
@@ -1524,10 +1524,11 @@
         "note": "Page states aji (unqualified) means maaji (Trachurus japonicus, Japanese horse mackerel). Standard format is nigiri: fillet over sushi rice, traditionally garnished with freshly grated ginger and finely sliced scallion (not wasabi, which is less effective for its oiliness). Soy sauce typically as nikiri. Nori not mentioned for standard aji nigiri (more for other formats). Catalogue included nori and wasabi as core; page disagrees on traditional garnish. No quantities."
       }
     ],
-    "source_notes": "Sushipedia supports aji as horse mackerel nigiri with rice, ginger, scallion; wasabi and nori not traditional for this. Catalogue had those as core. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.sushi-pedia.com). It was not opened in this pass. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Sushipedia supports aji as horse mackerel nigiri with rice, ginger, scallion; wasabi and nori not traditional for this. Catalogue had those as core. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.sushi-pedia.com). It was not opened in this pass. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Japanese. Score stays 4. Pass 127 (2026-12-15): Opened Sushipedia: What is Aji Sushi? The page is about this sushi. Cuisine stays Japanese. Score stays 4. A name line was added.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_nested.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Sushipedia: https://www.sushi-pedia.com/en/sushi/aji"
+    "authenticity_basis": "Sushipedia: https://www.sushi-pedia.com/en/sushi/aji",
+    "name_line": "Aji, used alone, means the horse mackerel called maaji."
   },
   {
     "id": "ajiaco",
@@ -1051210,7 +1051211,7 @@
     "name": "Ewa agonyin",
     "name_variations": [],
     "description": "Stewed beans. Listed on a public Nigerian menu, not a generated protein line.",
-    "cuisine": "Nigerian",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -1051230,10 +1051231,10 @@
         "note": "Public menu lists ewa agonyin."
       }
     ],
-    "source_notes": "Public menu lists ewa agonyin. Pass 123 (2026-12-15): The first source is not a Wikipedia page (onelagosrestaurant.com). It was not opened in this pass. Cuisine stays Nigerian. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Nigerian. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Nigerian. Score stays 4.",
+    "source_notes": "Public menu lists ewa agonyin. Pass 123 (2026-12-15): The first source is not a Wikipedia page (onelagosrestaurant.com). It was not opened in this pass. Cuisine stays Nigerian. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Nigerian. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Nigerian. Score stays 4. Pass 127 (2026-12-15): Opened One Lagos, Our Menus. The page is a restaurant menu. It lists the dish. Cuisine was Nigerian. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "One Lagos: https://onelagosrestaurant.com/our-menus/",
+    "authenticity_score": 2,
+    "authenticity_basis": "One Lagos, Our Menus, https://onelagosrestaurant.com/our-menus/. The opened page is a restaurant menu, not this dish's own page. Score 2.",
     "restaurant_score": 1,
     "restaurant_basis": "Public menu lists ewa agonyin. https://onelagosrestaurant.com/our-menus/"
   },
@@ -1051242,7 +1051243,7 @@
     "name": "Mafé",
     "name_variations": [],
     "description": "Peanut stew. The public carte lists beef mafé with rice. Not a fusion plate.",
-    "cuisine": "Senegalese",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -1051262,10 +1051263,10 @@
         "note": "Public menu lists mafé."
       }
     ],
-    "source_notes": "Public menu lists mafé. Pass 123 (2026-12-15): The first source is not a Wikipedia page (icioncuisine.com). It was not opened in this pass. Cuisine stays Senegalese. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Senegalese. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Senegalese. Score stays 4.",
+    "source_notes": "Public menu lists mafé. Pass 123 (2026-12-15): The first source is not a Wikipedia page (icioncuisine.com). It was not opened in this pass. Cuisine stays Senegalese. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Senegalese. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Senegalese. Score stays 4. Pass 127 (2026-12-15): Opened the menu of Le Petit Dakar. The page is a restaurant menu. It lists the dish and does not state an origin. Cuisine was Senegalese. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Le Petit Dakar: https://icioncuisine.com/restaurant/le-petit-dakar-30805/carte",
+    "authenticity_score": 2,
+    "authenticity_basis": "Le Petit Dakar menu, https://icioncuisine.com/restaurant/le-petit-dakar-30805/carte. The opened page is a restaurant menu. It lists the dish and does not state an origin. Score 2.",
     "restaurant_score": 1,
     "restaurant_basis": "Public menu lists mafé. https://icioncuisine.com/restaurant/le-petit-dakar-30805/carte"
   },
@@ -1051274,7 +1051275,7 @@
     "name": "Jerk pork",
     "name_variations": [],
     "description": "Pork cooked the same way as jerk chicken. Listed beside it on a public Jamaican menu.",
-    "cuisine": "Jamaican",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -1051294,10 +1051295,10 @@
         "note": "Public menu lists jerk pork."
       }
     ],
-    "source_notes": "Public menu lists jerk pork. Pass 123 (2026-12-15): The first source is not a Wikipedia page (kingstonkafe.com). It was not opened in this pass. Cuisine stays Jamaican. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Jamaican. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Jamaican. Score stays 4.",
+    "source_notes": "Public menu lists jerk pork. Pass 123 (2026-12-15): The first source is not a Wikipedia page (kingstonkafe.com). It was not opened in this pass. Cuisine stays Jamaican. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Jamaican. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Jamaican. Score stays 4. Pass 127 (2026-12-15): Opened Kingston Kafe's menu. The page is a restaurant menu. Cuisine was Jamaican. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Kingston Kafe: https://kingstonkafe.com/menu/",
+    "authenticity_score": 2,
+    "authenticity_basis": "Kingston Kafe menu, https://kingstonkafe.com/menu/. The opened page is a restaurant menu, not this dish's own page. Score 2.",
     "restaurant_score": 1,
     "restaurant_basis": "Public menu lists jerk pork. https://kingstonkafe.com/menu/"
   },
@@ -1051308,7 +1051309,7 @@
       "Mutabal"
     ],
     "description": "Smoked eggplant dip. A public Amman page names it next to hummus at Sufra.",
-    "cuisine": "Levantine",
+    "cuisine": "Unspecified",
     "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -1051328,10 +1051329,10 @@
         "note": "Public page names moutabel at Sufra."
       }
     ],
-    "source_notes": "Public page names moutabel at Sufra. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.jordan-spirit.com). It was not opened in this pass. Cuisine stays Levantine. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Levantine. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Levantine. Score stays 4.",
+    "source_notes": "Public page names moutabel at Sufra. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.jordan-spirit.com). It was not opened in this pass. Cuisine stays Levantine. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Levantine. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Levantine. Score stays 4. Pass 127 (2026-12-15): Opened Jordan Spirit, where to eat mansaf in Amman. The page is about mansaf, not this dish. Cuisine was Levantine. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Sufra, Amman: https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/",
+    "authenticity_score": 2,
+    "authenticity_basis": "Jordan Spirit, where to eat mansaf in Amman, https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/. The opened page is about mansaf, not this dish. Score 2.",
     "restaurant_score": 1,
     "restaurant_basis": "Public page names moutabel at Sufra. https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/"
   },
