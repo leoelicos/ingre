@@ -207446,7 +207446,7 @@
   {
     "id": "patxaran",
     "name": "Patxaran",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -207905,7 +207905,7 @@
   {
     "id": "civelle",
     "name": "Civelle",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213358,7 +213358,7 @@
   {
     "id": "txangurro",
     "name": "Txangurro",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214641,7 +214641,7 @@
   {
     "id": "morue-a-l-ajoarriero",
     "name": "Morue à l'ajoarriero",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214675,7 +214675,7 @@
   {
     "id": "agneau-en-chilindron",
     "name": "Agneau en chilindrón",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214692,7 +214692,7 @@
   {
     "id": "kokotxa",
     "name": "Kokotxa",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214711,7 +214711,7 @@
   {
     "id": "gilda-pintxo",
     "name": "Gilda (pintxo)",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -339654,7 +339654,7 @@
   {
     "id": "txakoli",
     "name": "Txakoli",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -392847,23 +392847,6 @@
       {
         "title": "Câpre",
         "url": "https://fr.wikipedia.org/wiki/C%C3%A2pre"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-de-la-rome-antique",
-    "name": "Cuisine de la Rome antique",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine de la Rome antique (culina, en latin) est une pièce d'habitation où était préparée l’alimentation et les repas dans l'antiquité romaine.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine de la Rome antique",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_de_la_Rome_antique"
       }
     ]
   },
@@ -477003,7 +476986,7 @@
   {
     "id": "pacharan",
     "name": "Pacharán",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -477156,7 +477139,7 @@
   {
     "id": "angula",
     "name": "Angula",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
