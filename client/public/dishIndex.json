@@ -135769,23 +135769,6 @@
     ]
   },
   {
-    "id": "blair-s-sauces-and-snacks",
-    "name": "Blair's Sauces and Snacks",
-    "cuisine": "American",
-    "category": "sauce",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Blair's Sauces and Snacks is an American snack company founded in 1989, most famous for their Death Sauce line of hot sauces, known for their extreme range in Scoville heat ratings.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Blair's Sauces and Snacks",
-        "url": "https://en.wikipedia.org/wiki/Blair%27s_Sauces_and_Snacks"
-      }
-    ]
-  },
-  {
     "id": "reggae-reggae-sauce",
     "name": "Reggae Reggae Sauce",
     "cuisine": "Unspecified",
@@ -207236,7 +207219,7 @@
   {
     "id": "cassave",
     "name": "Cassave",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -210088,7 +210071,7 @@
   {
     "id": "lonzu",
     "name": "Lonzu",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -210292,7 +210275,7 @@
   {
     "id": "prisuttu",
     "name": "Prisuttu",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -210634,7 +210617,7 @@
   {
     "id": "manioc-en-guyane",
     "name": "Manioc en Guyane",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -212436,7 +212419,7 @@
   {
     "id": "cachiri",
     "name": "Cachiri",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213426,7 +213409,7 @@
   {
     "id": "pulenda",
     "name": "Pulenda",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214314,7 +214297,7 @@
   {
     "id": "couac-semoule",
     "name": "Couac (semoule)",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -216884,7 +216867,7 @@
   {
     "id": "miel-de-corse",
     "name": "Miel de Corse",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -218919,7 +218902,7 @@
   {
     "id": "farine-de-chataigne-corse",
     "name": "Farine de châtaigne corse",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -219480,7 +219463,7 @@
   {
     "id": "coppa-de-corse",
     "name": "Coppa de Corse",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -219718,7 +219701,7 @@
   {
     "id": "kalawanng",
     "name": "Kalawanng",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -219803,7 +219786,7 @@
   {
     "id": "fricassee-d-iguane",
     "name": "Fricassée d'iguane",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -220075,7 +220058,7 @@
   {
     "id": "dokonon",
     "name": "Dokonon",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -220092,7 +220075,7 @@
   {
     "id": "punch-comou",
     "name": "Punch comou",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -220109,7 +220092,7 @@
   {
     "id": "salade-de-couac",
     "name": "Salade de couac",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -220912,7 +220895,7 @@
   {
     "id": "gateau-cramanioc",
     "name": "Gâteau cramanioc",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -220997,7 +220980,7 @@
   {
     "id": "gratin-de-couac",
     "name": "Gratin de couac",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -221014,7 +220997,7 @@
   {
     "id": "pimentade",
     "name": "Pimentade",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -221065,7 +221048,7 @@
   {
     "id": "crabio",
     "name": "Crabio",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -221082,7 +221065,7 @@
   {
     "id": "sispa",
     "name": "Sispa",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -221099,7 +221082,7 @@
   {
     "id": "galette-guyanaise",
     "name": "Galette guyanaise",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -221761,7 +221744,7 @@
   {
     "id": "frappe-beignet-corse",
     "name": "Frappe (beignet corse)",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -221897,7 +221880,7 @@
   {
     "id": "byala-plat",
     "name": "Byala (plat)",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -223206,7 +223189,7 @@
   {
     "id": "cedrat-de-corse",
     "name": "Cédrat de Corse",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -352258,7 +352241,7 @@
   {
     "id": "poutine-a-trou",
     "name": "Poutine à trou",
-    "cuisine": "Canadian",
+    "cuisine": "Acadian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -354999,7 +354982,7 @@
   {
     "id": "mirrauste",
     "name": "Mirrauste",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -366860,7 +366843,7 @@
   {
     "id": "coviglia",
     "name": "Coviglia",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -390211,7 +390194,7 @@
   {
     "id": "salaison-et-charcuterie-de-cochon-corse",
     "name": "Salaison et charcuterie de cochon corse",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -391298,7 +391281,7 @@
   {
     "id": "soupe-au-lait-d-automne",
     "name": "Soupe au lait d'automne",
-    "cuisine": "French",
+    "cuisine": "Bavarian",
     "category": "soup",
     "score": 4,
     "nameLine": "",
@@ -396261,7 +396244,7 @@
   {
     "id": "umibudo",
     "name": "Umibudō",
-    "cuisine": "Japanese",
+    "cuisine": "Okinawan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "Literally sea grapes.",
@@ -408865,7 +408848,7 @@
   {
     "id": "insalata-di-rinforzo",
     "name": "Insalata di rinforzo",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -408882,7 +408865,7 @@
   {
     "id": "ciliegia-arecca",
     "name": "Ciliegia Arecca",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -408967,7 +408950,7 @@
   {
     "id": "pisto-napoletano",
     "name": "Pisto napoletano",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -418878,7 +418861,7 @@
   {
     "id": "schkedei-marak",
     "name": "Schkedei marak",
-    "cuisine": "German",
+    "cuisine": "Jewish",
     "category": "soup",
     "score": 4,
     "nameLine": "",
@@ -433612,7 +433595,7 @@
   {
     "id": "leche-rizada",
     "name": "Leche rizada",
-    "cuisine": "Spanish",
+    "cuisine": "Andalusian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -433629,7 +433612,7 @@
   {
     "id": "melindre",
     "name": "Melindre",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",

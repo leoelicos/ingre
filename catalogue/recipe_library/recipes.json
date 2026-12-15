@@ -133644,10 +133644,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Kugel (gastronomia) (kugel-gastronomia): the same dish under another language's title. Pass 123 (2026-12-15): Opened Wikipedia: Kugel. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kugel. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kugel. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kugel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1639621 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1639621 cuisine states Ashkenazi Jewish cuisine, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1639621 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Jewish. Cuisine stays Jewish. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Jewish cuisine dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Kugel (gastronomia) (kugel-gastronomia): the same dish under another language's title. Pass 123 (2026-12-15): Opened Wikipedia: Kugel. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kugel. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kugel. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kugel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1639621 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1639621 cuisine states Ashkenazi Jewish cuisine, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1639621 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Jewish. Cuisine stays Jewish. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on es.wikipedia.org states Jewish. Cuisine stays Jewish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kugel, https://en.wikipedia.org/wiki/Kugel"
+    "authenticity_basis": "Wikipedia category on es.wikipedia.org states Jewish. https://en.wikipedia.org/wiki/Kugel. Score 4."
   },
   {
     "id": "latkes",
@@ -234792,10 +234792,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of poppy seed pastries and dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of poppy seed pastries and dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Xacuti, https://en.wikipedia.org/wiki/Xacuti. The dish's own page names Indian as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'poppy seed pastries and' is not what the page states; set to Indian from the page. Rechecked 2026-12-05. Wikipedia: Xacuti, https://en.wikipedia.org/wiki/Xacuti. The dish's own page calls it a curry prepared in Goa, India. Pass 123 (2026-12-15): Opened Wikipedia: Xacuti. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Xacuti. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Xacuti. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Xacuti. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q8042825 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q8042825 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q8042825 description also states Goan, which was not applied. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q8042825 part of or subclass does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of poppy seed pastries and dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Xacuti, https://en.wikipedia.org/wiki/Xacuti. The dish's own page names Indian as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'poppy seed pastries and' is not what the page states; set to Indian from the page. Rechecked 2026-12-05. Wikipedia: Xacuti, https://en.wikipedia.org/wiki/Xacuti. The dish's own page calls it a curry prepared in Goa, India. Pass 123 (2026-12-15): Opened Wikipedia: Xacuti. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Xacuti. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Xacuti. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Xacuti. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q8042825 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q8042825 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q8042825 description also states Goan, which was not applied. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q8042825 part of or subclass does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on es.wikipedia.org states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Xacuti, https://en.wikipedia.org/wiki/Xacuti. The dish's own page calls it a curry prepared in Goa, India."
+    "authenticity_basis": "Wikipedia category on es.wikipedia.org states Indian. https://en.wikipedia.org/wiki/Xacuti. Score 4."
   },
   {
     "id": "fried-brain-sandwich",
@@ -343261,7 +343261,7 @@
     "name": "Blair's Sauces and Snacks",
     "name_variations": [],
     "description": "Blair's Sauces and Snacks is an American snack company founded in 1989, most famous for their Death Sauce line of hot sauces, known for their extreme range in Scoville heat ratings.",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "sauce",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -343281,10 +343281,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sauces. Pass 123 (2026-12-15): Opened Wikipedia: Blair's Sauces and Snacks. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Blair's Sauces and Snacks. The lead names American. Cuisine was Unspecified. Set to American. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Blair's Sauces and Snacks. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4924023 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4924023 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4924023 description is not a statement of one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4924023 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Sauces. Pass 123 (2026-12-15): Opened Wikipedia: Blair's Sauces and Snacks. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Blair's Sauces and Snacks. The lead names American. Cuisine was Unspecified. Set to American. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Blair's Sauces and Snacks. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4924023 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4924023 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4924023 description is not a statement of one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4924023 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4. Pass 147 (2026-12-15): The opened page is a business, not a dish. Cuisine was American, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Blair's Sauces and Snacks, https://en.wikipedia.org/wiki/Blair's_Sauces_and_Snacks. The lead names American. Score 4."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikipedia: Blair's Sauces and Snacks, https://en.wikipedia.org/wiki/Blair%27s_Sauces_and_Snacks. The opened page is a business, not a dish. Score 2."
   },
   {
     "id": "reggae-reggae-sauce",
@@ -456474,10 +456474,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Vada (food), https://en.wikipedia.org/wiki/Vada_(food). The dish's own page calls vada a category of savoury fried snacks native to India. Folded in Vadai (vadai) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): Opened Wikipedia: Vada (food). The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vada (food). The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vada (food). The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vada (food). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2723131 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2723131 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2723131 description is not a statement of one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2723131 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Vada (food), https://en.wikipedia.org/wiki/Vada_(food). The dish's own page calls vada a category of savoury fried snacks native to India. Folded in Vadai (vadai) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): Opened Wikipedia: Vada (food). The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vada (food). The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vada (food). The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vada (food). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2723131 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2723131 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2723131 description is not a statement of one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2723131 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on es.wikipedia.org states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vada (food), https://en.wikipedia.org/wiki/Vada_(food). The dish's own page calls vada a category of savoury fried snacks native to India."
+    "authenticity_basis": "Wikipedia category on es.wikipedia.org states Indian. https://en.wikipedia.org/wiki/Vada_(food). Score 4."
   },
   {
     "id": "sofrito-stew",
@@ -501601,7 +501601,7 @@
     "name": "Cassave",
     "name_variations": [],
     "description": "La cassave (casabe en espagnol) est une galette à base de farine de manioc et pourrait être la plus ancienne façon de consommer le manioc. Cette galette réalisée à partir du couac, permet de stocker aisément des aliments et d'en disposer en cas de pénurie.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -501621,10 +501621,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Cassave. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cassave. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cassave. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cassave. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cassave. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2941214 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2941214 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2941214 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2941214 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2941214 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Cassave. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cassave. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cassave. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cassave. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cassave. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2941214 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2941214 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2941214 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2941214 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2941214 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cassave, https://fr.wikipedia.org/wiki/Cassave"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Cassave. Score 4."
   },
   {
     "id": "tourteau-fromage",
@@ -506866,7 +506866,7 @@
     "name": "Lonzu",
     "name_variations": [],
     "description": "Lonzu (lonzi au pluriel) est l'appellation d'un filet maigre conservé par salaison, séchage et fumage issu d'un cochon, transformé en Corse.",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -506886,10 +506886,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Lonzu. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lonzu. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lonzu. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lonzu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Lonzu. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q427734 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q427734 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q427734 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q427734 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Lonzu. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lonzu. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lonzu. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lonzu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Lonzu. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q427734 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q427734 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q427734 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q427734 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lonzu, https://fr.wikipedia.org/wiki/Lonzu"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Lonzu. Score 4."
   },
   {
     "id": "gervais-entreprise",
@@ -507226,7 +507226,7 @@
     "name": "Prisuttu",
     "name_variations": [],
     "description": "Prisuttu est l'appellation en langue corse d'un jambon cru, salé, séché et affiné en Corse à partir d'un cochon de race locale élevé en Corse.",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -507246,10 +507246,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Prisuttu. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Prisuttu. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Prisuttu. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Prisuttu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Prisuttu. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3404227 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3404227 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3404227 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3404227 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Prisuttu. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Prisuttu. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Prisuttu. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Prisuttu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Prisuttu. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3404227 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3404227 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3404227 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3404227 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Prisuttu, https://fr.wikipedia.org/wiki/Prisuttu"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Prisuttu. Score 4."
   },
   {
     "id": "boulet-de-metz",
@@ -507858,7 +507858,7 @@
     "name": "Manioc en Guyane",
     "name_variations": [],
     "description": "En Guyane, le manioc a longtemps constitué la base de l'alimentation, et cela est encore vrai dans les zones rurales (communautés amérindiennes, marronnes, créoles) reposant sur les productions de l'abattis. On le trouve dans les marchés sous forme de tubercules pour les variétés douces appelées ici en créole puis français kranmannyòk (cramanioc), et sous forme transformée (couac, cassave, sispa, tapioca, crabio, « pains de pulpe de manioc ») pour les variétés amères.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -507878,10 +507878,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Manioc en Guyane. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3285956 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3285956 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3285956 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3285956 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Manioc en Guyane. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Manioc en Guyane. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3285956 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3285956 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3285956 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3285956 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Manioc en Guyane, https://fr.wikipedia.org/wiki/Manioc_en_Guyane"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Manioc_en_Guyane. Score 4."
   },
   {
     "id": "merlu-koxkera",
@@ -511071,7 +511071,7 @@
     "name": "Cachiri",
     "name_variations": [],
     "description": "Le cachiri est une bière traditionnelle peu alcoolisée produite par les Wayãpi et les Wayanas à partir de pâte de manioc. Il en existe plusieurs recettes. Certaines utilisent la pâte de manioc détoxifiée, d'autres des cassaves volontairement trop cuites. La préparation du cachiri est généralement confiée aux femmes qui le produisent en mâchant le manioc puis en recrachant dans un jarre où cette préparation fermente. Plus un cachiri est ancien, plus il se charge en alcool...",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -511091,10 +511091,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Cachiri. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cachiri. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cachiri. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cachiri. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cachiri. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2932531 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2932531 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2932531 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2932531 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Cachiri. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cachiri. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cachiri. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cachiri. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cachiri. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2932531 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2932531 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2932531 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2932531 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cachiri, https://fr.wikipedia.org/wiki/Cachiri"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Cachiri. Score 4."
   },
   {
     "id": "financier-patisserie",
@@ -512822,7 +512822,7 @@
     "name": "Pulenda",
     "name_variations": [],
     "description": "La pulenda est un pain corse constitué de farine de châtaigne, d’eau et de sel. Elle se présente sous une forme de boule ou de galette molle de couleur marron, saupoudrée de farine de châtaigne. Ce pain entre dans la composition de repas communément appelés pulenda.",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -512842,10 +512842,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Pulenda. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pulenda. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pulenda. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pulenda. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Pulenda. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3410739 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3410739 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3410739 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3410739 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Pulenda. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pulenda. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pulenda. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pulenda. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Pulenda. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3410739 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3410739 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3410739 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3410739 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pulenda, https://fr.wikipedia.org/wiki/Pulenda"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Pulenda. Score 4."
   },
   {
     "id": "lait-frit",
@@ -514425,7 +514425,7 @@
     "name": "Couac (semoule)",
     "name_variations": [],
     "description": "Le couac (kwak en créole guyanais et farinha de mandioca en portugais), est une semoule à base de racine de manioc épluchée, macérée dans de l’eau, râpée et égouttée afin d’éliminer l'acide cyanhydrique. Le couac est très apprécié par les habitants du Brésil et des Guyanes (Suriname, Guyana et Guyane). En Afrique de l'Ouest, il correspond au Gari.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -514445,10 +514445,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Couac (semoule). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Couac (semoule). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Couac (semoule). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Couac (semoule). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Couac (semoule). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2998646 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2998646 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2998646 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2998646 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2998646 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Couac (semoule). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Couac (semoule). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Couac (semoule). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Couac (semoule). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Couac (semoule). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2998646 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2998646 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2998646 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2998646 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2998646 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Couac (semoule), https://fr.wikipedia.org/wiki/Couac_(semoule)"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Couac_(semoule). Score 4."
   },
   {
     "id": "pormonaise",
@@ -519066,7 +519066,7 @@
     "name": "Miel de Corse",
     "name_variations": [],
     "description": "Le miel de Corse ou mele di Corsica en langue corse : est un miel produit en Corse. Cette appellation d'origine est préservée via une appellation d'origine protégée (AOP) depuis 1998.",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -519086,10 +519086,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Miel de Corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Miel de Corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Miel de Corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Miel de Corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Miel de Corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3312774 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3312774 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3312774 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3312774 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Miel de Corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Miel de Corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Miel de Corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Miel de Corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Miel de Corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3312774 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3312774 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3312774 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3312774 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Miel de Corse, https://fr.wikipedia.org/wiki/Miel_de_Corse"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Miel_de_Corse. Score 4."
   },
   {
     "id": "lentille-de-cilaos",
@@ -522729,7 +522729,7 @@
     "name": "Farine de châtaigne corse",
     "name_variations": [],
     "description": "La farine de châtaigne corse est protégée depuis 2006 par une appellation d’origine contrôlée (AOC), et depuis 2010 par une appellation d'origine protégée (AOP) au niveau de l'Union européenne. Après avoir été un des produits agricoles qui permit de lutter efficacement contre les disettes et la malnutrition, cette farine de châtaigne resta un mets paysan jusque dans les années 1900. Elle était consommée quotidiennement sous forme de bouillies, de crêpes ou de pain....",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -522749,10 +522749,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Farine de châtaigne corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q18400285 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q18400285 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q18400285 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q18400285 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q18400285 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Farine de châtaigne corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Farine de châtaigne corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q18400285 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q18400285 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q18400285 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q18400285 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q18400285 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Farine de châtaigne corse, https://fr.wikipedia.org/wiki/Farine_de_ch%C3%A2taigne_corse"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Farine_de_ch%C3%A2taigne_corse. Score 4."
   },
   {
     "id": "petit-epeautre-de-haute-provence",
@@ -523719,7 +523719,7 @@
     "name": "Coppa de Corse",
     "name_variations": [],
     "description": "La coppa de Corse est une coppa d'origine corse élaborée à partir d'échine de porc désossée, salée, séchée et affinée. Elle se consomme crue.",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -523739,10 +523739,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Coppa de Corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coppa de Corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coppa de Corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coppa de Corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coppa de Corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q21007645 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q21007645 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q21007645 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q21007645 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q21007645 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Coppa de Corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coppa de Corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coppa de Corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coppa de Corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Coppa de Corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q21007645 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q21007645 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q21007645 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q21007645 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q21007645 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coppa de Corse, https://fr.wikipedia.org/wiki/Coppa_de_Corse"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Coppa_de_Corse. Score 4."
   },
   {
     "id": "tordu-du-gers",
@@ -524139,7 +524139,7 @@
     "name": "Kalawanng",
     "name_variations": [],
     "description": "Le kalawanng est un mets typiquement créole originaire de la Guyane. Considérée comme une entrée, elle est aussi consommée comme dessert salé. Les mangues sont parfois remplacées par des papayes vertes. Cette salade de mangues vertes est souvent préparée à la période où celles-ci sont abondantes.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -524159,10 +524159,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Kalawanng. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kalawanng. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kalawanng. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kalawanng. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Kalawanng. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q48746715 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q48746715 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q48746715 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Kalawanng. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kalawanng. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kalawanng. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kalawanng. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Kalawanng. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q48746715 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q48746715 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q48746715 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kalawanng, https://fr.wikipedia.org/wiki/Kalawanng"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Kalawanng. Score 4."
   },
   {
     "id": "casse-museau",
@@ -524289,7 +524289,7 @@
     "name": "Fricassée d'iguane",
     "name_variations": [],
     "description": "La fricassée d'iguane est un plat traditionnel de la Guyane. Il existe une variante avec de la viande de lézard.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -524309,10 +524309,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Fricassée d'iguane. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q24929796 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q24929796 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q24929796 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fricassée d'iguane. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Fricassée d'iguane. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q24929796 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q24929796 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q24929796 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fricassée d'iguane, https://fr.wikipedia.org/wiki/Fricass%C3%A9e_d%27iguane"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Fricass%C3%A9e_d%27iguane. Score 4."
   },
   {
     "id": "corniotte",
@@ -524769,7 +524769,7 @@
     "name": "Dokonon",
     "name_variations": [],
     "description": "Le dokonon ou doucoune est une boulette à base de patate douce consommée, comme dessert, dans les départements français des Caraïbes, dans certaines îles des Antilles et pays d'Amérique du sud.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -524789,17 +524789,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Dokonon. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Dokonon. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Dokonon. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Dokonon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Dokonon. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5311505 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5311505 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5311505 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5311505 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5311505 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Dokonon. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Dokonon. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Dokonon. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Dokonon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Dokonon. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5311505 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5311505 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5311505 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5311505 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5311505 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Dokonon, https://fr.wikipedia.org/wiki/Dokonon"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Dokonon. Score 4."
   },
   {
     "id": "punch-comou",
     "name": "Punch comou",
     "name_variations": [],
     "description": "Le punch comou est un cocktail alcoolisé à base de rhum et de pâte de comou typiquement guyanais. Les ingrédients de base restent le rhum (de préférence à 50 %) et la pâte des graines de comou. Certaines recettes y introduisent du gingembre, de la vanille, du lait concentré, du sucre de canne, de la muscade en poudre ou du citron.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -524819,17 +524819,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Punch comou. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Punch comou. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Punch comou. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Punch comou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Punch comou. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q28494125 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q28494125 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q28494125 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q28494125 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Punch comou. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Punch comou. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Punch comou. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Punch comou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Punch comou. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q28494125 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q28494125 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q28494125 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q28494125 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Punch comou, https://fr.wikipedia.org/wiki/Punch_comou"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Punch_comou. Score 4."
   },
   {
     "id": "salade-de-couac",
     "name": "Salade de couac",
     "name_variations": [],
     "description": "La salade de couac (salad kwak en créole guyanais) est un mets typiquement créole de la Guyane. Cette salade est à base de farine de manioc (couac) et peut être mélangée avec toutes sortes d'ingrédients. Elle est généralement accompagnée avec du vin rouge ou du rhum. Une version végane est aussi très réputée.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -524849,10 +524849,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Salade de couac. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Salade de couac. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Salade de couac. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Salade de couac. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Salade de couac. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q28494129 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q28494129 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q28494129 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q28494129 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Salade de couac. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Salade de couac. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Salade de couac. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Salade de couac. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Salade de couac. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q28494129 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q28494129 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q28494129 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q28494129 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Salade de couac, https://fr.wikipedia.org/wiki/Salade_de_couac"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Salade_de_couac. Score 4."
   },
   {
     "id": "ripaille-aoc",
@@ -526250,7 +526250,7 @@
     "name": "Gâteau cramanioc",
     "name_variations": [],
     "description": "Le gâteau cramanioc, en guyanais Gato kranmannyòk, littéralement « gâteau au manioc », est un gâteau créole typique de la Guyane, qui est principalement composée de manioc (appelé cramanioc en français guyanais). Il s'agit d'un pudding au manioc qui est plus communément désigné comme un gâteau.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -526270,10 +526270,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gâteau cramanioc. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q60848241 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q60848241 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q60848241 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q60848241 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gâteau cramanioc. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gâteau cramanioc. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q60848241 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q60848241 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q60848241 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q60848241 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gâteau cramanioc, https://fr.wikipedia.org/wiki/G%C3%A2teau_cramanioc"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/G%C3%A2teau_cramanioc. Score 4."
   },
   {
     "id": "satonnay-aux-fleurs",
@@ -526401,7 +526401,7 @@
     "name": "Gratin de couac",
     "name_variations": [],
     "description": "Le gratin de couac est un mets créole typique de la Guyane. Ce gratin peut être accompagné par n'importe quelle viande. La variante la plus connue de ce plat est le gratin de couac aux crevettes.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -526421,17 +526421,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gratin de couac. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gratin de couac. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gratin de couac. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gratin de couac. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gratin de couac. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65158428 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65158428 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65158428 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Gratin de couac. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gratin de couac. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gratin de couac. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gratin de couac. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Gratin de couac. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65158428 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65158428 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65158428 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gratin de couac, https://fr.wikipedia.org/wiki/Gratin_de_couac"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Gratin_de_couac. Score 4."
   },
   {
     "id": "pimentade",
     "name": "Pimentade",
     "name_variations": [],
     "description": "La pimentade est un mets créole typique de la cuisine guyanaise. Il s'agit d'un court-bouillon généralement à base de poisson et parfois de viande, accompagné d'une sauce tomate et de piment. Elle peut être préparée avec n'importe quel poisson ou viande et est accompagnée de riz blanc ou de couac.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -526451,10 +526451,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Pimentade. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pimentade. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pimentade. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pimentade. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Pimentade. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65158424 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65158424 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65158424 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65158424 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Pimentade. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pimentade. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pimentade. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pimentade. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Pimentade. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65158424 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65158424 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65158424 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65158424 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pimentade, https://fr.wikipedia.org/wiki/Pimentade"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Pimentade. Score 4."
   },
   {
     "id": "mauricette-alsace",
@@ -526551,7 +526551,7 @@
     "name": "Crabio",
     "name_variations": [],
     "description": "Le crabio (krabyo en guyanais) est le jus du manioc préalablement détoxifié par cuisson et qui est ensuite préparé avec du poisson mélangé avec du crabe et sa graisse. Ce mélange donne une coloration gris foncé en fonction de la graisse de crabe rajoutée, d'où le nom crabio (Kuasapo en Kalina). C'est un plat très prisé en Guyane, surtout par les amérindiens Kalina surtout en saison de crabe. À ne pas confondre avec les jus de manioc bouilli ou fermenté souvent vendu sur...",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -526571,17 +526571,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Crabio. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Crabio. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Crabio. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Crabio. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Crabio. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65145685 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65145685 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65145685 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Crabio. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Crabio. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Crabio. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Crabio. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Crabio. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65145685 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65145685 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65145685 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Crabio, https://fr.wikipedia.org/wiki/Crabio"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Crabio. Score 4."
   },
   {
     "id": "sispa",
     "name": "Sispa",
     "name_variations": [],
     "description": "Le sispa est une petite galette typique de la cuisine amérindiennne d’Amazonie, d'environ 5 cm de diamètre .",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -526601,17 +526601,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Sispa. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sispa. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sispa. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sispa. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sispa. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65145678 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65145678 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65145678 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65145678 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q65145678 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Sispa. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sispa. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sispa. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sispa. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Sispa. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65145678 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65145678 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65145678 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65145678 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q65145678 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sispa, https://fr.wikipedia.org/wiki/Sispa"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Sispa. Score 4."
   },
   {
     "id": "galette-guyanaise",
     "name": "Galette guyanaise",
     "name_variations": [],
     "description": "La galette guyanaise (communément appelée galette créole) est une pâtisserie traditionnelle de la cuisine guyanaise. Il s'agit d'une variante créole guyanaise de la galette des rois qui est consommée comme dessert entre l'Épiphanie et toute la période carnavalesque en Guyane.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -526631,10 +526631,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Galette guyanaise. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Galette guyanaise. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Galette guyanaise. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Galette guyanaise. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Galette guyanaise. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65145672 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65145672 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65145672 description also states Creole, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65145672 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Galette guyanaise. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Galette guyanaise. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Galette guyanaise. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Galette guyanaise. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Galette guyanaise. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65145672 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65145672 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65145672 description also states Creole, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65145672 fr description does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Galette guyanaise, https://fr.wikipedia.org/wiki/Galette_guyanaise"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Galette_guyanaise. Score 4."
   },
   {
     "id": "maison-le-roux",
@@ -527855,7 +527855,7 @@
     "name": "Frappe (beignet corse)",
     "name_variations": [],
     "description": "Les frappes (en corse : frappi au singulier, frappa au pluriel) sont des pâtisseries corses. Il s’agit de beignets sucrés qui constituent la pâtisserie de rigueur que l’on consomme dans beaucoup de circonstances : baptêmes, mariages, fêtes politiques et d’une manière générale chaque fois qu’un événement heureux se fête avec un grand nombre de participants. Elles sont alors fabriquées en grande quantité et servies après les charcuteries, accompagnées de vin. Elles sont...",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -527875,10 +527875,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Frappe (beignet corse). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65433497 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65433497 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65433497 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65433497 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q65433497 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Frappe (beignet corse). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Frappe (beignet corse). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q65433497 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q65433497 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q65433497 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q65433497 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q65433497 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Frappe (beignet corse), https://fr.wikipedia.org/wiki/Frappe_(beignet_corse)"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Frappe_(beignet_corse). Score 4."
   },
   {
     "id": "lapin-chasseur-cuisine",
@@ -528095,7 +528095,7 @@
     "name": "Byala (plat)",
     "name_variations": [],
     "description": "Le byala est une spécialité de la commune de Sinnamary, à base d’épinards, de crevettes, de poisson boucané, de poivron vert et de lait de coco. Il s’agit d’un mets traditionnel de la cuisine guyanaise.",
-    "cuisine": "French",
+    "cuisine": "Guyanese",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -528115,10 +528115,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Byala (plat). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Byala (plat). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Byala (plat). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Byala (plat). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Byala (plat). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q109017738 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q109017738 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q109017738 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q109017738 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Byala (plat). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Byala (plat). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Byala (plat). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Byala (plat). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Byala (plat). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q109017738 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q109017738 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q109017738 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q109017738 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Guyanese. Cuisine was French, now Guyanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Byala (plat), https://fr.wikipedia.org/wiki/Byala_(plat)"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Guyanese. https://fr.wikipedia.org/wiki/Byala_(plat). Score 4."
   },
   {
     "id": "l-estival-marque-fromagere",
@@ -530497,7 +530497,7 @@
     "name": "Cédrat de Corse",
     "name_variations": [],
     "description": "Le cédrat de Corse (Citrus medica L var. Corsican) est le cultivar de cédrat le plus répandu en Corse, à qui il doit son nom. C'est un cédrat doux qui connaît son apogée au XIXe siècle ; la production du cédrat de Corse est alors la plus importante production de cédrat au monde. Elle est aussi la production agrumicole principale comparée aux autres citrus (oranges et citrons) du verger traditionnel corse. Cette production prospère à l'exportation devient anecdotique au...",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -530517,10 +530517,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cédrat de Corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5173169 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5173169 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5173169 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5173169 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cédrat de Corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Cédrat de Corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5173169 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5173169 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5173169 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5173169 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cédrat de Corse, https://fr.wikipedia.org/wiki/C%C3%A9drat_de_Corse"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/C%C3%A9drat_de_Corse. Score 4."
   },
   {
     "id": "truite-meuniere",
@@ -777417,7 +777417,7 @@
     "name": "Poutine à trou",
     "name_variations": [],
     "description": "La poutine à trou est un dessert traditionnel acadien qui se présente sous la forme d'une pâte farcie de petits raisins secs, de bleuets ou de canneberges et de morceaux de pommes. Ces petites pâtisseries sont servies nappées d'une sauce caramel à base de cassonade.",
-    "cuisine": "Canadian",
+    "cuisine": "Acadian",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -777437,10 +777437,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Dessert. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine French matched the language of the cited page, not what it says. French Wikipedia: Poutine à trou, https://fr.wikipedia.org/wiki/Poutine_%C3%A0_trou names Canadian in its first sentence; cuisine set to Canadian. Audited 2026-12-05 (pass 43b audit): the cuisine Canadian set by sweep 15d2d93 is confirmed from the lead (before the sweep: French, score 4). Note: page calls it a traditional Acadian dessert; Canadian kept as the country of Acadian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Poutine à trou. The lead was read. Cuisine stays Canadian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Poutine à trou. The lead does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Poutine à trou. The rest of the introduction does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Poutine à trou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Canadian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Poutine à trou. No tight frame naming one cuisine was applied. Cuisine stays Canadian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q48756009 states no country of origin. Cuisine stays Canadian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q48756009 states no cuisine. Cuisine stays Canadian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q48756009 description does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q48756009 fr description does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q48756009 part of or subclass does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Canadian. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Dessert. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine French matched the language of the cited page, not what it says. French Wikipedia: Poutine à trou, https://fr.wikipedia.org/wiki/Poutine_%C3%A0_trou names Canadian in its first sentence; cuisine set to Canadian. Audited 2026-12-05 (pass 43b audit): the cuisine Canadian set by sweep 15d2d93 is confirmed from the lead (before the sweep: French, score 4). Note: page calls it a traditional Acadian dessert; Canadian kept as the country of Acadian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Poutine à trou. The lead was read. Cuisine stays Canadian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Poutine à trou. The lead does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Poutine à trou. The rest of the introduction does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Poutine à trou. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Canadian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Poutine à trou. No tight frame naming one cuisine was applied. Cuisine stays Canadian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q48756009 states no country of origin. Cuisine stays Canadian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q48756009 states no cuisine. Cuisine stays Canadian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q48756009 description does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q48756009 fr description does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q48756009 part of or subclass does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Acadian. Cuisine was Canadian, now Acadian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "French Wikipedia: Poutine à trou, https://fr.wikipedia.org/wiki/Poutine_%C3%A0_trou. The dish's own page; its lead, re-read 2026-12-05, names Canadian as the only cuisine or country of origin, so the score is 4."
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Acadian. https://fr.wikipedia.org/wiki/Poutine_%C3%A0_trou. Score 4."
   },
   {
     "id": "benedictin-gateau",
@@ -782431,7 +782431,7 @@
     "name": "Mirrauste",
     "name_variations": [],
     "description": "El mirrauste o mirraustre (del catalán mig raust, ‘medio rostido’) es una salsa para guisar carnes compuesta de almendras dulces majadas, miga de pan desmenuzada y mojada en caldo de la olla, azúcar y canela.​​​ El mirraustre es una receta propia de la España renacentista. La literatura de la época menciona el mirrauste de peras y manzanas, citado como plato que gustaba al Rey Felipe III. Una de las recetas más mencionadas es la preparación de palominos. En la actualidad...",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -782451,10 +782451,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Mirrauste. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mirrauste. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mirrauste. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mirrauste. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Mirrauste. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6018276 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6018276 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6018276 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Mirrauste. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mirrauste. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mirrauste. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mirrauste. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Mirrauste. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6018276 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6018276 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6018276 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on es.wikipedia.org states Catalan. Cuisine was Spanish, now Catalan. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mirrauste, https://es.wikipedia.org/wiki/Mirrauste"
+    "authenticity_basis": "Wikipedia category on es.wikipedia.org states Catalan. https://es.wikipedia.org/wiki/Mirrauste. Score 4."
   },
   {
     "id": "pimiento-choricero",
@@ -805677,7 +805677,7 @@
     "name": "Coviglia",
     "name_variations": [],
     "description": "La coviglia è un gelato semifreddo di produzione artigianale tipico della pasticceria tradizionale napoletana. È descritta da Matilde Serao nel libro Paese di Cuccugna ed è in qualche modo accostabile alla pànera alla genovese. Il suo nome sembra di derivazione spagnola e indicava il recipiente destinato a contenerla.",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -805697,10 +805697,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Dolci. Pass 123 (2026-12-15): Opened Wikipedia: Coviglia. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coviglia. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coviglia. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coviglia. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Coviglia. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3696330 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3696330 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3696330 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3696330 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state only Italian. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Dolci. Pass 123 (2026-12-15): Opened Wikipedia: Coviglia. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Coviglia. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Coviglia. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Coviglia. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Coviglia. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3696330 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3696330 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3696330 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3696330 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state only Italian. Cuisine stays Italian. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on it.wikipedia.org states Neapolitan. Cuisine was Italian, now Neapolitan. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Coviglia, https://it.wikipedia.org/wiki/Coviglia"
+    "authenticity_basis": "Wikipedia category on it.wikipedia.org states Neapolitan. https://it.wikipedia.org/wiki/Coviglia. Score 4."
   },
   {
     "id": "pocket-coffee",
@@ -867349,7 +867349,7 @@
     "name": "Salaison et charcuterie de cochon corse",
     "name_variations": [],
     "description": "La salaison et charcuterie de cochon corse est un élément important de l'alimentation et de la culture dans la Corse. Si traditionnellement les charcuteries corses sont transformées à partir de porc insulaire de type porcu nustrale, environ 90 % des fabrications sont issues aujourd'hui de carcasses de porc importées (porcs sur pied de Bretagne ou morceaux prédécoupés en provenance d'Espagne ou des Pays-Bas).",
-    "cuisine": "French",
+    "cuisine": "Corsican",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -867369,10 +867369,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Charcuterie. Pass 123 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Salaison et charcuterie de cochon corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2957686 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2957686 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2957686 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Charcuterie. Pass 123 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Salaison et charcuterie de cochon corse. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Salaison et charcuterie de cochon corse. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2957686 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2957686 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2957686 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Corsican. Cuisine was French, now Corsican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Salaison et charcuterie de cochon corse, https://fr.wikipedia.org/wiki/Salaison_et_charcuterie_de_cochon_corse"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Corsican. https://fr.wikipedia.org/wiki/Salaison_et_charcuterie_de_cochon_corse. Score 4."
   },
   {
     "id": "jarret-de-porc",
@@ -869308,7 +869308,7 @@
     "name": "Soupe au lait d'automne",
     "name_variations": [],
     "description": "La soupe au lait d'automne (Herbstmilchsuppe, également Hirgstmillisuppn ou Herbstsuppe) est une soupe de la cuisine bavaroise faite de lait caillé.",
-    "cuisine": "French",
+    "cuisine": "Bavarian",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -869328,10 +869328,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Soupe. Pass 123 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Soupe au lait d'automne. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q545816 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q545816 cuisine states Bavarian, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q545816 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q545816 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Soupe. Pass 123 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Soupe au lait d'automne. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Soupe au lait d'automne. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q545816 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q545816 cuisine states Bavarian, which was not applied. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q545816 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q545816 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Bavarian. Cuisine was French, now Bavarian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Soupe au lait d'automne, https://fr.wikipedia.org/wiki/Soupe_au_lait_d%27automne"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Bavarian. https://fr.wikipedia.org/wiki/Soupe_au_lait_d%27automne. Score 4."
   },
   {
     "id": "boufertouna",
@@ -878648,7 +878648,7 @@
     "name": "Umibudō",
     "name_variations": [],
     "description": "Umibudō (海葡萄, littéralement « raisins de la mer ») est un aliment typique de la cuisine d'Okinawa et qu'on ne trouve pas ailleurs au Japon. Aliment importé des Philippines où il est consommé sous le nom de lato, en forme de grappe de raisins miniature, il s'agit de diverses algues (Caulerpa lentillifera ou Caulerpa sertularioides), au goût très apprécié par certains, que l'on peut trouver dans un plat séparément, ou accompagnant les condiments servis habituellement lors...",
-    "cuisine": "Japanese",
+    "cuisine": "Okinawan",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -878668,10 +878668,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Umibudō. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Umibudō. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Umibudō. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Umibudō. The introduction states the name. A name line was added. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Umibudō. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110887865 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110887865 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110887865 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 135 (2026-12-15): Wikidata Q110887865 fr description does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110887865 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Umibudō. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Umibudō. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Umibudō. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Umibudō. The introduction states the name. A name line was added. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Umibudō. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110887865 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110887865 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110887865 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 135 (2026-12-15): Wikidata Q110887865 fr description does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110887865 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Japanese. Cuisine stays Japanese. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Okinawan. Cuisine was Japanese, now Okinawan. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Umibudō, https://fr.wikipedia.org/wiki/Umibud%C5%8D",
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Okinawan. https://fr.wikipedia.org/wiki/Umibud%C5%8D. Score 4.",
     "name_line": "Literally sea grapes."
   },
   {
@@ -903154,7 +903154,7 @@
     "name": "Insalata di rinforzo",
     "name_variations": [],
     "description": "L'insalata di rinforzo, in qualche caso anche denominata burdiglione, è un tipico piatto napoletano preparato nel periodo natalizio. Viene preparato con cavolfiore lessato, olive verdi, cetriolini, cipolline, giardiniera, peperoni dolci o piccanti (papaccelle), tutti sottaceto e acciughe sotto sale. Il tutto viene condito con olio, sale ed aceto. L'insalata di rinforzo è così chiamata a Napoli in quanto pietanza servita originariamente durante il cenone della Vigilia di...",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -903174,17 +903174,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina napoletana. Pass 123 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Insalata di rinforzo. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3799071 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3799071 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3799071 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3799071 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina napoletana. Pass 123 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Insalata di rinforzo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Insalata di rinforzo. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3799071 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3799071 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3799071 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3799071 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on it.wikipedia.org states Neapolitan. Cuisine was Italian, now Neapolitan. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Insalata di rinforzo, https://it.wikipedia.org/wiki/Insalata_di_rinforzo"
+    "authenticity_basis": "Wikipedia category on it.wikipedia.org states Neapolitan. https://it.wikipedia.org/wiki/Insalata_di_rinforzo. Score 4."
   },
   {
     "id": "ciliegia-arecca",
     "name": "Ciliegia Arecca",
     "name_variations": [],
     "description": "La ciliegia Arecca, denominata anche Recca o della Recca, è una varietà di ciliegia tipica della Campania.",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -903204,10 +903204,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina napoletana. Pass 123 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Ciliegia Arecca. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3622075 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3622075 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3622075 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina napoletana. Pass 123 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ciliegia Arecca. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Ciliegia Arecca. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3622075 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3622075 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3622075 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on it.wikipedia.org states Neapolitan. Cuisine was Italian, now Neapolitan. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ciliegia Arecca, https://it.wikipedia.org/wiki/Ciliegia_Arecca"
+    "authenticity_basis": "Wikipedia category on it.wikipedia.org states Neapolitan. https://it.wikipedia.org/wiki/Ciliegia_Arecca. Score 4."
   },
   {
     "id": "polpi-alla-luciana",
@@ -903364,7 +903364,7 @@
     "name": "Pisto napoletano",
     "name_variations": [],
     "description": "Il pisto napoletano è un insieme di spezie, tipico della tradizione culinaria napoletana utilizzato nella preparazione di molti dolci tradizionali della Campania, soprattutto natalizi. Le spezie più importanti sono: cannella, noce moscata, chiodi di garofano e coriandolo.",
-    "cuisine": "Italian",
+    "cuisine": "Neapolitan",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -903384,10 +903384,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina napoletana. Pass 123 (2026-12-15): Opened Wikipedia: Pisto napoletano. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pisto napoletano. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pisto napoletano. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pisto napoletano. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Pisto napoletano. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q28668561 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q28668561 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q28668561 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q28668561 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina napoletana. Pass 123 (2026-12-15): Opened Wikipedia: Pisto napoletano. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pisto napoletano. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pisto napoletano. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pisto napoletano. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Pisto napoletano. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q28668561 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q28668561 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q28668561 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q28668561 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on it.wikipedia.org states Neapolitan. Cuisine was Italian, now Neapolitan. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pisto napoletano, https://it.wikipedia.org/wiki/Pisto_napoletano"
+    "authenticity_basis": "Wikipedia category on it.wikipedia.org states Neapolitan. https://it.wikipedia.org/wiki/Pisto_napoletano. Score 4."
   },
   {
     "id": "pizza-alla-campofranco",
@@ -920947,7 +920947,7 @@
     "name": "Schkedei marak",
     "name_variations": [],
     "description": "Schkedei marak (hebräisch שקדי מרק, deutsch Suppen-Mandeln, von jiddisch Mandelach) ist eine in Israel beliebte Suppeneinlage. Sie haben eine kleine quadratische Kissenform, werden aus gepresstem Weizenmehl und Öl hergestellt und umgangssprachlich auch Croûtons genannt. Sie sind, wie in Israel üblich, koscher und parve (neutral) und werden auch trocken als Snack gegessen. Ursprünglich wurden sie ausschließlich vom Nahrungsmittelhersteller Osem angeboten, heute existieren...",
-    "cuisine": "German",
+    "cuisine": "Jewish",
     "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -920967,10 +920967,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Suppe. Pass 123 (2026-12-15): Opened Wikipedia: Schkedei marak. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Schkedei marak. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Schkedei marak. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Schkedei marak. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Schkedei marak. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q623247 states Israeli, which was not applied. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q623247 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q623247 description also states Israeli, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q623247 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Suppe. Pass 123 (2026-12-15): Opened Wikipedia: Schkedei marak. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Schkedei marak. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Schkedei marak. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Schkedei marak. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Schkedei marak. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q623247 states Israeli, which was not applied. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q623247 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q623247 description also states Israeli, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q623247 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on de.wikipedia.org states Jewish. Cuisine was German, now Jewish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Schkedei marak, https://de.wikipedia.org/wiki/Schkedei_marak"
+    "authenticity_basis": "Wikipedia category on de.wikipedia.org states Jewish. https://de.wikipedia.org/wiki/Schkedei_marak. Score 4."
   },
   {
     "id": "gemusesuppe",
@@ -954675,7 +954675,7 @@
     "name": "Leche rizada",
     "name_variations": [],
     "description": "Le leche rizada (de l'espagnol leche rizada, prononcé en espagnol : [ˈle.tʃe ri.ˈθa.ða], « lait frisé ») est un entremets glacé élaboré à partir de lait, de sucre, de cannelle et aromatisé à la pelure d'agrumes, habituellement de citron. Cet entremets est tout particulièrement répandu dans la région de Grenade, en Espagne. Quand il est servi, sa texture crémeuse ressemble à celle de la crème glacée, mais elle devient fluide rapidement, c'est pourquoi cet entremets est...",
-    "cuisine": "Spanish",
+    "cuisine": "Andalusian",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -954695,17 +954695,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Leche rizada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Leche rizada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Leche rizada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Leche rizada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Leche rizada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q64700257 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q64700257 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q64700257 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q64700257 fr description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q64700257 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Leche rizada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Leche rizada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Leche rizada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Leche rizada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Leche rizada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q64700257 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q64700257 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q64700257 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q64700257 fr description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q64700257 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Andalusian. Cuisine was Spanish, now Andalusian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Leche rizada, https://fr.wikipedia.org/wiki/Leche_rizada"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Andalusian. https://fr.wikipedia.org/wiki/Leche_rizada. Score 4."
   },
   {
     "id": "melindre",
     "name": "Melindre",
     "name_variations": [],
     "description": "Le melindre est une friandise caractéristique de la cuisine galicienne, avec une forme similaire à celle d'un beignet mais plus petite. Il se caractérise par sa plus petite taille et le bain de sirop de sucre dont son extérieur est couvert et avec lequel il acquiert une couche blanche consistante.",
-    "cuisine": "Spanish",
+    "cuisine": "Galician",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -954725,10 +954725,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Melindre. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Melindre. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Melindre. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Melindre. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Melindre. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q25512128 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q25512128 cuisine states Galician, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q25512128 part of or subclass does not state only Spanish. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Melindre. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Melindre. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Melindre. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Melindre. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Melindre. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q25512128 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q25512128 cuisine states Galician, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q25512128 part of or subclass does not state only Spanish. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 147 (2026-12-15): Wikipedia category on fr.wikipedia.org states Galician. Cuisine was Spanish, now Galician. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Melindre, https://fr.wikipedia.org/wiki/Melindre"
+    "authenticity_basis": "Wikipedia category on fr.wikipedia.org states Galician. https://fr.wikipedia.org/wiki/Melindre. Score 4."
   },
   {
     "id": "lacon-con-grelos",
