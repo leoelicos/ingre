@@ -58116,7 +58116,7 @@
   {
     "id": "mil-folhas",
     "name": "Mil-folhas",
-    "cuisine": "Portuguese",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -207378,7 +207378,7 @@
   {
     "id": "soubressade",
     "name": "Soubressade",
-    "cuisine": "French",
+    "cuisine": "Balearic",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -208234,7 +208234,7 @@
   {
     "id": "cervelas-saucisse",
     "name": "Cervelas (saucisse)",
-    "cuisine": "French",
+    "cuisine": "Swiss",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -209357,7 +209357,7 @@
   {
     "id": "sabayon",
     "name": "Sabayon",
-    "cuisine": "French",
+    "cuisine": "Italian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213120,7 +213120,7 @@
   {
     "id": "morue-au-pil-pil",
     "name": "Morue au pil pil",
-    "cuisine": "French",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213188,7 +213188,7 @@
   {
     "id": "boutifarre",
     "name": "Boutifarre",
-    "cuisine": "French",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -213443,7 +213443,7 @@
   {
     "id": "lait-frit",
     "name": "Lait frit",
-    "cuisine": "French",
+    "cuisine": "Spanish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -214008,7 +214008,7 @@
   {
     "id": "mona-de-pascua",
     "name": "Mona de Pascua",
-    "cuisine": "French",
+    "cuisine": "Spanish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -217020,7 +217020,7 @@
   {
     "id": "gache-de-guernesey",
     "name": "Gâche de Guernesey",
-    "cuisine": "French",
+    "cuisine": "Guernsey",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -221506,7 +221506,7 @@
   {
     "id": "soupe-joumou",
     "name": "Soupe joumou",
-    "cuisine": "French",
+    "cuisine": "Haitian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -222688,7 +222688,7 @@
   {
     "id": "homard-newberg",
     "name": "Homard Newberg",
-    "cuisine": "French",
+    "cuisine": "American",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -222926,7 +222926,7 @@
   {
     "id": "soupe-aux-ufs",
     "name": "Soupe aux œufs",
-    "cuisine": "French",
+    "cuisine": "Chinese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -233779,7 +233779,7 @@
   {
     "id": "baba-ganush",
     "name": "Bābā ġanūsh",
-    "cuisine": "Arab",
+    "cuisine": "Levantine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -250990,7 +250990,7 @@
   {
     "id": "arroz-sucio",
     "name": "Arroz sucio",
-    "cuisine": "Cajun",
+    "cuisine": "Louisiana Creole",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -323338,23 +323338,6 @@
     ]
   },
   {
-    "id": "gioacchino-alemagna",
-    "name": "Gioacchino Alemagna",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Gioacchino Alemagna, all'anagrafe Gioachino Ambrogio Gaetano Virgilio Alemagna (secondo altre fonti Giacchino) (Melegnano, 13 maggio 1892 – Milano, 23 settembre 1974), è stato un pasticciere e imprenditore italiano, fondatore dell'azienda alimentare Alemagna.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Gioacchino Alemagna",
-        "url": "https://it.wikipedia.org/wiki/Gioacchino_Alemagna"
-      }
-    ]
-  },
-  {
     "id": "morzello",
     "name": "Morzello",
     "cuisine": "Italian",
@@ -332065,23 +332048,6 @@
     ]
   },
   {
-    "id": "sonia-peronaci",
-    "name": "Sonia Peronaci",
-    "cuisine": "Italian",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Sonia Peronaci (Milano, 10 agosto 1967) è una cuoca, conduttrice televisiva e blogger italiana, fondatrice del sito Internet di cucina Giallo Zafferano.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Sonia Peronaci",
-        "url": "https://it.wikipedia.org/wiki/Sonia_Peronaci"
-      }
-    ]
-  },
-  {
     "id": "rosa-di-gorizia",
     "name": "Rosa di Gorizia",
     "cuisine": "Italian",
@@ -336157,7 +336123,7 @@
   {
     "id": "putizza-dolce",
     "name": "Putizza",
-    "cuisine": "Italian",
+    "cuisine": "Slovenian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -349782,7 +349748,7 @@
   {
     "id": "goro-aliment",
     "name": "Goro (aliment)",
-    "cuisine": "French",
+    "cuisine": "Norwegian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -350217,7 +350183,7 @@
   {
     "id": "creme-catalane",
     "name": "Crème catalane",
-    "cuisine": "French",
+    "cuisine": "Catalan",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -350510,7 +350476,7 @@
   {
     "id": "pain-de-mort",
     "name": "Pain de mort",
-    "cuisine": "French",
+    "cuisine": "Mexican",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -350614,7 +350580,7 @@
   {
     "id": "runebergintorttu",
     "name": "Runebergintorttu",
-    "cuisine": "French",
+    "cuisine": "Finnish",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -351506,7 +351472,7 @@
   {
     "id": "gateau-de-battenberg",
     "name": "Gâteau de Battenberg",
-    "cuisine": "French",
+    "cuisine": "British",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -351642,7 +351608,7 @@
   {
     "id": "nid-d-abeilles-gateau",
     "name": "Nid d'abeilles (gâteau)",
-    "cuisine": "French",
+    "cuisine": "German",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -351829,7 +351795,7 @@
   {
     "id": "cornetto-patisserie",
     "name": "Cornetto (pâtisserie)",
-    "cuisine": "French",
+    "cuisine": "Italian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -352581,7 +352547,7 @@
   {
     "id": "may-west",
     "name": "May West",
-    "cuisine": "French",
+    "cuisine": "Canadian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -352785,7 +352751,7 @@
   {
     "id": "sally-lunn",
     "name": "Sally Lunn",
-    "cuisine": "French",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -353278,7 +353244,7 @@
   {
     "id": "mochi-au-beurre",
     "name": "Mochi au beurre",
-    "cuisine": "French",
+    "cuisine": "Hawaiian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -353773,7 +353739,7 @@
   {
     "id": "salsa-de-calcots",
     "name": "Salsa de calçots",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -357513,23 +357479,6 @@
     ]
   },
   {
-    "id": "rodilla-franquicia",
-    "name": "Rodilla (franquicia)",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Rodilla es una franquicia española de comida rápida especializada en sándwiches. Fue fundada en 1939 a partir de un negocio local en la plaza del Callao (Madrid) y en los años 1990 comenzó su expansión a otras ciudades españolas. Desde 2012 forma parte del Grupo Damm.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Rodilla (franquicia)",
-        "url": "https://es.wikipedia.org/wiki/Rodilla_(franquicia)"
-      }
-    ]
-  },
-  {
     "id": "fiesta-del-vino-del-ulla",
     "name": "Fiesta del vino del Ulla",
     "cuisine": "Spanish",
@@ -359910,23 +359859,6 @@
     ]
   },
   {
-    "id": "la-nevera-roja",
-    "name": "La Nevera Roja",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La Nevera Roja fue una empresa española de comercio por internet fundada en el año 2011 en Madrid de la mano de Iñigo Juantegui y José del Barrio. La Nevera Roja, presente en más de 600 localidades españolas, contaba con 7.000 restaurantes asociados y con 30 variedades de comida de todos los continentes, con la posibilidad de realizar la entrega a domicilio o recogida del pedido en el propio restaurante. La plataforma actuaba como intermediario entre los consumidores de...",
-    "family": "",
-    "sources": [
-      {
-        "title": "La Nevera Roja",
-        "url": "https://es.wikipedia.org/wiki/La_Nevera_Roja"
-      }
-    ]
-  },
-  {
     "id": "pan-candeal",
     "name": "Pan candeal",
     "cuisine": "Spanish",
@@ -362173,7 +362105,7 @@
   {
     "id": "pollo-alla-marengo",
     "name": "Pollo alla Marengo",
-    "cuisine": "Italian",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -363244,7 +363176,7 @@
   {
     "id": "anatra-all-arancia",
     "name": "Anatra all'arancia",
-    "cuisine": "Italian",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -365228,7 +365160,7 @@
   {
     "id": "ful-gastronomia",
     "name": "Ful (gastronomia)",
-    "cuisine": "Italian",
+    "cuisine": "Egyptian",
     "category": "pasta",
     "score": 4,
     "nameLine": "",
@@ -366741,7 +366673,7 @@
   {
     "id": "pad-ki-mao",
     "name": "Pad ki mao",
-    "cuisine": "Italian",
+    "cuisine": "Thai",
     "category": "pasta",
     "score": 4,
     "nameLine": "",
@@ -367285,7 +367217,7 @@
   {
     "id": "skansk-spettkaka",
     "name": "Skånsk spettkaka",
-    "cuisine": "Italian",
+    "cuisine": "Swedish",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -367750,7 +367682,7 @@
   {
     "id": "prussiane",
     "name": "Prussiane",
-    "cuisine": "Italian",
+    "cuisine": "French",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -368262,7 +368194,7 @@
   {
     "id": "budino-di-latte-allo-zenzero",
     "name": "Budino di latte allo zenzero",
-    "cuisine": "Italian",
+    "cuisine": "Chinese",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -369101,7 +369033,7 @@
   {
     "id": "malakoff-kasegericht",
     "name": "Malakoff (Käsegericht)",
-    "cuisine": "German",
+    "cuisine": "Swiss",
     "category": "cheese",
     "score": 4,
     "nameLine": "",
@@ -369526,23 +369458,6 @@
     ]
   },
   {
-    "id": "american-cheese-society",
-    "name": "American Cheese Society",
-    "cuisine": "German",
-    "category": "cheese",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Die American Cheese Society (ACS) ist ein 1983 gegründeter Branchenverband der US-amerikanischen Käsewirtschaft.",
-    "family": "",
-    "sources": [
-      {
-        "title": "American Cheese Society",
-        "url": "https://de.wikipedia.org/wiki/American_Cheese_Society"
-      }
-    ]
-  },
-  {
     "id": "adler-kase",
     "name": "Adler (Käse)",
     "cuisine": "German",
@@ -369715,7 +369630,7 @@
   {
     "id": "matze",
     "name": "Matze",
-    "cuisine": "German",
+    "cuisine": "Jewish",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -369783,7 +369698,7 @@
   {
     "id": "challa",
     "name": "Challa",
-    "cuisine": "German",
+    "cuisine": "Jewish",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -372611,7 +372526,7 @@
   {
     "id": "abara",
     "name": "Abará",
-    "cuisine": "Brazilian",
+    "cuisine": "Nigerian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -373195,7 +373110,7 @@
   {
     "id": "sopa-paraguaia",
     "name": "Sopa paraguaia",
-    "cuisine": "Brazilian",
+    "cuisine": "Paraguayan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -375156,7 +375071,7 @@
   {
     "id": "pistolet-brood",
     "name": "Pistolet (brood)",
-    "cuisine": "Dutch",
+    "cuisine": "Belgian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -389187,7 +389102,7 @@
   {
     "id": "brandy-snap",
     "name": "Brandy snap",
-    "cuisine": "French",
+    "cuisine": "British",
     "category": "pastry",
     "score": 4,
     "nameLine": "",
@@ -389478,7 +389393,7 @@
   {
     "id": "tarte-hawaienne-aux-patates-douces",
     "name": "Tarte hawaïenne aux patates douces",
-    "cuisine": "American",
+    "cuisine": "Hawaiian",
     "category": "pastry",
     "score": 4,
     "nameLine": "",
@@ -390504,7 +390419,7 @@
   {
     "id": "salam-de-nadlac",
     "name": "Salam de Nădlac",
-    "cuisine": "French",
+    "cuisine": "Romanian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -391893,7 +391808,7 @@
   {
     "id": "welsh-plat",
     "name": "Welsh (plat)",
-    "cuisine": "French",
+    "cuisine": "British",
     "category": "cheese",
     "score": 4,
     "nameLine": "",
@@ -392309,7 +392224,7 @@
   {
     "id": "fromage-de-saint-jean-d-acre",
     "name": "Fromage de Saint Jean d'Acre",
-    "cuisine": "French",
+    "cuisine": "Levantine",
     "category": "cheese",
     "score": 4,
     "nameLine": "",
@@ -394436,7 +394351,7 @@
   {
     "id": "rouleau-de-printemps",
     "name": "Rouleau de printemps",
-    "cuisine": "Chinese",
+    "cuisine": "Vietnamese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -395269,7 +395184,7 @@
   {
     "id": "rouleau-de-nouille-de-riz",
     "name": "Rouleau de nouille de riz",
-    "cuisine": "Chinese",
+    "cuisine": "Cantonese",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -395938,7 +395853,7 @@
   {
     "id": "laghman-plat",
     "name": "Laghman (plat)",
-    "cuisine": "Chinese",
+    "cuisine": "Uyghur",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -396907,7 +396822,7 @@
   {
     "id": "steak-salisbury",
     "name": "Steak Salisbury",
-    "cuisine": "Japanese",
+    "cuisine": "American",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399289,7 +399204,7 @@
   {
     "id": "chenklich",
     "name": "Chenklich",
-    "cuisine": "Lebanese",
+    "cuisine": "Levantine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399340,7 +399255,7 @@
   {
     "id": "baba-ganousch",
     "name": "Baba ganousch",
-    "cuisine": "Lebanese",
+    "cuisine": "Levantine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399408,7 +399323,7 @@
   {
     "id": "foul",
     "name": "Foul",
-    "cuisine": "Lebanese",
+    "cuisine": "Egyptian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -399476,7 +399391,7 @@
   {
     "id": "mouhammara",
     "name": "Mouhammara",
-    "cuisine": "Lebanese",
+    "cuisine": "Syrian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -400542,7 +400457,7 @@
   {
     "id": "pan-de-sal",
     "name": "Pan de sal",
-    "cuisine": "Mexican",
+    "cuisine": "Philippine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -403415,7 +403330,7 @@
   {
     "id": "mortadela",
     "name": "Mortadela",
-    "cuisine": "Argentine",
+    "cuisine": "Italian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -403449,7 +403364,7 @@
   {
     "id": "palmera-bolleria",
     "name": "Palmera (bollería)",
-    "cuisine": "Argentine",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -404078,7 +403993,7 @@
   {
     "id": "ambrosia-gastronomia",
     "name": "Ambrosia (gastronomía)",
-    "cuisine": "Argentine",
+    "cuisine": "American",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -406717,7 +406632,7 @@
   {
     "id": "castella-bizcocho",
     "name": "Castella (bizcocho)",
-    "cuisine": "Spanish",
+    "cuisine": "Japanese",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -406972,7 +406887,7 @@
   {
     "id": "bollo-de-jamon-y-huevo",
     "name": "Bollo de jamón y huevo",
-    "cuisine": "Chinese",
+    "cuisine": "Hong Kong",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -407227,7 +407142,7 @@
   {
     "id": "genovesa",
     "name": "Genovesa",
-    "cuisine": "Spanish",
+    "cuisine": "French",
     "category": "bread",
     "score": 4,
     "nameLine": "",
@@ -411041,7 +410956,7 @@
   {
     "id": "pirogge",
     "name": "Pirogge",
-    "cuisine": "German",
+    "cuisine": "Polish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -413251,7 +413166,7 @@
   {
     "id": "lebkuchensauce",
     "name": "Lebkuchensauce",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -413574,7 +413489,7 @@
   {
     "id": "hanfsuppe",
     "name": "Hanfsuppe",
-    "cuisine": "German",
+    "cuisine": "Silesian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -414985,7 +414900,7 @@
   {
     "id": "weichselsuppe",
     "name": "Weichselsuppe",
-    "cuisine": "German",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -415291,7 +415206,7 @@
   {
     "id": "bliny",
     "name": "Bliny",
-    "cuisine": "Austrian",
+    "cuisine": "Russian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -415971,7 +415886,7 @@
   {
     "id": "paprikahuhn",
     "name": "Paprikahuhn",
-    "cuisine": "Austrian",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -416651,7 +416566,7 @@
   {
     "id": "gundel-palatschinken",
     "name": "Gundel-Palatschinken",
-    "cuisine": "Austrian",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -418708,7 +418623,7 @@
   {
     "id": "tscholent",
     "name": "Tscholent",
-    "cuisine": "German",
+    "cuisine": "Jewish",
     "category": "soup",
     "score": 4,
     "nameLine": "",
@@ -418878,7 +418793,7 @@
   {
     "id": "stracciatella-gericht",
     "name": "Stracciatella (Gericht)",
-    "cuisine": "German",
+    "cuisine": "Italian",
     "category": "soup",
     "score": 4,
     "nameLine": "",
@@ -418980,7 +418895,7 @@
   {
     "id": "gulaschsuppe",
     "name": "Gulaschsuppe",
-    "cuisine": "German",
+    "cuisine": "Hungarian",
     "category": "soup",
     "score": 4,
     "nameLine": "",
@@ -420053,7 +419968,7 @@
   {
     "id": "mahon-queijo",
     "name": "Mahón (queijo)",
-    "cuisine": "Portuguese",
+    "cuisine": "Spanish",
     "category": "cheese",
     "score": 4,
     "nameLine": "",
@@ -420291,7 +420206,7 @@
   {
     "id": "messmor",
     "name": "Messmör",
-    "cuisine": "Swedish",
+    "cuisine": "Norwegian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -420501,7 +420416,7 @@
   {
     "id": "kottfarssas",
     "name": "Köttfärssås",
-    "cuisine": "Swedish",
+    "cuisine": "Italian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -420875,7 +420790,7 @@
   {
     "id": "grynost-matratt",
     "name": "Grynost (maträtt)",
-    "cuisine": "Swedish",
+    "cuisine": "Norwegian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -429521,7 +429436,7 @@
   {
     "id": "tchebourek",
     "name": "Tchebourek",
-    "cuisine": "Turkish",
+    "cuisine": "Crimean Tatar",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -431068,7 +430983,7 @@
   {
     "id": "saucisse-blanche-baviere",
     "name": "Saucisse blanche (Bavière)",
-    "cuisine": "German",
+    "cuisine": "Bavarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -431466,7 +431381,7 @@
   {
     "id": "kebbe-naye",
     "name": "Kebbé nayé",
-    "cuisine": "Russian",
+    "cuisine": "Levantine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -433474,7 +433389,7 @@
   {
     "id": "sauce-pour-calcots",
     "name": "Sauce pour calçots",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -433525,7 +433440,7 @@
   {
     "id": "sauce-romesco",
     "name": "Sauce romesco",
-    "cuisine": "Spanish",
+    "cuisine": "Catalan",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -437173,7 +437088,7 @@
   {
     "id": "budin-de-verano",
     "name": "Budín de verano",
-    "cuisine": "Spanish",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -437807,7 +437722,7 @@
   {
     "id": "buza",
     "name": "Buẓa",
-    "cuisine": "Arab",
+    "cuisine": "Syrian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -438113,7 +438028,7 @@
   {
     "id": "besos-de-dama",
     "name": "Besos de dama",
-    "cuisine": "Spanish",
+    "cuisine": "Italian",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -438487,7 +438402,7 @@
   {
     "id": "insalata-russa",
     "name": "Insalata russa",
-    "cuisine": "Italian",
+    "cuisine": "Russian",
     "category": "appetizer",
     "score": 4,
     "nameLine": "",
@@ -438831,7 +438746,7 @@
   {
     "id": "poke-gastronomia",
     "name": "Poke (gastronomia)",
-    "cuisine": "Italian",
+    "cuisine": "Hawaiian",
     "category": "appetizer",
     "score": 4,
     "nameLine": "",
@@ -438848,7 +438763,7 @@
   {
     "id": "picada-cucina-argentina-e-uruguaiana",
     "name": "Picada (cucina argentina e uruguaiana)",
-    "cuisine": "Italian",
+    "cuisine": "Argentine",
     "category": "appetizer",
     "score": 4,
     "nameLine": "",
@@ -439035,7 +438950,7 @@
   {
     "id": "crocchette-di-baccala",
     "name": "Crocchette di baccalà",
-    "cuisine": "Italian",
+    "cuisine": "Portuguese",
     "category": "appetizer",
     "score": 4,
     "nameLine": "",
@@ -439375,7 +439290,7 @@
   {
     "id": "insalata-cobb",
     "name": "Insalata Cobb",
-    "cuisine": "Italian",
+    "cuisine": "American",
     "category": "appetizer",
     "score": 4,
     "nameLine": "",
@@ -444366,7 +444281,7 @@
   {
     "id": "fool-su-speise",
     "name": "Fool (Süßspeise)",
-    "cuisine": "British",
+    "cuisine": "English",
     "category": "dessert",
     "score": 4,
     "nameLine": "",
@@ -445037,7 +444952,7 @@
   {
     "id": "cymes",
     "name": "Cymes",
-    "cuisine": "Polish",
+    "cuisine": "Jewish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -445088,7 +445003,7 @@
   {
     "id": "leczo",
     "name": "Leczo",
-    "cuisine": "Polish",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -445700,7 +445615,7 @@
   {
     "id": "kibiny",
     "name": "Kibiny",
-    "cuisine": "Polish",
+    "cuisine": "Lithuanian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -446040,7 +445955,7 @@
   {
     "id": "kartacz-potrawa",
     "name": "Kartacz (potrawa)",
-    "cuisine": "Polish",
+    "cuisine": "Lithuanian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -446329,7 +446244,7 @@
   {
     "id": "kotlet-pozarski",
     "name": "Kotlet pożarski",
-    "cuisine": "Polish",
+    "cuisine": "Russian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -446346,7 +446261,7 @@
   {
     "id": "czeburek",
     "name": "Czeburek",
-    "cuisine": "Polish",
+    "cuisine": "Crimean Tatar",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -446720,7 +446635,7 @@
   {
     "id": "zupa-gulaszowa",
     "name": "Zupa gulaszowa",
-    "cuisine": "Polish",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -448141,7 +448056,7 @@
   {
     "id": "merveilleux-ciastko",
     "name": "Merveilleux (ciastko)",
-    "cuisine": "French",
+    "cuisine": "Belgian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -449119,7 +449034,7 @@
   {
     "id": "cervelaat",
     "name": "Cervelaat",
-    "cuisine": "Belgian",
+    "cuisine": "Swiss",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "The name comes from Latin cerebellum, small brain, by way of Italian cervellata.",
@@ -452773,7 +452688,7 @@
   {
     "id": "kulitsa",
     "name": "Kulitsa",
-    "cuisine": "Finnish",
+    "cuisine": "Russian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -454609,7 +454524,7 @@
   {
     "id": "mutakakku",
     "name": "Mutakakku",
-    "cuisine": "Finnish",
+    "cuisine": "Swedish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -455459,7 +455374,7 @@
   {
     "id": "olivier-salaatti",
     "name": "Olivier-salaatti",
-    "cuisine": "Finnish",
+    "cuisine": "Russian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -456111,7 +456026,7 @@
   {
     "id": "jablecny-zavin",
     "name": "Jablečný závin",
-    "cuisine": "Czech",
+    "cuisine": "Austrian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -456196,7 +456111,7 @@
   {
     "id": "gulasova-polevka",
     "name": "Gulášová polévka",
-    "cuisine": "Czech",
+    "cuisine": "Hungarian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -457810,7 +457725,7 @@
   {
     "id": "puncovy-rez",
     "name": "Punčový řez",
-    "cuisine": "Czech",
+    "cuisine": "Austrian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -458677,7 +458592,7 @@
   {
     "id": "francala",
     "name": "Francala",
-    "cuisine": "Turkish",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -458711,7 +458626,7 @@
   {
     "id": "ci-borek",
     "name": "Çi börek",
-    "cuisine": "Turkish",
+    "cuisine": "Crimean Tatar",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -458728,7 +458643,7 @@
   {
     "id": "kete",
     "name": "Kete",
-    "cuisine": "Turkish",
+    "cuisine": "Armenian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -459153,7 +459068,7 @@
   {
     "id": "krep",
     "name": "Krep",
-    "cuisine": "Turkish",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -459476,7 +459391,7 @@
   {
     "id": "babagannus",
     "name": "Babagannuş",
-    "cuisine": "Turkish",
+    "cuisine": "Levantine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -459550,7 +459465,7 @@
   {
     "id": "seftali-kebab",
     "name": "Şeftali kebabı",
-    "cuisine": "Turkish",
+    "cuisine": "Cypriot",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -460827,7 +460742,7 @@
   {
     "id": "c-g-rtma-yemek",
     "name": "Çığırtma (yemek)",
-    "cuisine": "Turkish",
+    "cuisine": "Azerbaijani",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -460946,7 +460861,7 @@
   {
     "id": "piruhi",
     "name": "Piruhi",
-    "cuisine": "Turkish",
+    "cuisine": "Polish",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -461082,7 +460997,7 @@
   {
     "id": "tabbule",
     "name": "Tabbule",
-    "cuisine": "Turkish",
+    "cuisine": "Levantine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -462272,7 +462187,7 @@
   {
     "id": "cant-k",
     "name": "Cantık",
-    "cuisine": "Turkish",
+    "cuisine": "Crimean Tatar",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -462527,7 +462442,7 @@
   {
     "id": "surke",
     "name": "Sürke",
-    "cuisine": "Turkish",
+    "cuisine": "Levantine",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -464839,7 +464754,7 @@
   {
     "id": "f-r-nda-makarna",
     "name": "Fırında makarna",
-    "cuisine": "Turkish",
+    "cuisine": "Greek",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -465060,7 +464975,7 @@
   {
     "id": "mayirica-corbas",
     "name": "Mayiriça çorbası",
-    "cuisine": "Turkish",
+    "cuisine": "Greek",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -467304,7 +467219,7 @@
   {
     "id": "sumakiyye",
     "name": "Sumâkiyye",
-    "cuisine": "Turkish",
+    "cuisine": "Palestinian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -467559,7 +467474,7 @@
   {
     "id": "nardan-as",
     "name": "Nardan aşı",
-    "cuisine": "Turkish",
+    "cuisine": "Iranian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -467661,7 +467576,7 @@
   {
     "id": "samisi",
     "name": "Şamişi",
-    "cuisine": "Turkish",
+    "cuisine": "Cypriot",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -469565,7 +469480,7 @@
   {
     "id": "motal-peyniri",
     "name": "Motal peyniri",
-    "cuisine": "Turkish",
+    "cuisine": "Armenian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -470817,23 +470732,6 @@
       {
         "title": "Eşkili",
         "url": "https://tr.wikipedia.org/wiki/E%C5%9Fkili"
-      }
-    ]
-  },
-  {
-    "id": "cuisine-provencale",
-    "name": "Cuisine provençale",
-    "cuisine": "French",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "La cuisine provençale est une cuisine traditionnelle à base de produits du terroir de Provence méditerranéenne.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Cuisine provençale",
-        "url": "https://fr.wikipedia.org/wiki/Cuisine_proven%C3%A7ale"
       }
     ]
   },
@@ -474249,7 +474147,7 @@
   {
     "id": "fritanga-de-sangre",
     "name": "Fritanga de sangre",
-    "cuisine": "Spanish",
+    "cuisine": "Valencian",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -475603,23 +475501,6 @@
       {
         "title": "Conejo al chocolate",
         "url": "https://es.wikipedia.org/wiki/Conejo_al_chocolate"
-      }
-    ]
-  },
-  {
-    "id": "jordi-roca-fontane",
-    "name": "Jordi Roca Fontané",
-    "cuisine": "Spanish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Jordi Roca Fontané (Gerona, 2 de mayo de 1978) es un cocinero español, conocido por ser el pastelero del restaurante El Celler de Can Roca. En 2014 ganó el premio inaugural de «Mejor chef de pastelería del mundo» de la revista Restaurant.​ En abril de 2018 se estrenó en Netflix un episodio de Chef's Table: Repostería con Jordi.​ Desde 2016 sufre distonía, una enfermedad neurológica caracterizada por contracciones musculares involuntarias y que le había dejado...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Jordi Roca Fontané",
-        "url": "https://es.wikipedia.org/wiki/Jordi_Roca_Fontan%C3%A9"
       }
     ]
   },
@@ -477003,7 +476884,7 @@
   {
     "id": "pastel-vasco",
     "name": "Pastel vasco",
-    "cuisine": "Spanish",
+    "cuisine": "French",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -477088,7 +476969,7 @@
   {
     "id": "panchineta",
     "name": "Panchineta",
-    "cuisine": "Spanish",
+    "cuisine": "Basque",
     "category": "Unspecified",
     "score": 4,
     "nameLine": "",
@@ -484249,7 +484130,7 @@
   {
     "id": "balche-bebida",
     "name": "Balché (bebida)",
-    "cuisine": "Mexican",
+    "cuisine": "Maya",
     "category": "main",
     "score": 4,
     "nameLine": "",
@@ -484846,7 +484727,7 @@
   {
     "id": "gnamankoudji",
     "name": "Gnamankoudji",
-    "cuisine": "Senegalese",
+    "cuisine": "Ivorian",
     "category": "main",
     "score": 4,
     "nameLine": "",
