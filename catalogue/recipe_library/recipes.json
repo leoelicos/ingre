@@ -44049,12 +44049,23 @@
         "kind": "opened-page",
         "verified": true,
         "note": "Short description is a dish of finely chopped or minced ingredients. No infobox and no course. No author or article year is printed."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Steak tartare classique : la recette traditionnelle hachée au couteau",
+        "author": "Saida Kahelras",
+        "year": "2026",
+        "url": "https://minuteduchef.com/steak-tartare-classique-la-recette-traditionnelle-hachee-au-couteau/",
+        "publication": "Minute du Chef",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is a speciality of French cuisine. No other country is named."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 123 (2026-12-15): Opened Wikipedia: Tartare. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tartare. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tartare. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 128 (2026-12-15): The stored name line included a guess or a legend beside a stated fact. The guess was removed. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q139796449 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q139796449 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q139796449 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q139796449 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 123 (2026-12-15): Opened Wikipedia: Tartare. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tartare. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tartare. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 128 (2026-12-15): The stored name line included a guess or a legend beside a stated fact. The guess was removed. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q139796449 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q139796449 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q139796449 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q139796449 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Minute du Chef states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_ingredients.txt, because the sourced line had fewer specific ingredients.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tartare, https://en.wikipedia.org/wiki/Tartare",
+    "authenticity_basis": "Minute du Chef: Steak tartare classique, https://minuteduchef.com/steak-tartare-classique-la-recette-traditionnelle-hachee-au-couteau/. The page states French. Score 4.",
     "name_line": "Originally steak served with tartar sauce."
   },
   {
@@ -67924,12 +67935,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Les 13 desserts de Provence : la liste et leur histoire",
+        "author": "Virginie Verglas",
+        "year": "2026",
+        "url": "https://grands-meres.net/13-desserts-de-provence/",
+        "publication": "Grands-mères",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the thirteen desserts are a Provençal Christmas tradition. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 117 (2026-12-15):The lead says the thirteen desserts celebrate Christmas in Provence, in France. Cuisine Unspecified to French, an existing label. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Thirteen desserts. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2739210 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2739210 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2739210 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2739210 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 117 (2026-12-15):The lead says the thirteen desserts celebrate Christmas in Provence, in France. Cuisine Unspecified to French, an existing label. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Thirteen desserts. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2739210 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2739210 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2739210 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2739210 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Grands-mères states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thirteen desserts, https://en.wikipedia.org/wiki/Thirteen_desserts. The lead places the custom in Provence, France. Score 4."
+    "authenticity_basis": "Grands-mères: Les 13 desserts de Provence, https://grands-meres.net/13-desserts-de-provence/. The page states French (Provence). Score 4."
   },
   {
     "id": "calisson",
@@ -88913,12 +88935,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of French desserts."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Le Gâteau des rois provençal : une spécialité du terroir du Brignolais",
+        "author": "",
+        "year": "",
+        "url": "https://www.lopt.org/carte/brignolais/specialites/gateau-des-rois-provencal",
+        "publication": "L'OPT",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is a traditional Provençal speciality, part of the culinary heritage of France. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of French desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: King cake. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: King cake. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: King cake. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: King cake. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q177166 states Spanish and Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q177166 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q177166 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q177166 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of French desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: King cake. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: King cake. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: King cake. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: King cake. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q177166 states Spanish and Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q177166 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q177166 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q177166 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): L'OPT states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: King cake, https://en.wikipedia.org/wiki/King_cake"
+    "authenticity_basis": "L'OPT: Le Gâteau des rois provençal, https://www.lopt.org/carte/brignolais/specialites/gateau-des-rois-provencal. The page states French (Provence). Score 4."
   },
   {
     "id": "ile-flottante",
@@ -258351,12 +258384,21 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of stuffed dishes."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Dinde farcie aux truffes sur lit de marrons : recette festive",
+        "url": "https://truffe-passion.fr/dinde-farcie-aux-truffes-sur-lit-de-marrons-recette-festive",
+        "publication": "Truffe Passion",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish originates from French culinary traditions. No other country is named in the main content."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of stuffed dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Truffled turkey, https://en.wikipedia.org/wiki/Truffled_turkey. The dish's own page names French as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'stuffed' is not what the page states; set to French from the page. Page note: the page says the practice became established in France and the dish was later served in other countries. Rechecked 2026-12-05. Wikipedia: Truffled turkey, https://en.wikipedia.org/wiki/Truffled_turkey. The dish's own page says stuffing turkeys with truffle became established in France by the late 18th century. Pass 123 (2026-12-15): Opened Wikipedia: Truffled turkey. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Truffled turkey. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Truffled turkey. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Truffled turkey. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q142572370 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q142572370 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q142572370 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of stuffed dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Truffled turkey, https://en.wikipedia.org/wiki/Truffled_turkey. The dish's own page names French as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'stuffed' is not what the page states; set to French from the page. Page note: the page says the practice became established in France and the dish was later served in other countries. Rechecked 2026-12-05. Wikipedia: Truffled turkey, https://en.wikipedia.org/wiki/Truffled_turkey. The dish's own page says stuffing turkeys with truffle became established in France by the late 18th century. Pass 123 (2026-12-15): Opened Wikipedia: Truffled turkey. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Truffled turkey. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Truffled turkey. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Truffled turkey. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q142572370 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q142572370 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q142572370 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Truffe Passion states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Truffled turkey, https://en.wikipedia.org/wiki/Truffled_turkey. The dish's own page says stuffing turkeys with truffle became established in France by the late 18th century."
+    "authenticity_basis": "Truffe Passion: Dinde farcie aux truffes sur lit de marrons, https://truffe-passion.fr/dinde-farcie-aux-truffes-sur-lit-de-marrons-recette-festive. The page states the dish originates from French culinary traditions. Score 4."
   },
   {
     "id": "agnolotti",
@@ -500861,12 +500903,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Connaissez-vous l'ardéchois ? Ce gâteau à la crème de marrons super moelleux pour changer du chocolat",
+        "author": "Margot Iodice",
+        "year": "2024",
+        "url": "https://www.marmiton.org/de-tous-les-jours/connaissez-vous-l-ardechois-ce-gateau-a-la-creme-de-marrons-super-moelleux-pour-changer-du-chocolat-s4097295.html",
+        "publication": "Marmiton",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish originates from the Ardèche department in France. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Ardéchois. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ardéchois. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ardéchois. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ardéchois. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Ardéchois. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2860761 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2860761 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2860761 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Ardéchois. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ardéchois. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ardéchois. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ardéchois. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Ardéchois. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2860761 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2860761 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2860761 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Marmiton states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ardéchois, https://fr.wikipedia.org/wiki/Ard%C3%A9chois"
+    "authenticity_basis": "Marmiton: Connaissez-vous l'ardéchois ?, https://www.marmiton.org/de-tous-les-jours/connaissez-vous-l-ardechois-ce-gateau-a-la-creme-de-marrons-super-moelleux-pour-changer-du-chocolat-s4097295.html. The page states French (Ardèche). Score 4."
   },
   {
     "id": "croissant-viennoiserie",
@@ -500951,12 +501004,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Choucroute alsacienne : la meilleure recette",
+        "author": "",
+        "year": "",
+        "url": "https://www.marmiton.org/recettes/recette_choucroute-alsacienne_67192.aspx",
+        "publication": "Marmiton",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "Marmiton recipe page for Alsatian choucroute. States regional French origin."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Choucroute. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Choucroute. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Choucroute. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Choucroute. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Choucroute. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q154166 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q154166 names more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q154166 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q154166 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q154166 part of or subclass does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Choucroute. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Choucroute. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Choucroute. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Choucroute. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Choucroute. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q154166 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q154166 names more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q154166 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q154166 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q154166 part of or subclass does not state only French. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Marmiton states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Choucroute, https://fr.wikipedia.org/wiki/Choucroute"
+    "authenticity_basis": "Choucroute alsacienne, https://www.marmiton.org/recettes/recette_choucroute-alsacienne_67192.aspx"
   },
   {
     "id": "combava",
@@ -501968,12 +502032,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "La recette des bugnes lyonnaises - bien craquantes - d'un chef lyonnais Meilleur ouvrier de France !",
+        "author": "Femme Actuelle",
+        "year": "2025",
+        "url": "https://www.femmeactuelle.fr/cuisine/recettes-de-cuisine/la-recette-des-bugnes-lyonnaises-bien-craquantes-d-un-chef-lyonnais-meilleur-ouvrier-de-france-2188836",
+        "publication": "Femme Actuelle",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is a Lyonnais specialty in France. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bugne. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bugne. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bugne. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bugne. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bugne. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q35056 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q35056 names more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q35056 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q35056 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q35056 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Bugne. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bugne. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bugne. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bugne. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Bugne. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q35056 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q35056 names more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q35056 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q35056 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q35056 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Femme Actuelle states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bugne, https://fr.wikipedia.org/wiki/Bugne"
+    "authenticity_basis": "Femme Actuelle: La recette des bugnes lyonnaises, https://www.femmeactuelle.fr/cuisine/recettes-de-cuisine/la-recette-des-bugnes-lyonnaises-bien-craquantes-d-un-chef-lyonnais-meilleur-ouvrier-de-france-2188836. The page states French. Score 4."
   },
   {
     "id": "ufs-a-la-neige",
@@ -502088,12 +502163,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Mannele, le nom du bonhomme de pain d'épices alsacien traditionnel",
+        "author": "",
+        "year": "2025",
+        "url": "https://www.tourisme-nordalsace.fr/mannele-nom-bonhomme-pain-depices-alsacien-traditionnel/",
+        "publication": "Tourisme Nord-Alsace",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is an Alsatian traditional speciality, the French cradle of gingerbread. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Mannele. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mannele. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mannele. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mannele. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Mannele. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q153944 states Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q153944 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q153944 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q153944 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q153944 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Mannele. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mannele. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mannele. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mannele. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Mannele. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q153944 states Swiss, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q153944 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q153944 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q153944 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q153944 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only French. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Tourisme Nord-Alsace states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Mannele, https://fr.wikipedia.org/wiki/Mannele"
+    "authenticity_basis": "Tourisme Nord-Alsace: Mannele, le nom du bonhomme de pain d'épices alsacien traditionnel, https://www.tourisme-nordalsace.fr/mannele-nom-bonhomme-pain-depices-alsacien-traditionnel/. The page states French (Alsace). Score 4."
   },
   {
     "id": "cynara-cardunculus",
@@ -502399,12 +502485,23 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Ni bûche ni gâteau : en Provence, le repas de Noël se termine avec 13 desserts, et ce chiffre n'a rien d'un hasard",
+        "author": "La Rédaction Marmiton",
+        "year": "2026",
+        "url": "https://www.marmiton.org/desserts-noel/ni-buche-ni-gateau-en-provence-le-repas-de-noel-se-termine-avec-13-desserts-et-ce-chiffre-n-a-rien-d-un-hasard-56940-s4141851.html",
+        "publication": "Marmiton",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is a tradition of Provence, a region of France. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Treize desserts. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Treize desserts. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Treize desserts. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Treize desserts. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Treize desserts. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2739210 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2739210 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2739210 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2739210 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2739210 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Treize desserts. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Treize desserts. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Treize desserts. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Treize desserts. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Treize desserts. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2739210 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2739210 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2739210 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2739210 fr description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2739210 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Marmiton states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Treize desserts, https://fr.wikipedia.org/wiki/Treize_desserts"
+    "authenticity_basis": "Marmiton: Ni bûche ni gâteau : en Provence, le repas de Noël se termine avec 13 desserts, https://www.marmiton.org/desserts-noel/ni-buche-ni-gateau-en-provence-le-repas-de-noel-se-termine-avec-13-desserts-et-ce-chiffre-n-a-rien-d-un-hasard-56940-s4141851.html. The page states French. Score 4."
   },
   {
     "id": "acras-de-morue",
