@@ -460825,23 +460825,6 @@
     ]
   },
   {
-    "id": "afyonkarahisar",
-    "name": "Afyonkarahisar",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Afyonkarahisar veya eski ve halk arasındaki ismiyle Afyon, Türkiye'nin Afyonkarahisar ilinin merkezi olan şehirdir. Mermercilik, termal turizmi ve gastronomi sektörlerinde Türkiye içinde ve uluslararası alanda isim yapmıştır. Şehrin Afyon olan ismi, 2005 yılında Afyonkarahisar olarak değiştirilmiştir. Afyonkarahisar şehir merkezinin rakımı (deniz seviyesinden yüksekliği) 1.021 metredir.",
-    "family": "",
-    "sources": [
-      {
-        "title": "Afyonkarahisar",
-        "url": "https://tr.wikipedia.org/wiki/Afyonkarahisar"
-      }
-    ]
-  },
-  {
     "id": "hatay",
     "name": "Hatay",
     "cuisine": "Turkish",
@@ -461059,23 +461042,6 @@
       {
         "title": "Kaçamak (yemek)",
         "url": "https://tr.wikipedia.org/wiki/Ka%C3%A7amak_(yemek)"
-      }
-    ]
-  },
-  {
-    "id": "adana",
-    "name": "Adana",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Adana, Türkiye'nin Adana ilinin merkezi olan şehridir. Seyhan, Yüreğir, Çukurova ve Sarıçam olmak üzere 4 ilçeye bölünür. Türkiye'deki yedinci büyük metropolitan alan olup, ülkenin önde gelen tarım, ticaret ve kültür merkezlerinden biridir. Türkiye'deki maden zengini 4. bölge olan Adana; krom, demir, manganez, kurşun ve çinko yatakları açısından önem taşımaktadır. Adana'nın merkezi; Mersin, Adana, Osmaniye ve Hatay illerini kapsayan coğrafi, ekonomik ve kültürel bir bölge...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Adana",
-        "url": "https://tr.wikipedia.org/wiki/Adana"
       }
     ]
   },
@@ -462697,23 +462663,6 @@
       {
         "title": "Biber dolması",
         "url": "https://tr.wikipedia.org/wiki/Biber_dolmas%C4%B1"
-      }
-    ]
-  },
-  {
-    "id": "gaziantep",
-    "name": "Gaziantep",
-    "cuisine": "Turkish",
-    "category": "Unspecified",
-    "score": 4,
-    "nameLine": "",
-    "aliases": [],
-    "description": "Gaziantep (Osmanlıca: غازی عینتاب, Gazi Ayıntab) ya da halk arasında kullanılan eski ve kısa adıyla Antep (Osmanlıca: عینتاب, Ayıntab) Türkiye'nin Gaziantep ilinin merkezi olan şehirdir. 1,9 milyona yakın merkez nüfusuyla Türkiye'nin en fazla nüfusa sahip 5. şehri ve 2,250 milyon genel nüfusu ile Türkiye'nin 9. Büyük ilidir. Güneydoğu Anadolu Bölgesi'nde bulunan Gaziantep, aynı zamanda bir eğitim, ticaret ve sanayi şehridir. Dünya üzerinde hâlâ yaşanan en eski şehirlerden...",
-    "family": "",
-    "sources": [
-      {
-        "title": "Gaziantep",
-        "url": "https://tr.wikipedia.org/wiki/Gaziantep"
       }
     ]
   },
