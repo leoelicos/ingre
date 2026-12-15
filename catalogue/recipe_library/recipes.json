@@ -429034,7 +429034,7 @@
     "name": "Sir Kensington's",
     "name_variations": [],
     "description": "Sir Kensington's is an American food company with headquarters in New York City, New York. It was founded by Mark Ramadan, Scott Norton, Brandon Child, and Win Bennett. The company produces Non-GMO Project Verified condiments including ketchup, mustard, mayonnaise, ranch dressing, and \"Fabanaise\", a vegan mayo whose name is a portmanteau of the substitute ingredient aquafaba and mayonnaise which it mimics. On April 20, 2017, Unilever announced its acquisition of Sir...",
-    "cuisine": "American",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -429054,10 +429054,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Condiments. Pass 123 (2026-12-15): Opened Wikipedia: Sir Kensington's. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Sir Kensington's. The lead names American. Cuisine was Unspecified. Set to American. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Sir Kensington's. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q48740752 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q48740752 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q48740752 description is not a statement of one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q48740752 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Condiments. Pass 123 (2026-12-15): Opened Wikipedia: Sir Kensington's. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Sir Kensington's. The lead names American. Cuisine was Unspecified. Set to American. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Sir Kensington's. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q48740752 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q48740752 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q48740752 description is not a statement of one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q48740752 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4. Pass 154 (2026-12-15): Wikidata Q48740752 instance of is a business, not a dish. Cuisine was American, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sir Kensington's, https://en.wikipedia.org/wiki/Sir_Kensington's. The lead names American. Score 4."
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q48740752. The item is a business, not a dish. Score 2."
   },
   {
     "id": "glowing-pickle-demonstration",
@@ -720471,7 +720471,7 @@
     "name": "Circolo Teatro del Sale",
     "name_variations": [],
     "description": "Il Circolo Teatro del Sale, in via de' Macci 111 rosso, è un ristorante-teatro aperto a Firenze nel settembre del 2003.",
-    "cuisine": "Italian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -720491,10 +720491,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Circolo Teatro del Sale. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3677566 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3677566 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3677566 description is not a statement of one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3677566 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3677566 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Circolo Teatro del Sale. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Circolo Teatro del Sale. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3677566 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3677566 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3677566 description is not a statement of one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3677566 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3677566 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 154 (2026-12-15): Wikidata Q3677566 instance of is a building, not a dish. Cuisine was Italian, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Circolo Teatro del Sale, https://it.wikipedia.org/wiki/Circolo_Teatro_del_Sale"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q3677566. The item is a building, not a dish. Score 2."
   },
   {
     "id": "minestra-di-farro",
@@ -725811,7 +725811,7 @@
     "name": "Museo del Parmigiano Reggiano",
     "name_variations": [],
     "description": "Il museo del Parmigiano-Reggiano è uno spazio espositivo dedicato al Parmigiano-Reggiano. Collocato dalla nascita (2003) al 2026 all'interno della Corte Castellazzi in via Alessandro Volta 5 a Soragna, dal 13 giugno 2026 si trova nell'ex chiesa dei Cappuccini in piazza Convento 1 a Fontevivo.",
-    "cuisine": "Italian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -725831,10 +725831,10 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Museo del Parmigiano Reggiano. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3867918 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3867918 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3867918 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3867918 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3867918 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo del Parmigiano Reggiano. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Museo del Parmigiano Reggiano. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3867918 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3867918 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3867918 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3867918 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3867918 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 154 (2026-12-15): Wikidata Q3867918 instance of is a museum, not a dish. Cuisine was Italian, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Museo del Parmigiano Reggiano, https://it.wikipedia.org/wiki/Museo_del_Parmigiano_Reggiano"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q3867918. The item is a museum, not a dish. Score 2."
   },
   {
     "id": "scumuni",
@@ -743895,7 +743895,7 @@
     "name": "Hook and Ladder House No. 5–Detroit Fire Department Repair Shop",
     "name_variations": [],
     "description": "The Hook and Ladder House No. 5 and the Detroit Fire Department Repair Shop are two cojoined structures located at 3400 and 3434 Russell Street in Detroit, Michigan. The Hook and Ladder House No. 5 is the second oldest surviving fire station in Detroit, was designated a Michigan State Historic Site in 1975 and was listed on the National Register of Historic Places in 1997.",
-    "cuisine": "Thai",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -743915,10 +743915,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Thai cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The lead was read. Cuisine stays Thai. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The lead does not name one origin. Cuisine stays Thai. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The rest of the introduction does not name one origin. Cuisine stays Thai. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Thai. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5897928 states no country of origin. Cuisine stays Thai. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5897928 states no cuisine. Cuisine stays Thai. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5897928 description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5897928 part of or subclass does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Thai. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Thai cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The lead was read. Cuisine stays Thai. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The lead does not name one origin. Cuisine stays Thai. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The rest of the introduction does not name one origin. Cuisine stays Thai. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Thai. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5897928 states no country of origin. Cuisine stays Thai. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5897928 states no cuisine. Cuisine stays Thai. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5897928 description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5897928 part of or subclass does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 154 (2026-12-15): Wikidata Q5897928 instance of is a building, not a dish. Cuisine was Thai, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hook and Ladder House No. 5–Detroit Fire Department Repair Shop, https://en.wikipedia.org/wiki/Hook_and_Ladder_House_No._5%E2%80%93Detroit_Fire_Department_Repair_Shop"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q5897928. The item is a building, not a dish. Score 2."
   },
   {
     "id": "mcdang",
@@ -751100,7 +751100,7 @@
     "name": "Wrocław Water Tower",
     "name_variations": [],
     "description": "The Wrocław Water Tower (Polish: Wieża ciśnień we Wrocławiu; German: Wasserturm Breslau) is a historic water tower situated in the Borek neighbourhood of Wrocław, Poland.",
-    "cuisine": "Polish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -751120,10 +751120,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Polish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The lead was read. Cuisine stays Polish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The lead does not name one origin. Cuisine stays Polish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The rest of the introduction does not name one origin. Cuisine stays Polish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Polish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1786037 states no country of origin. Cuisine stays Polish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1786037 states no cuisine. Cuisine stays Polish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1786037 description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1786037 part of or subclass does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Polish. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Polish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The lead was read. Cuisine stays Polish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The lead does not name one origin. Cuisine stays Polish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The rest of the introduction does not name one origin. Cuisine stays Polish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Wrocław Water Tower. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Polish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1786037 states no country of origin. Cuisine stays Polish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1786037 states no cuisine. Cuisine stays Polish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1786037 description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1786037 part of or subclass does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q1786037 instance of is a building, not a dish. Cuisine was Polish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Wrocław Water Tower, https://en.wikipedia.org/wiki/Wroc%C5%82aw_Water_Tower"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q1786037. The item is a building, not a dish. Score 2."
   },
   {
     "id": "korycinski",
@@ -757288,7 +757288,7 @@
     "name": "Comparison of Islamic and Jewish dietary laws",
     "name_variations": [],
     "description": "There are some noteworthy similarities between Jewish dietary laws and Islamic dietary laws. Both are meticulously descriptive and have like-minded concepts, but there are also several differences. In Judaism, dietary guidelines are primarily extracted from the Torah and the Talmud. In Islam, dietary guidelines are primarily extracted from the Quran and Muhammad's lifestyle. Permissible foods and drinks are classified as kosher in Judaism and as halal in Islam, while...",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -757308,10 +757308,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4115554 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4115554 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4115554 description does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4115554 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Jewish. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Comparison of Islamic and Jewish dietary laws. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4115554 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4115554 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4115554 description does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4115554 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q4115554 instance of is a list, not a dish. Cuisine was Jewish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Comparison of Islamic and Jewish dietary laws, https://en.wikipedia.org/wiki/Comparison_of_Islamic_and_Jewish_dietary_laws"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q4115554. The item is a list, not a dish. Score 2."
   },
   {
     "id": "tofutti",
@@ -757501,7 +757501,7 @@
     "name": "Sunrider",
     "name_variations": [],
     "description": "Sunrider International, or Sunrider Corporation, is a privately owned multi-level marketing company headquartered in Torrance, California. Sunrider lists thousands of franchise stores and tens of thousands of distributors internationally. Sunrider manufactures health, beauty, food, and household products at four manufacturing plants: Southern California, China, Singapore, and Taiwan. Sunrider does business in 42 countries, and operates offices in 22 countries.",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -757521,10 +757521,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Sunrider. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sunrider. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sunrider. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sunrider. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7641005 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7641005 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7641005 description also states American, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7641005 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Jewish. Cuisine stays Jewish. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Sunrider. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sunrider. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sunrider. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sunrider. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7641005 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7641005 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7641005 description also states American, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7641005 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Jewish. Cuisine stays Jewish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q7641005 instance of is a business, not a dish. Cuisine was Jewish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sunrider, https://en.wikipedia.org/wiki/Sunrider"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q7641005. The item is a business, not a dish. Score 2."
   },
   {
     "id": "boiled-beef",
@@ -758131,7 +758131,7 @@
     "name": "Animals Now",
     "name_variations": [],
     "description": "Animals Now (Hebrew: אנימלס, romanized: Animals, formerly Anonymous for Animal Rights) is an animal rights group based in Israel and founded in 1994. It focuses on exposing cruelty in factory farms, promoting legislation to protect animals, and raising public awareness.",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -758151,10 +758151,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Animals Now. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Animals Now. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Animals Now. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Animals Now. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4770040 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4770040 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4770040 description also states Israeli, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4770040 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Jewish. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Animals Now. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Animals Now. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Animals Now. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Animals Now. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4770040 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4770040 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4770040 description also states Israeli, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4770040 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q4770040 instance of is a business, not a dish. Cuisine was Jewish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Animals Now, https://en.wikipedia.org/wiki/Animals_Now"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q4770040. The item is a business, not a dish. Score 2."
   },
   {
     "id": "simla-hadasha",
@@ -758522,7 +758522,7 @@
     "name": "Jewish Veg",
     "name_variations": [],
     "description": "Jewish Veg is an international 501(c)(3) charitable organization whose mission is to encourage and help Jews to embrace plant-based diets as an expression of the Jewish values of compassion for animals, concern for health, and care for the environment. Jewish Veg was formerly called Jewish Vegetarians of North America (JVNA) and, prior to that, the Jewish Vegetarian Society of America.",
-    "cuisine": "Jewish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -758542,10 +758542,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Jewish Veg. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Jewish Veg. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Jewish Veg. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Jewish Veg. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q17006788 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q17006788 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q17006788 description does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q17006788 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Jewish. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Jewish Veg. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Jewish Veg. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Jewish Veg. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Jewish Veg. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q17006788 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q17006788 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q17006788 description does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q17006788 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q17006788 instance of is a business, not a dish. Cuisine was Jewish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jewish Veg, https://en.wikipedia.org/wiki/Jewish_Veg"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q17006788. The item is a business, not a dish. Score 2."
   },
   {
     "id": "secrets-of-a-jewish-mother",
@@ -760742,7 +760742,7 @@
     "name": "Global City Innovative College",
     "name_variations": [],
     "description": "Global City Innovative College is a private college in Makati, Metro Manila, Philippines. It began in 2002 when a group of entrepreneurs joined to establish the first collegiate education center in what was then the Fort Bonifacio Special Economic Zone. It is non-denominational, co-educational, and primarily serves the students in its area. Known as \"the Yellow Building,\" the school was located along 31st Street at the corner of 2nd Avenue near Metro Manila's main...",
-    "cuisine": "Philippine",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -760762,10 +760762,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Filipino cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Global City Innovative College. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Global City Innovative College. The lead does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Global City Innovative College. The rest of the introduction does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Global City Innovative College. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5570176 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5570176 states no cuisine. Cuisine stays Philippine. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5570176 description does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5570176 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Filipino cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Global City Innovative College. The lead was read. Cuisine stays Philippine. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Global City Innovative College. The lead does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Global City Innovative College. The rest of the introduction does not name one origin. Cuisine stays Philippine. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Global City Innovative College. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Philippine. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5570176 states no country of origin. Cuisine stays Philippine. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5570176 states no cuisine. Cuisine stays Philippine. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5570176 description does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5570176 part of or subclass does not state one cuisine. Cuisine stays Philippine. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Philippine. Cuisine stays Philippine. Score stays 4. Pass 154 (2026-12-15): Wikidata Q5570176 instance of is a business, not a dish. Cuisine was Philippine, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Global City Innovative College, https://en.wikipedia.org/wiki/Global_City_Innovative_College"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q5570176. The item is a business, not a dish. Score 2."
   },
   {
     "id": "dencio-s",
@@ -767139,7 +767139,7 @@
     "name": "Kweilin Street Night Market",
     "name_variations": [],
     "description": "Kweilin Street Night Market (Chinese: 桂林夜市) is a commercial and social activity in which unlicenced hawkers set up their mobile food stores and stalls to sell local street foods and groceries in Kweilin Street (桂林街), Sham Shui Po, Hong Kong. Typically, the street provides various goods and meets residents' needs with stores, shops and restaurants. Yet, during the first to third days of Chinese New Year, which are public holidays in Hong Kong, shops in Kweilin Street would...",
-    "cuisine": "Cantonese",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -767159,10 +767159,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Cantonese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The lead was read. Cuisine stays Cantonese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The lead does not name one origin. Cuisine stays Cantonese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The rest of the introduction does not name one origin. Cuisine stays Cantonese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Cantonese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q11111612 states no country of origin. Cuisine stays Cantonese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q11111612 states no cuisine. Cuisine stays Cantonese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q11111612 description also states Hong Kong, which was not applied. Cuisine stays Cantonese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Cantonese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q11111612 part of or subclass does not state one cuisine. Cuisine stays Cantonese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Cantonese. Cuisine stays Cantonese. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Cantonese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The lead was read. Cuisine stays Cantonese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The lead does not name one origin. Cuisine stays Cantonese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The rest of the introduction does not name one origin. Cuisine stays Cantonese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kweilin Street Night Market. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Cantonese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q11111612 states no country of origin. Cuisine stays Cantonese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q11111612 states no cuisine. Cuisine stays Cantonese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q11111612 description also states Hong Kong, which was not applied. Cuisine stays Cantonese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Cantonese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q11111612 part of or subclass does not state one cuisine. Cuisine stays Cantonese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Cantonese. Cuisine stays Cantonese. Score stays 4. Pass 154 (2026-12-15): Wikidata Q11111612 instance of is a building, not a dish. Cuisine was Cantonese, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kweilin Street Night Market, https://en.wikipedia.org/wiki/Kweilin_Street_Night_Market"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q11111612. The item is a building, not a dish. Score 2."
   },
   {
     "id": "tacho",
@@ -781739,7 +781739,7 @@
     "name": "Museo Etnográfico de la Lechería",
     "name_variations": [],
     "description": "El Museo Etnográfico de la Lechería pertenece a la red de museos etnográficos de Asturias.​ Está situado en la localidad asturiana de La Foz de Morcín. Inaugurado en el año 1993, el museo está dedicado a la leche, el queso y la manteca.",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -781759,10 +781759,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Museo Etnográfico de la Lechería. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5195540 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5195540 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5195540 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5195540 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5195540 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo Etnográfico de la Lechería. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Museo Etnográfico de la Lechería. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5195540 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5195540 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5195540 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5195540 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5195540 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q5195540 instance of is a museum, not a dish. Cuisine was Spanish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Museo Etnográfico de la Lechería, https://es.wikipedia.org/wiki/Museo_Etnogr%C3%A1fico_de_la_Lecher%C3%ADa"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q5195540. The item is a museum, not a dish. Score 2."
   },
   {
     "id": "museo-de-la-sidra",
@@ -782099,7 +782099,7 @@
     "name": "Ebro Foods",
     "name_variations": [],
     "description": "Ebro Foods, S.A. (anteriormente Ebro Puleva) es el mayor grupo del sector de la alimentación en España por facturación. Sus principales productos son: arroz, pasta y biotecnología. Ebro Foods es líder mundial en el sector del arroz y el segundo fabricante mundial de pasta. Hasta las ventas de las divisiones correspondientes, era también el primer grupo azucarero de España y la primera compañía en comercialización de productos lácteos de valor añadido en España. La empresa...",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -782119,10 +782119,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Ebro Foods. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ebro Foods. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ebro Foods. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ebro Foods. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Ebro Foods. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1280101 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1280101 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1280101 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1280101 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1280101 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Ebro Foods. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ebro Foods. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ebro Foods. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ebro Foods. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Ebro Foods. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1280101 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1280101 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1280101 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1280101 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1280101 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q1280101 instance of is a business, not a dish. Cuisine was Spanish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ebro Foods, https://es.wikipedia.org/wiki/Ebro_Foods"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q1280101. The item is a business, not a dish. Score 2."
   },
   {
     "id": "porron",
@@ -783301,7 +783301,7 @@
     "name": "Museo del Chocolate (Barcelona)",
     "name_variations": [],
     "description": "El museo del Chocolate​ (en catalán: Museu de la Xocolata) es un museo privado en la ciudad de Barcelona, España. Propiedad del Gremio de Pastelería de Barcelona dedicado en exclusiva al chocolate. El museo abrió sus puertas por primera vez en el año 2000, como una pequeña empresa de los miembros del gremio. Se encuentra ubicado en la Calle Comercio 36, en El Borne, Ciudad Vieja, en al antiguo Convento de Sant Agustí Vell. Ofrece un recorrido por la historia del...",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -783321,10 +783321,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Museo del Chocolate (Barcelona). No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2890127 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2890127 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2890127 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2890127 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2890127 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo del Chocolate (Barcelona). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Museo del Chocolate (Barcelona). No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2890127 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2890127 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2890127 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2890127 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2890127 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q2890127 instance of is a museum, not a dish. Cuisine was Spanish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Museo del Chocolate (Barcelona), https://es.wikipedia.org/wiki/Museo_del_Chocolate_(Barcelona)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q2890127. The item is a museum, not a dish. Score 2."
   },
   {
     "id": "gastronomia-de-espana",
@@ -789451,7 +789451,7 @@
     "name": "Fiesta del Pimiento de Torquemada",
     "name_variations": [],
     "description": "La Fiesta del Pimiento de Torquemada es una feria de carácter gastronómico de gran repercusión dentro y fuera de la provincia de Palencia. El año 2011 fue su XVIII edición, y cada año su aforo va aumentando. Tiene lugar en el mes de septiembre.​",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -789471,10 +789471,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Fiesta del Pimiento de Torquemada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5861778 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5861778 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5861778 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5861778 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fiesta del Pimiento de Torquemada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Fiesta del Pimiento de Torquemada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5861778 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5861778 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5861778 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5861778 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q5861778 instance of is an event, not a dish. Cuisine was Spanish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fiesta del Pimiento de Torquemada, https://es.wikipedia.org/wiki/Fiesta_del_Pimiento_de_Torquemada"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q5861778. The item is an event, not a dish. Score 2."
   },
   {
     "id": "anchoa-en-salazon",
@@ -789871,7 +789871,7 @@
     "name": "Fiesta de la Vendimia (Jerez de la Frontera)",
     "name_variations": [],
     "description": "Las Fiestas de la Vendimia de Jerez de la Frontera fue declarada Fiesta de interés Turístico Internacional en 1980. Antiguamente fue conocida como Feria de la Vendimia y recientemente también se la conoce como Fiestas de Otoño,​ siendo un conjunto de celebraciones que se llevan a cabo en Jerez de la Frontera (Andalucía, España) en las que se realizan actividades relacionadas principalmente con el mundo del vino. Las principales actividades suelen celebrarse en la segunda...",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -789891,10 +789891,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5861717 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5861717 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5861717 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5861717 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5861717 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera). No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5861717 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5861717 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5861717 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5861717 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5861717 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q5861717 instance of is an event, not a dish. Cuisine was Spanish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Fiesta de la Vendimia (Jerez de la Frontera), https://es.wikipedia.org/wiki/Fiesta_de_la_Vendimia_(Jerez_de_la_Frontera)"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q5861717. The item is an event, not a dish. Score 2."
   },
   {
     "id": "saul-cepeda-lezcano",
@@ -794551,7 +794551,7 @@
     "name": "Triticatum",
     "name_variations": [],
     "description": "La Fundació Triticatum es un proyecto sin ánimo de lucro dedicado a la investigación y cultivo de semillas antiguas y tradicionales de las distintas especies de trigo. Con sede en Sales de Llierca (provincia de Gerona, España), fue fundado por Víctor Garcia Torres y en él participan campesinos, panaderos y otros profesionales.​ La actual panadería española se elabora mayoritariamente con variedades híbridas de alto rendimiento, y apenas un 10% son semillas antiguas.​ En...",
-    "cuisine": "Spanish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -794571,10 +794571,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Triticatum. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Triticatum. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Triticatum. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Triticatum. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Triticatum. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110746172 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110746172 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110746172 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q110746172 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110746172 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Triticatum. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Triticatum. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Triticatum. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Triticatum. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Triticatum. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110746172 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110746172 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110746172 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q110746172 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110746172 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q110746172 instance of is not a dish, not a dish. Cuisine was Spanish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Triticatum, https://es.wikipedia.org/wiki/Triticatum"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q110746172. The item is not a dish, not a dish. Score 2."
   },
   {
     "id": "chusco-pan",
@@ -870706,7 +870706,7 @@
     "name": "Maître fromager",
     "name_variations": [],
     "description": "Un maître fromager est une dénomination française parmi d'autres pour une personne ayant des connaissances techniques en transformation du lait en fromage et de son affinage. Ces connaissances peuvent être obtenues par de l'expérience et, éventuellement, des études et un diplôme, qui lui feront connaitre différentes races de bovins, d'ovins, de caprins, et leur lait, ainsi que les conditions d'affinage des transformations fromagères qui s'effectue dans une cave ou en...",
-    "cuisine": "French",
+    "cuisine": "Unspecified",
     "category": "cheese",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -870726,10 +870726,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Maître fromager. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Maître fromager. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Maître fromager. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Maître fromager. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Maître fromager. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1311222 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1311222 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1311222 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1311222 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Fromage. Pass 123 (2026-12-15): Opened Wikipedia: Maître fromager. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Maître fromager. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Maître fromager. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Maître fromager. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Maître fromager. No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1311222 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1311222 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1311222 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1311222 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 154 (2026-12-15): Wikidata Q1311222 instance of is not a dish, not a dish. Cuisine was French, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maître fromager, https://fr.wikipedia.org/wiki/Ma%C3%AEtre_fromager"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q1311222. The item is not a dish, not a dish. Score 2."
   },
   {
     "id": "strata-gastronomie",
@@ -966342,7 +966342,7 @@
     "name": "Museo della fontina e centro visitatori",
     "name_variations": [],
     "description": "Il museo della fontina e centro visitatori è un museo valdostano sito a Valpelline, nella valle omonima, dedicato alla storia e alla produzione della fontina. Il centro visitatori, che costituisce un vero e proprio museo, è stato aperto nel 2003. Il percorso museale presenta su due piani la storia, l'ambiente e la lavorazione della fontina, formaggio valdostano certificato DOP dal 1996. Completa la visita una sezione sull'artigianato locale e la visita ai magazzini di...",
-    "cuisine": "Italian",
+    "cuisine": "Unspecified",
     "category": "cheese",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -966362,10 +966362,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Formaggi. Pass 123 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Museo della fontina e centro visitatori. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q55675072 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q55675072 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q55675072 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q55675072 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q55675072 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Formaggi. Pass 123 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo della fontina e centro visitatori. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Museo della fontina e centro visitatori. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q55675072 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q55675072 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q55675072 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q55675072 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q55675072 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 154 (2026-12-15): Wikidata Q55675072 instance of is a museum, not a dish. Cuisine was Italian, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Museo della fontina e centro visitatori, https://it.wikipedia.org/wiki/Museo_della_fontina_e_centro_visitatori"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q55675072. The item is a museum, not a dish. Score 2."
   },
   {
     "id": "gruppo-veronesi",
@@ -971393,7 +971393,7 @@
     "name": "Museo dell'aceto balsamico tradizionale",
     "name_variations": [],
     "description": "Il Museo dell'aceto balsamico tradizionale è un museo gastronomico situato a Spilamberto, in provincia di Modena. Il museo è allestito all'interno di Villa Comunale Fabriani, elegante edificio del XVIII secolo.",
-    "cuisine": "Italian",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -971413,10 +971413,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Cucina emiliana. Pass 123 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Museo dell'aceto balsamico tradizionale. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q55360886 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q55360886 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q55360886 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q55360886 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q55360886 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Cucina emiliana. Pass 123 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Museo dell'aceto balsamico tradizionale. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Museo dell'aceto balsamico tradizionale. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q55360886 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q55360886 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q55360886 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q55360886 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q55360886 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 154 (2026-12-15): Wikidata Q55360886 instance of is a museum, not a dish. Cuisine was Italian, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Museo dell'aceto balsamico tradizionale, https://it.wikipedia.org/wiki/Museo_dell%27aceto_balsamico_tradizionale"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q55360886. The item is a museum, not a dish. Score 2."
   },
   {
     "id": "nobile-di-parma",
@@ -990490,7 +990490,7 @@
     "name": "Vuoden kokki",
     "name_variations": [],
     "description": "Vuoden Kokki oli vuoteen 2020 asti Elo-säätiön vuosittain järjestämä alan ammattilaisten suomenmestaruuskilpailu, jossa tuomaristo arvioi kokkien valmistamia ruokia. Vuodesta 2021 eteenpäin päävastuun järjestämisestä otti Wihurin Metro-tukku yhteistyössä Vuoden Kokki Akatemian sekä yhteistyötahojen kanssa. Kilpailua on järjestetty vuodesta 1995. Ensimmäisen voiton vei Pekka Terävä. Vuonna 2022 kilpailun voitti Jonathan Slotte. Vuodesta 2013 Vuoden Kokki -kilpailun...",
-    "cuisine": "Finnish",
+    "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -990510,10 +990510,10 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fi.wikipedia category Suomalainen keittiö. Pass 123 (2026-12-15): Opened Wikipedia: Vuoden kokki. The lead was read. Cuisine stays Finnish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vuoden kokki. The lead does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vuoden kokki. The rest of the introduction does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vuoden kokki. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Finnish. Score stays 4. Pass 130 (2026-12-15): Opened fi Wikipedia: Vuoden kokki. No tight frame naming one cuisine was applied. Cuisine stays Finnish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q20918066 states no country of origin. Cuisine stays Finnish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q20918066 states no cuisine. Cuisine stays Finnish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q20918066 description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q20918066 fi description does not state only Finnish. Cuisine stays Finnish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q20918066 part of or subclass does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fi.wikipedia.org does not state one cuisine. Cuisine stays Finnish. Score stays 4.",
+    "source_notes": "Bare expansion from fi.wikipedia category Suomalainen keittiö. Pass 123 (2026-12-15): Opened Wikipedia: Vuoden kokki. The lead was read. Cuisine stays Finnish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Vuoden kokki. The lead does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Vuoden kokki. The rest of the introduction does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Vuoden kokki. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Finnish. Score stays 4. Pass 130 (2026-12-15): Opened fi Wikipedia: Vuoden kokki. No tight frame naming one cuisine was applied. Cuisine stays Finnish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q20918066 states no country of origin. Cuisine stays Finnish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q20918066 states no cuisine. Cuisine stays Finnish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q20918066 description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q20918066 fi description does not state only Finnish. Cuisine stays Finnish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q20918066 part of or subclass does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fi.wikipedia.org does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 154 (2026-12-15): Wikidata Q20918066 instance of is not a dish, not a dish. Cuisine was Finnish, now Unspecified. Score was 4, now 2.",
     "from_scratch_notes": "",
-    "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Vuoden kokki, https://fi.wikipedia.org/wiki/Vuoden_kokki"
+    "authenticity_score": 2,
+    "authenticity_basis": "Wikidata Q20918066. The item is not a dish, not a dish. Score 2."
   },
   {
     "id": "kampanisu",
