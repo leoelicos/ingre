@@ -572,9 +572,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.20 Brand Health Dashboard
 **Acceptance criteria:**
-- [ ] Simple admin view shows key event counts from Supabase.
-- [ ] Query tests pass.
-- [ ] Protected.
+- [ ] Simple admin view shows key event counts from Supabase. *(Not built. Events are logged on the device only, by the owner's decision on #222; sending them to a server needs a consent decision. The repo does not use Supabase. The nearest thing is the device-only owner view in A.20, open PR #347. See `docs/BRAND_HEALTH.md`.)*
+- [ ] Query tests pass. *(No server query exists. The doc test added here checks the record against the code and migrations.)*
+- [ ] Protected. *(No admin view exists. There is also no owner or admin role.)*
+
+*Implementation note (D.20): see the open questions in the PR.*
 
 ---
 
