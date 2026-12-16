@@ -17,6 +17,8 @@ import {
 import { Analytics } from '@vercel/analytics/react'
 import { Header } from './components/Header'
 import { BottomNav } from './components/BottomNav/BottomNav'
+import { Credits } from './components/Credits/Credits'
+import { useFlag } from './utils/flags/useFlag'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { Login } from './pages/Admin/Login'
 import { NoMatch } from './pages/Admin/NoMatch'
@@ -123,6 +125,7 @@ export const SiteAnalytics: FC<{ mode: string }> = ({ mode }) =>
  */
 export const Ingre: FC = () => {
   const [locale] = useLocale()
+  const credits = useFlag('credits')
   changeTitle(translate('list.title'))
   return (
     <LocaleBoundary locale={locale}>
@@ -247,6 +250,8 @@ export const Ingre: FC = () => {
                       />
                     </Routes>
                   </FirstRun>
+                  {/* D.15: GitHub link and "Made by", only with the credits flag. */}
+                  {credits && <Credits />}
                   <BottomNav />
                   <SiteAnalytics mode={APP_MODE} />
                 </GuestsProvider>
