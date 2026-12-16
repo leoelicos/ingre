@@ -508,8 +508,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.9 Feature Flags & Gradual Cross-Platform Rollout
 **Acceptance criteria:**
-- [ ] Same flag endpoint respected on web and iOS.
-- [ ] Flag client tests pass on both.
+- [ ] Same flag endpoint respected on web and iOS. *(Not met. iOS now has helpers in `ios/IngreCore/Sources/IngreCore/ServerFlags.swift` that ask for and read the `featureFlags` query, but nothing calls them, and the query itself is only in the open B.15 PR #361. See the PR.)*
+- [ ] Flag client tests pass on both. *(`ios/IngreCore/Tests/IngreCoreTests/ServerFlagsTests.swift` is written but not run: this box has no Swift toolchain, so the `native` CI must confirm it. The web flag tests are on main.)*
+
+*Implementation note (D.9): see the open questions in the PR.*
 
 ## D.10 Shared Content & Catalogue Pipeline
 **Acceptance criteria:**
