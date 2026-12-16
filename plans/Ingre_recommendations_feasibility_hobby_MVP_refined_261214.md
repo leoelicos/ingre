@@ -498,8 +498,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.7 Consistent Onboarding & First-Value Moment
 **Acceptance criteria:**
-- [ ] Same 3 questions / first-value action on both platforms.
-- [ ] Flow tests pass.
+- [ ] Same 3 questions / first-value action on both platforms. *(Not met. `design/onboarding.json` records the web flow (landing, three questions guidance/diet/avoid, Explore) as the contract, and `docs/ONBOARDING.md` compares platforms. iOS has no first run on main (open #385 adds a three-step walkthrough that is not questions), and Android has none. Whether the native apps should follow the web flow is Leo's call. See the PR.)*
+- [ ] Flow tests pass. *(The contract tests in `client/src/utils/firstRun/__tests__/onboardingContract.test.ts` pass and keep the contract in step with the web code. They do not test a flow on iOS or Android, so left unticked.)*
+
+*Implementation note (D.7): see the open questions in the PR.*
 
 ## D.8 App Store + Web Presence Alignment
 **Acceptance criteria:**
