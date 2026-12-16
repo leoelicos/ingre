@@ -567,8 +567,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.19 Design QA & Cross-Device Review Process
 **Acceptance criteria:**
-- [ ] PR template checklist includes web + iOS screenshot review.
-- [ ] Checklist present.
+- [x] PR template checklist includes web + iOS screenshot review. *(`.github/pull_request_template.md`, new on this branch, asks for web screenshots at 390 px and 1280 px (and 320 px) and iOS simulator screenshots. Conflicts with D.12's template in open PR #398.)*
+- [x] Checklist present. *(`docs/DESIGN_QA.md` has the same checklist; a client test keeps the two copies the same.)*
+
+*Implementation note (D.19): see the open questions in the PR.*
 
 ## D.20 Brand Health Dashboard
 **Acceptance criteria:**
