@@ -513,8 +513,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.10 Shared Content & Catalogue Pipeline
 **Acceptance criteria:**
-- [ ] Same recipe ID returns identical data on web and native.
-- [ ] Contract tests pass.
+- [ ] Same recipe ID returns identical data on web and native. *(iOS: yes, its copy is made from the web files at build time. Android: its committed copy had 14 of the 30 web recipes and is now generated from the web catalogue, so all 30 match on id, name, portions and ingredients. Left unticked: Android stores the method as one text, and the Android build and tests were not run here.)*
+- [x] Contract tests pass. *(`npm run test:catalogue`: 5 tests pass locally, and the main CI job runs them.)*
+
+*Implementation note (D.10): see the open questions in the PR.*
 
 ## D.11 Notification & Engagement Strategy
 **Acceptance criteria:**
