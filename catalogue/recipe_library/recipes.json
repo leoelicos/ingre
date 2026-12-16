@@ -1028441,12 +1028441,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Urta a la roteña - Fácil",
+        "author": "",
+        "year": "",
+        "url": "https://recetas.elperiodico.com/urta-a-la-rotena",
+        "publication": "RecetasGratis",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Urta a la roteña. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Urta a la roteña. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Urta a la roteña. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Urta a la roteña. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Urta a la roteña. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6158085 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6158085 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6158085 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6158085 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Urta a la roteña. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Urta a la roteña. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Urta a la roteña. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Urta a la roteña. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Urta a la roteña. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6158085 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6158085 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6158085 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6158085 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): RecetasGratis states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Urta a la roteña, https://es.wikipedia.org/wiki/Urta_a_la_rote%C3%B1a"
+    "authenticity_basis": "Urta a la roteña - Fácil, https://recetas.elperiodico.com/urta-a-la-rotena"
   },
   {
     "id": "pajarete",
