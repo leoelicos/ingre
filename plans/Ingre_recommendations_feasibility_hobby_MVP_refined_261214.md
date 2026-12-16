@@ -524,8 +524,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.12 Accessibility & Inclusive Design Standards
 **Acceptance criteria:**
-- [ ] Shared checklist in docs and PR template.
-- [ ] Key screens pass axe / Xcode audit.
+- [x] Shared checklist in docs and PR template. *(`docs/ACCESSIBILITY.md` and `.github/pull_request_template.md` carry the same checklist, drawn from the `AGENTS.md` house rules; a client test keeps the two copies the same.)*
+- [ ] Key screens pass axe / Xcode audit. *(Web axe checks on main cover Explore, list, login and signup; the wider web coverage is in open PR #332 (A.12). The iOS Xcode audit is in open PR #380 (C.14), whose `ios-simulator` CI failed. Android has no audit. Which screens are "key" is an open question.)*
+
+*Implementation note (D.12): see the open questions in the PR.*
 
 ## D.13 Monetization & Entitlement Consistency
 **Status:** Locked. Donation model, all free.
