@@ -518,9 +518,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.11 Notification & Engagement Strategy
 **Acceptance criteria:**
-- [ ] Strategy documented (local notifications + in-app).
-- [ ] Local expiry reminder works.
-- [ ] Scheduler tests pass.
+- [x] Strategy documented (local notifications + in-app). *(`docs/NOTIFICATIONS.md` records local notifications and in-app alerts only, with no remote push, and where each piece lives. Wording and channel choices are listed as not decided.)*
+- [ ] Local expiry reminder works. *(The iOS reminder is C.10, open PR #376, whose `ios` and `ios-simulator` CI passed; it is not merged to main. The web has only the in-app expiry alert in A.6, open PR #335.)*
+- [ ] Scheduler tests pass. *(The iOS scheduler tests are in #376 and passed in its `native` CI, but are not on main. The doc test added here checks the strategy record against the code, not the scheduler.)*
+
+*Implementation note (D.11): see the open questions in the PR.*
 
 ## D.12 Accessibility & Inclusive Design Standards
 **Acceptance criteria:**
