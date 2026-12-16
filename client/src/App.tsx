@@ -17,6 +17,7 @@ import {
 import { Analytics } from '@vercel/analytics/react'
 import { Header } from './components/Header'
 import { BottomNav } from './components/BottomNav/BottomNav'
+import { SeasonalBanner } from './components/SeasonalBanner/SeasonalBanner'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { Login } from './pages/Admin/Login'
 import { NoMatch } from './pages/Admin/NoMatch'
@@ -135,6 +136,8 @@ export const Ingre: FC = () => {
                   <FirstRun>
                     <SkipLink />
                     <Header />
+                    {/* D.18: seasonal banner, only with the seasonal flag and an active campaign. */}
+                    <SeasonalBanner />
                     <Routes>
                       <Route
                         path="/setup"
