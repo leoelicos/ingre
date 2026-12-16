@@ -503,8 +503,10 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.8 App Store + Web Presence Alignment
 **Acceptance criteria:**
-- [ ] Tagline and key images consistent.
-- [ ] Copy matches brand guide.
+- [ ] Tagline and key images consistent. *(Recorded, not made consistent. `docs/PRESENCE.md` lists the names and icons on web, iOS and Android, checked by a test. The names differ (ingré, ingre, INGRE) and there is no tagline; both are Leo's call. The icons are the same mark with different backgrounds.)*
+- [ ] Copy matches brand guide. *(Blocked: the brand guide is D.2 (#388), not on main, and there is no store copy yet. See the PR.)*
+
+*Implementation note (D.8): see the open questions in the PR.*
 
 ## D.9 Feature Flags & Gradual Cross-Platform Rollout
 **Acceptance criteria:**
