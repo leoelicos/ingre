@@ -958811,11 +958811,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Lacón con grelos. Receta tradicional gallega - De Rechupete",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/lacon-con-grelos-receta-tradicional-galega/7363/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Lacón con grelos. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lacón con grelos. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lacón con grelos. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lacón con grelos. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Lacón con grelos. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q9019810 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q9019810 cuisine states Galician, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q9019810 fr description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q9019810 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine espagnole. Pass 123 (2026-12-15): Opened Wikipedia: Lacón con grelos. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lacón con grelos. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Lacón con grelos. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lacón con grelos. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Lacón con grelos. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q9019810 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q9019810 cuisine states Galician, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q9019810 fr description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q9019810 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Lacón con grelos, https://fr.wikipedia.org/wiki/Lac%C3%B3n_con_grelos"
+    "authenticity_basis": "Lacón con grelos. Receta tradicional gallega - De Rechupete, https://www.abc.es/recetasderechupete/lacon-con-grelos-receta-tradicional-galega/7363/"
   },
   {
     "id": "canas",
