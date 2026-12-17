@@ -1032040,11 +1032040,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Moraga de sardinas a la malagueña, sofrito corto y pescado jugoso",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/moraga-de-sardinas-a-la-malaguena-sofrito-corto-y-pescado-jugoso/171087/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Moraga de sardinas. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6023486 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6023486 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6023486 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Moraga de sardinas. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Moraga de sardinas. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6023486 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6023486 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6023486 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Moraga de sardinas, https://es.wikipedia.org/wiki/Moraga_de_sardinas"
+    "authenticity_basis": "Moraga de sardinas a la malagueña, sofrito corto y pescado jugoso, https://www.abc.es/recetasderechupete/moraga-de-sardinas-a-la-malaguena-sofrito-corto-y-pescado-jugoso/171087/"
   },
   {
     "id": "gazpacho-de-jeringuilla",
@@ -1032732,11 +1032744,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Atún encebollado con patatas",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/atun-encebollado-con-patatas/136213/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Atún encebollado. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Atún encebollado. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Atún encebollado. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Atún encebollado. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Atún encebollado. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16489181 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16489181 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16489181 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16489181 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16489181 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Andalucía. Pass 123 (2026-12-15): Opened Wikipedia: Atún encebollado. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Atún encebollado. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Atún encebollado. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Atún encebollado. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Atún encebollado. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16489181 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16489181 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16489181 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q16489181 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16489181 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Atún encebollado, https://es.wikipedia.org/wiki/At%C3%BAn_encebollado"
+    "authenticity_basis": "Atún encebollado con patatas, https://www.abc.es/recetasderechupete/atun-encebollado-con-patatas/136213/"
   },
   {
     "id": "sopa-hervida",
@@ -1037167,11 +1037191,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Castañas con leche y canela, un postre gallego de otoño",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/castanas-con-leche-y-canela-un-postre-gallego-de-otono/178768/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Galicia. Pass 123 (2026-12-15): Opened Wikipedia: Castañas con leche. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Castañas con leche. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Castañas con leche. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Castañas con leche. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Castañas con leche. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6406630 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6406630 cuisine states Galician, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6406630 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Galicia. Pass 123 (2026-12-15): Opened Wikipedia: Castañas con leche. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Castañas con leche. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Castañas con leche. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Castañas con leche. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Castañas con leche. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6406630 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6406630 cuisine states Galician, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6406630 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Castañas con leche, https://es.wikipedia.org/wiki/Casta%C3%B1as_con_leche"
+    "authenticity_basis": "Castañas con leche y canela, un postre gallego de otoño, https://www.abc.es/recetasderechupete/castanas-con-leche-y-canela-un-postre-gallego-de-otono/178768/"
   },
   {
     "id": "chula",
@@ -1038959,11 +1038995,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Pastel de Cabracho, un clásico de Navidad - De Rechupete",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/receta-de-pastel-de-cabracho/461/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía del País Vasco. Pass 123 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Pastel de cabracho. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5697020 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5697020 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5697020 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5697020 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state only Spanish. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía del País Vasco. Pass 123 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pastel de cabracho. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Pastel de cabracho. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5697020 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5697020 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5697020 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5697020 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state only Spanish. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pastel de cabracho, https://es.wikipedia.org/wiki/Pastel_de_cabracho"
+    "authenticity_basis": "Pastel de Cabracho, un clásico de Navidad - De Rechupete, https://www.abc.es/recetasderechupete/receta-de-pastel-de-cabracho/461/"
   },
   {
     "id": "caserio-tolare",
