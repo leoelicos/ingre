@@ -911444,12 +911444,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Schweinsbraten mit Biersauce Rezept | Küchengötter",
+        "author": "",
+        "year": "",
+        "url": "https://www.kuechengoetter.de/rezepte/schweinsbraten-mit-biersauce-1083",
+        "publication": "Küchengötter",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is German cuisine. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Schweinsbraten. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Schweinsbraten. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Schweinsbraten. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Schweinsbraten. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Schweinsbraten. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q259148 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q259148 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q259148 description also states Austrian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q259148 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q259148 part of or subclass does not state only German. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Schweinsbraten. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Schweinsbraten. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Schweinsbraten. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Schweinsbraten. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Schweinsbraten. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q259148 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q259148 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q259148 description also states Austrian, which was not applied. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q259148 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q259148 part of or subclass does not state only German. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 164 (2026-12-15): Küchengötter states German. Cuisine stays German. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Schweinsbraten, https://de.wikipedia.org/wiki/Schweinsbraten"
+    "authenticity_basis": "Schweinsbraten mit Biersauce Rezept | Küchengötter, https://www.kuechengoetter.de/rezepte/schweinsbraten-mit-biersauce-1083"
   },
   {
     "id": "wei-lacker",
