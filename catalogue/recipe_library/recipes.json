@@ -720395,11 +720395,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Ricetta Peperoni ripieni di riso - La Ricetta di GialloZafferano",
+        "author": "",
+        "year": "",
+        "url": "https://ricette.giallozafferano.it/Peperoni-ripieni-di-riso.html",
+        "publication": "GialloZafferano",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Italian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Peperoni ripieni. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q115512140 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q115512140 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q115512140 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q115512140 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q115512140 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion. it Wikipedia. Category:Cucina italiana. Pass 123 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Peperoni ripieni. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Peperoni ripieni. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q115512140 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q115512140 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q115512140 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q115512140 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q115512140 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 164 (2026-12-15): GialloZafferano states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Peperoni ripieni, https://it.wikipedia.org/wiki/Peperoni_ripieni"
+    "authenticity_basis": "Ricetta Peperoni ripieni di riso - La Ricetta di GialloZafferano, https://ricette.giallozafferano.it/Peperoni-ripieni-di-riso.html"
   },
   {
     "id": "delizia-al-limone",
@@ -784172,11 +784184,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Picadillo de chorizo con patatas y huevo frito. Prepara pan porque te hará falta",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/picadillo-de-chorizo-con-patatas-y-huevo-frito-prepara-pan-porque-te-hara-falta/158711/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Picadillo de chorizo. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6074880 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6074880 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6074880 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6074880 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6074880 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Picadillo de chorizo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Picadillo de chorizo. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6074880 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6074880 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6074880 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6074880 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6074880 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Picadillo de chorizo, https://es.wikipedia.org/wiki/Picadillo_de_chorizo"
+    "authenticity_basis": "Picadillo de chorizo con patatas y huevo frito. Prepara pan porque te hará falta, https://www.abc.es/recetasderechupete/picadillo-de-chorizo-con-patatas-y-huevo-frito-prepara-pan-porque-te-hara-falta/158711/"
   },
   {
     "id": "elena-santonja",
@@ -789487,11 +789511,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Tortilla paisana",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/tortilla-paisana/11776/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Tortilla paisana. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tortilla paisana. The lead names Spanish. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tortilla paisana. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Tortilla paisana. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6151004 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6151004 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6151004 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6151004 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Tortilla paisana. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tortilla paisana. The lead names Spanish. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tortilla paisana. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Tortilla paisana. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6151004 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6151004 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6151004 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6151004 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tortilla paisana, https://es.wikipedia.org/wiki/Tortilla_paisana"
+    "authenticity_basis": "Tortilla paisana, https://www.abc.es/recetasderechupete/tortilla-paisana/11776/"
   },
   {
     "id": "destilerias-arehucas",
@@ -789697,11 +789733,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Café bombón o expresso bombón",
+        "author": "",
+        "year": "",
+        "url": "https://www.abc.es/recetasderechupete/cafe-bombon-o-expresso-bombon/53959/",
+        "publication": "ABC",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Spanish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Café bombón. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Café bombón. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Café bombón. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Café bombón. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Café bombón. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3821876 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3821876 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3821876 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3821876 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3821876 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Café bombón. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Café bombón. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Café bombón. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Café bombón. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Café bombón. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3821876 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3821876 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3821876 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q3821876 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3821876 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-15): ABC states Spanish. Cuisine stays Spanish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Café bombón, https://es.wikipedia.org/wiki/Caf%C3%A9_bomb%C3%B3n"
+    "authenticity_basis": "Café bombón o expresso bombón, https://www.abc.es/recetasderechupete/cafe-bombon-o-expresso-bombon/53959/"
   },
   {
     "id": "empanada-berciana",
