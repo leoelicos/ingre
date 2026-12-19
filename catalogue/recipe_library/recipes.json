@@ -451,7 +451,7 @@
       "egg",
       "dairy"
     ],
-    "source_notes": "Composed chopped salad associated with the Hollywood Brown Derby. The 1992 Los Angeles Times account uses turkey and Roquefort. The 1987 Los Angeles Times recipe and the Brown Derby book use chicken. This record follows the chicken version and says blue cheese rather than Roquefort. Rechecked 2026-12-05. Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/ Folded in Ensalada Cobb (ensalada-cobb) on 2026-12-05: the same dish on the same page. Pass 80 (2026-12-06): English Wikipedia names Robert Howard Cobb and the United States. Cuisine stays American. Score stays 4.",
+    "source_notes": "Composed chopped salad associated with the Hollywood Brown Derby. The 1992 Los Angeles Times account uses turkey and Roquefort. The 1987 Los Angeles Times recipe and the Brown Derby book use chicken. This record follows the chicken version and says blue cheese rather than Roquefort. Rechecked 2026-12-05. Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/ Folded in Ensalada Cobb (ensalada-cobb) on 2026-12-05: the same dish on the same page. Pass 80 (2026-12-06): English Wikipedia names Robert Howard Cobb and the United States. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): Wikidata states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Dressing is simple vinaigrette made from pantry staples",
     "sources": [
       {
@@ -509,9 +509,21 @@
         "verified": true,
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Cobb Salad — American garden salad",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q1104585",
+        "publication": "Wikidata",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/",
+    "authenticity_basis": "Cobb Salad — American garden salad, https://www.wikidata.org/wiki/Q1104585",
     "name_line": "Named for Robert Howard Cobb."
   },
   {
@@ -893,7 +905,7 @@
     ],
     "known_swaps": [],
     "allergens": [],
-    "source_notes": "Restaurant guacamole with lime. Diana Kennedy's recipe, as printed by the Washington Post from The Cuisines of Mexico (1972), uses onion, chile, cilantro, avocado, and tomato, and no lime. Lime was not removed, because that page is a different version from the one this record describes. Pass 80 (2026-12-06): English Wikipedia gives that gloss and names Mexico. Cuisine stays Mexican. Score stays 4.",
+    "source_notes": "Restaurant guacamole with lime. Diana Kennedy's recipe, as printed by the Washington Post from The Cuisines of Mexico (1972), uses onion, chile, cilantro, avocado, and tomato, and no lime. Lime was not removed, because that page is a different version from the one this record describes. Pass 80 (2026-12-06): English Wikipedia gives that gloss and names Mexico. Cuisine stays Mexican. Score stays 4. Pass 164 (2026-12-15): Wikidata states Mexican. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "Fully fresh ingredients",
     "sources": [
       {
@@ -907,9 +919,21 @@
         "kind": "opened-page",
         "verified": true
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Guacamole — Mexican avocado-based dip, spread, or salad",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q207968",
+        "publication": "Wikidata",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Mexican cuisine. No other country is named."
+      }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "Harper & Row: https://www.washingtonpost.com/recipes/guacamole-tradicional/",
+    "authenticity_basis": "Guacamole — Mexican avocado-based dip, spread, or salad, https://www.wikidata.org/wiki/Q207968",
     "name_line": "From Classical Nahuatl āhuacamōlli, avocado sauce."
   },
   {
@@ -14869,11 +14893,23 @@
         "verified": true,
         "note": "Wikidata Q132190451: pizza variety, usually topped with spicy salami, tomato sauce, mozzarella cheese, chili pepper and olives. Matched this dish name. No ingredients invented."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Diavola pizza — pizza variety, usually topped with spicy salami, tomato sauce, mozzarella cheese, chili pepper and olives",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q132190451",
+        "publication": "Wikidata",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Italian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened French Wikipedia page says pizza diavola (also pizza Diavola and pizza alla diavola) is a traditional pizza of Neapolitan and Italian cuisine, a variant of pizza Margherita, made with tomato sauce, mozzarella, basil, and spicy salami sharpened with chili or chili oil. The infobox ingredients are pizza dough, tomato sauce, mozzarella, basil, spicy salami, and chili or chili oil; chili and chili oil are alternatives. Place in the service is main dish, so category is main. It also names spicy Italian charcuterie such as 'nduja, and international variants (pepperoni, salame piccante, chorizo, merguez, hot sauce, Tabasco, bird's eye chili, and cayenne), which are optional_add rather than the Neapolitan base. The page does not list flour, water, salt, or yeast separately from pizza dough. No author or article year is printed. Name line from the etymology on Wikipedia: Pizza diavola, opened 2026-12-05. Pass 123 (2026-12-15): The first source is a local file path, not a Wikipedia page. It was not opened in this pass. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): The local source file was opened. It is a compiled list of dishes with ingredient lines, not a dish page. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. The opened French Wikipedia page says pizza diavola (also pizza Diavola and pizza alla diavola) is a traditional pizza of Neapolitan and Italian cuisine, a variant of pizza Margherita, made with tomato sauce, mozzarella, basil, and spicy salami sharpened with chili or chili oil. The infobox ingredients are pizza dough, tomato sauce, mozzarella, basil, spicy salami, and chili or chili oil; chili and chili oil are alternatives. Place in the service is main dish, so category is main. It also names spicy Italian charcuterie such as 'nduja, and international variants (pepperoni, salame piccante, chorizo, merguez, hot sauce, Tabasco, bird's eye chili, and cayenne), which are optional_add rather than the Neapolitan base. The page does not list flour, water, salt, or yeast separately from pizza dough. No author or article year is printed. Name line from the etymology on Wikipedia: Pizza diavola, opened 2026-12-05. Pass 123 (2026-12-15): The first source is a local file path, not a Wikipedia page. It was not opened in this pass. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): The local source file was opened. It is a compiled list of dishes with ingredient lines, not a dish page. Cuisine stays Italian. Score stays 4. Pass 164 (2026-12-15): Wikidata states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt. Grouped in the source under: dough.",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pizza diavola, https://fr.wikipedia.org/wiki/Pizza_diavola Wikidata: https://www.wikidata.org/wiki/Q132190451",
+    "authenticity_basis": "Diavola pizza — pizza variety, usually topped with spicy salami, tomato sauce, mozzarella cheese, chili pepper and olives, https://www.wikidata.org/wiki/Q132190451",
     "name_line": "Pizza diavola is Italian for the devil's pizza."
   },
   {
@@ -97167,11 +97203,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Greek dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Patsas — Greek tripe soup",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q13044059",
+        "publication": "Wikidata",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Greek cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Tripe soup. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tripe soup. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tripe soup. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tripe soup. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1089051 states no country of origin. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1089051 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1089051 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1089051 part of or subclass does not state only Greek. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Greek. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Tripe soup. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tripe soup. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tripe soup. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Tripe soup. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1089051 states no country of origin. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1089051 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1089051 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1089051 part of or subclass does not state only Greek. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 164 (2026-12-15): Wikidata states Greek. Cuisine stays Greek. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tripe soup, https://en.wikipedia.org/wiki/Tripe_soup"
+    "authenticity_basis": "Patsas — Greek tripe soup, https://www.wikidata.org/wiki/Q13044059"
   },
   {
     "id": "psarosoupa",
@@ -201050,11 +201098,23 @@
         "verified": true,
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Chocolate truffle — type of chocolate confectionery, traditionally made with a chocolate ganache centre coated in chocolate",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q1063560",
+        "publication": "Wikidata",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is French cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Chocolate truffle, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chocolate truffle, https://en.wikipedia.org/wiki/Chocolate_truffle. The dish's own page calls it a French chocolate confectionery. The record said British; the page calls it French. Pass 123 (2026-12-15): Opened Wikipedia: Chocolate truffle. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chocolate truffle. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chocolate truffle. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1063560 states British, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1063560 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1063560 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1063560 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Chocolate truffle, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chocolate truffle, https://en.wikipedia.org/wiki/Chocolate_truffle. The dish's own page calls it a French chocolate confectionery. The record said British; the page calls it French. Pass 123 (2026-12-15): Opened Wikipedia: Chocolate truffle. The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chocolate truffle. The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chocolate truffle. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1063560 states British, which was not applied. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1063560 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1063560 description does not state one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1063560 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Wikidata states French. Cuisine stays French. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chocolate truffle, https://en.wikipedia.org/wiki/Chocolate_truffle. The dish's own page calls it a French chocolate confectionery.",
+    "authenticity_basis": "Chocolate truffle — type of chocolate confectionery, traditionally made with a chocolate ganache centre coated in chocolate, https://www.wikidata.org/wiki/Q1063560",
     "name_line": "Named for its resemblance to the truffle fungus."
   },
   {
@@ -273762,11 +273822,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Thiebou Diola — (also spelled Ceebu Diola) is a traditional rice-based dish from the Diola (Jola) ethnic group in the Casamance region of southern Senegal.",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q135291985",
+        "publication": "Wikidata",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Senegalese cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from opened category Category:Chicken dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Thiebou Diola, https://en.wikipedia.org/wiki/Thiebou_Diola. The dish's own page calls it a traditional rice dish of the Diola people of Casamance, in southern Senegal. Pass 123 (2026-12-15): Opened Wikipedia: Thiebou Diola. The lead was read. Cuisine stays Senegalese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Thiebou Diola. The lead does not name one origin. Cuisine stays Senegalese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Thiebou Diola. The rest of the introduction does not name one origin. Cuisine stays Senegalese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Thiebou Diola. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Senegalese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q135457738 states no country of origin. Cuisine stays Senegalese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q135457738 states no cuisine. Cuisine stays Senegalese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q135457738 description does not state one cuisine. Cuisine stays Senegalese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Senegalese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q135457738 part of or subclass does not state one cuisine. Cuisine stays Senegalese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Senegalese. Score stays 4.",
+    "source_notes": "Bare expansion from opened category Category:Chicken dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Thiebou Diola, https://en.wikipedia.org/wiki/Thiebou_Diola. The dish's own page calls it a traditional rice dish of the Diola people of Casamance, in southern Senegal. Pass 123 (2026-12-15): Opened Wikipedia: Thiebou Diola. The lead was read. Cuisine stays Senegalese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Thiebou Diola. The lead does not name one origin. Cuisine stays Senegalese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Thiebou Diola. The rest of the introduction does not name one origin. Cuisine stays Senegalese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Thiebou Diola. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Senegalese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q135457738 states no country of origin. Cuisine stays Senegalese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q135457738 states no cuisine. Cuisine stays Senegalese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q135457738 description does not state one cuisine. Cuisine stays Senegalese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Senegalese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q135457738 part of or subclass does not state one cuisine. Cuisine stays Senegalese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Senegalese. Score stays 4. Pass 164 (2026-12-15): Wikidata states Senegalese. Cuisine stays Senegalese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Thiebou Diola, https://en.wikipedia.org/wiki/Thiebou_Diola. The dish's own page calls it a traditional rice dish of the Diola people of Casamance, in southern Senegal."
+    "authenticity_basis": "Thiebou Diola — (also spelled Ceebu Diola) is a traditional rice-based dish from the Diola (Jola) ethnic group in the Casamance region of southern Senegal., https://www.wikidata.org/wiki/Q135291985"
   },
   {
     "id": "arroz-carreteiro",
