@@ -379,9 +379,9 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## B.20 Cost, Scaling, and Disaster-Recovery Plan
 **Acceptance criteria:**
-- [ ] README section on free-tier limits and Supabase.
-- [ ] Backup script (pg_dump or Supabase export) documented and tested locally.
-- [ ] Restore steps written.
+- [x] README section on free-tier limits and Supabase. *(README "Free-tier limits, cost and backups (B.20)": Vercel Hobby, Render free tier and its cold start, Postgres through `DATABASE_URL` (the plan's Supabase free tier is one option), donation-only cost, scaling, backups.)*
+- [x] Backup script (pg_dump or Supabase export) documented and tested locally. *(`server/scripts/backup.sh` runs `pg_dump` in custom format; documented in `docs/BACKUP_RESTORE.md`. Tested locally on 14 December 2026 against PostgreSQL 17.6 with all migrations. `server/src/backup.test.ts` covers it.)*
+- [x] Restore steps written. *(`docs/BACKUP_RESTORE.md` "Restore", checked locally by restoring into a new database.)*
 
 ---
 
