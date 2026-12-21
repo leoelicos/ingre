@@ -220821,11 +220821,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of lamb dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Haneeth — slow-roasted lamb dish from the Arabian Peninsula",
+        "author": "",
+        "year": "",
+        "url": "https://www.wikidata.org/wiki/Q5647753",
+        "publication": "Wikidata",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Yemeni cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of lamb dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Haneeth, https://en.wikipedia.org/wiki/Haneeth. The dish's own page calls it a slow-roasted lamb dish from Yemen. Pass 123 (2026-12-15): Opened Wikipedia: Haneeth. The lead was read. Cuisine stays Yemeni. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Haneeth. The lead does not name one origin. Cuisine stays Yemeni. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Haneeth. The rest of the introduction does not name one origin. Cuisine stays Yemeni. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Haneeth. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Yemeni. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5647753 states Saudi, which was not applied. Cuisine stays Yemeni. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5647753 states no cuisine. Cuisine stays Yemeni. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5647753 description also states Saudi, which was not applied. Cuisine stays Yemeni. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Yemeni. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5647753 part of or subclass does not state one cuisine. Cuisine stays Yemeni. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Yemeni. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of lamb dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Haneeth, https://en.wikipedia.org/wiki/Haneeth. The dish's own page calls it a slow-roasted lamb dish from Yemen. Pass 123 (2026-12-15): Opened Wikipedia: Haneeth. The lead was read. Cuisine stays Yemeni. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Haneeth. The lead does not name one origin. Cuisine stays Yemeni. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Haneeth. The rest of the introduction does not name one origin. Cuisine stays Yemeni. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Haneeth. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Yemeni. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5647753 states Saudi, which was not applied. Cuisine stays Yemeni. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5647753 states no cuisine. Cuisine stays Yemeni. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5647753 description also states Saudi, which was not applied. Cuisine stays Yemeni. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Yemeni. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5647753 part of or subclass does not state one cuisine. Cuisine stays Yemeni. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Yemeni. Score stays 4. Pass 164 (2026-12-15): Wikidata states Yemeni. Cuisine stays Yemeni. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Haneeth, https://en.wikipedia.org/wiki/Haneeth. The dish's own page calls it a slow-roasted lamb dish from Yemen."
+    "authenticity_basis": "Haneeth — slow-roasted lamb dish from the Arabian Peninsula, https://www.wikidata.org/wiki/Q5647753"
   },
   {
     "id": "instant-boiled-mutton",
