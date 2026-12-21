@@ -142,10 +142,12 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.11 Progressive Web App with Offline Cook Mode
 **Acceptance criteria:**
-- [ ] vite-plugin-pwa registers service worker.
-- [ ] Cook mode and current list available offline.
-- [ ] Lighthouse PWA checks pass (manual + CI if possible).
-- [ ] Cache versioned.
+- [x] vite-plugin-pwa registers service worker.
+- [x] Cook mode and current list available offline. (The app shell, every route such as /cook/<id>, and the bundled recipes load with no network; tested in Chrome. Cook mode itself is in unmerged PR #328; the list is device state. Not tried on a phone.)
+- [ ] Lighthouse PWA checks pass (manual + CI if possible). (Not done as written: Lighthouse 12 removed its PWA category. Chrome's installability check runs in e2e instead; open question.)
+- [x] Cache versioned.
+
+**Implementation notes (2026-12-14):** See `docs/PWA.md`. No flag (production build only). Extends the existing `public/manifest.json` and adds `vite-plugin-pwa` with settings in `client/src/utils/pwa/pwaConfig.ts`: app-shell precache, `/index.html` fallback for every page address, versioned cache name, old caches cleaned, silent auto-update. Tests: `pwaConfig.test.ts`, `manifest.test.ts` and `automation/tests/offline.spec.ts` (Playwright, production build). Open questions: Lighthouse, an update prompt, a maskable icon. Verification commands: `cd client && npm test -- --testPathPatterns=pwa` (Jest 30 renamed the option); `npm --prefix automation test` for the offline spec.
 
 ## A.12 Accessibility-First Redesign (WCAG 2.2 AA+)
 **Acceptance criteria:**
