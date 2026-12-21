@@ -2,6 +2,7 @@ import { translate, useT } from '../../i18n'
 import type { FC } from 'react'
 import { useCallback, useState } from 'react'
 import { Group, Input, Label, NumberField } from 'react-aria-components'
+import { NutritionPanel } from '../../components/NutritionPanel'
 import { SaveButton } from '../../components/SaveButton'
 import type { LibraryIngredient, LibraryRecipe } from '../../types/library'
 import type { CopyLine, RecipeCopy } from '../../utils/balance/copies'
@@ -18,6 +19,7 @@ import type { Chip, CopyEntry } from '../../utils/chips/chips'
 import { startSection } from '../../utils/chips/chips'
 import type { ChipsState } from '../../utils/chips/useChips'
 import { containsLine, itemsAllergens } from '../../utils/library/allergens'
+import { useFlag } from '../../utils/flags/useFlag'
 import { catalogue } from '../../utils/library/recipeLibrary'
 import type { SavedState } from '../../utils/saved/useSaved'
 import { focusById } from '../../utils/focus'
@@ -87,6 +89,7 @@ export const OriginalDetails: FC<{
   items?: readonly LibraryIngredient[]
   listCopy?: RecipeCopy | null
 }> = ({ recipe, title, saved, items = catalogue, listCopy = null }) => {
+  const nutritionOn = useFlag('nutrition')
   const copy = newCopy(recipe.id)
   const lines = copyLines(recipe, copy, items)
   return (
@@ -112,6 +115,12 @@ export const OriginalDetails: FC<{
         recipe={recipe}
         title={title}
       />
+      {nutritionOn && (
+        <NutritionPanel
+          recipe={recipe}
+          items={items}
+        />
+      )}
       <Method recipe={recipe} />
       <Notes notes={recipeNotes(lines)} />
     </>

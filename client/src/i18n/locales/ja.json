@@ -636,5 +636,12 @@
     "previous": "前へ",
     "next": "次へ",
     "pageSize": "1ページの行数"
+  },
+  "nutrition": {
+    "title": "栄養（およその値）",
+    "perServing": "1人分：{{energyKcal}} kcal、たんぱく質 {{proteinG}} g、脂質 {{fatG}} g、炭水化物 {{carbsG}} g",
+    "notCounted": "{{lines}}種類中{{counted}}種類の材料で計算しています。計算に含まれない材料：{{items}}",
+    "separator": "、",
+    "disclaimer": "USDA FoodData Central によるおおよその値"
   }
 }
