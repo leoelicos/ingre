@@ -56,7 +56,8 @@ describe('PWA options (A.11)', () => {
   it('leaves out the chunks that only work online', () => {
     expect(workbox().globIgnores).toEqual([
       '**/Purchases.es-*.js',
-      '**/transformers.web-*.js'
+      '**/transformers.web-*.js',
+      '**/dishIndex.json'
     ])
   })
 

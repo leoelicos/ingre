@@ -30,7 +30,12 @@ export const pwaOptions: Partial<VitePWAOptions> = {
     clientsClaim: true,
     globPatterns: ['**/*.{html,js,css,svg,png,webp,woff,woff2,json}'],
     /* loaded on demand and useless offline (payments, the speech model): not worth every first visit's data */
-    globIgnores: ['**/Purchases.es-*.js', '**/transformers.web-*.js'],
+    /* the dish index (18.6 MB) loads on demand from the Dishes page; too big to precache on every first visit */
+    globIgnores: [
+      '**/Purchases.es-*.js',
+      '**/transformers.web-*.js',
+      '**/dishIndex.json'
+    ],
     maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
     navigateFallback: '/index.html',
     /* the API is never answered with the shell */
