@@ -245,6 +245,14 @@ error falls back to the database; a not-found result is not cached. No migration
 - [ ] Status queryable.
 - [ ] Postgres-based queue tests pass (no Redis required).
 
+**Implementation notes (B.3):** No new code in this PR. A.4 (PR #333, open, not merged) already
+builds this queue: `import_jobs` in Postgres (migration `0004_import_jobs.sql`, no Redis),
+`importRecipe` queues a job and returns at once while an in-process worker takes the oldest
+queued job (`for update skip locked`), and `importJob(_id)` returns the status
+(QUEUED, RUNNING, DONE, FAILED). Its `ImportApi` tests cover the queue on PGlite. Building a
+second queue on main would duplicate it and add another migration claiming 0004-0007, so the
+boxes stay unticked until #333 is merged. B.11 ("Reuses queue from B.3") should reuse #333's queue.
+
 ## B.4 Realtime Subscriptions or Change Feeds
 **Status:** Deferred. Use polling only (see A.3).
 
