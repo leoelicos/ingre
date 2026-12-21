@@ -439,8 +439,8 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.18 Nutrition & Dietary Badges
 **Acceptance criteria:**
-- [ ] Badges render for tagged recipes. *(Only allergen badges ("Contains: milk"), from the catalogue's allergen tags, on picked recipes, behind `-IngreBadges YES`. Nutrition and diet badges are not built: see the PR's open questions. Not yet confirmed by the `native` CI.)*
-- [ ] Badge logic tests pass. *(`AllergenBadgeTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+- [ ] Badges render for tagged recipes. *(Allergen badges ("Contains: milk"), from the catalogue's allergen tags, and approximate nutrition badges (per serving kcal, protein, fat, carbs, any ingredients not counted, and "Approximate values from USDA FoodData Central") from the USDA FoodData Central table shared with A.14 (#341, 83 of 89 ingredients; the 6 unmatched and lines with no weight are left out, never guessed), on picked recipes, behind `-IngreBadges YES`. Diet badges are not built: see the PR's open questions. Not yet confirmed by the `native` CI.)*
+- [ ] Badge logic tests pass. *(`AllergenBadgeTests` and `NutritionBadgeTests` written, not yet run: no usable Swift toolchain on the box. Depends on the `native` CI.)*
 
 *Implementation note (C.18): see the open questions in the PR.*
 

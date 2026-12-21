@@ -3,6 +3,8 @@ import IngreCore
 
 private let catalogueIngredients: [CatalogIngredient] = parseIngredients(bundled("ingredients"))
 private let catalogueRecipes: [CatalogRecipe] = parseRecipes(bundled("recipes"))
+/// C.18: the USDA FoodData Central table bundled with IngreCore (shared with A.14, #341)
+private let usdaNutrition = bundledUsdaNutrition()
 private let catalogueNames = Dictionary(uniqueKeysWithValues: catalogueIngredients.map { ($0.id, $0.name) })
 private let catalogueCategories = Dictionary(uniqueKeysWithValues: catalogueIngredients.map { ($0.id, $0.category) })
 
@@ -62,6 +64,14 @@ struct PhoneView: View {
                                 .font(.footnote)
                                 .accessibilityIdentifier("allergen-badge")
                         }
+                    }
+                    if badgesOn, let usda = usdaNutrition, !recipe.lines.isEmpty {
+                        VStack(alignment: .leading, spacing: 2) {
+                            ForEach(nutritionBadgeLines(sumNutrition(copy: recipe, catalogue: catalogueIngredients, table: usda.per100g), names: catalogueNames), id: \.self) { line in
+                                Text(line).font(.footnote)
+                            }
+                        }
+                        .accessibilityIdentifier("nutrition-badge")
                     }
                     if opened.contains(recipe.id) {
                         HStack {

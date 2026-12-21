@@ -14,6 +14,7 @@ final class AllergenBadgeUITests: XCTestCase {
         pickFirstRecipe(app)
         XCTAssertFalse(app.staticTexts["allergen-badge"].exists)
         XCTAssertFalse(app.otherElements["badge"].exists)
+        XCTAssertFalse(app.otherElements["nutrition-badge"].exists)
     }
 
     func testBadgeWithTheFlag() {
@@ -22,5 +23,8 @@ final class AllergenBadgeUITests: XCTestCase {
         app.launch()
         pickFirstRecipe(app)
         XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Contains: '")).firstMatch.waitForExistence(timeout: 5))
+        // C.18: the approximate nutrition badge, with the USDA disclaimer
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Per serving: '")).firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Approximate values from USDA FoodData Central"].exists)
     }
 }
