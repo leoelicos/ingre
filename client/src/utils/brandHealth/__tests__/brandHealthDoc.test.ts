@@ -1,11 +1,13 @@
 /*
- * D.20: docs/BRAND_HEALTH.md records why the brand health dashboard (an admin view of key event
- * counts from Supabase) is not built: events are logged on the device only, by the owner's decision
- * on #222, and the repo does not use Supabase. This keeps the record true against the code.
+ * D.20: docs/BRAND_HEALTH.md describes the brand health dashboard: an admin-only view of key
+ * event counts from the opt-in Postgres event log (D.6, PR #392). On 21 Dec 2026 the owner
+ * chose opt-in Postgres event logging and an admin role, replacing the local-only stance of #222.
+ * This keeps the doc in step with the code.
  */
-import { existsSync, readdirSync, readFileSync } from 'fs'
+import { existsSync, readFileSync } from 'fs'
 import { join } from 'path'
 import { EVENT_NAMES } from '../../analytics/events'
+import { FLAGS } from '../../flags/flags'
 
 const ROOT = join(__dirname, '..', '..', '..', '..', '..')
 const read = (path: string) => {
@@ -19,39 +21,49 @@ describe('docs/BRAND_HEALTH.md (D.20)', () => {
     expect(DOC).not.toBe('')
   })
 
-  it('records the local-only analytics decision', () => {
-    expect(DOC).toMatch(/local logging only/i)
+  it("records the owner's 21 Dec 2026 decision: opt-in Postgres event logging and an admin role", () => {
+    expect(DOC).toMatch(/opt-in Postgres event logging/)
+    expect(DOC).toMatch(/admin role/)
     expect(DOC).toContain('#222')
   })
 
-  it('records the Supabase gap', () => {
-    expect(DOC).toMatch(/Supabase/)
+  it('records the Supabase gap: the counts come from the existing Postgres', () => {
     expect(DOC).toMatch(/does not use Supabase/)
   })
 
-  it.each([...EVENT_NAMES])('names the logged event %s', (name) => {
+  it.each([...EVENT_NAMES])('names the key event %s', (name) => {
     expect(DOC).toContain('`' + name + '`')
   })
 
-  it('points to the owner analytics view in A.20 (#347)', () => {
-    expect(DOC).toContain('#347')
+  it('points to D.6 (#392), which adds the analytics_events table', () => {
+    expect(DOC).toContain('#392')
+    expect(DOC).toContain('analytics_events')
   })
 
-  it('records whether a server events table exists, matching the migrations', () => {
-    const dir = join(ROOT, 'server', 'migrations')
-    const events = readdirSync(dir)
-      .filter((name) => name.endsWith('.sql'))
-      .some((name) =>
-        /create table\s+(if not exists\s+)?(analytics_events|events)/i.test(
-          readFileSync(join(dir, name), 'utf8')
-        )
-      )
-    expect(DOC).toContain(
-      events ? 'Server events table: present' : 'Server events table: not built'
+  it('names the admin endpoint, its switch and the admin allowlist, matching the server', () => {
+    expect(DOC).toContain('GET /admin/brand-health')
+    expect(DOC).toContain('BRAND_HEALTH=on')
+    expect(DOC).toContain('ADMIN_USER_IDS')
+    const route = read('server/src/brandHealth/route.ts')
+    expect(route).toContain('brandHealthEnabled')
+    expect(read('server/api.ts')).toContain("app.get('/admin/brand-health'")
+    expect(read('server/src/brandHealth/summary.ts')).toContain(
+      "env['BRAND_HEALTH'] === 'on'"
+    )
+    expect(read('server/src/brandHealth/admin.ts')).toContain(
+      "env['ADMIN_USER_IDS']"
     )
   })
 
-  it('says sending events to a server needs a consent decision', () => {
-    expect(DOC).toMatch(/consent decision/i)
+  it('names the client page and its flag, matching the client', () => {
+    expect(DOC).toContain('/admin/brand-health')
+    expect(DOC).toContain('?flags=brandhealth')
+    expect(FLAGS).toContain('brandhealth')
+    expect(read('client/src/App.tsx')).toContain('path="/admin/brand-health"')
+  })
+
+  it('records that the view is protected: 401 when not signed in, 403 when not an admin', () => {
+    expect(DOC).toMatch(/401/)
+    expect(DOC).toMatch(/403/)
   })
 })

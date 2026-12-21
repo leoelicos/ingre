@@ -572,11 +572,11 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.20 Brand Health Dashboard
 **Acceptance criteria:**
-- [ ] Simple admin view shows key event counts from Supabase. *(Not built. Events are logged on the device only, by the owner's decision on #222; sending them to a server needs a consent decision. The repo does not use Supabase. The nearest thing is the device-only owner view in A.20, open PR #347. See `docs/BRAND_HEALTH.md`.)*
-- [ ] Query tests pass. *(No server query exists. The doc test added here checks the record against the code and migrations.)*
-- [ ] Protected. *(No admin view exists. There is also no owner or admin role.)*
+- [x] Simple admin view shows key event counts from Supabase. *(Built against the existing Postgres, since the repo does not use Supabase. `/admin/brand-health` on the web, behind `?flags=brandhealth`, shows the counts from `analytics_events`, the opt-in log added by D.6, PR #392. Depends on #392. See `docs/BRAND_HEALTH.md`.)*
+- [x] Query tests pass. *(`server/src/brandHealth/brandHealth.test.ts` tests the summary query on PGlite.)*
+- [x] Protected. *(Admin role: the Firebase UIDs in `ADMIN_USER_IDS`. `GET /admin/brand-health`, behind `BRAND_HEALTH=on`, answers 401 when not signed in and 403 when not an admin. Owner's decision, 21 Dec 2026: opt-in Postgres event logging and an admin role.)*
 
-*Implementation note (D.20): see the open questions in the PR.*
+*Implementation note (D.20): depends on D.6 (#392); see the open questions in the PR.*
 
 ---
 

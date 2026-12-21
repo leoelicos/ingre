@@ -18,6 +18,7 @@ import { Analytics } from '@vercel/analytics/react'
 import { Header } from './components/Header'
 import { BottomNav } from './components/BottomNav/BottomNav'
 import { PageMain, SkipLink } from './components/SkipLink'
+import { BrandHealth } from './pages/Admin/BrandHealth'
 import { Login } from './pages/Admin/Login'
 import { NoMatch } from './pages/Admin/NoMatch'
 import { Signup } from './pages/Admin/Signup'
@@ -175,6 +176,11 @@ export const Ingre: FC = () => {
                       <Route
                         path="/tapoff"
                         element={<WorkspaceRedirect />}
+                      />
+                      {/* D.20: brand health dashboard (behind ?flags=brandhealth, admins only) */}
+                      <Route
+                        path="/admin/brand-health"
+                        element={<BrandHealth />}
                       />
                       {/* admin */}
                       <Route

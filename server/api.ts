@@ -1,5 +1,6 @@
 import express, { json, raw, urlencoded } from 'express'
 import cors from 'cors'
+import { brandHealthHandler } from './src/brandHealth/route'
 import { ApolloServer } from '@apollo/server'
 import { expressMiddleware } from '@as-integrations/express4'
 import { resolvers } from './src/schemas/resolvers'
@@ -47,6 +48,10 @@ export const startApi = async (port: string | number): Promise<void> => {
     json({ limit: '1MB' }),
     revenueCatWebhook(entitlements)
   )
+  // D.20: brand health dashboard for admins (answers 404 unless BRAND_HEALTH=on)
+  const brandHealth = brandHealthHandler()
+  app.options('/admin/brand-health', brandHealth.preflight)
+  app.get('/admin/brand-health', brandHealth)
   app.use(
     '/graphql',
     cors<cors.CorsRequest>({ origin: '*' }),
