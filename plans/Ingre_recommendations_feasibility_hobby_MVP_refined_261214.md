@@ -492,8 +492,8 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## D.6 Unified Analytics & Attribution
 **Acceptance criteria:**
-- [ ] Key events (recipe view, list add) written to Supabase events table. *(Blocked, not built. The owner's decision on #222 is local logging only, and a remote sink needs a consent decision first. The repo uses Postgres, not Supabase. See the PR.)*
-- [ ] Aggregation query tests pass. *(There is no server query. On-device counts and their tests are in the open A.20 PR #347.)*
+- [x] Key events (recipe view, list add) written to Supabase events table. *(Built in Postgres, not Supabase, after the owner's 21 Dec 2026 decision: opt-in Postgres event logging. `0010_analytics_events.sql`, `POST /analytics/events` behind `ANALYTICS_EVENTS=on`, client sending behind `?flags=analytics` and the opt-in prompt. `ticket_added` is the list add; a recipe view event is not on this branch yet (#347 adds `recipe_viewed`).)*
+- [x] Aggregation query tests pass. *(`countByName` counts stored events by name; tested on PGlite in `server/src/analytics/events.test.ts`.)*
 - [x] Privacy note in docs. *(`docs/ANALYTICS.md`, section "Privacy note": a plain description, tested against the code by `analyticsDoc.test.ts`. It is not legal text and Leo has not reviewed the wording.)*
 
 *Implementation note (D.6): see the open questions in the PR.*

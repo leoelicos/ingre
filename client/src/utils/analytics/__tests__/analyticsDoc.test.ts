@@ -1,6 +1,6 @@
 /*
  * D.6: docs/ANALYTICS.md is the privacy note for the event log. This keeps it true: it names every
- * event the code can log, the storage key and the cap, and says nothing leaves the device. The
+ * event the code can log, the storage key and the cap, and says sending is opt-in. The
  * wording is the owner's to approve; this only checks the facts match the code.
  */
 import { readFileSync } from 'fs'
@@ -28,8 +28,12 @@ describe('docs/ANALYTICS.md privacy note', () => {
     expect(PRIVACY).toContain(`${MAX_EVENTS}`)
   })
 
-  it('says nothing leaves the device and what is never logged', () => {
+  it('says sending is opt-in, behind the flag and consent, and what is never logged', () => {
     expect(PRIVACY).toMatch(/nothing is sent/i)
+    expect(PRIVACY).toMatch(/opt-in/i)
+    expect(PRIVACY).toContain('`?flags=analytics`')
+    expect(PRIVACY).toContain('`analytics_events`')
+    expect(PRIVACY).toContain('`ANALYTICS_EVENTS`')
     expect(PRIVACY).toMatch(/no cookies/i)
     expect(PRIVACY).toMatch(/name|email/i)
   })
@@ -39,8 +43,8 @@ describe('docs/ANALYTICS.md privacy note', () => {
     expect(PRIVACY).toMatch(/not reviewed yet/i)
   })
 
-  it('records that a server events table is not built', () => {
-    expect(PRIVACY).toMatch(/server events table/i)
-    expect(PRIVACY).toMatch(/not built/i)
+  it('records that the server events table is built and opt-in', () => {
+    expect(PRIVACY).toMatch(/server events table: built, opt-in/i)
+    expect(PRIVACY).not.toMatch(/not built/i)
   })
 })

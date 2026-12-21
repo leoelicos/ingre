@@ -15,6 +15,7 @@ import {
   useLocation
 } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
+import AnalyticsConsent from './components/AnalyticsConsent/AnalyticsConsent'
 import { Header } from './components/Header'
 import { BottomNav } from './components/BottomNav/BottomNav'
 import { PageMain, SkipLink } from './components/SkipLink'
@@ -218,6 +219,7 @@ export const Ingre: FC = () => {
                     </Routes>
                   </FirstRun>
                   <BottomNav />
+                  <AnalyticsConsent />
                   <SiteAnalytics mode={APP_MODE} />
                 </GuestsProvider>
               </ExploreProvider>
