@@ -5,6 +5,7 @@ import {
   parseFlags,
   resolveFlags
 } from '../flags'
+import { FLAGS } from '../flags'
 
 const memory = (): Storage => {
   const data = new Map<string, string>()
@@ -21,32 +22,37 @@ const memory = (): Storage => {
 }
 
 describe('feature flags (#208)', () => {
-  it('are all off until someone turns them on', () => {
-    expect(isEnabled('tiers', resolveFlags('', memory()))).toBe(false)
+  it('has no flags since the paid-tier tiers flag was removed (D.13)', () => {
+    expect(FLAGS).toEqual([])
+    expect(isEnabled('tiers', resolveFlags('?flags=tiers', memory()))).toBe(
+      false
+    )
   })
 
   it('parseFlags keeps the known flags and drops the rest', () => {
-    expect(parseFlags(['tiers', 'nope', 3])).toEqual(['tiers'])
+    expect(parseFlags(['tiers', 'nope', 3])).toEqual([])
     expect(parseFlags('tiers')).toBeNull()
   })
 
   it('flagsFromSearch reads ?flags=a,b and ignores unknown names', () => {
-    expect(flagsFromSearch('?flags=tiers,bogus')).toEqual(['tiers'])
+    expect(flagsFromSearch('?flags=tiers,bogus')).toEqual([])
     expect(flagsFromSearch('?flags=')).toEqual([])
     expect(flagsFromSearch('?x=1')).toBeNull()
   })
 
-  it('?flags= turns flags on and remembers them', () => {
+  it('?flags= remembers what it names, here nothing known', () => {
     const storage = memory()
-    expect(resolveFlags('?flags=tiers', storage)).toEqual(['tiers'])
-    expect(storage.getItem(FLAGS_KEY)).toBe('["tiers"]')
-    // a later page with no query keeps them
-    expect(resolveFlags('', storage)).toEqual(['tiers'])
+    expect(resolveFlags('?flags=tiers', storage)).toEqual([])
+    expect(storage.getItem(FLAGS_KEY)).toBe('[]')
+    expect(resolveFlags('', storage)).toEqual([])
+    // without a storage argument it uses this browser's localStorage
+    localStorage.clear()
+    expect(resolveFlags('')).toEqual([])
   })
 
   it('an empty ?flags= turns them all off again', () => {
     const storage = memory()
-    resolveFlags('?flags=tiers', storage)
+    storage.setItem(FLAGS_KEY, '["tiers"]')
     expect(resolveFlags('?flags=', storage)).toEqual([])
     expect(resolveFlags('', storage)).toEqual([])
   })

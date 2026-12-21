@@ -4,9 +4,23 @@
  * always parameters.
  */
 import { z } from 'zod'
-import { ENTITLEMENT_SOURCES } from '../payments/entitlement'
+
+/*
+ * D.13: the paid tiers and entitlements were removed, but their columns stay in the
+ * historical migrations (0001-0003), so rows are still read as stored.
+ */
+const TIERS = ['EXPLORER', 'MANAGER', 'LEADER'] as const
+const ENTITLEMENT_SOURCES = [
+  'PADDLE',
+  'APP_STORE',
+  'PLAY_STORE',
+  'AMAZON',
+  'STRIPE',
+  'RC_BILLING',
+  'PROMOTIONAL',
+  'OTHER'
+] as const
 import type { Row, SqlClient } from '../postgres/sql'
-import { TIERS } from '../utils/tiers'
 
 /** The user and their saved recipes' public ids, in saved order. */
 export const USER_SELECT = `

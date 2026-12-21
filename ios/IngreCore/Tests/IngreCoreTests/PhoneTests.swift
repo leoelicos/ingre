@@ -50,16 +50,11 @@ final class PhoneTests: XCTestCase {
         XCTAssertEqual(setPortions(picked, "missing", 3), picked)
     }
 
-    func testTitlesAndUpgrade() {
+    func testTitles() {
         let split = splitTitle("Shaking beef (bò lúc lắc)")
         XCTAssertEqual(split.0, "Shaking beef")
         XCTAssertEqual(split.1, "bò lúc lắc")
         XCTAssertNil(splitTitle("Red lentil dahl").1)
-        let upgrade = UpgradeStarter()
-        XCTAssertTrue(upgrade.start())
-        XCTAssertFalse(upgrade.start())
-        XCTAssertTrue(upgrade.starting)
-        XCTAssertEqual(upgradeStarting, "Starting checkout…")
     }
 
     func testLoginBody() {

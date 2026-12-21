@@ -112,19 +112,6 @@ public func splitTitle(_ name: String) -> (String, String?) {
     return (String(match.1), String(match.2).trimmingCharacters(in: .whitespacesAndNewlines))
 }
 
-/// The second tap does nothing. The starting line stays up.
-public final class UpgradeStarter: @unchecked Sendable {
-    public private(set) var starting = false
-    public init() {}
-    public func start() -> Bool {
-        if starting { return false }
-        starting = true
-        return true
-    }
-}
-
-public let upgradeStarting = "Starting checkout…"
-
 /// The login mutation body, so the request can be checked without a server.
 public func loginBody(email: String, password: String) -> String {
     let query = "mutation Login($email: String!, $password: String!) { login(email: $email, password: $password) { token } }"

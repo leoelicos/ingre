@@ -12,7 +12,7 @@ import { fromPglite } from './src/postgres/sql'
 const E2E_JWT_SECRET = 'e2e-only-secret'
 
 const start = async (): Promise<void> => {
-  // Paddle + RevenueCat: a test run (the key guard in api.ts refuses live keys) with
+  // A test run with
   // the committed sandbox placeholders from .env.test; real env vars still win
   process.env['APP_ENV'] = 'test'
   dotenv.config({ path: '.env.test' })

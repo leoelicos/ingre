@@ -3,21 +3,10 @@
  * found by their public id (`_id`), never by the internal row id.
  */
 import bcrypt from 'bcrypt'
-import { ConflictError, NotFoundError } from '../errors'
-import type { StoreState } from '../store/common'
 import { UserInput } from '../schemas/types'
-import { isActiveStatus, type Tier } from '../utils/tiers'
 import { selectRecipes } from './recipe'
 import { SqlStore } from './sqlStore'
-import {
-  assignments,
-  selectUser,
-  updateUserReturning,
-  type UserRecord
-} from './userRows'
-
-/** The columns a user is looked up by when one is updated. */
-type UserKey = 'public_id' | 'store_id'
+import { selectUser, updateUserReturning, type UserRecord } from './userRows'
 
 const SALT_ROUNDS = 10
 /** What the Mongoose model enforced; Firebase users have no password at all. */
@@ -129,100 +118,4 @@ export class UserApi extends SqlStore {
     return (await bcrypt.compare(password, user.passwordHash)) ? user : null
   }
 
-  /** `tier` is set only when one was bought (#208); the old flow keeps what it had. */
-  public async makeUserPro({
-    _id,
-    tier = null
-  }: {
-    _id: string
-    tier?: Tier | null
-  }) {
-    const user = await this.update(
-      'public_id',
-      _id,
-      tier ? { pro: true, tier } : { pro: true }
-    )
-    if (!user) throw new NotFoundError('User not found')
-    return user
-  }
-
-  /**
-   * #314: a purchase the signed-in user's app sent, after the store confirmed it. A
-   * subscription already tied to another user is refused, so one purchase can't unlock
-   * two accounts.
-   */
-  public async setStoreSubscription(_id: string, state: StoreState) {
-    const owners = [state.storeId, state.replacesStoreId].filter(
-      (id): id is string => id !== null
-    )
-    const [taken] = await this.sql.query(
-      `select 1 from users
-       where public_id <> $1 and store_id = any($2::text[]) limit 1`,
-      [_id, owners]
-    )
-    if (taken)
-      throw new ConflictError('This purchase belongs to another account')
-    const user = await this.update('public_id', _id, storeFields(state))
-    if (!user) throw new NotFoundError('User not found')
-    return user
-  }
-
-  /**
-   * #314: a store notification. The user is the one holding this subscription, else the
-   * one holding the subscription it replaced (an upgrade or downgrade on Google Play),
-   * else (for an active subscription) the account the app tied the purchase to. Null
-   * when nobody matches.
-   */
-  public async applyStoreNotification(state: StoreState) {
-    const filters: Array<[UserKey, string]> = [['store_id', state.storeId]]
-    if (state.replacesStoreId !== null)
-      filters.push(['store_id', state.replacesStoreId])
-    // only a live purchase may claim an account this way, so a notice about an old,
-    // replaced token can't switch the account off
-    if (state.accountUserId !== null && state.status === 'active')
-      filters.push(['public_id', state.accountUserId])
-    for (const [column, value] of filters) {
-      const user = await this.update(column, value, storeFields(state))
-      if (user) return user
-    }
-    return null
-  }
-
-  /** Sets fields on the first user whose `column` is `value`; null when none is. */
-  private update(
-    column: UserKey,
-    value: string,
-    fields: Readonly<Record<string, unknown>>
-  ) {
-    const set = assignments(fields, 2)
-    return updateUserReturning(
-      this.sql,
-      `update users set ${set.text}
-       where id = (select id from users where ${column} = $1 order by id limit 1)
-       returning id`,
-      [value, ...set.values]
-    )
-  }
 }
-
-const ENDED = new Set(['canceled', 'incomplete_expired'])
-
-/** One rule for every payment route: `active`, and when the tier is kept. */
-export const activationFields = (status: string, tier: Tier | null) => {
-  const active = isActiveStatus(status)
-  return {
-    subscriptionStatus: status,
-    active,
-    ...(ENDED.has(status) ? { tier: null } : {}),
-    ...(active && tier !== null ? { tier, pro: true } : {})
-  }
-}
-
-/** #314: a verified store subscription as User fields. */
-export const storeFields = (state: StoreState) => ({
-  storePlatform: state.platform,
-  storeProductId: state.productId,
-  storeId: state.storeId,
-  storeExpiresAt: state.expiresAt,
-  ...activationFields(state.status, state.tier)
-})

@@ -6,10 +6,8 @@ import { useAuthContext } from '../../utils/auth/AuthContext'
 import { changeTitle } from '../../utils/changeTitle'
 import { useChips } from '../../utils/chips/useChips'
 import { useExplore } from '../../utils/explore/ExploreContext'
-import { useFlag } from '../../utils/flags/useFlag'
 import { usePersonal } from '../../utils/profile/personal'
 import { useSaved } from '../../utils/saved/useSaved'
-import { useMarkFirstEndToEnd } from '../../utils/tier/upsell'
 import type { ExploreProps } from './Explore'
 import { ExploreSheet, savedIdsOf } from './Explore'
 import { ExtraSheet } from './Extra'
@@ -57,7 +55,6 @@ export const ListPage: FC = () => {
   const explore = useExplore()
   useTabArrival(explore)
   const list = useChips()
-  useMarkFirstEndToEnd(useFlag('tiers'), list.chips, list.pickedIds.size)
   const ingredients = useIngredients(list)
   const [params, setParams] = useSearchParams()
   const savedOnly = savedParam(params)

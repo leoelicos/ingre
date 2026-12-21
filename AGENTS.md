@@ -14,7 +14,7 @@ Live: https://ingre.vercel.app · API: https://ingre-backend.onrender.com/graphq
   Tailwind CSS 3 (tokens via CSS vars in `src/styles/theme.css`, `darkMode: 'media'`),
   React Aria Components, Font Awesome, Sass. Bootstrap is no longer a dependency.
 - Server (`server/`): Express 4 + Apollo Server 5 (`@as-integrations/express4`), run with `tsx`,
-  Postgres (`pg`; parameterised SQL, migrations in `server/migrations`), Firebase Auth (firebase-admin) with the legacy JWT + bcrypt during the move, Paddle, RevenueCat, zod.
+  Postgres (`pg`; parameterised SQL, migrations in `server/migrations`), Firebase Auth (firebase-admin) with the legacy JWT + bcrypt during the move, zod.
 - Tests: Jest 30 + ts-jest; client uses Testing Library + jest-axe (jsdom); server uses PGlite (in-process Postgres, `src/test-utils/pg.ts`).
 - Hosting: Vercel (client, from `main`, preview per PR; SPA rewrite in `vercel.json`).
   Render free tier (API): cold start ~30-60s after idle — expect a slow first request.
@@ -27,8 +27,7 @@ package.json          root scripts (install/develop/build/seed), concurrently
 vercel.json           SPA rewrite to /index.html
 .github/workflows/ci.yml  the only CI workflow
 .cursor/              rules + atomised context notes (context/*.md)
-docs/                 TODO.md, TEST_MOCK_INVENTORY.md, TIERS.md (feature flags, tiers)
-docs/                 STORE_SUBSCRIPTIONS.md (App Store / Google Play subscriptions in the native apps, #314)
+docs/                 TODO.md, TEST_MOCK_INVENTORY.md, monetization.md (D.13: donation model only)
 docs/                 TODO.md, TEST_MOCK_INVENTORY.md, ANALYTICS.md
 docs/                 TODO.md, TEST_MOCK_INVENTORY.md, RAG.md (retrieval over curated profiles, #225)
 docs/                 TODO.md, TEST_MOCK_INVENTORY.md, ENGAGEMENT_LOOP.md
@@ -42,7 +41,7 @@ client/
   .eslintrc.js (ESLint 8, legacy config), .prettierrc.json
   src/index.tsx, src/App.tsx    entry + routes + Apollo client setup
   src/components/   Header, BottomNav, AccountMenu, SearchBox, Sheet (bottom sheet / centred modal, #192), SectionTone, Widgets, ...
-  src/pages/        Home, Recipe, Search, ShoppingList, TapOff, Admin (login/signup/upgrade/success/404)
+  src/pages/        Home, Recipe, Search, ShoppingList, TapOff, Admin (login/signup/404)
   src/lib/apollo/graphQL   queries/mutations
   src/utils/        auth, idb, storage, shopping, state, library, profile, rag (local retrieval, #225),
                     media (the one 576px breakpoint), gestures (swipe)
@@ -69,7 +68,7 @@ Tests sit beside code (`*.test.ts`) or in `__tests__/` folders.
 ## Routes (client/src/App.tsx)
 
 `/` home grid · `/recipe/:id` · `/saved` (on this device) · `/ingredients` shopping flow ·
-`/search` · `/tapoff` · `/login` `/signup` · `/upgrade` `/checkout` `/success` · `*` no match.
+`/search` · `/tapoff` · `/login` `/signup` · `*` no match.
 
 ## Commands (verified from package.json / ci.yml)
 
@@ -94,7 +93,7 @@ cd ../server && npm ci && npm test
 ```
 
 Note: CI enforces 100% client coverage. CI does not run server lint or server tsc.
-Env vars: database `DATABASE_URL` (server, required, a postgres:// URL; see `server/.env.EXAMPLE` and `docs/POSTGRES_MIGRATION.md`; `LEGACY_MONGODB_URI` only for the one-off `npm run pg -- backfill|verify`). Client API URL: check `client/src/lib/apollo`. Store subscriptions (native apps, off without them): `GOOGLE_PLAY_*`, `GOOGLE_RTDN_TOKEN`, `APPLE_*`, see `docs/STORE_SUBSCRIPTIONS.md`. Web payments are Paddle + RevenueCat only (sandbox placeholders): `PADDLE_*`, `REVENUECAT_*`, `VITE_PADDLE_*`, `VITE_REVENUECAT_WEB_API_KEY`, see `docs/PADDLE_REVENUECAT.md`. Firebase Auth: `FIREBASE_SERVICE_ACCOUNT_JSON`, `VITE_FIREBASE_*`, see `docs/AUTH.md`.
+Env vars: database `DATABASE_URL` (server, required, a postgres:// URL; see `server/.env.EXAMPLE` and `docs/POSTGRES_MIGRATION.md`; `LEGACY_MONGODB_URI` only for the one-off `npm run pg -- backfill|verify`). Client API URL: check `client/src/lib/apollo`. Firebase Auth: `FIREBASE_SERVICE_ACCOUNT_JSON`, `VITE_FIREBASE_*`, see `docs/AUTH.md`.
 
 ## Coding conventions (observed)
 

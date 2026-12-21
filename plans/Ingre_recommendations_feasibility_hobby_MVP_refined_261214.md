@@ -532,7 +532,7 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 **Acceptance criteria:**
 - [x] `docs/monetization.md` states “all features free; donations optional”. *(`docs/monetization.md` added with that phrase; a client test checks it.)*
-- [ ] No paywall or entitlement code present. *(Not met: paid-tier and entitlement code is still in the repo on web, server, iOS and Android, behind the `tiers` flag, off by default. Removing it is the owner's decision; see `docs/monetization.md`.)*
+- [x] No paywall or entitlement code present. *(On 21 December 2026 the owner decided to remove the paid-tier code; it was removed on web, server, iOS and Android, and a client test checks it stays gone. See `docs/monetization.md`.)*
 - [ ] Donation link or button optional and non-blocking. *(No donation link or button exists yet. Where it goes, which service, and its wording are open questions.)*
 
 *Implementation note (D.13): see the open questions in the PR.*

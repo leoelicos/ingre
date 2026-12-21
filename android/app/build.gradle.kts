@@ -58,7 +58,6 @@ dependencies {
     implementation("org.json:json:20240303")
     implementation("androidx.datastore:datastore-preferences:1.1.1")
     // #314: Google Play Billing (free, Google's own library)
-    implementation("com.android.billingclient:billing:9.1.0")
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     testImplementation("junit:junit:4.13.2")

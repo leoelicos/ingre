@@ -152,17 +152,6 @@ export const typeDefs = gql`
     GOOGLE
   }
 
-  # #314: a verified App Store or Google Play subscription
-  type StoreSubscription {
-    platform: StorePlatform!
-    productId: String!
-    tier: Tier
-    status: String!
-    active: Boolean!
-    "ISO 8601; when the current period ends"
-    expiresAt: String
-  }
-
   # session
   type Mutation {
     login(email: String!, password: String!): Auth!
@@ -178,13 +167,6 @@ export const typeDefs = gql`
 
   type Mutation {
     addUser(input: UserInput!): Auth!
-    makeUserPro(tier: Tier): User!
-    "#314: a native app's purchase, verified with the store. purchaseToken is Google's purchase token or Apple's signed transaction (JWS)"
-    submitStorePurchase(
-      platform: StorePlatform!
-      productId: String!
-      purchaseToken: String!
-    ): StoreSubscription!
   }
 `
 

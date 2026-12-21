@@ -4,7 +4,6 @@
  */
 import { ObjectId } from 'mongodb'
 import { UserApi } from '../datasources/user'
-import { EntitlementApi } from '../datasources/entitlement'
 import { createMigratedTestDb } from '../test-utils/pg'
 import {
   backfill,
@@ -161,7 +160,13 @@ describe('postgres backfill', () => {
       { kind: 'PortionsChange', from: 2, to: 4 }
     ])
     // a payment event already taken is still skipped after the move
-    expect(await new EntitlementApi().claim('paddle:evt_1')).toBe(false)
+    // the old claim: an event already recorded is not recorded twice
+    expect(
+      await test.db.query(
+        `insert into webhook_events (id) values ('paddle:evt_1')
+         on conflict do nothing returning id`
+      )
+    ).toEqual([])
     setDb(null)
 
     const line = onlyRow(

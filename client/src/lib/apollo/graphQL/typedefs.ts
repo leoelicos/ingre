@@ -65,14 +65,6 @@ export type Category = {
   name: string
 }
 
-/** #208: the tier a user has bought; mirrors the server's Tier enum. */
-export type Tier = 'EXPLORER' | 'MANAGER' | 'LEADER'
-
-export type TierProfile = {
-  _id: string
-  tier: Tier | null
-}
-
 /** The user fields selected by GET_USER and LOGIN. */
 export type UserProfile = Omit<User, 'savedRecipes'>
 
