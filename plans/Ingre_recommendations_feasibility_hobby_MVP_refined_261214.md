@@ -394,9 +394,15 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.2 Dedicated Hands-Free Cook Mode
 **Acceptance criteria:**
-- [ ] Full-screen large text; idle timer disabled.
-- [ ] Swipe or buttons advance.
-- [ ] View model tests pass.
+- [x] Full-screen large text; idle timer disabled.
+- [x] Swipe or buttons advance.
+- [ ] View model tests pass. *(Written; not run locally because the box has no Swift toolchain. Left for the `native` CI.)*
+
+**Implementation notes (C.2 PR, iOS):**
+- Behind a native flag, off by default: launch with `-IngreCookMode YES`, or build with the `INGRE_COOK_MODE` Swift condition (the same pattern as `-IngreTiers`).
+- With the flag on, each recipe in the Recipes section gets a "Cook <recipe>" button that opens `CookModeView` full screen: one step of the recipe's `method` in large type, "Step N of M", Previous step / Next step buttons, swipe left for next and swipe right for back, and Close cook mode. `UIApplication.shared.isIdleTimerDisabled` is set on appear and cleared on disappear.
+- Step state lives in `IngreCore` (`CookMode`, `cookModeEnabled`) with unit tests in `CookModeTests`; `CookModeUITests` covers the flag off and stepping with buttons.
+- No voice control: the criteria ask for swipe or buttons only.
 
 ## C.3 Live Activities + Dynamic Island Timers
 **Acceptance criteria:**
