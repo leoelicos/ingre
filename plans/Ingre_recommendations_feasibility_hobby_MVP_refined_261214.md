@@ -284,10 +284,19 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Reuses queue from B.3.
 
 ## B.12 Improved Inventory Data Model
+**Status:** Implemented server-side (PR for B.12, 2026-12-14). No client wiring yet.
+
 **Acceptance criteria:**
-- [ ] Migration adds quantity, unit, expiresAt, location.
-- [ ] CRUD works; old data readable.
-- [ ] Migration + resolver tests pass.
+- [x] Migration adds quantity, unit, expiresAt, location. (`server/migrations/0004_inventory_items.sql`)
+- [x] CRUD works; old data readable. (Server CRUD below. "Old data" is a row holding only what a device Extra holds: name, catalogue id, quantity. Device Extras themselves stay on the device and are not read or migrated by this PR.)
+- [x] Migration + resolver tests pass.
+
+**Implementation notes (2026-12-14):**
+- New table `inventory_items` (per user, `user_id` cascades on user delete). Columns: `public_id` (24-hex, the API `_id`), `name`, `ingredient_id` (catalogue id or null for free text, as an Extra), `quantity` (> 0, default 1), `unit`, `expires_at` (a date), `location`, timestamps. Only `name` and `quantity` are required, so an old Extra-shaped row reads back with the new fields null.
+- GraphQL: `inventoryItems` query; `addInventoryItems(items)` (bulk, all or none, up to 100), `updateInventoryItem(_id, input)` (replaces the fields), `removeInventoryItem(_id)`. This is the bulk mutation A.1 needs to save confirmed scan results. Every call needs a signed-in user and is scoped to that user in SQL (equivalent isolation: this Postgres has no Supabase RLS).
+- Decisions the plan did not list (narrowest safe choice; open questions in the PR): `unit` and `location` are free text (trimmed, max 200, blank becomes null); `expiresAt` is a calendar day `YYYY-MM-DD` with no time zone; `quantity` must be above 0; `update` replaces all fields rather than patching.
+- Migration number: `0004` is the next free one on main. PR #329 (households) also uses `0004_households.sql`. The names differ, so the runner applies both, but the second PR to merge should be renumbered to `0005`.
+- No feature flag: this is an additive API that no client calls yet. Put the client use (A.1, A.6) behind its own flag.
 
 ## B.13 GraphQL Schema Evolution and Federation-Ready Design
 **Acceptance criteria:**
