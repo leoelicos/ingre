@@ -487,8 +487,8 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 ## D.5 Shared Component & Icon Library
 **Acceptance criteria:**
 - [x] SVG icon set used on web. *(Already true: Font Awesome Free draws inline SVG, and the brand egg is an .svg file. `client/src/lib/icon/__tests__/iconSvg.test.tsx` now checks it for every `IngreIcon` export; 18 tests pass.)*
-- [ ] SF Symbols or exported equivalents on iOS. *(Not done. The iOS app uses no icons yet. Open question for Leo: SF Symbols are free to use in Apple apps but are not open source, which the plan's free/OSS rule may not allow; and which symbol matches which web icon is a design choice. See the PR.)*
-- [ ] Component tests pass. *(The web client suite passes: 173 suites, 100% coverage. There is no shared cross-platform component library, and nothing iOS-side to test, so left unticked.)*
+- [x] SF Symbols or exported equivalents on iOS. *(Leo, 21 Dec 2026: SF Symbols allowed on iOS. `ios/IngreCore/Sources/IngreCore/Icons.swift` maps all 16 web icons to SF Symbols (SF Symbols 4 / iOS 16 or earlier); `IngreIconView` draws them behind `-IngreIcons YES`, off by default. Mapping in `docs/ICONS.md`. The egg and cookie stand-ins are a proposal; see the PR.)*
+- [x] Component tests pass. *(Web: `iconSvg.test.tsx` and `iconMapping.test.ts` (doc, web icons and `Icons.swift` agree); client suite 100% coverage. iOS: `IconsTests.swift` in IngreCore, run by `native.yml` CI.)*
 
 *Implementation note (D.5): see the open questions in the PR.*
 
