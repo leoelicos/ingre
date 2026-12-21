@@ -245,19 +245,43 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 ## B.6 Multi-Tenant Households with Row-Level Security
 **Acceptance criteria:**
 - [ ] All inventory/list queries filtered by household via Supabase RLS.
-- [ ] Negative isolation tests pass (user A cannot see user B).
+- [x] Negative isolation tests pass (user A cannot see user B).
 - [ ] JWT/claims or Supabase auth used.
 
-**Implementation notes (B.6):** No code in this PR. The repo is Postgres + Apollo with Firebase
-Auth and the legacy JWT, not Supabase, so there is no Supabase RLS or Supabase auth; callers are
-identified from the verified bearer token (`server/src/context.ts`). Households exist only in A.3
-(PR #329, open, not merged), which scopes every household query by the caller's membership in SQL
-and has negative isolation tests, but does not use Postgres row-level security. The server
-inventory exists only in B.12 (PR #331, open, not merged), scoped per user, not per household.
-On main there are no household or inventory tables, so RLS policies cannot be added without
-duplicating those migrations. Whether Postgres RLS is wanted at all, and whether inventory
-should be shared per household, are open product decisions recorded in #329 and #331. The boxes
-stay unticked.
+**Implementation notes (B.6):** Owner decision (21 Dec 2026): add Postgres row-level
+security policies, not only API-layer scoping. This repo is Postgres + Apollo with
+Firebase Auth and the legacy JWT, not Supabase, so the policies are plain Postgres RLS.
+
+- Migration 0011_rls_policies.sql (0010 is claimed by #392, 0004 to 0009 by other open
+  PRs) enables and forces RLS on the user-scoped tables on main: users, saved_recipes,
+  tickets and user_preferences. FORCE makes the table owner, which is the Render
+  database user, follow the policies too. A superuser still bypasses RLS.
+- A row is allowed when enforcement is off for the session (app.rls_enforce is not
+  'on', which is the default), or the transaction set app.rls_bypass = 'on', or the row
+  belongs to app.current_user_id (the internal users.id). The same rule is used for
+  USING and WITH CHECK, so inserts and updates cannot move a row to another user.
+- server/src/postgres/rls.ts adds withUserRls(db, userRowId, work), which runs work in
+  a transaction limited to that user, withRlsBypass(db, work) for login, Firebase
+  sign-in, payment webhooks and seeding, and postgresRlsEnabled(), which is true only
+  when POSTGRES_RLS=on. SET LOCAL ends with the transaction, so pooled connections do
+  not leak context.
+- Tests (server/src/postgres/rls.test.ts, on PGlite, run as a non-superuser role):
+  user A reads and writes only A's rows; user B cannot see, change, delete or insert
+  A's rows; an unset app.current_user_id sees no user rows; the bypass sees all rows;
+  with enforcement off, existing queries are unchanged.
+- Render migration order: run npm run pg -- migrate (the pre-deploy step) before the
+  deploy that contains 0011. Because enforcement is off by default, the migration is
+  safe to apply before or after the code. Turn on POSTGRES_RLS=on only after the API
+  routes its user queries through the helpers (see open questions).
+- Open PRs that add user or household tables should add matching policies in their own
+  migrations when they merge: #329 (households and household lists) by household
+  membership, for example an app.current_household_ids setting or a membership lookup;
+  #331 (inventory) by user_id, or by household if inventory becomes shared; #340
+  (meal_plan_entries) by its owner column. Each should use ENABLE and FORCE, the same
+  app_rls_allows pattern, and add negative isolation tests as a non-superuser role.
+- Not done yet: the API datasources do not call the helpers, so until they do, RLS is
+  enforced in the database only for transactions that set the context. Household
+  filtering cannot be added until #329's tables are on main.
 
 ## B.7 Observability Stack
 **Acceptance criteria:**
