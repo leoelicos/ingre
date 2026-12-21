@@ -118,6 +118,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_SPLIT_VIEW
+private let splitViewCompiledIn = true
+#else
+private let splitViewCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -128,13 +134,18 @@ private let tiersCompiledIn = false
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
+    private let splitView = splitViewEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: splitViewCompiledIn
+    )
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account

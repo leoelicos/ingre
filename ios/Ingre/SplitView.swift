@@ -1,0 +1,153 @@
+import SwiftUI
+import IngreCore
+
+private let splitCatalogueIngredients: [CatalogIngredient] = parseIngredients(splitBundled("ingredients"))
+private let splitCatalogueRecipes: [CatalogRecipe] = parseRecipes(splitBundled("recipes"))
+private let splitCatalogueNames = Dictionary(uniqueKeysWithValues: splitCatalogueIngredients.map { ($0.id, $0.name) })
+private let splitCatalogueCategories = Dictionary(uniqueKeysWithValues: splitCatalogueIngredients.map { ($0.id, $0.category) })
+
+private func splitBundled(_ name: String) -> String {
+    guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+          let text = try? String(contentsOf: url, encoding: .utf8) else { return "" }
+    return text
+}
+
+/// C.1: picks the layout. With the flag off, or on a compact width, this is exactly `PhoneView`.
+struct RootView: View {
+    var plans: PlansModel?
+    var account: AccountSession?
+    var splitView = false
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+
+    var body: some View {
+        switch splitLayout(enabled: splitView, regularWidth: horizontalSizeClass == .regular) {
+        case .stack:
+            PhoneView(plans: plans, account: account)
+        case .split:
+            SplitView(plans: plans, account: account)
+        }
+    }
+}
+
+/// C.1: iPad split view. The sidebar lists the phone page's sections; the detail pane shows the
+/// selected one. Both columns share one list, so picking a recipe in Explore adds it to Recipes
+/// and Ingredients, as on the phone page.
+struct SplitView: View {
+    var plans: PlansModel?
+    var account: AccountSession?
+    @State private var state = SplitViewState()
+    @State private var query = ""
+    @State private var memory = ListMemory()
+    @State private var opened: Set<String> = []
+    @State private var extra = ""
+    @State private var extras: [String] = []
+
+    var body: some View {
+        NavigationSplitView {
+            List(splitSidebarSections(), id: \.self, selection: selection) { section in
+                Text(section.rawValue).frame(minHeight: 44)
+            }
+        } detail: {
+            NavigationStack {
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 12) {
+                        detail
+                        if let plans, let account {
+                            PlansSection(model: plans, account: account)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(16)
+                }
+                .navigationTitle(state.detail.rawValue)
+            }
+        }
+        .accessibilityIdentifier("split-view")
+    }
+
+    private var selection: Binding<PhoneSection?> {
+        Binding(
+            get: { state.selection },
+            set: { state = selectSplitSection(state, $0) }
+        )
+    }
+
+    @ViewBuilder private var detail: some View {
+        switch state.detail {
+        case .explore:
+            TextField("Search ingredients and recipes", text: $query)
+                .accessibilityLabel("Search ingredients and recipes")
+                .frame(minHeight: 44)
+            exploreBody
+        case .ingredients:
+            ForEach(shopLines(recipeCopies(memory), splitCatalogueNames, splitCatalogueCategories), id: \.key) { line in
+                Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
+                    .frame(minHeight: 44, alignment: .leading)
+            }
+        case .recipes:
+            ForEach(recipeCopies(memory), id: \.id) { recipe in
+                Button(recipe.name) {
+                    if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
+                }
+                .frame(minHeight: 44)
+                if opened.contains(recipe.id) {
+                    HStack {
+                        Text("Portions")
+                        Button("Fewer portions") {
+                            memory = setPortions(memory, recipe.id, recipe.portions - 1)
+                        }
+                        .disabled(recipe.portions <= 1)
+                        .frame(minHeight: 44)
+                        Text("\(recipe.portions)")
+                        Button("More portions") {
+                            memory = setPortions(memory, recipe.id, recipe.portions + 1)
+                        }
+                        .disabled(recipe.portions >= 12)
+                        .frame(minHeight: 44)
+                    }
+                    ForEach(recipe.lines.filter { $0.quantity > 0 }, id: \.ingredientId) { line in
+                        Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
+                    }
+                } else {
+                    HStack {
+                        ForEach(closedChips(recipe.lines.filter { $0.quantity > 0 }.map(\.name)), id: \.name) { chip in
+                            Text(chip.name).frame(minHeight: 44)
+                        }
+                    }
+                }
+            }
+        case .extra:
+            TextField("Add an extra", text: $extra).frame(minHeight: 44)
+            Button("Add") {
+                let name = extra.trimmingCharacters(in: .whitespacesAndNewlines)
+                if !name.isEmpty {
+                    extras.append(name)
+                    extra = ""
+                }
+            }
+            .frame(minHeight: 44)
+            ForEach(extras, id: \.self) { Text($0).frame(minHeight: 44) }
+        }
+    }
+
+    @ViewBuilder private var exploreBody: some View {
+        switch explore(query: query, ingredients: splitCatalogueIngredients, recipes: splitCatalogueRecipes) {
+        case .browse(let recipes):
+            recipeButtons(recipes)
+        case .matches(let ingredients, let recipes):
+            ForEach(ingredients, id: \.id) { Text(capitaliseFirst($0.name)).frame(minHeight: 44) }
+            recipeButtons(recipes)
+        case .none(let ingredients, let recipes, _):
+            Text("No matches")
+            ForEach(ingredients, id: \.id) { Text(capitaliseFirst($0.name)).frame(minHeight: 44) }
+            recipeButtons(recipes)
+        }
+    }
+
+    private func recipeButtons(_ recipes: [CatalogRecipe]) -> some View {
+        ForEach(recipes, id: \.id) { recipe in
+            Button(recipe.name) { memory = pickCatalogue(memory, recipe, splitCatalogueNames) }
+                .frame(minHeight: 44)
+        }
+    }
+}
