@@ -2,11 +2,12 @@ import { printSchema } from 'graphql'
 import { makeExecutableSchema } from '@graphql-tools/schema'
 import { baseTypeDefs } from './base'
 import { recipeTypeDefs } from './recipe'
+import { inventoryTypeDefs } from './inventory'
 import { sessionTypeDefs } from './session'
 import { userTypeDefs } from './user'
 import { typeDefs } from '../typeDefs'
 
-/* B.13: the GraphQL schema split into modules (base, recipe, session, user). */
+/* B.13: the GraphQL schema split into modules (base, recipe, inventory, session, user). */
 
 describe('B.13 modular schema', () => {
   it('keeps each area in its own module', () => {
@@ -14,6 +15,7 @@ describe('B.13 modular schema', () => {
     expect(sessionTypeDefs).toContain('login')
     expect(userTypeDefs).toContain('getUser')
     expect(baseTypeDefs).toContain('type User')
+    expect(inventoryTypeDefs).toContain('inventoryItems')
     expect(recipeTypeDefs).not.toContain('login(')
     expect(userTypeDefs).not.toContain('saveRecipe')
     expect(baseTypeDefs).not.toContain('getRecipe')
@@ -24,6 +26,7 @@ describe('B.13 modular schema', () => {
       typeDefs: [
         baseTypeDefs,
         recipeTypeDefs,
+        inventoryTypeDefs,
         sessionTypeDefs,
         userTypeDefs
       ].join('\n')
@@ -32,7 +35,7 @@ describe('B.13 modular schema', () => {
     expect(printSchema(joined)).toBe(printSchema(served))
   })
 
-  it('matches the schema on main before the split', () => {
+  it('matches the schema on main', () => {
     const served = makeExecutableSchema({ typeDefs })
     const fields = Object.keys(served.getQueryType()?.getFields() ?? {}).sort()
     expect(fields).toEqual([
@@ -40,7 +43,8 @@ describe('B.13 modular schema', () => {
       'getNumSavedRecipes',
       'getRecipe',
       'getSavedRecipes',
-      'getUser'
+      'getUser',
+      'inventoryItems'
     ])
   })
 
