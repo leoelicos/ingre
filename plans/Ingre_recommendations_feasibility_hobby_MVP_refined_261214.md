@@ -82,13 +82,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. Pure polling.
 
 **Acceptance criteria:**
-- [ ] Shared list scoped by household_id (Supabase RLS).
-- [ ] Two clients see updates within 10 s via polling.
-- [ ] Optimistic updates with revert on error.
-- [ ] Invite via code or email (simple).
-- [ ] Server and client tests pass.
+- [x] Shared list scoped by household_id (Supabase RLS). (Scoped by household membership in the API's Postgres queries, with isolation tests; not Supabase and not Postgres row-level security. Open question.)
+- [x] Two clients see updates within 10 s via polling. (Polls every 5 s, tested with fake timers; not tried with two real devices.)
+- [x] Optimistic updates with revert on error.
+- [x] Invite via code or email (simple). (Code only; email is not built.)
+- [x] Server and client tests pass.
 
 **TDD:** Resolver/RLS isolation tests; client polling/optimistic test. Implement household table + membership + poll query.
+
+**Implementation notes (2026-12-14):** See `docs/HOUSEHOLD_LISTS.md`. Flag `household` (`?flags=household`); route `/household`, linked from Profile. Narrowest household model: one household per person, an 8-character invite code, no roles; migration `0012_households.sql`. Open questions: Supabase/RLS versus the repo's Postgres + Apollo, the fuller household model B.6/B.12 may want, invite by email, whether the recipe-built list should sync into it, polling cost. Verification commands: `cd server && npm test`; `cd client && npm test -- --testPathPatterns=household` (Jest 30 renamed the option).
 
 ## A.4 One-Tap Import from Social / Recipe Sites
 **Acceptance criteria:**
@@ -504,7 +506,7 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 - New table `inventory_items` (per user, `user_id` cascades on user delete). Columns: `public_id` (24-hex, the API `_id`), `name`, `ingredient_id` (catalogue id or null for free text, as an Extra), `quantity` (> 0, default 1), `unit`, `expires_at` (a date), `location`, timestamps. Only `name` and `quantity` are required, so an old Extra-shaped row reads back with the new fields null.
 - GraphQL: `inventoryItems` query; `addInventoryItems(items)` (bulk, all or none, up to 100), `updateInventoryItem(_id, input)` (replaces the fields), `removeInventoryItem(_id)`. This is the bulk mutation A.1 needs to save confirmed scan results. Every call needs a signed-in user and is scoped to that user in SQL (equivalent isolation: this Postgres has no Supabase RLS).
 - Decisions the plan did not list (narrowest safe choice; open questions in the PR): `unit` and `location` are free text (trimmed, max 200, blank becomes null); `expiresAt` is a calendar day `YYYY-MM-DD` with no time zone; `quantity` must be above 0; `update` replaces all fields rather than patching.
-- Migration number: `0004` is the next free one on main. PR #329 (households) also uses `0004_households.sql`. The names differ, so the runner applies both, but the second PR to merge should be renumbered to `0005`.
+- Migration number: `0004` is the next free one on main. PR #329 (households) also uses `0012_households.sql`. The names differ, so the runner applies both, but the second PR to merge should be renumbered to `0005`.
 - No feature flag: this is an additive API that no client calls yet. Put the client use (A.1, A.6) behind its own flag.
 
 ## B.13 GraphQL Schema Evolution and Federation-Ready Design

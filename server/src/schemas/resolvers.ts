@@ -27,6 +27,16 @@ import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
 import { addMealPlanEntry } from './resolvers/mealPlan/addMealPlanEntry'
 import { moveMealPlanEntry } from './resolvers/mealPlan/moveMealPlanEntry'
 import { removeMealPlanEntry } from './resolvers/mealPlan/removeMealPlanEntry'
+import {
+  addHouseholdItem,
+  createHousehold,
+  getHousehold,
+  getHouseholdItems,
+  joinHousehold,
+  leaveHousehold,
+  removeHouseholdItem,
+  setHouseholdItemChecked
+} from './resolvers/household/household'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -54,7 +64,9 @@ export const resolvers = {
     getSavedRecipes,
     inventoryItems,
     featureFlags,
-    upload
+    upload,
+    getHousehold,
+    getHouseholdItems
   },
   Mutation: {
     addUser,
@@ -73,6 +85,12 @@ export const resolvers = {
     uploadFile,
     addMealPlanEntry,
     moveMealPlanEntry,
-    removeMealPlanEntry
+    removeMealPlanEntry,
+    createHousehold,
+    joinHousehold,
+    leaveHousehold,
+    addHouseholdItem,
+    setHouseholdItemChecked,
+    removeHouseholdItem
   }
 }

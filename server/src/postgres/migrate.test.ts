@@ -26,7 +26,8 @@ describe('listMigrations', () => {
       '0008_passkeys.sql',
       '0009_saved_recipes_recipe_idx.sql',
       '0010_analytics_events.sql',
-      '0011_rls_policies.sql'
+      '0011_rls_policies.sql',
+      '0012_households.sql'
     ])
     expect(migrations[0]?.sql).toContain('create table recipes')
   })
@@ -50,11 +51,15 @@ describe('migrate', () => {
       '0008_passkeys.sql',
       '0009_saved_recipes_recipe_idx.sql',
       '0010_analytics_events.sql',
-      '0011_rls_policies.sql'
+      '0011_rls_policies.sql',
+      '0012_households.sql'
     ])
     expect(await tableNames(db)).toEqual([
       'analytics_events',
       'categories',
+      'household_items',
+      'household_members',
+      'households',
       'ingredients',
       'inventory_items',
       'meal_plan_entries',
@@ -77,7 +82,7 @@ describe('migrate', () => {
     const { db, close } = await createMigratedTestDb()
     expect(await migrate(db, listMigrations())).toEqual([])
     const rows = await db.query('select count(*) as n from schema_migrations')
-    expect(readInt(onlyRow(rows), 'n')).toBe(11)
+    expect(readInt(onlyRow(rows), 'n')).toBe(12)
     await close()
   })
 
