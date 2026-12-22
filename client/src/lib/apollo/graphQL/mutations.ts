@@ -1,5 +1,6 @@
 import { gql } from '@apollo/client'
 import type {
+  MealPlanEntry,
   Household,
   HouseholdItem,
   Operation,
@@ -113,70 +114,85 @@ export const SAVE_RECIPE: Operation<
   }
 `
 
-/** A.3: start a household; you are its first member. */
-export const CREATE_HOUSEHOLD: Operation<{ createHousehold: Household }> = gql`
-  mutation CreateHousehold {
-    createHousehold {
-      _id
-      inviteCode
+export const ADD_MEAL_PLAN_ENTRY: Operation<,
+  { addMealPlanEntry: MealPlanEntry },
+  { day: string; libraryId: string },
+> = gql`,
+  mutation AddMealPlanEntry($day: String!, $libraryId: String!) {,
+    addMealPlanEntry(day: $day, libraryId: $libraryId) {,
+      _id,
+      day,
+      libraryId,
+/** A.3: start a household; you are its first member. */,
+export const CREATE_HOUSEHOLD: Operation<{ createHousehold: Household }> = gql`,
+  mutation CreateHousehold {,
+    createHousehold {,
+      inviteCode,
       memberCount
     }
   }
 `
 
-/** A.3: join with an invite code. */
-export const JOIN_HOUSEHOLD: Operation<
+export const MOVE_MEAL_PLAN_ENTRY: Operation<,
+  { moveMealPlanEntry: MealPlanEntry },
+  { id: string; day: string },
+> = gql`,
+  mutation MoveMealPlanEntry($id: ID!, $day: String!) {,
+    moveMealPlanEntry(_id: $id, day: $day) {,
+      _id,
+      day,
+      libraryId,
+/** A.3: join with an invite code. */,
+export const JOIN_HOUSEHOLD: Operation<,
   { joinHousehold: Household },
-  { code: string }
-> = gql`
-  mutation JoinHousehold($code: String!) {
-    joinHousehold(code: $code) {
-      _id
-      inviteCode
+  { code: string },
+  mutation JoinHousehold($code: String!) {,
+    joinHousehold(code: $code) {,
+      inviteCode,
       memberCount
     }
   }
 `
 
-export const LEAVE_HOUSEHOLD: Operation<{ leaveHousehold: boolean }> = gql`
-  mutation LeaveHousehold {
-    leaveHousehold
-  }
-`
-
-export const ADD_HOUSEHOLD_ITEM: Operation<
+export const REMOVE_MEAL_PLAN_ENTRY: Operation<,
+  { removeMealPlanEntry: boolean },
+  { id: string },
+> = gql`,
+  mutation RemoveMealPlanEntry($id: ID!) {,
+    removeMealPlanEntry(_id: $id),
+export const LEAVE_HOUSEHOLD: Operation<{ leaveHousehold: boolean }> = gql`,
+  mutation LeaveHousehold {,
+    leaveHousehold,
+  },
+`,
+export const ADD_HOUSEHOLD_ITEM: Operation<,
   { addHouseholdItem: HouseholdItem },
-  { name: string; ingredientId: string | null }
-> = gql`
-  mutation AddHouseholdItem($name: String!, $ingredientId: String) {
-    addHouseholdItem(name: $name, ingredientId: $ingredientId) {
-      _id
-      name
-      ingredientId
-      checked
-    }
-  }
-`
-
-export const SET_HOUSEHOLD_ITEM_CHECKED: Operation<
+  { name: string; ingredientId: string | null },
+  mutation AddHouseholdItem($name: String!, $ingredientId: String) {,
+    addHouseholdItem(name: $name, ingredientId: $ingredientId) {,
+      _id,
+      name,
+      ingredientId,
+      checked,
+    },
+  },
+`,
+export const SET_HOUSEHOLD_ITEM_CHECKED: Operation<,
   { setHouseholdItemChecked: HouseholdItem },
-  { itemId: string; checked: boolean }
-> = gql`
-  mutation SetHouseholdItemChecked($itemId: ID!, $checked: Boolean!) {
-    setHouseholdItemChecked(itemId: $itemId, checked: $checked) {
-      _id
-      name
-      ingredientId
-      checked
-    }
-  }
-`
-
-export const REMOVE_HOUSEHOLD_ITEM: Operation<
+  { itemId: string; checked: boolean },
+  mutation SetHouseholdItemChecked($itemId: ID!, $checked: Boolean!) {,
+    setHouseholdItemChecked(itemId: $itemId, checked: $checked) {,
+      _id,
+      name,
+      ingredientId,
+      checked,
+    },
+  },
+`,
+export const REMOVE_HOUSEHOLD_ITEM: Operation<,
   { removeHouseholdItem: boolean },
-  { itemId: string }
-> = gql`
-  mutation RemoveHouseholdItem($itemId: ID!) {
+  { itemId: string },
+  mutation RemoveHouseholdItem($itemId: ID!) {,
     removeHouseholdItem(itemId: $itemId)
   }
 `

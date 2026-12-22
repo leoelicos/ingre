@@ -20,7 +20,13 @@ describe('listMigrations', () => {
       '0002_firebase_uid.sql',
       '0003_cutover.sql',
       '0004_inventory_items.sql',
+      '0005_recipe_search.sql',
+      '0006_meal_plan.sql',
+      '0007_uploads.sql',
+      '0008_passkeys.sql',
       '0009_saved_recipes_recipe_idx.sql',
+      '0010_analytics_events.sql',
+      '0011_rls_policies.sql',
       '0012_households.sql'
     ])
     expect(migrations[0]?.sql).toContain('create table recipes')
@@ -39,21 +45,32 @@ describe('migrate', () => {
       '0002_firebase_uid.sql',
       '0003_cutover.sql',
       '0004_inventory_items.sql',
+      '0005_recipe_search.sql',
+      '0006_meal_plan.sql',
+      '0007_uploads.sql',
+      '0008_passkeys.sql',
       '0009_saved_recipes_recipe_idx.sql',
+      '0010_analytics_events.sql',
+      '0011_rls_policies.sql',
       '0012_households.sql'
     ])
     expect(await tableNames(db)).toEqual([
+      'analytics_events',
       'categories',
       'household_items',
       'household_members',
       'households',
       'ingredients',
       'inventory_items',
+      'meal_plan_entries',
+      'passkey_challenges',
+      'passkeys',
       'recipe_ingredients',
       'recipes',
       'saved_recipes',
       'schema_migrations',
       'tickets',
+      'uploads',
       'user_preferences',
       'users',
       'webhook_events'
@@ -65,7 +82,7 @@ describe('migrate', () => {
     const { db, close } = await createMigratedTestDb()
     expect(await migrate(db, listMigrations())).toEqual([])
     const rows = await db.query('select count(*) as n from schema_migrations')
-    expect(readInt(onlyRow(rows), 'n')).toBe(6)
+    expect(readInt(onlyRow(rows), 'n')).toBe(12)
     await close()
   })
 

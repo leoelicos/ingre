@@ -17,6 +17,22 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.7: barcode lookup, only with the `barcode` flag
+    var barcode = false
+    /// C.6: photo text scanning, only with the `ocr` flag
+    var ocr = false
+    /// C.3: cook timer Live Activity, only with the `cooktimer` flag
+    var cookTimer = false
+    /// C.5: shared recipe queue, only with the `shareimport` flag
+    var shareImport = false
+    /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
+    var appearanceOverride = false
+    @State private var appearance = AppearanceChoice.initial
+    /// C.16: a short tap on add, only with the `-IngreHaptics YES` flag
+    var hapticsOn = false
+    private var haptics: HapticPlayer { HapticPlayer(enabled: hapticsOn, feedback: SystemHaptics()) }
+    /// C.17: the weekly meal plan, only with the `-IngrePlanner YES` flag
+    var plannerOn = false
     /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
     var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
@@ -66,12 +82,15 @@ struct PhoneView: View {
                                 memory = setPortions(memory, recipe.id, recipe.portions - 1)
                             }
                             .disabled(recipe.portions <= 1)
+                            .accessibilityHint(portionsButtonHint(more: false, portions: recipe.portions))
                             .frame(minHeight: 44)
                             Text("\(recipe.portions)")
+                                .accessibilityLabel(portionsLabel(recipe.portions))
                             Button("More portions") {
                                 memory = setPortions(memory, recipe.id, recipe.portions + 1)
                             }
                             .disabled(recipe.portions >= 12)
+                            .accessibilityHint(portionsButtonHint(more: true, portions: recipe.portions))
                             .frame(minHeight: 44)
                         }
                         ForEach(recipe.lines.filter { $0.quantity > 0 }, id: \.ingredientId) { line in
@@ -85,6 +104,18 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if barcode {
+                    BarcodeSection(extras: $extras)
+                }
+                if ocr {
+                    OCRScanSection(catalogueNames: catalogueIngredients.map(\.name), extras: $extras)
+                }
+                if cookTimer {
+                    CookTimerControl()
+                }
+                if shareImport {
+                    SharedRecipeSection()
+                }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra).frame(minHeight: 44)
                 Button("Add") {
@@ -92,6 +123,7 @@ struct PhoneView: View {
                     if !name.isEmpty {
                         extras.append(name)
                         extra = ""
+                        haptics.play(.added)
                     }
                 }
                 .frame(minHeight: 44)
@@ -99,15 +131,34 @@ struct PhoneView: View {
                 if let plans, let account {
                     PlansSection(model: plans, account: account)
                 }
+                if appearanceOverride {
+                    Text("Appearance").font(.title2).accessibilityAddTraits(.isHeader)
+                    Picker("Appearance", selection: $appearance) {
+                        ForEach(AppearanceChoice.allCases, id: \.self) { Text($0.label).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .frame(minHeight: 44)
+                if plannerOn {
+                    PlannerSection(recipes: catalogueRecipes)
+                }
             }
             .padding(16)
         }
+        .preferredColorScheme(schemeOverride(for: appearance))
         .onAppear {
             open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
             // C.9: show items added by shortcuts
             if siri {
                 extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
             }
+        }
+        .onChange(of: memory) {
+            // C.4: share the list with the list widget
+            let recipes = recipeCopies(memory)
+            ListWidgetSharing.publish(
+                recipeNames: recipes.map(\.name),
+                ingredientCount: shopLines(recipes, catalogueNames, catalogueCategories).count
+            )
         }
         .fullScreenCover(isPresented: Binding(
             get: { cooking != nil },
@@ -138,11 +189,71 @@ struct PhoneView: View {
 
     private func recipeButtons(_ recipes: [CatalogRecipe]) -> some View {
         ForEach(recipes, id: \.id) { recipe in
-            Button(recipe.name) { memory = pickCatalogue(memory, recipe, catalogueNames) }
+            Button(recipe.name) {
+                memory = pickCatalogue(memory, recipe, catalogueNames)
+                haptics.play(.added)
+            }
                 .frame(minHeight: 44)
         }
     }
 }
+
+#if INGRE_BARCODE
+private let barcodeCompiledIn = true
+#else
+private let barcodeCompiledIn = false
+#endif
+
+#if INGRE_OCR
+private let ocrCompiledIn = true
+#else
+private let ocrCompiledIn = false
+#endif
+
+#if INGRE_COOK_TIMER
+private let cookTimerCompiledIn = true
+#else
+private let cookTimerCompiledIn = false
+#endif
+
+#if INGRE_SPLIT_VIEW
+private let splitViewCompiledIn = true
+#else
+private let splitViewCompiledIn = false
+#endif
+
+#if INGRE_SHARE_IMPORT
+private let shareImportCompiledIn = true
+#else
+private let shareImportCompiledIn = false
+#endif
+
+/// nil follows the system
+private func schemeOverride(for choice: AppearanceChoice) -> ColorScheme? {
+    switch choice.forcedScheme {
+    case .light: .light
+    case .dark: .dark
+    case nil: nil
+    }
+}
+
+#if INGRE_APPEARANCE
+private let appearanceCompiledIn = true
+#else
+private let appearanceCompiledIn = false
+#endif
+
+#if INGRE_HAPTICS
+private let hapticsCompiledIn = true
+#else
+private let hapticsCompiledIn = false
+#endif
+
+#if INGRE_PLANNER
+private let plannerCompiledIn = true
+#else
+private let plannerCompiledIn = false
+#endif
 
 #if INGRE_SIRI
 private let siriCompiledIn = true
@@ -165,18 +276,43 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.7: off by default; `-IngreBarcode YES` (UI tests) or the INGRE_BARCODE condition turns it on
+    private let barcode = barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn)
+    /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
+    private let ocr = ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn)
+    /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
+    private let cookTimer = cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn)
+    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
+    private let shareImport = shareImportEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: shareImportCompiledIn
+    )
     /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
     private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
+    private let splitView = splitViewEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: splitViewCompiledIn
+    )
+    /// C.15: off by default; `-IngreAppearance YES` or the INGRE_APPEARANCE condition turns it on
+    private let appearanceOverride = appearanceOverrideEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: appearanceCompiledIn
+    )
+    /// C.16: off by default; `-IngreHaptics YES` or the INGRE_HAPTICS condition turns it on
+    private let hapticsOn = hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn)
+    /// C.17: off by default; `-IngrePlanner YES` or the INGRE_PLANNER condition turns it on
+    private let plannerOn = plannerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: plannerCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account

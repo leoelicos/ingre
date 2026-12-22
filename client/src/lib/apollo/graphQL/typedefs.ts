@@ -73,6 +73,9 @@ export type TierProfile = {
   tier: Tier | null
 }
 
+/** One recipe on one day of the meal plan (A.13); `day` is "YYYY-MM-DD". */
+export type MealPlanEntry = { _id: string; day: string; libraryId: string }
+
 /** The user fields selected by GET_USER and LOGIN. */
 export type UserProfile = Omit<User, 'savedRecipes'>
 
