@@ -152,9 +152,9 @@ describe('dish view', () => {
   it('says when the index does not load', async () => {
     respond(rows, false)
     renderAt('/dishes')
-    expect(
-      await screen.findByText('The dish index did not load.')
-    ).toBeInTheDocument()
+    expect(await screen.findByRole('alert')).toHaveTextContent(
+      'The dish index did not load.'
+    )
   })
 
   it('ignores a late index after leaving the list', async () => {
@@ -169,7 +169,11 @@ describe('dish view', () => {
         })
     ) as typeof fetch
     const view = renderAt('/dishes')
-    expect(screen.getByText('Loading dishes.')).toBeInTheDocument()
+    expect(
+      screen
+        .getAllByRole('status')
+        .some((el) => el.textContent === 'Loading dishes.')
+    ).toBe(true)
     view.unmount()
     await act(async () => {
       settle({ ok: true, json: async () => rows })

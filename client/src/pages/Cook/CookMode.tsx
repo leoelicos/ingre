@@ -123,6 +123,7 @@ export const CookMode: FC<{
           <div className="flex flex-col gap-2 text-sm text-text-secondary">
             {voice.supported ? (
               <Button
+                aria-pressed={voice.listening}
                 onPress={voice.toggle}
                 className={SMALL_BUTTON}
               >
@@ -131,12 +132,29 @@ export const CookMode: FC<{
             ) : (
               <p className="m-0">{t('cook.voiceUnsupported')}</p>
             )}
-            {voice.listening && <p className="m-0">{t('cook.voiceHint')}</p>}
+            {voice.listening && (
+              <p
+                role="status"
+                className="m-0"
+              >
+                {t('cook.voiceHint')}
+              </p>
+            )}
             {voice.error !== null && (
-              <p className="m-0">{voiceProblem(t, voice.error)}</p>
+              <p
+                role="alert"
+                className="m-0"
+              >
+                {voiceProblem(t, voice.error)}
+              </p>
             )}
             {screen === 'unsupported' || screen === 'denied' ? (
-              <p className="m-0">{t('cook.screenMayTurnOff')}</p>
+              <p
+                role="status"
+                className="m-0"
+              >
+                {t('cook.screenMayTurnOff')}
+              </p>
             ) : null}
           </div>
         </Dialog>

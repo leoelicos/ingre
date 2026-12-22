@@ -55,6 +55,7 @@ describe('Feature: Brand health dashboard (D.20)', () => {
     })
     expect(screen.queryByRole('heading', { name: 'Brand health' })).toBeNull()
     expect(loaded).toBe(false)
+    expect(screen.getByRole('main')).not.toBeNull()
   })
 
   it('Scenario: flag on, it shows loading, then the key event counts', async () => {

@@ -46,10 +46,8 @@ describe('SeasonalBanner with a campaign (D.18)', () => {
         now={new Date(2026, 11, 10)}
       />
     )
-    expect(screen.getByTestId('seasonal-banner')).toHaveAttribute(
-      'data-campaign',
-      'test-campaign'
-    )
+    const banner = screen.getByRole('complementary', { name: 'test-campaign' })
+    expect(banner).toHaveAttribute('data-campaign', 'test-campaign')
   })
 
   it('shows nothing outside the campaign dates', () => {
