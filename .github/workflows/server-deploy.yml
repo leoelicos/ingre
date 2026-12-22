@@ -6,6 +6,7 @@ on:
     paths:
       - 'server/**'
       - '.github/workflows/server-deploy.yml'
+  workflow_dispatch:
 
 jobs:
   deploy:
