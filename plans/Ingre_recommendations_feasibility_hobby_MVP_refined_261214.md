@@ -156,10 +156,18 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Implementation notes (2026-12-14):** See `docs/PWA.md`. No flag (production build only). Extends the existing `public/manifest.json` and adds `vite-plugin-pwa` with settings in `client/src/utils/pwa/pwaConfig.ts`: app-shell precache, `/index.html` fallback for every page address, versioned cache name, old caches cleaned, silent auto-update. Tests: `pwaConfig.test.ts`, `manifest.test.ts` and `automation/tests/offline.spec.ts` (Playwright, production build). Open questions: Lighthouse, an update prompt, a maskable icon. Verification commands: `cd client && npm test -- --testPathPatterns=pwa` (Jest 30 renamed the option); `npm --prefix automation test` for the offline spec.
 
 ## A.12 Accessibility-First Redesign (WCAG 2.2 AA+)
+**Status:** Audit and test expansion done (PR for A.12, 2026-12-14). No product code needed changing.
+
 **Acceptance criteria:**
-- [ ] axe-core reports zero violations on key screens.
-- [ ] Keyboard operable; focus visible; contrast ≥4.5:1.
-- [ ] Existing a11y suite expanded and green.
+- [x] axe-core reports zero violations on key screens. (jest-axe on Ideas, Profile signed out and in, the bottom bar, the account menu and the page shell, added to the existing screens; axe in a real browser on /profile, /ideas, /demo, /setup, the War room, the open account menu and the first-run landing page, in light and dark, on mobile and desktop, with the WCAG 2.2 AA tags.)
+- [x] Keyboard operable; focus visible; contrast ≥4.5:1. (3px focus ring checked while tabbing through /profile, /ideas, /demo and /setup, on top of the existing core-loop check; text pairs the app draws that were not yet measured are added to the token contrast test, light and dark.)
+- [x] Existing a11y suite expanded and green.
+
+**Implementation notes (2026-12-14):**
+- The screens already passed: the new tests were green on their first run, so there were no violations to fix. To check the new contrast pairs can fail, one token was lowered temporarily and the test failed, then it was put back.
+- Scope kept to tests. No redesign.
+- Not covered: a manual VoiceOver / screen reader pass, and keyboard-only use of Paddle's hosted checkout (`/checkout`) and the Android and iOS apps.
+- Known and left alone: `BottomNav` prints a `console.log` on every render. It is not an accessibility issue.
 
 ## A.13 Meal Planning Calendar with Drag-and-Drop
 **Acceptance criteria:**
