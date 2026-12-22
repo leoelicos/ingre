@@ -593,9 +593,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.6 Unified Analytics & Attribution
 **Acceptance criteria:**
-- [ ] Key events (recipe view, list add) written to Supabase events table.
-- [ ] Aggregation query tests pass.
-- [ ] Privacy note in docs.
+- [x] Key events (recipe view, list add) written to Supabase events table. *(Built in Postgres, not Supabase, after the owner's 21 Dec 2026 decision: opt-in Postgres event logging. `0010_analytics_events.sql`, `POST /analytics/events` behind `ANALYTICS_EVENTS=on`, client sending behind `?flags=analytics` and the opt-in prompt. `ticket_added` is the list add; a recipe view event is not on this branch yet (#347 adds `recipe_viewed`).)*
+- [x] Aggregation query tests pass. *(`countByName` counts stored events by name; tested on PGlite in `server/src/analytics/events.test.ts`.)*
+- [x] Privacy note in docs. *(`docs/ANALYTICS.md`, section "Privacy note": a plain description, tested against the code by `analyticsDoc.test.ts`. It is not legal text and Leo has not reviewed the wording.)*
+
+*Implementation note (D.6): see the open questions in the PR.*
 
 ## D.7 Consistent Onboarding & First-Value Moment
 **Acceptance criteria:**
