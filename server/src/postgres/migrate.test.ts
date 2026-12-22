@@ -20,6 +20,7 @@ describe('listMigrations', () => {
       '0002_firebase_uid.sql',
       '0003_cutover.sql',
       '0004_inventory_items.sql',
+      '0005_recipe_search.sql',
       '0009_saved_recipes_recipe_idx.sql',
       '0010_analytics_events.sql'
     ])
@@ -39,6 +40,7 @@ describe('migrate', () => {
       '0002_firebase_uid.sql',
       '0003_cutover.sql',
       '0004_inventory_items.sql',
+      '0005_recipe_search.sql',
       '0009_saved_recipes_recipe_idx.sql',
       '0010_analytics_events.sql'
     ])
@@ -63,7 +65,7 @@ describe('migrate', () => {
     const { db, close } = await createMigratedTestDb()
     expect(await migrate(db, listMigrations())).toEqual([])
     const rows = await db.query('select count(*) as n from schema_migrations')
-    expect(readInt(onlyRow(rows), 'n')).toBe(6)
+    expect(readInt(onlyRow(rows), 'n')).toBe(7)
     await close()
   })
 

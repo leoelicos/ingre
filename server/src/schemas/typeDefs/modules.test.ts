@@ -45,7 +45,8 @@ describe('B.13 modular schema', () => {
       'getSavedRecipes',
       'featureFlags',
       'getUser',
-      'inventoryItems'
+      'inventoryItems',
+      'searchRecipes'
     ])
   })
 
