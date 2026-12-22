@@ -26,7 +26,7 @@ A household's rows are reached only through the signed-in person's own membershi
 
 ## In the code
 
-- Server: `server/migrations/0004_households.sql` (`households`, `household_members` with one row per person, `household_items`), `datasources/household.ts`, `schemas/resolvers/household/household.ts`, and the `Household` and `HouseholdItem` types in `typeDefs.ts`.
+- Server: `server/migrations/0012_households.sql` (`households`, `household_members` with one row per person, `household_items`), `datasources/household.ts`, `schemas/resolvers/household/household.ts`, and the `Household` and `HouseholdItem` types in `typeDefs.ts`.
 - Client: `pages/Household/HouseholdPage.tsx`, `utils/household/useHousehold.ts` (polling, optimistic changes), `utils/household/householdCache.ts`, and the operations in `lib/apollo/graphQL/`.
 - Wired in `client/src/App.tsx` (route) and `pages/Profile/ProfilePage.tsx` (link, flag and signed in only).
 

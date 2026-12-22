@@ -1,5 +1,5 @@
 import { LocaleBoundary, translate, useLocale } from './i18n'
-import type { FC } from 'react'
+import { lazy, Suspense, type FC } from 'react'
 import {
   ApolloClient,
   ApolloProvider,
@@ -44,6 +44,17 @@ import { HOUSEHOLD_TYPE_POLICIES } from './utils/household/householdCache'
 
 import { changeTitle } from './utils/changeTitle'
 import { StoreProvider } from './utils/state/GlobalState'
+
+const DishesPage = lazy(() =>
+  import('./pages/Dishes/DishesPage').then((mod) => ({
+    default: mod.DishesPage
+  }))
+)
+const DishDetailPage = lazy(() =>
+  import('./pages/Dishes/DishesPage').then((mod) => ({
+    default: mod.DishDetailPage
+  }))
+)
 
 addFontAwesome()
 
@@ -211,6 +222,26 @@ export const Ingre: FC = () => {
                           <PageMain>
                             <Success />
                           </PageMain>
+                        }
+                      />
+                      <Route
+                        path="/dishes"
+                        element={
+                          <Suspense fallback={null}>
+                            <PageMain>
+                              <DishesPage />
+                            </PageMain>
+                          </Suspense>
+                        }
+                      />
+                      <Route
+                        path="/dishes/:id"
+                        element={
+                          <Suspense fallback={null}>
+                            <PageMain>
+                              <DishDetailPage />
+                            </PageMain>
+                          </Suspense>
                         }
                       />
                       <Route

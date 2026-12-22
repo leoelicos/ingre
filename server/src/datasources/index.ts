@@ -4,6 +4,7 @@ import { IngredientApi } from './ingredient'
 import { CategoryApi } from './category'
 import { StoreApi } from './store'
 import { HouseholdApi } from './household'
+import { InventoryApi } from './inventory'
 
 export const createDataSources = () => {
   return {
@@ -12,6 +13,7 @@ export const createDataSources = () => {
     ingredientApi: new IngredientApi(),
     categoryApi: new CategoryApi(),
     storeApi: new StoreApi(),
-    householdApi: new HouseholdApi()
+    householdApi: new HouseholdApi(),
+    inventoryApi: new InventoryApi()
   }
 }
