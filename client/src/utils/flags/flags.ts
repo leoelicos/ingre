@@ -64,7 +64,7 @@ export const storeServerFlags = (
 const withServerFlags = (flags: Flag[], storage: Storage): Flag[] => [
   ...new Set([
     ...flags,
-    ...(readStored(SERVER_FLAGS_KEY, parseFlags, [], storage) ?? [])
+    ...readStored(SERVER_FLAGS_KEY, parseFlags, [], storage)
   ])
 ]
 

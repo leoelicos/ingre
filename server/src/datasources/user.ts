@@ -117,5 +117,4 @@ export class UserApi extends SqlStore {
     if (user === null || user.passwordHash === null) return null
     return (await bcrypt.compare(password, user.passwordHash)) ? user : null
   }
-
 }

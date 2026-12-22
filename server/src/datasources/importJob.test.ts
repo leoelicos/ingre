@@ -194,7 +194,7 @@ describe('ImportApi (A.4: the Postgres job queue)', () => {
     const { api } = makeApi()
     const job = await api.createJob({ userId: ada, url: URL_A })
     await sql().query(
-      'update import_jobs set status = \'running\', started_at = now() - interval \'10 minutes\''
+      "update import_jobs set status = 'running', started_at = now() - interval '10 minutes'"
     )
     await api.processQueued()
     expect(await api.getJob({ userId: ada, jobId: job._id })).toMatchObject({
@@ -216,7 +216,7 @@ describe('ImportApi (A.4: the Postgres job queue)', () => {
     expect(await api.processQueued()).toBe(0)
   })
 
-  it('removes a user\'s jobs with the user', async () => {
+  it("removes a user's jobs with the user", async () => {
     const ada = await insertUser({ email: 'ada@example.com' })
     const { api } = makeApi()
     await api.createJob({ userId: ada, url: URL_A })

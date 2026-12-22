@@ -1,4 +1,6 @@
 import '@testing-library/jest-dom'
+import { render } from '@testing-library/react'
+import { HiddenNote } from '../Filters'
 import {
   chip,
   openSheet,
@@ -58,5 +60,15 @@ describe('Feature: list-add animation when a recipe is picked (A.16)', () => {
       ...document.querySelectorAll('[data-chip="chip"] , li[data-chip]')
     ].filter((el) => (el.getAttribute('class') ?? '').includes(ADD))
     expect(animated.length).toBeGreaterThan(0)
+  })
+
+  it('Scenario: HiddenNote Clear button presses down with micro flag on', () => {
+    render(
+      <HiddenNote
+        hidden={2}
+        onClear={() => {}}
+      />
+    )
+    expect(pressed().length).toBeGreaterThan(0)
   })
 })

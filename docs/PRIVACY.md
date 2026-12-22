@@ -18,9 +18,9 @@ Disclosures already shown in the web app, quoted from `client/src/i18n/locales/e
 
 The three areas D.17 names:
 
-- Camera disclosure: not on main (A.1, open PR #327). A.1 adds photo scanning with "The photo stays on this device. Nothing is uploaded." and asks before downloading its model.
-- Inventory disclosure: not on main (A.6, open PR #335). A.6 keeps pantry expiry items in the browser's storage; its strings do not say where they are kept.
-- Household disclosure: not on main (A.3, open PR #329). A.3's household list is kept on the server; its strings explain invite codes and refreshing, not who can see the list.
+- Camera disclosure: on main (A.1, PR #327). A.1 adds photo scanning with "The photo stays on this device. Nothing is uploaded." and asks before downloading its model.
+- Inventory disclosure: on main (A.6, PR #335). A.6 keeps pantry expiry items in the browser's storage; its strings do not say where they are kept.
+- Household disclosure: on main (A.3, PR #329). A.3's household list is kept on the server; its strings explain invite codes and refreshing, not who can see the list.
 
 Whether inventory and household need a disclosure, and its wording, is the owner's decision.
 

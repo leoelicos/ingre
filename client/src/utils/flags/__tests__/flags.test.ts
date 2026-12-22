@@ -6,7 +6,6 @@ import {
   parseFlags,
   resolveFlags
 } from '../flags'
-import { FLAGS } from '../flags'
 
 const memory = (): Storage => {
   const data = new Map<string, string>()
@@ -25,9 +24,7 @@ const memory = (): Storage => {
 describe('feature flags (#208)', () => {
   it('no longer has the paid-tier tiers flag (D.13)', () => {
     expect(FLAGS).not.toContain('tiers')
-    expect(isEnabled('tiers', resolveFlags('?flags=tiers', memory()))).toBe(
-      false
-    )
+    expect(resolveFlags('?flags=tiers', memory())).toEqual([])
   })
 
   it('household is a known flag, off until named', () => {
@@ -35,7 +32,6 @@ describe('feature flags (#208)', () => {
     expect(flagsFromSearch('?flags=household')).toEqual(['household'])
     expect(isEnabled('household', resolveFlags('', memory()))).toBe(false)
   })
-
 
   it('cookmode (A.2) is a flag: off by default, on with ?flags=cookmode', () => {
     expect(isEnabled('cookmode', resolveFlags('', memory()))).toBe(false)
@@ -80,7 +76,7 @@ describe('feature flags (#208)', () => {
   })
 
   it('isEnabled asks about one flag', () => {
-    expect(isEnabled('tiers', ['tiers'])).toBe(true)
-    expect(isEnabled('tiers', [])).toBe(false)
+    expect(isEnabled('household', ['household'])).toBe(true)
+    expect(isEnabled('household', [])).toBe(false)
   })
 })

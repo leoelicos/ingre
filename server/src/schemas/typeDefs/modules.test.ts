@@ -50,13 +50,13 @@ describe('B.13 modular schema', () => {
     const fields = Object.keys(served.getQueryType()?.getFields() ?? {}).sort()
     expect(fields).toEqual([
       'checkEmailAlreadyExists',
+      'featureFlags',
       'getHousehold',
       'getHouseholdItems',
       'getMealPlan',
       'getNumSavedRecipes',
       'getRecipe',
       'getSavedRecipes',
-      'featureFlags',
       'getUser',
       'importJob',
       'inventoryItems',

@@ -79,29 +79,37 @@ export type Operation<
 
 export type RecipeVariables = { input: RecipeInput }
 
-/** A.3: a household and its shared list. */,
-export type Household = {,
-  __typename: 'Household',
-  _id: string,
-  inviteCode: string,
-  memberCount: number,
-},
-export type HouseholdItem = {,
-  __typename: 'HouseholdItem',
-  _id: string,
-  name: string,
-  ingredientId: string | null,
-  checked: boolean,
-/** A.4: a recipe import job and the draft it leaves; mirrors the server SDL. */,
-export type ImportStatus = 'QUEUED' | 'RUNNING' | 'DONE' | 'FAILED',
-export type ImportDraft = {,
-  portions: number,
-  sourceUrl: string,
-  ingredients: { name: string; quantity: number; measure: string }[],
-  steps: string[],
-export type ImportJob = {,
-  url: string,
-  status: ImportStatus,
-  draft: ImportDraft | null,
+/** A.3: a household and its shared list. */
+export type Household = {
+  __typename: 'Household'
+  _id: string
+  inviteCode: string
+  memberCount: number
+}
+
+export type HouseholdItem = {
+  __typename: 'HouseholdItem'
+  _id: string
+  name: string
+  ingredientId: string | null
+  checked: boolean
+}
+
+/** A.4: a recipe import job and the draft it leaves; mirrors the server SDL. */
+export type ImportStatus = 'QUEUED' | 'RUNNING' | 'DONE' | 'FAILED'
+
+export type ImportDraft = {
+  name: string
+  portions: number
+  sourceUrl: string
+  ingredients: { name: string; quantity: number; measure: string }[]
+  steps: string[]
+}
+
+export type ImportJob = {
+  _id: string
+  url: string
+  status: ImportStatus
+  draft: ImportDraft | null
   error: string | null
 }

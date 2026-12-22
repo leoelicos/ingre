@@ -8,14 +8,14 @@ This note records what the code does today and where each piece lives. It is not
 
 | Channel                                                                | Platform | Where                            | Status                                                                                                                                                                                     |
 | ---------------------------------------------------------------------- | -------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Local expiry reminder, 09:00 local time on the day before expiry       | iOS      | C.10, PR #376 (open, not merged) | Behind the native flag `-IngreExpiryAlerts YES`, off by default. The app asks in-app before iOS asks for notification permission. Scheduled on the device with `UNUserNotificationCenter`. |
-| In-app expiry alert banner and badges for items expiring within 3 days | Web      | A.6, PR #335 (open, not merged)  | Behind the `expiry` flag (`?flags=expiry`), off by default. Shown only while the person is using the app; no browser notification.                                                         |
+| Local expiry reminder, 09:00 local time on the day before expiry       | iOS      | C.10, PR #376 (merged on main) | Behind the native flag `-IngreExpiryAlerts YES`, off by default. The app asks in-app before iOS asks for notification permission. Scheduled on the device with `UNUserNotificationCenter`. |
+| In-app expiry alert banner and badges for items expiring within 3 days | Web      | A.6, PR #335 (merged on main)  | Behind the `expiry` flag (`?flags=expiry`), off by default. Shown only while the person is using the app; no browser notification.                                                         |
 | Any notification                                                       | Android  | none                             | Android has no notifications.                                                                                                                                                              |
 
 ## Status on main
 
-- iOS local notifications: not on main (C.10 is in open PR #376).
-- Web in-app expiry alert: not on main (A.6 is in open PR #335).
+- iOS local notifications: on main (C.10, PR #376).
+- Web in-app expiry alert: on main (A.6, PR #335).
 - Android: no notifications.
 
 ## Rules that apply
