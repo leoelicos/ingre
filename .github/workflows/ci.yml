@@ -70,6 +70,10 @@ jobs:
         run: npm test
         working-directory: server
 
+      # D.1: design tokens generate the CSS variables and iOS colour assets; the committed files must be fresh.
+      - name: Design tokens tests and freshness
+        run: npm run test:tokens && npm run check:tokens
+
   # #175: one `npm test` from the root: unit tests, then Playwright e2e.
   e2e:
     runs-on: ubuntu-latest
