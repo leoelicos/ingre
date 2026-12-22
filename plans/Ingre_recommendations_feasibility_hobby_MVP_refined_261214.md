@@ -773,9 +773,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.19 Onboarding Tailored to Mobile
 **Acceptance criteria:**
-- [ ] 3-step flow; permissions just-in-time.
-- [ ] Navigation tests pass.
-- [ ] Skip available.
+- [ ] 3-step flow; permissions just-in-time. *(Three steps behind `-IngreOnboarding YES`; the flow asks for no permission, and each feature asks for its own when used. The step wording is a placeholder: see the PR's open questions. Not yet confirmed by the `native` CI.)*
+- [ ] Navigation tests pass. *(`OnboardingTests` and `OnboardingUITests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+- [ ] Skip available. *(Skip is on every step; not yet confirmed by CI.)*
+
+*Implementation note (C.19): see the open questions in the PR.*
 
 ## C.20 App Store Presence & Continuity Features
 **Status:** Unblocked for assets. Registration later.

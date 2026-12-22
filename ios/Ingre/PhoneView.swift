@@ -237,6 +237,14 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_ONBOARDING
+private let onboardingCompiledIn = true
+#else
+private let onboardingCompiledIn = false
+#endif
+
+private let onboardingFile = URL.applicationSupportDirectory.appending(path: "onboarding-done")
+
 #if INGRE_BADGES
 private let badgesCompiledIn = true
 #else
@@ -359,6 +367,12 @@ struct IngreApp: App {
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.19: off by default; `-IngreOnboarding YES` or the INGRE_ONBOARDING condition turns it on
+    @State private var showOnboarding = shouldShowOnboarding(
+        enabled: onboardingEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: onboardingCompiledIn),
+        seen: onboardingSeen(at: onboardingFile),
+        always: onboardingAlways(arguments: ProcessInfo.processInfo.arguments)
+    )
     /// C.18: off by default; `-IngreBadges YES` or the INGRE_BADGES condition turns it on
     private let badgesOn = badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn)
     /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
@@ -381,7 +395,16 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn)
+            Group {
+                if showOnboarding {
+                    OnboardingView {
+                        markOnboardingSeen(at: onboardingFile)
+                        showOnboarding = false
+                    }
+                } else {
+                    RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn)
+                }
+            }
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
