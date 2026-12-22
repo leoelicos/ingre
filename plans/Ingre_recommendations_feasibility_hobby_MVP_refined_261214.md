@@ -143,10 +143,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.10 System-Aware Theming (Dark/Light)
 **Acceptance criteria:**
-- [ ] Respects `prefers-color-scheme`.
-- [ ] Manual toggle persists in localStorage.
-- [ ] Smooth transition.
-- [ ] Hook tests pass.
+- [x] Respects `prefers-color-scheme`.
+- [x] Manual toggle persists in localStorage.
+- [x] Smooth transition.
+- [x] Hook tests pass.
+
+**Implementation notes (A.10, branch `feat/a10-theming`):**
+- Existing coverage checked first; most of the item was already built (#165) and this PR extends it.
+- Respects `prefers-color-scheme`: `client/src/styles/theme.css` (dark values under `@media (prefers-color-scheme: dark)` on `:root:not([data-theme='light'])`), `darkMode: 'media'` in `tailwind.config.js`. Tests: `client/src/__tests__/themeOverride.test.ts`, `client/src/components/SectionTone/__tests__/badgeContrast.test.ts`.
+- Manual choice persists in localStorage: Profile > Preferences (`client/src/pages/Profile/PreferencesForm.tsx`) stores `system | light | dark` under `ingre.preferences.appearance` (`client/src/utils/preferences/appearance.ts`), applied before first paint in `index.tsx`. Tests: `appearance.test.ts`, `PreferencesForm.test.tsx`.
+- Added: `useTheme` hook (`client/src/utils/preferences/useTheme.ts`) with hook tests (`useTheme.test.ts`); it reads and writes the same stored appearance, keeping the text size. It is not wired into any UI yet.
+- Added: a 200 ms ease-out transition of the page background and text colours on `body` (`client/src/index.css`), switched off by the existing reduced-motion rule. Test: `client/src/__tests__/themeTransition.test.ts`.
 
 ## A.11 Progressive Web App with Offline Cook Mode
 **Acceptance criteria:**
@@ -158,10 +165,18 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Implementation notes (2026-12-14):** See `docs/PWA.md`. No flag (production build only). Extends the existing `public/manifest.json` and adds `vite-plugin-pwa` with settings in `client/src/utils/pwa/pwaConfig.ts`: app-shell precache, `/index.html` fallback for every page address, versioned cache name, old caches cleaned, silent auto-update. Tests: `pwaConfig.test.ts`, `manifest.test.ts` and `automation/tests/offline.spec.ts` (Playwright, production build). Open questions: Lighthouse, an update prompt, a maskable icon. Verification commands: `cd client && npm test -- --testPathPatterns=pwa` (Jest 30 renamed the option); `npm --prefix automation test` for the offline spec.
 
 ## A.12 Accessibility-First Redesign (WCAG 2.2 AA+)
+**Status:** Audit and test expansion done (PR for A.12, 2026-12-14). No product code needed changing.
+
 **Acceptance criteria:**
-- [ ] axe-core reports zero violations on key screens.
-- [ ] Keyboard operable; focus visible; contrast ≥4.5:1.
-- [ ] Existing a11y suite expanded and green.
+- [x] axe-core reports zero violations on key screens. (jest-axe on Ideas, Profile signed out and in, the bottom bar, the account menu and the page shell, added to the existing screens; axe in a real browser on /profile, /ideas, /demo, /setup, the War room, the open account menu and the first-run landing page, in light and dark, on mobile and desktop, with the WCAG 2.2 AA tags.)
+- [x] Keyboard operable; focus visible; contrast ≥4.5:1. (3px focus ring checked while tabbing through /profile, /ideas, /demo and /setup, on top of the existing core-loop check; text pairs the app draws that were not yet measured are added to the token contrast test, light and dark.)
+- [x] Existing a11y suite expanded and green.
+
+**Implementation notes (2026-12-14):**
+- The screens already passed: the new tests were green on their first run, so there were no violations to fix. To check the new contrast pairs can fail, one token was lowered temporarily and the test failed, then it was put back.
+- Scope kept to tests. No redesign.
+- Not covered: a manual VoiceOver / screen reader pass, and keyboard-only use of Paddle's hosted checkout (`/checkout`) and the Android and iOS apps.
+- Known and left alone: `BottomNav` prints a `console.log` on every render. It is not an accessibility issue.
 
 ## A.13 Meal Planning Calendar with Drag-and-Drop
 **Acceptance criteria:**
@@ -211,10 +226,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. Simple Postgres/Supabase queries.
 
 **Acceptance criteria:**
-- [ ] Admin view shows counts (lists created, recipes viewed) for 7/30 days.
-- [ ] Aggregation tests pass.
-- [ ] Protected route.
-- [ ] No paid analytics.
+- [x] Admin view shows counts (lists created, recipes viewed) for 7/30 days.
+- [x] Aggregation tests pass.
+- [x] Protected route.
+- [x] No paid analytics.
+
+**Implementation notes (PR `feat/a20-owner-analytics`):**
+- Extends the local analytics log (#222, `utils/analytics/events.ts`), which stays on the device. No server analytics and no migration.
+- New `recipe_viewed` event, logged when a recipe is opened with "See recipe" in Explore. "Lists created" counts the existing `ticket_added` event (a recipe added to the list).
+- `utils/analytics/summary.ts`: `countSince` and `ownerSummary` give both counts for the last 7 and 30 days.
+- `/owner` (`pages/Admin/OwnerAnalytics.tsx`), behind the `analytics` flag (`?flags=analytics`): not found when the flag is off, redirected to `/login` when signed out, and a table of the counts when signed in.
+- There is no owner or admin role in the repo, so "protected" means signed in. The counts are only this device's log, not all users.
 
 ---
 
@@ -372,10 +394,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## B.15 Feature Flags and Gradual Rollout
 **Acceptance criteria:**
-- [ ] Postgres/Supabase flag table or simple store.
-- [ ] Flag off hides feature; on shows it.
-- [ ] Flag helper tests pass.
-- [ ] Client and server both respect flags.
+- [x] Postgres/Supabase flag table or simple store. *(Simple store: the server setting `FEATURE_FLAGS=a,b`, empty by default. No migration.)*
+- [x] Flag off hides feature; on shows it. *(Server: `featureFlagEnabled(name)` is false unless `FEATURE_FLAGS` lists the name. Client: a flag the server lists is on, as if the device had opted in with `?flags=`.)*
+- [x] Flag helper tests pass. *(`server/src/featureFlags/featureFlags.test.ts`, `client/src/utils/flags/__tests__/serverFlags.test.ts` and `useServerFlags.test.tsx`.)*
+- [ ] Client and server both respect flags. *(Partly: the server can read its flags, and the client loads them with the `featureFlags` query and adds them to its own. No existing feature checks a server flag yet, and server flags only add: a flag the device turned on stays on even if the server does not list it.)*
 
 ## B.16 Database Indexing and Query Optimization
 **Acceptance criteria:**
@@ -385,10 +407,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## B.17 Secrets and Configuration Management
 **Acceptance criteria:**
-- [ ] All secrets in env vars.
-- [ ] `.env.example` complete.
-- [ ] Startup validation fails on missing required vars.
-- [ ] Config loader tests pass.
+- [x] All secrets in env vars. *(No secret is written in the server or client code; secrets are read from environment variables, and `.env` files with real values are git-ignored.)*
+- [x] `.env.example` complete. *(`server/.env.EXAMPLE` now also lists `PORT` and `HEROKU_JWT_SECRET`; `client/.env.example` now lists `VITE_GRAPHQL_URL`. A test checks every variable in `SERVER_ENV_VARS` is documented.)*
+- [x] Startup validation fails on missing required vars. *(`server.ts` runs `assertConfig()` before connecting: it stops with a message when `DATABASE_URL` is missing or not a postgres:// URL (as before), or when `PORT` is not a port number (new).)*
+- [x] Config loader tests pass. *(`server/src/config/env.test.ts`.)*
 
 ## B.18 Event-Driven Internal Architecture
 **Acceptance criteria:**
@@ -448,6 +470,14 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 - [ ] Queues via App Group; processes when app opens.
 - [ ] Payload parser tests pass.
 
+**Implementation notes (C.5 PR, iOS, partial):**
+- No Share Extension target was added, to avoid another iOS app extension while #369 and #370 each add `IngreWidgets` (and #369's simulator job failed). So the first two boxes stay unticked.
+- `IngreCore` gets `sharedRecipeURL(from:)`, which finds the first http(s) URL in a shared payload (bare URL or text containing one) and rejects other schemes, and `SharedRecipeQueue`, an ordered queue without duplicates that survives JSON round trips and treats missing or bad data as empty. Tested by `SharedRecipeTests`.
+- Behind a native flag, off by default (`-IngreShareImport YES` or the `INGRE_SHARE_IMPORT` condition): a "Shared recipes" section above Extra lists queued URLs, lets one be removed, and accepts a pasted link as the manual way in until a Share Extension exists. The queue is kept in the app's `UserDefaults`; the privacy manifest declares UserDefaults (CA92.1).
+- Queued URLs are not imported yet: the iOS app has no recipe import, and A.4 (#333) is web and server only.
+- `SharedRecipeUITests` covers the flag off and queueing then removing a pasted link.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI.
+
 ## C.6 On-Device Camera / OCR for Recipes & Pantry
 **Acceptance criteria:**
 - [ ] Vision framework extracts text from fixture image.
@@ -487,25 +517,33 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.11 Serving Scaler with Unit Conversion
 **Acceptance criteria:**
-- [ ] Swift function matches web scaling math.
-- [ ] XCTest unit tests pass.
+- [ ] Swift function matches web scaling math. *(Implemented in `IngreCore/Scaler.swift`, mirroring the A.8 scaler in open PR #337; not yet confirmed by the `native` CI.)*
+- [ ] XCTest unit tests pass. *(`ScalerTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.11): unit conversion between units is not added; see the open questions in the PR.*
 
 ## C.12 Ingredient Substitution Suggestions
 **Acceptance criteria:**
-- [ ] Same static JSON as web.
-- [ ] Lookup tests pass.
+- [ ] Same static JSON as web. *(The Swift lookup reads the web file's shape, but `client/src/data/substitutions.json` is only in open PR #334 (A.5), so the iOS app does not bundle it yet.)*
+- [ ] Lookup tests pass. *(`SubstitutionTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.12): `IngreCore/Substitutions.swift` has `parseSubstitutions`, `hasSubstitutes` and `substitutesFor`. No screen yet; see the open questions in the PR.*
 
 ## C.13 Household Sharing & Real-Time Lists
 **Acceptance criteria:**
-- [ ] Native client consumes Supabase/GraphQL shared list.
-- [ ] Polling updates visible.
-- [ ] Client query tests pass.
+- [ ] Native client consumes Supabase/GraphQL shared list. *(Swift requests and parsers for the A.3 GraphQL list are in `IngreCore/HouseholdList.swift`; no screen or network call yet, and the server is in open PR #329.)*
+- [ ] Polling updates visible. *(The 5 s poll interval and keep-last-list-on-failure rule exist; nothing polls on screen yet.)*
+- [ ] Client query tests pass. *(`HouseholdListTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.13): see the open questions in the PR.*
 
 ## C.14 Dynamic Type, VoiceOver & Accessibility
 **Acceptance criteria:**
-- [ ] Dynamic Type supported.
-- [ ] VoiceOver labels present.
-- [ ] Xcode accessibility audit clean on key screens.
+- [ ] Dynamic Type supported. *(The phone page uses system text styles, and a UI test launches it at the largest accessibility size; not yet confirmed by the `native` CI.)*
+- [ ] VoiceOver labels present. *(Portions number and buttons now have a label and hints; the rest of the page already had text labels. Not yet confirmed by CI.)*
+- [ ] Xcode accessibility audit clean on key screens. *(`performAccessibilityAudit` runs on the phone page in `AccessibilityUITests`; not yet run, and it may find real issues. Other screens are not audited.)*
+
+*Implementation note (C.14): see the open questions in the PR.*
 
 ## C.15 Dark Mode & System Theming
 **Acceptance criteria:**
@@ -548,69 +586,93 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.1 Shared Design-Token System
 **Acceptance criteria:**
-- [ ] tokens.json generates CSS variables and Swift color assets.
-- [ ] Generation snapshot tests pass.
-- [ ] Build script in monorepo.
+- [ ] tokens.json generates CSS variables and Swift color assets. *(`design/tokens.json` generates `design/generated/tokens.css` and eleven `Token*.colorset` assets in `ios/Ingre/Assets.xcassets`. Left unticked: the CSS output is tested, but Xcode has not compiled the asset catalogue yet; the `native` CI will show that. The web app does not import the generated CSS yet.)*
+- [x] Generation snapshot tests pass. *(`npm run test:tokens`: 7 tests pass locally, including a check that the committed files equal a fresh build and that the values match `client/src/styles/theme.css`.)*
+- [x] Build script in monorepo. *(`npm run build:tokens`, and `npm run check:tokens` in the main CI job.)*
+
+*Implementation note (D.1): see the open questions in the PR.*
 
 ## D.2 Unified Brand Voice & Messaging Guide
 **Acceptance criteria:**
-- [ ] `docs/brand.md` exists with tone, empty states, errors, tagline.
-- [ ] Key strings referenced from UI.
-- [ ] Human review noted.
+- [ ] `docs/brand.md` exists with tone, empty states, errors, tagline. *(The file exists with Tone, Empty states and Errors, collected from the owner's existing decisions and the web wording in use. Tagline is marked "not decided": the repo has none and I did not invent one.)*
+- [ ] Key strings referenced from UI. *(The guide quotes real `en.json` keys and a test keeps them identical. The UI does not read from the guide; whether that is what this box means is an open question in the PR.)*
+- [ ] Human review noted. *(The guide says "Not reviewed yet" with reviewer and date pending. Only Leo can fill this in.)*
+
+*Implementation note (D.2): see the open questions in the PR.*
 
 ## D.3 Cross-Platform Account & Continuity
 **Acceptance criteria:**
-- [ ] Supabase Auth works on web and native.
-- [ ] Deep link / Universal Link opens recipe.
-- [ ] Deep-link parser tests pass.
+- [ ] Supabase Auth works on web and native. *(Blocked, not changed: this repo does not use Supabase. Web sign-in is Firebase Auth (see `docs/AUTH.md`) and the API checks Firebase ID tokens. Swapping auth providers is a product decision, so I left it. See the PR.)*
+- [ ] Deep link / Universal Link opens recipe. *(Not done. Only the link parser exists, `client/src/utils/deepLink/recipeLink.ts`. The web router has no recipe route yet, and the iOS and Android link files need values only the owner has. See the PR.)*
+- [x] Deep-link parser tests pass. *(`client/src/utils/deepLink/__tests__/recipeLink.test.ts`: 20 tests pass, 100% coverage; full client suite and 100% threshold pass.)*
+
+*Implementation note (D.3): see the open questions in the PR.*
 
 ## D.4 Platform-Specific Strengths, Shared Core
 **Acceptance criteria:**
-- [ ] Matrix of desktop vs mobile strengths documented in brand guide.
-- [ ] Roadmap items tagged accordingly.
+- [ ] Matrix of desktop vs mobile strengths documented in brand guide. *(The matrix is in `docs/platforms.md`, built only from existing docs. Not in the brand guide: that is D.2, not on main yet. Not reviewed by Leo.)*
+- [ ] Roadmap items tagged accordingly. *(All 80 items have a tag in `docs/platforms.md`, checked by a test. The tag is just the plan section; whether it is the right one is Leo's call, so unticked.)*
+
+*Implementation note (D.4): see the open questions in the PR.*
 
 ## D.5 Shared Component & Icon Library
 **Acceptance criteria:**
-- [ ] SVG icon set used on web.
-- [ ] SF Symbols or exported equivalents on iOS.
-- [ ] Component tests pass.
+- [x] SVG icon set used on web. *(Already true: Font Awesome Free draws inline SVG, and the brand egg is an .svg file. `client/src/lib/icon/__tests__/iconSvg.test.tsx` now checks it for every `IngreIcon` export; 18 tests pass.)*
+- [x] SF Symbols or exported equivalents on iOS. *(Leo, 21 Dec 2026: SF Symbols allowed on iOS. `ios/IngreCore/Sources/IngreCore/Icons.swift` maps all 16 web icons to SF Symbols (SF Symbols 4 / iOS 16 or earlier); `IngreIconView` draws them behind `-IngreIcons YES`, off by default. Mapping in `docs/ICONS.md`. The egg and cookie stand-ins are a proposal; see the PR.)*
+- [x] Component tests pass. *(Web: `iconSvg.test.tsx` and `iconMapping.test.ts` (doc, web icons and `Icons.swift` agree); client suite 100% coverage. iOS: `IconsTests.swift` in IngreCore, run by `native.yml` CI.)*
+
+*Implementation note (D.5): see the open questions in the PR.*
 
 ## D.6 Unified Analytics & Attribution
 **Acceptance criteria:**
-- [ ] Key events (recipe view, list add) written to Supabase events table.
-- [ ] Aggregation query tests pass.
-- [ ] Privacy note in docs.
+- [x] Key events (recipe view, list add) written to Supabase events table. *(Built in Postgres, not Supabase, after the owner's 21 Dec 2026 decision: opt-in Postgres event logging. `0010_analytics_events.sql`, `POST /analytics/events` behind `ANALYTICS_EVENTS=on`, client sending behind `?flags=analytics` and the opt-in prompt. `ticket_added` is the list add; a recipe view event is not on this branch yet (#347 adds `recipe_viewed`).)*
+- [x] Aggregation query tests pass. *(`countByName` counts stored events by name; tested on PGlite in `server/src/analytics/events.test.ts`.)*
+- [x] Privacy note in docs. *(`docs/ANALYTICS.md`, section "Privacy note": a plain description, tested against the code by `analyticsDoc.test.ts`. It is not legal text and Leo has not reviewed the wording.)*
+
+*Implementation note (D.6): see the open questions in the PR.*
 
 ## D.7 Consistent Onboarding & First-Value Moment
 **Acceptance criteria:**
-- [ ] Same 3 questions / first-value action on both platforms.
-- [ ] Flow tests pass.
+- [ ] Same 3 questions / first-value action on both platforms. *(Not met. `design/onboarding.json` records the web flow (landing, three questions guidance/diet/avoid, Explore) as the contract, and `docs/ONBOARDING.md` compares platforms. iOS has no first run on main (open #385 adds a three-step walkthrough that is not questions), and Android has none. Whether the native apps should follow the web flow is Leo's call. See the PR.)*
+- [ ] Flow tests pass. *(The contract tests in `client/src/utils/firstRun/__tests__/onboardingContract.test.ts` pass and keep the contract in step with the web code. They do not test a flow on iOS or Android, so left unticked.)*
+
+*Implementation note (D.7): see the open questions in the PR.*
 
 ## D.8 App Store + Web Presence Alignment
 **Acceptance criteria:**
-- [ ] Tagline and key images consistent.
-- [ ] Copy matches brand guide.
+- [ ] Tagline and key images consistent. *(Recorded, not made consistent. `docs/PRESENCE.md` lists the names and icons on web, iOS and Android, checked by a test. The names differ (ingré, ingre, INGRE) and there is no tagline; both are Leo's call. The icons are the same mark with different backgrounds.)*
+- [ ] Copy matches brand guide. *(Blocked: the brand guide is D.2 (#388), not on main, and there is no store copy yet. See the PR.)*
+
+*Implementation note (D.8): see the open questions in the PR.*
 
 ## D.9 Feature Flags & Gradual Cross-Platform Rollout
 **Acceptance criteria:**
-- [ ] Same flag endpoint respected on web and iOS.
-- [ ] Flag client tests pass on both.
+- [ ] Same flag endpoint respected on web and iOS. *(Not met. iOS now has helpers in `ios/IngreCore/Sources/IngreCore/ServerFlags.swift` that ask for and read the `featureFlags` query, but nothing calls them, and the query itself is only in the open B.15 PR #361. See the PR.)*
+- [ ] Flag client tests pass on both. *(`ios/IngreCore/Tests/IngreCoreTests/ServerFlagsTests.swift` is written but not run: this box has no Swift toolchain, so the `native` CI must confirm it. The web flag tests are on main.)*
+
+*Implementation note (D.9): see the open questions in the PR.*
 
 ## D.10 Shared Content & Catalogue Pipeline
 **Acceptance criteria:**
-- [ ] Same recipe ID returns identical data on web and native.
-- [ ] Contract tests pass.
+- [ ] Same recipe ID returns identical data on web and native. *(iOS: yes, its copy is made from the web files at build time. Android: its committed copy had 14 of the 30 web recipes and is now generated from the web catalogue, so all 30 match on id, name, portions and ingredients. Left unticked: Android stores the method as one text, and the Android build and tests were not run here.)*
+- [x] Contract tests pass. *(`npm run test:catalogue`: 5 tests pass locally, and the main CI job runs them.)*
+
+*Implementation note (D.10): see the open questions in the PR.*
 
 ## D.11 Notification & Engagement Strategy
 **Acceptance criteria:**
-- [ ] Strategy documented (local notifications + in-app).
-- [ ] Local expiry reminder works.
-- [ ] Scheduler tests pass.
+- [x] Strategy documented (local notifications + in-app). *(`docs/NOTIFICATIONS.md` records local notifications and in-app alerts only, with no remote push, and where each piece lives. Wording and channel choices are listed as not decided.)*
+- [ ] Local expiry reminder works. *(The iOS reminder is C.10, open PR #376, whose `ios` and `ios-simulator` CI passed; it is not merged to main. The web has only the in-app expiry alert in A.6, open PR #335.)*
+- [ ] Scheduler tests pass. *(The iOS scheduler tests are in #376 and passed in its `native` CI, but are not on main. The doc test added here checks the strategy record against the code, not the scheduler.)*
+
+*Implementation note (D.11): see the open questions in the PR.*
 
 ## D.12 Accessibility & Inclusive Design Standards
 **Acceptance criteria:**
-- [ ] Shared checklist in docs and PR template.
-- [ ] Key screens pass axe / Xcode audit.
+- [x] Shared checklist in docs and PR template. *(`docs/ACCESSIBILITY.md` and `.github/pull_request_template.md` carry the same checklist, drawn from the `AGENTS.md` house rules; a client test keeps the two copies the same.)*
+- [ ] Key screens pass axe / Xcode audit. *(Web axe checks on main cover Explore, list, login and signup; the wider web coverage is in open PR #332 (A.12). The iOS Xcode audit is in open PR #380 (C.14), whose `ios-simulator` CI failed. Android has no audit. Which screens are "key" is an open question.)*
+
+*Implementation note (D.12): see the open questions in the PR.*
 
 ## D.13 Monetization & Entitlement Consistency
 **Status:** Locked. Donation model, all free.
@@ -634,16 +696,20 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.16 Performance & Perceived Quality Benchmarks
 **Acceptance criteria:**
-- [ ] Lighthouse CI or documented budgets.
-- [ ] CI fails or warns on regression.
-- [ ] Budgets listed in docs.
+- [x] Lighthouse CI or documented budgets. *(Documented budgets: `docs/PERFORMANCE.md` sets gzip-size budgets for the web entry JavaScript and CSS, at the current `main` build sizes. Lighthouse CI is not set up.)*
+- [x] CI fails or warns on regression. *(`scripts/check-bundle-budget.mjs` exits 1 when the entry JavaScript or CSS is over budget; the `test` job in `ci.yml` runs it and its tests after the client build. Verified locally; the CI run itself was not watched.)*
+- [x] Budgets listed in docs. *(`docs/PERFORMANCE.md`; a test keeps it the same as `scripts/bundle-budget.json`.)*
+
+*Implementation note (D.16): see the open questions in the PR.*
 
 ## D.17 Privacy & Trust Messaging
 **Acceptance criteria:**
-- [ ] Privacy policy Markdown linked.
-- [ ] Contextual disclosures for camera, inventory, household.
-- [ ] Link tests pass.
-- [ ] Human review noted.
+- [ ] Privacy policy Markdown linked. *(No privacy policy exists: it is legal text and the owner's to write or approve. `docs/PRIVACY.md` is a record only, says it is not a privacy policy, and is not linked from the app.)*
+- [ ] Contextual disclosures for camera, inventory, household. *(None of the three is on main. Camera: A.1, open PR #327, says the photo stays on the device. Inventory: A.6, open PR #335. Household: A.3, open PR #329. Neither A.6 nor A.3 says where the data is kept or who can see it.)*
+- [ ] Link tests pass. *(There is no privacy policy link to test. The doc test added here checks the record against the code, not a link.)*
+- [ ] Human review noted. *(`docs/PRIVACY.md` records "Human review: not done". Left unticked until a person reviews it.)*
+
+*Implementation note (D.17): see the open questions in the PR.*
 
 ## D.18 Seasonal & Campaign Coordination
 **Acceptance criteria:**
