@@ -1,0 +1,7 @@
+{
+  "$comment": "The first-run flow every platform should follow (D.7). Mirrors the web flow today (client/src/utils/firstRun and client/src/utils/tmd); web is the reference (docs/PARITY.md). A test keeps it in step with the web. Whether the native apps should follow it is open: see docs/ONBOARDING.md.",
+  "stages": ["landing", "tmd", "done"],
+  "questions": ["guidance", "diet", "avoid"],
+  "skippable": true,
+  "firstValue": "explore"
+}
