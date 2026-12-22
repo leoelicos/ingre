@@ -705,6 +705,9 @@
     "next": "次へ",
     "pageSize": "1ページの行数"
   },
+  "coldStart": {
+    "waking": "サーバーを起動しています。しばらく使われていない場合、最初のリクエストには1分ほどかかることがあります。"
+  },
   "voiceCommands": {
     "title": "音声コマンド",
     "help": "「add milk」「search pasta」「go to profile」などを試してください。",

@@ -316,10 +316,14 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. Animation acceptable.
 
 **Acceptance criteria:**
-- [ ] Health endpoint returns 200.
-- [ ] Loading animation / progress shown during cold start.
-- [ ] README documents free-tier cold-start behaviour.
-- [ ] Health test passes.
+- [x] Health endpoint returns 200. *(`GET /health` on the Express API, `server/src/health.ts`, wired in `server/api.ts`.)*
+- [x] Loading animation / progress shown during cold start. *(Behind the `coldstart` flag: a status message with a spinner when any GraphQL request has waited more than 3 s. Off by default.)*
+- [x] README documents free-tier cold-start behaviour. *("Free-tier cold starts (B.1)" under Hosting.)*
+- [x] Health test passes. *(`server/src/health.test.ts`.)*
+
+**Implementation notes (B.1):** No always-on server: the locked decision accepts cold starts with a
+loading state. Client tracking lives in `client/src/utils/coldStart/coldStart.ts` (an Apollo link
+counts requests in flight) and `client/src/components/ColdStartNotice.tsx`. No migration.
 
 ## B.2 Redis Caching Layer
 **Status:** Optional. Skip for MVP or use free Upstash.
