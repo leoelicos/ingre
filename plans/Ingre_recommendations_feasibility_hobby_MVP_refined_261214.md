@@ -702,10 +702,12 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.17 Privacy & Trust Messaging
 **Acceptance criteria:**
-- [ ] Privacy policy Markdown linked.
-- [ ] Contextual disclosures for camera, inventory, household.
-- [ ] Link tests pass.
-- [ ] Human review noted.
+- [ ] Privacy policy Markdown linked. *(No privacy policy exists: it is legal text and the owner's to write or approve. `docs/PRIVACY.md` is a record only, says it is not a privacy policy, and is not linked from the app.)*
+- [ ] Contextual disclosures for camera, inventory, household. *(None of the three is on main. Camera: A.1, open PR #327, says the photo stays on the device. Inventory: A.6, open PR #335. Household: A.3, open PR #329. Neither A.6 nor A.3 says where the data is kept or who can see it.)*
+- [ ] Link tests pass. *(There is no privacy policy link to test. The doc test added here checks the record against the code, not a link.)*
+- [ ] Human review noted. *(`docs/PRIVACY.md` records "Human review: not done". Left unticked until a person reviews it.)*
+
+*Implementation note (D.17): see the open questions in the PR.*
 
 ## D.18 Seasonal & Campaign Coordination
 **Acceptance criteria:**
