@@ -13,6 +13,12 @@ import { makeUserPro } from './resolvers/user/makeUserPro'
 import { submitStorePurchase } from './resolvers/user/submitStorePurchase'
 import { saveRecipe } from './resolvers/recipe/saveRecipe'
 import { removeRecipe } from './resolvers/recipe/removeRecipe'
+import {
+  addInventoryItems,
+  inventoryItems,
+  removeInventoryItem,
+  updateInventoryItem
+} from './resolvers/inventory/inventory'
 import { importJob, importRecipe } from './resolvers/import/import'
 import { login } from './resolvers/session/login'
 
@@ -31,6 +37,7 @@ export const resolvers = {
     getRecipe,
     getNumSavedRecipes,
     getSavedRecipes,
+    inventoryItems,
     importJob
   },
   Mutation: {
@@ -39,6 +46,9 @@ export const resolvers = {
     submitStorePurchase,
     saveRecipe,
     removeRecipe,
+    addInventoryItems,
+    updateInventoryItem,
+    removeInventoryItem,
     importRecipe,
     login
   }

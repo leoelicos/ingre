@@ -5,3 +5,7 @@ mockData.js
 coverage
 ios/IngreCore/.build/
 ios/Ingre/Resources/*.json
+
+# B.20: database backups
+backups/
+*.dump
