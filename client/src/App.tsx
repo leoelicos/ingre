@@ -30,6 +30,7 @@ import { Success } from './pages/Admin/Success'
 import Upgrade from './pages/Admin/Upgrade'
 import GlobalCheckout from './pages/Checkout/GlobalCheckout'
 import { ListPage } from './pages/List/ListPage'
+import { CookPage } from './pages/Cook/CookPage'
 import { WarRoom } from './pages/WarRoom/WarRoom'
 import { DemoPage } from './pages/Demo/DemoPage'
 import { IdeasPage } from './pages/Ideas/IdeasPage'
@@ -167,6 +168,10 @@ export const Ingre: FC = () => {
                             <WarRoom />
                           </PageMain>
                         }
+                      />
+                      <Route
+                        path="/cook/:id"
+                        element={<CookPage />}
                       />
                       <Route
                         path="/demo"
