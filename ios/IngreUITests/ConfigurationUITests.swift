@@ -60,7 +60,18 @@ final class ConfigurationUITests: XCTestCase {
             let element = app.staticTexts[label]
             XCTAssertTrue(element.waitForExistence(timeout: 5))
             if hittable {
-                XCTAssertTrue(element.isHittable)
+                // The page scrolls, so a lower heading can sit below the fold: scroll it into view first.
+                var swipes = 0
+                while !element.isHittable && swipes < 5 {
+                    app.swipeUp()
+                    swipes += 1
+                }
+                swipes = 0
+                while !element.isHittable && swipes < 5 {
+                    app.swipeDown()
+                    swipes += 1
+                }
+                XCTAssertTrue(element.isHittable, "\(label) should be reachable after rotation")
             }
         }
     }
