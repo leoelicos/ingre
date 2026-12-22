@@ -33,7 +33,12 @@ export const OwnerAnalytics: FC = () => {
   const t = useT()
   const on = useFlag('analytics')
   const loggedIn = useAuthContext()[0].loggedIn
-  if (!on) return <NoMatch />
+  if (!on)
+    return (
+      <PageMain>
+        <NoMatch />
+      </PageMain>
+    )
   if (!loggedIn)
     return (
       <Navigate

@@ -47,6 +47,7 @@ describe('Feature: Owner analytics page (A.20)', () => {
     expect(
       screen.queryByRole('heading', { name: 'Owner analytics' })
     ).toBeNull()
+    expect(screen.getByRole('main')).toBeInTheDocument()
   })
 
   it('Scenario: flag on and signed out, it sends you to log in', () => {

@@ -70,9 +70,9 @@ describe('Carousel (#211)', () => {
     const user = userEvent.setup()
     renderIt()
     await user.tab()
-    expect(
-      screen.getAllByLabelText('Tour').find((e) => e.tabIndex === 0)
-    ).toHaveFocus()
+    const track = screen.getAllByLabelText('Tour').find((e) => e.tabIndex === 0)
+    expect(track).toHaveFocus()
+    expect(track).toHaveAttribute('role', 'group')
   })
 
   it('Previous is off on the first card and Next on the last', () => {

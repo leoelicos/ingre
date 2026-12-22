@@ -153,6 +153,7 @@ describe('Preferences form: submit', () => {
     await user.click(save())
     const box = summary()
     expect(box).toHaveFocus()
+    expect(box).toHaveAttribute('role', 'alert')
     expect(box).toHaveAccessibleName('There is a problem')
     const link = within(box as HTMLElement).getByRole('link', {
       name: 'Enter a text size'

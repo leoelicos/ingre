@@ -21,6 +21,7 @@ export const SeasonalBanner: FC<{
   const campaign = activeCampaign(campaigns, now)
   return (
     <aside
+      aria-label={campaign?.id}
       data-testid="seasonal-banner"
       data-campaign={campaign?.id}
     />

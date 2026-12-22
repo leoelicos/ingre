@@ -188,11 +188,12 @@ describe('voice commands', () => {
       screen.getByRole('button', { name: 'Start voice commands' })
     )
     act(() => Fake.last?.onerror?.({ error: 'not-allowed' }))
+    expect(screen.getByRole('alert')).toHaveTextContent(
+      'The microphone is blocked, so voice commands are off. Use the buttons.'
+    )
     expect(
-      screen.getByText(
-        'The microphone is blocked, so voice commands are off. Use the buttons.'
-      )
-    ).toBeInTheDocument()
+      screen.getByRole('button', { name: 'Start voice commands' })
+    ).toHaveAttribute('aria-pressed', 'false')
     await user.click(screen.getByRole('button', { name: 'Next' }))
     expect(step()).toHaveTextContent('Toast the bread.')
   })

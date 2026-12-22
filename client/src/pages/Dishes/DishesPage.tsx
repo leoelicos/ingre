@@ -129,7 +129,7 @@ export const DishesPage: FC = () => {
         </label>
         <input
           id="dish-search"
-          className="min-h-12 rounded-control border border-border bg-bg px-3 text-text"
+          className="min-h-12 rounded-control border border-border bg-bg px-3 text-text focus-visible:focus-ring"
           type="search"
           value={query}
           placeholder={t('dish.searchPlaceholder')}
@@ -145,11 +145,26 @@ export const DishesPage: FC = () => {
             {t('dish.indexTitle')}
           </h1>
           <p className="text-text-secondary">{t('dish.indexIntro')}</p>
-          {failed ? <p className="text-text">{t('dish.loadFailed')}</p> : null}
-          {dishes === null && !failed ? (
-            <p className="text-text-secondary">{t('dish.loading')}</p>
+          {failed ? (
+            <p
+              role="alert"
+              className="text-text"
+            >
+              {t('dish.loadFailed')}
+            </p>
           ) : null}
-          <p className="text-sm text-text-secondary">
+          {dishes === null && !failed ? (
+            <p
+              role="status"
+              className="text-text-secondary"
+            >
+              {t('dish.loading')}
+            </p>
+          ) : null}
+          <p
+            role="status"
+            className="text-sm text-text-secondary"
+          >
             {t('dish.count', { count: matches.length })}
           </p>
         </header>
@@ -157,7 +172,7 @@ export const DishesPage: FC = () => {
           <label className="flex flex-1 flex-col gap-1 text-sm text-text">
             {t('dish.cuisine')}
             <select
-              className="min-h-12 rounded-control border border-border bg-bg px-2"
+              className="min-h-12 rounded-control border border-border bg-bg px-2 focus-visible:focus-ring"
               value={cuisine}
               onChange={(event) => {
                 setCuisine(event.target.value)
@@ -178,7 +193,7 @@ export const DishesPage: FC = () => {
           <label className="flex flex-1 flex-col gap-1 text-sm text-text">
             {t('dish.category')}
             <select
-              className="min-h-12 rounded-control border border-border bg-bg px-2"
+              className="min-h-12 rounded-control border border-border bg-bg px-2 focus-visible:focus-ring"
               value={category}
               onChange={(event) => {
                 setCategory(event.target.value)
@@ -204,7 +219,7 @@ export const DishesPage: FC = () => {
             {visible.map((dish) => (
               <li key={dish.id}>
                 <Link
-                  className="block rounded-control border border-border bg-surface px-3 py-3 text-text no-underline transition-colors duration-500 motion-reduce:transition-none"
+                  className="block rounded-control border border-border bg-surface px-3 py-3 text-text no-underline transition-colors duration-500 motion-reduce:transition-none focus-visible:focus-ring"
                   to={`/dishes/${dish.id}`}
                 >
                   <span className="font-semibold">{dish.name}</span>
@@ -220,7 +235,7 @@ export const DishesPage: FC = () => {
         {shown < matches.length ? (
           <button
             type="button"
-            className="min-h-12 rounded-control border border-border bg-surface px-4 font-semibold text-text"
+            className="min-h-12 rounded-control border border-border bg-surface px-4 font-semibold text-text focus-visible:focus-ring"
             onClick={() => setShown((count) => count + PAGE)}
           >
             {t('dish.more')}
@@ -244,9 +259,14 @@ export const DishDetailPage: FC = () => {
   if (failed) {
     return (
       <div className="mx-auto flex max-w-layout flex-col gap-3 px-4 py-4">
-        <p className="text-text">{t('dish.loadFailed')}</p>
+        <p
+          role="alert"
+          className="text-text"
+        >
+          {t('dish.loadFailed')}
+        </p>
         <Link
-          className="text-primary"
+          className="text-primary focus-visible:focus-ring"
           to="/dishes"
         >
           {t('dish.back')}
@@ -257,7 +277,10 @@ export const DishDetailPage: FC = () => {
 
   if (!dishes) {
     return (
-      <p className="mx-auto max-w-layout px-4 py-4 text-text-secondary">
+      <p
+        role="status"
+        className="mx-auto max-w-layout px-4 py-4 text-text-secondary"
+      >
         {t('dish.loading')}
       </p>
     )
@@ -268,7 +291,7 @@ export const DishDetailPage: FC = () => {
       <div className="mx-auto flex max-w-layout flex-col gap-3 px-4 py-4">
         <p className="text-text">{t('dish.missing')}</p>
         <Link
-          className="text-primary"
+          className="text-primary focus-visible:focus-ring"
           to="/dishes"
         >
           {t('dish.back')}
@@ -289,7 +312,7 @@ export const DishDetailPage: FC = () => {
   return (
     <article className="mx-auto flex w-full max-w-layout flex-col gap-4 px-4 py-4">
       <Link
-        className="text-sm text-primary"
+        className="text-sm text-primary focus-visible:focus-ring"
         to="/dishes"
       >
         {t('dish.back')}
@@ -338,7 +361,7 @@ export const DishDetailPage: FC = () => {
             {siblings.map((other) => (
               <li key={other.id}>
                 <Link
-                  className="text-primary"
+                  className="text-primary focus-visible:focus-ring"
                   to={`/dishes/${other.id}`}
                 >
                   {other.name}
@@ -357,7 +380,7 @@ export const DishDetailPage: FC = () => {
             {dish.sources.map((item) => (
               <li key={item.url}>
                 <a
-                  className="text-primary"
+                  className="text-primary focus-visible:focus-ring"
                   href={item.url}
                 >
                   {item.title}

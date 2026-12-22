@@ -46,7 +46,9 @@ describe('ColdStartNotice (B.1)', () => {
     expect(status).toHaveTextContent(
       'Waking up the server. The first request after it has been idle can take about a minute.'
     )
-    expect(screen.getByTestId('cold-start-spinner')).toBeInTheDocument()
+    const spinner = screen.getByTestId('cold-start-spinner')
+    expect(spinner).toBeInTheDocument()
+    expect(spinner.className).toContain('motion-safe:animate-spin')
   })
 
   it('hides the message when the slow request finishes', () => {
