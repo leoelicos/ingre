@@ -73,6 +73,9 @@ export type TierProfile = {
   tier: Tier | null
 }
 
+/** One recipe on one day of the meal plan (A.13); `day` is "YYYY-MM-DD". */
+export type MealPlanEntry = { _id: string; day: string; libraryId: string }
+
 /** The user fields selected by GET_USER and LOGIN. */
 export type UserProfile = Omit<User, 'savedRecipes'>
 
@@ -83,3 +86,19 @@ export type Operation<
 > = TypedDocumentNode<TData, TVariables>
 
 export type RecipeVariables = { input: RecipeInput }
+
+/** A.3: a household and its shared list. */
+export type Household = {
+  __typename: 'Household'
+  _id: string
+  inviteCode: string
+  memberCount: number
+}
+
+export type HouseholdItem = {
+  __typename: 'HouseholdItem'
+  _id: string
+  name: string
+  ingredientId: string | null
+  checked: boolean
+}

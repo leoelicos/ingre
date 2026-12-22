@@ -113,13 +113,16 @@ export const SuggestionNote: FC<{
   className?: string
   /** Hand-held (#206): the action to add is the page's primary one */
   primary?: boolean
+  /** A.19: say how many of your ingredients the recipe uses */
+  showMatch?: boolean
 }> = ({
   suggestion,
   title,
   picked,
   onAdd,
   className = ROW_NOTE,
-  primary = false
+  primary = false,
+  showMatch = false
 }) => {
   const t = useT()
   return (
@@ -127,6 +130,14 @@ export const SuggestionNote: FC<{
       data-testid="suggestion-note"
       className={`flex flex-col gap-2 text-sm text-text ${className}`}
     >
+      {showMatch && (
+        <p className="m-0 font-semibold">
+          {translate('cookWith.uses', {
+            count: suggestion.have.length,
+            total: suggestion.have.length + suggestion.missing.length
+          })}
+        </p>
+      )}
       <p className="m-0">{missingText(suggestion.missing)}</p>
       <p className="m-0 font-semibold">
         {t('suggest.extraCost', { cost: formatMoney(suggestion.cost) })}
