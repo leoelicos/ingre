@@ -50,10 +50,3 @@ struct CookTimerLiveActivity: Widget {
         }
     }
 }
-
-@main
-struct IngreWidgetsBundle: WidgetBundle {
-    var body: some Widget {
-        CookTimerLiveActivity()
-    }
-}

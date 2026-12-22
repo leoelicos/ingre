@@ -142,6 +142,14 @@ struct PhoneView: View {
                 extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
             }
         }
+        .onChange(of: memory) {
+            // C.4: share the list with the list widget
+            let recipes = recipeCopies(memory)
+            ListWidgetSharing.publish(
+                recipeNames: recipes.map(\.name),
+                ingredientCount: shopLines(recipes, catalogueNames, catalogueCategories).count
+            )
+        }
         .fullScreenCover(isPresented: Binding(
             get: { cooking != nil },
             set: { if !$0 { cooking = nil } }
