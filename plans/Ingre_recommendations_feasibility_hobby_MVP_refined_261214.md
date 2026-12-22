@@ -558,9 +558,16 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.3 Live Activities + Dynamic Island Timers
 **Acceptance criteria:**
-- [ ] ActivityKit Live Activity starts for cook timer (iOS 16.1+).
-- [ ] Attribute tests pass.
-- [ ] Widget extension present.
+- [ ] ActivityKit Live Activity starts for cook timer (iOS 16.1+). *(Code added: "Start cook timer" calls `Activity.request`. Not yet confirmed on a simulator.)*
+- [ ] Attribute tests pass. *(Written; not run locally because the box has no Swift toolchain. Left for the `native` CI.)*
+- [x] Widget extension present. *(`IngreWidgets` app-extension target in `ios/project.yml`, embedded in the app.)*
+
+**Implementation notes (C.3 PR, iOS):**
+- Behind a native flag, off by default: launch with `-IngreCookTimer YES`, or build with the `INGRE_COOK_TIMER` Swift condition.
+- With the flag on, a "Cook timer" control appears above Extra: a minutes stepper (1 to 180, default 5), "Start cook timer" and "Stop cook timer". Start requests a Live Activity (`pushType: nil`, no push server) unless Live Activities are off in Settings; Stop ends it.
+- New `IngreWidgets` widget extension shows the countdown on the Lock Screen and in the Dynamic Island. `NSSupportsLiveActivities` is set on the app.
+- The attributes and state (`CookTimerAttributes`, `CookTimerState`) are plain Codable types in `IngreCore`, tested by `CookTimerTests`. The ActivityKit wrapper `CookTimerActivityAttributes` is also in `IngreCore`, behind `canImport(ActivityKit)`, so the app and the extension share one type.
+- There was no cook timer in the iOS app before, so this adds the smallest one: a standalone timer not tied to a recipe.
 
 ## C.4 Home Screen & Lock Screen Widgets
 **Acceptance criteria:**

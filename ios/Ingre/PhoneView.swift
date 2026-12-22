@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.3: cook timer Live Activity, only with the `cooktimer` flag
+    var cookTimer = false
     /// C.5: shared recipe queue, only with the `shareimport` flag
     var shareImport = false
     /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
@@ -98,6 +100,9 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if cookTimer {
+                    CookTimerControl()
+                }
                 if shareImport {
                     SharedRecipeSection()
                 }
@@ -175,6 +180,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_COOK_TIMER
+private let cookTimerCompiledIn = true
+#else
+private let cookTimerCompiledIn = false
+#endif
+
 #if INGRE_SPLIT_VIEW
 private let splitViewCompiledIn = true
 #else
@@ -235,6 +246,8 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
+    private let cookTimer = cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn)
     /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
     private let shareImport = shareImportEnabled(
         arguments: ProcessInfo.processInfo.arguments,
@@ -265,7 +278,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
