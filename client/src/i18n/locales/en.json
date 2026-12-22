@@ -785,6 +785,16 @@
     "loadFailed": "The dish index did not load.",
     "count": "{{count}} dishes"
   },
+  "brandHealth": {
+    "title": "Brand health",
+    "loading": "Loading brand health.",
+    "unauthorized": "This page is for admins only. Sign in with an admin account.",
+    "error": "Brand health could not load. Try again later.",
+    "note": "Counts of events shared by people who opted in to analytics.",
+    "event": "Event",
+    "count": "Count",
+    "total": "Total"
+  },
   "scaler": {
     "title": "Serving scaler",
     "servings": "Servings",

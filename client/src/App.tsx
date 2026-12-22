@@ -26,6 +26,7 @@ import { BottomNav } from './components/BottomNav/BottomNav'
 import { Credits } from './components/Credits/Credits'
 import { SeasonalBanner } from './components/SeasonalBanner/SeasonalBanner'
 import { PageMain, SkipLink } from './components/SkipLink'
+import { BrandHealth } from './pages/Admin/BrandHealth'
 import { Login } from './pages/Admin/Login'
 import { OwnerAnalytics } from './pages/Admin/OwnerAnalytics'
 import { NoMatch } from './pages/Admin/NoMatch'
@@ -214,6 +215,11 @@ export const Ingre: FC = () => {
                       <Route
                         path="/tapoff"
                         element={<WorkspaceRedirect />}
+                      />
+                      {/* D.20: brand health dashboard (behind ?flags=brandhealth, admins only) */}
+                      <Route
+                        path="/admin/brand-health"
+                        element={<BrandHealth />}
                       />
                       <Route
                         path="/owner"

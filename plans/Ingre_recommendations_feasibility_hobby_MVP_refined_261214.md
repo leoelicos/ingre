@@ -939,9 +939,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.20 Brand Health Dashboard
 **Acceptance criteria:**
-- [ ] Simple admin view shows key event counts from Supabase.
-- [ ] Query tests pass.
-- [ ] Protected.
+- [x] Simple admin view shows key event counts from Supabase. *(Built against the existing Postgres, since the repo does not use Supabase. `/admin/brand-health` on the web, behind `?flags=brandhealth`, shows the counts from `analytics_events`, the opt-in log added by D.6, PR #392. Depends on #392. See `docs/BRAND_HEALTH.md`.)*
+- [x] Query tests pass. *(`server/src/brandHealth/brandHealth.test.ts` tests the summary query on PGlite.)*
+- [x] Protected. *(Admin role: the Firebase UIDs in `ADMIN_USER_IDS`. `GET /admin/brand-health`, behind `BRAND_HEALTH=on`, answers 401 when not signed in and 403 when not an admin. Owner's decision, 21 Dec 2026: opt-in Postgres event logging and an admin role.)*
+
+*Implementation note (D.20): depends on D.6 (#392); see the open questions in the PR.*
 
 ---
 
