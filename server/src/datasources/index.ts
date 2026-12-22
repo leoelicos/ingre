@@ -5,6 +5,7 @@ import { CategoryApi } from './category'
 import { StoreApi } from './store'
 import { MealPlanApi } from './mealPlan'
 import { HouseholdApi } from './household'
+import { ImportApi } from './importJob'
 import { InventoryApi } from './inventory'
 
 export const createDataSources = () => {
@@ -16,6 +17,7 @@ export const createDataSources = () => {
     storeApi: new StoreApi(),
     mealPlanApi: new MealPlanApi(),
     householdApi: new HouseholdApi(),
+    importApi: new ImportApi(),
     inventoryApi: new InventoryApi()
   }
 }

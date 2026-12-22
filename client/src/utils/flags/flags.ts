@@ -26,7 +26,8 @@ export const FLAGS = [
   'voicecommands',
   'coldstart',
   'planner',
-  'household'
+  'household',
+  'recipeimport'
 ] as const
 export type Flag = (typeof FLAGS)[number]
 

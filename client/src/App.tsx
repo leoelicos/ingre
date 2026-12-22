@@ -39,6 +39,7 @@ import { DemoPage } from './pages/Demo/DemoPage'
 import { IdeasPage } from './pages/Ideas/IdeasPage'
 import { HelpPage } from './pages/Help/HelpPage'
 import { useFlag } from './utils/flags/useFlag'
+import { ImportPage } from './pages/Import/ImportPage'
 import { ProfilePage } from './pages/Profile/ProfilePage'
 import { HouseholdPage } from './pages/Household/HouseholdPage'
 
@@ -187,6 +188,10 @@ export const Ingre: FC = () => {
                       <Route
                         path="/ideas"
                         element={<IdeasPage />}
+                      />
+                      <Route
+                        path="/import"
+                        element={<ImportPage />}
                       />
                       <Route
                         path="/profile"
