@@ -190,6 +190,7 @@ export type Query = {
   getSavedRecipes: Array<Recipe>
   getUser: User
   inventoryItems: Array<InventoryItem>
+  searchRecipes: Array<Recipe>
 }
 
 export type QueryCheckEmailAlreadyExistsArgs = {
@@ -203,6 +204,11 @@ export type QueryGetMealPlanArgs = {
 
 export type QueryGetRecipeArgs = {
   _id: Scalars['ID']['input']
+}
+
+export type QuerySearchRecipesArgs = {
+  limit?: InputMaybe<Scalars['Int']['input']>
+  query: Scalars['String']['input']
 }
 
 export type Recipe = {

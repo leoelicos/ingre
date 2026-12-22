@@ -1,6 +1,8 @@
+import { featureFlags } from '../featureFlags/featureFlags'
 import type { CustomisationKind } from './types'
 // recipe
 import { getRecipe } from './resolvers/recipe/getRecipe'
+import { searchRecipes } from './resolvers/recipe/searchRecipes'
 
 // user
 import { getUser } from './resolvers/user/getUser'
@@ -20,6 +22,7 @@ import {
   updateInventoryItem
 } from './resolvers/inventory/inventory'
 import { login } from './resolvers/session/login'
+import { upload, uploadFile } from './resolvers/upload/upload'
 import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
 import { addMealPlanEntry } from './resolvers/mealPlan/addMealPlanEntry'
 import { moveMealPlanEntry } from './resolvers/mealPlan/moveMealPlanEntry'
@@ -32,6 +35,13 @@ export const resolveCustomisationType = ({
   kind: CustomisationKind
 }): CustomisationKind => kind
 
+import {
+  passkeyLogin,
+  passkeyLoginOptions,
+  passkeyRegister,
+  passkeyRegistrationOptions
+} from './resolvers/passkey/passkey'
+
 export const resolvers = {
   Customisation: { __resolveType: resolveCustomisationType },
   Query: {
@@ -39,9 +49,12 @@ export const resolvers = {
     getUser,
     getMealPlan,
     getRecipe,
+    searchRecipes,
     getNumSavedRecipes,
     getSavedRecipes,
-    inventoryItems
+    inventoryItems,
+    featureFlags,
+    upload
   },
   Mutation: {
     addUser,
@@ -52,9 +65,14 @@ export const resolvers = {
     addInventoryItems,
     updateInventoryItem,
     removeInventoryItem,
+    login,
+    passkeyRegistrationOptions,
+    passkeyRegister,
+    passkeyLoginOptions,
+    passkeyLogin,
+    uploadFile,
     addMealPlanEntry,
     moveMealPlanEntry,
-    removeMealPlanEntry,
-    login
+    removeMealPlanEntry
   }
 }

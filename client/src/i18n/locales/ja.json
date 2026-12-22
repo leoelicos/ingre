@@ -103,7 +103,8 @@
     "failed": "保存したレシピを更新できませんでした。もう一度お試しください。",
     "save": "保存",
     "saveRecipe": "{{name}}を保存",
-    "unsaveRecipe": "{{name}}の保存を解除"
+    "unsaveRecipe": "{{name}}の保存を解除",
+    "loading": "保存したレシピを読み込み中…"
   },
   "ingredients": {
     "title": "材料",
@@ -134,6 +135,48 @@
     "filter": "「追加」を絞り込む",
     "empty": "追加の品はまだありません。常備品などをプラスから追加してください。"
   },
+  "cook": {
+    "close": "調理モードを閉じる",
+    "open": "調理モードを開く",
+    "step": "手順{{n}}／{{total}}",
+    "previous": "前へ",
+    "repeat": "もう一度",
+    "next": "次へ",
+    "noSteps": "このレシピにはまだ手順がありません。",
+    "voiceStart": "音声操作を始める",
+    "voiceStop": "音声操作を止める",
+    "voiceHint": "聞いています。英語で「next」「previous」「repeat」と言ってください。",
+    "voiceUnsupported": "音声操作には音声認識に対応したブラウザーが必要です。ボタンはどこでも使えます。",
+    "voiceDenied": "マイクがブロックされているため、音声操作はオフです。ボタンを使ってください。",
+    "voiceNoSpeech": "声が聞こえませんでした。「音声操作を始める」を押してもう一度試してください。",
+    "voiceFailed": "ここでは音声操作が使えません。ボタンを使ってください。",
+    "screenMayTurnOff": "調理中に画面が消えることがあります。"
+  },
+  "photoscan": {
+    "title": "写真でスキャン",
+    "intro": "手元にあるものの写真を撮るか選んでください。候補を出しますので、追加する前に確認してください。",
+    "privacy": "写真はこの端末の中だけで使われ、アップロードされません。",
+    "take": "写真を撮る",
+    "choose": "写真を選ぶ",
+    "consent": "スキャンでは、約{{megabytes}}MBのモデルをこの端末に一度だけダウンロードします。その後はオフラインでも使えます。今ダウンロードしますか？",
+    "consentYes": "ダウンロードしてスキャン",
+    "consentNo": "今はしない",
+    "working": "写真をスキャン中…",
+    "downloading": "モデルをダウンロード中",
+    "failed": "スキャンできませんでした。代わりに手で入力してください。",
+    "none": "この写真からは何も見つかりませんでした。代わりに手で入力してください。",
+    "list": "追加する項目",
+    "itemName": "項目{{n}}の名前",
+    "confidence": "{{percent}}％一致。確認してください。",
+    "manual": "手入力",
+    "remove": "{{name}}を外す",
+    "typeLabel": "追加する項目を入力",
+    "addItem": "項目を追加",
+    "empty": "まだ項目がありません。写真をスキャンするか、手で入力してください。",
+    "confirm_other": "{{count}}個を「追加」に入れる",
+    "added_other": "{{count}}個を「追加」に入れました",
+    "unknown": "リストにないため追加しませんでした：{{names}}"
+  },
   "fab": {
     "recipe": "レシピ",
     "pantry": "常備品",
@@ -157,18 +200,21 @@
     "removeQuestion": "{{source}}から{{name}}を削除しますか？",
     "amountSeparator": "、"
   },
-  "planner": {
-    "title": "献立カレンダー",
-    "previous": "前の週",
-    "next": "次の週",
-    "range": "{{from}}から{{to}}",
-    "recipes": "計画するレシピ",
-    "choose": "日を選ぶ",
-    "plan": "{{title}}を入れる日",
-    "move": "{{title}}の移動先",
-    "remove": "{{day}}から{{title}}を削除",
+  "pantry": {
+    "title": "パントリーの期限",
+    "empty": "パントリーにはまだ何もありません。",
+    "alert_other": "{{days}}日以内に期限が切れるものが{{count}}個あります：{{names}}",
+    "ingredient": "材料",
+    "useBy": "期限",
+    "add": "パントリーに追加",
+    "remove": "{{name}}を削除",
     "removeShort": "削除",
-    "failed": "献立を保存できませんでした。"
+    "badge": {
+      "expired": "期限切れ",
+      "today": "今日が期限",
+      "tomorrow": "明日が期限",
+      "days_other": "あと{{count}}日"
+    }
   },
   "substitutes": {
     "title": "代用品",
@@ -359,6 +405,10 @@
   "notFound": {
     "message": "ページが見つかりません",
     "goHome": "ホームへ戻る"
+  },
+  "help": {
+    "title": "ヘルプ",
+    "empty": "まだ質問はありません。"
   },
   "hygiene": {
     "title": "食品の安全",
@@ -655,6 +705,38 @@
     "next": "次へ",
     "pageSize": "1ページの行数"
   },
+  "voiceCommands": {
+    "title": "音声コマンド",
+    "help": "「add milk」「search pasta」「go to profile」などを試してください。",
+    "permission": "音声コマンドはマイクを使います。許可するまで開始しません。",
+    "allow": "マイクを許可",
+    "notNow": "今はしない",
+    "listen": "聞き取りを開始",
+    "stop": "聞き取りを停止",
+    "type": "コマンドを入力",
+    "run": "コマンドを実行",
+    "added": "{{name}}を追加しました",
+    "searched": "{{term}}を検索中",
+    "went": "完了",
+    "notFound": "{{term}}が見つかりませんでした",
+    "unknown": "「{{text}}」を理解できませんでした"
+  },
+  "nutrition": {
+    "title": "栄養（およその値）",
+    "perServing": "1人分：{{energyKcal}} kcal、たんぱく質 {{proteinG}} g、脂質 {{fatG}} g、炭水化物 {{carbsG}} g",
+    "notCounted": "{{lines}}種類中{{counted}}種類の材料で計算しています。計算に含まれない材料：{{items}}",
+    "separator": "、",
+    "disclaimer": "USDA FoodData Central によるおおよその値"
+  },
+  "ownerAnalytics": {
+    "title": "オーナー分析",
+    "local": "この端末のイベントログのみを集計します。どこにも送信されません。",
+    "event": "イベント",
+    "days7": "過去7日間",
+    "days30": "過去30日間",
+    "listsCreated": "作成したリスト",
+    "recipesViewed": "閲覧したレシピ"
+  },
   "dish": {
     "indexTitle": "料理",
     "indexIntro": "伝統料理の記録です。買い物リストではありません。",
@@ -677,5 +759,38 @@
     "loading": "料理を読み込んでいます。",
     "loadFailed": "料理の一覧を読み込めませんでした。",
     "count": "{{count}}件"
+  },
+  "scaler": {
+    "title": "人数の調整",
+    "servings": "人数",
+    "line": "{{name}}：{{amount}}"
+  },
+  "cards": {
+    "label": "レシピカード",
+    "add": "{{title}}をリストに追加",
+    "remove": "{{title}}をリストから削除"
+  },
+  "cartExport": {
+    "copy": "テキストとしてコピー",
+    "csv": "CSVをダウンロード",
+    "copied": "リストをコピーしました",
+    "copyFailed": "リストをコピーできませんでした"
+  },
+  "cookWith": {
+    "title": "あるもので作る",
+    "uses_other": "{{total}}種類のうち{{count}}種類を使います"
+  },
+  "planner": {
+    "title": "献立カレンダー",
+    "previous": "前の週",
+    "next": "次の週",
+    "range": "{{from}}から{{to}}",
+    "recipes": "計画するレシピ",
+    "choose": "日を選ぶ",
+    "plan": "{{title}}を入れる日",
+    "move": "{{title}}の移動先",
+    "remove": "{{day}}から{{title}}を削除",
+    "removeShort": "削除",
+    "failed": "献立を保存できませんでした。"
   }
 }
