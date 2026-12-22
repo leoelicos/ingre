@@ -808780,12 +808780,23 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+      },
+      {
+        "kind": "opened-page",
+        "title": "Gramigna Pasta: What It Is and the Classic Sausage Recipe – Taste Bologna",
+        "author": "",
+        "year": "",
+        "url": "https://www.tastebologna.net/blog/gramigna",
+        "publication": "tastebologna.net",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Italian cuisine. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Primi piatti. Pass 123 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Gramigna (pasta). No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q109313422 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q109313422 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q109313422 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q109313422 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q109313422 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Primi piatti. Pass 123 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The lead was read. Cuisine stays Italian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The lead does not name one origin. Cuisine stays Italian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Gramigna (pasta). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Gramigna (pasta). No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q109313422 states no country of origin. Cuisine stays Italian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q109313422 states no cuisine. Cuisine stays Italian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q109313422 description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q109313422 it description does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q109313422 part of or subclass does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Italian. Score stays 4. Pass 164 (2026-12-15): tastebologna.net states Italian. Cuisine stays Italian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Gramigna (pasta), https://it.wikipedia.org/wiki/Gramigna_(pasta)"
+    "authenticity_basis": "Gramigna Pasta: What It Is and the Classic Sausage Recipe – Taste Bologna, https://www.tastebologna.net/blog/gramigna"
   },
   {
     "id": "riso-al-cocco",
