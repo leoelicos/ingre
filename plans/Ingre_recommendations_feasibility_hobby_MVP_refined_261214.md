@@ -433,9 +433,9 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## B.18 Event-Driven Internal Architecture
 **Acceptance criteria:**
-- [ ] Simple in-process events or Supabase triggers for derived updates.
-- [ ] Event tests pass.
-- [ ] Scope limited to inventory/list changes.
+- [x] Simple in-process events or Supabase triggers for derived updates. *(Client, in-process: `client/src/utils/events/listEvents.ts`. After `writeStored` saves a list key (`ingre.list.*` or `ingre.chips.*`), listeners added with `onListChange` are told, only when the `events` flag is on. Nothing listens yet.)*
+- [x] Event tests pass. *(`client/src/utils/events/__tests__/listEvents.test.ts`.)*
+- [x] Scope limited to inventory/list changes. *(Only list and chip keys publish. The server has no inventory or list tables on main; B.12 server inventory is in open PR #331.)*
 
 ## B.19 CI/CD Hardening and Preview Environments
 **Acceptance criteria:**
