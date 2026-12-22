@@ -16,8 +16,19 @@ const textSize = (page: Page): Locator =>
 const save = (page: Page): Locator =>
   form(page).getByRole('button', { name: 'Save preferences' })
 const saved = (page: Page): Locator => form(page).getByRole('status')
-const background = (page: Page) =>
-  page.evaluate(() => getComputedStyle(document.body).backgroundColor)
+// A.10 fades the background colour over 200ms, so wait until two reads agree before comparing.
+const background = async (page: Page) => {
+  const read = () =>
+    page.evaluate(() => getComputedStyle(document.body).backgroundColor)
+  let previous = ''
+  for (let i = 0; i < 30; i++) {
+    await page.waitForTimeout(100)
+    const current = await read()
+    if (i >= 3 && current === previous) return current
+    previous = current
+  }
+  return previous
+}
 const rootFontSize = (page: Page) =>
   page.evaluate(() => getComputedStyle(document.documentElement).fontSize)
 const violations = async (page: Page) =>
