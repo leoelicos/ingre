@@ -900,9 +900,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.15 Social Proof & Community Touchpoints
 **Acceptance criteria:**
-- [ ] GitHub link and “made by” present.
-- [ ] Optional static testimonials.
-- [ ] Component tests pass.
+- [ ] GitHub link and “made by” present. *(A footer with a GitHub link to the repository and a "Made by" line is added behind the `credits` flag, off by default. The "Made by" line names nobody yet, because who it credits is the owner's copy. Left unticked until that is decided and the flag is considered.)*
+- [ ] Optional static testimonials. *(None added: no testimonials were provided, and inventing them is not allowed.)*
+- [x] Component tests pass. *(`client/src/components/Credits/__tests__/Credits.test.tsx`: 7 tests pass, including axe and the flag off and on.)*
+
+*Implementation note (D.15): see the open questions in the PR.*
 
 ## D.16 Performance & Perceived Quality Benchmarks
 **Acceptance criteria:**

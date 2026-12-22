@@ -414,6 +414,11 @@
     "reference": "Your purchase reference is <token/>",
     "redirect": "You will now be redirected to the home page."
   },
+  "credits": {
+    "label": "About ingré",
+    "madeBy": "Made by",
+    "github": "GitHub"
+  },
   "help": {
     "title": "Help",
     "empty": "No questions yet."
