@@ -19,14 +19,16 @@ struct RootView: View {
     var splitView = false
     /// C.2: cook mode, forwarded to both layouts
     var cookMode = false
+    /// C.9: Siri and Shortcuts, forwarded to both layouts
+    var siri = false
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
 
     var body: some View {
         switch splitLayout(enabled: splitView, regularWidth: horizontalSizeClass == .regular) {
         case .stack:
-            PhoneView(plans: plans, account: account, cookMode: cookMode)
+            PhoneView(plans: plans, account: account, siri: siri, cookMode: cookMode)
         case .split:
-            SplitView(plans: plans, account: account, cookMode: cookMode)
+            SplitView(plans: plans, account: account, cookMode: cookMode, siri: siri)
         }
     }
 }
@@ -39,6 +41,8 @@ struct SplitView: View {
     var account: AccountSession?
     /// C.2: cook mode, only with the `cookmode` flag
     var cookMode = false
+    /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
+    var siri = false
     @State private var cooking: StoredRecipe?
     @State private var state = SplitViewState()
     @State private var query = ""
@@ -68,6 +72,12 @@ struct SplitView: View {
             }
         }
         .accessibilityIdentifier("split-view")
+        .onAppear {
+            // C.9: show items added by shortcuts
+            if siri {
+                extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
+            }
+        }
         .fullScreenCover(isPresented: Binding(
             get: { cooking != nil },
             set: { if !$0 { cooking = nil } }
