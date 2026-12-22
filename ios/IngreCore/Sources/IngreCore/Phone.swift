@@ -27,7 +27,7 @@ public func closedChips(_ names: [String]) -> [NameChip] { names.map { NameChip(
 public let showsKeyIngredientPreview = false
 public let showsBadges = false
 
-public struct Line: Equatable, Sendable {
+public struct Line: Codable, Equatable, Sendable {
     public let ingredientId: String
     public let name: String
     public let quantity: Double
@@ -40,7 +40,7 @@ public struct Line: Equatable, Sendable {
     }
 }
 
-public struct StoredRecipe: Equatable, Sendable {
+public struct StoredRecipe: Codable, Equatable, Sendable {
     public let id: String
     public let name: String
     public var lines: [Line]
@@ -54,7 +54,7 @@ public struct StoredRecipe: Equatable, Sendable {
 }
 
 /// Explore keeps the original. Recipes keeps the edited copy.
-public struct ListMemory: Equatable, Sendable {
+public struct ListMemory: Codable, Equatable, Sendable {
     public var originals: [String: StoredRecipe]
     public var copies: [String: StoredRecipe]
     public init(originals: [String: StoredRecipe] = [:], copies: [String: StoredRecipe] = [:]) {

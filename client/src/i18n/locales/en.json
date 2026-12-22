@@ -705,5 +705,42 @@
     "title": "Cook with what you have",
     "uses_one": "Uses {{count}} of your {{total}} ingredients",
     "uses_other": "Uses {{count}} of your {{total}} ingredients"
+  },
+  "planner": {
+    "title": "Meal planner",
+    "previous": "Previous week",
+    "next": "Next week",
+    "range": "{{from}} to {{to}}",
+    "recipes": "Recipes to plan",
+    "choose": "Choose a day",
+    "plan": "Plan {{title}} for",
+    "move": "Move {{title}} to",
+    "remove": "Remove {{title}} from {{day}}",
+    "removeShort": "Remove",
+    "failed": "Could not save your meal plan."
+  },
+  "household": {
+    "title": "Household list",
+    "loading": "Loading your household… the server may take a few seconds to wake up.",
+    "loadingList": "Loading the list…",
+    "loadFailed": "Could not load your household.",
+    "retry": "Try again",
+    "intro": "Share one shopping list with the people you live with. It refreshes every few seconds.",
+    "start": "Start a household",
+    "startHint": "You get an invite code to share.",
+    "codeLabel": "Invite code",
+    "join": "Join",
+    "joinHint": "Or join one with its invite code.",
+    "joinFailed": "That code did not work. Check it and try again.",
+    "members_one": "{{count}} person in this household",
+    "members_other": "{{count}} people in this household",
+    "listTitle": "Shared list",
+    "empty": "Nothing on the list yet.",
+    "addLabel": "Add an item",
+    "add": "Add",
+    "remove": "Remove {{name}}",
+    "leave": "Leave household",
+    "changeFailed": "That change did not save, so the list is back as it was.",
+    "open": "Open the household list"
   }
 }

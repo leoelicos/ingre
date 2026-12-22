@@ -7,6 +7,8 @@ import { sessionTypeDefs } from './session'
 import { userTypeDefs } from './user'
 import { passkeyTypeDefs } from './passkey'
 import { uploadTypeDefs } from './upload'
+import { mealPlanTypeDefs } from './mealPlan'
+import { householdTypeDefs } from './household'
 import { typeDefs } from '../typeDefs'
 
 /* B.13: the GraphQL schema split into modules (base, recipe, inventory, session, user). */
@@ -32,7 +34,9 @@ describe('B.13 modular schema', () => {
         sessionTypeDefs,
         userTypeDefs,
         passkeyTypeDefs,
-        uploadTypeDefs
+        uploadTypeDefs,
+        mealPlanTypeDefs,
+        householdTypeDefs
       ].join('\n')
     })
     const served = makeExecutableSchema({ typeDefs })
@@ -44,6 +48,9 @@ describe('B.13 modular schema', () => {
     const fields = Object.keys(served.getQueryType()?.getFields() ?? {}).sort()
     expect(fields).toEqual([
       'checkEmailAlreadyExists',
+      'getHousehold',
+      'getHouseholdItems',
+      'getMealPlan',
       'getNumSavedRecipes',
       'getRecipe',
       'getSavedRecipes',

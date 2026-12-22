@@ -21,6 +21,20 @@ import {
 } from './resolvers/inventory/inventory'
 import { login } from './resolvers/session/login'
 import { upload, uploadFile } from './resolvers/upload/upload'
+import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
+import { addMealPlanEntry } from './resolvers/mealPlan/addMealPlanEntry'
+import { moveMealPlanEntry } from './resolvers/mealPlan/moveMealPlanEntry'
+import { removeMealPlanEntry } from './resolvers/mealPlan/removeMealPlanEntry'
+import {
+  addHouseholdItem,
+  createHousehold,
+  getHousehold,
+  getHouseholdItems,
+  joinHousehold,
+  leaveHousehold,
+  removeHouseholdItem,
+  setHouseholdItemChecked
+} from './resolvers/household/household'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -41,13 +55,16 @@ export const resolvers = {
   Query: {
     checkEmailAlreadyExists,
     getUser,
+    getMealPlan,
     getRecipe,
     searchRecipes,
     getNumSavedRecipes,
     getSavedRecipes,
     inventoryItems,
     featureFlags,
-    upload
+    upload,
+    getHousehold,
+    getHouseholdItems
   },
   Mutation: {
     addUser,
@@ -61,6 +78,15 @@ export const resolvers = {
     passkeyRegister,
     passkeyLoginOptions,
     passkeyLogin,
-    uploadFile
+    uploadFile,
+    addMealPlanEntry,
+    moveMealPlanEntry,
+    removeMealPlanEntry,
+    createHousehold,
+    joinHousehold,
+    leaveHousehold,
+    addHouseholdItem,
+    setHouseholdItemChecked,
+    removeHouseholdItem
   }
 }

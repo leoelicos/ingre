@@ -1,4 +1,5 @@
 import {
+  FLAGS,
   FLAGS_KEY,
   flagsFromSearch,
   isEnabled,
@@ -23,11 +24,18 @@ const memory = (): Storage => {
 
 describe('feature flags (#208)', () => {
   it('no longer has the paid-tier tiers flag (D.13)', () => {
-    expect(FLAGS).toEqual(['substitutions', 'offlinesync'])
+    expect(FLAGS).not.toContain('tiers')
     expect(isEnabled('tiers', resolveFlags('?flags=tiers', memory()))).toBe(
       false
     )
   })
+
+  it('household is a known flag, off until named', () => {
+    expect(FLAGS).toContain('household')
+    expect(flagsFromSearch('?flags=household')).toEqual(['household'])
+    expect(isEnabled('household', resolveFlags('', memory()))).toBe(false)
+  })
+
 
   it('cookmode (A.2) is a flag: off by default, on with ?flags=cookmode', () => {
     expect(isEnabled('cookmode', resolveFlags('', memory()))).toBe(false)

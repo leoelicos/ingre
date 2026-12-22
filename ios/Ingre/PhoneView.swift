@@ -14,6 +14,11 @@ private func bundled(_ name: String) -> String {
 
 /// The phone page. Explore, Ingredients, Recipes, then Extra. No sheets.
 struct PhoneView: View {
+    /// C.8: keep the list and extras on the device, only with the `localstore` flag
+    var localStore = false
+    /// C.7: barcode lookup, only with the `barcode` flag
+    var barcode = false
+
     /// C.6: photo text scanning, only with the `ocr` flag
     var ocr = false
     /// C.3: cook timer Live Activity, only with the `cooktimer` flag
@@ -100,6 +105,9 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if barcode {
+                    BarcodeSection(extras: $extras)
+                }
                 if ocr {
                     OCRScanSection(catalogueNames: catalogueIngredients.map(\.name), extras: $extras)
                 }
@@ -138,18 +146,27 @@ struct PhoneView: View {
         .preferredColorScheme(schemeOverride(for: appearance))
         .onAppear {
             open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
+            // C.8: restore the saved list and extras
+            if localStore, let saved = LocalStore.load() {
+                memory = saved.memory
+                extras = saved.extras
+            }
             // C.9: show items added by shortcuts
             if siri {
                 extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
             }
         }
         .onChange(of: memory) {
+            if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
             // C.4: share the list with the list widget
             let recipes = recipeCopies(memory)
             ListWidgetSharing.publish(
                 recipeNames: recipes.map(\.name),
                 ingredientCount: shopLines(recipes, catalogueNames, catalogueCategories).count
             )
+        }
+        .onChange(of: extras) {
+            if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
         }
         .fullScreenCover(isPresented: Binding(
             get: { cooking != nil },
@@ -188,6 +205,18 @@ struct PhoneView: View {
         }
     }
 }
+
+#if INGRE_LOCAL_STORE
+private let localStoreCompiledIn = true
+#else
+private let localStoreCompiledIn = false
+#endif
+
+#if INGRE_BARCODE
+private let barcodeCompiledIn = true
+#else
+private let barcodeCompiledIn = false
+#endif
 
 #if INGRE_OCR
 private let ocrCompiledIn = true
@@ -254,6 +283,14 @@ private let cookModeCompiledIn = false
 
 @main
 struct IngreApp: App {
+    /// C.8: off by default; `-IngreLocalStore YES` (UI tests) or the INGRE_LOCAL_STORE condition turns it on
+    private let localStore = localStoreEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: localStoreCompiledIn
+    )
+    /// C.7: off by default; `-IngreBarcode YES` (UI tests) or the INGRE_BARCODE condition turns it on
+    private let barcode = barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn)
+
     /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
     private let ocr = ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn)
     /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
@@ -285,7 +322,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView(splitView: splitView, cookMode: cookMode, siri: siri, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr)
+            RootView(splitView: splitView, cookMode: cookMode, siri: siri, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore)
         }
     }
 }

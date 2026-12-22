@@ -1,5 +1,13 @@
 import { gql } from '@apollo/client'
-import type { Operation, Recipe, SavedRecipe, UserProfile } from './typedefs'
+import type {
+  MealPlanEntry,
+  Household,
+  HouseholdItem,
+  Operation,
+  Recipe,
+  SavedRecipe,
+  UserProfile
+} from './typedefs'
 
 export const CHECK_EMAIL_ALREADY_EXISTS: Operation<
   { checkEmailAlreadyExists: boolean },
@@ -97,6 +105,38 @@ export const GET_RECIPE: Operation<{ getRecipe: Recipe }, { id: string }> = gql`
       picture_url
       libraryId
       instructions
+    }
+  }
+`
+
+/** The signed-in user's meal plan from one day to another, inclusive (A.13). */,
+export const GET_MEAL_PLAN: Operation<,
+  { getMealPlan: MealPlanEntry[] },
+  { from: string; to: string },
+> = gql`,
+  query MealPlan($from: String!, $to: String!) {,
+    getMealPlan(from: $from, to: $to) {,
+      _id,
+      day,
+      libraryId,
+/** A.3: the household you are in, or null. Polled. */,
+export const GET_HOUSEHOLD: Operation<{ getHousehold: Household | null }> = gql`,
+  query GetHousehold {,
+    getHousehold {,
+      inviteCode,
+      memberCount,
+    },
+  },
+`,
+/** A.3: the household's shared list. Polled. */,
+export const GET_HOUSEHOLD_ITEMS: Operation<{,
+  getHouseholdItems: HouseholdItem[],
+}> = gql`,
+  query GetHouseholdItems {,
+    getHouseholdItems {,
+      name,
+      ingredientId,
+      checked
     }
   }
 `
