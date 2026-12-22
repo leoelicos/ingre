@@ -5,6 +5,7 @@ import { recipeTypeDefs } from './recipe'
 import { inventoryTypeDefs } from './inventory'
 import { sessionTypeDefs } from './session'
 import { userTypeDefs } from './user'
+import { passkeyTypeDefs } from './passkey'
 import { uploadTypeDefs } from './upload'
 import { typeDefs } from '../typeDefs'
 
@@ -30,6 +31,7 @@ describe('B.13 modular schema', () => {
         inventoryTypeDefs,
         sessionTypeDefs,
         userTypeDefs,
+        passkeyTypeDefs,
         uploadTypeDefs
       ].join('\n')
     })
@@ -45,8 +47,10 @@ describe('B.13 modular schema', () => {
       'getNumSavedRecipes',
       'getRecipe',
       'getSavedRecipes',
+      'featureFlags',
       'getUser',
       'inventoryItems',
+      'searchRecipes',
       'upload'
     ])
   })

@@ -14,6 +14,7 @@ import {
   sectionTone
 } from '../../components/SectionTone/badgeTone'
 import { IngredientPicture } from '../../components/IngredientPicture'
+import { ADD_IN } from '../../utils/motion/micro'
 import type { BadgeTone } from '../../components/SectionTone/tones'
 import type { Chip, ChipGroup } from '../../utils/chips/chips'
 import { categoryLabel } from '../../utils/chips/chips'
@@ -35,6 +36,8 @@ export interface PanelState {
 /** How a set of chips is shown and what a tap does (#182: Ingredients, Extra and recipe rows). */
 export interface ChipView {
   readonly scope: ChipScope
+  /** chips just added to the list, which animate in (A.16, micro flag) */
+  readonly justAdded?: ReadonlySet<string>
   /** the amount under the name */
   readonly amountOf: (chip: Chip) => string
   readonly onToggle: (id: string) => void
@@ -150,7 +153,7 @@ const ChipItem: FC<{ chip: Chip; view: ChipView }> = ({ chip, view }) => {
       data-greyed={chip.greyed}
       className={`${chipClass(chip)}${
         warning === '' ? '' : ` ${GUEST_OUTLINE}`
-      }`}
+      }${view.justAdded?.has(chip.id) === true ? ' ' + ADD_IN : ''}`}
     >
       <ChipToggle
         chip={chip}
