@@ -564,9 +564,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.2 Unified Brand Voice & Messaging Guide
 **Acceptance criteria:**
-- [ ] `docs/brand.md` exists with tone, empty states, errors, tagline.
-- [ ] Key strings referenced from UI.
-- [ ] Human review noted.
+- [ ] `docs/brand.md` exists with tone, empty states, errors, tagline. *(The file exists with Tone, Empty states and Errors, collected from the owner's existing decisions and the web wording in use. Tagline is marked "not decided": the repo has none and I did not invent one.)*
+- [ ] Key strings referenced from UI. *(The guide quotes real `en.json` keys and a test keeps them identical. The UI does not read from the guide; whether that is what this box means is an open question in the PR.)*
+- [ ] Human review noted. *(The guide says "Not reviewed yet" with reviewer and date pending. Only Leo can fill this in.)*
+
+*Implementation note (D.2): see the open questions in the PR.*
 
 ## D.3 Cross-Platform Account & Continuity
 **Acceptance criteria:**
