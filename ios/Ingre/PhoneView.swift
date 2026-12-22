@@ -175,10 +175,18 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_SPLIT_VIEW
+private let splitViewCompiledIn = true
+#else
+private let splitViewCompiledIn = false
+#endif
+
 #if INGRE_SHARE_IMPORT
 private let shareImportCompiledIn = true
 #else
 private let shareImportCompiledIn = false
+#endif
+
 /// nil follows the system
 private func schemeOverride(for choice: AppearanceChoice) -> ColorScheme? {
     switch choice.forcedScheme {
@@ -192,10 +200,14 @@ private func schemeOverride(for choice: AppearanceChoice) -> ColorScheme? {
 private let appearanceCompiledIn = true
 #else
 private let appearanceCompiledIn = false
+#endif
+
 #if INGRE_HAPTICS
 private let hapticsCompiledIn = true
 #else
 private let hapticsCompiledIn = false
+#endif
+
 #if INGRE_PLANNER
 private let plannerCompiledIn = true
 #else
@@ -233,6 +245,11 @@ struct IngreApp: App {
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
+    private let splitView = splitViewEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: splitViewCompiledIn
+    )
     /// C.15: off by default; `-IngreAppearance YES` or the INGRE_APPEARANCE condition turns it on
     private let appearanceOverride = appearanceOverrideEnabled(
         arguments: ProcessInfo.processInfo.arguments,
@@ -248,7 +265,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account

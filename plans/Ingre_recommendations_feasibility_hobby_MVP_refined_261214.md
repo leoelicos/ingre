@@ -526,8 +526,16 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.1 Adaptive iPad / Tablet Layouts
 **Acceptance criteria:**
-- [ ] NavigationSplitView or size-class conditional shows sidebar on iPad, stack on iPhone.
-- [ ] Simulator previews or tests confirm.
+- [x] NavigationSplitView or size-class conditional shows sidebar on iPad, stack on iPhone.
+- [ ] Simulator previews or tests confirm. *(Unit and UI tests written; not run locally because the box has no Swift toolchain. The `native.yml` simulator job runs on an iPhone simulator only, so the iPad sidebar itself is not exercised in CI.)*
+
+**Implementation notes (C.1 PR, iPad split view):**
+- Owner decision (21 Dec 2026): build the iPad split view. The earlier notes in this section were doc only.
+- `ios/project.yml`: the app is now universal, `TARGETED_DEVICE_FAMILY: "1,2"`, and iPad supports all four orientations (`INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad`). iPhone stays portrait.
+- Behind a native flag, off by default: launch with `-IngreSplitView YES`, or build with the `INGRE_SPLIT_VIEW` Swift condition (the same pattern as `-IngreTiers`).
+- `RootView` shows `SplitView` only when the flag is on and the horizontal size class is regular (iPad full screen or wide Split View). Otherwise it shows `PhoneView` unchanged, so iPhone, iPad Slide Over, and every launch without the flag keep the single phone page.
+- `SplitView` is a `NavigationSplitView`: the sidebar lists the phone page's sections (Explore, Ingredients, Recipes, Extra) and the detail pane shows the selected section, starting on Explore. Both columns share one list, so picking a recipe in Explore adds it to Recipes and Ingredients.
+- Layout and selection state live in `IngreCore` (`splitViewEnabled`, `splitLayout`, `splitSidebarSections`, `SplitViewState`) with unit tests in `SplitViewTests`; `SplitViewUITests` checks the phone page stays on the iPhone simulator with and without the flag.
 
 ## C.2 Dedicated Hands-Free Cook Mode
 **Acceptance criteria:**

@@ -23,13 +23,16 @@ targets:
       - sdk: StoreKit.framework
     settings:
       SWIFT_VERSION: "6.0"
-      TARGETED_DEVICE_FAMILY: "1"
+      # C.1: universal app, iPhone and iPad
+      TARGETED_DEVICE_FAMILY: "1,2"
       GENERATE_INFOPLIST_FILE: YES
       PRODUCT_BUNDLE_IDENTIFIER: com.leoelicos.ingre
       ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
       INFOPLIST_KEY_CFBundleDisplayName: INGRE
       INFOPLIST_FILE: Ingre/Info.plist
       INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+      # C.1: iPad supports every orientation (required for multitasking)
+      INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
   # #314: StoreKit tests against Ingre.storekit (SKTestSession), hosted in the app
   IngreTests:
     type: bundle.unit-test
