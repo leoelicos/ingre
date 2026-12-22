@@ -70,7 +70,16 @@ const TEXT_PAIRS: readonly (readonly [string, string])[] = [
   ['color-allergen', 'color-surface'],
   ['color-error', 'color-surface'],
   ['color-error', 'color-bg'],
-  ['color-inverse-text', 'color-text']
+  ['color-inverse-text', 'color-text'],
+  /* A.12: the pairs the app really draws that were not measured yet */
+  ['color-success', 'color-surface'],
+  ['color-success', 'color-bg'],
+  ['color-on-mic', 'color-mic'],
+  ['color-text', 'color-highlight'],
+  ['color-text-secondary', 'color-highlight'],
+  ['color-text-secondary', 'color-chip-active'],
+  ['color-text-strong', 'color-surface'],
+  ['color-text-strong', 'color-bg']
 ]
 
 /** Icons, outlines and the focus ring: at least 3:1. */
