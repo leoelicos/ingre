@@ -21,6 +21,7 @@ describe('listMigrations', () => {
       '0003_cutover.sql',
       '0004_inventory_items.sql',
       '0005_recipe_search.sql',
+      '0008_passkeys.sql',
       '0009_saved_recipes_recipe_idx.sql',
       '0010_analytics_events.sql',
       '0011_rls_policies.sql'
@@ -42,6 +43,7 @@ describe('migrate', () => {
       '0003_cutover.sql',
       '0004_inventory_items.sql',
       '0005_recipe_search.sql',
+      '0008_passkeys.sql',
       '0009_saved_recipes_recipe_idx.sql',
       '0010_analytics_events.sql',
       '0011_rls_policies.sql'
@@ -51,6 +53,8 @@ describe('migrate', () => {
       'categories',
       'ingredients',
       'inventory_items',
+      'passkey_challenges',
+      'passkeys',
       'recipe_ingredients',
       'recipes',
       'saved_recipes',
@@ -67,7 +71,7 @@ describe('migrate', () => {
     const { db, close } = await createMigratedTestDb()
     expect(await migrate(db, listMigrations())).toEqual([])
     const rows = await db.query('select count(*) as n from schema_migrations')
-    expect(readInt(onlyRow(rows), 'n')).toBe(8)
+    expect(readInt(onlyRow(rows), 'n')).toBe(9)
     await close()
   })
 

@@ -5,6 +5,7 @@ import { recipeTypeDefs } from './recipe'
 import { inventoryTypeDefs } from './inventory'
 import { sessionTypeDefs } from './session'
 import { userTypeDefs } from './user'
+import { passkeyTypeDefs } from './passkey'
 import { typeDefs } from '../typeDefs'
 
 /* B.13: the GraphQL schema split into modules (base, recipe, inventory, session, user). */
@@ -28,7 +29,8 @@ describe('B.13 modular schema', () => {
         recipeTypeDefs,
         inventoryTypeDefs,
         sessionTypeDefs,
-        userTypeDefs
+        userTypeDefs,
+        passkeyTypeDefs
       ].join('\n')
     })
     const served = makeExecutableSchema({ typeDefs })

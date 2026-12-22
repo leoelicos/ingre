@@ -478,9 +478,9 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## B.14 Modern Authentication (Passkeys + Sessions)
 **Acceptance criteria:**
-- [ ] WebAuthn passkey register + login works (mocked in tests).
-- [ ] Existing JWT/email remains as fallback.
-- [ ] Auth flow tests pass.
+- [ ] WebAuthn passkey register + login works (mocked in tests). *(Server only, behind `PASSKEYS=on`: `passkeyRegistrationOptions` / `passkeyRegister` for a signed-in user, `passkeyLoginOptions` / `passkeyLogin`, verified with `@simplewebauthn/server`. Passkeys and login challenges are stored in Postgres (`0008_passkeys.sql`). The verification is mocked in tests; no client UI yet, and a real browser ceremony has not been tried.)*
+- [x] Existing JWT/email remains as fallback. *(`login`, Firebase sign-in and the legacy JWT are unchanged.)*
+- [x] Auth flow tests pass. *(`server/src/schemas/resolvers/passkey/passkey.test.ts`: register then login, one-time login challenge, unknown passkey, failed verification, sign-in required, flag off.)*
 
 ## B.15 Feature Flags and Gradual Rollout
 **Acceptance criteria:**
