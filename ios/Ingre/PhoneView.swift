@@ -19,6 +19,8 @@ struct PhoneView: View {
     var account: AccountSession?
     /// C.8: keep the list and extras on the device, only with the `localstore` flag
     var localStore = false
+    /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
+    var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
     var cookMode = false
     @State private var cooking: StoredRecipe?
@@ -109,6 +111,10 @@ struct PhoneView: View {
                 memory = saved.memory
                 extras = saved.extras
             }
+            // C.9: show items added by shortcuts
+            if siri {
+                extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
+            }
         }
         .onChange(of: memory) {
             if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
@@ -157,6 +163,12 @@ private let localStoreCompiledIn = true
 private let localStoreCompiledIn = false
 #endif
 
+#if INGRE_SIRI
+private let siriCompiledIn = true
+#else
+private let siriCompiledIn = false
+#endif
+
 #if INGRE_COOK_MODE
 private let cookModeCompiledIn = true
 #else
@@ -177,6 +189,8 @@ struct IngreApp: App {
         arguments: ProcessInfo.processInfo.arguments,
         compiledIn: localStoreCompiledIn
     )
+    /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
+    private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
@@ -186,7 +200,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, cookMode: cookMode, localStore: localStore)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, localStore: localStore)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
