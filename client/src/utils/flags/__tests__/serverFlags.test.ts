@@ -31,7 +31,9 @@ describe('B.15 server flags on the client', () => {
   it('turns on a flag the server lists, even if the device did not', () => {
     const storage = memory()
     storeServerFlags(['analytics'], storage)
-    expect(storage.getItem(SERVER_FLAGS_KEY)).toBe(JSON.stringify(['analytics']))
+    expect(storage.getItem(SERVER_FLAGS_KEY)).toBe(
+      JSON.stringify(['analytics'])
+    )
     expect(resolveFlags('', storage)).toEqual(['analytics'])
   })
 
