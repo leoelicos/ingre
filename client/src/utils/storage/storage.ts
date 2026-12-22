@@ -1,3 +1,4 @@
+import { publishListChange } from '../events/listEvents'
 /** Typed localStorage access. Bad, missing or unreadable values yield the fallback. */
 export type Parse<T> = (value: unknown) => T | null
 
@@ -22,4 +23,5 @@ export const writeStored = <T>(
   storage: Storage = localStorage
 ): void => {
   storage.setItem(key, JSON.stringify(value))
+  publishListChange(key)
 }

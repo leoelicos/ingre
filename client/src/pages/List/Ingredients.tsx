@@ -19,6 +19,8 @@ import {
   chipMatches
 } from '../../utils/filters/filters'
 import type { ChipView } from './Chips'
+import { useJustAdded } from '../../utils/motion/justAdded'
+import { useMicro } from '../../utils/motion/micro'
 import { ChipGroups } from './Chips'
 import type { SourceActions } from './ChipDetails'
 import {
@@ -225,7 +227,12 @@ export const Ingredients: FC<{ state: IngredientsState }> = ({ state }) => {
   const [asking, setAsking] = useState(false)
   const exportOn = useFlag('export')
   const shown = list.chips.filter((chip) => chipMatches(chip, filter))
-  const view = chipView(state, INGREDIENTS_SCOPE, state.panel, chipAmount)
+  const micro = useMicro()
+  const justAdded = useJustAdded(list.chips.map((chip) => chip.id))
+  const view = {
+    ...chipView(state, INGREDIENTS_SCOPE, state.panel, chipAmount),
+    ...(micro ? { justAdded } : {})
+  }
   return (
     <Section
       id={INGREDIENTS_ID}
