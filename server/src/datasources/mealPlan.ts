@@ -42,6 +42,9 @@ const check = <T>(schema: z.ZodType<T>, value: unknown, what: string): T => {
   return parsed.data
 }
 
+/** Safety cap on meal plan entries returned in one range query. */
+export const MAX_MEAL_PLAN_ENTRIES = 500
+
 const COLUMNS = 'e.public_id, e.day::text as day, e.library_id'
 const OWN = `from meal_plan_entries e join users u on u.id = e.user_id
   where u.public_id = $1`
@@ -61,8 +64,9 @@ export class MealPlanApi extends SqlStore {
     return (
       await this.sql.query(
         `select ${COLUMNS} ${OWN} and e.day between $2::date and $3::date
-         order by e.day, e.id`,
-        [userId, ...range]
+         order by e.day, e.id
+         limit $4`,
+        [userId, ...range, MAX_MEAL_PLAN_ENTRIES]
       )
     ).map(toEntry)
   }

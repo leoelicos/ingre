@@ -70,6 +70,12 @@ export const selectRecipes = async (
       [recipes.map(({ id }) => id)]
     )
   ).map((row) => lineRow.parse(row))
+  const linesByRecipe = new Map<number, Array<z.infer<typeof lineRow>>>()
+  for (const line of lines) {
+    const bucket = linesByRecipe.get(line.recipe_id)
+    if (bucket === undefined) linesByRecipe.set(line.recipe_id, [line])
+    else bucket.push(line)
+  }
   return recipes.map((recipe) => ({
     _id: recipe.public_id,
     name: recipe.name,
@@ -80,9 +86,7 @@ export const selectRecipes = async (
     ...(recipe.instructions === null
       ? {}
       : { instructions: recipe.instructions }),
-    ingredients: lines
-      .filter((line) => line.recipe_id === recipe.id)
-      .map((line) => ({
+    ingredients: (linesByRecipe.get(recipe.id) ?? []).map((line) => ({
         _id: `${recipe.public_id}:${line.position}`,
         name: line.name,
         quantity: line.quantity,
@@ -145,20 +149,25 @@ export class RecipeApi extends SqlStore {
       const { id, public_id } = z
         .object({ id: z.coerce.number(), public_id: z.string() })
         .parse(row)
-      for (const [position, line] of ingredients.entries()) {
+      if (ingredients.length > 0) {
         await tx.query(
           `insert into recipe_ingredients
              (recipe_id, position, ingredient_id, quantity, measure, name,
               category_id)
-           values ($1, $2, $3, $4, $5, $6, $7)`,
+           select $1, t.position, t.ingredient_id, t.quantity, t.measure,
+             t.name, t.category_id
+           from unnest(
+             $2::int[], $3::bigint[], $4::numeric[], $5::text[],
+             $6::text[], $7::bigint[]
+           ) as t(position, ingredient_id, quantity, measure, name, category_id)`,
           [
             id,
-            position,
-            line._id,
-            line.quantity,
-            line.measure,
-            line.name,
-            line.category._id
+            ingredients.map((_, position) => position),
+            ingredients.map((line) => line._id),
+            ingredients.map((line) => line.quantity),
+            ingredients.map((line) => line.measure),
+            ingredients.map((line) => line.name),
+            ingredients.map((line) => line.category._id)
           ]
         )
       }

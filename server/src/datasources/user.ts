@@ -9,6 +9,8 @@ import { SqlStore } from './sqlStore'
 import { selectUser, updateUserReturning, type UserRecord } from './userRows'
 
 const SALT_ROUNDS = 10
+/** Safety cap on saved recipes returned in one query. */
+export const MAX_SAVED_RECIPES_LIST = 500
 /** What the Mongoose model enforced; Firebase users have no password at all. */
 export const MIN_PASSWORD_LENGTH = 5
 
@@ -16,7 +18,8 @@ export const MIN_PASSWORD_LENGTH = 5
 const SAVED_RECIPES = `from recipes r
   join saved_recipes s on s.recipe_id = r.id
   join users u on u.id = s.user_id
-  where u.public_id = $1 order by s.position`
+  where u.public_id = $1 order by s.position
+  limit ${MAX_SAVED_RECIPES_LIST}`
 
 export class UserApi extends SqlStore {
   /** The user with their saved recipes in full (the `getUser` query). */
@@ -30,6 +33,23 @@ export class UserApi extends SqlStore {
   public async getUserSavedRecipes({ id }: { id: string }) {
     const user = await selectUser(this.sql, 'u.public_id = $1', [id])
     return user === null ? null : selectRecipes(this.sql, SAVED_RECIPES, [id])
+  }
+
+  /** Lightweight saved-recipe count without loading recipe rows or ingredient lines. */
+  public async countUserSavedRecipes({
+    id
+  }: {
+    id: string
+  }): Promise<number | null> {
+    const [row] = await this.sql.query(
+      `select (select count(*)::int from saved_recipes s where s.user_id = u.id) as count
+       from users u
+       where u.public_id = $1
+       limit 1`,
+      [id]
+    )
+    if (row === undefined) return null
+    return Number(row['count'])
   }
 
   public findOneUser({ email }: { email: string }) {

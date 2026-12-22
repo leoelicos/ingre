@@ -8,6 +8,9 @@ const toCategory = (row: unknown): Category => {
   return { _id: id, name }
 }
 
+/** Safety cap on categories returned in one query. */
+export const MAX_CATEGORIES_LIST = 500
+
 /** Supermarket sections (Postgres `categories`); a name is one row. */
 export class CategoryApi extends SqlStore {
   public findOrCreateCategory = async ({
@@ -26,7 +29,10 @@ export class CategoryApi extends SqlStore {
   }
 
   public getAllCategories = async (): Promise<Category[]> =>
-    (await this.sql.query('select id, name from categories order by id')).map(
-      toCategory
-    )
+    (
+      await this.sql.query(
+        'select id, name from categories order by id limit $1',
+        [MAX_CATEGORIES_LIST]
+      )
+    ).map(toCategory)
 }

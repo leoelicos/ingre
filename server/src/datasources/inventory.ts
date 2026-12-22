@@ -41,6 +41,9 @@ const values = (item: InventoryItemFields) => [
   item.location
 ]
 
+/** Safety cap on inventory items returned in one query. */
+export const MAX_INVENTORY_LIST = 1000
+
 const missingUser = () => new NotFoundError('Could not find user')
 
 export class InventoryApi extends SqlStore {
@@ -50,8 +53,9 @@ export class InventoryApi extends SqlStore {
       await this.sql.query(
         `select ${COLUMNS} from inventory_items i
          join users u on u.id = i.user_id
-         where u.public_id = $1 order by i.id`,
-        [userId]
+         where u.public_id = $1 order by i.id
+         limit $2`,
+        [userId, MAX_INVENTORY_LIST]
       )
     ).map(toItem)
 
@@ -64,23 +68,39 @@ export class InventoryApi extends SqlStore {
     items: ReadonlyArray<unknown>
   }): Promise<InventoryItem[]> => {
     const parsed = items.map(parseInventoryItem)
+    if (parsed.length === 0) return []
     return this.sql.transaction(async (tx: SqlClient) => {
-      const added: InventoryItem[] = []
-      for (const item of parsed) {
-        const [inserted] = await tx.query(
-          `with inserted as (
-             insert into inventory_items
-               (user_id, name, ingredient_id, quantity, unit, expires_at, location)
-             select u.id, $2, $3, $4, $5, $6, $7 from users u where u.public_id = $1
-             returning *
+      const [owner] = await tx.query(
+        'select id from users where public_id = $1 limit 1',
+        [userId]
+      )
+      if (owner === undefined) throw missingUser()
+      const rows = await tx.query(
+        `with inserted as (
+           insert into inventory_items
+             (user_id, name, ingredient_id, quantity, unit, expires_at, location)
+           select $1, t.name, t.ingredient_id, t.quantity, t.unit, t.expires_at, t.location
+           from unnest(
+             $2::text[], $3::text[], $4::numeric[], $5::text[],
+             $6::date[], $7::text[]
+           ) with ordinality as t(
+             name, ingredient_id, quantity, unit, expires_at, location, ord
            )
-           select ${COLUMNS} from inserted i`,
-          [userId, ...values(item)]
-        )
-        if (inserted === undefined) throw missingUser()
-        added.push(toItem(inserted))
-      }
-      return added
+           order by t.ord
+           returning *
+         )
+         select ${COLUMNS} from inserted i order by i.id`,
+        [
+          owner['id'],
+          parsed.map((item) => item.name),
+          parsed.map((item) => item.ingredientId),
+          parsed.map((item) => item.quantity),
+          parsed.map((item) => item.unit),
+          parsed.map((item) => item.expiresAt),
+          parsed.map((item) => item.location)
+        ]
+      )
+      return rows.map(toItem)
     })
   }
 
