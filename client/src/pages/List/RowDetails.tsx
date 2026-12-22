@@ -21,6 +21,7 @@ import { containsLine, itemsAllergens } from '../../utils/library/allergens'
 import { catalogue } from '../../utils/library/recipeLibrary'
 import type { SavedState } from '../../utils/saved/useSaved'
 import { focusById } from '../../utils/focus'
+import { useFlag } from '../../utils/flags/useFlag'
 import { amountText, displayName } from '../../utils/shopping/shoppingList'
 import type { ChipView } from './Chips'
 import { ChipList, edgeToneOf } from './Chips'
@@ -28,6 +29,7 @@ import { ChipAllergens, SourceFields, sourceMeasure } from './ChipDetails'
 import { chipChevronId, rowScope, sourceFieldId } from './chipText'
 import { MeasurementCheck } from './MeasurementAudit'
 import { PlusArea, PlusButton } from './PlusArea'
+import { Substitutes } from './Substitutes'
 import { Method, Notes, ROW_HEADING } from './RecipeRows'
 import { useFocusAfterRender, usePanel } from './usePanel'
 
@@ -165,6 +167,7 @@ const CopyChips: FC<{ entry: CopyEntry; list: ChipsState; chips: Chip[] }> = ({
   chips
 }) => {
   const t = useT()
+  const substitutions = useFlag('substitutions')
   const { panel, show } = usePanel()
   const focusAfterRender = useFocusAfterRender()
   const scope = rowScope(entry.recipe.id)
@@ -207,6 +210,17 @@ const CopyChips: FC<{ entry: CopyEntry; list: ChipsState; chips: Chip[] }> = ({
           }}
         />
         <ChipAllergens chip={chip} />
+        {substitutions && (
+          <Substitutes
+            id={chip.id}
+            name={chip.name}
+            onAccept={(item) => {
+              /* the swap is the two edits a person could make by hand: remove, then add at 1 */
+              list.setAmount(entry.recipe.id, chip.id, 0)
+              if (!has(item.id)) list.setAmount(entry.recipe.id, item.id, 1)
+            }}
+          />
+        )}
       </>
     )
   }
