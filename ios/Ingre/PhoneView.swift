@@ -25,6 +25,8 @@ struct PhoneView: View {
     /// C.16: a short tap on add, only with the `-IngreHaptics YES` flag
     var hapticsOn = false
     private var haptics: HapticPlayer { HapticPlayer(enabled: hapticsOn, feedback: SystemHaptics()) }
+    /// C.17: the weekly meal plan, only with the `-IngrePlanner YES` flag
+    var plannerOn = false
     /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
     var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
@@ -121,6 +123,8 @@ struct PhoneView: View {
                     }
                     .pickerStyle(.segmented)
                     .frame(minHeight: 44)
+                if plannerOn {
+                    PlannerSection(recipes: catalogueRecipes)
                 }
             }
             .padding(16)
@@ -192,6 +196,10 @@ private let appearanceCompiledIn = false
 private let hapticsCompiledIn = true
 #else
 private let hapticsCompiledIn = false
+#if INGRE_PLANNER
+private let plannerCompiledIn = true
+#else
+private let plannerCompiledIn = false
 #endif
 
 #if INGRE_SIRI
@@ -232,13 +240,15 @@ struct IngreApp: App {
     )
     /// C.16: off by default; `-IngreHaptics YES` or the INGRE_HAPTICS condition turns it on
     private let hapticsOn = hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn)
+    /// C.17: off by default; `-IngrePlanner YES` or the INGRE_PLANNER condition turns it on
+    private let plannerOn = plannerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: plannerCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
