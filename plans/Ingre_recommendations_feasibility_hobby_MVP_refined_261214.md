@@ -703,9 +703,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.14 Support & Help Center Integration
 **Acceptance criteria:**
-- [ ] `/help` route or equivalent with FAQs.
-- [ ] Links work from both clients.
-- [ ] Route tests pass.
+- [ ] `/help` route or equivalent with FAQs. *(`/help` exists behind the `help` flag, off by default; with the flag off it shows the usual not-found page. It has no FAQs yet: the FAQ questions and answers are the owner's copy, so the page says "No questions yet.")*
+- [ ] Links work from both clients. *(No link to /help was added on web, iOS or Android; where it goes is an open question.)*
+- [x] Route tests pass. *(`client/src/pages/Help/__tests__/HelpPage.test.tsx`: 5 tests pass, including flag off, `?flags=help`, the kept flag, and axe.)*
+
+*Implementation note (D.14): see the open questions in the PR.*
 
 ## D.15 Social Proof & Community Touchpoints
 **Acceptance criteria:**

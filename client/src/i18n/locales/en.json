@@ -397,6 +397,7 @@
     "reference": "Your purchase reference is <token/>",
     "redirect": "You will now be redirected to the home page."
   },
+  "help": { "title": "Help", "empty": "No questions yet." },
   "notFound": {
     "message": "Page Not Found",
     "goHome": "Go home"

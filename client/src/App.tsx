@@ -32,6 +32,8 @@ import { ListPage } from './pages/List/ListPage'
 import { WarRoom } from './pages/WarRoom/WarRoom'
 import { DemoPage } from './pages/Demo/DemoPage'
 import { IdeasPage } from './pages/Ideas/IdeasPage'
+import { HelpPage } from './pages/Help/HelpPage'
+import { useFlag } from './utils/flags/useFlag'
 import { ProfilePage } from './pages/Profile/ProfilePage'
 import { FirstRun } from './pages/Welcome/FirstRun'
 import { Setup } from './pages/Welcome/Setup'
@@ -132,6 +134,7 @@ export const SiteAnalytics: FC<{ mode: string }> = ({ mode }) =>
  */
 export const Ingre: FC = () => {
   const [locale] = useLocale()
+  const help = useFlag('help')
   changeTitle(translate('list.title'))
   return (
     <LocaleBoundary locale={locale}>
@@ -249,6 +252,19 @@ export const Ingre: FC = () => {
                               <DishDetailPage />
                             </PageMain>
                           </Suspense>
+                        }
+                      />
+                      {/* D.14: /help only with the help flag; otherwise the usual not-found page. */}
+                      <Route
+                        path="/help"
+                        element={
+                          help ? (
+                            <HelpPage />
+                          ) : (
+                            <PageMain>
+                              <NoMatch />
+                            </PageMain>
+                          )
                         }
                       />
                       <Route
