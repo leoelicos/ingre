@@ -42,7 +42,10 @@ export type ChangedIngredientInput = {
 }
 
 export type Customisation =
-  AddedIngredient | ChangedIngredient | PortionsChange | RemovedIngredient
+  | AddedIngredient
+  | ChangedIngredient
+  | PortionsChange
+  | RemovedIngredient
 
 export type CustomisationsInput = {
   added: Array<AddedIngredientInput>
