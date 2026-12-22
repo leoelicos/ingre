@@ -12,7 +12,8 @@ export const EVENT_NAMES = [
   'suggestion_shown',
   'ticket_added',
   'mode_switched',
-  'war_room_item_added'
+  'war_room_item_added',
+  'recipe_viewed'
 ] as const
 
 export type EventName = (typeof EVENT_NAMES)[number]
@@ -33,6 +34,8 @@ export interface EventDetails {
   mode_switched: { from: string; to: string }
   /** an item was captured in the war room */
   war_room_item_added: { item: string }
+  /** a recipe was opened with See recipe (A.20) */
+  recipe_viewed: { recipeId: string }
 }
 
 type Value = string | number | boolean

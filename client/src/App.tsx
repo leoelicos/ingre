@@ -20,6 +20,7 @@ import { Header } from './components/Header'
 import { BottomNav } from './components/BottomNav/BottomNav'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { Login } from './pages/Admin/Login'
+import { OwnerAnalytics } from './pages/Admin/OwnerAnalytics'
 import { NoMatch } from './pages/Admin/NoMatch'
 import { Signup } from './pages/Admin/Signup'
 import { Success } from './pages/Admin/Success'
@@ -176,6 +177,10 @@ export const Ingre: FC = () => {
                       <Route
                         path="/tapoff"
                         element={<WorkspaceRedirect />}
+                      />
+                      <Route
+                        path="/owner"
+                        element={<OwnerAnalytics />}
                       />
                       {/* admin */}
                       <Route
