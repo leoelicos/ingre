@@ -197,10 +197,13 @@ test('speed run, the poster grid: 40 adds, nothing moves, feedback fast', async 
   await page.goto('/war-room')
   await page.evaluate(() => localStorage.clear())
   await page.reload()
+  /* /war-room is a lazy route since #419: wait for the wall before measuring it */
+  await expect(page.locator('#war-room-wall [data-tile]').first()).toBeVisible()
   const first = await shop(page, 'poster', 'first')
   /* next week: same shop, the wall has re-sorted from history on this new visit */
   await page.evaluate(() => localStorage.removeItem('ingre.list.extras'))
   await page.reload()
+  await expect(page.locator('#war-room-wall [data-tile]').first()).toBeVisible()
   const again = await shop(page, 'poster', 'returning')
   /* the timings ride along with the report instead of a file on the runner */
   await info.attach('warroom-speed.json', {
