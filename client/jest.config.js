@@ -4,10 +4,6 @@ module.exports = {
   globals: {
     __APP_MODE__: 'test',
     __GRAPHQL_URL__: '',
-    __PADDLE_CLIENT_TOKEN__: '',
-    __PADDLE_ENVIRONMENT__: '',
-    __PADDLE_PRICE_IDS__: '',
-    __REVENUECAT_WEB_API_KEY__: '',
     __FIREBASE_CONFIG__: '',
     __FIREBASE_AUTH_EMULATOR_HOST__: ''
   },

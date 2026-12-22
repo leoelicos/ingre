@@ -48,9 +48,9 @@ const usedKeys = (): string[] =>
     )
   )
 
-/** Keys the code builds at run time: measure words by measure, the dial's modes by mode (#206), explore sections, account options, and tier names/features. */
+/** Keys the code builds at run time: measure words by measure, the dial's modes by mode (#206), explore sections, and account options. */
 const DYNAMIC =
-  /^(measure\.|guidance\.(self-directed|guided|assisted|hand-held)$|exploreSection\.|explore\.addName|account\.(biometric|google|plans)|tiers\.(names|features)\.|warRoomEntry\.(prompts|shortcuts)\.|warRoom\.voice\.(denied|unavailable|noSpeech|failed|webSpeech|onDevice)$|warRoomWall\.kind(Both|Ingredients|Recipes)$)/
+  /^(measure\.|guidance\.(self-directed|guided|assisted|hand-held)$|exploreSection\.|explore\.addName|account\.(biometric|google)|warRoomEntry\.(prompts|shortcuts)\.|warRoom\.voice\.(denied|unavailable|noSpeech|failed|webSpeech|onDevice)$|warRoomWall\.kind(Both|Ingredients|Recipes)$)/
 
 describe('English resources', () => {
   const keys = leafKeys(en)
@@ -116,7 +116,6 @@ const SAME_AS_ENGLISH = new Set([
   'explore.addName',
   'exploreSection.onListMark',
   'exploreSection.onListName',
-  'tiers.features.haccp',
   'suggest.money',
   'ideas.queryPlaceholder',
   'preferences.textSize.unit',

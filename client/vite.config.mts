@@ -2,18 +2,7 @@ import react from '@vitejs/plugin-react'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, loadEnv } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
-import { assertPaymentKeys } from './src/utils/payments/keyGuard'
 import { pwaOptions } from './src/utils/pwa/pwaConfig'
-
-/** Paddle + RevenueCat: one Paddle price id per tier and interval. */
-const PRICE_ENV = {
-  EXPLORER_month: 'VITE_PADDLE_PRICE_EXPLORER_MONTH',
-  EXPLORER_year: 'VITE_PADDLE_PRICE_EXPLORER_YEAR',
-  MANAGER_month: 'VITE_PADDLE_PRICE_MANAGER_MONTH',
-  MANAGER_year: 'VITE_PADDLE_PRICE_MANAGER_YEAR',
-  LEADER_month: 'VITE_PADDLE_PRICE_LEADER_MONTH',
-  LEADER_year: 'VITE_PADDLE_PRICE_LEADER_YEAR'
-} as const
 
 export default defineConfig(({ mode }) => {
   // .env, .env.[mode] (e.g. .env.test), then the real environment, which wins
@@ -21,16 +10,6 @@ export default defineConfig(({ mode }) => {
     ...loadEnv(mode, fileURLToPath(new URL('.', import.meta.url)), 'VITE_'),
     ...process.env
   }
-  // Paddle + RevenueCat: a test or sandbox run with a production key stops here
-  assertPaymentKeys({
-    mode,
-    paddleEnvironment: env['VITE_PADDLE_ENVIRONMENT'] ?? '',
-    paddleToken: env['VITE_PADDLE_CLIENT_TOKEN'] ?? '',
-    revenueCatKey: env['VITE_REVENUECAT_WEB_API_KEY'] ?? ''
-  })
-  const priceIds = Object.fromEntries(
-    Object.entries(PRICE_ENV).map(([key, name]) => [key, env[name] ?? ''])
-  )
   return {
     /* A.11: service worker + offline shell (src/utils/pwa/pwaConfig.ts) */
     plugins: [react(), VitePWA(pwaOptions)],
@@ -39,17 +18,6 @@ export default defineConfig(({ mode }) => {
       __APP_MODE__: JSON.stringify(mode),
       // optional API URL override, e.g. the e2e server (see automation/)
       __GRAPHQL_URL__: JSON.stringify(env['VITE_GRAPHQL_URL'] ?? ''),
-      // Paddle + RevenueCat (src/utils/payments/config.ts); unset keeps checkout off
-      __PADDLE_CLIENT_TOKEN__: JSON.stringify(
-        env['VITE_PADDLE_CLIENT_TOKEN'] ?? ''
-      ),
-      __PADDLE_ENVIRONMENT__: JSON.stringify(
-        env['VITE_PADDLE_ENVIRONMENT'] ?? ''
-      ),
-      __PADDLE_PRICE_IDS__: JSON.stringify(JSON.stringify(priceIds)),
-      __REVENUECAT_WEB_API_KEY__: JSON.stringify(
-        env['VITE_REVENUECAT_WEB_API_KEY'] ?? ''
-      ),
       // Firebase Auth (src/utils/auth/firebase.ts); unset keeps the legacy login
       __FIREBASE_CONFIG__: JSON.stringify(
         JSON.stringify({

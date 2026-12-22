@@ -7,7 +7,6 @@ import type {
   Operation,
   Recipe,
   SavedRecipe,
-  TierProfile,
   UserProfile
 } from './typedefs'
 
@@ -107,16 +106,6 @@ export const GET_RECIPE: Operation<{ getRecipe: Recipe }, { id: string }> = gql`
       picture_url
       libraryId
       instructions
-    }
-  }
-`
-
-/** The tier the signed-in user has bought, if any (#208). */
-export const GET_TIER: Operation<{ getUser: TierProfile }> = gql`
-  query GetTier {
-    getUser {
-      _id
-      tier
     }
   }
 `

@@ -886,9 +886,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 **Status:** Locked. Donation model, all free.
 
 **Acceptance criteria:**
-- [ ] `docs/monetization.md` states “all features free; donations optional”.
-- [ ] No paywall or entitlement code present.
-- [ ] Donation link or button optional and non-blocking.
+- [x] `docs/monetization.md` states “all features free; donations optional”. *(`docs/monetization.md` added with that phrase; a client test checks it.)*
+- [x] No paywall or entitlement code present. *(On 21 December 2026 the owner decided to remove the paid-tier code; it was removed on web, server, iOS and Android, and a client test checks it stays gone. See `docs/monetization.md`.)*
+- [ ] Donation link or button optional and non-blocking. *(No donation link or button exists yet. Where it goes, which service, and its wording are open questions.)*
+
+*Implementation note (D.13): see the open questions in the PR.*
 
 ## D.14 Support & Help Center Integration
 **Acceptance criteria:**

@@ -19,8 +19,6 @@ targets:
       - Ingre
     dependencies:
       - package: IngreCore
-      # #314: App Store subscriptions (StoreKit 2)
-      - sdk: StoreKit.framework
       # C.3: Live Activities
       - sdk: ActivityKit.framework
       # C.4: list widget
@@ -29,6 +27,7 @@ targets:
         embed: true
     entitlements:
       path: Ingre/Ingre.entitlements
+
     settings:
       SWIFT_VERSION: "6.0"
       # C.1: universal app, iPhone and iPad
@@ -68,23 +67,7 @@ targets:
       GENERATE_INFOPLIST_FILE: YES
       PRODUCT_BUNDLE_IDENTIFIER: com.leoelicos.ingre.widgets
       SKIP_INSTALL: YES
-  # #314: StoreKit tests against Ingre.storekit (SKTestSession), hosted in the app
-  IngreTests:
-    type: bundle.unit-test
-    platform: iOS
-    sources:
-      - IngreTests
-      - path: IngreTests/Fixtures
-        buildPhase: resources
-      - path: Ingre.storekit
-        buildPhase: resources
-    dependencies:
-      - target: Ingre
-      - sdk: StoreKitTest.framework
-    settings:
-      SWIFT_VERSION: "6.0"
-      GENERATE_INFOPLIST_FILE: YES
-      PRODUCT_BUNDLE_IDENTIFIER: com.leoelicos.ingre.tests
+
   IngreUITests:
     type: bundle.ui-testing
     platform: iOS
@@ -101,10 +84,6 @@ schemes:
     build:
       targets:
         Ingre: all
-    run:
-      # #314: local StoreKit testing in the simulator (Xcode signs these; the server refuses them)
-      storeKitConfiguration: Ingre.storekit
     test:
       targets:
-        - IngreTests
         - IngreUITests

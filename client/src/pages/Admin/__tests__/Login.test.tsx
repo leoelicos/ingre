@@ -7,7 +7,11 @@ import { Login } from '../Login'
 describe('Login', () => {
   it('renders the login form and titles the page', async () => {
     localStorage.clear()
-    renderWithProviders(<Login />, { mocks: [], path: '/login', routes: {} })
+    renderWithProviders(<Login />, {
+      mocks: [],
+      path: '/login',
+      routes: { '/elsewhere': <p>Elsewhere</p> }
+    })
     expect(screen.getByRole('heading', { name: /log in/i })).toBeInTheDocument()
     expect(document.title).toMatch(/log in/i)
     /* a 44px tap target on the phone too (#296) */

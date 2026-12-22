@@ -31,9 +31,6 @@ import { Login } from './pages/Admin/Login'
 import { OwnerAnalytics } from './pages/Admin/OwnerAnalytics'
 import { NoMatch } from './pages/Admin/NoMatch'
 import { Signup } from './pages/Admin/Signup'
-import { Success } from './pages/Admin/Success'
-import Upgrade from './pages/Admin/Upgrade'
-import GlobalCheckout from './pages/Checkout/GlobalCheckout'
 import { ListPage } from './pages/List/ListPage'
 import { CookPage } from './pages/Cook/CookPage'
 import { WarRoom } from './pages/WarRoom/WarRoom'
@@ -239,30 +236,6 @@ export const Ingre: FC = () => {
                         element={
                           <PageMain>
                             <Signup />
-                          </PageMain>
-                        }
-                      />
-                      <Route
-                        path="/upgrade"
-                        element={
-                          <PageMain>
-                            <Upgrade />
-                          </PageMain>
-                        }
-                      />
-                      <Route
-                        path="/checkout"
-                        element={
-                          <PageMain>
-                            <GlobalCheckout />
-                          </PageMain>
-                        }
-                      />
-                      <Route
-                        path="/success"
-                        element={
-                          <PageMain>
-                            <Success />
                           </PageMain>
                         }
                       />

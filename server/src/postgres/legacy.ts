@@ -4,10 +4,21 @@
  * API ships no Mongo driver. Every ObjectId becomes its 24-hex string.
  */
 import { z } from 'zod'
+
+// D.13: kept only to read old Mongo documents during the one-off backfill; the paid code is gone.
+const TIERS = ['EXPLORER', 'MANAGER', 'LEADER'] as const
+const ENTITLEMENT_SOURCES = [
+  'PADDLE',
+  'APP_STORE',
+  'PLAY_STORE',
+  'AMAZON',
+  'STRIPE',
+  'RC_BILLING',
+  'PROMOTIONAL',
+  'OTHER'
+] as const
 import { customisationSchema } from '../schemas/customisation'
-import { ENTITLEMENT_SOURCES } from '../payments/entitlement'
 import type { CustomisationDoc } from '../schemas/types'
-import { TIERS } from '../utils/tiers'
 
 export interface LegacyCategory {
   readonly mongoId: string

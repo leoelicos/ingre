@@ -2,11 +2,11 @@ import { readStored, writeStored } from '../storage/storage'
 
 /**
  * Feature flags (#208): unfinished features stay off until someone opts in.
- * Everything is off by default. `?flags=tiers` turns a flag on for this device
+ * Everything is off by default. `?flags=<name>` turns a flag on for this device
  * and it stays on; `?flags=` (empty) turns every flag off again.
  */
+/** The paid-tier `tiers` flag went with the paid plans (D.13). */
 export const FLAGS = [
-  'tiers',
   'substitutions',
   'offlinesync',
   'analytics',
@@ -39,7 +39,7 @@ export const FLAGS_KEY = 'ingre.flags'
 export const SERVER_FLAGS_KEY = 'ingre.serverFlags'
 
 const isFlag = (value: unknown): value is Flag =>
-  FLAGS.some((flag) => flag === value)
+  (FLAGS as readonly unknown[]).includes(value)
 
 /** The known flags in a stored list; null when it is not a list. */
 export const parseFlags = (value: unknown): Flag[] | null =>

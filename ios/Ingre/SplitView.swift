@@ -14,8 +14,6 @@ private func splitBundled(_ name: String) -> String {
 
 /// C.1: picks the layout. With the flag off, or on a compact width, this is exactly `PhoneView`.
 struct RootView: View {
-    var plans: PlansModel?
-    var account: AccountSession?
     var splitView = false
     /// C.2: cook mode, forwarded to both layouts
     var cookMode = false
@@ -37,9 +35,9 @@ struct RootView: View {
     var body: some View {
         switch splitLayout(enabled: splitView, regularWidth: horizontalSizeClass == .regular) {
         case .stack:
-            PhoneView(plans: plans, account: account, handoffOn: handoffOn, badgesOn: badgesOn, expiryAlerts: expiryAlerts, localStore: localStore, barcode: barcode, ocr: ocr, cookTimer: cookTimer, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, siri: siri, cookMode: cookMode)
+            PhoneView(handoffOn: handoffOn, badgesOn: badgesOn, expiryAlerts: expiryAlerts, localStore: localStore, barcode: barcode, ocr: ocr, cookTimer: cookTimer, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, siri: siri, cookMode: cookMode)
         case .split:
-            SplitView(plans: plans, account: account, cookMode: cookMode, siri: siri)
+            SplitView(cookMode: cookMode, siri: siri)
         }
     }
 }
@@ -48,8 +46,6 @@ struct RootView: View {
 /// selected one. Both columns share one list, so picking a recipe in Explore adds it to Recipes
 /// and Ingredients, as on the phone page.
 struct SplitView: View {
-    var plans: PlansModel?
-    var account: AccountSession?
     /// C.2: cook mode, only with the `cookmode` flag
     var cookMode = false
     /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
@@ -72,9 +68,6 @@ struct SplitView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 12) {
                         detail
-                        if let plans, let account {
-                            PlansSection(model: plans, account: account)
-                        }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(16)

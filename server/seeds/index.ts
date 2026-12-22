@@ -27,16 +27,15 @@ const seed = async () => {
     throw new Error('Refusing to seed a production database')
   await connect()
   const users = new UserApi()
-  for (const { pro, ...user } of DEMO_USERS) {
+  for (const { pro: _pro, ...user } of DEMO_USERS) {
     if (await users.findOneUser({ email: user.email })) {
       console.log(`${user.email} already exists`)
       continue
     }
-    const created = await users.createUser({
+    await users.createUser({
       ...user,
       password: DEMO_PASSWORD
     })
-    if (pro) await users.makeUserPro({ _id: created._id })
     console.log(`Added ${user.email}`)
   }
 }

@@ -24,7 +24,7 @@ describe('client GraphQL operations', () => {
   const schema = makeExecutableSchema({ typeDefs })
 
   it('finds the client operations', () => {
-    expect(operations.length).toBeGreaterThanOrEqual(10)
+    expect(operations.length).toBeGreaterThanOrEqual(9)
   })
 
   it.each(

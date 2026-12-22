@@ -1,9 +1,7 @@
-import { ConflictError } from '../errors'
-import type { StoreState } from '../store/common'
 import { newPublicId } from '../test-utils/ids'
 import { useTestDb } from '../test-utils/pg'
 import { saveTestRecipe } from '../test-utils/recipes'
-import { insertUser, storedUser } from '../test-utils/users'
+import { storedUser } from '../test-utils/users'
 import { UserApi, MIN_PASSWORD_LENGTH } from './user'
 import { assignments } from './userRows'
 
@@ -18,18 +16,6 @@ const input = {
   firstName: ' John ',
   lastName: ' Doe '
 }
-
-const store = (overrides: Partial<StoreState> = {}): StoreState => ({
-  platform: 'GOOGLE',
-  productId: 'ingre_manager_monthly',
-  tier: 'MANAGER',
-  status: 'active',
-  expiresAt: new Date('2026-12-11T00:00:00Z'),
-  storeId: 'tok-1',
-  replacesStoreId: null,
-  accountUserId: null,
-  ...overrides
-})
 
 describe('UserApi', () => {
   it('creates a user with a hashed password and a public id', async () => {
@@ -150,75 +136,6 @@ describe('UserApi', () => {
       first._id,
       second._id
     ])
-  })
-
-  it('makes a user pro, recording the tier bought (#208)', async () => {
-    const { _id } = await userApi.createUser(input)
-    expect((await userApi.makeUserPro({ _id })).pro).toBe(true)
-    const upgraded = await userApi.makeUserPro({ _id, tier: 'LEADER' })
-    expect(upgraded).toMatchObject({ pro: true, tier: 'LEADER' })
-    // the old flow, with no tier, keeps the tier it has
-    expect((await userApi.makeUserPro({ _id })).tier).toBe('LEADER')
-    await expect(userApi.makeUserPro({ _id: newPublicId() })).rejects.toThrow(
-      'User not found'
-    )
-  })
-
-  it('ties a store purchase to one account only (#314)', async () => {
-    const { _id } = await userApi.createUser(input)
-    expect(await userApi.setStoreSubscription(_id, store())).toMatchObject({
-      storePlatform: 'GOOGLE',
-      storeProductId: 'ingre_manager_monthly',
-      storeId: 'tok-1',
-      storeExpiresAt: new Date('2026-12-11T00:00:00Z'),
-      tier: 'MANAGER',
-      active: true
-    })
-    // the same purchase again, for the same user, is fine
-    await userApi.setStoreSubscription(_id, store())
-    const other = await insertUser({ email: 'grace@example.com' })
-    await expect(
-      userApi.setStoreSubscription(other, store())
-    ).rejects.toBeInstanceOf(ConflictError)
-    await expect(
-      userApi.setStoreSubscription(
-        other,
-        store({ storeId: 'tok-2', replacesStoreId: 'tok-1' })
-      )
-    ).rejects.toThrow('belongs to another account')
-    await expect(
-      userApi.setStoreSubscription(newPublicId(), store({ storeId: 'tok-3' }))
-    ).rejects.toThrow('User not found')
-  })
-
-  it('applies store notifications to the holder, the replaced holder, then the account (#314)', async () => {
-    const holder = await userApi.createUser(input)
-    await userApi.setStoreSubscription(holder._id, store())
-    expect(
-      await userApi.applyStoreNotification(store({ status: 'past_due' }))
-    ).toMatchObject({ _id: holder._id, active: false })
-    expect(
-      await userApi.applyStoreNotification(
-        store({ storeId: 'tok-2', replacesStoreId: 'tok-1' })
-      )
-    ).toMatchObject({ _id: holder._id, storeId: 'tok-2', active: true })
-    const account = await insertUser({ email: 'grace@example.com' })
-    expect(
-      await userApi.applyStoreNotification(
-        store({ storeId: 'tok-9', accountUserId: account })
-      )
-    ).toMatchObject({ _id: account, storeId: 'tok-9' })
-    // an old token can't claim an account
-    expect(
-      await userApi.applyStoreNotification(
-        store({ storeId: 'tok-8', accountUserId: account, status: 'canceled' })
-      )
-    ).toBeNull()
-    expect(
-      await userApi.applyStoreNotification(
-        store({ storeId: 'tok-7', replacesStoreId: 'tok-6' })
-      )
-    ).toBeNull()
   })
 })
 

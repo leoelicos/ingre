@@ -10,13 +10,6 @@ export const userTypeDefs = `
 
   type Mutation {
     addUser(input: UserInput!): Auth!
-    makeUserPro(tier: Tier): User!
-    "#314: a native app's purchase, verified with the store. purchaseToken is Google's purchase token or Apple's signed transaction (JWS)"
-    submitStorePurchase(
-      platform: StorePlatform!
-      productId: String!
-      purchaseToken: String!
-    ): StoreSubscription!
   }
 
   # B.15: the server feature flags that are on (FEATURE_FLAGS)

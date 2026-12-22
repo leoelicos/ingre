@@ -65,14 +65,6 @@ export type Category = {
   name: string
 }
 
-/** #208: the tier a user has bought; mirrors the server's Tier enum. */
-export type Tier = 'EXPLORER' | 'MANAGER' | 'LEADER'
-
-export type TierProfile = {
-  _id: string
-  tier: Tier | null
-}
-
 /** One recipe on one day of the meal plan (A.13); `day` is "YYYY-MM-DD". */
 export type MealPlanEntry = { _id: string; day: string; libraryId: string }
 

@@ -6,7 +6,7 @@ import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { AuthProvider, authReducer, useAuthContext } from '../AuthContext'
 import { useAuth } from '../../../hooks/useAuth'
 import { useSignup } from '../../../pages/Admin/useSignup'
-import { useSignedInUser } from '../../../pages/Checkout/account'
+import { useSignedInUser } from '../account'
 import {
   CHECK_EMAIL_ALREADY_EXISTS,
   GET_USER

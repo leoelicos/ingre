@@ -16,9 +16,6 @@ private func bundled(_ name: String) -> String {
 
 /// The phone page. Explore, Ingredients, Recipes, then Extra. No sheets.
 struct PhoneView: View {
-    /// #314: Plans, only with the `tiers` flag
-    var plans: PlansModel?
-    var account: AccountSession?
     /// C.20: Handoff for the open recipe, only with the `-IngreHandoff YES` flag
     var handoffOn = false
     @State private var currentRecipe: String?
@@ -26,10 +23,12 @@ struct PhoneView: View {
     var badgesOn = false
     /// C.10: local expiry reminders, only with the `expiryalerts` flag
     var expiryAlerts = false
+
     /// C.8: keep the list and extras on the device, only with the `localstore` flag
     var localStore = false
     /// C.7: barcode lookup, only with the `barcode` flag
     var barcode = false
+
     /// C.6: photo text scanning, only with the `ocr` flag
     var ocr = false
     /// C.3: cook timer Live Activity, only with the `cooktimer` flag
@@ -44,6 +43,7 @@ struct PhoneView: View {
     private var haptics: HapticPlayer { HapticPlayer(enabled: hapticsOn, feedback: SystemHaptics()) }
     /// C.17: the weekly meal plan, only with the `-IngrePlanner YES` flag
     var plannerOn = false
+
     /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
     var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
@@ -168,9 +168,6 @@ struct PhoneView: View {
                 }
                 .frame(minHeight: 44)
                 ForEach(extras, id: \.self) { Text($0).frame(minHeight: 44) }
-                if let plans, let account {
-                    PlansSection(model: plans, account: account)
-                }
                 if appearanceOverride {
                     Text("Appearance").font(.title2).accessibilityAddTraits(.isHeader)
                     Picker("Appearance", selection: $appearance) {
@@ -178,6 +175,7 @@ struct PhoneView: View {
                     }
                     .pickerStyle(.segmented)
                     .frame(minHeight: 44)
+                }
                 if plannerOn {
                     PlannerSection(recipes: catalogueRecipes)
                 }
@@ -355,20 +353,14 @@ private let cookModeCompiledIn = true
 private let cookModeCompiledIn = false
 #endif
 
-#if INGRE_TIERS
-private let tiersCompiledIn = true
-#else
-private let tiersCompiledIn = false
-#endif
-
 @main
 struct IngreApp: App {
-    /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     /// C.10: off by default; `-IngreExpiryAlerts YES` (UI tests) or the INGRE_EXPIRY_ALERTS condition turns it on
     private let expiryAlerts = expiryNotificationsEnabled(
         arguments: ProcessInfo.processInfo.arguments,
         compiledIn: expiryAlertsCompiledIn
     )
+
     /// C.8: off by default; `-IngreLocalStore YES` (UI tests) or the INGRE_LOCAL_STORE condition turns it on
     private let localStore = localStoreEnabled(
         arguments: ProcessInfo.processInfo.arguments,
@@ -376,6 +368,7 @@ struct IngreApp: App {
     )
     /// C.7: off by default; `-IngreBarcode YES` (UI tests) or the INGRE_BARCODE condition turns it on
     private let barcode = barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn)
+
     /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
     private let ocr = ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn)
     /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
@@ -385,11 +378,11 @@ struct IngreApp: App {
         arguments: ProcessInfo.processInfo.arguments,
         compiledIn: shareImportCompiledIn
     )
+
     /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
     private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
-    private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     /// C.20: off by default; `-IngreHandoff YES` or the INGRE_HANDOFF condition turns it on
     private let handoffOn = handoffEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: handoffCompiledIn)
     /// C.19: off by default; `-IngreOnboarding YES` or the INGRE_ONBOARDING condition turns it on
@@ -400,6 +393,7 @@ struct IngreApp: App {
     )
     /// C.18: off by default; `-IngreBadges YES` or the INGRE_BADGES condition turns it on
     private let badgesOn = badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn)
+
     /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
     private let splitView = splitViewEnabled(
         arguments: ProcessInfo.processInfo.arguments,
@@ -414,9 +408,6 @@ struct IngreApp: App {
     private let hapticsOn = hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn)
     /// C.17: off by default; `-IngrePlanner YES` or the INGRE_PLANNER condition turns it on
     private let plannerOn = plannerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: plannerCompiledIn)
-    @State private var account = AccountSession()
-    @State private var plans: PlansModel?
-    @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
@@ -427,20 +418,9 @@ struct IngreApp: App {
                         showOnboarding = false
                     }
                 } else {
-                    RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn, handoffOn: handoffOn)
+                    RootView(splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn, handoffOn: handoffOn)
                 }
             }
-                .task {
-                    guard tiers, plans == nil else { return }
-                    let session = account
-                    let model = PlansModel(
-                        store: StoreKitGateway(),
-                        submitter: ServerSubmitter(account: session),
-                        accountId: { userId(fromJWT: session.token) }
-                    )
-                    plans = model
-                    updates = StoreKitGateway.listen(model)
-                }
         }
     }
 }
