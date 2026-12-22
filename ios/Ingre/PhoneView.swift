@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.8: keep the list and extras on the device, only with the `localstore` flag
+    var localStore = false
     /// C.7: barcode lookup, only with the `barcode` flag
     var barcode = false
     /// C.6: photo text scanning, only with the `ocr` flag
@@ -147,18 +149,27 @@ struct PhoneView: View {
         .preferredColorScheme(schemeOverride(for: appearance))
         .onAppear {
             open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
+            // C.8: restore the saved list and extras
+            if localStore, let saved = LocalStore.load() {
+                memory = saved.memory
+                extras = saved.extras
+            }
             // C.9: show items added by shortcuts
             if siri {
                 extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
             }
         }
         .onChange(of: memory) {
+            if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
             // C.4: share the list with the list widget
             let recipes = recipeCopies(memory)
             ListWidgetSharing.publish(
                 recipeNames: recipes.map(\.name),
                 ingredientCount: shopLines(recipes, catalogueNames, catalogueCategories).count
             )
+        }
+        .onChange(of: extras) {
+            if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
         }
         .fullScreenCover(isPresented: Binding(
             get: { cooking != nil },
@@ -197,6 +208,12 @@ struct PhoneView: View {
         }
     }
 }
+
+#if INGRE_LOCAL_STORE
+private let localStoreCompiledIn = true
+#else
+private let localStoreCompiledIn = false
+#endif
 
 #if INGRE_BARCODE
 private let barcodeCompiledIn = true
@@ -276,6 +293,11 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.8: off by default; `-IngreLocalStore YES` (UI tests) or the INGRE_LOCAL_STORE condition turns it on
+    private let localStore = localStoreEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: localStoreCompiledIn
+    )
     /// C.7: off by default; `-IngreBarcode YES` (UI tests) or the INGRE_BARCODE condition turns it on
     private let barcode = barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn)
     /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
@@ -312,7 +334,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
