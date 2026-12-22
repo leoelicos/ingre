@@ -32,6 +32,13 @@ describe('feature flags (#208)', () => {
     ).toBe(true)
   })
 
+  it('photoscan (A.1) is a flag: off by default, on with ?flags=photoscan', () => {
+    expect(isEnabled('photoscan', resolveFlags('', memory()))).toBe(false)
+    expect(
+      isEnabled('photoscan', resolveFlags('?flags=photoscan', memory()))
+    ).toBe(true)
+  })
+
   it('parseFlags keeps the known flags and drops the rest', () => {
     expect(parseFlags(['tiers', 'nope', 3])).toEqual(['tiers'])
     expect(parseFlags('tiers')).toBeNull()

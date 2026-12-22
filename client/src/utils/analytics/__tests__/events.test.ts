@@ -14,24 +14,26 @@ beforeEach(() => localStorage.clear())
 afterEach(() => jest.restoreAllMocks())
 
 describe('event names (#222)', () => {
-  it('are the five core-loop events, exactly', () => {
+  it('are the six core-loop events, exactly', () => {
     expect(EVENT_NAMES).toEqual([
       'ingredient_searched',
       'suggestion_shown',
       'ticket_added',
       'mode_switched',
-      'war_room_item_added'
+      'war_room_item_added',
+      'recipe_viewed'
     ])
   })
 })
 
 describe('track (#222)', () => {
-  it('logs each of the five events with its name, a time and its details', () => {
+  it('logs each of the six events with its name, a time and its details', () => {
     track('ingredient_searched', { query: 'dahl', ingredients: 1, recipes: 2 })
     track('suggestion_shown', { recipeId: 'dahl' })
     track('ticket_added', { recipeId: 'dahl' })
     track('mode_switched', { from: 'assisted', to: 'hand-held' })
     track('war_room_item_added', { item: 'carrot' })
+    track('recipe_viewed', { recipeId: 'dahl' })
     const events = readEvents()
     expect(events.map((event) => event.name)).toEqual([...EVENT_NAMES])
     expect(events[0]).toEqual({
