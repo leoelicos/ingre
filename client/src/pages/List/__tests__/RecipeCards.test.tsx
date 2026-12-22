@@ -85,7 +85,7 @@ describe('Feature: Visual recipe cards in a responsive grid (A.9)', () => {
     expect(await axe(container)).toHaveNoViolations()
   })
 
-  it('Scenario: Explore shows its recipe rows with the flag off, and the cards with it on', () => {
+  it('Scenario: Explore shows its recipe rows with the flag off, and the cards with it on', async () => {
     const first = renderList()
     explore()
     expect(screen.queryByRole('list', { name: 'Recipe cards' })).toBeNull()
@@ -94,7 +94,7 @@ describe('Feature: Visual recipe cards in a responsive grid (A.9)', () => {
     renderList()
     explore()
     expect(
-      screen.getAllByRole('list', { name: 'Recipe cards' }).length
+      (await screen.findAllByRole('list', { name: 'Recipe cards' })).length
     ).toBeGreaterThan(0)
   })
 })

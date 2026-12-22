@@ -54,7 +54,7 @@ describe('Feature: Nutrition shown on an open Explore recipe behind the nutritio
     ).toBeNull()
   })
 
-  it('Scenario: flag on, an open Explore recipe shows the nutrition and the disclaimer', () => {
+  it('Scenario: flag on, an open Explore recipe shows the nutrition and the disclaimer', async () => {
     window.history.pushState({}, '', '/?flags=nutrition')
     render(
       <OriginalDetails
@@ -64,7 +64,7 @@ describe('Feature: Nutrition shown on an open Explore recipe behind the nutritio
       />
     )
     expect(
-      screen.getByText('Approximate values from USDA FoodData Central')
+      await screen.findByText('Approximate values from USDA FoodData Central')
     ).toBeInTheDocument()
   })
 })
