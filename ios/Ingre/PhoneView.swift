@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.10: local expiry reminders, only with the `expiryalerts` flag
+    var expiryAlerts = false
     /// C.8: keep the list and extras on the device, only with the `localstore` flag
     var localStore = false
     /// C.7: barcode lookup, only with the `barcode` flag
@@ -105,6 +107,9 @@ struct PhoneView: View {
                             }
                         }
                     }
+                }
+                if expiryAlerts {
+                    ExpiryAlertsSection()
                 }
                 if barcode {
                     BarcodeSection(extras: $extras)
@@ -209,6 +214,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_EXPIRY_ALERTS
+private let expiryAlertsCompiledIn = true
+#else
+private let expiryAlertsCompiledIn = false
+#endif
+
 #if INGRE_LOCAL_STORE
 private let localStoreCompiledIn = true
 #else
@@ -293,6 +304,11 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.10: off by default; `-IngreExpiryAlerts YES` (UI tests) or the INGRE_EXPIRY_ALERTS condition turns it on
+    private let expiryAlerts = expiryNotificationsEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: expiryAlertsCompiledIn
+    )
     /// C.8: off by default; `-IngreLocalStore YES` (UI tests) or the INGRE_LOCAL_STORE condition turns it on
     private let localStore = localStoreEnabled(
         arguments: ProcessInfo.processInfo.arguments,
@@ -334,7 +350,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
