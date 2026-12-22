@@ -54,6 +54,12 @@ jobs:
         run: npm run build
         working-directory: client
 
+      # D.16: documented bundle budgets (docs/PERFORMANCE.md); fails when the entry JS or CSS grows.
+      - name: Bundle budget tests
+        run: node --test scripts/__tests__/bundleBudget.test.mjs
+
+      - name: Bundle budget check
+        run: node scripts/check-bundle-budget.mjs
       - name: Server typecheck
         run: npx tsc --noEmit
         working-directory: server
@@ -69,6 +75,13 @@ jobs:
       - name: Server unit tests
         run: npm test
         working-directory: server
+
+      # D.1: design tokens generate the CSS variables and iOS colour assets; the committed files must be fresh.
+      - name: Design tokens tests and freshness
+        run: npm run test:tokens && npm run check:tokens
+      # D.10: the native apps' catalogue copies must match the web catalogue.
+      - name: Catalogue contract tests
+        run: npm run test:catalogue
 
   # #175: one `npm test` from the root: unit tests, then Playwright e2e.
   e2e:
