@@ -741,5 +741,10 @@
     "title": "Serving scaler",
     "servings": "Servings",
     "line": "{{name}}: {{amount}}"
+  },
+  "cards": {
+    "label": "Recipe cards",
+    "add": "Add {{title}} to list",
+    "remove": "Remove {{title}} from list"
   }
 }

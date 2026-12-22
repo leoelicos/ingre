@@ -724,5 +724,10 @@
     "title": "人数の調整",
     "servings": "人数",
     "line": "{{name}}：{{amount}}"
+  },
+  "cards": {
+    "label": "レシピカード",
+    "add": "{{title}}をリストに追加",
+    "remove": "{{title}}をリストから削除"
   }
 }

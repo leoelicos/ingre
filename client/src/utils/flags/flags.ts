@@ -17,7 +17,8 @@ export const FLAGS = [
   'events',
   'help',
   'seasonal',
-  'scaler'
+  'scaler',
+  'cards'
 ] as const
 export type Flag = (typeof FLAGS)[number]
 
