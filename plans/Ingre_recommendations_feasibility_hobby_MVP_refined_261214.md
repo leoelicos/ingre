@@ -206,9 +206,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.16 Micro-Interactions and Delightful Feedback
 **Acceptance criteria:**
-- [ ] Button press and list-add animations present.
-- [ ] `prefers-reduced-motion` respected.
-- [ ] Component tests pass.
+- [x] Button press and list-add animations present.
+- [x] `prefers-reduced-motion` respected.
+- [x] Component tests pass.
+
+**Implementation notes (PR `feat/a16-micro-interactions`):**
+- Behind the `micro` flag (`?flags=micro`). With the flag off nothing changes.
+- Button press: the FAB, the Filter button and Clear reuse the War room tile's press scale (`motion-safe:data-[pressed]:scale-[0.97] motion-reduce:data-[pressed]:scale-100`).
+- List-add: Ingredients chips that appear after the page loaded (for example when a recipe is picked) fade and rise in with the existing `label-in` animation from the FAB label (#192). Chips already on the page at load do not animate. `utils/motion/justAdded.ts` finds them.
+- Reduced motion: the classes are `motion-safe`/`motion-reduce`, and the global reduced-motion rule in `index.css` (#223) still applies. No new animation system or keyframes.
+- Not covered: recipe rows, Extra chips and the Explore add buttons have no list-add animation yet.
 
 ## A.17 Optimistic UI and Skeleton Loaders
 **Acceptance criteria:**

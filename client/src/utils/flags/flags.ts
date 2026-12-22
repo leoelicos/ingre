@@ -11,7 +11,8 @@ export const FLAGS = [
   'offlinesync',
   'analytics',
   'photoscan',
-  'expiry'
+  'expiry',
+  'micro'
 ] as const
 export type Flag = (typeof FLAGS)[number]
 
