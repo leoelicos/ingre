@@ -18,4 +18,9 @@ export const userTypeDefs = `
       purchaseToken: String!
     ): StoreSubscription!
   }
+
+  # B.15: the server feature flags that are on (FEATURE_FLAGS)
+  extend type Query {
+    featureFlags: [String!]!
+  }
 `

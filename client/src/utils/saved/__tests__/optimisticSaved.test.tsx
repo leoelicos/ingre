@@ -1,0 +1,110 @@
+import { MockedProvider } from '@apollo/client/testing'
+import type { MockedResponse } from '@apollo/client/testing'
+import { act, renderHook, waitFor } from '@testing-library/react'
+import type { ReactNode } from 'react'
+import {
+  removeMock,
+  saveFails,
+  saveMock,
+  savedQuery,
+  savedRecipe
+} from '../../../test/savedMocks'
+import { recipeById } from '../../../test/library'
+import { newCopy, saveInput } from '../../balance/copies'
+import { catalogue } from '../../library/recipeLibrary'
+import { useSaved } from '../useSaved'
+
+const dahl = recipeById('dahl')
+const input = saveInput(dahl, newCopy('dahl'), catalogue)
+
+const wrapper =
+  (mocks: readonly MockedResponse[]) =>
+  ({ children }: { children: ReactNode }) =>
+    <MockedProvider mocks={mocks}>{children}</MockedProvider>
+
+const flag = (on: boolean) =>
+  window.history.pushState({}, '', on ? '/?flags=optimistic' : '/')
+
+describe('Feature: Optimistic hearts (A.17)', () => {
+  beforeEach(() => {
+    localStorage.clear()
+    flag(false)
+  })
+
+  it('Scenario: flag off, the heart waits for the server', async () => {
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([savedQuery(), saveMock('dahl')])
+    })
+    await waitFor(() => expect(result.current.loading).toBe(false))
+    act(() => result.current.toggle('dahl', input))
+    expect(result.current.ids.has('dahl')).toBe(false)
+    await waitFor(() => expect(result.current.ids.has('dahl')).toBe(true))
+  })
+
+  it('Scenario: flag on, saving fills the heart at once', async () => {
+    flag(true)
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([savedQuery(), saveMock('dahl')])
+    })
+    await waitFor(() => expect(result.current.loading).toBe(false))
+    act(() => result.current.toggle('dahl', input))
+    expect(result.current.ids.has('dahl')).toBe(true)
+    await waitFor(() => expect(result.current.ids.has('dahl')).toBe(true))
+  })
+
+  it('Scenario: flag on, a failed save takes the heart back and says so', async () => {
+    flag(true)
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([savedQuery(), saveFails()])
+    })
+    await waitFor(() => expect(result.current.loading).toBe(false))
+    act(() => result.current.toggle('dahl', input))
+    expect(result.current.ids.has('dahl')).toBe(true)
+    await waitFor(() => expect(result.current.error).not.toBe(''))
+    expect(result.current.ids.has('dahl')).toBe(false)
+  })
+
+  it('Scenario: flag on, unsaving empties the heart at once', async () => {
+    flag(true)
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([
+        savedQuery([savedRecipe('dahl')]),
+        removeMock('saved-dahl')
+      ])
+    })
+    await waitFor(() => expect(result.current.ids.has('dahl')).toBe(true))
+    act(() => result.current.toggle('dahl', input))
+    expect(result.current.ids.has('dahl')).toBe(false)
+    await waitFor(() => expect(result.current.ids.has('dahl')).toBe(false))
+  })
+
+  it('Scenario: flag on, a failed unsave brings the heart back', async () => {
+    flag(true)
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([
+        savedQuery([savedRecipe('dahl')]),
+        removeMock('saved-dahl', true)
+      ])
+    })
+    await waitFor(() => expect(result.current.ids.has('dahl')).toBe(true))
+    act(() => result.current.toggle('dahl', input))
+    expect(result.current.ids.has('dahl')).toBe(false)
+    await waitFor(() => expect(result.current.error).not.toBe(''))
+    expect(result.current.ids.has('dahl')).toBe(true)
+  })
+
+  it('Scenario: loading is true until the saved recipes arrive', async () => {
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([savedQuery()])
+    })
+    expect(result.current.loading).toBe(true)
+    await waitFor(() => expect(result.current.loading).toBe(false))
+  })
+
+  it('Scenario: signed out, nothing loads', () => {
+    const { result } = renderHook(() => useSaved(false), {
+      wrapper: wrapper([])
+    })
+    expect(result.current.loading).toBe(false)
+  })
+})

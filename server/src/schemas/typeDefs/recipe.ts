@@ -102,6 +102,8 @@ export const recipeTypeDefs = `
   # recipe
   type Query {
     getRecipe(_id: ID!): Recipe!
+    "A.7: your saved recipes whose name or ingredients contain every word of the query"
+    searchRecipes(query: String!, limit: Int): [Recipe!]!
   }
 
   type Mutation {

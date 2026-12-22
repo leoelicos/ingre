@@ -10,6 +10,8 @@ import {
 } from '../utils/explore/exploreSearch'
 import type { RecipeFilter } from '../utils/filters/filters'
 import { recipeMatches } from '../utils/filters/filters'
+import { withDiet } from '../utils/diet/dietFilter'
+import type { Diet } from '../utils/profile/locks'
 import { unlockedRecipes } from '../utils/profile/locks'
 import type { SavedState } from '../utils/saved/useSaved'
 import type { Personal } from '../utils/profile/personal'
@@ -47,7 +49,8 @@ export const computeExploreData = (
   query: string,
   props: ExploreComputeProps,
   filter: RecipeFilter,
-  saved: SavedState | null
+  saved: SavedState | null,
+  diet: Diet = 'none'
 ): {
   source: ExploreSource
   results: ExploreResults
@@ -62,7 +65,7 @@ export const computeExploreData = (
     ),
     savedOnly: props.savedOnly,
     savedIds,
-    personal: props.personal
+    personal: withDiet(props.personal, diet)
   }
   const results = exploreResults(query, source)
   const allowed = unlockedRecipes(

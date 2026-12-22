@@ -1,16 +1,19 @@
 /*
  * Analytics events for the core loop (#222). Local logging only at first (owner's decision):
  * every event is appended to a capped log in localStorage and nothing leaves the device.
- * A remote sink can be added later behind `track` without touching its callers.
+ * D.6 (21 Dec 2026): the owner chose opt-in Postgres event logging. `track` also offers each
+ * event to the remote sink (remote.ts), which sends it only with ?flags=analytics and consent.
  */
 import { readStored, writeStored } from '../storage/storage'
+import { sendRemote } from './remote'
 
 export const EVENT_NAMES = [
   'ingredient_searched',
   'suggestion_shown',
   'ticket_added',
   'mode_switched',
-  'war_room_item_added'
+  'war_room_item_added',
+  'recipe_viewed'
 ] as const
 
 export type EventName = (typeof EVENT_NAMES)[number]
@@ -31,6 +34,8 @@ export interface EventDetails {
   mode_switched: { from: string; to: string }
   /** an item was captured in the war room */
   war_room_item_added: { item: string }
+  /** a recipe was opened with See recipe (A.20) */
+  recipe_viewed: { recipeId: string }
 }
 
 type Value = string | number | boolean
@@ -85,9 +90,13 @@ const store = (events: readonly LoggedEvent[]): void => {
   }
 }
 
-/** Logs one named event on this device. Never throws and never makes a network request. */
+/** Logs one named event on this device, and offers it to the opt-in remote sink. Never throws. */
 export const track = <N extends EventName>(
   name: N,
   props: EventDetails[N]
-): void =>
-  store([...readEvents(), { name, at: new Date().toISOString(), props }])
+): void => {
+  const event: LoggedEvent = { name, at: new Date().toISOString(), props }
+  store([...readEvents(), event])
+  // D.6: also sent to the server only with ?flags=analytics and an explicit opt-in
+  void sendRemote(event)
+}

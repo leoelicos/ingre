@@ -14,6 +14,7 @@ import { EntitlementApi } from './src/datasources/entitlement'
 import { revenueCatSync } from './src/payments/revenuecat'
 import { paddleWebhook } from './src/webhooks/paddle'
 import { revenueCatWebhook } from './src/webhooks/revenuecat'
+import { analyticsEventsHandler } from './src/analytics/route'
 import { limitValidationRules, rateLimit } from './src/limits/limits'
 import { requestLogger } from './src/logging/logger'
 
@@ -58,6 +59,10 @@ export const startApi = async (port: string | number): Promise<void> => {
     json({ limit: '1MB' }),
     revenueCatWebhook(entitlements)
   )
+  // D.6: opt-in analytics events (stores nothing unless ANALYTICS_EVENTS=on)
+  const analyticsEvents = analyticsEventsHandler()
+  app.options('/analytics/events', analyticsEvents.preflight)
+  app.post('/analytics/events', json({ limit: '4kb' }), analyticsEvents)
   app.use(
     '/graphql',
     cors<cors.CorsRequest>({ origin: '*' }),
