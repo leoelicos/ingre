@@ -3,6 +3,8 @@ import IngreCore
 
 private let catalogueIngredients: [CatalogIngredient] = parseIngredients(bundled("ingredients"))
 private let catalogueRecipes: [CatalogRecipe] = parseRecipes(bundled("recipes"))
+/// C.18: the USDA FoodData Central table bundled with IngreCore (shared with A.14, #341)
+private let usdaNutrition = bundledUsdaNutrition()
 private let catalogueNames = Dictionary(uniqueKeysWithValues: catalogueIngredients.map { ($0.id, $0.name) })
 private let catalogueCategories = Dictionary(uniqueKeysWithValues: catalogueIngredients.map { ($0.id, $0.category) })
 
@@ -17,6 +19,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.18: allergen badges on picked recipes, only with the `-IngreBadges YES` flag
+    var badgesOn = false
     /// C.10: local expiry reminders, only with the `expiryalerts` flag
     var expiryAlerts = false
     /// C.8: keep the list and extras on the device, only with the `localstore` flag
@@ -75,6 +79,25 @@ struct PhoneView: View {
                         if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
                     }
                     .frame(minHeight: 44)
+                    if badgesOn {
+                        let line = containsLine(recipeAllergens(
+                            ingredientIds: recipe.lines.filter { $0.quantity > 0 }.map(\.ingredientId),
+                            catalogue: catalogueIngredients
+                        ))
+                        if !line.isEmpty {
+                            Text(line)
+                                .font(.footnote)
+                                .accessibilityIdentifier("allergen-badge")
+                        }
+                    }
+                    if badgesOn, let usda = usdaNutrition, !recipe.lines.isEmpty {
+                        VStack(alignment: .leading, spacing: 2) {
+                            ForEach(nutritionBadgeLines(sumNutrition(copy: recipe, catalogue: catalogueIngredients, table: usda.per100g), names: catalogueNames), id: \.self) { line in
+                                Text(line).font(.footnote)
+                            }
+                        }
+                        .accessibilityIdentifier("nutrition-badge")
+                    }
                     if cookMode {
                         Button("Cook \(recipe.name)") { cooking = recipe }
                             .frame(minHeight: 44)
@@ -214,6 +237,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_BADGES
+private let badgesCompiledIn = true
+#else
+private let badgesCompiledIn = false
+#endif
+
 #if INGRE_EXPIRY_ALERTS
 private let expiryAlertsCompiledIn = true
 #else
@@ -330,6 +359,8 @@ struct IngreApp: App {
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.18: off by default; `-IngreBadges YES` or the INGRE_BADGES condition turns it on
+    private let badgesOn = badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn)
     /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
     private let splitView = splitViewEnabled(
         arguments: ProcessInfo.processInfo.arguments,
@@ -350,7 +381,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
