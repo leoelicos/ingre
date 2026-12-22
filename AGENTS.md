@@ -53,7 +53,7 @@ server/
   e2e.ts            the same API on a fresh in-memory PGlite (npm run start:e2e)
   config/connection.ts   pg Pool from DATABASE_URL (required, no default)
   src/schemas/      typeDefs.ts, resolvers(.ts|/), types.ts
-  src/datasources/  Postgres data access per table (+ entitlement, store); ids are 24-hex public ids
+  src/datasources/  Postgres data access per table; ids are 24-hex public ids
   src/postgres/     SqlClient (pg + PGlite), migrate, the API's db(), backfill from Mongo
   src/utils/        auth, requireUser, ingredientDefaults
   seeds/            npm run seed: demo accounts on a dev database (adds only)

@@ -8,7 +8,7 @@ Backend: Render, https://ingre-backend.onrender.com/graphql. Free tier sleeps; t
 
 Production mode (`APP_MODE === 'production'`) is the only client mode that calls Render. Local dev calls port 3001.
 
-Do not put secrets in the repo. Server env is read at process start (`DATABASE_URL`, JWT secret, Stripe, Paddle, RevenueCat, Firebase).
+Do not put secrets in the repo. Server env is read at process start (`DATABASE_URL`, JWT secret, Firebase; see `server/.env.EXAMPLE`).
 
 ## Server pipeline
 
