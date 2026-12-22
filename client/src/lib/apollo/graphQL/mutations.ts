@@ -1,5 +1,6 @@
 import { gql } from '@apollo/client'
 import type {
+  MealPlanEntry,
   Operation,
   RecipeVariables,
   SavedRecipe,
@@ -108,5 +109,40 @@ export const SAVE_RECIPE: Operation<
         }
       }
     }
+  }
+`
+
+export const ADD_MEAL_PLAN_ENTRY: Operation<
+  { addMealPlanEntry: MealPlanEntry },
+  { day: string; libraryId: string }
+> = gql`
+  mutation AddMealPlanEntry($day: String!, $libraryId: String!) {
+    addMealPlanEntry(day: $day, libraryId: $libraryId) {
+      _id
+      day
+      libraryId
+    }
+  }
+`
+
+export const MOVE_MEAL_PLAN_ENTRY: Operation<
+  { moveMealPlanEntry: MealPlanEntry },
+  { id: string; day: string }
+> = gql`
+  mutation MoveMealPlanEntry($id: ID!, $day: String!) {
+    moveMealPlanEntry(_id: $id, day: $day) {
+      _id
+      day
+      libraryId
+    }
+  }
+`
+
+export const REMOVE_MEAL_PLAN_ENTRY: Operation<
+  { removeMealPlanEntry: boolean },
+  { id: string }
+> = gql`
+  mutation RemoveMealPlanEntry($id: ID!) {
+    removeMealPlanEntry(_id: $id)
   }
 `

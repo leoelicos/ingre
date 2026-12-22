@@ -11,6 +11,14 @@ export class AuthenticationError extends GraphQLError {
   }
 }
 
+/** The input is not valid (a bad date, an empty id). */
+export class ValidationError extends GraphQLError {
+  constructor(message: string) {
+    super(message, { extensions: { code: 'BAD_USER_INPUT' } })
+    this.name = 'ValidationError'
+  }
+}
+
 export class NotFoundError extends GraphQLError {
   constructor(message: string) {
     super(message, { extensions: { code: 'NOT_FOUND' } })

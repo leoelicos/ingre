@@ -4,10 +4,13 @@ import { recipeTypeDefs } from './typeDefs/recipe'
 import { inventoryTypeDefs } from './typeDefs/inventory'
 import { sessionTypeDefs } from './typeDefs/session'
 import { userTypeDefs } from './typeDefs/user'
+import { passkeyTypeDefs } from './typeDefs/passkey'
+import { uploadTypeDefs } from './typeDefs/upload'
+import { mealPlanTypeDefs } from './typeDefs/mealPlan'
 
 /**
  * B.13: the schema is split into modules under ./typeDefs (base, recipe, inventory,
- * session, user), one per area, so new areas can be added as their own module.
+ * session, user, passkey), one per area, so new areas can be added as their own module.
  */
 export const typeDefs = gql(
   [
@@ -15,7 +18,10 @@ export const typeDefs = gql(
     recipeTypeDefs,
     inventoryTypeDefs,
     sessionTypeDefs,
-    userTypeDefs
+    userTypeDefs,
+    passkeyTypeDefs,
+    uploadTypeDefs,
+    mealPlanTypeDefs
   ].join('\n')
 )
 

@@ -1,0 +1,262 @@
+{
+  "_note": "A.14: catalogue ingredient id -> one USDA FoodData Central food, chosen by hand as the closest generic match. Ingredients with no suitable FDC food are listed in unmatched and get no nutrition row.",
+  "matches": {
+    "spaghetti": {
+      "fdcId": 169736
+    },
+    "beef-mince": {
+      "fdcId": 174036
+    },
+    "onion": {
+      "fdcId": 170000
+    },
+    "carrot": {
+      "fdcId": 170393
+    },
+    "celery": {
+      "fdcId": 169988
+    },
+    "garlic": {
+      "fdcId": 169230
+    },
+    "crushed-tomatoes": {
+      "fdcId": 170501
+    },
+    "tomato-paste": {
+      "fdcId": 170459
+    },
+    "olive-oil": {
+      "fdcId": 171413
+    },
+    "parmesan": {
+      "fdcId": 170848
+    },
+    "jasmine-rice": {
+      "fdcId": 168877
+    },
+    "egg": {
+      "fdcId": 171287
+    },
+    "tinned-peas": {
+      "fdcId": 170015
+    },
+    "spring-onion": {
+      "fdcId": 170005
+    },
+    "soy-sauce": {
+      "fdcId": 174277
+    },
+    "sesame-oil": {
+      "fdcId": 171016
+    },
+    "vegetable-oil": {
+      "fdcId": 172336
+    },
+    "chicken-thigh": {
+      "fdcId": 173627
+    },
+    "natural-yoghurt": {
+      "fdcId": 171284
+    },
+    "ground-cumin": {
+      "fdcId": 170923
+    },
+    "chilli-powder": {
+      "fdcId": 171319
+    },
+    "butter": {
+      "fdcId": 173410
+    },
+    "ginger": {
+      "fdcId": 169231
+    },
+    "cream": {
+      "fdcId": 170859
+    },
+    "basmati-rice": {
+      "fdcId": 168877
+    },
+    "tomato": {
+      "fdcId": 170457
+    },
+    "cucumber": {
+      "fdcId": 168409
+    },
+    "red-onion": {
+      "fdcId": 790577
+    },
+    "capsicum": {
+      "fdcId": 170427
+    },
+    "kalamata-olives": {
+      "fdcId": 169094
+    },
+    "feta": {
+      "fdcId": 173420
+    },
+    "dried-oregano": {
+      "fdcId": 171328
+    },
+    "red-wine-vinegar": {
+      "fdcId": 172240
+    },
+    "pork-mince": {
+      "fdcId": 167902
+    },
+    "iceberg-lettuce": {
+      "fdcId": 169248
+    },
+    "water-chestnuts": {
+      "fdcId": 170067
+    },
+    "oyster-sauce": {
+      "fdcId": 174529
+    },
+    "ground-almonds": {
+      "fdcId": 170567
+    },
+    "ground-coriander": {
+      "fdcId": 170922
+    },
+    "ground-turmeric": {
+      "fdcId": 172231
+    },
+    "salt": {
+      "fdcId": 173468
+    },
+    "red-lentils": {
+      "fdcId": 172420
+    },
+    "cumin-seeds": {
+      "fdcId": 170923
+    },
+    "fresh-coriander": {
+      "fdcId": 169997
+    },
+    "green-chilli": {
+      "fdcId": 170497
+    },
+    "potato": {
+      "fdcId": 170032
+    },
+    "cauliflower": {
+      "fdcId": 169986
+    },
+    "chickpeas": {
+      "fdcId": 173800
+    },
+    "coconut-milk": {
+      "fdcId": 170173
+    },
+    "baby-spinach": {
+      "fdcId": 168462
+    },
+    "beef-rump": {
+      "fdcId": 174750
+    },
+    "fish-sauce": {
+      "fdcId": 174531
+    },
+    "white-sugar": {
+      "fdcId": 169655
+    },
+    "black-pepper": {
+      "fdcId": 170931
+    },
+    "lime": {
+      "fdcId": 168155
+    },
+    "lemongrass": {
+      "fdcId": 168573
+    },
+    "red-chilli": {
+      "fdcId": 170106
+    },
+    "rice-vermicelli": {
+      "fdcId": 169742
+    },
+    "fresh-mint": {
+      "fdcId": 173475
+    },
+    "roasted-peanuts": {
+      "fdcId": 173806
+    },
+    "white-vinegar": {
+      "fdcId": 172237
+    },
+    "cooked-prawns": {
+      "fdcId": 175180
+    },
+    "pork-belly": {
+      "fdcId": 167812
+    },
+    "hoisin-sauce": {
+      "fdcId": 172886
+    },
+    "pork-loin-chop": {
+      "fdcId": 168238
+    },
+    "apple": {
+      "fdcId": 171688
+    },
+    "canned-tuna": {
+      "fdcId": 173709
+    },
+    "mushrooms": {
+      "fdcId": 169251
+    },
+    "broccoli": {
+      "fdcId": 170379
+    },
+    "honey": {
+      "fdcId": 169640
+    },
+    "chicken-breast": {
+      "fdcId": 171077
+    },
+    "wraps": {
+      "fdcId": 167535
+    },
+    "corn": {
+      "fdcId": 169998
+    },
+    "avocado": {
+      "fdcId": 171705
+    },
+    "cheddar": {
+      "fdcId": 173414
+    },
+    "bread-rolls": {
+      "fdcId": 172793
+    },
+    "lemon": {
+      "fdcId": 167746
+    },
+    "greek-yoghurt": {
+      "fdcId": 171304
+    },
+    "full-cream-milk": {
+      "fdcId": 171265
+    },
+    "bacon": {
+      "fdcId": 168277
+    },
+    "wholemeal-bread": {
+      "fdcId": 172688
+    },
+    "rolled-oats": {
+      "fdcId": 173904
+    },
+    "blueberries": {
+      "fdcId": 171711
+    }
+  },
+  "unmatched": [
+    "garam-masala",
+    "haloumi",
+    "bean-sprouts",
+    "rice-paper",
+    "salad-mix",
+    "sausages"
+  ]
+}
