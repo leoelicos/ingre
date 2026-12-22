@@ -56556,11 +56556,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of American foods."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Jalapeño Popper - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/jalapeno-popper",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says they are a common dish on appetizer menus in chain restaurants in the United States and are probably a Tex-Mex version of chile relleno. Tex-Mex is hedged and not a label in the file. Cuisine stays American. Score stays 4. Name line added: the lead says the term has been used since around 1972 in Texas. Other names stated by the page added to name_variations. Pass 131 (2026-12-15): Wikidata Q6126666 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6126666 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6126666 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6126666 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 112 (2026-12-14): The lead says they are a common dish on appetizer menus in chain restaurants in the United States and are probably a Tex-Mex version of chile relleno. Tex-Mex is hedged and not a label in the file. Cuisine stays American. Score stays 4. Name line added: the lead says the term has been used since around 1972 in Texas. Other names stated by the page added to name_variations. Pass 131 (2026-12-15): Wikidata Q6126666 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6126666 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6126666 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6126666 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Jalapeño popper, https://en.wikipedia.org/wiki/Jalape%C3%B1o_popper",
+    "authenticity_basis": "Jalapeño Popper - Traditional United States Recipe, https://world.food/recipes/united-states/jalapeno-popper",
     "name_line": "The term has been used since around 1972 in Texas, before the trademark Jalapeño Poppers."
   },
   {
@@ -63652,11 +63664,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Chinese desserts."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Sachima (Manchurian Sweet Egg Pastry Squares) - Traditional China Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/china/sachima",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Chinese cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says the snack originated in Manchuria and is now popular throughout China. Manchuria is not a label. Cuisine stays Chinese. Score stays 4. No name line. Pass 126 (2026-12-15): Opened Wikipedia: Sachima. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3273854 names more than one country of origin, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3273854 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3273854 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3273854 part of or subclass does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Chinese desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Pass 115 (2026-12-15):The lead says the snack originated in Manchuria and is now popular throughout China. Manchuria is not a label. Cuisine stays Chinese. Score stays 4. No name line. Pass 126 (2026-12-15): Opened Wikipedia: Sachima. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3273854 names more than one country of origin, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3273854 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3273854 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3273854 part of or subclass does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 164 (2026-12-15): world.food states Chinese. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sachima, https://en.wikipedia.org/wiki/Sachima"
+    "authenticity_basis": "Sachima (Manchurian Sweet Egg Pastry Squares) - Traditional China Recipe, https://world.food/recipes/china/sachima"
   },
   {
     "id": "sago-pudding",
@@ -66199,11 +66223,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Nakshi Pitha (Bengali Carved Fried Rice Cakes) - Traditional Bangladesh Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/bangladesh/nakshi-pitha",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Bangladeshi cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Nakshi Pitha, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Nakshi Pitha, https://en.wikipedia.org/wiki/Nakshi_Pitha. The dish's own page says it is originally from Bangladesh. Pass 116 (2026-12-15):The lead says it is originally from Bangladesh. Cuisine stays Bangladeshi. Score stays 4. The name line already gives the Bengali meaning and stays. Pass 131 (2026-12-15): Wikidata Q61365592 states no country of origin. Cuisine stays Bangladeshi. Score stays 4. Pass 132 (2026-12-15): Wikidata Q61365592 states no cuisine. Cuisine stays Bangladeshi. Score stays 4. Pass 133 (2026-12-15): Wikidata Q61365592 description does not state one cuisine. Cuisine stays Bangladeshi. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Bangladeshi. Score stays 4. Pass 137 (2026-12-15): Wikidata Q61365592 part of or subclass does not state only Bangladeshi. Cuisine stays Bangladeshi. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Bangladeshi. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Nakshi Pitha, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Nakshi Pitha, https://en.wikipedia.org/wiki/Nakshi_Pitha. The dish's own page says it is originally from Bangladesh. Pass 116 (2026-12-15):The lead says it is originally from Bangladesh. Cuisine stays Bangladeshi. Score stays 4. The name line already gives the Bengali meaning and stays. Pass 131 (2026-12-15): Wikidata Q61365592 states no country of origin. Cuisine stays Bangladeshi. Score stays 4. Pass 132 (2026-12-15): Wikidata Q61365592 states no cuisine. Cuisine stays Bangladeshi. Score stays 4. Pass 133 (2026-12-15): Wikidata Q61365592 description does not state one cuisine. Cuisine stays Bangladeshi. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Bangladeshi. Score stays 4. Pass 137 (2026-12-15): Wikidata Q61365592 part of or subclass does not state only Bangladeshi. Cuisine stays Bangladeshi. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Bangladeshi. Score stays 4. Pass 164 (2026-12-15): world.food states Bangladeshi. Cuisine stays Bangladeshi. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Nakshi Pitha, https://en.wikipedia.org/wiki/Nakshi_Pitha. The dish's own page says it is originally from Bangladesh.",
+    "authenticity_basis": "Nakshi Pitha (Bengali Carved Fried Rice Cakes) - Traditional Bangladesh Recipe, https://world.food/recipes/bangladesh/nakshi-pitha",
     "name_line": "Bengali for designed cake."
   },
   {
@@ -97880,11 +97916,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Greek dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Kreatopita (Greek Meat Pie) - Traditional Greece Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/greece/kreatopita",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Greek cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Meat pie. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Meat pie. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Meat pie. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Meat pie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5367573 states Italian, which was not applied. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5367573 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5367573 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5367573 part of or subclass does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Greek. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Meat pie. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Meat pie. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Meat pie. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Meat pie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5367573 states Italian, which was not applied. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5367573 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5367573 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5367573 part of or subclass does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 164 (2026-12-15): world.food states Greek. Cuisine stays Greek. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Meat pie, https://en.wikipedia.org/wiki/Meat_pie"
+    "authenticity_basis": "Kreatopita (Greek Meat Pie) - Traditional Greece Recipe, https://world.food/recipes/greece/kreatopita"
   },
   {
     "id": "kleftiko",
@@ -97941,11 +97989,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Greek dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Kokoretsi - Traditional Greece Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/greece/kokoretsi",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Greek cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Kokoretsi. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kokoretsi. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kokoretsi. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kokoretsi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q933433 states no country of origin. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q933433 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q933433 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q933433 part of or subclass does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Greek. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Kokoretsi. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kokoretsi. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kokoretsi. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kokoretsi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q933433 states no country of origin. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q933433 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q933433 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q933433 part of or subclass does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 164 (2026-12-15): world.food states Greek. Cuisine stays Greek. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kokoretsi, https://en.wikipedia.org/wiki/Kokoretsi"
+    "authenticity_basis": "Kokoretsi - Traditional Greece Recipe, https://world.food/recipes/greece/kokoretsi"
   },
   {
     "id": "souvla",
@@ -99199,11 +99259,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Hungarian dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Sólet (Hungarian Jewish Bean and Barley Stew) - Traditional Hungary Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/hungary/solet",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Hungarian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Hungarian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sólet, https://en.wikipedia.org/wiki/S%C3%B3let. The dish's own page calls it a traditional Hungarian-Jewish stew. Pass 123 (2026-12-15): Opened Wikipedia: Sólet. The lead was read. Cuisine stays Hungarian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sólet. The lead does not name one origin. Cuisine stays Hungarian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sólet. The rest of the introduction does not name one origin. Cuisine stays Hungarian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sólet. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Hungarian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16948303 states no country of origin. Cuisine stays Hungarian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16948303 states no cuisine. Cuisine stays Hungarian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16948303 description also states Jewish, which was not applied. Cuisine stays Hungarian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Hungarian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Hungarian. Cuisine stays Hungarian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Hungarian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Sólet, https://en.wikipedia.org/wiki/S%C3%B3let. The dish's own page calls it a traditional Hungarian-Jewish stew. Pass 123 (2026-12-15): Opened Wikipedia: Sólet. The lead was read. Cuisine stays Hungarian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sólet. The lead does not name one origin. Cuisine stays Hungarian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sólet. The rest of the introduction does not name one origin. Cuisine stays Hungarian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sólet. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Hungarian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16948303 states no country of origin. Cuisine stays Hungarian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16948303 states no cuisine. Cuisine stays Hungarian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16948303 description also states Jewish, which was not applied. Cuisine stays Hungarian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Hungarian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Hungarian. Cuisine stays Hungarian. Score stays 4. Pass 164 (2026-12-15): world.food states Hungarian. Cuisine stays Hungarian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sólet, https://en.wikipedia.org/wiki/S%C3%B3let. The dish's own page calls it a traditional Hungarian-Jewish stew."
+    "authenticity_basis": "Sólet (Hungarian Jewish Bean and Barley Stew) - Traditional Hungary Recipe, https://world.food/recipes/hungary/solet"
   },
   {
     "id": "soskaleves",
@@ -101725,11 +101797,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Khichdi (Spiced Rice and Lentil Porridge) - Traditional India Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/india/khichdi",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Indian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Khichdi, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Khichdi. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Khichdi. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Khichdi. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2478703 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2478703 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2478703 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2478703 part of or subclass does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Indian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Khichdi, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Khichdi. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Khichdi. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Khichdi. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2478703 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2478703 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2478703 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2478703 part of or subclass does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 164 (2026-12-15): world.food states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Khichdi, https://en.wikipedia.org/wiki/Khichdi",
+    "authenticity_basis": "Khichdi (Spiced Rice and Lentil Porridge) - Traditional India Recipe, https://world.food/recipes/india/khichdi",
     "name_line": "From the Sanskrit khiccā, a dish of rice and legumes."
   },
   {
@@ -105225,11 +105309,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indian sweets and desserts."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Bandar Laddu (Pounded Gram Flour Sweet Balls) - Traditional India Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/india/bandar-laddu",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Indian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Bandar laddu. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bandar laddu. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bandar laddu. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bandar laddu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q29785866 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q29785866 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q29785866 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Indian sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Bandar laddu. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bandar laddu. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bandar laddu. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bandar laddu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q29785866 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q29785866 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q29785866 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 164 (2026-12-15): world.food states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bandar laddu, https://en.wikipedia.org/wiki/Bandar_laddu"
+    "authenticity_basis": "Bandar Laddu (Pounded Gram Flour Sweet Balls) - Traditional India Recipe, https://world.food/recipes/india/bandar-laddu"
   },
   {
     "id": "boorelu",
@@ -117820,11 +117916,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Irish dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Pastie - Traditional Ireland Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/ireland/pastie",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Irish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Irish dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Pastie. The lead was read. Cuisine stays Irish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pastie. The lead does not name one origin. Cuisine stays Irish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pastie. The rest of the introduction does not name one origin. Cuisine stays Irish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pastie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Irish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7143007 states no country of origin. Cuisine stays Irish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7143007 states no cuisine. Cuisine stays Irish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7143007 description does not state one cuisine. Cuisine stays Irish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Irish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7143007 part of or subclass does not state one cuisine. Cuisine stays Irish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Irish. Cuisine stays Irish. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Irish dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Pastie. The lead was read. Cuisine stays Irish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Pastie. The lead does not name one origin. Cuisine stays Irish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Pastie. The rest of the introduction does not name one origin. Cuisine stays Irish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Pastie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Irish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7143007 states no country of origin. Cuisine stays Irish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7143007 states no cuisine. Cuisine stays Irish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7143007 description does not state one cuisine. Cuisine stays Irish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Irish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7143007 part of or subclass does not state one cuisine. Cuisine stays Irish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Irish. Cuisine stays Irish. Score stays 4. Pass 164 (2026-12-15): world.food states Irish. Cuisine stays Irish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Pastie, https://en.wikipedia.org/wiki/Pastie"
+    "authenticity_basis": "Pastie - Traditional Ireland Recipe, https://world.food/recipes/ireland/pastie"
   },
   {
     "id": "potato-bread",
@@ -137599,11 +137707,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Ambuyat (Sago Starch Porridge) - Traditional Malaysia Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/malaysia/ambuyat",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Malaysian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Ambuyat. The lead was read. Cuisine stays Malaysian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ambuyat. The lead does not name one origin. Cuisine stays Malaysian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ambuyat. The rest of the introduction does not name one origin. Cuisine stays Malaysian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ambuyat. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Malaysian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4742021 states no country of origin. Cuisine stays Malaysian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4742021 states no cuisine. Cuisine stays Malaysian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4742021 description does not state one cuisine. Cuisine stays Malaysian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Malaysian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4742021 part of or subclass does not state one cuisine. Cuisine stays Malaysian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Malaysian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Ambuyat. The lead was read. Cuisine stays Malaysian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ambuyat. The lead does not name one origin. Cuisine stays Malaysian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ambuyat. The rest of the introduction does not name one origin. Cuisine stays Malaysian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ambuyat. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Malaysian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4742021 states no country of origin. Cuisine stays Malaysian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4742021 states no cuisine. Cuisine stays Malaysian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4742021 description does not state one cuisine. Cuisine stays Malaysian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Malaysian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4742021 part of or subclass does not state one cuisine. Cuisine stays Malaysian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Malaysian. Score stays 4. Pass 164 (2026-12-15): world.food states Malaysian. Cuisine stays Malaysian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Ambuyat, https://en.wikipedia.org/wiki/Ambuyat"
+    "authenticity_basis": "Ambuyat (Sago Starch Porridge) - Traditional Malaysia Recipe, https://world.food/recipes/malaysia/ambuyat"
   },
   {
     "id": "asam-pedas-fish",
@@ -168265,11 +168385,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Broa castelar on pt Wikipedia."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Broa castelar (Portuguese Sweet Potato and Almond Christmas Cakes) - Traditional Portugal Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/portugal/broa-castelar",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Portuguese cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Portuguese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Broa Castelar. The lead was read. Cuisine stays Portuguese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Broa Castelar. The lead does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Broa Castelar. The rest of the introduction does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Broa Castelar. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Portuguese. Score stays 4. Pass 130 (2026-12-15): Opened pt Wikipedia: Broa Castelar. No tight frame naming one cuisine was applied. Cuisine stays Portuguese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q9667058 states no country of origin. Cuisine stays Portuguese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q9667058 states no cuisine. Cuisine stays Portuguese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q9667058 description does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pt.wikipedia.org does not state one cuisine. Cuisine stays Portuguese. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Portuguese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Broa Castelar. The lead was read. Cuisine stays Portuguese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Broa Castelar. The lead does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Broa Castelar. The rest of the introduction does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Broa Castelar. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Portuguese. Score stays 4. Pass 130 (2026-12-15): Opened pt Wikipedia: Broa Castelar. No tight frame naming one cuisine was applied. Cuisine stays Portuguese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q9667058 states no country of origin. Cuisine stays Portuguese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q9667058 states no cuisine. Cuisine stays Portuguese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q9667058 description does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pt.wikipedia.org does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 164 (2026-12-15): world.food states Portuguese. Cuisine stays Portuguese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Broa Castelar, https://pt.wikipedia.org/wiki/Broa_Castelar"
+    "authenticity_basis": "Broa castelar (Portuguese Sweet Potato and Almond Christmas Cakes) - Traditional Portugal Recipe, https://world.food/recipes/portugal/broa-castelar"
   },
   {
     "id": "broas-de-mel",
@@ -170662,11 +170794,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Caril de frango on pt Wikipedia."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Caril de frango (Portuguese Chicken Curry) - Traditional Portugal Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/portugal/caril-de-frango",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Portuguese cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Portuguese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Caril de frango. The lead was read. Cuisine stays Portuguese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Caril de frango. The lead does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Caril de frango. The rest of the introduction does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Caril de frango. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Portuguese. Score stays 4. Pass 130 (2026-12-15): Opened pt Wikipedia: Caril de frango. No tight frame naming one cuisine was applied. Cuisine stays Portuguese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q9696651 states no country of origin. Cuisine stays Portuguese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q9696651 states no cuisine. Cuisine stays Portuguese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q9696651 description does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Portuguese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q9696651 part of or subclass does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pt.wikipedia.org does not state one cuisine. Cuisine stays Portuguese. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Portuguese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Caril de frango. The lead was read. Cuisine stays Portuguese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Caril de frango. The lead does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Caril de frango. The rest of the introduction does not name one origin. Cuisine stays Portuguese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Caril de frango. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Portuguese. Score stays 4. Pass 130 (2026-12-15): Opened pt Wikipedia: Caril de frango. No tight frame naming one cuisine was applied. Cuisine stays Portuguese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q9696651 states no country of origin. Cuisine stays Portuguese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q9696651 states no cuisine. Cuisine stays Portuguese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q9696651 description does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Portuguese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q9696651 part of or subclass does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pt.wikipedia.org does not state one cuisine. Cuisine stays Portuguese. Score stays 4. Pass 164 (2026-12-15): world.food states Portuguese. Cuisine stays Portuguese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Caril de frango, https://pt.wikipedia.org/wiki/Caril_de_frango"
+    "authenticity_basis": "Caril de frango (Portuguese Chicken Curry) - Traditional Portugal Recipe, https://world.food/recipes/portugal/caril-de-frango"
   },
   {
     "id": "chora-de-bacalhau",
@@ -196465,11 +196609,23 @@
         "verified": true,
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Oysters Bienville (Baked Oysters with Creamy Shrimp and Mushroom Sauce) - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/oysters-bienville",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of casserole dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Oysters Bienville, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Oysters Bienville, https://en.wikipedia.org/wiki/Oysters_Bienville. The dish's own page calls it a traditional dish of New Orleans cuisine. The record said Louisiana Creole; the page places it in New Orleans cuisine (US city convention). Pass 123 (2026-12-15): Opened Wikipedia: Oysters Bienville. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Oysters Bienville. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Oysters Bienville. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16927617 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16927617 cuisine states Louisiana Creole, which was not applied. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16927617 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of casserole dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Oysters Bienville, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Oysters Bienville, https://en.wikipedia.org/wiki/Oysters_Bienville. The dish's own page calls it a traditional dish of New Orleans cuisine. The record said Louisiana Creole; the page places it in New Orleans cuisine (US city convention). Pass 123 (2026-12-15): Opened Wikipedia: Oysters Bienville. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Oysters Bienville. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Oysters Bienville. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16927617 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16927617 cuisine states Louisiana Creole, which was not applied. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16927617 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Oysters Bienville, https://en.wikipedia.org/wiki/Oysters_Bienville. The dish's own page calls it a traditional dish of New Orleans cuisine.",
+    "authenticity_basis": "Oysters Bienville (Baked Oysters with Creamy Shrimp and Mushroom Sauce) - Traditional United States Recipe, https://world.food/recipes/united-states/oysters-bienville",
     "name_line": "Named for Jean-Baptiste Le Moyne de Bienville, French governor of Louisiana and founder of New Orleans."
   },
   {
@@ -197489,11 +197645,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of clam dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "White clam pie - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/white-clam-pie",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of clam dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: White clam pie, https://en.wikipedia.org/wiki/White_clam_pie. The dish's own page says it originated in New Haven, Connecticut. Pass 123 (2026-12-15): Opened Wikipedia: White clam pie. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: White clam pie. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: White clam pie. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: White clam pie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q141717811 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q141717811 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q141717811 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q141717811 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of clam dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: White clam pie, https://en.wikipedia.org/wiki/White_clam_pie. The dish's own page says it originated in New Haven, Connecticut. Pass 123 (2026-12-15): Opened Wikipedia: White clam pie. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: White clam pie. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: White clam pie. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: White clam pie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q141717811 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q141717811 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q141717811 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q141717811 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: White clam pie, https://en.wikipedia.org/wiki/White_clam_pie. The dish's own page says it originated in New Haven, Connecticut."
+    "authenticity_basis": "White clam pie - Traditional United States Recipe, https://world.food/recipes/united-states/white-clam-pie"
   },
   {
     "id": "clam-soup",
@@ -198151,11 +198319,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of crab dishes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Deviled Crab - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/deviled-crab",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of crab dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Deviled crab, https://en.wikipedia.org/wiki/Deviled_crab. The dish's own page says the croquettes originated in Tampa, Florida. Pass 123 (2026-12-15): Opened Wikipedia: Deviled crab. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Deviled crab. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Deviled crab. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Deviled crab. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5267360 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5267360 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5267360 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5267360 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of crab dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Deviled crab, https://en.wikipedia.org/wiki/Deviled_crab. The dish's own page says the croquettes originated in Tampa, Florida. Pass 123 (2026-12-15): Opened Wikipedia: Deviled crab. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Deviled crab. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Deviled crab. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Deviled crab. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5267360 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5267360 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5267360 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5267360 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Deviled crab, https://en.wikipedia.org/wiki/Deviled_crab. The dish's own page says the croquettes originated in Tampa, Florida."
+    "authenticity_basis": "Deviled Crab - Traditional United States Recipe, https://world.food/recipes/united-states/deviled-crab"
   },
   {
     "id": "dressed-crab",
@@ -207086,11 +207266,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of desserts."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Sugar Cream Pie - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/sugar-cream-pie",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Sugar cream pie, https://en.wikipedia.org/wiki/Sugar_cream_pie. The dish's own page says it has been made in Indiana since 1816 (US state convention). Pass 123 (2026-12-15): Opened Wikipedia: Sugar cream pie. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sugar cream pie. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sugar cream pie. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sugar cream pie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q106623618 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q106623618 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q106623618 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q106623618 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Sugar cream pie, https://en.wikipedia.org/wiki/Sugar_cream_pie. The dish's own page says it has been made in Indiana since 1816 (US state convention). Pass 123 (2026-12-15): Opened Wikipedia: Sugar cream pie. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Sugar cream pie. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Sugar cream pie. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Sugar cream pie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q106623618 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q106623618 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q106623618 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q106623618 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sugar cream pie, https://en.wikipedia.org/wiki/Sugar_cream_pie. The dish's own page says it has been made in Indiana since 1816 (US state convention)."
+    "authenticity_basis": "Sugar Cream Pie - Traditional United States Recipe, https://world.food/recipes/united-states/sugar-cream-pie"
   },
   {
     "id": "vlaai",
@@ -242506,11 +242698,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of salads."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Singju (Manipuri Spicy Vegetable and Herb Salad) - Traditional India Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/india/singju",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Indian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Singju, https://en.wikipedia.org/wiki/Singju. The dish's own page calls it a dish from Manipur, India. Pass 123 (2026-12-15): Opened Wikipedia: Singju. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Singju. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Singju. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Singju. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q17090528 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q17090528 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q17090528 description also states Manipuri, which was not applied. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q17090528 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of salads. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Singju, https://en.wikipedia.org/wiki/Singju. The dish's own page calls it a dish from Manipur, India. Pass 123 (2026-12-15): Opened Wikipedia: Singju. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Singju. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Singju. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Singju. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q17090528 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q17090528 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q17090528 description also states Manipuri, which was not applied. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q17090528 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 164 (2026-12-15): world.food states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Singju, https://en.wikipedia.org/wiki/Singju. The dish's own page calls it a dish from Manipur, India."
+    "authenticity_basis": "Singju (Manipuri Spicy Vegetable and Herb Salad) - Traditional India Recipe, https://world.food/recipes/india/singju"
   },
   {
     "id": "skagenrora",
@@ -243325,11 +243529,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of sandwiches."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Chip butty - Traditional United Kingdom Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-kingdom/chip-butty",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is British cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of sandwiches. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chip butty, https://en.wikipedia.org/wiki/Chip_butty. The dish's own page says it originated in fish and chip shops in Britain. Pass 123 (2026-12-15): Opened Wikipedia: Chip butty. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chip butty. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chip butty. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chip butty. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2706698 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2706698 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2706698 description also states French, which was not applied. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2706698 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays British. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of sandwiches. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chip butty, https://en.wikipedia.org/wiki/Chip_butty. The dish's own page says it originated in fish and chip shops in Britain. Pass 123 (2026-12-15): Opened Wikipedia: Chip butty. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chip butty. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chip butty. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chip butty. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2706698 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2706698 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2706698 description also states French, which was not applied. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2706698 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays British. Score stays 4. Pass 164 (2026-12-15): world.food states British. Cuisine stays British. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chip butty, https://en.wikipedia.org/wiki/Chip_butty. The dish's own page says it originated in fish and chip shops in Britain."
+    "authenticity_basis": "Chip butty - Traditional United Kingdom Recipe, https://world.food/recipes/united-kingdom/chip-butty"
   },
   {
     "id": "chlebicek",
@@ -250287,11 +250503,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of snack foods from the Indian subcontinent."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Maddur vada (Crispy Onion and Semolina Patties) - Traditional India Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/india/maddur-vada",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Indian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of snack foods from the Indian subcontinent. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Maddur vada, https://en.wikipedia.org/wiki/Maddur_vada. The dish's own page names Indian as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'snack foods from the Indian subcontinent' is not what the page states; set to Indian from the page. Name line from the etymology on Wikipedia: Maddur vada, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Maddur vada, https://en.wikipedia.org/wiki/Maddur_vada. The dish's own page calls it a savoury snack from South India. Pass 123 (2026-12-15): Opened Wikipedia: Maddur vada. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Maddur vada. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Maddur vada. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6726660 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6726660 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6726660 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6726660 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of snack foods from the Indian subcontinent. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Maddur vada, https://en.wikipedia.org/wiki/Maddur_vada. The dish's own page names Indian as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'snack foods from the Indian subcontinent' is not what the page states; set to Indian from the page. Name line from the etymology on Wikipedia: Maddur vada, opened 2026-12-05. Rechecked 2026-12-05. Wikipedia: Maddur vada, https://en.wikipedia.org/wiki/Maddur_vada. The dish's own page calls it a savoury snack from South India. Pass 123 (2026-12-15): Opened Wikipedia: Maddur vada. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Maddur vada. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Maddur vada. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6726660 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6726660 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6726660 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6726660 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 164 (2026-12-15): world.food states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Maddur vada, https://en.wikipedia.org/wiki/Maddur_vada. The dish's own page calls it a savoury snack from South India.",
+    "authenticity_basis": "Maddur vada (Crispy Onion and Semolina Patties) - Traditional India Recipe, https://world.food/recipes/india/maddur-vada",
     "name_line": "Named after the town of Maddur in the Mandya district of Karnataka."
   },
   {
@@ -262983,11 +263211,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Manoomin porridge (Wild Rice Porridge) - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/manoomin-porridge",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from opened category Category:Rice dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Manoomin porridge, https://en.wikipedia.org/wiki/Manoomin_porridge. The dish's own page places it in Minnesotan cuisine (US state convention). Pass 123 (2026-12-15): Opened Wikipedia: Manoomin porridge. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Manoomin porridge. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Manoomin porridge. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Manoomin porridge. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q135921169 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q135921169 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q135921169 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q135921169 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion from opened category Category:Rice dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Manoomin porridge, https://en.wikipedia.org/wiki/Manoomin_porridge. The dish's own page places it in Minnesotan cuisine (US state convention). Pass 123 (2026-12-15): Opened Wikipedia: Manoomin porridge. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Manoomin porridge. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Manoomin porridge. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Manoomin porridge. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q135921169 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q135921169 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q135921169 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q135921169 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Manoomin porridge, https://en.wikipedia.org/wiki/Manoomin_porridge. The dish's own page places it in Minnesotan cuisine (US state convention)."
+    "authenticity_basis": "Manoomin porridge (Wild Rice Porridge) - Traditional United States Recipe, https://world.food/recipes/united-states/manoomin-porridge"
   },
   {
     "id": "mombar",
