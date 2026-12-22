@@ -23,13 +23,22 @@ for (const design of ['a', 'b', 'c'] as const) {
       await page.goto(`/war-room?design=${design}`)
       await page.evaluate(() => localStorage.clear())
       await page.reload()
+      /* /war-room is a lazy route since #419: reload can finish before the page has mounted */
+      await expect(field(page)).toBeVisible()
     })
 
     test('"ba" then one tap adds Banana; the field keeps focus', async ({
       page
     }) => {
-      await page.keyboard.press('/')
-      await expect(field(page)).toBeFocused()
+      /* the "/" shortcut is a listener the lazy page adds once mounted; retry until it answers */
+      await expect(async () => {
+        /* once focused, "/" would be typed into the field, so only press while it is not */
+        if (
+          !(await field(page).evaluate((el) => el === document.activeElement))
+        )
+          await page.keyboard.press('/')
+        await expect(field(page)).toBeFocused({ timeout: 1_000 })
+      }).toPass()
       await page.keyboard.type('ba')
       const first = wall(page).locator('[data-tile]').first()
       await expect(first).toHaveAccessibleName('Add banana')
@@ -102,7 +111,9 @@ for (const design of ['a', 'b', 'c'] as const) {
           reducedMotion: 'reduce'
         })
         await page.locator('[data-tile-id="banana"]').first().click()
-        await page.waitForTimeout(700)
+        await expect(
+          page.locator('[data-tile-id="banana"]').first()
+        ).toHaveAccessibleName('Add banana, 1 on list')
         const results = await new AxeBuilder({ page }).withTags(WCAG).analyze()
         expect(
           results.violations.map((v) => ({
