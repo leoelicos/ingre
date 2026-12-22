@@ -323,10 +323,14 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Unblocked. Animation acceptable.
 
 **Acceptance criteria:**
-- [ ] Health endpoint returns 200.
-- [ ] Loading animation / progress shown during cold start.
-- [ ] README documents free-tier cold-start behaviour.
-- [ ] Health test passes.
+- [x] Health endpoint returns 200. *(`GET /health` on the Express API, `server/src/health.ts`, wired in `server/api.ts`.)*
+- [x] Loading animation / progress shown during cold start. *(Behind the `coldstart` flag: a status message with a spinner when any GraphQL request has waited more than 3 s. Off by default.)*
+- [x] README documents free-tier cold-start behaviour. *("Free-tier cold starts (B.1)" under Hosting.)*
+- [x] Health test passes. *(`server/src/health.test.ts`.)*
+
+**Implementation notes (B.1):** No always-on server: the locked decision accepts cold starts with a
+loading state. Client tracking lives in `client/src/utils/coldStart/coldStart.ts` (an Apollo link
+counts requests in flight) and `client/src/components/ColdStartNotice.tsx`. No migration.
 
 ## B.2 Redis Caching Layer
 **Status:** Optional. Skip for MVP or use free Upstash.
@@ -631,11 +635,30 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 - [ ] User confirms ingredients.
 - [ ] OCR wrapper tests pass.
 
+**Implementation notes (C.6 PR, iOS):**
+- Behind a native flag, off by default (`-IngreOCR YES` or the `INGRE_OCR` condition): a "Scan a photo for ingredients" section above Extra.
+- The photo is chosen from the photo library with `PhotosPicker`, which needs no photo library permission and no camera. The camera is not used, so no camera permission is requested.
+- `OCRScanner` runs Apple's Vision `VNRecognizeTextRequest` on the device. No model download, no server, no paid API.
+- `IngreCore` turns recognised lines into suggestions (`ocrIngredientSuggestions`: strips amounts, units and notes, maps to a catalogue name when the line contains one) and adds confirmed names to Extra without duplicates (`ocrConfirmedExtras`). Tested by `OCRTests`.
+- The suggestions appear as toggles, all on at first, under "Please confirm." Nothing is added to Extra until "Add confirmed to Extra" is pressed. Typing in Extra stays available.
+- `OCRVisionTests` (hosted unit tests, simulator) reads the fixture `ios/IngreTests/Fixtures/ocr-ingredients.png`. `OCRUITests` covers the flag off and the entry with the flag.
+- No app extension target added.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
+
 ## C.7 Barcode Scanning for Packaged Goods
 **Acceptance criteria:**
 - [ ] AVFoundation scan + Open Food Facts lookup returns name.
 - [ ] Lookup client tests with mock pass.
 - [ ] Adds to inventory after confirm.
+
+**Implementation notes (C.7 PR, iOS):**
+- Behind a native flag, off by default (`-IngreBarcode YES` or the `INGRE_BARCODE` condition): a "Barcode lookup" section above Extra.
+- A barcode can be typed (manual fallback) or scanned with the camera. "Scan with camera" first shows an in-app question ("Allow camera" / "Not now"); only after agreeing does iOS ask for camera permission (`NSCameraUsageDescription` added). The scanner uses AVFoundation metadata output for EAN-8, EAN-13 and UPC-E.
+- `IngreCore` has the lookup client: validates 8, 12, 13 or 14 digit codes, calls the free Open Food Facts v2 API (`fields=product_name,brands`), and returns found, not found, invalid or failed. The network is behind a `BarcodeFetcher` protocol, so `BarcodeTests` uses a stub and no network.
+- The found name (and brand) is shown with "Please confirm." and added to Extra only after "Add to Extra"; "Don't add" discards it.
+- `BarcodeUITests` covers the flag off, the camera question, and the invalid-barcode message (no network).
+- No app extension target added.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
 
 ## C.8 Offline-First Local Store
 **Acceptance criteria:**

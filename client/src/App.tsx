@@ -6,6 +6,8 @@ import {
   InMemoryCache,
   createHttpLink
 } from '@apollo/client'
+import { ColdStartNotice } from './components/ColdStartNotice'
+import { coldStartLink } from './utils/coldStart/coldStart'
 import { setContext } from '@apollo/client/link/context'
 import {
   Navigate,
@@ -103,7 +105,8 @@ const authLink = setContext(withAuthHeaders)
 
 const uri = graphqlEndpoint(APP_MODE, GRAPHQL_URL_OVERRIDE)
 const httpLink = createHttpLink({ uri })
-const link = authLink.concat(httpLink)
+// B.1: the cold-start notice counts requests through this link
+const link = authLink.concat(coldStartLink).concat(httpLink)
 const cache = new InMemoryCache()
 const client = new ApolloClient({ link, cache })
 
@@ -288,6 +291,7 @@ export const Ingre: FC = () => {
                   </FirstRun>
                   <VoiceCommands />
                   <BottomNav />
+                  <ColdStartNotice />
                   <AnalyticsConsent />
                   <SiteAnalytics mode={APP_MODE} />
                 </GuestsProvider>

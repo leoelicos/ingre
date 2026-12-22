@@ -42,6 +42,7 @@ targets:
       # C.1: iPad supports every orientation (required for multitasking)
       INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
       INFOPLIST_KEY_NSSupportsLiveActivities: YES
+      INFOPLIST_KEY_NSCameraUsageDescription: The camera is used only to scan a barcode, after you agree.
   # C.3 + C.4: Live Activity and Home/Lock Screen list widget extension
   IngreWidgets:
     type: app-extension
@@ -73,6 +74,8 @@ targets:
     platform: iOS
     sources:
       - IngreTests
+      - path: IngreTests/Fixtures
+        buildPhase: resources
       - path: Ingre.storekit
         buildPhase: resources
     dependencies:

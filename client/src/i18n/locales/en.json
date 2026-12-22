@@ -722,6 +722,9 @@
     "next": "Next",
     "pageSize": "Rows per page"
   },
+  "coldStart": {
+    "waking": "Waking up the server. The first request after it has been idle can take about a minute."
+  },
   "voiceCommands": {
     "title": "Voice commands",
     "help": "Try “add milk”, “search pasta” or “go to profile”.",
