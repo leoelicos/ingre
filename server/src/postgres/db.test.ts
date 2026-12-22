@@ -21,13 +21,13 @@ describe('assertMigrated', () => {
   it('refuses an empty or behind schema, and passes a migrated one', async () => {
     const { db: client, close } = createTestDb()
     await expect(assertMigrated(client)).rejects.toThrow(
-      'Pending migrations: 0001_init.sql, 0002_firebase_uid.sql, 0003_cutover.sql, 0004_inventory_items.sql, 0007_uploads.sql (run npm run pg -- migrate)'
+      'Pending migrations: 0001_init.sql, 0002_firebase_uid.sql, 0003_cutover.sql, 0004_inventory_items.sql, 0007_uploads.sql, 0009_saved_recipes_recipe_idx.sql (run npm run pg -- migrate)'
     )
     const [first] = listMigrations()
     if (!first) throw new Error('no migrations')
     await migrate(client, [first])
     await expect(assertMigrated(client)).rejects.toThrow(
-      'Pending migrations: 0002_firebase_uid.sql, 0003_cutover.sql, 0004_inventory_items.sql, 0007_uploads.sql'
+      'Pending migrations: 0002_firebase_uid.sql, 0003_cutover.sql, 0004_inventory_items.sql, 0007_uploads.sql, 0009_saved_recipes_recipe_idx.sql'
     )
     await migrate(client, listMigrations())
     await expect(assertMigrated(client)).resolves.toBeUndefined()
