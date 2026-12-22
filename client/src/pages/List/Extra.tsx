@@ -9,7 +9,9 @@ import {
   chipFilterOn,
   chipMatches
 } from '../../utils/filters/filters'
+import { PhotoScanPanel } from '../../components/PhotoScan/PhotoScanPanel'
 import { Sheet } from '../../components/Sheet'
+import { useFlag } from '../../utils/flags/useFlag'
 import { ChipGroups } from './Chips'
 import { EXTRA_SCOPE, extraAmount } from './chipText'
 import {
@@ -45,6 +47,7 @@ export const ExtraBody: FC<{ state: IngredientsState }> = ({ state }) => {
   const t = useT()
   const { list } = state
   const { panel } = usePanel()
+  const photoScan = useFlag('photoscan')
   const [filterOpen, setFilterOpen] = useState(false)
   const [filter, setFilter] = useState<ChipFilter>(NO_CHIP_FILTER)
   const shown = list.extraChips.filter((chip) => chipMatches(chip, filter))
@@ -85,6 +88,7 @@ export const ExtraBody: FC<{ state: IngredientsState }> = ({ state }) => {
         groups={groupChips(shown)}
         view={chipView(state, EXTRA_SCOPE, panel, extraAmount)}
       />
+      {photoScan && <PhotoScanPanel onAdd={state.add} />}
       <section
         aria-labelledby={ADD_HEADING_ID}
         className="flex flex-col gap-2"
