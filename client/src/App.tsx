@@ -15,20 +15,28 @@ import {
   useLocation
 } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
+import AnalyticsConsent from './components/AnalyticsConsent/AnalyticsConsent'
 import { Header } from './components/Header'
 import { VoiceCommands } from './components/VoiceCommands'
+import { useServerFlags } from './utils/flags/useServerFlags'
+
 import { BottomNav } from './components/BottomNav/BottomNav'
+import { SeasonalBanner } from './components/SeasonalBanner/SeasonalBanner'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { Login } from './pages/Admin/Login'
+import { OwnerAnalytics } from './pages/Admin/OwnerAnalytics'
 import { NoMatch } from './pages/Admin/NoMatch'
 import { Signup } from './pages/Admin/Signup'
 import { Success } from './pages/Admin/Success'
 import Upgrade from './pages/Admin/Upgrade'
 import GlobalCheckout from './pages/Checkout/GlobalCheckout'
 import { ListPage } from './pages/List/ListPage'
+import { CookPage } from './pages/Cook/CookPage'
 import { WarRoom } from './pages/WarRoom/WarRoom'
 import { DemoPage } from './pages/Demo/DemoPage'
 import { IdeasPage } from './pages/Ideas/IdeasPage'
+import { HelpPage } from './pages/Help/HelpPage'
+import { useFlag } from './utils/flags/useFlag'
 import { ProfilePage } from './pages/Profile/ProfilePage'
 import { FirstRun } from './pages/Welcome/FirstRun'
 import { Setup } from './pages/Welcome/Setup'
@@ -64,6 +72,11 @@ export function graphqlEndpoint(mode: string, override: string): string {
   return 'http://localhost:3001/graphql'
 }
 
+/** B.15: loads the server's feature flags once, inside ApolloProvider. */
+const ServerFlags = () => {
+  useServerFlags()
+  return null
+}
 /**
  * The Authorization header: the Firebase ID token when someone is signed in to Firebase,
  * else the legacy JWT (TRANSITION, Firebase Auth: until every session is a Firebase one).
@@ -124,10 +137,12 @@ export const SiteAnalytics: FC<{ mode: string }> = ({ mode }) =>
  */
 export const Ingre: FC = () => {
   const [locale] = useLocale()
+  const help = useFlag('help')
   changeTitle(translate('list.title'))
   return (
     <LocaleBoundary locale={locale}>
       <ApolloProvider client={client}>
+        <ServerFlags />
         <Router>
           <AuthProvider>
             <StoreProvider>
@@ -136,6 +151,8 @@ export const Ingre: FC = () => {
                   <FirstRun>
                     <SkipLink />
                     <Header />
+                    {/* D.18: seasonal banner, only with the seasonal flag and an active campaign. */}
+                    <SeasonalBanner />
                     <Routes>
                       <Route
                         path="/setup"
@@ -152,6 +169,10 @@ export const Ingre: FC = () => {
                             <WarRoom />
                           </PageMain>
                         }
+                      />
+                      <Route
+                        path="/cook/:id"
+                        element={<CookPage />}
                       />
                       <Route
                         path="/demo"
@@ -176,6 +197,10 @@ export const Ingre: FC = () => {
                       <Route
                         path="/tapoff"
                         element={<WorkspaceRedirect />}
+                      />
+                      <Route
+                        path="/owner"
+                        element={<OwnerAnalytics />}
                       />
                       {/* admin */}
                       <Route
@@ -238,6 +263,19 @@ export const Ingre: FC = () => {
                           </Suspense>
                         }
                       />
+                      {/* D.14: /help only with the help flag; otherwise the usual not-found page. */}
+                      <Route
+                        path="/help"
+                        element={
+                          help ? (
+                            <HelpPage />
+                          ) : (
+                            <PageMain>
+                              <NoMatch />
+                            </PageMain>
+                          )
+                        }
+                      />
                       <Route
                         path="*"
                         element={
@@ -250,6 +288,7 @@ export const Ingre: FC = () => {
                   </FirstRun>
                   <VoiceCommands />
                   <BottomNav />
+                  <AnalyticsConsent />
                   <SiteAnalytics mode={APP_MODE} />
                 </GuestsProvider>
               </ExploreProvider>
