@@ -31,9 +31,11 @@ describe('App', () => {
     await userEvent
       .setup()
       .click(screen.getByRole('link', { name: 'War room' }))
-    expect(screen.getByRole('main')).toContainElement(
-      screen.getByRole('heading', { level: 1, name: 'War room' })
-    )
+    const heading = await screen.findByRole('heading', {
+      level: 1,
+      name: 'War room'
+    })
+    expect(screen.getByRole('main')).toContainElement(heading)
     expect(
       screen.getByRole('searchbox', { name: 'Search, type or paste a list' })
     ).toBeInTheDocument()
@@ -139,10 +141,10 @@ describe('App first run (#211)', () => {
     expect(screen.queryByRole('searchbox')).not.toBeInTheDocument()
   })
 
-  it('/setup shows the three questions again for a return visit', () => {
+  it('/setup shows the three questions again for a return visit', async () => {
     returning()
     openAt('/setup')
-    expect(screen.getByText('Step 1 of 3')).toBeInTheDocument()
+    expect(await screen.findByText('Step 1 of 3')).toBeInTheDocument()
     expect(screen.getByRole('banner')).toBeInTheDocument()
   })
 })
@@ -154,6 +156,7 @@ describe('App skip link (#131)', () => {
     const user = userEvent.setup()
     window.history.pushState({}, '', '/login')
     render(<Ingre />)
+    await screen.findByRole('heading', { name: /log in/i })
     await user.tab()
     const link = screen.getByRole('link', { name: 'Skip to content' })
     expect(link).toHaveFocus()
@@ -240,5 +243,39 @@ describe('dish routes', () => {
     expect(
       await screen.findByRole('heading', { level: 1, name: 'Biryani' })
     ).toBeInTheDocument()
+  })
+})
+
+describe('lazy route code-splitting', () => {
+  beforeEach(() => {
+    localStorage.clear()
+    returning()
+  })
+
+  it.each([
+    '/cook/dahl?flags=cookmode',
+    '/demo',
+    '/ideas',
+    '/import?flags=recipeimport',
+    '/household?flags=household',
+    '/admin/brand-health?flags=brandhealth',
+    '/owner?flags=analytics',
+    '/signup',
+    '/help?flags=help'
+  ])('loads %s lazily inside Suspense', async (path) => {
+    openAt(path)
+    await waitFor(() => {
+      const headings = screen.queryAllByRole('heading')
+      const mains = screen.queryAllByRole('main')
+      expect(headings.length + mains.length).toBeGreaterThan(0)
+    })
+  })
+
+  it('loads flagged shell widgets lazily when enabled', async () => {
+    openAt('/?flags=credits,voicecommands')
+    expect(
+      await screen.findByRole('button', { name: 'Voice commands' })
+    ).toBeInTheDocument()
+    expect(await screen.findByRole('contentinfo')).toBeInTheDocument()
   })
 })

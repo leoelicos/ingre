@@ -1,8 +1,7 @@
 import { translate, useT } from '../../i18n'
 import type { FC } from 'react'
-import { useCallback, useState } from 'react'
+import { lazy, Suspense, useCallback, useState } from 'react'
 import { Group, Input, Label, NumberField } from 'react-aria-components'
-import { NutritionPanel } from '../../components/NutritionPanel'
 import { SaveButton } from '../../components/SaveButton'
 import type { LibraryIngredient, LibraryRecipe } from '../../types/library'
 import type { CopyLine, RecipeCopy } from '../../utils/balance/copies'
@@ -30,10 +29,20 @@ import { ChipAllergens, SourceFields, sourceMeasure } from './ChipDetails'
 import { chipChevronId, rowScope, sourceFieldId } from './chipText'
 import { MeasurementCheck } from './MeasurementAudit'
 import { PlusArea, PlusButton } from './PlusArea'
-import { ServingScaler } from './ServingScaler'
-import { Substitutes } from './Substitutes'
 import { Method, Notes, ROW_HEADING } from './RecipeRows'
 import { useFocusAfterRender, usePanel } from './usePanel'
+
+const NutritionPanel = lazy(() =>
+  import('../../components/NutritionPanel').then((mod) => ({
+    default: mod.NutritionPanel
+  }))
+)
+const ServingScaler = lazy(() =>
+  import('./ServingScaler').then((mod) => ({ default: mod.ServingScaler }))
+)
+const Substitutes = lazy(() =>
+  import('./Substitutes').then((mod) => ({ default: mod.Substitutes }))
+)
 
 /** The notes under the method (#182): allergens of the ingredients used; F6 dropped staples. */
 export const recipeNotes = (lines: readonly CopyLine[]): string[] =>
@@ -118,10 +127,12 @@ export const OriginalDetails: FC<{
         title={title}
       />
       {nutritionOn && (
-        <NutritionPanel
-          recipe={recipe}
-          items={items}
-        />
+        <Suspense fallback={null}>
+          <NutritionPanel
+            recipe={recipe}
+            items={items}
+          />
+        </Suspense>
       )}
       <Method recipe={recipe} />
       <Notes notes={recipeNotes(lines)} />
@@ -220,15 +231,17 @@ const CopyChips: FC<{ entry: CopyEntry; list: ChipsState; chips: Chip[] }> = ({
         />
         <ChipAllergens chip={chip} />
         {substitutions && (
-          <Substitutes
-            id={chip.id}
-            name={chip.name}
-            onAccept={(item) => {
-              /* the swap is the two edits a person could make by hand: remove, then add at 1 */
-              list.setAmount(entry.recipe.id, chip.id, 0)
-              if (!has(item.id)) list.setAmount(entry.recipe.id, item.id, 1)
-            }}
-          />
+          <Suspense fallback={null}>
+            <Substitutes
+              id={chip.id}
+              name={chip.name}
+              onAccept={(item) => {
+                /* the swap is the two edits a person could make by hand: remove, then add at 1 */
+                list.setAmount(entry.recipe.id, chip.id, 0)
+                if (!has(item.id)) list.setAmount(entry.recipe.id, item.id, 1)
+              }}
+            />
+          </Suspense>
         )}
       </>
     )
@@ -292,10 +305,12 @@ export const CopyDetails: FC<{
         onChange={(portions) => list.setPortions(entry.recipe.id, portions)}
       />
       {scaler && (
-        <ServingScaler
-          lines={entry.lines}
-          portions={entry.copy.portions}
-        />
+        <Suspense fallback={null}>
+          <ServingScaler
+            lines={entry.lines}
+            portions={entry.copy.portions}
+          />
+        </Suspense>
       )}
       <CopyChips
         entry={entry}

@@ -55,6 +55,7 @@ export const TilePicture: FC<{ tile: Tile; size: number }> = ({
       aria-hidden="true"
       width={size}
       height={size}
+      loading="lazy"
       decoding="async"
       draggable={false}
       onError={() => setFailed(true)}

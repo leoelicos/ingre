@@ -1,6 +1,6 @@
 import { useT } from '../../i18n'
 import type { FC } from 'react'
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useAuthContext } from '../../utils/auth/AuthContext'
 import { changeTitle } from '../../utils/changeTitle'
@@ -11,9 +11,7 @@ import { usePersonal } from '../../utils/profile/personal'
 import { useSaved } from '../../utils/saved/useSaved'
 import type { ExploreProps } from './Explore'
 import { ExploreSheet, savedIdsOf } from './Explore'
-import { ExpiryPantry } from './ExpiryPantry'
 import { ExtraSheet } from './Extra'
-import { MealPlanner } from './MealPlanner'
 import type { FabMode } from './Fab'
 import { Fab, useFabMode } from './Fab'
 import { INGREDIENTS_ID, Ingredients, useIngredients } from './Ingredients'
@@ -22,6 +20,13 @@ import { useTabArrival } from './tabArrival'
 import { ScrollToTop } from './ScrollToTop'
 import { Bra } from '../../components/Bra'
 import { PageMain } from '../../components/SkipLink'
+
+const ExpiryPantry = lazy(() =>
+  import('./ExpiryPantry').then((mod) => ({ default: mod.ExpiryPantry }))
+)
+const MealPlanner = lazy(() =>
+  import('./MealPlanner').then((mod) => ({ default: mod.MealPlanner }))
+)
 
 /** "?saved=1" from the Saved account link or old Saved links: Explore's Saved filter (#181). */
 export const savedParam = (params: URLSearchParams): boolean =>
@@ -117,8 +122,16 @@ export const ListPage: FC = () => {
           />
           <Ingredients state={ingredients} />
         </div>
-        {expiry && <ExpiryPantry />}
-        {planner && <MealPlanner loggedIn={loggedIn} />}
+        {expiry && (
+          <Suspense fallback={null}>
+            <ExpiryPantry />
+          </Suspense>
+        )}
+        {planner && (
+          <Suspense fallback={null}>
+            <MealPlanner loggedIn={loggedIn} />
+          </Suspense>
+        )}
         <p
           role="status"
           className="sr-only"

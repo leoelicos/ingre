@@ -23,8 +23,9 @@ describe('switching the app to Japanese', () => {
   it('relabels the open page, the header, the tabs and the title, and sets <html lang>', async () => {
     const user = userEvent.setup()
     openAt('/profile')
+    const ja = await screen.findByRole('radio', { name: '日本語' })
     expect(document.title).toBe('Profile')
-    await user.click(screen.getByRole('radio', { name: '日本語' }))
+    await user.click(ja)
 
     expect(document.documentElement.lang).toBe('ja')
     expect(localStorage.getItem(LOCALE_KEY)).toBe('ja')
@@ -44,7 +45,7 @@ describe('switching the app to Japanese', () => {
   it('then every screen opens in Japanese, labels resolved at render time', async () => {
     const user = userEvent.setup()
     openAt('/profile')
-    await user.click(screen.getByRole('radio', { name: '日本語' }))
+    await user.click(await screen.findByRole('radio', { name: '日本語' }))
     await user.click(screen.getByRole('link', { name: 'さがす' }))
     expect(document.title).toBe('買い物リスト')
     expect(
@@ -56,11 +57,13 @@ describe('switching the app to Japanese', () => {
     ).toBeTruthy()
   })
 
-  it('starts in the saved language on the next visit', () => {
+  it('starts in the saved language on the next visit', async () => {
     act(() => setLocale('ja'))
     openAt('/login')
+    expect(
+      await screen.findByRole('link', { name: '新規登録' })
+    ).toBeInTheDocument()
     expect(document.title).toBe('ログイン')
-    expect(screen.getByRole('link', { name: '新規登録' })).toBeInTheDocument()
   })
 })
 

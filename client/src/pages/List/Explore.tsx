@@ -1,6 +1,6 @@
 import { useT } from '../../i18n'
 import type { FC, ReactNode } from 'react'
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { capitaliseFirst } from '../../utils/capitaliseFirst'
 import { Button, ToggleButton } from '../../lib/aria'
 import { AllergenTags } from '../../components/AllergenTags'
@@ -50,7 +50,6 @@ import type { IngredientsState } from './Ingredients'
 import { noSavedHint } from './recipeFilter'
 import { filterOptions, recipeFilterCount } from './Recipes'
 import type { RowControls } from './RecipeRows'
-import { RecipeCards } from './RecipeCards'
 import { RecipeRows } from './RecipeRows'
 import { OriginalDetails } from './RowDetails'
 import { computeExploreData } from '../../hooks/useExploreResults'
@@ -64,6 +63,10 @@ import {
   UseToggle,
   UsingBar
 } from './Suggestions'
+
+const RecipeCards = lazy(() =>
+  import('./RecipeCards').then((mod) => ({ default: mod.RecipeCards }))
+)
 
 export const EXPLORE_ID = 'explore'
 
@@ -276,11 +279,13 @@ const RecipeGroup: FC<{
     <div>
       <h3 className={GROUP_HEADING}>{title}</h3>
       {cards ? (
-        <RecipeCards
-          recipes={recipes}
-          pickedIds={controls.pickedIds}
-          onTogglePicked={controls.onTogglePicked}
-        />
+        <Suspense fallback={null}>
+          <RecipeCards
+            recipes={recipes}
+            pickedIds={controls.pickedIds}
+            onTogglePicked={controls.onTogglePicked}
+          />
+        </Suspense>
       ) : (
         <RecipeRows
           rows={recipes.map((recipe) => ({

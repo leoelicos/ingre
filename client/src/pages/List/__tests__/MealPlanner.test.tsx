@@ -299,14 +299,14 @@ describe('Feature: the planner is behind the planner flag (A.13)', () => {
     window.history.pushState({}, '', '/')
   })
 
-  it('Scenario: the list page shows it only with the flag on', () => {
+  it('Scenario: the list page shows it only with the flag on', async () => {
     const first = renderList()
     expect(screen.queryByRole('region', { name: 'Meal planner' })).toBeNull()
     first.unmount()
     window.history.pushState({}, '', '/?flags=planner')
     renderList()
     expect(
-      screen.getByRole('region', { name: 'Meal planner' })
+      await screen.findByRole('region', { name: 'Meal planner' })
     ).toBeInTheDocument()
   })
 })
