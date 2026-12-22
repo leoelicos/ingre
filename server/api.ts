@@ -14,6 +14,9 @@ import { EntitlementApi } from './src/datasources/entitlement'
 import { revenueCatSync } from './src/payments/revenuecat'
 import { paddleWebhook } from './src/webhooks/paddle'
 import { revenueCatWebhook } from './src/webhooks/revenuecat'
+import { health } from './src/health'
+import { analyticsEventsHandler } from './src/analytics/route'
+import { limitValidationRules, rateLimit } from './src/limits/limits'
 import { requestLogger } from './src/logging/logger'
 
 /**
@@ -27,9 +30,18 @@ export const startApi = async (port: string | number): Promise<void> => {
   const app = express()
   // B.7: one JSON log line per request, with a requestId, when JSON_LOGS=on
   app.use(requestLogger())
-  const server = new ApolloServer<MyContext>({ typeDefs, resolvers })
+  // B.8: 100 requests per minute per IP, 429 above that, when RATE_LIMIT=on
+  app.use(rateLimit())
+  // B.8: GraphQL depth limit 10 when RATE_LIMIT=on
+  const server = new ApolloServer<MyContext>({
+    typeDefs,
+    resolvers,
+    validationRules: limitValidationRules()
+  })
   await server.start()
   // #314: App Store and Google Play subscription notices (verified with each store)
+  // B.1: liveness check for the host and for uptime pings
+  app.get('/health', health)
   const store = new StoreApi()
   app.post('/store/google/rtdn', json(), googleRtdn(store, new UserApi()))
   app.post(
@@ -50,6 +62,10 @@ export const startApi = async (port: string | number): Promise<void> => {
     json({ limit: '1MB' }),
     revenueCatWebhook(entitlements)
   )
+  // D.6: opt-in analytics events (stores nothing unless ANALYTICS_EVENTS=on)
+  const analyticsEvents = analyticsEventsHandler()
+  app.options('/analytics/events', analyticsEvents.preflight)
+  app.post('/analytics/events', json({ limit: '4kb' }), analyticsEvents)
   app.use(
     '/graphql',
     cors<cors.CorsRequest>({ origin: '*' }),
