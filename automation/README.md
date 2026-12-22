@@ -80,6 +80,4 @@ Every test also fails if the page makes any request that leaves localhost
 2. Find things by role and accessible name (`getByRole`), as a screen reader would.
 3. Need an account? `signUp(page, newAccount())`. The database is empty at the start
    of each run, so make new accounts rather than relying on earlier tests.
-4. Need Paddle or RevenueCat to behave differently? Add a `page.route` in
-   `tests/paddle.ts` (see `checkout-localization.spec.ts`).
-5. Run `npm test` (it also runs `prettier --check` and `tsc`).
+4. Run `npm test` (it also runs `prettier --check` and `tsc`).

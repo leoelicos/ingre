@@ -59,7 +59,7 @@ export default defineConfig({
     },
     {
       name: 'client',
-      /* --mode test: Paddle + RevenueCat sandbox placeholders from client/.env.test */
+      /* --mode test: test defaults from client/.env.test */
       command: `npm --prefix ../client run -s start -- --mode test --port ${ports.client} --strictPort`,
       url: urls.client,
       reuseExistingServer: false,

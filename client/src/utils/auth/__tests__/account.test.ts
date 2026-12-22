@@ -1,7 +1,7 @@
 import { signedInUser, userOfToken } from '../account'
 import { logIn, testToken } from '../../../test/providers'
 
-/* Paddle + RevenueCat: the signed-in user, for Paddle's custom data. */
+/* Reading the signed-in user from the stored auth token. */
 
 const tokenWith = (data: unknown): string =>
   `e30.${Buffer.from(JSON.stringify({ exp: 1, data })).toString(

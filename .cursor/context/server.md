@@ -6,7 +6,7 @@ Port `process.env.PORT` or 3001. `listen` runs only after the Postgres pool conn
 
 Schema: `src/schemas/typeDefs.ts`, `resolvers.ts`, and `resolvers/{recipe,session,user}/`. Context: `src/context.ts`. Shared types: `src/schemas/types.ts`. Errors: `src/errors.ts`.
 
-Datasources: user, recipe, ingredient, category, stripe (`src/datasources/`). Models: User, Recipe, Ingredient, Category.
+Datasources: user, recipe, ingredient, category, and feature tables (`src/datasources/`).
 
 GraphQL inputs are non-null. Resolvers return typed errors or null, not `undefined`. Recipe save helpers live beside `saveRecipe.ts`. `updateRecipe` was removed.
 

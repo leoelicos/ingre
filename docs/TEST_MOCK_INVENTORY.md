@@ -13,9 +13,6 @@ What replaced them:
 | `changeTitle`                                        | the real function; assert `document.title`                                                                                                    |
 | child components and icons                           | the real components (Font Awesome loaded with `addFontAwesome`)                                                                               |
 | `useSearch`'s library search, `Search` loading state | an optional search argument; `SearchView` takes the search state as props                                                                     |
-| `@paddle/paddle-js` (Paddle + RevenueCat)            | the real `initializePaddle`, finding a stand-in `window.PaddleBillingV1`; the checkout page takes the loader as an optional prop              |
-| `@revenuecat/purchases-js` (Paddle + RevenueCat)     | an injected SDK loader; the real SDK only for what needs no network (refusing a secret key)                                                   |
-| server Paddle SDK (Paddle + RevenueCat)              | the real SDK verifying webhooks signed with Paddle's scheme in the test                                                                       |
 | server `signToken`                                   | the real function with a test `JWT_SECRET`; tests verify the token                                                                            |
 
 `jest.spyOn` on `console` is still used to observe or force an error path; database error paths use a wrapped `SqlClient` (an injected seam) instead.

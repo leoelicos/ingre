@@ -39,9 +39,7 @@ const allowFirebaseLiveAuth = (): boolean =>
 /**
  * Every test: any request that leaves localhost fails the test (fonts are
  * self-hosted, #176; no analytics in dev, #177). The real-Firebase smoke
- * (E2E_FIREBASE_LIVE=1) also allows Firebase Auth hosts. Paddle.js and the
- * Paddle and RevenueCat APIs are routed per page in checkout-localization.spec.ts;
- * page routes win over this fixture.
+ * (E2E_FIREBASE_LIVE=1) also allows Firebase Auth hosts.
  */
 export const test = base.extend<{
   outsideRequests: string[]
