@@ -18,6 +18,7 @@ export const createMigratedTestDb = async () => {
 }
 
 const TABLES = [
+  'inventory_items',
   'saved_recipes',
   'recipe_ingredients',
   'tickets',

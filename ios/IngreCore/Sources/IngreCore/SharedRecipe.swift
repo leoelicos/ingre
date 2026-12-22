@@ -44,6 +44,14 @@ public struct SharedRecipeQueue: Codable, Equatable, Sendable {
         urls.removeAll { $0 == url }
     }
 
+    private enum CodingKeys: String, CodingKey { case urls }
+
+    /// Decoding goes through init(urls:), so invalid or repeated entries are dropped.
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.init(urls: try container.decodeIfPresent([String].self, forKey: .urls) ?? [])
+    }
+
     /// Missing or unreadable data gives an empty queue.
     public static func decode(_ data: Data?) -> SharedRecipeQueue {
         guard let data, let queue = try? JSONDecoder().decode(SharedRecipeQueue.self, from: data) else {

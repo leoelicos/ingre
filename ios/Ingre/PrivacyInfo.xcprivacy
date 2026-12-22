@@ -6,8 +6,8 @@
 	  What the iOS app does today: reads the bundled catalogue and keeps the list in memory.
 	  Plans (#314, behind the tiers flag) sign in with email and password and send App Store
 	  transactions to the Ingre server, so email and purchase history are collected, linked
-	  to the account, for app functionality only. No analytics and no tracking. Shared recipe import (C.5)
-	  keeps its queue in the app's UserDefaults (reason CA92.1).
+	  to the account, for app functionality only. No analytics and no tracking. Siri and Shortcuts items (C.9)
+	  wait in the app's UserDefaults (reason CA92.1). Shared recipe import (C.5) keeps its queue in the app's UserDefaults too.
 	  Update this file whenever that changes (see docs/MOBILE.md).
 	-->
 	<key>NSPrivacyTracking</key>
@@ -43,7 +43,7 @@
 	</array>
 	<key>NSPrivacyAccessedAPITypes</key>
 	<array>
-		<!-- C.5: the queue of shared recipe URLs is kept in the app's UserDefaults -->
+		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults; C.5: so does the queue of shared recipe URLs -->
 		<dict>
 			<key>NSPrivacyAccessedAPIType</key>
 			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
