@@ -615,9 +615,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.5 Shared Component & Icon Library
 **Acceptance criteria:**
-- [ ] SVG icon set used on web.
-- [ ] SF Symbols or exported equivalents on iOS.
-- [ ] Component tests pass.
+- [x] SVG icon set used on web. *(Already true: Font Awesome Free draws inline SVG, and the brand egg is an .svg file. `client/src/lib/icon/__tests__/iconSvg.test.tsx` now checks it for every `IngreIcon` export; 18 tests pass.)*
+- [x] SF Symbols or exported equivalents on iOS. *(Leo, 21 Dec 2026: SF Symbols allowed on iOS. `ios/IngreCore/Sources/IngreCore/Icons.swift` maps all 16 web icons to SF Symbols (SF Symbols 4 / iOS 16 or earlier); `IngreIconView` draws them behind `-IngreIcons YES`, off by default. Mapping in `docs/ICONS.md`. The egg and cookie stand-ins are a proposal; see the PR.)*
+- [x] Component tests pass. *(Web: `iconSvg.test.tsx` and `iconMapping.test.ts` (doc, web icons and `Icons.swift` agree); client suite 100% coverage. iOS: `IconsTests.swift` in IngreCore, run by `native.yml` CI.)*
+
+*Implementation note (D.5): see the open questions in the PR.*
 
 ## D.6 Unified Analytics & Attribution
 **Acceptance criteria:**
