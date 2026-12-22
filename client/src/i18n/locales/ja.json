@@ -157,6 +157,11 @@
     "removeQuestion": "{{source}}から{{name}}を削除しますか？",
     "amountSeparator": "、"
   },
+  "substitutes": {
+    "title": "代用品",
+    "use": "{{name}}の代わりに{{substitute}}を使う",
+    "none": "この材料の代用品は登録されていません。"
+  },
   "plus": {
     "add": "材料を追加",
     "addTo": "{{recipe}}に材料を追加",
@@ -643,5 +648,28 @@
     "notCounted": "{{lines}}種類中{{counted}}種類の材料で計算しています。計算に含まれない材料：{{items}}",
     "separator": "、",
     "disclaimer": "USDA FoodData Central によるおおよその値"
+  },
+  "dish": {
+    "indexTitle": "料理",
+    "indexIntro": "伝統料理の記録です。買い物リストではありません。",
+    "search": "料理を探す",
+    "searchPlaceholder": "名前",
+    "cuisine": "料理の系統",
+    "category": "分類",
+    "allCuisines": "すべての系統",
+    "allCategories": "すべての分類",
+    "empty": "当てはまる料理はありません。",
+    "more": "さらに表示",
+    "back": "料理の一覧",
+    "otherNames": "ほかの名前",
+    "siblings": "同じ一族の料理",
+    "sources": "出典",
+    "attest5": "この料理の伝統にある資料が、その名前を記しています。",
+    "attest4": "開いた参考資料が、この料理と一つの系統を記しています。その伝統の資料は、まだ開いていません。",
+    "attest3": "その料理自身のページを開きました。一つの系統は記されていません。",
+    "missing": "この料理は閲覧ページにありません。",
+    "loading": "料理を読み込んでいます。",
+    "loadFailed": "料理の一覧を読み込めませんでした。",
+    "count": "{{count}}件"
   }
 }
