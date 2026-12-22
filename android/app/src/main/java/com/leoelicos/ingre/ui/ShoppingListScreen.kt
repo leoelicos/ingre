@@ -45,8 +45,7 @@ fun ShoppingListScreen() {
                 .padding(24.dp),
             contentAlignment = Alignment.Center
         ) {
-            Text("Nothing on your list yet.
-Add ingredients from Explore.", fontSize = 16.sp)
+            Text("Nothing on your list yet.\nAdd ingredients from Explore.", fontSize = 16.sp)
         }
         return
     }

@@ -43,8 +43,7 @@ fun HomeScreen(onOpenRecipe: (String) -> Unit) {
             contentAlignment = Alignment.Center
         ) {
             Text(
-                "No saved recipes yet.
-Sign in is optional. Tap recipes in Explore to save them.",
+                "No saved recipes yet.\nSign in is optional. Tap recipes in Explore to save them.",
                 fontSize = 16.sp
             )
         }
