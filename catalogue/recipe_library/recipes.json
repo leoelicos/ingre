@@ -956609,11 +956609,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Kotlety (Russian Meat Patties) - Traditional Russia Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/russia/kotlety",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Russian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine russe. Pass 123 (2026-12-15): Opened Wikipedia: Kotlety. The lead was read. Cuisine stays Russian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kotlety. The lead does not name one origin. Cuisine stays Russian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kotlety. The rest of the introduction does not name one origin. Cuisine stays Russian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kotlety. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Russian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Kotlety. No tight frame naming one cuisine was applied. Cuisine stays Russian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q251265 states Danish, which was not applied. Cuisine stays Russian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q251265 states no cuisine. Cuisine stays Russian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q251265 description does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Russian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q251265 fr description does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q251265 part of or subclass does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Russian. Cuisine stays Russian. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine russe. Pass 123 (2026-12-15): Opened Wikipedia: Kotlety. The lead was read. Cuisine stays Russian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kotlety. The lead does not name one origin. Cuisine stays Russian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kotlety. The rest of the introduction does not name one origin. Cuisine stays Russian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kotlety. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Russian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Kotlety. No tight frame naming one cuisine was applied. Cuisine stays Russian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q251265 states Danish, which was not applied. Cuisine stays Russian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q251265 states no cuisine. Cuisine stays Russian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q251265 description does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Russian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q251265 fr description does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q251265 part of or subclass does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state only Russian. Cuisine stays Russian. Score stays 4. Pass 164 (2026-12-15): world.food states Russian. Cuisine stays Russian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kotlety, https://fr.wikipedia.org/wiki/Kotlety"
+    "authenticity_basis": "Kotlety (Russian Meat Patties) - Traditional Russia Recipe, https://world.food/recipes/russia/kotlety"
   },
   {
     "id": "rastegai",
@@ -963742,11 +963754,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Papas con Cuero - Traditional Ecuador Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/ecuador/papas-con-cuero",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Ecuadorian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Ecuador. Pass 123 (2026-12-15): Opened Wikipedia: Papas con cuero. The lead was read. Cuisine stays Ecuadorian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Papas con cuero. The lead does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Papas con cuero. The rest of the introduction does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Papas con cuero. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Papas con cuero. No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q18170657 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q18170657 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q18170657 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Ecuador. Pass 123 (2026-12-15): Opened Wikipedia: Papas con cuero. The lead was read. Cuisine stays Ecuadorian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Papas con cuero. The lead does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Papas con cuero. The rest of the introduction does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Papas con cuero. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Papas con cuero. No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q18170657 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q18170657 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q18170657 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 164 (2026-12-15): world.food states Ecuadorian. Cuisine stays Ecuadorian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Papas con cuero, https://es.wikipedia.org/wiki/Papas_con_cuero"
+    "authenticity_basis": "Papas con Cuero - Traditional Ecuador Recipe, https://world.food/recipes/ecuador/papas-con-cuero"
   },
   {
     "id": "chapo-comida",
@@ -963984,11 +964008,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Bollo de Pescado - Traditional Ecuador Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/ecuador/bollo-de-pescado",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Ecuadorian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Ecuador. Pass 123 (2026-12-15): Opened Wikipedia: Bollo de pescado. The lead was read. Cuisine stays Ecuadorian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bollo de pescado. The lead does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bollo de pescado. The rest of the introduction does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bollo de pescado. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Bollo de pescado. No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q56701807 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q56701807 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q56701807 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q56701807 es description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Ecuador. Pass 123 (2026-12-15): Opened Wikipedia: Bollo de pescado. The lead was read. Cuisine stays Ecuadorian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bollo de pescado. The lead does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bollo de pescado. The rest of the introduction does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bollo de pescado. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Bollo de pescado. No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q56701807 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q56701807 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q56701807 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q56701807 es description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 164 (2026-12-15): world.food states Ecuadorian. Cuisine stays Ecuadorian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bollo de pescado, https://es.wikipedia.org/wiki/Bollo_de_pescado"
+    "authenticity_basis": "Bollo de Pescado - Traditional Ecuador Recipe, https://world.food/recipes/ecuador/bollo-de-pescado"
   },
   {
     "id": "tigrillo-platillo",
@@ -964704,11 +964740,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Chucula (Spiced Plantain Pudding) - Traditional Ecuador Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/ecuador/chucula",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Ecuadorian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Ecuador. Pass 123 (2026-12-15): Opened Wikipedia: Chucula. The lead was read. Cuisine stays Ecuadorian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chucula. The lead does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chucula. The rest of the introduction does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chucula. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Chucula. No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q116872153 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q116872153 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q116872153 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de Ecuador. Pass 123 (2026-12-15): Opened Wikipedia: Chucula. The lead was read. Cuisine stays Ecuadorian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chucula. The lead does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chucula. The rest of the introduction does not name one origin. Cuisine stays Ecuadorian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chucula. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Chucula. No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q116872153 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q116872153 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q116872153 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 164 (2026-12-15): world.food states Ecuadorian. Cuisine stays Ecuadorian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chucula, https://es.wikipedia.org/wiki/Chucula"
+    "authenticity_basis": "Chucula (Spiced Plantain Pudding) - Traditional Ecuador Recipe, https://world.food/recipes/ecuador/chucula"
   },
   {
     "id": "pan-de-cadeate",
@@ -981532,11 +981580,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Moskole (Highland Potato Flatbreads) - Traditional Poland Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/poland/moskole",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Polish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from pl.wikipedia category Potrawy. Pass 123 (2026-12-15): Opened Wikipedia: Moskole. The lead was read. Cuisine stays Polish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Moskole. The lead does not name one origin. Cuisine stays Polish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Moskole. The rest of the introduction does not name one origin. Cuisine stays Polish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Moskole. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Polish. Score stays 4. Pass 130 (2026-12-15): Opened pl Wikipedia: Moskole. No tight frame naming one cuisine was applied. Cuisine stays Polish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q11785734 states no country of origin. Cuisine stays Polish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q11785734 states no cuisine. Cuisine stays Polish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q11785734 description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q11785734 part of or subclass does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pl.wikipedia.org does not state one cuisine. Cuisine stays Polish. Score stays 4.",
+    "source_notes": "Bare expansion from pl.wikipedia category Potrawy. Pass 123 (2026-12-15): Opened Wikipedia: Moskole. The lead was read. Cuisine stays Polish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Moskole. The lead does not name one origin. Cuisine stays Polish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Moskole. The rest of the introduction does not name one origin. Cuisine stays Polish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Moskole. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Polish. Score stays 4. Pass 130 (2026-12-15): Opened pl Wikipedia: Moskole. No tight frame naming one cuisine was applied. Cuisine stays Polish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q11785734 states no country of origin. Cuisine stays Polish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q11785734 states no cuisine. Cuisine stays Polish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q11785734 description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q11785734 part of or subclass does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pl.wikipedia.org does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 164 (2026-12-15): world.food states Polish. Cuisine stays Polish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Moskole, https://pl.wikipedia.org/wiki/Moskole"
+    "authenticity_basis": "Moskole (Highland Potato Flatbreads) - Traditional Poland Recipe, https://world.food/recipes/poland/moskole"
   },
   {
     "id": "ha-uski",
@@ -982192,11 +982252,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Placki Ziemniaczane (Polish Potato Pancakes) - Traditional Poland Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/poland/placki-ziemniaczane",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Polish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from pl.wikipedia category Potrawy. Pass 123 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The lead was read. Cuisine stays Polish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The lead does not name one origin. Cuisine stays Polish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The rest of the introduction does not name one origin. Cuisine stays Polish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Polish. Score stays 4. Pass 130 (2026-12-15): Opened pl Wikipedia: Placki ziemniaczane. No tight frame naming one cuisine was applied. Cuisine stays Polish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q152981 states no country of origin. Cuisine stays Polish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q152981 names more than one cuisine, which was not applied. Cuisine stays Polish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q152981 description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Polish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q152981 pl description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q152981 part of or subclass does not state only Polish. Cuisine stays Polish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pl.wikipedia.org does not state one cuisine. Cuisine stays Polish. Score stays 4.",
+    "source_notes": "Bare expansion from pl.wikipedia category Potrawy. Pass 123 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The lead was read. Cuisine stays Polish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The lead does not name one origin. Cuisine stays Polish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The rest of the introduction does not name one origin. Cuisine stays Polish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Placki ziemniaczane. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Polish. Score stays 4. Pass 130 (2026-12-15): Opened pl Wikipedia: Placki ziemniaczane. No tight frame naming one cuisine was applied. Cuisine stays Polish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q152981 states no country of origin. Cuisine stays Polish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q152981 names more than one cuisine, which was not applied. Cuisine stays Polish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q152981 description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Polish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q152981 pl description does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q152981 part of or subclass does not state only Polish. Cuisine stays Polish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pl.wikipedia.org does not state one cuisine. Cuisine stays Polish. Score stays 4. Pass 164 (2026-12-15): world.food states Polish. Cuisine stays Polish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Placki ziemniaczane, https://pl.wikipedia.org/wiki/Placki_ziemniaczane"
+    "authenticity_basis": "Placki Ziemniaczane (Polish Potato Pancakes) - Traditional Poland Recipe, https://world.food/recipes/poland/placki-ziemniaczane"
   },
   {
     "id": "herbstmilch",
@@ -993428,11 +993500,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Suksessterte (Norwegian Almond Cake with Custard Buttercream) - Traditional Norway Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/norway/suksessterte",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Norwegian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from no.wikipedia category Norsk mat. Pass 123 (2026-12-15): Opened Wikipedia: Suksessterte. The lead was read. Cuisine stays Norwegian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Suksessterte. The lead does not name one origin. Cuisine stays Norwegian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Suksessterte. The rest of the introduction does not name one origin. Cuisine stays Norwegian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Suksessterte. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Norwegian. Score stays 4. Pass 130 (2026-12-15): Opened no Wikipedia: Suksessterte. No tight frame naming one cuisine was applied. Cuisine stays Norwegian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q113292966 states no country of origin. Cuisine stays Norwegian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q113292966 states no cuisine. Cuisine stays Norwegian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q113292966 description does not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q113292966 no description does not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q113292966 part of or subclass does not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on no.wikipedia.org does not state one cuisine. Cuisine stays Norwegian. Score stays 4.",
+    "source_notes": "Bare expansion from no.wikipedia category Norsk mat. Pass 123 (2026-12-15): Opened Wikipedia: Suksessterte. The lead was read. Cuisine stays Norwegian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Suksessterte. The lead does not name one origin. Cuisine stays Norwegian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Suksessterte. The rest of the introduction does not name one origin. Cuisine stays Norwegian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Suksessterte. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Norwegian. Score stays 4. Pass 130 (2026-12-15): Opened no Wikipedia: Suksessterte. No tight frame naming one cuisine was applied. Cuisine stays Norwegian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q113292966 states no country of origin. Cuisine stays Norwegian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q113292966 states no cuisine. Cuisine stays Norwegian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q113292966 description does not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q113292966 no description does not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q113292966 part of or subclass does not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on no.wikipedia.org does not state one cuisine. Cuisine stays Norwegian. Score stays 4. Pass 164 (2026-12-15): world.food states Norwegian. Cuisine stays Norwegian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Suksessterte, https://no.wikipedia.org/wiki/Suksessterte"
+    "authenticity_basis": "Suksessterte (Norwegian Almond Cake with Custard Buttercream) - Traditional Norway Recipe, https://world.food/recipes/norway/suksessterte"
   },
   {
     "id": "betasuppe",
@@ -994060,11 +994144,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Hernekeitto (Finnish Pea Soup) - Traditional Finland Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/finland/hernekeitto",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Finnish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from fi.wikipedia category Suomalainen keittiö. Pass 123 (2026-12-15): Opened Wikipedia: Hernekeitto. The lead was read. Cuisine stays Finnish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Hernekeitto. The lead does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Hernekeitto. The rest of the introduction does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Hernekeitto. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Finnish. Score stays 4. Pass 130 (2026-12-15): Opened fi Wikipedia: Hernekeitto. No tight frame naming one cuisine was applied. Cuisine stays Finnish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q367225 states no country of origin. Cuisine stays Finnish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q367225 states no cuisine. Cuisine stays Finnish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q367225 description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Finnish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q367225 fi description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q367225 part of or subclass does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fi.wikipedia.org does not state one cuisine. Cuisine stays Finnish. Score stays 4.",
+    "source_notes": "Bare expansion from fi.wikipedia category Suomalainen keittiö. Pass 123 (2026-12-15): Opened Wikipedia: Hernekeitto. The lead was read. Cuisine stays Finnish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Hernekeitto. The lead does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Hernekeitto. The rest of the introduction does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Hernekeitto. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Finnish. Score stays 4. Pass 130 (2026-12-15): Opened fi Wikipedia: Hernekeitto. No tight frame naming one cuisine was applied. Cuisine stays Finnish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q367225 states no country of origin. Cuisine stays Finnish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q367225 states no cuisine. Cuisine stays Finnish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q367225 description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Finnish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q367225 fi description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q367225 part of or subclass does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fi.wikipedia.org does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 164 (2026-12-15): world.food states Finnish. Cuisine stays Finnish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Hernekeitto, https://fi.wikipedia.org/wiki/Hernekeitto"
+    "authenticity_basis": "Hernekeitto (Finnish Pea Soup) - Traditional Finland Recipe, https://world.food/recipes/finland/hernekeitto"
   },
   {
     "id": "karkkari",
@@ -994450,11 +994546,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Makaronilaatikko (Finnish Macaroni Casserole) - Traditional Finland Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/finland/makaronilaatikko",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Finnish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from fi.wikipedia category Suomalainen keittiö. Pass 123 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The lead was read. Cuisine stays Finnish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The lead does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The rest of the introduction does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Finnish. Score stays 4. Pass 130 (2026-12-15): Opened fi Wikipedia: Makaronilaatikko. No tight frame naming one cuisine was applied. Cuisine stays Finnish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2495505 states no country of origin. Cuisine stays Finnish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2495505 states no cuisine. Cuisine stays Finnish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2495505 description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2495505 fi description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2495505 part of or subclass does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fi.wikipedia.org does not state one cuisine. Cuisine stays Finnish. Score stays 4.",
+    "source_notes": "Bare expansion from fi.wikipedia category Suomalainen keittiö. Pass 123 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The lead was read. Cuisine stays Finnish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The lead does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The rest of the introduction does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Makaronilaatikko. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Finnish. Score stays 4. Pass 130 (2026-12-15): Opened fi Wikipedia: Makaronilaatikko. No tight frame naming one cuisine was applied. Cuisine stays Finnish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2495505 states no country of origin. Cuisine stays Finnish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2495505 states no cuisine. Cuisine stays Finnish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2495505 description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2495505 fi description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2495505 part of or subclass does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fi.wikipedia.org does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 164 (2026-12-15): world.food states Finnish. Cuisine stays Finnish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Makaronilaatikko, https://fi.wikipedia.org/wiki/Makaronilaatikko"
+    "authenticity_basis": "Makaronilaatikko (Finnish Macaroni Casserole) - Traditional Finland Recipe, https://world.food/recipes/finland/makaronilaatikko"
   },
   {
     "id": "limppu",
