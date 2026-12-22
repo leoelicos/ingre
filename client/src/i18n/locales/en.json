@@ -752,5 +752,10 @@
     "csv": "Download CSV",
     "copied": "List copied",
     "copyFailed": "Couldn’t copy the list"
+  },
+  "cookWith": {
+    "title": "Cook with what you have",
+    "uses_one": "Uses {{count}} of your {{total}} ingredients",
+    "uses_other": "Uses {{count}} of your {{total}} ingredients"
   }
 }

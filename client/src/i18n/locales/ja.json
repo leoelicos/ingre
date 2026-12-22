@@ -735,5 +735,9 @@
     "csv": "CSVをダウンロード",
     "copied": "リストをコピーしました",
     "copyFailed": "リストをコピーできませんでした"
+  },
+  "cookWith": {
+    "title": "あるもので作る",
+    "uses_other": "{{total}}種類のうち{{count}}種類を使います"
   }
 }

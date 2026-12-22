@@ -257,9 +257,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.19 Personalized Recommendations from Inventory + History
 **Acceptance criteria:**
-- [ ] “Cook with what you have” sorted by match count against inventory.
-- [ ] Scoring function tests pass.
-- [ ] Deterministic for fixtures.
+- [x] “Cook with what you have” sorted by match count against inventory.
+- [x] Scoring function tests pass.
+- [x] Deterministic for fixtures.
+
+**Implementation notes (PR `feat/a19-cook-with-what-you-have`):**
+- Already partly covered: the ingredient-first suggestions (#204) rank recipes by most selected ingredients used, then fewest missing, then name. A.19 extends that rather than adding a parallel recommender.
+- `utils/suggest/cookWith.ts`: `matchCount` (how many of a recipe's ingredients are in the inventory) and `cookWithWhatYouHave`, which calls the existing `suggest`, so the order is deterministic.
+- Behind the `cookwith` flag (`?flags=cookwith`), Explore's Suggestions section is titled "Cook with what you have", and each suggested recipe says "Uses N of your M ingredients". With the flag off nothing changes.
+- The "inventory" is the ingredients selected in Explore ("being cooked with"). There is no separate inventory on main (B.12 is an open PR).
+- The page still shows up to three suggestions (`MAX_SUGGESTIONS`).
 
 ## A.20 Owner Analytics Dashboard + Continuous Calibration Loop
 **Status:** Unblocked. Simple Postgres/Supabase queries.
