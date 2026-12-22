@@ -1,9 +1,7 @@
 // C.8: offline-first local store. The saved copy of the list and extras; SwiftData storage is in the app.
 import Foundation
 
-extension Line: Codable {}
-extension StoredRecipe: Codable {}
-extension ListMemory: Codable {}
+// Line, StoredRecipe and ListMemory declare Codable in Phone.swift, where Swift can synthesise it.
 
 /// What the app keeps on the device between launches.
 public struct LocalSnapshot: Codable, Equatable, Sendable {
