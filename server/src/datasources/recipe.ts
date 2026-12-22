@@ -87,16 +87,16 @@ export const selectRecipes = async (
       ? {}
       : { instructions: recipe.instructions }),
     ingredients: (linesByRecipe.get(recipe.id) ?? []).map((line) => ({
-        _id: `${recipe.public_id}:${line.position}`,
-        name: line.name,
-        quantity: line.quantity,
-        measure: line.measure,
-        category:
-          line.category_id === null || line.category_name === null
-            ? GENERIC
-            : { _id: line.category_id, name: line.category_name },
-        ingredientId: catalogueIdOf(line.key)
-      }))
+      _id: `${recipe.public_id}:${line.position}`,
+      name: line.name,
+      quantity: line.quantity,
+      measure: line.measure,
+      category:
+        line.category_id === null || line.category_name === null
+          ? GENERIC
+          : { _id: line.category_id, name: line.category_name },
+      ingredientId: catalogueIdOf(line.key)
+    }))
   }))
 }
 

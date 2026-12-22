@@ -1,6 +1,9 @@
 import { poolConfigOf } from '../../config/connection'
 import { CategoryApi, MAX_CATEGORIES_LIST } from '../datasources/category'
-import { HouseholdApi, MAX_HOUSEHOLD_ITEMS_LIST } from '../datasources/household'
+import {
+  HouseholdApi,
+  MAX_HOUSEHOLD_ITEMS_LIST
+} from '../datasources/household'
 import { IngredientApi } from '../datasources/ingredient'
 import { InventoryApi, MAX_INVENTORY_LIST } from '../datasources/inventory'
 import { MealPlanApi, MAX_MEAL_PLAN_ENTRIES } from '../datasources/mealPlan'
@@ -43,7 +46,9 @@ describe('query efficiency and N+1 elimination', () => {
     const recipeApi = new RecipeApi(sql())
     const userApi = new UserApi(sql())
 
-    const cat = await categoryApi.findOrCreateCategory({ categoryName: 'Produce' })
+    const cat = await categoryApi.findOrCreateCategory({
+      categoryName: 'Produce'
+    })
     const ing = await ingredientApi.createIngredient({
       name: 'Carrot',
       quantity: 2,
@@ -80,7 +85,9 @@ describe('query efficiency and N+1 elimination', () => {
   it('RecipeApi.createRecipe batches recipe_ingredients into a single INSERT', async () => {
     const categoryApi = new CategoryApi(sql())
     const ingredientApi = new IngredientApi(sql())
-    const cat = await categoryApi.findOrCreateCategory({ categoryName: 'Pantry' })
+    const cat = await categoryApi.findOrCreateCategory({
+      categoryName: 'Pantry'
+    })
     const lines = await Promise.all(
       ['Flour', 'Sugar', 'Salt', 'Butter', 'Milk'].map((name, i) =>
         ingredientApi.createIngredient({
@@ -171,10 +178,34 @@ describe('query efficiency and N+1 elimination', () => {
       categoryApi: { findOrCreateCategory },
       ingredientApi: { createIngredient },
       ingredients: [
-        { name: 'Onion', quantity: 1, measure: 'unit', category: 'Produce', ingredientId: 'onion' },
-        { name: 'Garlic', quantity: 2, measure: 'unit', category: 'Produce', ingredientId: 'garlic' },
-        { name: 'Salt', quantity: 1, measure: 'tsp', category: 'Pantry', ingredientId: 'salt' },
-        { name: 'Carrot', quantity: 3, measure: 'unit', category: 'Produce', ingredientId: 'carrot' }
+        {
+          name: 'Onion',
+          quantity: 1,
+          measure: 'unit',
+          category: 'Produce',
+          ingredientId: 'onion'
+        },
+        {
+          name: 'Garlic',
+          quantity: 2,
+          measure: 'unit',
+          category: 'Produce',
+          ingredientId: 'garlic'
+        },
+        {
+          name: 'Salt',
+          quantity: 1,
+          measure: 'tsp',
+          category: 'Pantry',
+          ingredientId: 'salt'
+        },
+        {
+          name: 'Carrot',
+          quantity: 3,
+          measure: 'unit',
+          category: 'Produce',
+          ingredientId: 'carrot'
+        }
       ]
     })
 

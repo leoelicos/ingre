@@ -120,7 +120,7 @@ describe('0015 query performance indexes', () => {
 
       expect(
         await plan(
-          'select id from analytics_events where occurred_at >= now() - interval \'7 days\''
+          "select id from analytics_events where occurred_at >= now() - interval '7 days'"
         )
       ).toContain('analytics_events_occurred_at_idx')
     } finally {
