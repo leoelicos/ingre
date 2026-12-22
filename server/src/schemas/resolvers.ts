@@ -1,6 +1,8 @@
+import { featureFlags } from '../featureFlags/featureFlags'
 import type { CustomisationKind } from './types'
 // recipe
 import { getRecipe } from './resolvers/recipe/getRecipe'
+import { searchRecipes } from './resolvers/recipe/searchRecipes'
 
 // user
 import { getUser } from './resolvers/user/getUser'
@@ -20,6 +22,7 @@ import {
   updateInventoryItem
 } from './resolvers/inventory/inventory'
 import { login } from './resolvers/session/login'
+import { upload, uploadFile } from './resolvers/upload/upload'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -28,15 +31,25 @@ export const resolveCustomisationType = ({
   kind: CustomisationKind
 }): CustomisationKind => kind
 
+import {
+  passkeyLogin,
+  passkeyLoginOptions,
+  passkeyRegister,
+  passkeyRegistrationOptions
+} from './resolvers/passkey/passkey'
+
 export const resolvers = {
   Customisation: { __resolveType: resolveCustomisationType },
   Query: {
     checkEmailAlreadyExists,
     getUser,
     getRecipe,
+    searchRecipes,
     getNumSavedRecipes,
     getSavedRecipes,
-    inventoryItems
+    inventoryItems,
+    featureFlags,
+    upload
   },
   Mutation: {
     addUser,
@@ -47,6 +60,11 @@ export const resolvers = {
     addInventoryItems,
     updateInventoryItem,
     removeInventoryItem,
-    login
+    login,
+    passkeyRegistrationOptions,
+    passkeyRegister,
+    passkeyLoginOptions,
+    passkeyLogin,
+    uploadFile
   }
 }
