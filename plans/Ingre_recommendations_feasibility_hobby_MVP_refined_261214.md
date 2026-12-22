@@ -210,10 +210,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.13 Meal Planning Calendar with Drag-and-Drop
 **Acceptance criteria:**
-- [ ] Weekly view; drag recipe onto day persists via mutation.
-- [ ] Reload restores assignments.
-- [ ] State/reducer tests pass.
-- [ ] Uses free library (dnd-kit or HTML5).
+- [x] Weekly view; drag recipe onto day persists via mutation.
+- [x] Reload restores assignments.
+- [x] State/reducer tests pass.
+- [x] Uses free library (dnd-kit or HTML5).
+
+**Implementation notes (PR `feat/a13-meal-planner`):**
+- Behind `?flags=planner`. `MealPlanner` (list page) shows Monday to Sunday with previous/next week; the 30 bundled library recipes are the plan source.
+- HTML5 drag and drop, no new dependency. Keyboard alternative to every drag: a "Plan … for" select per recipe, a "Move … to" select and a "Remove" button per planned meal.
+- Signed in: server table `meal_plan_entries` (migration 0006) with `getMealPlan` / `addMealPlanEntry` / `moveMealPlanEntry` / `removeMealPlanEntry`; each change is a mutation followed by a refetch. Signed out: `planReducer` state kept in localStorage (`ingre.planner`).
+- One entry per recipe per day; moving onto a day that already has the recipe merges them.
+- Not included: meal slots (breakfast/lunch/dinner), shopping-list integration, copying a week.
 
 ## A.14 Nutrition Insights and Dietary Filtering
 **Acceptance criteria:**

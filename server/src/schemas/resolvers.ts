@@ -23,6 +23,10 @@ import {
 } from './resolvers/inventory/inventory'
 import { login } from './resolvers/session/login'
 import { upload, uploadFile } from './resolvers/upload/upload'
+import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
+import { addMealPlanEntry } from './resolvers/mealPlan/addMealPlanEntry'
+import { moveMealPlanEntry } from './resolvers/mealPlan/moveMealPlanEntry'
+import { removeMealPlanEntry } from './resolvers/mealPlan/removeMealPlanEntry'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -43,6 +47,7 @@ export const resolvers = {
   Query: {
     checkEmailAlreadyExists,
     getUser,
+    getMealPlan,
     getRecipe,
     searchRecipes,
     getNumSavedRecipes,
@@ -65,6 +70,9 @@ export const resolvers = {
     passkeyRegister,
     passkeyLoginOptions,
     passkeyLogin,
-    uploadFile
+    uploadFile,
+    addMealPlanEntry,
+    moveMealPlanEntry,
+    removeMealPlanEntry
   }
 }
