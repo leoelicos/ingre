@@ -3,6 +3,7 @@ import type {
   MealPlanEntry,
   Household,
   HouseholdItem,
+  ImportJob,
   Operation,
   Recipe,
   SavedRecipe,
@@ -147,7 +148,23 @@ export const GET_HOUSEHOLD_ITEMS: Operation<{,
     getHouseholdItems {,
       name,
       ingredientId,
-      checked
+      checked,
+/** A.4: where an import has got to. */,
+export const GET_IMPORT_JOB: Operation<,
+  { importJob: ImportJob },
+  { id: string },
+  query GetImportJob($id: ID!) {,
+    importJob(_id: $id) {,
+      url,
+      status,
+      error,
+      draft {,
+        portions,
+        sourceUrl,
+        steps,
+        ingredients {,
+          quantity,
+          measure
     }
   }
 `

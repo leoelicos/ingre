@@ -94,13 +94,21 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.4 One-Tap Import from Social / Recipe Sites
 **Acceptance criteria:**
-- [ ] Paste URL → queued job → draft shown for confirmation → save.
-- [ ] Known fixture URL produces structured ingredients + steps.
-- [ ] Invalid URL returns clear error.
-- [ ] UI not blocked.
-- [ ] Tests with fixture HTML pass.
+- [x] Paste URL → queued job → draft shown for confirmation → save.
+- [x] Known fixture URL produces structured ingredients + steps.
+- [x] Invalid URL returns clear error.
+- [x] UI not blocked.
+- [x] Tests with fixture HTML pass.
 
 **TDD:** Parser unit tests; job handler test. Use open-source scraper or structured extraction. Postgres or simple queue.
+
+**Implementation notes (PR for A.4):**
+- Flag `recipeimport` (`?flags=recipeimport`), route `/import`, login required. Free/OSS only: no paid APIs, no AI.
+- Server: `importRecipe(url)` creates a row in `import_jobs` (`0013_import_jobs.sql`) and an in-process worker claims it (`FOR UPDATE SKIP LOCKED`); `importJob(_id)` is polled by the client (~1.5s) so the UI never blocks. Max 3 active jobs per user; stale running jobs fail after 2 minutes.
+- Extraction is structured only: schema.org `Recipe` JSON-LD (`@graph`, arrays, `HowToSection`). Pages without it fail with a clear message and the user can add the recipe by hand.
+- SSRF guards: http/https only, standard ports only, every resolved address must be public, pinned lookup, up to 3 redirects each re-checked, 2 MB cap, timeouts.
+- Nothing is saved until the user reviews/edits the draft and presses Save (existing `saveRecipe`; source URL stored in `instructions`; steps are shown in the draft but not persisted yet).
+- Fixtures: `server/src/utils/recipeImport/fixtures/`.
 
 ## A.5 Intelligent Ingredient Substitution Engine
 **Acceptance criteria:**
@@ -353,7 +361,7 @@ error falls back to the database; a not-found result is not cached. No migration
 - [ ] Postgres-based queue tests pass (no Redis required).
 
 **Implementation notes (B.3):** No new code in this PR. A.4 (PR #333, open, not merged) already
-builds this queue: `import_jobs` in Postgres (migration `0004_import_jobs.sql`, no Redis),
+builds this queue: `import_jobs` in Postgres (migration `0013_import_jobs.sql`, no Redis),
 `importRecipe` queues a job and returns at once while an in-process worker takes the oldest
 queued job (`for update skip locked`), and `importJob(_id)` returns the status
 (QUEUED, RUNNING, DONE, FAILED). Its `ImportApi` tests cover the queue on PGlite. Building a
@@ -696,6 +704,15 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 - [ ] Scheduler tests pass.
 - [ ] No remote push required for MVP.
 
+**Implementation notes (C.10 PR, iOS):**
+- Behind a native flag, off by default (`-IngreExpiryAlerts YES` or the `INGRE_EXPIRY_ALERTS` condition): an "Expiry reminders" section above Extra.
+- Items with a name and expiry date are added and kept in the app's `UserDefaults`; the privacy manifest declares UserDefaults (CA92.1). The iOS app had no expiry dates before.
+- `IngreCore` works out the plan: `expiryReminderDate` is 09:00 local time on the day before expiry; `expiryNotificationPlan` drops reminders already past and sorts the rest. Tested by `ExpiryNotificationTests`.
+- "Turn on expiry reminders" first asks in the app; only after "Allow notifications" does iOS ask for notification permission. Then `UNUserNotificationCenter` schedules one local notification per item (`UNCalendarNotificationTrigger`). No remote push, no server.
+- Low stock is not covered: the criteria only mention expiry.
+- `ExpiryAlertsUITests` covers the flag off, adding an item, and the in-app question before permission.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
+
 ## C.11 Serving Scaler with Unit Conversion
 **Acceptance criteria:**
 - [ ] Swift function matches web scaling math. *(Implemented in `IngreCore/Scaler.swift`, mirroring the A.8 scaler in open PR #337; not yet confirmed by the `native` CI.)*
@@ -749,14 +766,18 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.18 Nutrition & Dietary Badges
 **Acceptance criteria:**
-- [ ] Badges render for tagged recipes.
-- [ ] Badge logic tests pass.
+- [ ] Badges render for tagged recipes. *(Allergen badges ("Contains: milk"), from the catalogue's allergen tags, and approximate nutrition badges (per serving kcal, protein, fat, carbs, any ingredients not counted, and "Approximate values from USDA FoodData Central") from the USDA FoodData Central table shared with A.14 (#341, 83 of 89 ingredients; the 6 unmatched and lines with no weight are left out, never guessed), on picked recipes, behind `-IngreBadges YES`. Diet badges are not built: see the PR's open questions. Not yet confirmed by the `native` CI.)*
+- [ ] Badge logic tests pass. *(`AllergenBadgeTests` and `NutritionBadgeTests` written, not yet run: no usable Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.18): see the open questions in the PR.*
 
 ## C.19 Onboarding Tailored to Mobile
 **Acceptance criteria:**
-- [ ] 3-step flow; permissions just-in-time.
-- [ ] Navigation tests pass.
-- [ ] Skip available.
+- [ ] 3-step flow; permissions just-in-time. *(Three steps behind `-IngreOnboarding YES`; the flow asks for no permission, and each feature asks for its own when used. The step wording is a placeholder: see the PR's open questions. Not yet confirmed by the `native` CI.)*
+- [ ] Navigation tests pass. *(`OnboardingTests` and `OnboardingUITests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+- [ ] Skip available. *(Skip is on every step; not yet confirmed by CI.)*
+
+*Implementation note (C.19): see the open questions in the PR.*
 
 ## C.20 App Store Presence & Continuity Features
 **Status:** Unblocked for assets. Registration later.

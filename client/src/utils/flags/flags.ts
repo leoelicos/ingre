@@ -27,6 +27,7 @@ export const FLAGS = [
   'coldstart',
   'planner',
   'household',
+  'recipeimport',
   'credits'
 ] as const
 export type Flag = (typeof FLAGS)[number]
