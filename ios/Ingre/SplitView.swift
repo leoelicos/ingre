@@ -21,12 +21,16 @@ struct RootView: View {
     var cookMode = false
     /// C.9: Siri and Shortcuts, forwarded to both layouts
     var siri = false
+    var shareImport = false
+    var appearanceOverride = false
+    var hapticsOn = false
+    var plannerOn = false
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
 
     var body: some View {
         switch splitLayout(enabled: splitView, regularWidth: horizontalSizeClass == .regular) {
         case .stack:
-            PhoneView(plans: plans, account: account, siri: siri, cookMode: cookMode)
+            PhoneView(plans: plans, account: account, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, siri: siri, cookMode: cookMode)
         case .split:
             SplitView(plans: plans, account: account, cookMode: cookMode, siri: siri)
         }
