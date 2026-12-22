@@ -515,8 +515,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.11 Serving Scaler with Unit Conversion
 **Acceptance criteria:**
-- [ ] Swift function matches web scaling math.
-- [ ] XCTest unit tests pass.
+- [ ] Swift function matches web scaling math. *(Implemented in `IngreCore/Scaler.swift`, mirroring the A.8 scaler in open PR #337; not yet confirmed by the `native` CI.)*
+- [ ] XCTest unit tests pass. *(`ScalerTests` written, not yet run: no Swift toolchain on the box. Depends on the `native` CI.)*
+
+*Implementation note (C.11): unit conversion between units is not added; see the open questions in the PR.*
 
 ## C.12 Ingredient Substitution Suggestions
 **Acceptance criteria:**
