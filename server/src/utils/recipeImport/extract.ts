@@ -22,7 +22,7 @@ const ENTITIES: Readonly<Record<string, string>> = {
   lt: '<',
   gt: '>',
   quot: '"',
-  apos: '\'',
+  apos: "'",
   nbsp: ' '
 }
 
