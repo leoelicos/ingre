@@ -75,3 +75,16 @@ final class PlannerTests: XCTestCase {
         XCTAssertTrue(plannerEnabled(arguments: [], compiledIn: true))
     }
 }
+
+final class PlannerDayLabelTests: XCTestCase {
+    func testAPlanDayIsWrittenOutForPeopleAndVoiceOver() {
+        let au = Locale(identifier: "en_AU")
+        XCTAssertEqual(planDayLabel("2026-12-21", locale: au), "Mon 21 Dec 2026")
+        XCTAssertEqual(planDayLabel("2026-01-01", locale: au), "Thu 1 Jan 2026")
+    }
+
+    func testADayThatCannotBeParsedIsShownUnchanged() {
+        XCTAssertEqual(planDayLabel("not a day"), "not a day")
+        XCTAssertEqual(planDayLabel(""), "")
+    }
+}

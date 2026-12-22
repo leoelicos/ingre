@@ -84,9 +84,10 @@ struct BarcodeSection: View {
         VStack(alignment: .leading, spacing: 8) {
             Text("Barcode lookup").font(.title2).accessibilityAddTraits(.isHeader)
             TextField("Type a barcode", text: $code)
+                .accessibilityLabel("Type a barcode")
                 .keyboardType(.numberPad)
                 .frame(minHeight: 44)
-            HStack {
+            AdaptiveRow {
                 Button("Look up barcode") { Task { await lookup(code) } }
                     .disabled(looking)
                     .frame(minHeight: 44)
@@ -95,7 +96,7 @@ struct BarcodeSection: View {
             }
             if askCamera {
                 Text("Use the camera to scan a barcode? The picture is read on this device; only the barcode number is looked up.")
-                HStack {
+                AdaptiveRow {
                     Button("Allow camera") {
                         askCamera = false
                         Task { await requestCamera() }
@@ -122,7 +123,7 @@ struct BarcodeSection: View {
             if let product {
                 Text(product.brand.map { "\(product.name) (\($0))" } ?? product.name)
                     .accessibilityIdentifier("barcode-product")
-                HStack {
+                AdaptiveRow {
                     Button("Add to Extra") {
                         extras = barcodeConfirmedExtras(existing: extras, product: product)
                         self.product = nil
@@ -137,6 +138,7 @@ struct BarcodeSection: View {
                 }
             }
         }
+        .announcesStatusChanges(of: status)
     }
 
     private func requestCamera() async {

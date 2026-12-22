@@ -44,7 +44,7 @@ struct CookTimerControl: View {
                 .frame(minHeight: 44)
                 .accessibilityLabel("Timer minutes")
                 .accessibilityValue("\(minutes) min")
-            HStack {
+            AdaptiveRow {
                 Button("Start cook timer") {
                     CookTimerLiveActivities.start(recipeName: "Cook timer", minutes: minutes)
                     running = true

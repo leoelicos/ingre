@@ -9,6 +9,19 @@ struct CookModeView: View {
     @State private var cook: CookMode
     @Environment(\.dismiss) private var dismiss
 
+    private var stepText: some View {
+        VStack(alignment: .leading, spacing: 24) {
+            Text(cook.progress)
+                .font(.title3)
+                .accessibilityIdentifier("cook-progress")
+            Text(cook.currentStep ?? "This recipe has no method yet.")
+                .font(.largeTitle)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("cook-step")
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
     init(recipeName: String, steps: [String]) {
         self.recipeName = recipeName
         _cook = State(initialValue: CookMode(steps: steps))
@@ -16,21 +29,25 @@ struct CookModeView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
-            HStack {
+            AdaptiveRow {
                 Text(recipeName).font(.title2).accessibilityAddTraits(.isHeader)
                 Spacer()
                 Button("Close cook mode") { dismiss() }
                     .frame(minHeight: 44)
             }
-            Spacer()
-            Text(cook.progress)
-                .font(.title3)
-                .accessibilityIdentifier("cook-progress")
-            Text(cook.currentStep ?? "This recipe has no method yet.")
-                .font(.largeTitle)
-                .accessibilityIdentifier("cook-step")
-            Spacer()
-            HStack {
+            // C.14: at large accessibility text sizes a long step can be taller than the screen.
+            // Keep the centred layout when it fits, and let the step scroll when it does not.
+            ViewThatFits(in: .vertical) {
+                VStack(alignment: .leading, spacing: 24) {
+                    Spacer()
+                    stepText
+                    Spacer()
+                }
+                ScrollView {
+                    stepText
+                }
+            }
+            AdaptiveRow {
                 Button("Previous step") { cook.back() }
                     .disabled(!cook.canGoBack)
                     .frame(minWidth: 44, minHeight: 60)
