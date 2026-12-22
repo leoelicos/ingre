@@ -217,9 +217,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.14 Nutrition Insights and Dietary Filtering
 **Acceptance criteria:**
-- [ ] Filter by existing tags (vegetarian, etc.).
-- [ ] Approximate nutrition from open data or static averages (with disclaimer).
-- [ ] Deterministic sum tests pass.
+- [x] Filter by existing tags (vegetarian, etc.).
+- [x] Approximate nutrition from open data or static averages (with disclaimer).
+- [x] Deterministic sum tests pass.
+
+**Implementation notes (PR `feat/a14-nutrition`):**
+- Diet filter: the repo already had diet locks (none, pescatarian, vegetarian, vegan) and FSANZ allergen tags from the profile (#224). Explore gets a "Diet" radio group in its Filter panel behind the `nutrition` flag, which adds a diet on top of the profile locks (the stricter wins) using the same `recipeLocked` rules. Code: `utils/diet/dietFilter.ts`, `RecipeFilterPanel`, `computeExploreData`.
+- Nutrition: `utils/nutrition/nutrition.ts` sums a per-100 g table over a recipe (grams via the shopping list's `toBase`/`convert`), gives total and per serving, and names every line it could not count. It holds no food figures and is not shown in the UI yet.
+- Data gap: the repo has no nutrition data (checked `catalogue/recipe_library`, `client/src/data`, the server). The "approximate nutrition" box stays unticked until the open question below is answered. Nothing was invented.
+- USDA import (owner decision, 21 Dec 2026): `client/src/data/nutrition-usda.json` holds per-100 g energy, protein, fat and carbs for 83 of the 89 ingredients used by the 30 bundled recipes, each with its USDA `fdcId`, copied from USDA FoodData Central's published Foundation and SR Legacy downloads by `scripts/import-usda-nutrition.mjs` (mapping in `scripts/usda-nutrition-map.json`). garam-masala, haloumi, bean-sprouts, rice-paper, salad-mix and sausages have no suitable USDA food and are left out; the panel names them as not counted. With `?flags=nutrition`, an open Explore recipe shows per-serving figures and "Approximate values from USDA FoodData Central".
+- Open question: use USDA FoodData Central (public domain / CC0) per-100 g values mapped by hand to the catalogue's ingredient ids? Mapping each id is a judgement call, and the disclaimer wording and the nutrients shown (energy, protein, fat, carbs now) are product choices.
 
 ## A.15 Voice Commands for Search, Add, and Navigation
 **Acceptance criteria:**

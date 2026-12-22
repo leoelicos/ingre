@@ -722,6 +722,13 @@
     "next": "Next",
     "pageSize": "Rows per page"
   },
+  "nutrition": {
+    "title": "Nutrition (approximate)",
+    "perServing": "Per serving: {{energyKcal}} kcal, protein {{proteinG}} g, fat {{fatG}} g, carbs {{carbsG}} g",
+    "notCounted": "Based on {{counted}} of {{lines}} ingredients; not counted: {{items}}",
+    "separator": ", ",
+    "disclaimer": "Approximate values from USDA FoodData Central"
+  },
   "ownerAnalytics": {
     "title": "Owner analytics",
     "local": "Counts from this device’s event log only. Nothing is sent anywhere.",

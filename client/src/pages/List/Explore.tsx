@@ -30,7 +30,9 @@ import {
 } from '../../utils/explore/sections'
 import type { RecipeFilter } from '../../utils/filters/filters'
 import { NO_RECIPE_FILTER, recipeFilterOn } from '../../utils/filters/filters'
+import { useFlag } from '../../utils/flags/useFlag'
 import { library } from '../../utils/library/recipeLibrary'
+import type { Diet } from '../../utils/profile/locks'
 import type { Personal } from '../../utils/profile/personal'
 import type { SavedState } from '../../utils/saved/useSaved'
 import {
@@ -493,11 +495,15 @@ export const ExploreBody: FC<{ props: ExploreProps; query: string }> = ({
   const [picked, setPicked] =
     useState<Pick<RecipeFilter, 'contains' | 'excludes'>>(NO_RECIPE_FILTER)
   const filter: RecipeFilter = { ...picked, savedOnly: props.savedOnly }
+  const dietOn = useFlag('nutrition')
+  const [diet, setDiet] = useState<Diet>('none')
+  const dietActive = dietOn && diet !== 'none'
   const { results, hidden, counts } = computeExploreData(
     query,
     { savedOnly: props.savedOnly, personal: props.personal },
     filter,
-    props.saved
+    props.saved,
+    dietOn ? diet : 'none'
   )
   useSearchedEvent(query, counts)
   const controls: RowControls = {
@@ -522,7 +528,7 @@ export const ExploreBody: FC<{ props: ExploreProps; query: string }> = ({
         <FilterButton
           panelId={FILTER_ID}
           open={filterOpen}
-          active={recipeFilterCount(filter)}
+          active={recipeFilterCount(filter) + (dietActive ? 1 : 0)}
           onPress={() => setFilterOpen(!filterOpen)}
         />
         <GuestsButton
@@ -546,12 +552,14 @@ export const ExploreBody: FC<{ props: ExploreProps; query: string }> = ({
           setPicked({ contains: next.contains, excludes: next.excludes })
           if (next.savedOnly !== props.savedOnly) props.onSaved(next.savedOnly)
         }}
+        {...(dietOn ? { diet, onDiet: setDiet } : {})}
       />
-      {recipeFilterOn(filter) && (
+      {(recipeFilterOn(filter) || dietActive) && (
         <HiddenNote
           hidden={hidden}
           onClear={() => {
             setPicked(NO_RECIPE_FILTER)
+            setDiet('none')
             props.onSaved(false)
           }}
         />

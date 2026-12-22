@@ -21,7 +21,8 @@ export const FLAGS = [
   'cards',
   'export',
   'cookwith',
-  'cookmode'
+  'cookmode',
+  'nutrition'
 ] as const
 export type Flag = (typeof FLAGS)[number]
 
