@@ -30,3 +30,11 @@ open Ingre.xcodeproj
 
 `npm test` is still only the web app.
 
+## Free-tier limits, cost and backups (B.20)
+
+- **Vercel (frontend):** Hobby plan, free. Serves the static build and a preview for each pull request.
+- **Render (backend):** free tier. The service sleeps when idle, so the first request after that can take around 30 seconds to a minute. There is no paid monitoring or always-on add-on.
+- **Database:** PostgreSQL. The plan doc names Supabase's free tier; this repo connects with `DATABASE_URL`, so any free Postgres host works. Free tiers usually limit storage and may pause idle databases.
+- **Cost:** everything is free. Donations only; no paid APIs or add-ons.
+- **Scaling:** one small API instance and one database are enough for a hobby app. Catalogue reads are small; polling (no WebSockets) keeps connections short.
+- **Backups and restore:** see [docs/BACKUP_RESTORE.md](docs/BACKUP_RESTORE.md). Back up with `server/scripts/backup.sh` before migrations.

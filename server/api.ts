@@ -6,6 +6,7 @@ import { resolvers } from './src/schemas/resolvers'
 import { typeDefs } from './src/schemas/typeDefs'
 import { buildContext } from './src/context'
 import { MyContext } from './src/schemas/types'
+import { requestLogger } from './src/logging/logger'
 
 /**
  * The API: Express + Apollo on /graphql. Call it once the database is set
@@ -13,6 +14,8 @@ import { MyContext } from './src/schemas/types'
  */
 export const startApi = async (port: string | number): Promise<void> => {
   const app = express()
+  // B.7: one JSON log line per request, with a requestId, when JSON_LOGS=on
+  app.use(requestLogger())
   const server = new ApolloServer<MyContext>({ typeDefs, resolvers })
   await server.start()
   app.use(

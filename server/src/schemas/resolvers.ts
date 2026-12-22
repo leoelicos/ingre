@@ -11,6 +11,12 @@ import { getSavedRecipes } from './resolvers/recipe/getSavedRecipes'
 import { addUser } from './resolvers/user/addUser'
 import { saveRecipe } from './resolvers/recipe/saveRecipe'
 import { removeRecipe } from './resolvers/recipe/removeRecipe'
+import {
+  addInventoryItems,
+  inventoryItems,
+  removeInventoryItem,
+  updateInventoryItem
+} from './resolvers/inventory/inventory'
 import { login } from './resolvers/session/login'
 
 /** #182: each stored change names the union member it resolves to. */
@@ -27,12 +33,16 @@ export const resolvers = {
     getUser,
     getRecipe,
     getNumSavedRecipes,
-    getSavedRecipes
+    getSavedRecipes,
+    inventoryItems
   },
   Mutation: {
     addUser,
     saveRecipe,
     removeRecipe,
+    addInventoryItems,
+    updateInventoryItem,
+    removeInventoryItem,
     login
   }
 }

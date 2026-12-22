@@ -4,8 +4,9 @@
 <dict>
 	<!--
 	  What the iOS app does today: reads the bundled catalogue and keeps the list in memory.
-	  No analytics, no tracking, and no
-	  required-reason APIs (no UserDefaults, file timestamps, disk space or boot time).
+	  No analytics, no tracking, and no collected data: the Plans feature that signed in
+	  and sent App Store transactions was removed (D.13). Siri and Shortcuts items (C.9)
+	  wait in the app's UserDefaults (reason CA92.1).
 	  Update this file whenever that changes (see docs/MOBILE.md).
 	-->
 	<key>NSPrivacyTracking</key>
@@ -15,6 +16,16 @@
 	<key>NSPrivacyCollectedDataTypes</key>
 	<array/>
 	<key>NSPrivacyAccessedAPITypes</key>
-	<array/>
+	<array>
+		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>

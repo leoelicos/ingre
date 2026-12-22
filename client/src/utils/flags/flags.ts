@@ -5,9 +5,9 @@ import { readStored, writeStored } from '../storage/storage'
  * Everything is off by default. `?flags=<name>` turns a flag on for this device
  * and it stays on; `?flags=` (empty) turns every flag off again.
  */
-/** No flags yet: the paid-tier `tiers` flag went with the paid plans (D.13). */
-export const FLAGS: readonly string[] = []
-export type Flag = string
+/** The paid-tier `tiers` flag went with the paid plans (D.13). */
+export const FLAGS = ['substitutions', 'offlinesync'] as const
+export type Flag = (typeof FLAGS)[number]
 
 export const FLAGS_KEY = 'ingre.flags'
 

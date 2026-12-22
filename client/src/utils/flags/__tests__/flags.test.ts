@@ -22,8 +22,8 @@ const memory = (): Storage => {
 }
 
 describe('feature flags (#208)', () => {
-  it('has no flags since the paid-tier tiers flag was removed (D.13)', () => {
-    expect(FLAGS).toEqual([])
+  it('no longer has the paid-tier tiers flag (D.13)', () => {
+    expect(FLAGS).toEqual(['substitutions', 'offlinesync'])
     expect(isEnabled('tiers', resolveFlags('?flags=tiers', memory()))).toBe(
       false
     )
