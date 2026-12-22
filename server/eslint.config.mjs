@@ -27,7 +27,7 @@ export default [
     },
 
     rules: {
-      quotes: [2, 'single'],
+      quotes: [2, 'single', { avoidEscape: true }],
       'no-console': 'off',
       'no-duplicate-imports': 2,
       'object-literal-sort-keys': 0,
