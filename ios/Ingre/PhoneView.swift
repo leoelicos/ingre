@@ -19,6 +19,8 @@ struct PhoneView: View {
     var account: AccountSession?
     /// C.7: barcode lookup, only with the `barcode` flag
     var barcode = false
+    /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
+    var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
     var cookMode = false
     @State private var cooking: StoredRecipe?
@@ -105,7 +107,13 @@ struct PhoneView: View {
             }
             .padding(16)
         }
-        .onAppear { open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false) }
+        .onAppear {
+            open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
+            // C.9: show items added by shortcuts
+            if siri {
+                extras = mergePendingShoppingItems(existing: extras, pending: PendingShoppingItems.takeAll())
+            }
+        }
         .fullScreenCover(isPresented: Binding(
             get: { cooking != nil },
             set: { if !$0 { cooking = nil } }
@@ -147,6 +155,12 @@ private let barcodeCompiledIn = true
 private let barcodeCompiledIn = false
 #endif
 
+#if INGRE_SIRI
+private let siriCompiledIn = true
+#else
+private let siriCompiledIn = false
+#endif
+
 #if INGRE_COOK_MODE
 private let cookModeCompiledIn = true
 #else
@@ -164,6 +178,8 @@ struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
     /// C.7: off by default; `-IngreBarcode YES` (UI tests) or the INGRE_BARCODE condition turns it on
     private let barcode = barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn)
+    /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
+    private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
@@ -173,7 +189,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, cookMode: cookMode, barcode: barcode)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, barcode: barcode)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
