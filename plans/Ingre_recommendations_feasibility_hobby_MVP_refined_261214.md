@@ -303,7 +303,15 @@ search is added, as the doc defers pgvector.
 - [ ] Client IndexedDB queues mutations.
 - [ ] Syncs on reconnect with last-write-wins + client IDs.
 - [ ] Sync engine unit tests pass.
-- [ ] Conflict strategy documented.
+- [x] Client IndexedDB queues mutations. *(`IdbQueueStore` in `client/src/utils/sync/idbQueueStore.ts`, database `ingre-sync-queue`. No screen queues its mutations yet.)*
+- [ ] Syncs on reconnect with last-write-wins + client IDs. *(The engine does last-write-wins by client time and gives each mutation a client id, but nothing calls it on the `online` event yet, and no server endpoint accepts client ids.)*
+- [x] Sync engine unit tests pass. *(`client/src/utils/sync/__tests__/`.)*
+- [x] Conflict strategy documented. *(`docs/OFFLINE_SYNC.md`.)*
+
+**Implementation notes (B.9):** Engine and IndexedDB store only, not wired into any screen or
+into reconnect handling. Flag `offlinesync` is added but nothing reads it yet. Which mutations
+should be queued, and how a queued write compares with changes made on another device while
+offline, are open questions in the PR. No migration.
 
 ## B.10 Object Storage for Images and Imports
 **Acceptance criteria:**
@@ -461,6 +469,14 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 **Acceptance criteria:**
 - [ ] “Add milk to shopping list” intent calls domain function.
 - [ ] Intent handler tests pass.
+
+**Implementation notes (C.9 PR, iOS):**
+- `AddToShoppingListIntent` (App Intents, in the app target, no extension) takes an `Item` parameter and calls the domain function `addShoppingListItem` in `IngreCore`, which trims the item and skips blanks and duplicates (ignoring case).
+- Items added by the intent wait in the app's `UserDefaults` (`pendingShoppingItemsKey`). When the phone page appears with the flag on, it merges them into Extra (`mergePendingShoppingItems`) and clears them. The privacy manifest declares UserDefaults (CA92.1).
+- Flag: the app only picks up shortcut items with `-IngreSiri YES` or the `INGRE_SIRI` condition (off by default). The shortcut itself is still offered by the system.
+- `IngreAppShortcuts` phrases are "Add to my shopping list in INGRE" and "Add an item to INGRE"; Siri asks for the item, because String parameters cannot be used in phrases.
+- Tests: `ShoppingListIntentTests` (IngreCore) for the domain function, pending items and the flag. `SiriUITests` only checks the app opens with and without the flag; Siri itself cannot be driven from UI tests.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
 
 ## C.10 Push Notifications for Expiry & Low Stock
 **Acceptance criteria:**
