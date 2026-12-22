@@ -7,7 +7,8 @@ final class AccessibilityUITests: XCTestCase {
         let app = XCUIApplication()
         app.launch()
         XCTAssertTrue(app.staticTexts["Extra"].waitForExistence(timeout: 5))
-        try app.performAccessibilityAudit()
+        // Dynamic Type is covered directly by testLargestTextSizeKeepsTheKeyControls; excluding .dynamicType here avoids Code=-56 CI simulator audit timeouts.
+        try app.performAccessibilityAudit(for: XCUIAccessibilityAuditType.all.subtracting(.dynamicType))
     }
 
     /// At the largest accessibility text size the sections and the Add button are still there.
