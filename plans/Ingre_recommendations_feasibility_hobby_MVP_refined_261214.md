@@ -461,9 +461,11 @@ offline, are open questions in the PR. No migration.
 
 ## B.10 Object Storage for Images and Imports
 **Acceptance criteria:**
-- [ ] Upload returns accessible URL/key stored in DB.
-- [ ] Cloudflare R2 free tier or small base64/Postgres for MVP.
-- [ ] Upload resolver tests with mock storage pass.
+- [x] Upload returns accessible URL/key stored in DB. *(`uploadFile` returns a random key and a `data:` URL; the key, owner, content type and base64 data are stored in the `uploads` table, migration `0007_uploads.sql`. `upload(key)` reads it back for its owner.)*
+- [x] Cloudflare R2 free tier or small base64/Postgres for MVP. *(Small base64/Postgres, behind the `ObjectStorage` interface so R2 could be added later. Only when `OBJECT_STORAGE=on`.)*
+- [x] Upload resolver tests with mock storage pass. *(`server/src/schemas/resolvers/upload/upload.test.ts`, with a mocked storage plus one test against PGlite.)*
+
+**Implementation notes (B.10):** Server only. Signed-in users only; a user can read only their own uploads. Allowed types: PNG, JPEG, WebP, GIF, plain text, JSON. Limit 1 MB per upload. No client UI yet.
 
 ## B.11 Async Recipe Import Pipeline
 **Acceptance criteria:**

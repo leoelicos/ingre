@@ -6,6 +6,7 @@ import { inventoryTypeDefs } from './inventory'
 import { sessionTypeDefs } from './session'
 import { userTypeDefs } from './user'
 import { passkeyTypeDefs } from './passkey'
+import { uploadTypeDefs } from './upload'
 import { typeDefs } from '../typeDefs'
 
 /* B.13: the GraphQL schema split into modules (base, recipe, inventory, session, user). */
@@ -30,7 +31,8 @@ describe('B.13 modular schema', () => {
         inventoryTypeDefs,
         sessionTypeDefs,
         userTypeDefs,
-        passkeyTypeDefs
+        passkeyTypeDefs,
+        uploadTypeDefs
       ].join('\n')
     })
     const served = makeExecutableSchema({ typeDefs })
@@ -48,7 +50,8 @@ describe('B.13 modular schema', () => {
       'featureFlags',
       'getUser',
       'inventoryItems',
-      'searchRecipes'
+      'searchRecipes',
+      'upload'
     ])
   })
 

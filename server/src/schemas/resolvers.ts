@@ -22,6 +22,7 @@ import {
   updateInventoryItem
 } from './resolvers/inventory/inventory'
 import { login } from './resolvers/session/login'
+import { upload, uploadFile } from './resolvers/upload/upload'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -47,7 +48,8 @@ export const resolvers = {
     getNumSavedRecipes,
     getSavedRecipes,
     inventoryItems,
-    featureFlags
+    featureFlags,
+    upload
   },
   Mutation: {
     addUser,
@@ -62,6 +64,7 @@ export const resolvers = {
     passkeyRegistrationOptions,
     passkeyRegister,
     passkeyLoginOptions,
-    passkeyLogin
+    passkeyLogin,
+    uploadFile
   }
 }

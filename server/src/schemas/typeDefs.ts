@@ -5,6 +5,7 @@ import { inventoryTypeDefs } from './typeDefs/inventory'
 import { sessionTypeDefs } from './typeDefs/session'
 import { userTypeDefs } from './typeDefs/user'
 import { passkeyTypeDefs } from './typeDefs/passkey'
+import { uploadTypeDefs } from './typeDefs/upload'
 
 /**
  * B.13: the schema is split into modules under ./typeDefs (base, recipe, inventory,
@@ -17,7 +18,8 @@ export const typeDefs = gql(
     inventoryTypeDefs,
     sessionTypeDefs,
     userTypeDefs,
-    passkeyTypeDefs
+    passkeyTypeDefs,
+    uploadTypeDefs
   ].join('\n')
 )
 
