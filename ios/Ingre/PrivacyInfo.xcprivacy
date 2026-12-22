@@ -5,8 +5,9 @@
 	<!--
 	  What the iOS app does today: reads the bundled catalogue and keeps the list in memory.
 	  No analytics, no tracking, and no collected data: the Plans feature that signed in
-	  and sent App Store transactions was removed (D.13). Siri and Shortcuts items (C.9)
-	  wait in the app's UserDefaults (reason CA92.1).
+	  and sent App Store transactions was removed (D.13). The list widget (C.4)
+	  shares a list snapshot through the App Group's UserDefaults (reason 1C8F.1). Siri and Shortcuts items (C.9)
+	  wait in the app's UserDefaults (reason CA92.1). Shared recipe import (C.5) keeps its queue in the app's UserDefaults too.
 	  Update this file whenever that changes (see docs/MOBILE.md).
 	-->
 	<key>NSPrivacyTracking</key>
@@ -17,12 +18,14 @@
 	<array/>
 	<key>NSPrivacyAccessedAPITypes</key>
 	<array>
-		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults -->
+		<!-- C.4: the list snapshot is shared with the list widget through the App Group's UserDefaults -->
+		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults; C.5: so does the queue of shared recipe URLs -->
 		<dict>
 			<key>NSPrivacyAccessedAPIType</key>
 			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
 			<key>NSPrivacyAccessedAPITypeReasons</key>
 			<array>
+				<string>1C8F.1</string>
 				<string>CA92.1</string>
 			</array>
 		</dict>

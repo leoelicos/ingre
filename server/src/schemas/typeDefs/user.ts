@@ -11,4 +11,9 @@ export const userTypeDefs = `
   type Mutation {
     addUser(input: UserInput!): Auth!
   }
+
+  # B.15: the server feature flags that are on (FEATURE_FLAGS)
+  extend type Query {
+    featureFlags: [String!]!
+  }
 `

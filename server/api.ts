@@ -6,6 +6,9 @@ import { resolvers } from './src/schemas/resolvers'
 import { typeDefs } from './src/schemas/typeDefs'
 import { buildContext } from './src/context'
 import { MyContext } from './src/schemas/types'
+import { health } from './src/health'
+import { analyticsEventsHandler } from './src/analytics/route'
+import { limitValidationRules, rateLimit } from './src/limits/limits'
 import { requestLogger } from './src/logging/logger'
 
 /**
@@ -16,8 +19,21 @@ export const startApi = async (port: string | number): Promise<void> => {
   const app = express()
   // B.7: one JSON log line per request, with a requestId, when JSON_LOGS=on
   app.use(requestLogger())
-  const server = new ApolloServer<MyContext>({ typeDefs, resolvers })
+  // B.8: 100 requests per minute per IP, 429 above that, when RATE_LIMIT=on
+  app.use(rateLimit())
+  // B.8: GraphQL depth limit 10 when RATE_LIMIT=on
+  const server = new ApolloServer<MyContext>({
+    typeDefs,
+    resolvers,
+    validationRules: limitValidationRules()
+  })
   await server.start()
+  // B.1: liveness check for the host and for uptime pings
+  app.get('/health', health)
+  // D.6: opt-in analytics events (stores nothing unless ANALYTICS_EVENTS=on)
+  const analyticsEvents = analyticsEventsHandler()
+  app.options('/analytics/events', analyticsEvents.preflight)
+  app.post('/analytics/events', json({ limit: '4kb' }), analyticsEvents)
   app.use(
     '/graphql',
     cors<cors.CorsRequest>({ origin: '*' }),

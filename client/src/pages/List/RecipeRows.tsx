@@ -2,12 +2,14 @@ import { translate, useT } from '../../i18n'
 import type { FC, ReactNode } from 'react'
 import { useId, useState } from 'react'
 import { Button, ToggleButton } from 'react-aria-components'
+import { Link } from 'react-router-dom'
 import { Chevron, Collapse, MOTION } from '../../components/Collapse'
 import { splitTitle } from '../../components/recipeTitle'
 import type { LibraryRecipe } from '../../types/library'
 import type { CopyLine } from '../../utils/balance/copies'
 import type { SwipeRule } from '../../utils/gestures/swipe'
 import { useSwipe } from '../../utils/gestures/swipe'
+import { useFlag } from '../../utils/flags/useFlag'
 import { linesAllergens } from '../../utils/guests/guests'
 import { GuestFlag } from './GuestFlag'
 import { IngredientNames } from './IngredientNames'
@@ -283,17 +285,28 @@ export const RecipeRows: FC<{
   </ul>
 )
 
-/** The method steps. */
-export const Method: FC<{ recipe: LibraryRecipe }> = ({ recipe }) => (
-  <div>
-    <h3 className={ROW_HEADING}>{translate('row.method')}</h3>
-    <ol className="m-0 pl-5">
-      {recipe.method.map((step) => (
-        <li key={step}>{step}</li>
-      ))}
-    </ol>
-  </div>
-)
+/** The method steps, and (behind the cookmode flag, A.2) the way into cook mode. */
+export const Method: FC<{ recipe: LibraryRecipe }> = ({ recipe }) => {
+  const cookMode = useFlag('cookmode')
+  return (
+    <div>
+      <h3 className={ROW_HEADING}>{translate('row.method')}</h3>
+      {cookMode && (
+        <Link
+          to={'/cook/' + recipe.id}
+          className="inline-flex min-h-[44px] items-center font-semibold text-text underline focus-visible:focus-ring"
+        >
+          {translate('cook.open')}
+        </Link>
+      )}
+      <ol className="m-0 pl-5">
+        {recipe.method.map((step) => (
+          <li key={step}>{step}</li>
+        ))}
+      </ol>
+    </div>
+  )
+}
 
 /** The notes under the method; nothing when there are none. */
 export const Notes: FC<{ notes: readonly string[] }> = ({ notes }) =>
