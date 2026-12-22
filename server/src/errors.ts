@@ -18,25 +18,18 @@ export class NotFoundError extends GraphQLError {
   }
 }
 
+/** The input is well-formed GraphQL but not an acceptable value. */
+export class InvalidInputError extends GraphQLError {
+  constructor(message: string) {
+    super(message, { extensions: { code: 'BAD_USER_INPUT' } })
+    this.name = 'InvalidInputError'
+  }
+}
+
 export class ConflictError extends GraphQLError {
   constructor(message: string) {
     super(message, { extensions: { code: 'CONFLICT' } })
     this.name = 'ConflictError'
-  }
-}
-
-export class PaymentProviderError extends GraphQLError {
-  constructor(message: string) {
-    super(message, { extensions: { code: 'PAYMENT_PROVIDER_ERROR' } })
-    this.name = 'PaymentProviderError'
-  }
-}
-
-/** #312: the card was declined; `extensions.decline` is Stripe's code (e.g. card_declined). */
-export class PaymentDeclinedError extends GraphQLError {
-  constructor(message: string, decline: string | null) {
-    super(message, { extensions: { code: 'PAYMENT_DECLINED', decline } })
-    this.name = 'PaymentDeclinedError'
   }
 }
 

@@ -1,7 +1,9 @@
 import react from '@vitejs/plugin-react'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, loadEnv } from 'vite'
+import { VitePWA } from 'vite-plugin-pwa'
 import { assertPaymentKeys } from './src/utils/payments/keyGuard'
+import { pwaOptions } from './src/utils/pwa/pwaConfig'
 
 /** Paddle + RevenueCat: one Paddle price id per tier and interval. */
 const PRICE_ENV = {
@@ -30,16 +32,13 @@ export default defineConfig(({ mode }) => {
     Object.entries(PRICE_ENV).map(([key, name]) => [key, env[name] ?? ''])
   )
   return {
-    plugins: [react()],
+    /* A.11: service worker + offline shell (src/utils/pwa/pwaConfig.ts) */
+    plugins: [react(), VitePWA(pwaOptions)],
     // Exposes Vite's mode as a typed compile-time constant (see src/appMode.ts).
     define: {
       __APP_MODE__: JSON.stringify(mode),
       // optional API URL override, e.g. the e2e server (see automation/)
       __GRAPHQL_URL__: JSON.stringify(env['VITE_GRAPHQL_URL'] ?? ''),
-      // #312: Stripe's publishable key (pk_test_ only); unset keeps the hosted checkout
-      __STRIPE_PUBLISHABLE_KEY__: JSON.stringify(
-        env['VITE_STRIPE_PUBLISHABLE_KEY'] ?? ''
-      ),
       // Paddle + RevenueCat (src/utils/payments/config.ts); unset keeps checkout off
       __PADDLE_CLIENT_TOKEN__: JSON.stringify(
         env['VITE_PADDLE_CLIENT_TOKEN'] ?? ''

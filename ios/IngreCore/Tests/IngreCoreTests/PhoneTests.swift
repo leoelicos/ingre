@@ -59,7 +59,7 @@ final class PhoneTests: XCTestCase {
         XCTAssertTrue(upgrade.start())
         XCTAssertFalse(upgrade.start())
         XCTAssertTrue(upgrade.starting)
-        XCTAssertEqual(upgradeStarting, "Starting the Stripe checkout…")
+        XCTAssertEqual(upgradeStarting, "Starting checkout…")
     }
 
     func testLoginBody() {

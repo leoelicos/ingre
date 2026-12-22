@@ -9,6 +9,7 @@ import {
   withAuthHeaders
 } from '../App'
 import { FIRST_RUN_KEY } from '../utils/firstRun/firstRun'
+import { clearDishIndexCache } from '../pages/Dishes/DishesPage'
 
 /** A return visit: the first run is over, so the app opens on the list. */
 const returning = () => localStorage.setItem(FIRST_RUN_KEY, '"done"')
@@ -192,5 +193,52 @@ describe('SiteAnalytics (#177)', () => {
     await waitFor(() => {
       expect(insightsScripts()).toHaveLength(1)
     })
+  })
+})
+
+describe('dish routes', () => {
+  const originalFetch = global.fetch
+
+  beforeEach(() => {
+    localStorage.clear()
+    returning()
+    clearDishIndexCache()
+    global.fetch = jest.fn(async () => ({
+      ok: true,
+      json: async () => [
+        {
+          id: 'biryani',
+          name: 'Biryani',
+          cuisine: 'Indian',
+          category: 'main',
+          score: 4,
+          sources: [
+            {
+              title: 'Wikipedia: Biryani',
+              url: 'https://en.wikipedia.org/wiki/Biryani'
+            }
+          ]
+        }
+      ]
+    })) as unknown as typeof fetch
+  })
+
+  afterEach(() => {
+    global.fetch = originalFetch
+    clearDishIndexCache()
+  })
+
+  it('opens the dish index', async () => {
+    openAt('/dishes')
+    expect(
+      await screen.findByRole('heading', { level: 1, name: 'Dishes' })
+    ).toBeInTheDocument()
+  })
+
+  it('opens one dish', async () => {
+    openAt('/dishes/biryani')
+    expect(
+      await screen.findByRole('heading', { level: 1, name: 'Biryani' })
+    ).toBeInTheDocument()
   })
 })

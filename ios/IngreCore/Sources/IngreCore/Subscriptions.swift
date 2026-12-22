@@ -10,7 +10,7 @@ public enum Tier: String, CaseIterable, Sendable {
     case manager = "MANAGER"
     case leader = "LEADER"
 
-    /// Same ids as the Stripe lookup keys and the Google Play products.
+    /// Same ids as the Google Play products and the #312 lookup keys.
     public var productId: String {
         switch self {
         case .explorer: "ingre_explorer_monthly"
