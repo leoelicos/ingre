@@ -975,7 +975,7 @@
       "gluten",
       "fish"
     ],
-    "source_notes": "Battered fish with chips. The Seafish beer-batter recipe, as reprinted by CooksRecipes, documents the fish and the batter only. It does not include potatoes. Chips still have no source. Pass 80 (2026-12-06): English Wikipedia names England and does not give a name etymology, so no name line. Cuisine left British. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays British. Score stays 4.",
+    "source_notes": "Battered fish with chips. The Seafish beer-batter recipe, as reprinted by CooksRecipes, documents the fish and the batter only. It does not include potatoes. Chips still have no source. Pass 80 (2026-12-06): English Wikipedia names England and does not give a name etymology, so no name line. Cuisine left British. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays British. Score stays 4. Pass 164 (2026-12-15): world.food states British. Cuisine stays British. Score stays 4.",
     "from_scratch_notes": "Batter and chips made from scratch",
     "sources": [
       {
@@ -989,9 +989,21 @@
         "kind": "opened-page",
         "verified": true
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Classic Fish and Chips - Traditional United Kingdom Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-kingdom/fish-and-chips",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is British cuisine. No other country is named."
+      }
     ],
     "authenticity_score": 4,
-    "authenticity_basis": "CooksRecipes.com: https://www.cooksrecipes.com/seafood/fish_in_beer_batter_recipe_2.html"
+    "authenticity_basis": "Classic Fish and Chips - Traditional United Kingdom Recipe, https://world.food/recipes/united-kingdom/fish-and-chips"
   },
   {
     "id": "pad-thai",
@@ -529083,11 +529095,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Mazanec (Czech Easter Sweet Bread) - Traditional Czech Republic Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/czech-republic/mazanec",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Czech cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine French matched the language of the cited page, not what it says. French Wikipedia: Mazanec, https://fr.wikipedia.org/wiki/Mazanec names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it one of the oldest Czech ceremonial pastries. Cuisine restored as Czech, score 4 (before the sweep: French, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Mazanec. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mazanec. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mazanec. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mazanec. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Mazanec. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q62275289 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q62275289 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q62275289 description also states German, which was not applied. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q62275289 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine French matched the language of the cited page, not what it says. French Wikipedia: Mazanec, https://fr.wikipedia.org/wiki/Mazanec names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it one of the oldest Czech ceremonial pastries. Cuisine restored as Czech, score 4 (before the sweep: French, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Mazanec. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Mazanec. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Mazanec. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Mazanec. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Mazanec. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q62275289 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q62275289 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q62275289 description also states German, which was not applied. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q62275289 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 164 (2026-12-15): world.food states Czech. Cuisine stays Czech. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "French Wikipedia: Mazanec, https://fr.wikipedia.org/wiki/Mazanec. The dish's own page; its lead, re-read 2026-12-05, names Czech as the only cuisine or country of origin, so the score is 4."
+    "authenticity_basis": "Mazanec (Czech Easter Sweet Bread) - Traditional Czech Republic Recipe, https://world.food/recipes/czech-republic/mazanec"
   },
   {
     "id": "sauce-supreme",
@@ -1000479,11 +1000503,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Bábovka (Czech Marbled Bundt Cake) - Traditional Czech Republic Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/czech-republic/babovka",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Czech cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Bábovka. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bábovka. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bábovka. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bábovka. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Bábovka. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q159754 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q159754 names more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q159754 description also states German, which was not applied. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q159754 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q159754 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Bábovka. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Bábovka. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Bábovka. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Bábovka. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Bábovka. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q159754 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q159754 names more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q159754 description also states German, which was not applied. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q159754 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q159754 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 164 (2026-12-15): world.food states Czech. Cuisine stays Czech. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Bábovka, https://cs.wikipedia.org/wiki/B%C3%A1bovka"
+    "authenticity_basis": "Bábovka (Czech Marbled Bundt Cake) - Traditional Czech Republic Recipe, https://world.food/recipes/czech-republic/babovka"
   },
   {
     "id": "smazenice",
@@ -1001002,11 +1001038,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Koprová omáčka (Czech Dill Sauce) - Traditional Czech Republic Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/czech-republic/koprova-omacka",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Czech cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Koprová omáčka. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Koprová omáčka. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Koprová omáčka. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Koprová omáčka. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Koprová omáčka. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q12030196 names more than one country of origin, which was not applied. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q12030196 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q12030196 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q12030196 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q12030196 part of or subclass does not state only Czech. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Koprová omáčka. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Koprová omáčka. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Koprová omáčka. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Koprová omáčka. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Koprová omáčka. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q12030196 names more than one country of origin, which was not applied. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q12030196 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q12030196 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q12030196 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q12030196 part of or subclass does not state only Czech. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 164 (2026-12-15): world.food states Czech. Cuisine stays Czech. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Koprová omáčka, https://cs.wikipedia.org/wiki/Koprov%C3%A1_om%C3%A1%C4%8Dka"
+    "authenticity_basis": "Koprová omáčka (Czech Dill Sauce) - Traditional Czech Republic Recipe, https://world.food/recipes/czech-republic/koprova-omacka"
   },
   {
     "id": "rajska-omacka",
@@ -1001924,11 +1001972,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Řízek (Czech Breaded Pork Cutlet) - Traditional Czech Republic Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/czech-republic/rizek",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Czech cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Řízek. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Řízek. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Řízek. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Řízek. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Řízek. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6099 states French, which was not applied. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6099 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6099 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6099 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6099 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Řízek. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Řízek. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Řízek. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Řízek. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Řízek. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6099 states French, which was not applied. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6099 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6099 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6099 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6099 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 164 (2026-12-15): world.food states Czech. Cuisine stays Czech. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Řízek, https://cs.wikipedia.org/wiki/%C5%98%C3%ADzek"
+    "authenticity_basis": "Řízek (Czech Breaded Pork Cutlet) - Traditional Czech Republic Recipe, https://world.food/recipes/czech-republic/rizek"
   },
   {
     "id": "cesnekova-polevka",
@@ -1001954,11 +1002014,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Česneková polévka (Garlic Soup) - Traditional Czech Republic Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/czech-republic/cesnekova-polevka",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Czech cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Česneková polévka. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Česneková polévka. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Česneková polévka. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Česneková polévka. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Česneková polévka. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q15121455 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q15121455 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q15121455 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q15121455 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q15121455 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Česneková polévka. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Česneková polévka. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Česneková polévka. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Česneková polévka. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Česneková polévka. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q15121455 states no country of origin. Cuisine stays Czech. Score stays 4. Pass 132 (2026-12-15): Wikidata Q15121455 states no cuisine. Cuisine stays Czech. Score stays 4. Pass 133 (2026-12-15): Wikidata Q15121455 description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 135 (2026-12-15): Wikidata Q15121455 cs description does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 137 (2026-12-15): Wikidata Q15121455 part of or subclass does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on cs.wikipedia.org does not state one cuisine. Cuisine stays Czech. Score stays 4. Pass 164 (2026-12-15): world.food states Czech. Cuisine stays Czech. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Česneková polévka, https://cs.wikipedia.org/wiki/%C4%8Cesnekov%C3%A1_pol%C3%A9vka"
+    "authenticity_basis": "Česneková polévka (Garlic Soup) - Traditional Czech Republic Recipe, https://world.food/recipes/czech-republic/cesnekova-polevka"
   },
   {
     "id": "livanec",
