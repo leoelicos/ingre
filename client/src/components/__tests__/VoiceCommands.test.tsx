@@ -26,7 +26,7 @@ const engine = (_lang: string, listener: Listener) => {
   starts += 1
   listeners.push(listener)
   listener.listening()
-  return { stop: jest.fn(), cancel: jest.fn() }
+  return { stop: () => listener.ended(), cancel: jest.fn() }
 }
 const setup = (): VoiceSetup => ({
   abilities: { webSpeech: true, record: false },
