@@ -14,6 +14,3 @@ https://github.com/leoelicos/ingre/actions/runs/<run-id>
 ```
 
 Download the artifact from that run and install it on an unmanaged Android device.
-
-## Plans (Google Play subscriptions, #314)
-
