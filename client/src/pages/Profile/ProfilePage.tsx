@@ -10,6 +10,8 @@ import { useAuthContext } from '../../utils/auth/AuthContext'
 import { changeTitle } from '../../utils/changeTitle'
 import { library } from '../../utils/library/recipeLibrary'
 import { useSaved } from '../../utils/saved/useSaved'
+import { useFlag } from '../../utils/flags/useFlag'
+import { SavedSkeleton } from './SavedSkeleton'
 import { LanguageSection } from './LanguageSection'
 import { PreferencesForm } from './PreferencesForm'
 
@@ -78,7 +80,9 @@ const Account: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
 
 const Saved: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
   const t = useT()
-  const names = savedNames(useSaved(loggedIn).ids)
+  const { ids, loading } = useSaved(loggedIn)
+  const names = savedNames(ids)
+  const skeleton = useFlag('optimistic') && loading
   return (
     <section
       aria-labelledby="profile-saved"
@@ -91,7 +95,8 @@ const Saved: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
         {t('profile.saved')}
       </h2>
       {!loggedIn && <p className="m-0 text-text">{t('profile.savedLogin')}</p>}
-      {loggedIn && names.length === 0 && (
+      {skeleton && <SavedSkeleton label={t('saved.loading')} />}
+      {loggedIn && !skeleton && names.length === 0 && (
         <p className="m-0 text-text">{t('profile.savedNone')}</p>
       )}
       {names.length > 0 && (

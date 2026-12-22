@@ -27,13 +27,16 @@ targets:
         embed: true
     settings:
       SWIFT_VERSION: "6.0"
-      TARGETED_DEVICE_FAMILY: "1"
+      # C.1: universal app, iPhone and iPad
+      TARGETED_DEVICE_FAMILY: "1,2"
       GENERATE_INFOPLIST_FILE: YES
       PRODUCT_BUNDLE_IDENTIFIER: com.leoelicos.ingre
       ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
       INFOPLIST_KEY_CFBundleDisplayName: INGRE
       INFOPLIST_FILE: Ingre/Info.plist
-      INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+      INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+      # C.1: iPad supports every orientation (required for multitasking)
+      INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
       INFOPLIST_KEY_NSSupportsLiveActivities: YES
   # C.3: Live Activity widget extension for the cook timer
   IngreWidgets:
