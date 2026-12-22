@@ -268662,11 +268662,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Tibok-tibok (Carabao Milk Pudding) - Traditional Philippines Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/philippines/tibok-tibok",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Filipino cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from opened category Category:Puddings. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Tibok-tibok, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tibok-tibok, https://en.wikipedia.org/wiki/Tibok-tibok. The dish's own page says it originated in the Philippine province of Pampanga. Pass 123 (2026-12-15): Opened Wikipedia: Tibok-tibok. The lead was read. Cuisine stays Filipino. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tibok-tibok. The lead does not name one origin. Cuisine stays Filipino. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tibok-tibok. The rest of the introduction does not name one origin. Cuisine stays Filipino. Score stays 4. Pass 131 (2026-12-15): Wikidata Q60763456 states no country of origin. Cuisine stays Filipino. Score stays 4. Pass 132 (2026-12-15): Wikidata Q60763456 cuisine states Kapampangan cuisine, which was not applied. Cuisine stays Filipino. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Filipino. Score stays 4. Pass 137 (2026-12-15): Wikidata Q60763456 part of or subclass does not state one cuisine. Cuisine stays Filipino. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Filipino. Cuisine stays Filipino. Score stays 4.",
+    "source_notes": "Bare expansion from opened category Category:Puddings. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Tibok-tibok, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Tibok-tibok, https://en.wikipedia.org/wiki/Tibok-tibok. The dish's own page says it originated in the Philippine province of Pampanga. Pass 123 (2026-12-15): Opened Wikipedia: Tibok-tibok. The lead was read. Cuisine stays Filipino. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Tibok-tibok. The lead does not name one origin. Cuisine stays Filipino. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Tibok-tibok. The rest of the introduction does not name one origin. Cuisine stays Filipino. Score stays 4. Pass 131 (2026-12-15): Wikidata Q60763456 states no country of origin. Cuisine stays Filipino. Score stays 4. Pass 132 (2026-12-15): Wikidata Q60763456 cuisine states Kapampangan cuisine, which was not applied. Cuisine stays Filipino. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Filipino. Score stays 4. Pass 137 (2026-12-15): Wikidata Q60763456 part of or subclass does not state one cuisine. Cuisine stays Filipino. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Filipino. Cuisine stays Filipino. Score stays 4. Pass 164 (2026-12-15): world.food states Filipino. Cuisine stays Filipino. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Tibok-tibok, https://en.wikipedia.org/wiki/Tibok-tibok. The dish's own page says it originated in the Philippine province of Pampanga.",
+    "authenticity_basis": "Tibok-tibok (Carabao Milk Pudding) - Traditional Philippines Recipe, https://world.food/recipes/philippines/tibok-tibok",
     "name_line": "Like a heartbeat, for the bubbles that barely break the surface when it is done."
   },
   {
@@ -272820,11 +272832,23 @@
         "verified": true,
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Barbecue Bologna - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/barbecue-bologna",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from opened category Category:Sausage dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Barbecue bologna, https://en.wikipedia.org/wiki/Barbecue_bologna. The dish's own page names American as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'cuisine of the Southern United States' is not what the page states; set to American from the page. Rechecked 2026-12-05. Wikipedia: Barbecue bologna, https://en.wikipedia.org/wiki/Barbecue_bologna. The dish's own page calls it a barbecue dish from the US state of Oklahoma. Pass 123 (2026-12-15): Opened Wikipedia: Barbecue bologna. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Barbecue bologna. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Barbecue bologna. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Barbecue bologna. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q120644116 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q120644116 cuisine states cuisine of the Southern United States, which was not applied. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q120644116 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion from opened category Category:Sausage dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Barbecue bologna, https://en.wikipedia.org/wiki/Barbecue_bologna. The dish's own page names American as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'cuisine of the Southern United States' is not what the page states; set to American from the page. Rechecked 2026-12-05. Wikipedia: Barbecue bologna, https://en.wikipedia.org/wiki/Barbecue_bologna. The dish's own page calls it a barbecue dish from the US state of Oklahoma. Pass 123 (2026-12-15): Opened Wikipedia: Barbecue bologna. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Barbecue bologna. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Barbecue bologna. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Barbecue bologna. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q120644116 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q120644116 cuisine states cuisine of the Southern United States, which was not applied. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q120644116 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Barbecue bologna, https://en.wikipedia.org/wiki/Barbecue_bologna. The dish's own page calls it a barbecue dish from the US state of Oklahoma."
+    "authenticity_basis": "Barbecue Bologna - Traditional United States Recipe, https://world.food/recipes/united-states/barbecue-bologna"
   },
   {
     "id": "brabantian-worstenbroodje",
@@ -314952,11 +314976,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:British cakes."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Queen Elizabeth Cake - Traditional Canada Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/canada/queen-elizabeth-cake",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Canadian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. Opened category: Category:British cakes. Name line from the etymology on Wikipedia: Queen Elizabeth cake, opened 2026-12-06. Rechecked 2026-12-06. Wikipedia: Queen Elizabeth cake, https://en.wikipedia.org/wiki/Queen_Elizabeth_cake. The dish's own page calls it a Canadian staple and a popular cake in Canada, while saying its origin is unsettled. The record said British; the page states what is written here. Pass 123 (2026-12-15): Opened Wikipedia: Queen Elizabeth cake. The lead was read. Cuisine stays Canadian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Queen Elizabeth cake. The lead does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Queen Elizabeth cake. The rest of the introduction does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q24993896 states no country of origin. Cuisine stays Canadian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q24993896 states no cuisine. Cuisine stays Canadian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q24993896 description does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q24993896 part of or subclass does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Canadian. Score stays 4.",
+    "source_notes": "Bare expansion. Opened category: Category:British cakes. Name line from the etymology on Wikipedia: Queen Elizabeth cake, opened 2026-12-06. Rechecked 2026-12-06. Wikipedia: Queen Elizabeth cake, https://en.wikipedia.org/wiki/Queen_Elizabeth_cake. The dish's own page calls it a Canadian staple and a popular cake in Canada, while saying its origin is unsettled. The record said British; the page states what is written here. Pass 123 (2026-12-15): Opened Wikipedia: Queen Elizabeth cake. The lead was read. Cuisine stays Canadian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Queen Elizabeth cake. The lead does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Queen Elizabeth cake. The rest of the introduction does not name one origin. Cuisine stays Canadian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q24993896 states no country of origin. Cuisine stays Canadian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q24993896 states no cuisine. Cuisine stays Canadian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q24993896 description does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q24993896 part of or subclass does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Canadian. Score stays 4. Pass 164 (2026-12-15): world.food states Canadian. Cuisine stays Canadian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Queen Elizabeth cake, https://en.wikipedia.org/wiki/Queen_Elizabeth_cake. The dish's own page calls it a Canadian staple and a popular cake in Canada, while saying its origin is unsettled.",
+    "authenticity_basis": "Queen Elizabeth Cake - Traditional Canada Recipe, https://world.food/recipes/canada/queen-elizabeth-cake",
     "name_line": "Named after Elizabeth II."
   },
   {
@@ -357509,11 +357545,23 @@
         "verified": true,
         "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Chicken Maryland - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/chicken-maryland",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chicken Maryland, https://en.wikipedia.org/wiki/Chicken_Maryland. The dish's own page names American as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'cuisine of the Southern United States' is not what the page states; set to American from the page. Page note: the page ties the dish to the US state of Maryland and says the name has other meanings in other nations (Argentina). Pass 123 (2026-12-15): Opened Wikipedia: Chicken Maryland. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chicken Maryland. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chicken Maryland. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chicken Maryland. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5096259 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5096259 cuisine states cuisine of the Southern United States, which was not applied. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5096259 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Chicken Maryland, https://en.wikipedia.org/wiki/Chicken_Maryland. The dish's own page names American as its cuisine or country. Rechecked 2026-12-05 (cuisine-field consistency): stored cuisine 'cuisine of the Southern United States' is not what the page states; set to American from the page. Page note: the page ties the dish to the US state of Maryland and says the name has other meanings in other nations (Argentina). Pass 123 (2026-12-15): Opened Wikipedia: Chicken Maryland. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Chicken Maryland. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Chicken Maryland. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Chicken Maryland. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5096259 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5096259 cuisine states cuisine of the Southern United States, which was not applied. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5096259 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chicken Maryland, https://en.wikipedia.org/wiki/Chicken_Maryland. The dish's own page names American as its cuisine or country."
+    "authenticity_basis": "Chicken Maryland - Traditional United States Recipe, https://world.food/recipes/united-states/chicken-maryland"
   },
   {
     "id": "charcoal-lighter-fluid",
@@ -439895,11 +439943,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Kentucky Cream Candy - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/kentucky-cream-candy",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:American desserts. Pass 123 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q123910268 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q123910268 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q123910268 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q123910268 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion from Wikipedia category Category:American desserts. Pass 123 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Kentucky cream candy. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q123910268 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q123910268 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q123910268 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q123910268 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kentucky cream candy, https://en.wikipedia.org/wiki/Kentucky_cream_candy"
+    "authenticity_basis": "Kentucky Cream Candy - Traditional United States Recipe, https://world.food/recipes/united-states/kentucky-cream-candy"
   },
   {
     "id": "sweet-stash",
@@ -452524,11 +452584,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Chicken à la King (Creamed Chicken with Vegetables) - Traditional United States Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/united-states/chicken-a-la-king",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is American cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: Chicken à la King. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Chicken à la King. The lead names American. Cuisine was Unspecified. Set to American. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Chicken à la King. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5096335 names more than one country of origin, which was not applied. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5096335 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5096335 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5096335 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4.",
+    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: Chicken à la King. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Chicken à la King. The lead names American. Cuisine was Unspecified. Set to American. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Chicken à la King. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5096335 names more than one country of origin, which was not applied. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5096335 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5096335 description does not state one cuisine. Cuisine stays American. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays American. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5096335 part of or subclass does not state one cuisine. Cuisine stays American. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only American. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): world.food states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Chicken à la King, https://en.wikipedia.org/wiki/Chicken_%C3%A0_la_King. The lead names American. Score 4."
+    "authenticity_basis": "Chicken à la King (Creamed Chicken with Vegetables) - Traditional United States Recipe, https://world.food/recipes/united-states/chicken-a-la-king"
   },
   {
     "id": "lady-grey-tea",
@@ -459936,11 +460008,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Kadhi Bari (Gram Flour Dumplings in Spiced Yogurt Curry) - Traditional India Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/india/kadhi-bari",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Indian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: Kadhi bari. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Kadhi bari. The lead names Indian. Cuisine was Unspecified. Set to Indian. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Kadhi bari. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q96385017 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q96385017 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q96385017 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q96385017 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4.",
+    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: Kadhi bari. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Kadhi bari. The lead names Indian. Cuisine was Unspecified. Set to Indian. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Kadhi bari. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q96385017 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q96385017 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q96385017 description does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q96385017 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 164 (2026-12-15): world.food states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Kadhi bari, https://en.wikipedia.org/wiki/Kadhi_bari. The lead names Indian. Score 4."
+    "authenticity_basis": "Kadhi Bari (Gram Flour Dumplings in Spiced Yogurt Curry) - Traditional India Recipe, https://world.food/recipes/india/kadhi-bari"
   },
   {
     "id": "ayigbe-biscuit",
@@ -684253,11 +684337,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Sango (Green Plantain and Shrimp Stew) - Traditional Ecuador Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/ecuador/sango",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Ecuadorian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Sango (gastronomía). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Sango (gastronomía). The lead names Ecuadorian. Cuisine was Unspecified. Set to Ecuadorian. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Sango (gastronomía). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Sango (gastronomía). No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q130101951 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q130101951 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q130101951 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Ecuadorian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q130101951 es description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q130101951 part of or subclass does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4.",
+    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Sango (gastronomía). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Sango (gastronomía). The lead names Ecuadorian. Cuisine was Unspecified. Set to Ecuadorian. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Sango (gastronomía). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ecuadorian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Sango (gastronomía). No tight frame naming one cuisine was applied. Cuisine stays Ecuadorian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q130101951 states no country of origin. Cuisine stays Ecuadorian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q130101951 states no cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q130101951 description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Ecuadorian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q130101951 es description does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q130101951 part of or subclass does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Ecuadorian. Score stays 4. Pass 164 (2026-12-15): world.food states Ecuadorian. Cuisine stays Ecuadorian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Sango (gastronomía), https://es.wikipedia.org/wiki/Sango_(gastronom%C3%ADa). The lead names Ecuadorian. Score 4."
+    "authenticity_basis": "Sango (Green Plantain and Shrimp Stew) - Traditional Ecuador Recipe, https://world.food/recipes/ecuador/sango"
   },
   {
     "id": "erradicacion-del-sufrimiento",
@@ -807994,11 +808090,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Eshkeneh (Persian Onion and Fenugreek Soup) - Traditional Iran Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/iran/eshkeneh",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Iranian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Primi piatti. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine Italian matched the language of the cited page, not what it says. Italian Wikipedia: Eshkeneh, https://it.wikipedia.org/wiki/Eshkeneh names other countries or cuisines, not Italian; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it a soup of Iranian cuisine. Cuisine restored as Iranian, score 4 (before the sweep: Italian, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Eshkeneh. The lead was read. Cuisine stays Iranian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Eshkeneh. The lead does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Eshkeneh. The rest of the introduction does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Eshkeneh. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Iranian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Eshkeneh. No tight frame naming one cuisine was applied. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5872280 states no country of origin. Cuisine stays Iranian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5872280 states no cuisine. Cuisine stays Iranian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5872280 description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5872280 it description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5872280 part of or subclass does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Iranian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Primi piatti. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine Italian matched the language of the cited page, not what it says. Italian Wikipedia: Eshkeneh, https://it.wikipedia.org/wiki/Eshkeneh names other countries or cuisines, not Italian; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it a soup of Iranian cuisine. Cuisine restored as Iranian, score 4 (before the sweep: Italian, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Eshkeneh. The lead was read. Cuisine stays Iranian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Eshkeneh. The lead does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Eshkeneh. The rest of the introduction does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Eshkeneh. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Iranian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Eshkeneh. No tight frame naming one cuisine was applied. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5872280 states no country of origin. Cuisine stays Iranian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5872280 states no cuisine. Cuisine stays Iranian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5872280 description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5872280 it description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5872280 part of or subclass does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 164 (2026-12-15): world.food states Iranian. Cuisine stays Iranian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Italian Wikipedia: Eshkeneh, https://it.wikipedia.org/wiki/Eshkeneh. The dish's own page; its lead, re-read 2026-12-05, names Iranian as the only cuisine or country of origin, so the score is 4."
+    "authenticity_basis": "Eshkeneh (Persian Onion and Fenugreek Soup) - Traditional Iran Recipe, https://world.food/recipes/iran/eshkeneh"
   },
   {
     "id": "morasa-polo",
@@ -808024,11 +808132,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Morasa Polo (Persian Jeweled Rice) - Traditional Iran Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/iran/morasa-polo",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Iranian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Primi piatti. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine Italian matched the language of the cited page, not what it says. Italian Wikipedia: Morasa polo, https://it.wikipedia.org/wiki/Morasa_polo names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it one of the versions of Iranian polo. Cuisine restored as Iranian, score 4 (before the sweep: Italian, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Morasa polo. The lead was read. Cuisine stays Iranian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Morasa polo. The lead does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Morasa polo. The rest of the introduction does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Morasa polo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Iranian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Morasa polo. No tight frame naming one cuisine was applied. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5690174 states no country of origin. Cuisine stays Iranian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5690174 states no cuisine. Cuisine stays Iranian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5690174 description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5690174 it description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Iranian. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Primi piatti. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine Italian matched the language of the cited page, not what it says. Italian Wikipedia: Morasa polo, https://it.wikipedia.org/wiki/Morasa_polo names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it one of the versions of Iranian polo. Cuisine restored as Iranian, score 4 (before the sweep: Italian, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Morasa polo. The lead was read. Cuisine stays Iranian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Morasa polo. The lead does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Morasa polo. The rest of the introduction does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Morasa polo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Iranian. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Morasa polo. No tight frame naming one cuisine was applied. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5690174 states no country of origin. Cuisine stays Iranian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5690174 states no cuisine. Cuisine stays Iranian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5690174 description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q5690174 it description does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Iranian. Score stays 4. Pass 164 (2026-12-15): world.food states Iranian. Cuisine stays Iranian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Italian Wikipedia: Morasa polo, https://it.wikipedia.org/wiki/Morasa_polo. The dish's own page; its lead, re-read 2026-12-05, names Iranian as the only cuisine or country of origin, so the score is 4."
+    "authenticity_basis": "Morasa Polo (Persian Jeweled Rice) - Traditional Iran Recipe, https://world.food/recipes/iran/morasa-polo"
   },
   {
     "id": "laghman-gastronomia",
@@ -812384,11 +812504,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Spandauer (Danish Pastries with Custard and Jam) - Traditional Denmark Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/denmark/spandauer",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Danish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from it.wikipedia category Dolci. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine Italian matched the language of the cited page, not what it says. Italian Wikipedia: Spandauer, https://it.wikipedia.org/wiki/Spandauer names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it a Danish pastry. Cuisine restored as Danish, score 4 (before the sweep: Italian, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Spandauer. The lead was read. Cuisine stays Danish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Spandauer. The lead does not name one origin. Cuisine stays Danish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Spandauer. The rest of the introduction does not name one origin. Cuisine stays Danish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Spandauer. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Danish. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Spandauer. No tight frame naming one cuisine was applied. Cuisine stays Danish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q12336567 states no country of origin. Cuisine stays Danish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q12336567 states no cuisine. Cuisine stays Danish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q12336567 description does not state one cuisine. Cuisine stays Danish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Danish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q12336567 part of or subclass does not state one cuisine. Cuisine stays Danish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Danish. Score stays 4.",
+    "source_notes": "Bare expansion from it.wikipedia category Dolci. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine Italian matched the language of the cited page, not what it says. Italian Wikipedia: Spandauer, https://it.wikipedia.org/wiki/Spandauer names no country or cuisine for it; blanked. Score 4 to 3. Audited 2026-12-05 (pass 43b audit): the sweep blanked this record, but the page calls it a Danish pastry. Cuisine restored as Danish, score 4 (before the sweep: Italian, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Spandauer. The lead was read. Cuisine stays Danish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Spandauer. The lead does not name one origin. Cuisine stays Danish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Spandauer. The rest of the introduction does not name one origin. Cuisine stays Danish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Spandauer. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Danish. Score stays 4. Pass 130 (2026-12-15): Opened it Wikipedia: Spandauer. No tight frame naming one cuisine was applied. Cuisine stays Danish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q12336567 states no country of origin. Cuisine stays Danish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q12336567 states no cuisine. Cuisine stays Danish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q12336567 description does not state one cuisine. Cuisine stays Danish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Danish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q12336567 part of or subclass does not state one cuisine. Cuisine stays Danish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on it.wikipedia.org does not state one cuisine. Cuisine stays Danish. Score stays 4. Pass 164 (2026-12-15): world.food states Danish. Cuisine stays Danish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Italian Wikipedia: Spandauer, https://it.wikipedia.org/wiki/Spandauer. The dish's own page; its lead, re-read 2026-12-05, names Danish as the only cuisine or country of origin, so the score is 4."
+    "authenticity_basis": "Spandauer (Danish Pastries with Custard and Jam) - Traditional Denmark Recipe, https://world.food/recipes/denmark/spandauer"
   },
   {
     "id": "formaggini-di-montevecchia",
@@ -823030,11 +823162,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Zuurkool (Dutch Sauerkraut Potato Mash) - Traditional Netherlands Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/netherlands/zuurkool",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Dutch cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from nl.wikipedia category Nederlandse keuken. Pass 123 (2026-12-15): Opened Wikipedia: Zuurkool. The lead was read. Cuisine stays Dutch. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Zuurkool. The lead does not name one origin. Cuisine stays Dutch. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Zuurkool. The rest of the introduction does not name one origin. Cuisine stays Dutch. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Zuurkool. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Dutch. Score stays 4. Pass 130 (2026-12-15): Opened nl Wikipedia: Zuurkool. No tight frame naming one cuisine was applied. Cuisine stays Dutch. Score stays 4. Pass 131 (2026-12-15): Wikidata Q154166 states no country of origin. Cuisine stays Dutch. Score stays 4. Pass 132 (2026-12-15): Wikidata Q154166 names more than one cuisine, which was not applied. Cuisine stays Dutch. Score stays 4. Pass 133 (2026-12-15): Wikidata Q154166 description does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Dutch. Score stays 4. Pass 135 (2026-12-15): Wikidata Q154166 nl description does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 137 (2026-12-15): Wikidata Q154166 part of or subclass does not state only Dutch. Cuisine stays Dutch. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on nl.wikipedia.org does not state one cuisine. Cuisine stays Dutch. Score stays 4.",
+    "source_notes": "Bare expansion from nl.wikipedia category Nederlandse keuken. Pass 123 (2026-12-15): Opened Wikipedia: Zuurkool. The lead was read. Cuisine stays Dutch. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Zuurkool. The lead does not name one origin. Cuisine stays Dutch. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Zuurkool. The rest of the introduction does not name one origin. Cuisine stays Dutch. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Zuurkool. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Dutch. Score stays 4. Pass 130 (2026-12-15): Opened nl Wikipedia: Zuurkool. No tight frame naming one cuisine was applied. Cuisine stays Dutch. Score stays 4. Pass 131 (2026-12-15): Wikidata Q154166 states no country of origin. Cuisine stays Dutch. Score stays 4. Pass 132 (2026-12-15): Wikidata Q154166 names more than one cuisine, which was not applied. Cuisine stays Dutch. Score stays 4. Pass 133 (2026-12-15): Wikidata Q154166 description does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Dutch. Score stays 4. Pass 135 (2026-12-15): Wikidata Q154166 nl description does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 137 (2026-12-15): Wikidata Q154166 part of or subclass does not state only Dutch. Cuisine stays Dutch. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on nl.wikipedia.org does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 164 (2026-12-15): world.food states Dutch. Cuisine stays Dutch. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Zuurkool, https://nl.wikipedia.org/wiki/Zuurkool"
+    "authenticity_basis": "Zuurkool (Dutch Sauerkraut Potato Mash) - Traditional Netherlands Recipe, https://world.food/recipes/netherlands/zuurkool"
   },
   {
     "id": "pruimencompote",
@@ -884243,11 +884387,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Miki (Fermented Rice and Sweet Potato Drink) - Traditional Japan Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/japan/miki",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Japanese cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Miki (bière). The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Miki (bière). The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Miki (bière). The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Miki (bière). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Miki (bière). No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3313722 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3313722 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3313722 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3313722 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Miki (bière). The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Miki (bière). The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Miki (bière). The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Miki (bière). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Miki (bière). No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3313722 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q3313722 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q3313722 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q3313722 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 164 (2026-12-15): world.food states Japanese. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Miki (bière), https://fr.wikipedia.org/wiki/Miki_(bi%C3%A8re)"
+    "authenticity_basis": "Miki (Fermented Rice and Sweet Potato Drink) - Traditional Japan Recipe, https://world.food/recipes/japan/miki"
   },
   {
     "id": "fukusaya",
@@ -890157,11 +890313,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Cabrito al pastor (Spit-Roasted Kid Goat) - Traditional Mexico Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/mexico/cabrito-al-pastor",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Mexican cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de México. Pass 123 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The lead was read. Cuisine stays Mexican. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The lead does not name one origin. Cuisine stays Mexican. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The rest of the introduction does not name one origin. Cuisine stays Mexican. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Mexican. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Cabrito al pastor. No tight frame naming one cuisine was applied. Cuisine stays Mexican. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16489885 states no country of origin. Cuisine stays Mexican. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16489885 states no cuisine. Cuisine stays Mexican. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16489885 description does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16489885 part of or subclass does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Mexican. Score stays 4.",
+    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de México. Pass 123 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The lead was read. Cuisine stays Mexican. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The lead does not name one origin. Cuisine stays Mexican. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The rest of the introduction does not name one origin. Cuisine stays Mexican. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Cabrito al pastor. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Mexican. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Cabrito al pastor. No tight frame naming one cuisine was applied. Cuisine stays Mexican. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16489885 states no country of origin. Cuisine stays Mexican. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16489885 states no cuisine. Cuisine stays Mexican. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16489885 description does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 137 (2026-12-15): Wikidata Q16489885 part of or subclass does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 164 (2026-12-15): world.food states Mexican. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Cabrito al pastor, https://es.wikipedia.org/wiki/Cabrito_al_pastor"
+    "authenticity_basis": "Cabrito al pastor (Spit-Roasted Kid Goat) - Traditional Mexico Recipe, https://world.food/recipes/mexico/cabrito-al-pastor"
   },
   {
     "id": "aegiale-hesperiaris",
@@ -920326,11 +920494,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Faschierte Laibchen - Traditional Austria Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/austria/faschierte-laibchen",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Austrian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche. Pass 123 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The lead was read. Cuisine stays Austrian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The lead does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The rest of the introduction does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Austrian. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Faschierte Laibchen. No tight frame naming one cuisine was applied. Cuisine stays Austrian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1397302 states no country of origin. Cuisine stays Austrian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1397302 states no cuisine. Cuisine stays Austrian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1397302 description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Austrian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1397302 de description does not state only Austrian. Cuisine stays Austrian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1397302 part of or subclass does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state only Austrian. Cuisine stays Austrian. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche. Pass 123 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The lead was read. Cuisine stays Austrian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The lead does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The rest of the introduction does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Faschierte Laibchen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Austrian. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Faschierte Laibchen. No tight frame naming one cuisine was applied. Cuisine stays Austrian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1397302 states no country of origin. Cuisine stays Austrian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1397302 states no cuisine. Cuisine stays Austrian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1397302 description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Austrian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1397302 de description does not state only Austrian. Cuisine stays Austrian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1397302 part of or subclass does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state only Austrian. Cuisine stays Austrian. Score stays 4. Pass 164 (2026-12-15): world.food states Austrian. Cuisine stays Austrian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Faschierte Laibchen, https://de.wikipedia.org/wiki/Faschierte_Laibchen"
+    "authenticity_basis": "Faschierte Laibchen - Traditional Austria Recipe, https://world.food/recipes/austria/faschierte-laibchen"
   },
   {
     "id": "butterschnitzel",
@@ -920686,11 +920866,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Grenadiermarsch (Austrian Potato and Pasta Hash) - Traditional Austria Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/austria/grenadiermarsch",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Austrian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche. Pass 123 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The lead was read. Cuisine stays Austrian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The lead does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The rest of the introduction does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Austrian. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Grenadiermarsch. No tight frame naming one cuisine was applied. Cuisine stays Austrian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1545649 states no country of origin. Cuisine stays Austrian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1545649 names more than one cuisine, which was not applied. Cuisine stays Austrian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1545649 description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Austrian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1545649 de description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1545649 part of or subclass does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state only Austrian. Cuisine stays Austrian. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche. Pass 123 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The lead was read. Cuisine stays Austrian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The lead does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The rest of the introduction does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Grenadiermarsch. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Austrian. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Grenadiermarsch. No tight frame naming one cuisine was applied. Cuisine stays Austrian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1545649 states no country of origin. Cuisine stays Austrian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1545649 names more than one cuisine, which was not applied. Cuisine stays Austrian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1545649 description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Austrian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1545649 de description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1545649 part of or subclass does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state only Austrian. Cuisine stays Austrian. Score stays 4. Pass 164 (2026-12-15): world.food states Austrian. Cuisine stays Austrian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Grenadiermarsch, https://de.wikipedia.org/wiki/Grenadiermarsch"
+    "authenticity_basis": "Grenadiermarsch (Austrian Potato and Pasta Hash) - Traditional Austria Recipe, https://world.food/recipes/austria/grenadiermarsch"
   },
   {
     "id": "blutpudding",
@@ -921256,11 +921448,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Polsterzipf (Austrian Jam-Filled Pastry Pillows) - Traditional Austria Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/austria/polsterzipf",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Austrian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche. Pass 123 (2026-12-15): Opened Wikipedia: Polsterzipf. The lead was read. Cuisine stays Austrian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Polsterzipf. The lead does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Polsterzipf. The rest of the introduction does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Polsterzipf. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Austrian. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Polsterzipf. No tight frame naming one cuisine was applied. Cuisine stays Austrian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1553379 states no country of origin. Cuisine stays Austrian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1553379 states no cuisine. Cuisine stays Austrian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1553379 description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1553379 de description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1553379 part of or subclass does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays Austrian. Score stays 4.",
+    "source_notes": "Bare expansion from de.wikipedia category Österreichische Küche. Pass 123 (2026-12-15): Opened Wikipedia: Polsterzipf. The lead was read. Cuisine stays Austrian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Polsterzipf. The lead does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Polsterzipf. The rest of the introduction does not name one origin. Cuisine stays Austrian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Polsterzipf. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Austrian. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Polsterzipf. No tight frame naming one cuisine was applied. Cuisine stays Austrian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1553379 states no country of origin. Cuisine stays Austrian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1553379 states no cuisine. Cuisine stays Austrian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1553379 description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q1553379 de description does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1553379 part of or subclass does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays Austrian. Score stays 4. Pass 164 (2026-12-15): world.food states Austrian. Cuisine stays Austrian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Polsterzipf, https://de.wikipedia.org/wiki/Polsterzipf"
+    "authenticity_basis": "Polsterzipf (Austrian Jam-Filled Pastry Pillows) - Traditional Austria Recipe, https://world.food/recipes/austria/polsterzipf"
   },
   {
     "id": "grammelpogatscherl",
@@ -927663,11 +927867,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Blodpudding (Swedish Blood Pudding) - Traditional Sweden Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/sweden/blodpudding",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Swedish cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from sv.wikipedia category Svenska maträtter. Pass 123 (2026-12-15): Opened Wikipedia: Blodpudding. The lead was read. Cuisine stays Swedish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Blodpudding. The lead does not name one origin. Cuisine stays Swedish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Blodpudding. The rest of the introduction does not name one origin. Cuisine stays Swedish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Blodpudding. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Swedish. Score stays 4. Pass 130 (2026-12-15): Opened sv Wikipedia: Blodpudding. No tight frame naming one cuisine was applied. Cuisine stays Swedish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q115714743 states no country of origin. Cuisine stays Swedish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q115714743 names more than one cuisine, which was not applied. Cuisine stays Swedish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q115714743 description does not state one cuisine. Cuisine stays Swedish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Swedish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q115714743 sv description does not state one cuisine. Cuisine stays Swedish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q115714743 part of or subclass does not state one cuisine. Cuisine stays Swedish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on sv.wikipedia.org does not state one cuisine. Cuisine stays Swedish. Score stays 4.",
+    "source_notes": "Bare expansion from sv.wikipedia category Svenska maträtter. Pass 123 (2026-12-15): Opened Wikipedia: Blodpudding. The lead was read. Cuisine stays Swedish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Blodpudding. The lead does not name one origin. Cuisine stays Swedish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Blodpudding. The rest of the introduction does not name one origin. Cuisine stays Swedish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Blodpudding. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Swedish. Score stays 4. Pass 130 (2026-12-15): Opened sv Wikipedia: Blodpudding. No tight frame naming one cuisine was applied. Cuisine stays Swedish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q115714743 states no country of origin. Cuisine stays Swedish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q115714743 names more than one cuisine, which was not applied. Cuisine stays Swedish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q115714743 description does not state one cuisine. Cuisine stays Swedish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Swedish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q115714743 sv description does not state one cuisine. Cuisine stays Swedish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q115714743 part of or subclass does not state one cuisine. Cuisine stays Swedish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on sv.wikipedia.org does not state one cuisine. Cuisine stays Swedish. Score stays 4. Pass 164 (2026-12-15): world.food states Swedish. Cuisine stays Swedish. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Blodpudding, https://sv.wikipedia.org/wiki/Blodpudding"
+    "authenticity_basis": "Blodpudding (Swedish Blood Pudding) - Traditional Sweden Recipe, https://world.food/recipes/sweden/blodpudding"
   },
   {
     "id": "fattiga-riddare",
@@ -930350,11 +930566,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Witchetty Grub - Traditional Australia Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/australia/witchetty-grub",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Australian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Witchetty grub. The lead was read. Cuisine stays Australian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Witchetty grub. The lead does not name one origin. Cuisine stays Australian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Witchetty grub. The rest of the introduction does not name one origin. Cuisine stays Australian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Witchetty grub. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Australian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1476479 states no country of origin. Cuisine stays Australian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1476479 states no cuisine. Cuisine stays Australian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1476479 description does not state one cuisine. Cuisine stays Australian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Australian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1476479 part of or subclass does not state one cuisine. Cuisine stays Australian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Australian. Score stays 4.",
+    "source_notes": "Bare expansion from en.wikipedia category Australian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Witchetty grub. The lead was read. Cuisine stays Australian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Witchetty grub. The lead does not name one origin. Cuisine stays Australian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Witchetty grub. The rest of the introduction does not name one origin. Cuisine stays Australian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Witchetty grub. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Australian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1476479 states no country of origin. Cuisine stays Australian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1476479 states no cuisine. Cuisine stays Australian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1476479 description does not state one cuisine. Cuisine stays Australian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Australian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1476479 part of or subclass does not state one cuisine. Cuisine stays Australian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Australian. Score stays 4. Pass 164 (2026-12-15): world.food states Australian. Cuisine stays Australian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Witchetty grub, https://en.wikipedia.org/wiki/Witchetty_grub"
+    "authenticity_basis": "Witchetty Grub - Traditional Australia Recipe, https://world.food/recipes/australia/witchetty-grub"
   },
   {
     "id": "bogong-moth",
@@ -955499,11 +955727,23 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
+    ,
+      {
+        "kind": "opened-page",
+        "title": "Smetana (Russian Sour Cream) - Traditional Russia Recipe",
+        "author": "",
+        "year": "",
+        "url": "https://world.food/recipes/russia/smetana",
+        "publication": "world.food",
+        "accessed": "2026-12-15",
+        "verified": true,
+        "note": "The page states the dish is Russian cuisine. No other country is named."
+      }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine russe. Pass 123 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The lead was read. Cuisine stays Russian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The lead does not name one origin. Cuisine stays Russian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The rest of the introduction does not name one origin. Cuisine stays Russian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Russian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Smetana (produit laitier). No tight frame naming one cuisine was applied. Cuisine stays Russian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q326061 names more than one country of origin, which was not applied. Cuisine stays Russian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q326061 cuisine states Ukrainian, which was not applied. Cuisine stays Russian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q326061 part of or subclass does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Russian. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine russe. Pass 123 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The lead was read. Cuisine stays Russian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The lead does not name one origin. Cuisine stays Russian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The rest of the introduction does not name one origin. Cuisine stays Russian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Smetana (produit laitier). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Russian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Smetana (produit laitier). No tight frame naming one cuisine was applied. Cuisine stays Russian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q326061 names more than one country of origin, which was not applied. Cuisine stays Russian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q326061 cuisine states Ukrainian, which was not applied. Cuisine stays Russian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q326061 part of or subclass does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 164 (2026-12-15): world.food states Russian. Cuisine stays Russian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Wikipedia: Smetana (produit laitier), https://fr.wikipedia.org/wiki/Smetana_(produit_laitier)"
+    "authenticity_basis": "Smetana (Russian Sour Cream) - Traditional Russia Recipe, https://world.food/recipes/russia/smetana"
   },
   {
     "id": "sbitene",
