@@ -1,6 +1,6 @@
 import { useT } from '../../i18n'
 import type { FC, ReactNode } from 'react'
-import { lazy, Suspense, useState } from 'react'
+import { lazy, useState } from 'react'
 import { capitaliseFirst } from '../../utils/capitaliseFirst'
 import { Button, ToggleButton } from '../../lib/aria'
 import { AllergenTags } from '../../components/AllergenTags'
@@ -30,6 +30,7 @@ import {
 } from '../../utils/explore/sections'
 import type { RecipeFilter } from '../../utils/filters/filters'
 import { NO_RECIPE_FILTER, recipeFilterOn } from '../../utils/filters/filters'
+import { PanelBoundary } from '../../components/ErrorBoundary'
 import { useFlag } from '../../utils/flags/useFlag'
 import { library } from '../../utils/library/recipeLibrary'
 import type { Diet } from '../../utils/profile/locks'
@@ -279,13 +280,13 @@ const RecipeGroup: FC<{
     <div>
       <h3 className={GROUP_HEADING}>{title}</h3>
       {cards ? (
-        <Suspense fallback={null}>
+        <PanelBoundary>
           <RecipeCards
             recipes={recipes}
             pickedIds={controls.pickedIds}
             onTogglePicked={controls.onTogglePicked}
           />
-        </Suspense>
+        </PanelBoundary>
       ) : (
         <RecipeRows
           rows={recipes.map((recipe) => ({

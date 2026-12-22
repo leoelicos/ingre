@@ -1,11 +1,12 @@
 import { useT } from '../../i18n'
 import type { FC } from 'react'
-import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { lazy, useEffect, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useAuthContext } from '../../utils/auth/AuthContext'
 import { changeTitle } from '../../utils/changeTitle'
 import { useChips } from '../../utils/chips/useChips'
 import { useExplore } from '../../utils/explore/ExploreContext'
+import { PanelBoundary } from '../../components/ErrorBoundary'
 import { useFlag } from '../../utils/flags/useFlag'
 import { usePersonal } from '../../utils/profile/personal'
 import { useSaved } from '../../utils/saved/useSaved'
@@ -123,14 +124,14 @@ export const ListPage: FC = () => {
           <Ingredients state={ingredients} />
         </div>
         {expiry && (
-          <Suspense fallback={null}>
+          <PanelBoundary>
             <ExpiryPantry />
-          </Suspense>
+          </PanelBoundary>
         )}
         {planner && (
-          <Suspense fallback={null}>
+          <PanelBoundary>
             <MealPlanner loggedIn={loggedIn} />
-          </Suspense>
+          </PanelBoundary>
         )}
         <p
           role="status"

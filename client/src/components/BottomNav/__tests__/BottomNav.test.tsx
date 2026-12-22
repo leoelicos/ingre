@@ -41,11 +41,13 @@ describe('bottom navigation (#227)', () => {
     )
   })
 
-  it('every tab is at least 44px tall', () => {
+  it('every tab is at least 44px tall and shrinks cleanly on 320px screens', () => {
     renderNav('/')
     nav()
       .getAllByRole('link')
-      .forEach((link) => expect(link).toHaveClass('min-h-[56px]'))
+      .forEach((link) =>
+        expect(link).toHaveClass('min-h-[56px]', 'min-w-0', 'truncate')
+      )
   })
 
   it.each([

@@ -1,6 +1,6 @@
 import { formatItemCount, translate, useT } from '../../i18n'
 import type { FC } from 'react'
-import { lazy, Suspense, useState } from 'react'
+import { lazy, useState } from 'react'
 import { groupChips } from '../../utils/chips/chips'
 import type { ChipFilter } from '../../utils/filters/filters'
 import {
@@ -10,6 +10,7 @@ import {
   chipMatches
 } from '../../utils/filters/filters'
 import { Sheet } from '../../components/Sheet'
+import { PanelBoundary } from '../../components/ErrorBoundary'
 import { useFlag } from '../../utils/flags/useFlag'
 import { ChipGroups } from './Chips'
 import { EXTRA_SCOPE, extraAmount } from './chipText'
@@ -93,9 +94,9 @@ export const ExtraBody: FC<{ state: IngredientsState }> = ({ state }) => {
         view={chipView(state, EXTRA_SCOPE, panel, extraAmount)}
       />
       {photoScan && (
-        <Suspense fallback={null}>
+        <PanelBoundary>
           <PhotoScanPanel onAdd={state.add} />
-        </Suspense>
+        </PanelBoundary>
       )}
       <section
         aria-labelledby={ADD_HEADING_ID}

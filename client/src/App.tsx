@@ -23,6 +23,12 @@ import { useServerFlags } from './utils/flags/useServerFlags'
 
 import { BottomNav } from './components/BottomNav/BottomNav'
 import { SeasonalBanner } from './components/SeasonalBanner/SeasonalBanner'
+import {
+  PanelBoundary,
+  RouteErrorBoundary,
+  RouteFallback,
+  RouteFocus
+} from './components/ErrorBoundary'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { NoMatch } from './pages/Admin/NoMatch'
 import { ListPage } from './pages/List/ListPage'
@@ -200,141 +206,144 @@ export const Ingre: FC = () => {
             <StoreProvider>
               <ExploreProvider>
                 <GuestsProvider>
+                  <RouteFocus />
                   <FirstRun>
                     <SkipLink />
                     <Header />
                     {/* D.18: seasonal banner, only with the seasonal flag and an active campaign. */}
                     <SeasonalBanner />
-                    <Suspense fallback={null}>
-                      <Routes>
-                        <Route
-                          path="/setup"
-                          element={<Setup />}
-                        />
-                        <Route
-                          path="/"
-                          element={<ListPage />}
-                        />
-                        <Route
-                          path="/war-room"
-                          element={
-                            <PageMain>
-                              <WarRoom />
-                            </PageMain>
-                          }
-                        />
-                        <Route
-                          path="/cook/:id"
-                          element={<CookPage />}
-                        />
-                        <Route
-                          path="/demo"
-                          element={<DemoPage />}
-                        />
-                        <Route
-                          path="/ideas"
-                          element={<IdeasPage />}
-                        />
-                        <Route
-                          path="/import"
-                          element={<ImportPage />}
-                        />
-                        <Route
-                          path="/profile"
-                          element={<ProfilePage />}
-                        />
-                        <Route
-                          path="/household"
-                          element={<HouseholdPage />}
-                        />
-                        <Route
-                          path="/saved"
-                          element={<SavedRedirect />}
-                        />
-                        <Route
-                          path="/ingredients"
-                          element={<WorkspaceRedirect />}
-                        />
-                        <Route
-                          path="/tapoff"
-                          element={<WorkspaceRedirect />}
-                        />
-                        {/* D.20: brand health dashboard (behind ?flags=brandhealth, admins only) */}
-                        <Route
-                          path="/admin/brand-health"
-                          element={<BrandHealth />}
-                        />
-                        <Route
-                          path="/owner"
-                          element={<OwnerAnalytics />}
-                        />
-                        {/* admin */}
-                        <Route
-                          path="/login"
-                          element={
-                            <PageMain>
-                              <Login />
-                            </PageMain>
-                          }
-                        />
-                        <Route
-                          path="/signup"
-                          element={
-                            <PageMain>
-                              <Signup />
-                            </PageMain>
-                          }
-                        />
-                        <Route
-                          path="/dishes"
-                          element={
-                            <PageMain>
-                              <DishesPage />
-                            </PageMain>
-                          }
-                        />
-                        <Route
-                          path="/dishes/:id"
-                          element={
-                            <PageMain>
-                              <DishDetailPage />
-                            </PageMain>
-                          }
-                        />
-                        {/* D.14: /help only with the help flag; otherwise the usual not-found page. */}
-                        <Route
-                          path="/help"
-                          element={
-                            help ? (
-                              <HelpPage />
-                            ) : (
+                    <RouteErrorBoundary>
+                      <Suspense fallback={<RouteFallback />}>
+                        <Routes>
+                          <Route
+                            path="/setup"
+                            element={<Setup />}
+                          />
+                          <Route
+                            path="/"
+                            element={<ListPage />}
+                          />
+                          <Route
+                            path="/war-room"
+                            element={
+                              <PageMain>
+                                <WarRoom />
+                              </PageMain>
+                            }
+                          />
+                          <Route
+                            path="/cook/:id"
+                            element={<CookPage />}
+                          />
+                          <Route
+                            path="/demo"
+                            element={<DemoPage />}
+                          />
+                          <Route
+                            path="/ideas"
+                            element={<IdeasPage />}
+                          />
+                          <Route
+                            path="/import"
+                            element={<ImportPage />}
+                          />
+                          <Route
+                            path="/profile"
+                            element={<ProfilePage />}
+                          />
+                          <Route
+                            path="/household"
+                            element={<HouseholdPage />}
+                          />
+                          <Route
+                            path="/saved"
+                            element={<SavedRedirect />}
+                          />
+                          <Route
+                            path="/ingredients"
+                            element={<WorkspaceRedirect />}
+                          />
+                          <Route
+                            path="/tapoff"
+                            element={<WorkspaceRedirect />}
+                          />
+                          {/* D.20: brand health dashboard (behind ?flags=brandhealth, admins only) */}
+                          <Route
+                            path="/admin/brand-health"
+                            element={<BrandHealth />}
+                          />
+                          <Route
+                            path="/owner"
+                            element={<OwnerAnalytics />}
+                          />
+                          {/* admin */}
+                          <Route
+                            path="/login"
+                            element={
+                              <PageMain>
+                                <Login />
+                              </PageMain>
+                            }
+                          />
+                          <Route
+                            path="/signup"
+                            element={
+                              <PageMain>
+                                <Signup />
+                              </PageMain>
+                            }
+                          />
+                          <Route
+                            path="/dishes"
+                            element={
+                              <PageMain>
+                                <DishesPage />
+                              </PageMain>
+                            }
+                          />
+                          <Route
+                            path="/dishes/:id"
+                            element={
+                              <PageMain>
+                                <DishDetailPage />
+                              </PageMain>
+                            }
+                          />
+                          {/* D.14: /help only with the help flag; otherwise the usual not-found page. */}
+                          <Route
+                            path="/help"
+                            element={
+                              help ? (
+                                <HelpPage />
+                              ) : (
+                                <PageMain>
+                                  <NoMatch />
+                                </PageMain>
+                              )
+                            }
+                          />
+                          <Route
+                            path="*"
+                            element={
                               <PageMain>
                                 <NoMatch />
                               </PageMain>
-                            )
-                          }
-                        />
-                        <Route
-                          path="*"
-                          element={
-                            <PageMain>
-                              <NoMatch />
-                            </PageMain>
-                          }
-                        />
-                      </Routes>
-                    </Suspense>
+                            }
+                          />
+                        </Routes>
+                      </Suspense>
+                    </RouteErrorBoundary>
                   </FirstRun>
                   {/* D.15: GitHub link and "Made by", only with the credits flag. */}
                   {credits && (
-                    <Suspense fallback={null}>
+                    <PanelBoundary>
                       <Credits />
-                    </Suspense>
+                    </PanelBoundary>
                   )}
                   {voiceCommands && (
-                    <Suspense fallback={null}>
+                    <PanelBoundary>
                       <VoiceCommands />
-                    </Suspense>
+                    </PanelBoundary>
                   )}
                   <BottomNav />
                   <ColdStartNotice />

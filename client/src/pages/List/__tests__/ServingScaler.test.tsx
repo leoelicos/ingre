@@ -16,8 +16,8 @@ const openRow = async (
   return within(details)
 }
 
-const scalerOf = (row: ReturnType<typeof within>) =>
-  within(row.getByRole('region', { name: 'Serving scaler' }))
+const scalerOf = async (row: ReturnType<typeof within>) =>
+  within(await row.findByRole('region', { name: 'Serving scaler' }))
 
 describe('Feature: Serving scaler in a recipe row, behind the scaler flag (A.8)', () => {
   beforeEach(() => {
@@ -40,7 +40,7 @@ describe('Feature: Serving scaler in a recipe row, behind the scaler flag (A.8)'
     window.history.pushState({}, '', '/?flags=scaler')
     pick('dahl')
     renderList()
-    const scaler = scalerOf(await openRow(user, 'Red lentil dahl'))
+    const scaler = await scalerOf(await openRow(user, 'Red lentil dahl'))
     expect(scaler.getByRole('textbox', { name: 'Servings' })).toHaveValue('2')
     expect(scaler.getByText('Red lentils: 150 g')).toBeInTheDocument()
     await user.click(scaler.getByRole('button', { name: /^Increase/ }))
@@ -55,7 +55,7 @@ describe('Feature: Serving scaler in a recipe row, behind the scaler flag (A.8)'
     window.history.pushState({}, '', '/?flags=scaler')
     pick('dahl')
     renderList()
-    const scaler = scalerOf(await openRow(user, 'Red lentil dahl'))
+    const scaler = await scalerOf(await openRow(user, 'Red lentil dahl'))
     const box = scaler.getByRole('textbox', { name: 'Servings' })
     await user.clear(box)
     await user.type(box, '3')
@@ -70,7 +70,7 @@ describe('Feature: Serving scaler in a recipe row, behind the scaler flag (A.8)'
     pick('dahl')
     renderList()
     const before = localStorage.getItem('ingre.list.copies')
-    const scaler = scalerOf(await openRow(user, 'Red lentil dahl'))
+    const scaler = await scalerOf(await openRow(user, 'Red lentil dahl'))
     await user.click(scaler.getByRole('button', { name: /^Increase/ }))
     expect(localStorage.getItem('ingre.list.copies')).toBe(before)
   })

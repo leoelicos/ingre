@@ -27,7 +27,7 @@ const Bar: FC<{ room: WarRoomState }> = ({ room }) => {
         room={room}
         example={room.example}
       />
-      <div className="flex items-center gap-1">
+      <div className="flex flex-wrap items-center gap-1">
         <KindToggle room={room} />
         <LastStrip room={room} />
       </div>

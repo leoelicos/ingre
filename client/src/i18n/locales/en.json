@@ -790,5 +790,13 @@
     "problemQuantity": "Every ingredient needs an amount above 0.",
     "listTitle": "Recipes you imported",
     "listEmpty": "None yet."
+  },
+  "resilience": {
+    "loading": "Loading…",
+    "title": "This page could not load",
+    "body": "Check your connection or reload to get the latest version.",
+    "panelBody": "This section could not load.",
+    "retry": "Try again",
+    "reload": "Reload page"
   }
 }
