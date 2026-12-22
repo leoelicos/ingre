@@ -120,15 +120,25 @@ export type InventoryItemInput = {
   unit?: InputMaybe<Scalars['String']['input']>
 }
 
+/** A.13: the meal planning calendar; days are "YYYY-MM-DD" */
+export type MealPlanEntry = {
+  _id: Scalars['ID']['output']
+  day: Scalars['String']['output']
+  libraryId: Scalars['String']['output']
+}
+
 export type Mutation = {
   /** adds up to 100 items, all or none */
   addInventoryItems: Array<InventoryItem>
+  addMealPlanEntry: MealPlanEntry
   addUser: Auth
   /** queues an import of a public recipe page; at most 3 in progress per user */
   importRecipe: ImportJob
   login: Auth
   makeUserPro: User
+  moveMealPlanEntry: MealPlanEntry
   removeInventoryItem: Scalars['Boolean']['output']
+  removeMealPlanEntry: Scalars['Boolean']['output']
   removeRecipe: Scalars['Boolean']['output']
   saveRecipe: Recipe
   /** #314: a native app's purchase, verified with the store. purchaseToken is Google's purchase token or Apple's signed transaction (JWS) */
@@ -139,6 +149,20 @@ export type Mutation = {
 
 export type MutationAddInventoryItemsArgs = {
   items: Array<InventoryItemInput>
+}
+
+export type MutationAddMealPlanEntryArgs = {
+  day: Scalars['String']['input']
+  libraryId: Scalars['String']['input']
+}
+
+export type MutationMoveMealPlanEntryArgs = {
+  _id: Scalars['ID']['input']
+  day: Scalars['String']['input']
+}
+
+export type MutationRemoveMealPlanEntryArgs = {
+  _id: Scalars['ID']['input']
 }
 
 export type MutationAddUserArgs = {
@@ -193,16 +217,23 @@ export type PortionsChangeInput = {
 
 export type Query = {
   checkEmailAlreadyExists: Scalars['Boolean']['output']
+  getMealPlan: Array<MealPlanEntry>
   getNumSavedRecipes: Scalars['Int']['output']
   getRecipe: Recipe
   getSavedRecipes: Array<Recipe>
   getUser: User
   importJob: ImportJob
   inventoryItems: Array<InventoryItem>
+  searchRecipes: Array<Recipe>
 }
 
 export type QueryCheckEmailAlreadyExistsArgs = {
   email: Scalars['String']['input']
+}
+
+export type QueryGetMealPlanArgs = {
+  from: Scalars['String']['input']
+  to: Scalars['String']['input']
 }
 
 export type QueryGetRecipeArgs = {
@@ -211,6 +242,11 @@ export type QueryGetRecipeArgs = {
 
 export type QueryImportJobArgs = {
   _id: Scalars['ID']['input']
+}
+
+export type QuerySearchRecipesArgs = {
+  limit?: InputMaybe<Scalars['Int']['input']>
+  query: Scalars['String']['input']
 }
 
 export type Recipe = {

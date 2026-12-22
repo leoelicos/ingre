@@ -5,6 +5,10 @@ import { recipeTypeDefs } from './recipe'
 import { inventoryTypeDefs } from './inventory'
 import { sessionTypeDefs } from './session'
 import { userTypeDefs } from './user'
+import { passkeyTypeDefs } from './passkey'
+import { uploadTypeDefs } from './upload'
+import { mealPlanTypeDefs } from './mealPlan'
+import { householdTypeDefs } from './household'
 import { importTypeDefs } from './importJob'
 import { typeDefs } from '../typeDefs'
 
@@ -30,6 +34,10 @@ describe('B.13 modular schema', () => {
         inventoryTypeDefs,
         sessionTypeDefs,
         userTypeDefs,
+        passkeyTypeDefs,
+        uploadTypeDefs,
+        mealPlanTypeDefs,
+        householdTypeDefs,
         importTypeDefs
       ].join('\n')
     })
@@ -42,12 +50,18 @@ describe('B.13 modular schema', () => {
     const fields = Object.keys(served.getQueryType()?.getFields() ?? {}).sort()
     expect(fields).toEqual([
       'checkEmailAlreadyExists',
+      'getHousehold',
+      'getHouseholdItems',
+      'getMealPlan',
       'getNumSavedRecipes',
       'getRecipe',
       'getSavedRecipes',
+      'featureFlags',
       'getUser',
       'importJob',
-      'inventoryItems'
+      'inventoryItems',
+      'searchRecipes',
+      'upload'
     ])
   })
 

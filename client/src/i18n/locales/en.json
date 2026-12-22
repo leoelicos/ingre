@@ -110,7 +110,8 @@
     "failed": "Couldn't update your saved recipes. Try again.",
     "save": "Save",
     "saveRecipe": "Save {{name}}",
-    "unsaveRecipe": "Unsave {{name}}"
+    "unsaveRecipe": "Unsave {{name}}",
+    "loading": "Loading saved recipes…"
   },
   "ingredients": {
     "title": "Ingredients",
@@ -141,6 +142,50 @@
     "filter": "Filter extra",
     "empty": "Nothing extra yet. Add staples and anything else below."
   },
+  "cook": {
+    "close": "Close cook mode",
+    "open": "Open cook mode",
+    "step": "Step {{n}} of {{total}}",
+    "previous": "Previous",
+    "repeat": "Repeat",
+    "next": "Next",
+    "noSteps": "This recipe has no steps yet.",
+    "voiceStart": "Start voice commands",
+    "voiceStop": "Stop voice commands",
+    "voiceHint": "Listening. Say next, previous or repeat.",
+    "voiceUnsupported": "Voice commands need a browser with speech recognition. The buttons work everywhere.",
+    "voiceDenied": "The microphone is blocked, so voice commands are off. Use the buttons.",
+    "voiceNoSpeech": "Nothing was heard. Press Start voice commands to try again.",
+    "voiceFailed": "Voice commands are not working here. Use the buttons.",
+    "screenMayTurnOff": "Your screen may turn off while you cook."
+  },
+  "photoscan": {
+    "title": "Scan a photo",
+    "intro": "Take or choose a photo of what you have. We suggest items and you check them before anything is added.",
+    "privacy": "The photo stays on this device. Nothing is uploaded.",
+    "take": "Take a photo",
+    "choose": "Choose a photo",
+    "consent": "Scanning downloads a {{megabytes}} MB model to this device once. After that it works offline. Download it now?",
+    "consentYes": "Download and scan",
+    "consentNo": "Not now",
+    "working": "Scanning the photo…",
+    "downloading": "Downloading the model",
+    "failed": "The scan did not work. Type what you have instead.",
+    "none": "Nothing recognised in that photo. Type what you have instead.",
+    "list": "Items to add",
+    "itemName": "Name of item {{n}}",
+    "confidence": "{{percent}}% match. Please confirm.",
+    "manual": "Added by you",
+    "remove": "Remove {{name}}",
+    "typeLabel": "Type an item to add",
+    "addItem": "Add item",
+    "empty": "No items yet. Scan a photo or type an item.",
+    "confirm_one": "Add {{count}} item to Extra",
+    "confirm_other": "Add {{count}} items to Extra",
+    "added_one": "{{count}} item added to Extra",
+    "added_other": "{{count}} items added to Extra",
+    "unknown": "Not in our list, so not added: {{names}}"
+  },
   "fab": {
     "recipe": "Recipe",
     "pantry": "Pantry Item",
@@ -163,6 +208,24 @@
     "sourceLabel": "{{source}}, {{name}} ({{unit}})",
     "removeQuestion": "Remove {{name}} from {{source}}?",
     "amountSeparator": ", "
+  },
+  "pantry": {
+    "title": "Pantry expiry",
+    "empty": "Nothing in your pantry yet.",
+    "alert_one": "{{count}} item expires within {{days}} days: {{names}}",
+    "alert_other": "{{count}} items expire within {{days}} days: {{names}}",
+    "ingredient": "Ingredient",
+    "useBy": "Use by",
+    "add": "Add to pantry",
+    "remove": "Remove {{name}}",
+    "removeShort": "Remove",
+    "badge": {
+      "expired": "Expired",
+      "today": "Expires today",
+      "tomorrow": "Expires tomorrow",
+      "days_one": "Expires in {{count}} day",
+      "days_other": "Expires in {{count}} days"
+    }
   },
   "substitutes": {
     "title": "Substitutes",
@@ -350,6 +413,10 @@
     "thanks": "Thank you for your purchase!",
     "reference": "Your purchase reference is <token/>",
     "redirect": "You will now be redirected to the home page."
+  },
+  "help": {
+    "title": "Help",
+    "empty": "No questions yet."
   },
   "notFound": {
     "message": "Page Not Found",
@@ -655,6 +722,122 @@
     "next": "Next",
     "pageSize": "Rows per page"
   },
+  "coldStart": {
+    "waking": "Waking up the server. The first request after it has been idle can take about a minute."
+  },
+  "voiceCommands": {
+    "title": "Voice commands",
+    "help": "Try “add milk”, “search pasta” or “go to profile”.",
+    "permission": "Voice commands use your microphone. Nothing starts until you allow it.",
+    "allow": "Allow microphone",
+    "notNow": "Not now",
+    "listen": "Start listening",
+    "stop": "Stop listening",
+    "type": "Type a command",
+    "run": "Run command",
+    "added": "Added {{name}}",
+    "searched": "Searching for {{term}}",
+    "went": "Done",
+    "notFound": "Couldn’t find {{term}}",
+    "unknown": "Sorry, I didn’t understand “{{text}}”"
+  },
+  "nutrition": {
+    "title": "Nutrition (approximate)",
+    "perServing": "Per serving: {{energyKcal}} kcal, protein {{proteinG}} g, fat {{fatG}} g, carbs {{carbsG}} g",
+    "notCounted": "Based on {{counted}} of {{lines}} ingredients; not counted: {{items}}",
+    "separator": ", ",
+    "disclaimer": "Approximate values from USDA FoodData Central"
+  },
+  "ownerAnalytics": {
+    "title": "Owner analytics",
+    "local": "Counts from this device’s event log only. Nothing is sent anywhere.",
+    "event": "Event",
+    "days7": "Last 7 days",
+    "days30": "Last 30 days",
+    "listsCreated": "Lists created",
+    "recipesViewed": "Recipes viewed"
+  },
+  "dish": {
+    "indexTitle": "Dishes",
+    "indexIntro": "Traditional dishes from the library. This is a reading page, not a shopping list.",
+    "search": "Search dishes",
+    "searchPlaceholder": "Name",
+    "cuisine": "Cuisine",
+    "category": "Category",
+    "allCuisines": "All cuisines",
+    "allCategories": "All categories",
+    "empty": "No dishes match.",
+    "more": "Show more",
+    "back": "All dishes",
+    "otherNames": "Other names",
+    "siblings": "Related dishes",
+    "sources": "Sources",
+    "attest5": "A source from this dish's own tradition names it.",
+    "attest4": "An opened reference names it and one cuisine. A source from that tradition has not been opened yet.",
+    "attest3": "Its own page was opened. No single cuisine is stated.",
+    "missing": "This dish is not in the library view.",
+    "loading": "Loading dishes.",
+    "loadFailed": "The dish index did not load.",
+    "count": "{{count}} dishes"
+  },
+  "scaler": {
+    "title": "Serving scaler",
+    "servings": "Servings",
+    "line": "{{name}}: {{amount}}"
+  },
+  "cards": {
+    "label": "Recipe cards",
+    "add": "Add {{title}} to list",
+    "remove": "Remove {{title}} from list"
+  },
+  "cartExport": {
+    "copy": "Copy as text",
+    "csv": "Download CSV",
+    "copied": "List copied",
+    "copyFailed": "Couldn’t copy the list"
+  },
+  "cookWith": {
+    "title": "Cook with what you have",
+    "uses_one": "Uses {{count}} of your {{total}} ingredients",
+    "uses_other": "Uses {{count}} of your {{total}} ingredients"
+  },
+  "planner": {
+    "title": "Meal planner",
+    "previous": "Previous week",
+    "next": "Next week",
+    "range": "{{from}} to {{to}}",
+    "recipes": "Recipes to plan",
+    "choose": "Choose a day",
+    "plan": "Plan {{title}} for",
+    "move": "Move {{title}} to",
+    "remove": "Remove {{title}} from {{day}}",
+    "removeShort": "Remove",
+    "failed": "Could not save your meal plan."
+  },
+  "household": {
+    "title": "Household list",
+    "loading": "Loading your household… the server may take a few seconds to wake up.",
+    "loadingList": "Loading the list…",
+    "loadFailed": "Could not load your household.",
+    "retry": "Try again",
+    "intro": "Share one shopping list with the people you live with. It refreshes every few seconds.",
+    "start": "Start a household",
+    "startHint": "You get an invite code to share.",
+    "codeLabel": "Invite code",
+    "join": "Join",
+    "joinHint": "Or join one with its invite code.",
+    "joinFailed": "That code did not work. Check it and try again.",
+    "members_one": "{{count}} person in this household",
+    "members_other": "{{count}} people in this household",
+    "listTitle": "Shared list",
+    "empty": "Nothing on the list yet.",
+    "addLabel": "Add an item",
+    "add": "Add",
+    "remove": "Remove {{name}}",
+    "leave": "Leave household",
+    "changeFailed": "That change did not save, so the list is back as it was.",
+    "open": "Open the household list"
+  },
   "importRecipe": {
     "title": "Import a recipe",
     "intro": "Paste the address of a recipe page. Our server reads the page, and you check and change the recipe before anything is saved. It only works for pages that publish their recipe as structured data. Instagram, TikTok and other social posts are not supported.",
@@ -687,28 +870,5 @@
     "problemQuantity": "Every ingredient needs an amount above 0.",
     "listTitle": "Recipes you imported",
     "listEmpty": "None yet."
-  },
-  "dish": {
-    "indexTitle": "Dishes",
-    "indexIntro": "Traditional dishes from the library. This is a reading page, not a shopping list.",
-    "search": "Search dishes",
-    "searchPlaceholder": "Name",
-    "cuisine": "Cuisine",
-    "category": "Category",
-    "allCuisines": "All cuisines",
-    "allCategories": "All categories",
-    "empty": "No dishes match.",
-    "more": "Show more",
-    "back": "All dishes",
-    "otherNames": "Other names",
-    "siblings": "Related dishes",
-    "sources": "Sources",
-    "attest5": "A source from this dish's own tradition names it.",
-    "attest4": "An opened reference names it and one cuisine. A source from that tradition has not been opened yet.",
-    "attest3": "Its own page was opened. No single cuisine is stated.",
-    "missing": "This dish is not in the library view.",
-    "loading": "Loading dishes.",
-    "loadFailed": "The dish index did not load.",
-    "count": "{{count}} dishes"
   }
 }

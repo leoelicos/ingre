@@ -1,4 +1,5 @@
 import {
+  FLAGS,
   FLAGS_KEY,
   flagsFromSearch,
   isEnabled,
@@ -21,8 +22,28 @@ const memory = (): Storage => {
 }
 
 describe('feature flags (#208)', () => {
+  it('household is a known flag, off until named', () => {
+    expect(FLAGS).toContain('household')
+    expect(flagsFromSearch('?flags=household')).toEqual(['household'])
+    expect(isEnabled('household', resolveFlags('', memory()))).toBe(false)
+  })
+
   it('are all off until someone turns them on', () => {
     expect(isEnabled('tiers', resolveFlags('', memory()))).toBe(false)
+  })
+
+  it('cookmode (A.2) is a flag: off by default, on with ?flags=cookmode', () => {
+    expect(isEnabled('cookmode', resolveFlags('', memory()))).toBe(false)
+    expect(
+      isEnabled('cookmode', resolveFlags('?flags=cookmode', memory()))
+    ).toBe(true)
+  })
+
+  it('photoscan (A.1) is a flag: off by default, on with ?flags=photoscan', () => {
+    expect(isEnabled('photoscan', resolveFlags('', memory()))).toBe(false)
+    expect(
+      isEnabled('photoscan', resolveFlags('?flags=photoscan', memory()))
+    ).toBe(true)
   })
 
   it('parseFlags keeps the known flags and drops the rest', () => {

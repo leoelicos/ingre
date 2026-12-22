@@ -27,7 +27,7 @@ public func closedChips(_ names: [String]) -> [NameChip] { names.map { NameChip(
 public let showsKeyIngredientPreview = false
 public let showsBadges = false
 
-public struct Line: Equatable, Sendable {
+public struct Line: Codable, Equatable, Sendable {
     public let ingredientId: String
     public let name: String
     public let quantity: Double
@@ -40,7 +40,7 @@ public struct Line: Equatable, Sendable {
     }
 }
 
-public struct StoredRecipe: Equatable, Sendable {
+public struct StoredRecipe: Codable, Equatable, Sendable {
     public let id: String
     public let name: String
     public var lines: [Line]
@@ -54,7 +54,7 @@ public struct StoredRecipe: Equatable, Sendable {
 }
 
 /// Explore keeps the original. Recipes keeps the edited copy.
-public struct ListMemory: Equatable, Sendable {
+public struct ListMemory: Codable, Equatable, Sendable {
     public var originals: [String: StoredRecipe]
     public var copies: [String: StoredRecipe]
     public init(originals: [String: StoredRecipe] = [:], copies: [String: StoredRecipe] = [:]) {
@@ -88,14 +88,14 @@ public func setPortions(_ memory: ListMemory, _ id: String, _ portions: Int) -> 
     guard let copy = memory.copies[id] else { return memory }
     let next = clampPortions(Double(portions))
     if next == copy.portions { return memory }
-    let factor = Double(next) / Double(max(copy.portions, 1))
     var updated = copy
     updated.portions = next
+    // C.11: the same math as the web scaler. Lines are kept, even at 0, as before.
     updated.lines = copy.lines.map { line in
         Line(
             ingredientId: line.ingredientId,
             name: line.name,
-            quantity: line.quantity * factor,
+            quantity: scaleQuantity(line.quantity, from: Double(max(copy.portions, 1)), to: Double(next)),
             measure: line.measure
         )
     }
