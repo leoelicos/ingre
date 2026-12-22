@@ -51,3 +51,7 @@ open Ingre.xcodeproj
 - **Cost:** everything is free. Donations only; no paid APIs or add-ons.
 - **Scaling:** one small API instance and one database are enough for a hobby app. Catalogue reads are small; polling (no WebSockets) keeps connections short.
 - **Backups and restore:** see [docs/BACKUP_RESTORE.md](docs/BACKUP_RESTORE.md). Back up with `server/scripts/backup.sh` before migrations.
+
+## Feature flags
+
+Every feature flag is off by default. [docs/FEATURE_FLAGS.md](docs/FEATURE_FLAGS.md) lists all 23 client flags and the server flags (`FEATURE_FLAGS` and the `featureFlags` query), what each one turns on, and what it needs before it is turned on for everyone.
