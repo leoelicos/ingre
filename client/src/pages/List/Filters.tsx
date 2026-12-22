@@ -18,6 +18,7 @@ import {
 } from 'react-aria-components'
 import { Collapse } from '../../components/Collapse'
 import { dietLabel } from '../Profile/PreferencesForm'
+import { PRESS, useMicro } from '../../utils/motion/micro'
 import { categoryLabel } from '../../utils/chips/chips'
 import type {
   ChipFilter,
@@ -46,16 +47,19 @@ export const FilterButton: FC<{
   open: boolean
   active: number
   onPress: () => void
-}> = ({ panelId, open, active, onPress }) => (
-  <Button
-    aria-expanded={open}
-    aria-controls={panelId}
-    onPress={onPress}
-    className={ACTION_BUTTON}
-  >
-    {filterButtonText(active)}
-  </Button>
-)
+}> = ({ panelId, open, active, onPress }) => {
+  const micro = useMicro()
+  return (
+    <Button
+      aria-expanded={open}
+      aria-controls={panelId}
+      onPress={onPress}
+      className={micro ? ACTION_BUTTON + ' ' + PRESS : ACTION_BUTTON}
+    >
+      {filterButtonText(active)}
+    </Button>
+  )
+}
 
 /** The row of actions just below a section's header button (#182). */
 export const ActionsRow: FC<{ label: string; children: ReactNode }> = ({
@@ -332,8 +336,9 @@ export const RecipeFilterPanel: FC<{
 export const HiddenNote: FC<{ hidden: number; onClear: () => void }> = ({
   hidden,
   onClear
-}) =>
-  hidden === 0 ? null : (
+}) => {
+  const micro = useMicro()
+  return hidden === 0 ? null : (
     <div className="flex flex-wrap items-center gap-2">
       <p
         role="status"
@@ -343,9 +348,10 @@ export const HiddenNote: FC<{ hidden: number; onClear: () => void }> = ({
       </p>
       <Button
         onPress={onClear}
-        className={ACTION_BUTTON}
+        className={micro ? ACTION_BUTTON + ' ' + PRESS : ACTION_BUTTON}
       >
         {translate('filter.clear')}
       </Button>
     </div>
   )
+}
