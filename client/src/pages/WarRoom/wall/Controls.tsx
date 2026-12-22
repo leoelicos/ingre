@@ -273,7 +273,7 @@ export const KindToggle: FC<{ room: WarRoomState }> = ({ room }) => {
         <Radio
           key={kind}
           value={kind}
-          className="inline-flex h-9 cursor-pointer items-center rounded-pill px-2.5 text-xs font-semibold text-text-secondary data-[focus-visible]:focus-ring data-[selected]:bg-surface data-[selected]:text-text data-[selected]:shadow-chip"
+          className="inline-flex min-h-[44px] cursor-pointer items-center rounded-pill px-2.5 text-xs font-semibold text-text-secondary data-[focus-visible]:focus-ring data-[selected]:bg-surface data-[selected]:text-text data-[selected]:shadow-chip"
         >
           {t(KIND_LABEL[kind])}
         </Radio>
@@ -287,7 +287,7 @@ export const LastStrip: FC<{ room: WarRoomState }> = ({ room }) => {
   const t = useT()
   const { last } = room
   return (
-    <div className="flex h-9 min-w-0 flex-1 items-center justify-end gap-1">
+    <div className="flex min-h-[44px] min-w-0 flex-1 items-center justify-end gap-1">
       <p
         role="status"
         className="m-0 flex min-w-0 items-center gap-1 truncate text-xs font-semibold text-text"
@@ -308,7 +308,7 @@ export const LastStrip: FC<{ room: WarRoomState }> = ({ room }) => {
             : t('warRoomWall.undoLabel', { label: last.label })
         }
         onPress={room.undo}
-        className="inline-flex h-9 shrink-0 items-center rounded-pill border-2 border-current px-3 text-xs font-semibold text-primary data-[disabled]:border-transparent data-[disabled]:text-transparent data-[focus-visible]:focus-ring"
+        className="inline-flex min-h-[44px] shrink-0 items-center rounded-pill border-2 border-current px-3 text-xs font-semibold text-primary data-[disabled]:border-transparent data-[disabled]:text-transparent data-[focus-visible]:focus-ring"
       >
         {t('warRoomEntry.undo')}
       </Button>

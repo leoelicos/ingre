@@ -1,6 +1,6 @@
 import { translate, useT } from '../../i18n'
 import type { FC } from 'react'
-import { lazy, Suspense, useCallback, useState } from 'react'
+import { lazy, useCallback, useState } from 'react'
 import { Group, Input, Label, NumberField } from 'react-aria-components'
 import { SaveButton } from '../../components/SaveButton'
 import type { LibraryIngredient, LibraryRecipe } from '../../types/library'
@@ -18,6 +18,7 @@ import type { Chip, CopyEntry } from '../../utils/chips/chips'
 import { startSection } from '../../utils/chips/chips'
 import type { ChipsState } from '../../utils/chips/useChips'
 import { containsLine, itemsAllergens } from '../../utils/library/allergens'
+import { PanelBoundary } from '../../components/ErrorBoundary'
 import { useFlag } from '../../utils/flags/useFlag'
 import { catalogue } from '../../utils/library/recipeLibrary'
 import type { SavedState } from '../../utils/saved/useSaved'
@@ -127,12 +128,12 @@ export const OriginalDetails: FC<{
         title={title}
       />
       {nutritionOn && (
-        <Suspense fallback={null}>
+        <PanelBoundary>
           <NutritionPanel
             recipe={recipe}
             items={items}
           />
-        </Suspense>
+        </PanelBoundary>
       )}
       <Method recipe={recipe} />
       <Notes notes={recipeNotes(lines)} />
@@ -231,7 +232,7 @@ const CopyChips: FC<{ entry: CopyEntry; list: ChipsState; chips: Chip[] }> = ({
         />
         <ChipAllergens chip={chip} />
         {substitutions && (
-          <Suspense fallback={null}>
+          <PanelBoundary>
             <Substitutes
               id={chip.id}
               name={chip.name}
@@ -241,7 +242,7 @@ const CopyChips: FC<{ entry: CopyEntry; list: ChipsState; chips: Chip[] }> = ({
                 if (!has(item.id)) list.setAmount(entry.recipe.id, item.id, 1)
               }}
             />
-          </Suspense>
+          </PanelBoundary>
         )}
       </>
     )
@@ -305,12 +306,12 @@ export const CopyDetails: FC<{
         onChange={(portions) => list.setPortions(entry.recipe.id, portions)}
       />
       {scaler && (
-        <Suspense fallback={null}>
+        <PanelBoundary>
           <ServingScaler
             lines={entry.lines}
             portions={entry.copy.portions}
           />
-        </Suspense>
+        </PanelBoundary>
       )}
       <CopyChips
         entry={entry}

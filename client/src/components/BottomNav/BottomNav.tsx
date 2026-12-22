@@ -6,11 +6,11 @@ import type { Tab } from '../../utils/nav/tabs'
 import { activeTabs, tabs } from '../../utils/nav/tabs'
 
 const TAB =
-  'flex min-h-[56px] flex-1 items-center justify-center rounded-control px-2 text-sm font-semibold text-text no-underline focus-visible:focus-ring'
+  'flex min-h-[56px] min-w-0 flex-1 items-center justify-center truncate rounded-control px-1.5 text-sm font-semibold text-text no-underline focus-visible:focus-ring sm:px-2'
 const TAB_ON = 'bg-chip-active text-primary'
 
 const TabLink: FC<{ tab: Tab; current: boolean }> = ({ tab, current }) => (
-  <li className="flex flex-1">
+  <li className="flex min-w-0 flex-1">
     <Link
       to={tab.to}
       aria-current={current ? 'page' : undefined}
