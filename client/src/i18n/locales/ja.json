@@ -103,7 +103,8 @@
     "failed": "保存したレシピを更新できませんでした。もう一度お試しください。",
     "save": "保存",
     "saveRecipe": "{{name}}を保存",
-    "unsaveRecipe": "{{name}}の保存を解除"
+    "unsaveRecipe": "{{name}}の保存を解除",
+    "loading": "保存したレシピを読み込み中…"
   },
   "ingredients": {
     "title": "材料",
@@ -134,6 +135,31 @@
     "filter": "「追加」を絞り込む",
     "empty": "追加の品はまだありません。常備品などをプラスから追加してください。"
   },
+  "photoscan": {
+    "title": "写真でスキャン",
+    "intro": "手元にあるものの写真を撮るか選んでください。候補を出しますので、追加する前に確認してください。",
+    "privacy": "写真はこの端末の中だけで使われ、アップロードされません。",
+    "take": "写真を撮る",
+    "choose": "写真を選ぶ",
+    "consent": "スキャンでは、約{{megabytes}}MBのモデルをこの端末に一度だけダウンロードします。その後はオフラインでも使えます。今ダウンロードしますか？",
+    "consentYes": "ダウンロードしてスキャン",
+    "consentNo": "今はしない",
+    "working": "写真をスキャン中…",
+    "downloading": "モデルをダウンロード中",
+    "failed": "スキャンできませんでした。代わりに手で入力してください。",
+    "none": "この写真からは何も見つかりませんでした。代わりに手で入力してください。",
+    "list": "追加する項目",
+    "itemName": "項目{{n}}の名前",
+    "confidence": "{{percent}}％一致。確認してください。",
+    "manual": "手入力",
+    "remove": "{{name}}を外す",
+    "typeLabel": "追加する項目を入力",
+    "addItem": "項目を追加",
+    "empty": "まだ項目がありません。写真をスキャンするか、手で入力してください。",
+    "confirm_other": "{{count}}個を「追加」に入れる",
+    "added_other": "{{count}}個を「追加」に入れました",
+    "unknown": "リストにないため追加しませんでした：{{names}}"
+  },
   "fab": {
     "recipe": "レシピ",
     "pantry": "常備品",
@@ -156,6 +182,22 @@
     "sourceLabel": "{{source}}、{{name}}（{{unit}}）",
     "removeQuestion": "{{source}}から{{name}}を削除しますか？",
     "amountSeparator": "、"
+  },
+  "pantry": {
+    "title": "パントリーの期限",
+    "empty": "パントリーにはまだ何もありません。",
+    "alert_other": "{{days}}日以内に期限が切れるものが{{count}}個あります：{{names}}",
+    "ingredient": "材料",
+    "useBy": "期限",
+    "add": "パントリーに追加",
+    "remove": "{{name}}を削除",
+    "removeShort": "削除",
+    "badge": {
+      "expired": "期限切れ",
+      "today": "今日が期限",
+      "tomorrow": "明日が期限",
+      "days_other": "あと{{count}}日"
+    }
   },
   "substitutes": {
     "title": "代用品",
@@ -347,6 +389,7 @@
     "message": "ページが見つかりません",
     "goHome": "ホームへ戻る"
   },
+  "help": { "title": "ヘルプ", "empty": "まだ質問はありません。" },
   "hygiene": {
     "title": "食品の安全",
     "separate": "生の肉や卵は、加熱済みの食品やそのまま食べる食品と分けておきましょう。",
@@ -641,6 +684,15 @@
     "previous": "前へ",
     "next": "次へ",
     "pageSize": "1ページの行数"
+  },
+  "ownerAnalytics": {
+    "title": "オーナー分析",
+    "local": "この端末のイベントログのみを集計します。どこにも送信されません。",
+    "event": "イベント",
+    "days7": "過去7日間",
+    "days30": "過去30日間",
+    "listsCreated": "作成したリスト",
+    "recipesViewed": "閲覧したレシピ"
   },
   "dish": {
     "indexTitle": "料理",
