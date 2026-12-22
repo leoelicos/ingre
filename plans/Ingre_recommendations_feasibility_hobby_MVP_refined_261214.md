@@ -392,10 +392,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## B.15 Feature Flags and Gradual Rollout
 **Acceptance criteria:**
-- [ ] Postgres/Supabase flag table or simple store.
-- [ ] Flag off hides feature; on shows it.
-- [ ] Flag helper tests pass.
-- [ ] Client and server both respect flags.
+- [x] Postgres/Supabase flag table or simple store. *(Simple store: the server setting `FEATURE_FLAGS=a,b`, empty by default. No migration.)*
+- [x] Flag off hides feature; on shows it. *(Server: `featureFlagEnabled(name)` is false unless `FEATURE_FLAGS` lists the name. Client: a flag the server lists is on, as if the device had opted in with `?flags=`.)*
+- [x] Flag helper tests pass. *(`server/src/featureFlags/featureFlags.test.ts`, `client/src/utils/flags/__tests__/serverFlags.test.ts` and `useServerFlags.test.tsx`.)*
+- [ ] Client and server both respect flags. *(Partly: the server can read its flags, and the client loads them with the `featureFlags` query and adds them to its own. No existing feature checks a server flag yet, and server flags only add: a flag the device turned on stays on even if the server does not list it.)*
 
 ## B.16 Database Indexing and Query Optimization
 **Acceptance criteria:**
