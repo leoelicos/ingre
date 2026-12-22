@@ -29,7 +29,8 @@ describe('listMigrations', () => {
       '0011_rls_policies.sql',
       '0012_households.sql',
       '0013_import_jobs.sql',
-      '0014_rls_policies_extended.sql'
+      '0014_rls_policies_extended.sql',
+      '0015_query_performance_indexes.sql'
     ])
     expect(migrations[0]?.sql).toContain('create table recipes')
   })
@@ -56,7 +57,8 @@ describe('migrate', () => {
       '0011_rls_policies.sql',
       '0012_households.sql',
       '0013_import_jobs.sql',
-      '0014_rls_policies_extended.sql'
+      '0014_rls_policies_extended.sql',
+      '0015_query_performance_indexes.sql'
     ])
     expect(await tableNames(db)).toEqual([
       'analytics_events',
@@ -87,7 +89,7 @@ describe('migrate', () => {
     const { db, close } = await createMigratedTestDb()
     expect(await migrate(db, listMigrations())).toEqual([])
     const rows = await db.query('select count(*) as n from schema_migrations')
-    expect(readInt(onlyRow(rows), 'n')).toBe(14)
+    expect(readInt(onlyRow(rows), 'n')).toBe(15)
     await close()
   })
 

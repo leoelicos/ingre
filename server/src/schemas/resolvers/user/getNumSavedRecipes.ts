@@ -8,7 +8,7 @@ export const getNumSavedRecipes = async (
   { dataSources, user }: MyContext
 ): Promise<number> => {
   const { _id } = requireUser(user)
-  const foundUser = await dataSources.userApi.findOneUserById({ id: _id })
-  if (!foundUser) throw new NotFoundError('Could not find user')
-  return foundUser['numSavedRecipes']
+  const count = await dataSources.userApi.countUserSavedRecipes({ id: _id })
+  if (count === null) throw new NotFoundError('Could not find user')
+  return count
 }

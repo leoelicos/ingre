@@ -122,15 +122,35 @@ export const createSaveIngredient = async ({
 
 export const createSaveIngredients = async ({
   ingredients,
-  ...apis
-}: IngredientApis & { ingredients: Array<IngredientInput> }) =>
-  fulfilledValues(
+  categoryApi,
+  ingredientApi
+}: IngredientApis & { ingredients: Array<IngredientInput> }) => {
+  const categoryCache = new Map<
+    string,
+    ReturnType<IngredientApis['categoryApi']['findOrCreateCategory']>
+  >()
+  const dedupedCategoryApi: IngredientApis['categoryApi'] = {
+    findOrCreateCategory: ({ categoryName }) => {
+      const key = categoryName.trim()
+      const existing = categoryCache.get(key)
+      if (existing !== undefined) return existing
+      const pending = categoryApi.findOrCreateCategory({ categoryName })
+      categoryCache.set(key, pending)
+      return pending
+    }
+  }
+  return fulfilledValues(
     await Promise.allSettled(
       ingredients.map((ingredientInput) =>
-        createSaveIngredient({ ingredientInput, ...apis })
+        createSaveIngredient({
+          ingredientInput,
+          categoryApi: dedupedCategoryApi,
+          ingredientApi
+        })
       )
     )
   )
+}
 
 // saves a recipe to the database
 export const saveRecipe = async (

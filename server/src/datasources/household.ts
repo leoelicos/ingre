@@ -16,6 +16,8 @@ const CODE_LENGTH = 8
 const CODE_ATTEMPTS = 8
 const PUBLIC_ID = /^[0-9a-f]{24}$/
 export const MAX_HOUSEHOLD_ITEM_NAME = 200
+/** Safety cap on household list items returned in one query. */
+export const MAX_HOUSEHOLD_ITEMS_LIST = 500
 const MAX_INGREDIENT_ID = 100
 
 export const newInviteCode = (): string =>
@@ -174,8 +176,9 @@ export class HouseholdApi extends SqlStore {
         `select ${ITEM_COLUMNS} from household_items i
          join household_members m on m.household_id = i.household_id
          join users u on u.id = m.user_id
-         where u.public_id = $1 order by i.id`,
-        [userId]
+         where u.public_id = $1 order by i.id
+         limit $2`,
+        [userId, MAX_HOUSEHOLD_ITEMS_LIST]
       )
     ).map(toItem)
 
