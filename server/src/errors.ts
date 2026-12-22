@@ -11,6 +11,14 @@ export class AuthenticationError extends GraphQLError {
   }
 }
 
+/** The input is not valid (a bad date, an empty id). */
+export class ValidationError extends GraphQLError {
+  constructor(message: string) {
+    super(message, { extensions: { code: 'BAD_USER_INPUT' } })
+    this.name = 'ValidationError'
+  }
+}
+
 export class NotFoundError extends GraphQLError {
   constructor(message: string) {
     super(message, { extensions: { code: 'NOT_FOUND' } })
@@ -18,10 +26,25 @@ export class NotFoundError extends GraphQLError {
   }
 }
 
+/** The input is well-formed GraphQL but not an acceptable value. */
+export class InvalidInputError extends GraphQLError {
+  constructor(message: string) {
+    super(message, { extensions: { code: 'BAD_USER_INPUT' } })
+    this.name = 'InvalidInputError'
+  }
+}
+
 export class ConflictError extends GraphQLError {
   constructor(message: string) {
     super(message, { extensions: { code: 'CONFLICT' } })
     this.name = 'ConflictError'
+  }
+}
+
+export class InputError extends GraphQLError {
+  constructor(message: string) {
+    super(message, { extensions: { code: 'BAD_USER_INPUT' } })
+    this.name = 'InputError'
   }
 }
 

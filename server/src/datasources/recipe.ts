@@ -8,6 +8,11 @@ import { customisationSchema } from '../schemas/customisation'
 import { NotFoundError } from '../errors'
 import type { SqlClient } from '../postgres/sql'
 import type { CustomisationDoc, RecipePopulated } from '../schemas/types'
+import {
+  cachedCatalogueRead,
+  forgetCached,
+  recipeCacheKey
+} from '../cache/catalogueCache'
 import { SqlStore } from './sqlStore'
 
 const recipeRow = z.object({
@@ -91,6 +96,10 @@ export const selectRecipes = async (
   }))
 }
 
+/** How many search results to return unless the caller asks for fewer or more. */
+const DEFAULT_SEARCH_LIMIT = 20
+const MAX_SEARCH_LIMIT = 50
+
 /** A line to save: a catalogue ingredient (from IngredientApi) as the user named it. */
 export interface RecipeLine {
   readonly _id: string
@@ -162,12 +171,46 @@ export class RecipeApi extends SqlStore {
       return recipe
     })
 
-  public getRecipe = async (publicId: string) =>
-    (
-      await selectRecipes(this.sql, 'from recipes r where r.public_id = $1', [
-        publicId
-      ])
-    )[0] ?? null
+  public getRecipe = (publicId: string): Promise<RecipePopulated | null> =>
+    // B.2: cached for 5 minutes when CATALOGUE_CACHE=on
+    cachedCatalogueRead(
+      recipeCacheKey(publicId),
+      async () =>
+        (
+          await selectRecipes(
+            this.sql,
+            'from recipes r where r.public_id = $1',
+            [publicId]
+          )
+        )[0] ?? null
+    )
+
+  /**
+   * Natural-language search over the user's saved recipes (A.7): Postgres full text over each
+   * recipe's name and ingredient lines, every word of the query required. Best match first
+   * (a name match beats an ingredient-only one), then by name and id so the order is stable.
+   * Another user's recipes are never searched. An empty or punctuation-only query finds nothing.
+   */
+  public searchSavedRecipes = ({
+    userId,
+    query,
+    limit = DEFAULT_SEARCH_LIMIT
+  }: {
+    userId: string
+    query: string
+    limit?: number
+  }): Promise<RecipePopulated[]> =>
+    selectRecipes(
+      this.sql,
+      `from recipes r
+       join saved_recipes s on s.recipe_id = r.id
+       join users u on u.id = s.user_id,
+       websearch_to_tsquery('english', $2) q
+       where u.public_id = $1 and r.search @@ q
+       order by ts_rank(r.search, q) desc, r.name, r.id
+       limit $3`,
+      [userId, query, Math.min(Math.max(limit, 1), MAX_SEARCH_LIMIT)]
+    )
 
   /**
    * Deletes a recipe the user saved (its lines and saves go with it). Another user's
@@ -189,5 +232,6 @@ export class RecipeApi extends SqlStore {
       [recipeId, userId]
     )
     if (deleted.length === 0) throw new NotFoundError('Recipe does not exist!')
+    await forgetCached(recipeCacheKey(recipeId))
   }
 }
