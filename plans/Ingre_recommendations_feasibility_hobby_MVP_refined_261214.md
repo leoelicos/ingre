@@ -694,9 +694,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.16 Performance & Perceived Quality Benchmarks
 **Acceptance criteria:**
-- [ ] Lighthouse CI or documented budgets.
-- [ ] CI fails or warns on regression.
-- [ ] Budgets listed in docs.
+- [x] Lighthouse CI or documented budgets. *(Documented budgets: `docs/PERFORMANCE.md` sets gzip-size budgets for the web entry JavaScript and CSS, at the current `main` build sizes. Lighthouse CI is not set up.)*
+- [x] CI fails or warns on regression. *(`scripts/check-bundle-budget.mjs` exits 1 when the entry JavaScript or CSS is over budget; the `test` job in `ci.yml` runs it and its tests after the client build. Verified locally; the CI run itself was not watched.)*
+- [x] Budgets listed in docs. *(`docs/PERFORMANCE.md`; a test keeps it the same as `scripts/bundle-budget.json`.)*
+
+*Implementation note (D.16): see the open questions in the PR.*
 
 ## D.17 Privacy & Trust Messaging
 **Acceptance criteria:**

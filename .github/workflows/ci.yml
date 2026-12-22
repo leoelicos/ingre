@@ -54,6 +54,12 @@ jobs:
         run: npm run build
         working-directory: client
 
+      # D.16: documented bundle budgets (docs/PERFORMANCE.md); fails when the entry JS or CSS grows.
+      - name: Bundle budget tests
+        run: node --test scripts/__tests__/bundleBudget.test.mjs
+
+      - name: Bundle budget check
+        run: node scripts/check-bundle-budget.mjs
       - name: Server typecheck
         run: npx tsc --noEmit
         working-directory: server
