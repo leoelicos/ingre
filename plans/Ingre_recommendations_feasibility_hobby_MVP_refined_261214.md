@@ -783,10 +783,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 **Status:** Unblocked for assets. Registration later.
 
 **Acceptance criteria:**
-- [ ] Screenshots and preview video assets created and stored in repo.
-- [ ] Handoff / NSUserActivity for current recipe (code + tests).
-- [ ] Marketing copy matches brand guide.
-- [ ] No Apple Developer account required yet.
+- [ ] Screenshots and preview video assets created and stored in repo. *(Not done: needs the app running on a simulator or device, and this box has no Xcode. See the PR's open questions.)*
+- [ ] Handoff / NSUserActivity for current recipe (code + tests). *(Implemented behind `-IngreHandoff YES` in `IngreCore/Handoff.swift` with `HandoffTests`; not yet confirmed by the `native` CI.)*
+- [ ] Marketing copy matches brand guide. *(Blocked: the brand guide is D.2, which is not on main, and the copy is a product decision.)*
+- [ ] No Apple Developer account required yet. *(Nothing here needs one; the `native` CI builds for the simulator without signing. Not yet confirmed.)*
 
 ---
 

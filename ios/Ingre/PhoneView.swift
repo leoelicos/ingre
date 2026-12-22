@@ -19,6 +19,9 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.20: Handoff for the open recipe, only with the `-IngreHandoff YES` flag
+    var handoffOn = false
+    @State private var currentRecipe: String?
     /// C.18: allergen badges on picked recipes, only with the `-IngreBadges YES` flag
     var badgesOn = false
     /// C.10: local expiry reminders, only with the `expiryalerts` flag
@@ -77,6 +80,13 @@ struct PhoneView: View {
                 ForEach(recipeCopies(memory), id: \.id) { recipe in
                     Button(recipe.name) {
                         if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
+                        currentRecipe = currentRecipeId(afterToggling: recipe.id, nowOpen: opened.contains(recipe.id), current: currentRecipe)
+                    }
+                    .userActivity(recipeActivityType, isActive: handoffOn && currentRecipe == recipe.id) { activity in
+                        let info = recipeActivity(id: recipe.id, name: recipe.name)
+                        activity.title = info.title
+                        activity.userInfo = info.userInfo
+                        activity.isEligibleForHandoff = info.isEligibleForHandoff
                     }
                     .frame(minHeight: 44)
                     if badgesOn {
@@ -210,6 +220,13 @@ struct PhoneView: View {
                 )
             }
         }
+        .onContinueUserActivity(recipeActivityType) { activity in
+            guard handoffOn, let id = recipeId(fromUserInfo: activity.userInfo),
+                  let recipe = catalogueRecipes.first(where: { $0.id == id }) else { return }
+            memory = pickCatalogue(memory, recipe, catalogueNames)
+            opened.insert(id)
+            currentRecipe = id
+        }
     }
 
     @ViewBuilder private var exploreBody: some View {
@@ -236,6 +253,12 @@ struct PhoneView: View {
         }
     }
 }
+
+#if INGRE_HANDOFF
+private let handoffCompiledIn = true
+#else
+private let handoffCompiledIn = false
+#endif
 
 #if INGRE_ONBOARDING
 private let onboardingCompiledIn = true
@@ -367,6 +390,8 @@ struct IngreApp: App {
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.20: off by default; `-IngreHandoff YES` or the INGRE_HANDOFF condition turns it on
+    private let handoffOn = handoffEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: handoffCompiledIn)
     /// C.19: off by default; `-IngreOnboarding YES` or the INGRE_ONBOARDING condition turns it on
     @State private var showOnboarding = shouldShowOnboarding(
         enabled: onboardingEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: onboardingCompiledIn),
@@ -402,7 +427,7 @@ struct IngreApp: App {
                         showOnboarding = false
                     }
                 } else {
-                    RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn)
+                    RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn, handoffOn: handoffOn)
                 }
             }
                 .task {
