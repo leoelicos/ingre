@@ -26265,8 +26265,7 @@
         "kind": "opened-page",
         "verified": true,
         "note": "The infobox type is Green tea. Origin lists China for powdered tea and Japan for modern matcha, so no single cuisine was recorded. A hatnote points to Matcha latte as a separate drink page; that page was not used. No author or article year is printed."
-      }
-    ,
+      },
       {
         "kind": "opened-page",
         "title": "MatchaJP – Japanese Matcha Direct from Japan",
@@ -98040,23 +98039,11 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Greek dishes."
       }
-    ,
-      {
-        "kind": "opened-page",
-        "title": "Souvla | Greek Restaurants in California",
-        "author": "",
-        "year": "",
-        "url": "https://www.souvla.com/",
-        "publication": "souvla.com",
-        "accessed": "2026-12-15",
-        "verified": true,
-        "note": "The page states the dish is Greek cuisine. No other country is named."
-      }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Souvla. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Souvla. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Souvla. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Souvla. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7571549 states no country of origin. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7571549 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7571549 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7571549 part of or subclass does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Greek. Cuisine stays Greek. Score stays 4. Pass 164 (2026-12-15): souvla.com states Greek. Cuisine stays Greek. Score stays 4.",
+    "source_notes": "Bare expansion. Source opened: List of Greek dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Souvla. The lead was read. Cuisine stays Greek. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Souvla. The lead does not name one origin. Cuisine stays Greek. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Souvla. The rest of the introduction does not name one origin. Cuisine stays Greek. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Souvla. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Greek. Score stays 4. Pass 131 (2026-12-15): Wikidata Q7571549 states no country of origin. Cuisine stays Greek. Score stays 4. Pass 132 (2026-12-15): Wikidata Q7571549 states no cuisine. Cuisine stays Greek. Score stays 4. Pass 133 (2026-12-15): Wikidata Q7571549 description does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Greek. Score stays 4. Pass 137 (2026-12-15): Wikidata Q7571549 part of or subclass does not state one cuisine. Cuisine stays Greek. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Greek. Cuisine stays Greek. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Souvla | Greek Restaurants in California, https://www.souvla.com/"
+    "authenticity_basis": "Wikipedia: Souvla, https://en.wikipedia.org/wiki/Souvla"
   },
   {
     "id": "keftedakia",
@@ -439674,8 +439661,7 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ,
+      },
       {
         "kind": "opened-page",
         "title": "Taffy Town | Original Salt Water Taffy | World&#39;s Best Taffy Candy",
@@ -575622,8 +575608,7 @@
         "accessed": "2026-11-25",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ,
+      },
       {
         "kind": "opened-page",
         "title": "Ponchik - Papillon International Bakery",
@@ -883194,23 +883179,11 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
-    ,
-      {
-        "kind": "opened-page",
-        "title": "Nomikai | Sushi Restaurant On The Vegas Strip | The Venetian Resort Las Vegas",
-        "author": "",
-        "year": "",
-        "url": "https://www.venetianlasvegas.com/dining/restaurants/nomikai.html",
-        "publication": "venetianlasvegas.com",
-        "accessed": "2026-12-15",
-        "verified": true,
-        "note": "The page states the dish is Japanese cuisine. No other country is named."
-      }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Nomikai. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Nomikai. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Nomikai. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Nomikai. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Nomikai. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q471881 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q471881 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q471881 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q471881 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 164 (2026-12-15): venetianlasvegas.com states Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Nomikai. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Nomikai. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Nomikai. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Nomikai. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Nomikai. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q471881 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q471881 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q471881 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q471881 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Nomikai | Sushi Restaurant On The Vegas Strip | The Venetian Resort Las Vegas, https://www.venetianlasvegas.com/dining/restaurants/nomikai.html"
+    "authenticity_basis": "Wikipedia: Nomikai, https://fr.wikipedia.org/wiki/Nomikai"
   },
   {
     "id": "gohan",
@@ -957623,23 +957596,11 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
-    ,
-      {
-        "kind": "opened-page",
-        "title": "Galanga - Food delivery - Bay Shore - Order online",
-        "author": "",
-        "year": "",
-        "url": "https://www.thaigalanga.com/",
-        "publication": "thaigalanga.com",
-        "accessed": "2026-12-15",
-        "verified": true,
-        "note": "The page states the dish is Thai cuisine. No other country is named."
-      }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine thaïlandaise. Pass 123 (2026-12-15): Opened Wikipedia: Galanga. The lead was read. Cuisine stays Thai. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Galanga. The lead does not name one origin. Cuisine stays Thai. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Galanga. The rest of the introduction does not name one origin. Cuisine stays Thai. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Galanga. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Thai. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Galanga. No tight frame naming one cuisine was applied. Cuisine stays Thai. Score stays 4. Pass 131 (2026-12-15): Wikidata Q734727 states no country of origin. Cuisine stays Thai. Score stays 4. Pass 132 (2026-12-15): Wikidata Q734727 states no cuisine. Cuisine stays Thai. Score stays 4. Pass 133 (2026-12-15): Wikidata Q734727 description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Thai. Score stays 4. Pass 135 (2026-12-15): Wikidata Q734727 fr description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 137 (2026-12-15): Wikidata Q734727 part of or subclass does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 164 (2026-12-15): thaigalanga.com states Thai. Cuisine stays Thai. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine thaïlandaise. Pass 123 (2026-12-15): Opened Wikipedia: Galanga. The lead was read. Cuisine stays Thai. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Galanga. The lead does not name one origin. Cuisine stays Thai. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Galanga. The rest of the introduction does not name one origin. Cuisine stays Thai. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Galanga. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Thai. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Galanga. No tight frame naming one cuisine was applied. Cuisine stays Thai. Score stays 4. Pass 131 (2026-12-15): Wikidata Q734727 states no country of origin. Cuisine stays Thai. Score stays 4. Pass 132 (2026-12-15): Wikidata Q734727 states no cuisine. Cuisine stays Thai. Score stays 4. Pass 133 (2026-12-15): Wikidata Q734727 description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Thai. Score stays 4. Pass 135 (2026-12-15): Wikidata Q734727 fr description does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 137 (2026-12-15): Wikidata Q734727 part of or subclass does not state one cuisine. Cuisine stays Thai. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Thai. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Galanga - Food delivery - Bay Shore - Order online, https://www.thaigalanga.com/"
+    "authenticity_basis": "Wikipedia: Galanga, https://fr.wikipedia.org/wiki/Galanga"
   },
   {
     "id": "cuisine-thailandaise",
@@ -961106,23 +961067,11 @@
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
-    ,
-      {
-        "kind": "opened-page",
-        "title": "Xingu Mission | Planting Churches and Training Leaders",
-        "author": "",
-        "year": "",
-        "url": "https://xingu.org/",
-        "publication": "xingu.org",
-        "accessed": "2026-12-15",
-        "verified": true,
-        "note": "The page states the dish is Brazilian cuisine. No other country is named."
-      }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine brésilienne. Pass 123 (2026-12-15): Opened Wikipedia: Xingu (bière). The lead was read. Cuisine stays Brazilian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Xingu (bière). The lead does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Xingu (bière). The rest of the introduction does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Xingu (bière). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Brazilian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Xingu (bière). No tight frame naming one cuisine was applied. Cuisine stays Brazilian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q746293 states no country of origin. Cuisine stays Brazilian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q746293 states no cuisine. Cuisine stays Brazilian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q746293 description does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q746293 part of or subclass does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 164 (2026-12-15): xingu.org states Brazilian. Cuisine stays Brazilian. Score stays 4.",
+    "source_notes": "Bare expansion from fr.wikipedia category Cuisine brésilienne. Pass 123 (2026-12-15): Opened Wikipedia: Xingu (bière). The lead was read. Cuisine stays Brazilian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Xingu (bière). The lead does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Xingu (bière). The rest of the introduction does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Xingu (bière). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Brazilian. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Xingu (bière). No tight frame naming one cuisine was applied. Cuisine stays Brazilian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q746293 states no country of origin. Cuisine stays Brazilian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q746293 states no cuisine. Cuisine stays Brazilian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q746293 description does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q746293 part of or subclass does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "",
     "authenticity_score": 4,
-    "authenticity_basis": "Xingu Mission | Planting Churches and Training Leaders, https://xingu.org/"
+    "authenticity_basis": "Wikipedia: Xingu (bière), https://fr.wikipedia.org/wiki/Xingu_(bi%C3%A8re)"
   },
   {
     "id": "antarctica-biere",
@@ -1002000,8 +1001949,7 @@
         "accessed": "2026-11-29",
         "verified": true,
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ,
+      },
       {
         "kind": "opened-page",
         "title": "Lokše - Czechology",
