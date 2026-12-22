@@ -19,6 +19,9 @@ struct PhoneView: View {
     var account: AccountSession?
     /// C.5: shared recipe queue, only with the `shareimport` flag
     var shareImport = false
+    /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
+    var appearanceOverride = false
+    @State private var appearance = AppearanceChoice.initial
     /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
     var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
@@ -107,9 +110,18 @@ struct PhoneView: View {
                 if let plans, let account {
                     PlansSection(model: plans, account: account)
                 }
+                if appearanceOverride {
+                    Text("Appearance").font(.title2).accessibilityAddTraits(.isHeader)
+                    Picker("Appearance", selection: $appearance) {
+                        ForEach(AppearanceChoice.allCases, id: \.self) { Text($0.label).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .frame(minHeight: 44)
+                }
             }
             .padding(16)
         }
+        .preferredColorScheme(schemeOverride(for: appearance))
         .onAppear {
             open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
             // C.9: show items added by shortcuts
@@ -156,6 +168,19 @@ struct PhoneView: View {
 private let shareImportCompiledIn = true
 #else
 private let shareImportCompiledIn = false
+/// nil follows the system
+private func schemeOverride(for choice: AppearanceChoice) -> ColorScheme? {
+    switch choice.forcedScheme {
+    case .light: .light
+    case .dark: .dark
+    case nil: nil
+    }
+}
+
+#if INGRE_APPEARANCE
+private let appearanceCompiledIn = true
+#else
+private let appearanceCompiledIn = false
 #endif
 
 #if INGRE_SIRI
@@ -189,13 +214,18 @@ struct IngreApp: App {
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
     private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
+    /// C.15: off by default; `-IngreAppearance YES` or the INGRE_APPEARANCE condition turns it on
+    private let appearanceOverride = appearanceOverrideEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: appearanceCompiledIn
+    )
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account

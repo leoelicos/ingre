@@ -593,8 +593,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## C.15 Dark Mode & System Theming
 **Acceptance criteria:**
-- [ ] Follows system; optional override.
-- [ ] Color assets defined.
+- [ ] Follows system; optional override. *(The app uses system colours, so it follows the system. An override picker (System, Light, Dark) is behind `-IngreAppearance YES`; not yet confirmed by the `native` CI. It is not saved between launches.)*
+- [ ] Color assets defined. *(Six colour sets with light and dark values from the web palette are in `Assets.xcassets`, checked by a test. No view uses them yet.)*
+
+*Implementation note (C.15): see the open questions in the PR.*
 
 ## C.16 Haptic Feedback & Micro-Interactions
 **Acceptance criteria:**
