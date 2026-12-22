@@ -96,6 +96,12 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
       screen.getByRole('button', { name: 'Allow microphone' })
     )
     expect(starts).toBe(1)
+    await userEvent.click(
+      screen.getByRole('button', { name: 'Stop listening' })
+    )
+    expect(
+      screen.getByRole('button', { name: 'Start listening' })
+    ).toBeInTheDocument()
   })
 
   it('Scenario: a mocked "add milk" adds milk to Extra', async () => {
@@ -125,6 +131,7 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     fireEvent.change(box, { target: { value: 'dance' } })
     await userEvent.click(screen.getByRole('button', { name: 'Run command' }))
     expect(status()).toHaveTextContent(/didn’t understand/)
+    await userEvent.click(screen.getByRole('button', { name: 'Run command' }))
     expect(starts).toBe(0)
   })
 

@@ -10,6 +10,7 @@ import {
   savedRecipe
 } from '../../../test/savedMocks'
 import { recipeById } from '../../../test/library'
+import { SAVE_RECIPE } from '../../../lib/apollo/graphQL/mutations'
 import { newCopy, saveInput } from '../../balance/copies'
 import { catalogue } from '../../library/recipeLibrary'
 import { optimisticSaved, useSaved } from '../useSaved'
@@ -122,5 +123,20 @@ describe('Feature: Optimistic hearts (A.17)', () => {
     await waitFor(() => expect(result.current.loading).toBe(false))
     act(() => result.current.toggle('dahl', input))
     await waitFor(() => expect(result.current.ids.has('other')).toBe(true))
+  })
+
+  it('Scenario: empty save response leaves saved recipes unchanged', async () => {
+    const emptySave: MockedResponse = {
+      request: { query: SAVE_RECIPE },
+      variableMatcher: () => true,
+      result: { data: null }
+    }
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([savedQuery(), emptySave])
+    })
+    await waitFor(() => expect(result.current.loading).toBe(false))
+    act(() => result.current.toggle('dahl', input))
+    await new Promise((resolve) => setTimeout(resolve, 20))
+    expect(result.current.ids.has('dahl')).toBe(false)
   })
 })
