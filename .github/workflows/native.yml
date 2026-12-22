@@ -11,7 +11,7 @@ jobs:
     # ubuntu-latest is 26.04, which swift-actions/setup-swift does not support yet.
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: swift-actions/setup-swift@v2
         with:
           swift-version: "6.2"
@@ -25,8 +25,8 @@ jobs:
     # Standard GitHub-hosted macOS runner (not a larger runner).
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22.x
       - name: Copy the catalogue
@@ -62,7 +62,7 @@ jobs:
         working-directory: ios
       - name: Upload the test results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ios-test-results
           path: ios/TestResults.xcresult
