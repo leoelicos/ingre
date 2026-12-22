@@ -12,7 +12,8 @@ export const FLAGS = [
   'analytics',
   'photoscan',
   'expiry',
-  'micro'
+  'micro',
+  'optimistic'
 ] as const
 export type Flag = (typeof FLAGS)[number]
 

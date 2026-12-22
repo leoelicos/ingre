@@ -110,7 +110,8 @@
     "failed": "Couldn't update your saved recipes. Try again.",
     "save": "Save",
     "saveRecipe": "Save {{name}}",
-    "unsaveRecipe": "Unsave {{name}}"
+    "unsaveRecipe": "Unsave {{name}}",
+    "loading": "Loading saved recipes…"
   },
   "ingredients": {
     "title": "Ingredients",
