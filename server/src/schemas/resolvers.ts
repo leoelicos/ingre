@@ -1,3 +1,4 @@
+import { featureFlags } from '../featureFlags/featureFlags'
 import type { CustomisationKind } from './types'
 // recipe
 import { getRecipe } from './resolvers/recipe/getRecipe'
@@ -38,7 +39,8 @@ export const resolvers = {
     searchRecipes,
     getNumSavedRecipes,
     getSavedRecipes,
-    inventoryItems
+    inventoryItems,
+    featureFlags
   },
   Mutation: {
     addUser,
