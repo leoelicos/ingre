@@ -52,13 +52,11 @@ import { filterOptions, recipeFilterCount } from './Recipes'
 import type { RowControls } from './RecipeRows'
 import { RecipeCards } from './RecipeCards'
 import { RecipeRows } from './RecipeRows'
-import { useFlag } from '../../utils/flags/useFlag'
 import { OriginalDetails } from './RowDetails'
 import { computeExploreData } from '../../hooks/useExploreResults'
 import { copyLines, newCopy, usedLines } from '../../utils/balance/copies'
 import { catalogue } from '../../utils/library/recipeLibrary'
 import { bundledSuggestions } from '../../utils/suggest/suggest'
-import { useFlag } from '../../utils/flags/useFlag'
 import type { Suggestion } from '../../utils/suggest/suggest'
 import {
   BrowseIngredients,
