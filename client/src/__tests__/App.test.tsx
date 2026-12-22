@@ -220,7 +220,7 @@ describe('dish routes', () => {
           ]
         }
       ]
-    })) as typeof fetch
+    })) as unknown as typeof fetch
   })
 
   afterEach(() => {
