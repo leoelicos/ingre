@@ -54,10 +54,25 @@ jobs:
         run: npm run build
         working-directory: client
 
+      - name: Server typecheck
+        run: npx tsc --noEmit
+        working-directory: server
+
+      - name: Server lint
+        run: npm run lint -- --max-warnings 0
+        working-directory: server
+
+      - name: Server prettier check
+        run: npx prettier --check src
+        working-directory: server
+
       - name: Server unit tests
         run: npm test
         working-directory: server
 
+      # D.1: design tokens generate the CSS variables and iOS colour assets; the committed files must be fresh.
+      - name: Design tokens tests and freshness
+        run: npm run test:tokens && npm run check:tokens
       # D.10: the native apps' catalogue copies must match the web catalogue.
       - name: Catalogue contract tests
         run: npm run test:catalogue
