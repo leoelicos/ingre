@@ -39,6 +39,7 @@ export const Carousel: FC<{
     >
       <div
         ref={track}
+        role="group"
         tabIndex={0}
         aria-label={label}
         onScroll={(e) =>

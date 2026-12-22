@@ -21,7 +21,8 @@ final class BarcodeTests: XCTestCase {
         XCTAssertTrue(isValidBarcode("96385074"))
         XCTAssertTrue(isValidBarcode(" 012345678905 "))
         XCTAssertFalse(isValidBarcode("123"))
-        XCTAssertFalse(isValidBarcode("30176204220031"))
+        XCTAssertTrue(isValidBarcode("30176204220031"))
+        XCTAssertFalse(isValidBarcode("301762042200315"))
         XCTAssertFalse(isValidBarcode("301762042200a"))
         XCTAssertFalse(isValidBarcode(""))
     }

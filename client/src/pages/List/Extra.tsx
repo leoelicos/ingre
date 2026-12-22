@@ -1,6 +1,6 @@
 import { formatItemCount, translate, useT } from '../../i18n'
 import type { FC } from 'react'
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { groupChips } from '../../utils/chips/chips'
 import type { ChipFilter } from '../../utils/filters/filters'
 import {
@@ -9,7 +9,6 @@ import {
   chipFilterOn,
   chipMatches
 } from '../../utils/filters/filters'
-import { PhotoScanPanel } from '../../components/PhotoScan/PhotoScanPanel'
 import { Sheet } from '../../components/Sheet'
 import { useFlag } from '../../utils/flags/useFlag'
 import { ChipGroups } from './Chips'
@@ -24,6 +23,11 @@ import type { IngredientsState } from './Ingredients'
 import { EXTRA_SHEET_ID, chipFilterCount, chipView } from './Ingredients'
 import { CategoryTabs, onListLabel } from './PlusArea'
 import { usePanel } from './usePanel'
+const PhotoScanPanel = lazy(() =>
+  import('../../components/PhotoScan/PhotoScanPanel').then((mod) => ({
+    default: mod.PhotoScanPanel
+  }))
+)
 
 export const EXTRA_ID = 'extra'
 
@@ -88,7 +92,11 @@ export const ExtraBody: FC<{ state: IngredientsState }> = ({ state }) => {
         groups={groupChips(shown)}
         view={chipView(state, EXTRA_SCOPE, panel, extraAmount)}
       />
-      {photoScan && <PhotoScanPanel onAdd={state.add} />}
+      {photoScan && (
+        <Suspense fallback={null}>
+          <PhotoScanPanel onAdd={state.add} />
+        </Suspense>
+      )}
       <section
         aria-labelledby={ADD_HEADING_ID}
         className="flex flex-col gap-2"

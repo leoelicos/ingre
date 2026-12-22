@@ -139,6 +139,7 @@ const ErrorSummary: FC<{
   return (
     <div
       ref={ref}
+      role="alert"
       tabIndex={-1}
       aria-labelledby={titleId}
       className="rounded-card border-2 border-error p-4 focus-visible:focus-ring"

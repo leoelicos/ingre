@@ -30,7 +30,12 @@ export const BrandHealth: FC<{ load?: Load }> = ({ load = defaultLoad }) => {
       live = false
     }
   }, [on, load])
-  if (!on) return <NoMatch />
+  if (!on)
+    return (
+      <PageMain>
+        <NoMatch />
+      </PageMain>
+    )
   return (
     <PageMain className="mx-auto flex w-full max-w-layout flex-col gap-4 px-gutter py-6 text-text">
       <h1 className="m-0 text-2xl font-semibold">{t('brandHealth.title')}</h1>

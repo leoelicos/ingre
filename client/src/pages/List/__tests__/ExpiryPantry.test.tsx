@@ -81,7 +81,7 @@ describe('Feature: Expiry-aware pantry, behind the expiry flag (A.6)', () => {
     expect(screen.getByText('Nothing in your pantry yet.')).toBeInTheDocument()
   })
 
-  it('Scenario: the list page shows it only with the flag on, using today by default', () => {
+  it('Scenario: the list page shows it only with the flag on, using today by default', async () => {
     renderList()
     expect(screen.queryByRole('region', { name: 'Pantry expiry' })).toBeNull()
     window.history.pushState({}, '', '/?flags=expiry')
@@ -100,7 +100,7 @@ describe('Feature: Expiry-aware pantry, behind the expiry flag (A.6)', () => {
     )
     renderList()
     expect(
-      screen.getByRole('region', { name: 'Pantry expiry' })
+      await screen.findByRole('region', { name: 'Pantry expiry' })
     ).toBeInTheDocument()
     expect(screen.getByRole('alert')).toHaveTextContent('butter')
   })

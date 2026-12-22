@@ -104,5 +104,11 @@ describe('readUserFromAuthHeader', () => {
     ).toBeNull()
     const badShape = jwt.sign({ data: { _id: 'not-an-id' } }, secret)
     expect(readUserFromAuthHeader(`Bearer ${badShape}`, secret)).toBeNull()
+    const wrongAlg = jwt.sign(
+      { data: { _id: user._id, firstName: 'a', lastName: 'b', email: 'c' } },
+      secret,
+      { algorithm: 'HS384' }
+    )
+    expect(readUserFromAuthHeader(`Bearer ${wrongAlg}`, secret)).toBeNull()
   })
 })

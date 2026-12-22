@@ -12,6 +12,7 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
+import { DatabaseSync } from "node:sqlite";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -97,9 +98,101 @@ test("the recipes.db copies are the same file everywhere", () => {
   const source = readFileSync(join(root, "catalogue/recipes.db"));
   for (const path of [
     "client/public/recipes.db",
+    "ios/Ingre/Resources/recipes.db",
     "android/app/src/main/assets/recipes.db",
   ]) {
     assert.ok(existsSync(join(root, path)), path);
     assert.ok(source.equals(readFileSync(join(root, path))), path);
+  }
+});
+
+test("catalogue/recipes.db matches client/src/data ingredients and recipes", () => {
+  const webIngredients = JSON.parse(
+    read("client/src/data/ingredients.json"),
+  ).ingredients;
+  const webRecipes = JSON.parse(read("client/src/data/recipes.json")).recipes;
+  const db = new DatabaseSync(join(root, "catalogue/recipes.db"), {
+    readOnly: true,
+  });
+
+  try {
+    const dbIngredients = db
+      .prepare(
+        "SELECT id, name, category, pantry, approx_grams, allergens FROM ingredients ORDER BY id",
+      )
+      .all();
+    const expectedIngredients = webIngredients
+      .map((ing) => ({
+        id: ing.id,
+        name: ing.name,
+        category: ing.category,
+        pantry: ing.pantry ?? null,
+        approx_grams: ing.approxGrams ?? null,
+        allergens: JSON.stringify(ing.allergens || []),
+      }))
+      .sort((a, b) => a.id.localeCompare(b.id));
+    assert.deepEqual(
+      dbIngredients.map((r) => ({ ...r })),
+      expectedIngredients,
+    );
+
+    const dbMeasures = db
+      .prepare(
+        "SELECT ingredient_id, measure, grams FROM ingredient_measures ORDER BY ingredient_id, measure",
+      )
+      .all()
+      .map((r) => ({ ...r }));
+    const expectedMeasures = webIngredients
+      .flatMap((ing) =>
+        Object.entries(ing.measureGrams || {}).map(([measure, grams]) => ({
+          ingredient_id: ing.id,
+          measure,
+          grams,
+        })),
+      )
+      .sort(
+        (a, b) =>
+          a.ingredient_id.localeCompare(b.ingredient_id) ||
+          a.measure.localeCompare(b.measure),
+      );
+    assert.deepEqual(dbMeasures, expectedMeasures);
+
+    const dbRecipes = db
+      .prepare("SELECT id, name, portions, method FROM recipes ORDER BY id")
+      .all()
+      .map((r) => ({ ...r }));
+    const expectedRecipes = webRecipes
+      .map((rec) => ({
+        id: rec.id,
+        name: rec.name,
+        portions: rec.portions ?? 1,
+        method: JSON.stringify(rec.method || []),
+      }))
+      .sort((a, b) => a.id.localeCompare(b.id));
+    assert.deepEqual(dbRecipes, expectedRecipes);
+
+    const dbLines = db
+      .prepare(
+        "SELECT recipe_id, ingredient_id, quantity, measure FROM recipe_ingredients ORDER BY recipe_id, ingredient_id",
+      )
+      .all()
+      .map((r) => ({ ...r }));
+    const expectedLines = webRecipes
+      .flatMap((rec) =>
+        rec.ingredients.map((line) => ({
+          recipe_id: rec.id,
+          ingredient_id: line.ingredientId,
+          quantity: line.quantity,
+          measure: line.measure,
+        })),
+      )
+      .sort(
+        (a, b) =>
+          a.recipe_id.localeCompare(b.recipe_id) ||
+          a.ingredient_id.localeCompare(b.ingredient_id),
+      );
+    assert.deepEqual(dbLines, expectedLines);
+  } finally {
+    db.close();
   }
 });

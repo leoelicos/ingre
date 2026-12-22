@@ -22,8 +22,12 @@ enum CookTimerLiveActivities {
     }
 
     static func stopAll() {
-        for activity in Activity<CookTimerActivityAttributes>.activities {
-            Task { await activity.end(nil, dismissalPolicy: .immediate) }
+        let ids = Set(Activity<CookTimerActivityAttributes>.activities.map(\.id))
+        guard !ids.isEmpty else { return }
+        Task {
+            for activity in Activity<CookTimerActivityAttributes>.activities where ids.contains(activity.id) {
+                await activity.end(nil, dismissalPolicy: .immediate)
+            }
         }
     }
 }

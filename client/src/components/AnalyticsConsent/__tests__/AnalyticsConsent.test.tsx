@@ -20,10 +20,14 @@ describe('AnalyticsConsent', () => {
   it('asks for opt-in when the flag is on and nothing was chosen', () => {
     flagOn()
     render(<AnalyticsConsent />)
-    expect(
-      screen.getByRole('region', { name: /anonymous usage/i })
-    ).toBeTruthy()
-    fireEvent.click(screen.getByRole('button', { name: 'Share' }))
+    const banner = screen.getByRole('region', { name: /anonymous usage/i })
+    expect(banner).toBeTruthy()
+    expect(banner.className).toContain('bg-surface')
+    expect(banner.className).toContain('text-text')
+    const share = screen.getByRole('button', { name: 'Share' })
+    expect(share.className).toContain('min-h-[44px]')
+    expect(share.className).toContain('focus-visible:focus-ring')
+    fireEvent.click(share)
     expect(hasAnalyticsConsent()).toBe(true)
     expect(screen.getByRole('button', { name: 'Stop sharing' })).toBeTruthy()
   })

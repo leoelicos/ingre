@@ -100,4 +100,5 @@ export const forgetCached = async (
   }
 }
 
-export const recipeCacheKey = (publicId: string): string => `recipe:${publicId}`
+export const recipeCacheKey = (publicId: string, userId?: string): string =>
+  userId ? `recipe:${userId}:${publicId}` : `recipe:${publicId}`

@@ -11,6 +11,7 @@ import {
 import type { MyContext } from '../../types'
 
 export const MAX_UPLOAD_BYTES = 1024 * 1024
+const MAX_BASE64_LENGTH = Math.ceil(MAX_UPLOAD_BYTES / 3) * 4
 
 export const ALLOWED_CONTENT_TYPES = [
   'image/png',
@@ -70,6 +71,8 @@ export const uploadFile = async (
   const { contentType, dataBase64 } = input
   if (!ALLOWED_CONTENT_TYPES.includes(contentType))
     throw badInput(`Content type ${contentType} is not allowed`)
+  if (dataBase64.length > MAX_BASE64_LENGTH)
+    throw badInput('Upload is larger than 1 MB')
   if (dataBase64 === '' || !BASE64.test(dataBase64))
     throw badInput('dataBase64 must be non-empty base64')
   const size = Buffer.from(dataBase64, 'base64').length

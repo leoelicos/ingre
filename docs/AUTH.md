@@ -23,8 +23,7 @@ Desktop opens the Google authorize URL. iOS and Android pass `platform=ios|andro
 ## Firebase Auth
 
 Firebase holds the passwords, Google sign-in and sessions; the API only checks Firebase
-ID tokens. The ingré user id stays the user's public id (the Mongo `_id` they were migrated with), so Paddle's `ingre_user_id`,
-RevenueCat's `app_user_id` (purchases-js `appUserId`) and every webhook are unchanged.
+ID tokens. The ingré user id stays the user's public id (the 24-hex id they were migrated with), so existing account references stay unchanged.
 
 | Piece                                      | Where                                                       |
 | ------------------------------------------ | ----------------------------------------------------------- |
@@ -129,6 +128,5 @@ accounts in the real `ingre-92a75` project and does not delete them afterwards.
 ### Native apps (not in this change)
 
 iOS and Android still sign in with the JWT. To move them: add the Firebase SDKs
-(`FirebaseApp.configure()`), sign in with Firebase, send `getIDToken()` /
-`getIdToken(false)` as the Bearer token, and read the ingré id from `getUser` for
-RevenueCat's `logIn` (see `docs/PADDLE_REVENUECAT.md`, "Who RevenueCat sees").
+(`FirebaseApp.configure()`), sign in with Firebase, and send `getIDToken()` /
+`getIdToken(false)` as the Bearer token.

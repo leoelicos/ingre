@@ -40,7 +40,7 @@ export const ColdStartNotice: FC = () => {
       <span
         aria-hidden="true"
         data-testid="cold-start-spinner"
-        className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-current border-t-transparent"
+        className="inline-block h-4 w-4 rounded-full border-2 border-current border-t-transparent motion-safe:animate-spin"
       />
       <span>{translate('coldStart.waking')}</span>
     </div>

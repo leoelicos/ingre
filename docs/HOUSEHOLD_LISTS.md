@@ -1,6 +1,6 @@
 # Household lists (A.3)
 
-Behind the `household` feature flag, off by default. `?flags=household` turns it on for this device (see `docs/TIERS.md` for how flags work); `?flags=` turns every flag off.
+Behind the `household` feature flag, off by default. `?flags=household` turns it on for this device (see `client/src/utils/flags/flags.ts` for how flags work); `?flags=` turns every flag off.
 
 Plan: `plans/Ingre_recommendations_feasibility_hobby_MVP_refined_261214.md`, section A.3.
 

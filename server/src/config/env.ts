@@ -18,21 +18,7 @@ export const SERVER_ENV_VARS: readonly EnvVar[] = [
   { name: 'JWT_SECRET', required: false, secret: true },
   { name: 'HEROKU_JWT_SECRET', required: false, secret: true },
   { name: 'PORT', required: false, secret: false },
-  { name: 'FIREBASE_SERVICE_ACCOUNT_JSON', required: false, secret: true },
-  { name: 'GOOGLE_PLAY_PACKAGE_NAME', required: false, secret: false },
-  { name: 'GOOGLE_PLAY_SERVICE_ACCOUNT_JSON', required: false, secret: true },
-  { name: 'GOOGLE_RTDN_TOKEN', required: false, secret: true },
-  { name: 'APPLE_BUNDLE_ID', required: false, secret: false },
-  { name: 'APPLE_IAP_KEY_ID', required: false, secret: false },
-  { name: 'APPLE_IAP_ISSUER_ID', required: false, secret: false },
-  { name: 'APPLE_IAP_PRIVATE_KEY', required: false, secret: true },
-  { name: 'PADDLE_ENVIRONMENT', required: false, secret: false },
-  { name: 'PADDLE_API_KEY', required: false, secret: true },
-  { name: 'PADDLE_WEBHOOK_SECRET', required: false, secret: true },
-  { name: 'PADDLE_PRICE_TIERS', required: false, secret: false },
-  { name: 'REVENUECAT_API_KEY', required: false, secret: true },
-  { name: 'REVENUECAT_WEBHOOK_AUTH', required: false, secret: true },
-  { name: 'REVENUECAT_ENVIRONMENT', required: false, secret: false }
+  { name: 'FIREBASE_SERVICE_ACCOUNT_JSON', required: false, secret: true }
 ]
 
 /** Every configuration problem found; empty when the configuration is usable. */

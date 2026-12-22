@@ -15,6 +15,8 @@ const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
 const CODE_LENGTH = 8
 const CODE_ATTEMPTS = 8
 const PUBLIC_ID = /^[0-9a-f]{24}$/
+export const MAX_HOUSEHOLD_ITEM_NAME = 200
+const MAX_INGREDIENT_ID = 100
 
 export const newInviteCode = (): string =>
   Array.from(
@@ -183,6 +185,16 @@ export class HouseholdApi extends SqlStore {
   ): Promise<HouseholdItem> => {
     const trimmed = name.trim()
     if (trimmed === '') throw new InputError('An item needs a name')
+    if (trimmed.length > MAX_HOUSEHOLD_ITEM_NAME)
+      throw new InputError(
+        `Item name must be at most ${MAX_HOUSEHOLD_ITEM_NAME} characters`
+      )
+    const trimmedIngredientId = ingredientId?.trim() || null
+    if (
+      trimmedIngredientId !== null &&
+      trimmedIngredientId.length > MAX_INGREDIENT_ID
+    )
+      throw new InputError('Ingredient id is too long')
     await this.requireHousehold(userId)
     const [row] = await this.sql.query(
       `insert into household_items (household_id, name, ingredient_id, added_by)
@@ -190,7 +202,7 @@ export class HouseholdApi extends SqlStore {
        from household_members m join users u on u.id = m.user_id
        where u.public_id = $1
        returning public_id, name, ingredient_id, checked`,
-      [userId, trimmed, ingredientId ?? null]
+      [userId, trimmed, trimmedIngredientId]
     )
     return toItem(row)
   }

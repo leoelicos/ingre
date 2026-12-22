@@ -31,10 +31,16 @@ const cleanText = (value: string): string =>
   value
     .replace(/<[^>]*>/g, ' ')
     .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (match, code: string) => {
-      if (code.startsWith('#x'))
-        return String.fromCodePoint(parseInt(code.slice(2), 16))
-      if (code.startsWith('#'))
-        return String.fromCodePoint(Number(code.slice(1)))
+      if (code.startsWith('#x') || code.startsWith('#X')) {
+        const cp = parseInt(code.slice(2), 16)
+        return cp >= 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : match
+      }
+      if (code.startsWith('#')) {
+        const cp = Number(code.slice(1))
+        return Number.isInteger(cp) && cp >= 0 && cp <= 0x10ffff
+          ? String.fromCodePoint(cp)
+          : match
+      }
       return ENTITIES[code.toLowerCase()] ?? match
     })
     .replace(/\s+/g, ' ')

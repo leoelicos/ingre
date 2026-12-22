@@ -7,6 +7,9 @@ import {
 
 type Choice = 'yes' | 'no' | 'unset'
 
+const BUTTON =
+  'min-h-[44px] rounded-control border border-border bg-bg px-3 text-text focus-visible:focus-ring'
+
 const readChoice = (): Choice => {
   if (hasAnalyticsConsent()) return 'yes'
   return localStorage.getItem('ingre.analytics.consent.declined') === 'true'
@@ -38,22 +41,24 @@ const AnalyticsConsent = () => {
   return (
     <section
       aria-label="Anonymous usage sharing"
-      className="fixed bottom-16 left-2 right-2 z-50 rounded border bg-white p-3 text-sm shadow"
+      className="fixed bottom-16 left-2 right-2 z-50 flex flex-wrap items-center gap-2 rounded-card border border-border bg-surface p-3 text-sm text-text shadow-card"
     >
       {choice === 'unset' && (
         <>
-          <p>
+          <p className="m-0 w-full">
             Share anonymous usage (which recipes are viewed and added, no names
             or search text) to help improve ingré?
           </p>
           <button
             type="button"
+            className={BUTTON}
             onClick={() => choose('yes')}
           >
             Share
           </button>
           <button
             type="button"
+            className={BUTTON}
             onClick={() => choose('no')}
           >
             No thanks
@@ -62,9 +67,10 @@ const AnalyticsConsent = () => {
       )}
       {choice === 'yes' && (
         <>
-          <p>You share anonymous usage.</p>
+          <p className="m-0">You share anonymous usage.</p>
           <button
             type="button"
+            className={BUTTON}
             onClick={() => choose('no')}
           >
             Stop sharing
@@ -73,9 +79,10 @@ const AnalyticsConsent = () => {
       )}
       {choice === 'no' && (
         <>
-          <p>You do not share usage.</p>
+          <p className="m-0">You do not share usage.</p>
           <button
             type="button"
+            className={BUTTON}
             onClick={() => setChoice('unset')}
           >
             Change
