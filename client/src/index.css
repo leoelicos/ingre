@@ -34,6 +34,8 @@
   body {
     background-color: var(--color-bg);
     color: var(--color-text);
+    /* A.10: the colours fade when the theme changes; reduced motion turns this off below. */
+    transition: background-color 200ms ease-out, color 200ms ease-out;
     padding-top: var(--safe-top);
   }
   h1,

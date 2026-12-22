@@ -15,6 +15,7 @@ import {
 import type { CopyEntry } from '../../utils/chips/chips'
 import type { RecipeCopy } from '../../utils/balance/copies'
 import { useSearchedEvent } from '../../utils/analytics/useSearchedEvent'
+import { track } from '../../utils/analytics/events'
 import { useExplore } from '../../utils/explore/ExploreContext'
 import { flaggedIds, showsSuggestions } from '../../utils/guidance/guidance'
 import type { ExploreResults } from '../../utils/explore/exploreSearch'
@@ -499,11 +500,13 @@ export const ExploreBody: FC<{ props: ExploreProps; query: string }> = ({
   const controls: RowControls = {
     ...props.rows,
     openIds,
-    onToggleOpen: (id) =>
+    onToggleOpen: (id) => {
+      if (!openIds.has(id)) track('recipe_viewed', { recipeId: id })
       setOpenIds(
         (ids) =>
           new Set(ids.has(id) ? [...ids].filter((x) => x !== id) : [...ids, id])
-      ),
+      )
+    },
     seeRecipe: true,
     recessed: false,
     carousel: false,

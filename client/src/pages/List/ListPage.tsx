@@ -12,6 +12,7 @@ import { useSaved } from '../../utils/saved/useSaved'
 import { useMarkFirstEndToEnd } from '../../utils/tier/upsell'
 import type { ExploreProps } from './Explore'
 import { ExploreSheet, savedIdsOf } from './Explore'
+import { ExpiryPantry } from './ExpiryPantry'
 import { ExtraSheet } from './Extra'
 import type { FabMode } from './Fab'
 import { Fab, useFabMode } from './Fab'
@@ -57,6 +58,7 @@ export const ListPage: FC = () => {
   const explore = useExplore()
   useTabArrival(explore)
   const list = useChips()
+  const expiry = useFlag('expiry')
   useMarkFirstEndToEnd(useFlag('tiers'), list.chips, list.pickedIds.size)
   const ingredients = useIngredients(list)
   const [params, setParams] = useSearchParams()
@@ -115,6 +117,7 @@ export const ListPage: FC = () => {
           />
           <Ingredients state={ingredients} />
         </div>
+        {expiry && <ExpiryPantry />}
         <p
           role="status"
           className="sr-only"
