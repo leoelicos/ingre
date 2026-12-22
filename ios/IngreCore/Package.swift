@@ -8,7 +8,11 @@ let package = Package(
         .library(name: "IngreCore", targets: ["IngreCore"])
     ],
     targets: [
-        .target(name: "IngreCore"),
+        .target(
+            name: "IngreCore",
+            // C.18: the USDA FoodData Central table shared with A.14 (#341)
+            resources: [.copy("Resources/nutrition-usda.json")]
+        ),
         .testTarget(name: "IngreCoreTests", dependencies: ["IngreCore"])
     ]
 )

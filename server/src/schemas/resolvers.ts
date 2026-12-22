@@ -1,6 +1,8 @@
+import { featureFlags } from '../featureFlags/featureFlags'
 import type { CustomisationKind } from './types'
 // recipe
 import { getRecipe } from './resolvers/recipe/getRecipe'
+import { searchRecipes } from './resolvers/recipe/searchRecipes'
 
 // user
 import { getUser } from './resolvers/user/getUser'
@@ -19,7 +21,23 @@ import {
   removeInventoryItem,
   updateInventoryItem
 } from './resolvers/inventory/inventory'
+import { importJob, importRecipe } from './resolvers/import/import'
 import { login } from './resolvers/session/login'
+import { upload, uploadFile } from './resolvers/upload/upload'
+import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
+import { addMealPlanEntry } from './resolvers/mealPlan/addMealPlanEntry'
+import { moveMealPlanEntry } from './resolvers/mealPlan/moveMealPlanEntry'
+import { removeMealPlanEntry } from './resolvers/mealPlan/removeMealPlanEntry'
+import {
+  addHouseholdItem,
+  createHousehold,
+  getHousehold,
+  getHouseholdItems,
+  joinHousehold,
+  leaveHousehold,
+  removeHouseholdItem,
+  setHouseholdItemChecked
+} from './resolvers/household/household'
 
 /** #182: each stored change names the union member it resolves to. */
 export const resolveCustomisationType = ({
@@ -28,15 +46,29 @@ export const resolveCustomisationType = ({
   kind: CustomisationKind
 }): CustomisationKind => kind
 
+import {
+  passkeyLogin,
+  passkeyLoginOptions,
+  passkeyRegister,
+  passkeyRegistrationOptions
+} from './resolvers/passkey/passkey'
+
 export const resolvers = {
   Customisation: { __resolveType: resolveCustomisationType },
   Query: {
     checkEmailAlreadyExists,
     getUser,
+    getMealPlan,
     getRecipe,
+    searchRecipes,
     getNumSavedRecipes,
     getSavedRecipes,
-    inventoryItems
+    inventoryItems,
+    featureFlags,
+    upload,
+    getHousehold,
+    getHouseholdItems,
+    importJob
   },
   Mutation: {
     addUser,
@@ -47,6 +79,21 @@ export const resolvers = {
     addInventoryItems,
     updateInventoryItem,
     removeInventoryItem,
-    login
+    login,
+    passkeyRegistrationOptions,
+    passkeyRegister,
+    passkeyLoginOptions,
+    passkeyLogin,
+    uploadFile,
+    addMealPlanEntry,
+    moveMealPlanEntry,
+    removeMealPlanEntry,
+    createHousehold,
+    joinHousehold,
+    leaveHousehold,
+    addHouseholdItem,
+    setHouseholdItemChecked,
+    removeHouseholdItem,
+    importRecipe
   }
 }

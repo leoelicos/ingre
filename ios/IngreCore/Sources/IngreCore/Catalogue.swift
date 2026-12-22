@@ -6,12 +6,15 @@ public struct CatalogIngredient: Equatable, Sendable {
     public let category: String
     public let approxGrams: Double?
     public let measureGrams: [String: Double]
-    public init(id: String, name: String, category: String, approxGrams: Double? = nil, measureGrams: [String: Double] = [:]) {
+    /// FSANZ allergen tags from the catalogue, as written there (C.18)
+    public let allergens: [String]
+    public init(id: String, name: String, category: String, approxGrams: Double? = nil, measureGrams: [String: Double] = [:], allergens: [String] = []) {
         self.id = id
         self.name = name
         self.category = category
         self.approxGrams = approxGrams
         self.measureGrams = measureGrams
+        self.allergens = allergens
     }
 }
 
@@ -326,7 +329,8 @@ public func parseIngredients(_ json: String) -> [CatalogIngredient] {
             name: name,
             category: (row["category"] as? String) ?? "",
             approxGrams: number(row["approxGrams"]),
-            measureGrams: measures
+            measureGrams: measures,
+            allergens: (row["allergens"] as? [Any])?.compactMap { $0 as? String } ?? []
         )
     }
 }
