@@ -17,6 +17,7 @@
     "build:tokens": "node design/build-tokens.mjs",
     "check:tokens": "node design/build-tokens.mjs --check",
     "test:tokens": "node --test \"design/__tests__/*.test.mjs\"",
+    "test:catalogue": "node --test \"scripts/__tests__/*.test.mjs\"",
     "build:catalogue": "node scripts/build-recipes-db.mjs && node scripts/copy-recipes-db.mjs",
     "prepare": "husky"
   },

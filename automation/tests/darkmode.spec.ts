@@ -2,8 +2,19 @@ import type { Page } from '@playwright/test'
 import { expect, test } from './fixtures'
 import { DAHL, explore, exploreRow, openExplore } from './page'
 
-const background = (page: Page) =>
-  page.evaluate(() => getComputedStyle(document.body).backgroundColor)
+// A.10 fades the background colour over 200ms, so wait until two reads agree before comparing.
+const background = async (page: Page) => {
+  const read = () =>
+    page.evaluate(() => getComputedStyle(document.body).backgroundColor)
+  let previous = ''
+  for (let i = 0; i < 30; i++) {
+    await page.waitForTimeout(100)
+    const current = await read()
+    if (i >= 3 && current === previous) return current
+    previous = current
+  }
+  return previous
+}
 
 test.describe('dark mode', () => {
   test('follows the device setting', async ({ page }) => {

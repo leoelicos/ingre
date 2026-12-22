@@ -1,6 +1,8 @@
+import { featureFlags } from '../featureFlags/featureFlags'
 import type { CustomisationKind } from './types'
 // recipe
 import { getRecipe } from './resolvers/recipe/getRecipe'
+import { searchRecipes } from './resolvers/recipe/searchRecipes'
 
 // user
 import { getUser } from './resolvers/user/getUser'
@@ -41,9 +43,11 @@ export const resolvers = {
     checkEmailAlreadyExists,
     getUser,
     getRecipe,
+    searchRecipes,
     getNumSavedRecipes,
     getSavedRecipes,
-    inventoryItems
+    inventoryItems,
+    featureFlags
   },
   Mutation: {
     addUser,
