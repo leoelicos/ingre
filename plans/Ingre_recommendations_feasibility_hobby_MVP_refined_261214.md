@@ -141,10 +141,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.10 System-Aware Theming (Dark/Light)
 **Acceptance criteria:**
-- [ ] Respects `prefers-color-scheme`.
-- [ ] Manual toggle persists in localStorage.
-- [ ] Smooth transition.
-- [ ] Hook tests pass.
+- [x] Respects `prefers-color-scheme`.
+- [x] Manual toggle persists in localStorage.
+- [x] Smooth transition.
+- [x] Hook tests pass.
+
+**Implementation notes (A.10, branch `feat/a10-theming`):**
+- Existing coverage checked first; most of the item was already built (#165) and this PR extends it.
+- Respects `prefers-color-scheme`: `client/src/styles/theme.css` (dark values under `@media (prefers-color-scheme: dark)` on `:root:not([data-theme='light'])`), `darkMode: 'media'` in `tailwind.config.js`. Tests: `client/src/__tests__/themeOverride.test.ts`, `client/src/components/SectionTone/__tests__/badgeContrast.test.ts`.
+- Manual choice persists in localStorage: Profile > Preferences (`client/src/pages/Profile/PreferencesForm.tsx`) stores `system | light | dark` under `ingre.preferences.appearance` (`client/src/utils/preferences/appearance.ts`), applied before first paint in `index.tsx`. Tests: `appearance.test.ts`, `PreferencesForm.test.tsx`.
+- Added: `useTheme` hook (`client/src/utils/preferences/useTheme.ts`) with hook tests (`useTheme.test.ts`); it reads and writes the same stored appearance, keeping the text size. It is not wired into any UI yet.
+- Added: a 200 ms ease-out transition of the page background and text colours on `body` (`client/src/index.css`), switched off by the existing reduced-motion rule. Test: `client/src/__tests__/themeTransition.test.ts`.
 
 ## A.11 Progressive Web App with Offline Cook Mode
 **Acceptance criteria:**
