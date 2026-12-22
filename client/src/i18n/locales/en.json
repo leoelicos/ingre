@@ -746,5 +746,11 @@
     "label": "Recipe cards",
     "add": "Add {{title}} to list",
     "remove": "Remove {{title}} from list"
+  },
+  "cartExport": {
+    "copy": "Copy as text",
+    "csv": "Download CSV",
+    "copied": "List copied",
+    "copyFailed": "Couldn’t copy the list"
   }
 }
