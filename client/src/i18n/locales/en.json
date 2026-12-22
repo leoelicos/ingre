@@ -191,6 +191,11 @@
     "removeQuestion": "Remove {{name}} from {{source}}?",
     "amountSeparator": ", "
   },
+  "substitutes": {
+    "title": "Substitutes",
+    "use": "Use {{substitute}} instead of {{name}}",
+    "none": "No substitutes known for this ingredient."
+  },
   "plus": {
     "add": "Add an ingredient",
     "addTo": "Add an ingredient to {{recipe}}",
@@ -676,5 +681,28 @@
     "previous": "Previous",
     "next": "Next",
     "pageSize": "Rows per page"
+  },
+  "dish": {
+    "indexTitle": "Dishes",
+    "indexIntro": "Traditional dishes from the library. This is a reading page, not a shopping list.",
+    "search": "Search dishes",
+    "searchPlaceholder": "Name",
+    "cuisine": "Cuisine",
+    "category": "Category",
+    "allCuisines": "All cuisines",
+    "allCategories": "All categories",
+    "empty": "No dishes match.",
+    "more": "Show more",
+    "back": "All dishes",
+    "otherNames": "Other names",
+    "siblings": "Related dishes",
+    "sources": "Sources",
+    "attest5": "A source from this dish's own tradition names it.",
+    "attest4": "An opened reference names it and one cuisine. A source from that tradition has not been opened yet.",
+    "attest3": "Its own page was opened. No single cuisine is stated.",
+    "missing": "This dish is not in the library view.",
+    "loading": "Loading dishes.",
+    "loadFailed": "The dish index did not load.",
+    "count": "{{count}} dishes"
   }
 }
