@@ -1,6 +1,8 @@
+import { featureFlags } from '../featureFlags/featureFlags'
 import type { CustomisationKind } from './types'
 // recipe
 import { getRecipe } from './resolvers/recipe/getRecipe'
+import { searchRecipes } from './resolvers/recipe/searchRecipes'
 
 // user
 import { getUser } from './resolvers/user/getUser'
@@ -28,15 +30,24 @@ export const resolveCustomisationType = ({
   kind: CustomisationKind
 }): CustomisationKind => kind
 
+import {
+  passkeyLogin,
+  passkeyLoginOptions,
+  passkeyRegister,
+  passkeyRegistrationOptions
+} from './resolvers/passkey/passkey'
+
 export const resolvers = {
   Customisation: { __resolveType: resolveCustomisationType },
   Query: {
     checkEmailAlreadyExists,
     getUser,
     getRecipe,
+    searchRecipes,
     getNumSavedRecipes,
     getSavedRecipes,
-    inventoryItems
+    inventoryItems,
+    featureFlags
   },
   Mutation: {
     addUser,
@@ -47,6 +58,10 @@ export const resolvers = {
     addInventoryItems,
     updateInventoryItem,
     removeInventoryItem,
-    login
+    login,
+    passkeyRegistrationOptions,
+    passkeyRegister,
+    passkeyLoginOptions,
+    passkeyLogin
   }
 }
