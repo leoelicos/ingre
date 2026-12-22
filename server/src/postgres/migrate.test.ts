@@ -18,7 +18,9 @@ describe('listMigrations', () => {
     expect(migrations.map(({ name }) => name)).toEqual([
       '0001_init.sql',
       '0002_firebase_uid.sql',
-      '0003_cutover.sql'
+      '0003_cutover.sql',
+      '0004_inventory_items.sql',
+      '0009_saved_recipes_recipe_idx.sql'
     ])
     expect(migrations[0]?.sql).toContain('create table recipes')
   })
@@ -34,11 +36,14 @@ describe('migrate', () => {
     expect(applied).toEqual([
       '0001_init.sql',
       '0002_firebase_uid.sql',
-      '0003_cutover.sql'
+      '0003_cutover.sql',
+      '0004_inventory_items.sql',
+      '0009_saved_recipes_recipe_idx.sql'
     ])
     expect(await tableNames(db)).toEqual([
       'categories',
       'ingredients',
+      'inventory_items',
       'recipe_ingredients',
       'recipes',
       'saved_recipes',
@@ -55,7 +60,7 @@ describe('migrate', () => {
     const { db, close } = await createMigratedTestDb()
     expect(await migrate(db, listMigrations())).toEqual([])
     const rows = await db.query('select count(*) as n from schema_migrations')
-    expect(readInt(onlyRow(rows), 'n')).toBe(3)
+    expect(readInt(onlyRow(rows), 'n')).toBe(5)
     await close()
   })
 

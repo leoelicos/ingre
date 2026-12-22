@@ -8,6 +8,11 @@ import { customisationSchema } from '../schemas/customisation'
 import { NotFoundError } from '../errors'
 import type { SqlClient } from '../postgres/sql'
 import type { CustomisationDoc, RecipePopulated } from '../schemas/types'
+import {
+  cachedCatalogueRead,
+  forgetCached,
+  recipeCacheKey
+} from '../cache/catalogueCache'
 import { SqlStore } from './sqlStore'
 
 const recipeRow = z.object({
@@ -162,12 +167,19 @@ export class RecipeApi extends SqlStore {
       return recipe
     })
 
-  public getRecipe = async (publicId: string) =>
-    (
-      await selectRecipes(this.sql, 'from recipes r where r.public_id = $1', [
-        publicId
-      ])
-    )[0] ?? null
+  public getRecipe = (publicId: string): Promise<RecipePopulated | null> =>
+    // B.2: cached for 5 minutes when CATALOGUE_CACHE=on
+    cachedCatalogueRead(
+      recipeCacheKey(publicId),
+      async () =>
+        (
+          await selectRecipes(
+            this.sql,
+            'from recipes r where r.public_id = $1',
+            [publicId]
+          )
+        )[0] ?? null
+    )
 
   /**
    * Deletes a recipe the user saved (its lines and saves go with it). Another user's
@@ -189,5 +201,6 @@ export class RecipeApi extends SqlStore {
       [recipeId, userId]
     )
     if (deleted.length === 0) throw new NotFoundError('Recipe does not exist!')
+    await forgetCached(recipeCacheKey(recipeId))
   }
 }

@@ -1,6 +1,13 @@
 {
-  "short_name": "ingre",
+  "id": "/",
   "name": "ingre",
+  "short_name": "ingre",
+  "description": "A shopping list for the home cook: pick recipes, get one ingredient list.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
   "icons": [
     {
       "src": "images/ingre-icon-192.png",
@@ -17,9 +24,5 @@
       "sizes": "any",
       "type": "image/svg+xml"
     }
-  ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  ]
 }
