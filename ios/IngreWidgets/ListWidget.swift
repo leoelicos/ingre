@@ -70,5 +70,6 @@ struct IngreListWidget: Widget {
 struct IngreWidgetsBundle: WidgetBundle {
     var body: some Widget {
         IngreListWidget()
+        CookTimerLiveActivity()
     }
 }

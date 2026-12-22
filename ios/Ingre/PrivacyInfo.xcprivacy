@@ -8,7 +8,7 @@
 	  transactions to the Ingre server, so email and purchase history are collected, linked
 	  to the account, for app functionality only. No analytics and no tracking. The list widget (C.4)
 	  shares a list snapshot through the App Group's UserDefaults (reason 1C8F.1). Siri and Shortcuts items (C.9)
-	  wait in the app's UserDefaults (reason CA92.1).
+	  wait in the app's UserDefaults (reason CA92.1). Shared recipe import (C.5) keeps its queue in the app's UserDefaults too.
 	  Update this file whenever that changes (see docs/MOBILE.md).
 	-->
 	<key>NSPrivacyTracking</key>
@@ -45,7 +45,7 @@
 	<key>NSPrivacyAccessedAPITypes</key>
 	<array>
 		<!-- C.4: the list snapshot is shared with the list widget through the App Group's UserDefaults -->
-		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults -->
+		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults; C.5: so does the queue of shared recipe URLs -->
 		<dict>
 			<key>NSPrivacyAccessedAPIType</key>
 			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>

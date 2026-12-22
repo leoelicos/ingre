@@ -21,6 +21,8 @@ targets:
       - package: IngreCore
       # #314: App Store subscriptions (StoreKit 2)
       - sdk: StoreKit.framework
+      # C.3: Live Activities
+      - sdk: ActivityKit.framework
       # C.4: list widget
       - sdk: WidgetKit.framework
       - target: IngreWidgets
@@ -29,14 +31,18 @@ targets:
       path: Ingre/Ingre.entitlements
     settings:
       SWIFT_VERSION: "6.0"
-      TARGETED_DEVICE_FAMILY: "1"
+      # C.1: universal app, iPhone and iPad
+      TARGETED_DEVICE_FAMILY: "1,2"
       GENERATE_INFOPLIST_FILE: YES
       PRODUCT_BUNDLE_IDENTIFIER: com.leoelicos.ingre
       ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
       INFOPLIST_KEY_CFBundleDisplayName: INGRE
       INFOPLIST_FILE: Ingre/Info.plist
-      INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
-  # C.4: Home Screen and Lock Screen list widget extension
+      INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+      # C.1: iPad supports every orientation (required for multitasking)
+      INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+      INFOPLIST_KEY_NSSupportsLiveActivities: YES
+  # C.3 + C.4: Live Activity and Home/Lock Screen list widget extension
   IngreWidgets:
     type: app-extension
     platform: iOS
@@ -46,6 +52,7 @@ targets:
       - package: IngreCore
       - sdk: WidgetKit.framework
       - sdk: SwiftUI.framework
+      - sdk: ActivityKit.framework
     entitlements:
       path: IngreWidgets/IngreWidgets.entitlements
     info:

@@ -1,0 +1,931 @@
+{
+  "source": "USDA FoodData Central",
+  "license": "Public domain (CC0), U.S. Department of Agriculture",
+  "datasets": [
+    "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2025-04-24.zip",
+    "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip"
+  ],
+  "ingredients": {
+    "spaghetti": {
+      "fdcId": 169736,
+      "description": "Pasta, dry, enriched",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 74.7,
+        "energyKcal": 371,
+        "fatG": 1.51,
+        "proteinG": 13
+      }
+    },
+    "beef-mince": {
+      "fdcId": 174036,
+      "description": "Beef, ground, 80% lean meat / 20% fat, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 17.2,
+        "fatG": 20,
+        "carbsG": 0,
+        "energyKcal": 254
+      }
+    },
+    "onion": {
+      "fdcId": 170000,
+      "description": "Onions, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.1,
+        "carbsG": 9.34,
+        "energyKcal": 40,
+        "proteinG": 1.1
+      }
+    },
+    "carrot": {
+      "fdcId": 170393,
+      "description": "Carrots, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 0.93,
+        "fatG": 0.24,
+        "carbsG": 9.58,
+        "energyKcal": 41
+      }
+    },
+    "celery": {
+      "fdcId": 169988,
+      "description": "Celery, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "energyKcal": 14,
+        "carbsG": 2.97,
+        "fatG": 0.17,
+        "proteinG": 0.69
+      }
+    },
+    "garlic": {
+      "fdcId": 169230,
+      "description": "Garlic, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 33.1,
+        "energyKcal": 149,
+        "proteinG": 6.36,
+        "fatG": 0.5
+      }
+    },
+    "crushed-tomatoes": {
+      "fdcId": 170501,
+      "description": "Tomatoes, crushed, canned",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.28,
+        "carbsG": 7.29,
+        "energyKcal": 32,
+        "proteinG": 1.64
+      }
+    },
+    "tomato-paste": {
+      "fdcId": 170459,
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 18.9,
+        "energyKcal": 82,
+        "fatG": 0.47,
+        "proteinG": 4.32
+      }
+    },
+    "olive-oil": {
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 100,
+        "carbsG": 0,
+        "energyKcal": 884,
+        "proteinG": 0
+      }
+    },
+    "parmesan": {
+      "fdcId": 170848,
+      "description": "Cheese, parmesan, hard",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 25,
+        "proteinG": 35.8,
+        "carbsG": 3.22,
+        "energyKcal": 392
+      }
+    },
+    "jasmine-rice": {
+      "fdcId": 168877,
+      "description": "Rice, white, long-grain, regular, raw, enriched",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.66,
+        "carbsG": 80,
+        "energyKcal": 365,
+        "proteinG": 7.13
+      }
+    },
+    "egg": {
+      "fdcId": 171287,
+      "description": "Egg, whole, raw, fresh",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "energyKcal": 143,
+        "proteinG": 12.6,
+        "fatG": 9.51,
+        "carbsG": 0.72
+      }
+    },
+    "tinned-peas": {
+      "fdcId": 170015,
+      "description": "Peas, green, canned, drained solids, rinsed in tap water",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.95,
+        "carbsG": 11.8,
+        "energyKcal": 71,
+        "proteinG": 4.33
+      }
+    },
+    "spring-onion": {
+      "fdcId": 170005,
+      "description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "energyKcal": 32,
+        "fatG": 0.19,
+        "proteinG": 1.83,
+        "carbsG": 7.34
+      }
+    },
+    "soy-sauce": {
+      "fdcId": 174277,
+      "description": "Soy sauce made from soy and wheat (shoyu)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.57,
+        "carbsG": 4.93,
+        "proteinG": 8.14,
+        "energyKcal": 53
+      }
+    },
+    "sesame-oil": {
+      "fdcId": 171016,
+      "description": "Oil, sesame, salad or cooking",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 0,
+        "fatG": 100,
+        "carbsG": 0,
+        "energyKcal": 884
+      }
+    },
+    "vegetable-oil": {
+      "fdcId": 172336,
+      "description": "Oil, canola",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 100,
+        "proteinG": 0,
+        "carbsG": 0,
+        "energyKcal": 884
+      }
+    },
+    "chicken-thigh": {
+      "fdcId": 173627,
+      "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "energyKcal": 121,
+        "fatG": 4.12,
+        "proteinG": 19.7,
+        "carbsG": 0
+      }
+    },
+    "natural-yoghurt": {
+      "fdcId": 171284,
+      "description": "Yogurt, plain, whole milk",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "energyKcal": 61,
+        "proteinG": 3.47,
+        "fatG": 3.25,
+        "carbsG": 4.66
+      }
+    },
+    "ground-cumin": {
+      "fdcId": 170923,
+      "description": "Spices, cumin seed",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 17.8,
+        "fatG": 22.3,
+        "carbsG": 44.2,
+        "energyKcal": 375
+      }
+    },
+    "chilli-powder": {
+      "fdcId": 171319,
+      "description": "Spices, chili powder",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 14.3,
+        "carbsG": 49.7,
+        "energyKcal": 282,
+        "proteinG": 13.5
+      }
+    },
+    "butter": {
+      "fdcId": 173410,
+      "description": "Butter, salted",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "energyKcal": 717,
+        "fatG": 81.1,
+        "carbsG": 0.06,
+        "proteinG": 0.85
+      }
+    },
+    "ginger": {
+      "fdcId": 169231,
+      "description": "Ginger root, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.75,
+        "proteinG": 1.82,
+        "carbsG": 17.8,
+        "energyKcal": 80
+      }
+    },
+    "cream": {
+      "fdcId": 170859,
+      "description": "Cream, fluid, heavy whipping",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 36.1,
+        "energyKcal": 340,
+        "proteinG": 2.84,
+        "carbsG": 2.84
+      }
+    },
+    "basmati-rice": {
+      "fdcId": 168877,
+      "description": "Rice, white, long-grain, regular, raw, enriched",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.66,
+        "carbsG": 80,
+        "energyKcal": 365,
+        "proteinG": 7.13
+      }
+    },
+    "tomato": {
+      "fdcId": 170457,
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 3.89,
+        "energyKcal": 18,
+        "fatG": 0.2,
+        "proteinG": 0.88
+      }
+    },
+    "cucumber": {
+      "fdcId": 168409,
+      "description": "Cucumber, with peel, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 3.63,
+        "energyKcal": 15,
+        "fatG": 0.11,
+        "proteinG": 0.65
+      }
+    },
+    "red-onion": {
+      "fdcId": 790577,
+      "description": "Onions, red, raw",
+      "dataType": "Foundation",
+      "per100g": {
+        "proteinG": 0.94,
+        "fatG": 0.1,
+        "carbsG": 9.93,
+        "energyKcal": 44
+      }
+    },
+    "capsicum": {
+      "fdcId": 170427,
+      "description": "Peppers, sweet, green, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.17,
+        "proteinG": 0.86,
+        "carbsG": 4.64,
+        "energyKcal": 20
+      }
+    },
+    "kalamata-olives": {
+      "fdcId": 169094,
+      "description": "Olives, ripe, canned (small-extra large)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 0.84,
+        "fatG": 10.9,
+        "carbsG": 6.04,
+        "energyKcal": 116
+      }
+    },
+    "feta": {
+      "fdcId": 173420,
+      "description": "Cheese, feta",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 21.5,
+        "carbsG": 3.88,
+        "energyKcal": 265,
+        "proteinG": 14.2
+      }
+    },
+    "dried-oregano": {
+      "fdcId": 171328,
+      "description": "Spices, oregano, dried",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 4.28,
+        "carbsG": 68.9,
+        "energyKcal": 265,
+        "proteinG": 9
+      }
+    },
+    "red-wine-vinegar": {
+      "fdcId": 172240,
+      "description": "Vinegar, red wine",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0,
+        "carbsG": 0.27,
+        "energyKcal": 19,
+        "proteinG": 0.04
+      }
+    },
+    "pork-mince": {
+      "fdcId": 167902,
+      "description": "Pork, fresh, ground, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 16.9,
+        "fatG": 21.2,
+        "carbsG": 0,
+        "energyKcal": 263
+      }
+    },
+    "iceberg-lettuce": {
+      "fdcId": 169248,
+      "description": "Lettuce, iceberg (includes crisphead types), raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 2.97,
+        "energyKcal": 14,
+        "proteinG": 0.9,
+        "fatG": 0.14
+      }
+    },
+    "water-chestnuts": {
+      "fdcId": 170067,
+      "description": "Waterchestnuts, chinese, canned, solids and liquids",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 12.3,
+        "energyKcal": 50,
+        "fatG": 0.06,
+        "proteinG": 0.88
+      }
+    },
+    "oyster-sauce": {
+      "fdcId": 174529,
+      "description": "Sauce, oyster, ready-to-serve",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 1.35,
+        "fatG": 0.25,
+        "carbsG": 10.9,
+        "energyKcal": 51
+      }
+    },
+    "ground-almonds": {
+      "fdcId": 170567,
+      "description": "Nuts, almonds",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 21.2,
+        "fatG": 49.9,
+        "carbsG": 21.6,
+        "energyKcal": 579
+      }
+    },
+    "ground-coriander": {
+      "fdcId": 170922,
+      "description": "Spices, coriander seed",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 17.8,
+        "carbsG": 55,
+        "energyKcal": 298,
+        "proteinG": 12.4
+      }
+    },
+    "ground-turmeric": {
+      "fdcId": 172231,
+      "description": "Spices, turmeric, ground",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 3.25,
+        "carbsG": 67.1,
+        "energyKcal": 312,
+        "proteinG": 9.68
+      }
+    },
+    "salt": {
+      "fdcId": 173468,
+      "description": "Salt, table",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 0,
+        "fatG": 0,
+        "carbsG": 0,
+        "energyKcal": 0
+      }
+    },
+    "red-lentils": {
+      "fdcId": 172420,
+      "description": "Lentils, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 1.06,
+        "proteinG": 24.6,
+        "carbsG": 63.4,
+        "energyKcal": 352
+      }
+    },
+    "cumin-seeds": {
+      "fdcId": 170923,
+      "description": "Spices, cumin seed",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 17.8,
+        "fatG": 22.3,
+        "carbsG": 44.2,
+        "energyKcal": 375
+      }
+    },
+    "fresh-coriander": {
+      "fdcId": 169997,
+      "description": "Coriander (cilantro) leaves, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 2.13,
+        "carbsG": 3.67,
+        "energyKcal": 23,
+        "fatG": 0.52
+      }
+    },
+    "green-chilli": {
+      "fdcId": 170497,
+      "description": "Peppers, hot chili, green, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.2,
+        "carbsG": 9.46,
+        "energyKcal": 40,
+        "proteinG": 2
+      }
+    },
+    "potato": {
+      "fdcId": 170032,
+      "description": "Potatoes, raw, skin",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 2.57,
+        "fatG": 0.1,
+        "carbsG": 12.4,
+        "energyKcal": 58
+      }
+    },
+    "cauliflower": {
+      "fdcId": 169986,
+      "description": "Cauliflower, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 4.97,
+        "energyKcal": 25,
+        "proteinG": 1.92,
+        "fatG": 0.28
+      }
+    },
+    "chickpeas": {
+      "fdcId": 173800,
+      "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 7.05,
+        "fatG": 2.77,
+        "carbsG": 22.5,
+        "energyKcal": 139
+      }
+    },
+    "coconut-milk": {
+      "fdcId": 170173,
+      "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 21.3,
+        "carbsG": 2.81,
+        "energyKcal": 197,
+        "proteinG": 2.02
+      }
+    },
+    "baby-spinach": {
+      "fdcId": 168462,
+      "description": "Spinach, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 2.86,
+        "fatG": 0.39,
+        "carbsG": 3.63,
+        "energyKcal": 23
+      }
+    },
+    "beef-rump": {
+      "fdcId": 174750,
+      "description": "Beef, New Zealand, imported, rump centre, separable lean and fat, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 6.5,
+        "carbsG": 0,
+        "energyKcal": 145,
+        "proteinG": 21.6
+      }
+    },
+    "fish-sauce": {
+      "fdcId": 174531,
+      "description": "Sauce, fish, ready-to-serve",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.01,
+        "carbsG": 3.64,
+        "energyKcal": 35,
+        "proteinG": 5.06
+      }
+    },
+    "white-sugar": {
+      "fdcId": 169655,
+      "description": "Sugars, granulated",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 0,
+        "fatG": 0,
+        "energyKcal": 387,
+        "carbsG": 100
+      }
+    },
+    "black-pepper": {
+      "fdcId": 170931,
+      "description": "Spices, pepper, black",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 3.26,
+        "carbsG": 64,
+        "energyKcal": 251,
+        "proteinG": 10.4
+      }
+    },
+    "lime": {
+      "fdcId": 168155,
+      "description": "Limes, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.2,
+        "carbsG": 10.5,
+        "proteinG": 0.7,
+        "energyKcal": 30
+      }
+    },
+    "lemongrass": {
+      "fdcId": 168573,
+      "description": "Lemon grass (citronella), raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 25.3,
+        "energyKcal": 99,
+        "proteinG": 1.82,
+        "fatG": 0.49
+      }
+    },
+    "red-chilli": {
+      "fdcId": 170106,
+      "description": "Peppers, hot chili, red, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.44,
+        "carbsG": 8.81,
+        "energyKcal": 40,
+        "proteinG": 1.87
+      }
+    },
+    "rice-vermicelli": {
+      "fdcId": 169742,
+      "description": "Rice noodles, dry",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.56,
+        "energyKcal": 364,
+        "proteinG": 5.95,
+        "carbsG": 80.2
+      }
+    },
+    "fresh-mint": {
+      "fdcId": 173475,
+      "description": "Spearmint, fresh",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.73,
+        "carbsG": 8.41,
+        "energyKcal": 44,
+        "proteinG": 3.29
+      }
+    },
+    "roasted-peanuts": {
+      "fdcId": 173806,
+      "description": "Peanuts, all types, dry-roasted, without salt",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 24.4,
+        "carbsG": 21.3,
+        "energyKcal": 587,
+        "fatG": 49.7
+      }
+    },
+    "white-vinegar": {
+      "fdcId": 172237,
+      "description": "Vinegar, distilled",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0,
+        "proteinG": 0,
+        "carbsG": 0.04,
+        "energyKcal": 18
+      }
+    },
+    "cooked-prawns": {
+      "fdcId": 175180,
+      "description": "Crustaceans, shrimp, cooked",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 24,
+        "fatG": 0.28,
+        "carbsG": 0.2,
+        "energyKcal": 99
+      }
+    },
+    "pork-belly": {
+      "fdcId": 167812,
+      "description": "Pork, fresh, belly, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 53,
+        "carbsG": 0,
+        "energyKcal": 518,
+        "proteinG": 9.34
+      }
+    },
+    "hoisin-sauce": {
+      "fdcId": 172886,
+      "description": "Sauce, hoisin, ready-to-serve",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 3.39,
+        "carbsG": 44.1,
+        "energyKcal": 220,
+        "proteinG": 3.31
+      }
+    },
+    "pork-loin-chop": {
+      "fdcId": 168238,
+      "description": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 9.03,
+        "carbsG": 0,
+        "energyKcal": 170,
+        "proteinG": 20.7
+      }
+    },
+    "apple": {
+      "fdcId": 171688,
+      "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 13.8,
+        "energyKcal": 52,
+        "fatG": 0.17,
+        "proteinG": 0.26
+      }
+    },
+    "canned-tuna": {
+      "fdcId": 173709,
+      "description": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.96,
+        "energyKcal": 86,
+        "proteinG": 19.4,
+        "carbsG": 0
+      }
+    },
+    "mushrooms": {
+      "fdcId": 169251,
+      "description": "Mushrooms, white, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 0.34,
+        "proteinG": 3.09,
+        "carbsG": 3.26,
+        "energyKcal": 22
+      }
+    },
+    "broccoli": {
+      "fdcId": 170379,
+      "description": "Broccoli, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 6.64,
+        "energyKcal": 34,
+        "fatG": 0.37,
+        "proteinG": 2.82
+      }
+    },
+    "honey": {
+      "fdcId": 169640,
+      "description": "Honey",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 0.3,
+        "fatG": 0,
+        "carbsG": 82.4,
+        "energyKcal": 304
+      }
+    },
+    "chicken-breast": {
+      "fdcId": 171077,
+      "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 2.62,
+        "energyKcal": 120,
+        "proteinG": 22.5,
+        "carbsG": 0
+      }
+    },
+    "wraps": {
+      "fdcId": 167535,
+      "description": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 7.58,
+        "carbsG": 49.3,
+        "energyKcal": 297,
+        "proteinG": 8.01
+      }
+    },
+    "corn": {
+      "fdcId": 169998,
+      "description": "Corn, sweet, yellow, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 3.27,
+        "fatG": 1.35,
+        "carbsG": 18.7,
+        "energyKcal": 86
+      }
+    },
+    "avocado": {
+      "fdcId": 171705,
+      "description": "Avocados, raw, all commercial varieties",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 2,
+        "fatG": 14.7,
+        "carbsG": 8.53,
+        "energyKcal": 160
+      }
+    },
+    "cheddar": {
+      "fdcId": 173414,
+      "description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 3.37,
+        "energyKcal": 403,
+        "proteinG": 22.9,
+        "fatG": 33.3
+      }
+    },
+    "bread-rolls": {
+      "fdcId": 172793,
+      "description": "Rolls, dinner, plain, commercially prepared (includes brown-and-serve)",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 6.47,
+        "carbsG": 52,
+        "energyKcal": 310,
+        "proteinG": 10.9
+      }
+    },
+    "lemon": {
+      "fdcId": 167746,
+      "description": "Lemons, raw, without peel",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 1.1,
+        "fatG": 0.3,
+        "carbsG": 9.32,
+        "energyKcal": 29
+      }
+    },
+    "greek-yoghurt": {
+      "fdcId": 171304,
+      "description": "Yogurt, Greek, plain, whole milk",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 9,
+        "fatG": 5,
+        "carbsG": 3.98,
+        "energyKcal": 97
+      }
+    },
+    "full-cream-milk": {
+      "fdcId": 171265,
+      "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 3.25,
+        "carbsG": 4.8,
+        "energyKcal": 61,
+        "proteinG": 3.15
+      }
+    },
+    "bacon": {
+      "fdcId": 168277,
+      "description": "Pork, cured, bacon, unprepared",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "proteinG": 13.7,
+        "fatG": 37.1,
+        "carbsG": 0,
+        "energyKcal": 393
+      }
+    },
+    "wholemeal-bread": {
+      "fdcId": 172688,
+      "description": "Bread, whole-wheat, commercially prepared",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 3.5,
+        "carbsG": 42.7,
+        "energyKcal": 252,
+        "proteinG": 12.4
+      }
+    },
+    "rolled-oats": {
+      "fdcId": 173904,
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "fatG": 6.52,
+        "carbsG": 67.7,
+        "energyKcal": 379,
+        "proteinG": 13.2
+      }
+    },
+    "blueberries": {
+      "fdcId": 171711,
+      "description": "Blueberries, raw",
+      "dataType": "SR Legacy",
+      "per100g": {
+        "carbsG": 14.5,
+        "energyKcal": 57,
+        "fatG": 0.33,
+        "proteinG": 0.74
+      }
+    }
+  },
+  "unmatched": [
+    "garam-masala",
+    "haloumi",
+    "bean-sprouts",
+    "rice-paper",
+    "salad-mix",
+    "sausages"
+  ]
+}

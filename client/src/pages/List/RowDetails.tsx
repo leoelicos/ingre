@@ -2,6 +2,7 @@ import { translate, useT } from '../../i18n'
 import type { FC } from 'react'
 import { useCallback, useState } from 'react'
 import { Group, Input, Label, NumberField } from 'react-aria-components'
+import { NutritionPanel } from '../../components/NutritionPanel'
 import { SaveButton } from '../../components/SaveButton'
 import type { LibraryIngredient, LibraryRecipe } from '../../types/library'
 import type { CopyLine, RecipeCopy } from '../../utils/balance/copies'
@@ -18,6 +19,7 @@ import type { Chip, CopyEntry } from '../../utils/chips/chips'
 import { startSection } from '../../utils/chips/chips'
 import type { ChipsState } from '../../utils/chips/useChips'
 import { containsLine, itemsAllergens } from '../../utils/library/allergens'
+import { useFlag } from '../../utils/flags/useFlag'
 import { catalogue } from '../../utils/library/recipeLibrary'
 import type { SavedState } from '../../utils/saved/useSaved'
 import { focusById } from '../../utils/focus'
@@ -29,6 +31,7 @@ import { ChipAllergens, SourceFields, sourceMeasure } from './ChipDetails'
 import { chipChevronId, rowScope, sourceFieldId } from './chipText'
 import { MeasurementCheck } from './MeasurementAudit'
 import { PlusArea, PlusButton } from './PlusArea'
+import { ServingScaler } from './ServingScaler'
 import { Substitutes } from './Substitutes'
 import { Method, Notes, ROW_HEADING } from './RecipeRows'
 import { useFocusAfterRender, usePanel } from './usePanel'
@@ -89,6 +92,7 @@ export const OriginalDetails: FC<{
   items?: readonly LibraryIngredient[]
   listCopy?: RecipeCopy | null
 }> = ({ recipe, title, saved, items = catalogue, listCopy = null }) => {
+  const nutritionOn = useFlag('nutrition')
   const copy = newCopy(recipe.id)
   const lines = copyLines(recipe, copy, items)
   return (
@@ -114,6 +118,12 @@ export const OriginalDetails: FC<{
         recipe={recipe}
         title={title}
       />
+      {nutritionOn && (
+        <NutritionPanel
+          recipe={recipe}
+          items={items}
+        />
+      )}
       <Method recipe={recipe} />
       <Notes notes={recipeNotes(lines)} />
     </>
@@ -268,25 +278,34 @@ export const CopyDetails: FC<{
   list: ChipsState
   saved: SavedState | null
   chips: Chip[]
-}> = ({ entry, title, list, saved, chips }) => (
-  <>
-    <Heart
-      saved={saved}
-      recipe={entry.recipe}
-      title={title}
-      input={() => saveInput(entry.recipe, entry.copy, catalogue)}
-    />
-    <PortionsField
-      value={entry.copy.portions}
-      onChange={(portions) => list.setPortions(entry.recipe.id, portions)}
-    />
-    <CopyChips
-      entry={entry}
-      list={list}
-      chips={chips}
-    />
-    <Customisations bullets={customisationBullets(entry.lines, entry.copy)} />
-    <Method recipe={entry.recipe} />
-    <Notes notes={recipeNotes(entry.lines)} />
-  </>
-)
+}> = ({ entry, title, list, saved, chips }) => {
+  const scaler = useFlag('scaler')
+  return (
+    <>
+      <Heart
+        saved={saved}
+        recipe={entry.recipe}
+        title={title}
+        input={() => saveInput(entry.recipe, entry.copy, catalogue)}
+      />
+      <PortionsField
+        value={entry.copy.portions}
+        onChange={(portions) => list.setPortions(entry.recipe.id, portions)}
+      />
+      {scaler && (
+        <ServingScaler
+          lines={entry.lines}
+          portions={entry.copy.portions}
+        />
+      )}
+      <CopyChips
+        entry={entry}
+        list={list}
+        chips={chips}
+      />
+      <Customisations bullets={customisationBullets(entry.lines, entry.copy)} />
+      <Method recipe={entry.recipe} />
+      <Notes notes={recipeNotes(entry.lines)} />
+    </>
+  )
+}

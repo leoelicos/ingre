@@ -95,6 +95,50 @@ test.describe('axe: no violations along the core loop (#223)', () => {
   }
 })
 
+/* A.12: the screens beyond the core loop, in a real browser (colour contrast and target size included). */
+test.describe('axe: key screens beyond the core loop (A.12)', () => {
+  for (const scheme of SCHEMES) {
+    test.describe(`${scheme} mode`, () => {
+      test.beforeEach(async ({ page }) => {
+        await page.emulateMedia({ colorScheme: scheme })
+      })
+
+      for (const path of ['/profile', '/ideas', '/demo', '/setup']) {
+        test(`${path}`, async ({ page }) => {
+          await page.goto(path)
+          await expect(page.getByRole('main')).toBeVisible()
+          expect(await violations(page)).toEqual([])
+        })
+      }
+
+      test('the War room', async ({ page }) => {
+        await page.goto('/war-room')
+        await expect(page.locator('#war-room-wall')).toBeVisible()
+        expect(await violations(page)).toEqual([])
+      })
+
+      test('the account menu, open', async ({ page }) => {
+        await page.goto('/')
+        await page.getByRole('button', { name: /account/i }).click()
+        await expect(page.getByRole('menuitem').first()).toBeVisible()
+        expect(await violations(page)).toEqual([])
+      })
+    })
+  }
+
+  test.describe('first run', () => {
+    test.use({ firstRun: 'fresh' })
+    for (const scheme of SCHEMES) {
+      test(`the landing page, ${scheme} mode`, async ({ page }) => {
+        await page.emulateMedia({ colorScheme: scheme })
+        await page.goto('/')
+        await expect(page.getByRole('main')).toBeVisible()
+        expect(await violations(page)).toEqual([])
+      })
+    }
+  })
+})
+
 test.describe('keyboard operability (#223)', () => {
   test('the skip link is the first stop and moves focus to the main landmark', async ({
     page
@@ -163,6 +207,38 @@ test.describe('keyboard operability (#223)', () => {
     console.log('[a11y] focus ring seen', seen)
     expect(seen.length).toBeGreaterThan(3)
   })
+
+  /* A.12: the same ring check on the screens beyond the core loop */
+  for (const path of ['/profile', '/ideas', '/demo', '/setup']) {
+    test(`${path}: every control in the tab order shows a focus ring of at least 3px`, async ({
+      page
+    }) => {
+      await page.goto(path)
+      await expect(page.getByRole('main')).toBeVisible()
+      const seen: string[] = []
+      for (let i = 0; i < 25; i += 1) {
+        await page.keyboard.press('Tab')
+        const ring = await page.evaluate(() => {
+          const el = document.activeElement
+          if (el === null || el === document.body) return null
+          const ringed = el.closest('[data-focus-visible]') ?? el
+          const style = getComputedStyle(ringed)
+          return {
+            name: el.getAttribute('aria-label') ?? el.textContent ?? el.tagName,
+            width: Number.parseFloat(style.outlineWidth),
+            style: style.outlineStyle
+          }
+        })
+        if (ring === null) break
+        seen.push(ring.name)
+        expect(ring.style, `${ring.name} has an outline`).not.toBe('none')
+        expect(ring.width, `${ring.name} outline width`).toBeGreaterThanOrEqual(
+          3
+        )
+      }
+      expect(seen.length).toBeGreaterThan(2)
+    })
+  }
 })
 
 /** The outline the focused element draws (the shared focus-ring is 3px solid). */
