@@ -68,12 +68,15 @@ struct PhoneView: View {
                                 memory = setPortions(memory, recipe.id, recipe.portions - 1)
                             }
                             .disabled(recipe.portions <= 1)
+                            .accessibilityHint(portionsButtonHint(more: false, portions: recipe.portions))
                             .frame(minHeight: 44)
                             Text("\(recipe.portions)")
+                                .accessibilityLabel(portionsLabel(recipe.portions))
                             Button("More portions") {
                                 memory = setPortions(memory, recipe.id, recipe.portions + 1)
                             }
                             .disabled(recipe.portions >= 12)
+                            .accessibilityHint(portionsButtonHint(more: true, portions: recipe.portions))
                             .frame(minHeight: 44)
                         }
                         ForEach(recipe.lines.filter { $0.quantity > 0 }, id: \.ingredientId) { line in
