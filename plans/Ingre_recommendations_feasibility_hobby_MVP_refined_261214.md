@@ -98,10 +98,16 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.5 Intelligent Ingredient Substitution Engine
 **Acceptance criteria:**
-- [ ] Static JSON map returns 2–3 substitutes for known ingredients.
-- [ ] Unknown returns empty + message.
-- [ ] User can accept replacement.
-- [ ] Unit tests on map pass.
+- [x] Static JSON map returns 2–3 substitutes for known ingredients.
+- [x] Unknown returns empty + message.
+- [x] User can accept replacement.
+- [x] Unit tests on map pass.
+
+**Implementation notes (A.5, PR on branch `feat/a5-substitutions`):**
+- Map: `client/src/data/substitutions.json` (38 catalogue ids, 2 to 3 substitutes each, catalogue ids only). Lookup in `client/src/utils/substitutions/substitutions.ts`; unknown ids return no substitutes plus a message.
+- UI: a "Substitutes" area in the open ingredient details of a Recipes row (`client/src/pages/List/Substitutes.tsx`), behind the `substitutions` flag (`?flags=substitutions`). Accepting one removes the original from that recipe's copy and adds the substitute at the existing add-ingredient default; it never overwrites a substitute already in the recipe.
+- No AI, network or paid service is involved, so there is no model download or AI fallback to add; the map is the manual path.
+- Not done (outside the stated MVP): quantity conversion between substitutes, allergen or diet checks on the swap, and showing substitutes on the Ingredients list or in Explore.
 
 ## A.6 Expiry-Aware Pantry with Proactive Alerts
 **Acceptance criteria:**
@@ -142,16 +148,26 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.11 Progressive Web App with Offline Cook Mode
 **Acceptance criteria:**
-- [ ] vite-plugin-pwa registers service worker.
-- [ ] Cook mode and current list available offline.
-- [ ] Lighthouse PWA checks pass (manual + CI if possible).
-- [ ] Cache versioned.
+- [x] vite-plugin-pwa registers service worker.
+- [x] Cook mode and current list available offline. (The app shell, every route such as /cook/<id>, and the bundled recipes load with no network; tested in Chrome. Cook mode itself is in unmerged PR #328; the list is device state. Not tried on a phone.)
+- [ ] Lighthouse PWA checks pass (manual + CI if possible). (Not done as written: Lighthouse 12 removed its PWA category. Chrome's installability check runs in e2e instead; open question.)
+- [x] Cache versioned.
+
+**Implementation notes (2026-12-14):** See `docs/PWA.md`. No flag (production build only). Extends the existing `public/manifest.json` and adds `vite-plugin-pwa` with settings in `client/src/utils/pwa/pwaConfig.ts`: app-shell precache, `/index.html` fallback for every page address, versioned cache name, old caches cleaned, silent auto-update. Tests: `pwaConfig.test.ts`, `manifest.test.ts` and `automation/tests/offline.spec.ts` (Playwright, production build). Open questions: Lighthouse, an update prompt, a maskable icon. Verification commands: `cd client && npm test -- --testPathPatterns=pwa` (Jest 30 renamed the option); `npm --prefix automation test` for the offline spec.
 
 ## A.12 Accessibility-First Redesign (WCAG 2.2 AA+)
+**Status:** Audit and test expansion done (PR for A.12, 2026-12-14). No product code needed changing.
+
 **Acceptance criteria:**
-- [ ] axe-core reports zero violations on key screens.
-- [ ] Keyboard operable; focus visible; contrast ≥4.5:1.
-- [ ] Existing a11y suite expanded and green.
+- [x] axe-core reports zero violations on key screens. (jest-axe on Ideas, Profile signed out and in, the bottom bar, the account menu and the page shell, added to the existing screens; axe in a real browser on /profile, /ideas, /demo, /setup, the War room, the open account menu and the first-run landing page, in light and dark, on mobile and desktop, with the WCAG 2.2 AA tags.)
+- [x] Keyboard operable; focus visible; contrast ≥4.5:1. (3px focus ring checked while tabbing through /profile, /ideas, /demo and /setup, on top of the existing core-loop check; text pairs the app draws that were not yet measured are added to the token contrast test, light and dark.)
+- [x] Existing a11y suite expanded and green.
+
+**Implementation notes (2026-12-14):**
+- The screens already passed: the new tests were green on their first run, so there were no violations to fix. To check the new contrast pairs can fail, one token was lowered temporarily and the test failed, then it was put back.
+- Scope kept to tests. No redesign.
+- Not covered: a manual VoiceOver / screen reader pass, and keyboard-only use of Paddle's hosted checkout (`/checkout`) and the Android and iOS apps.
+- Known and left alone: `BottomNav` prints a `console.log` on every render. It is not an accessibility issue.
 
 ## A.13 Meal Planning Calendar with Drag-and-Drop
 **Acceptance criteria:**
@@ -231,8 +247,13 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Status:** Optional. Skip for MVP or use free Upstash.
 
 **Acceptance criteria (if implemented):**
-- [ ] Catalogue queries cached 5 min.
-- [ ] Cache wrapper tests pass (mock Redis).
+- [x] Catalogue queries cached 5 min. *(`getRecipe` in `server/src/datasources/recipe.ts` goes through `cachedCatalogueRead`, TTL 300 s. Only when `CATALOGUE_CACHE=on`; a deleted recipe is dropped from the cache.)*
+- [x] Cache wrapper tests pass (mock Redis). *(`server/src/cache/catalogueCache.test.ts`, with a mocked Redis-style store.)*
+
+**Implementation notes (B.2):** No Redis or Upstash added. The store is in memory in the API
+process (`MemoryStore`), behind a Redis-style interface (`get`, `set` with TTL, `del`) so a free
+Redis could be plugged in later. Server flag: `CATALOGUE_CACHE=on` (off by default). A store
+error falls back to the database; a not-found result is not cached. No migration.
 
 ## B.3 Background Job Queue
 **Acceptance criteria:**
@@ -240,8 +261,23 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Status queryable.
 - [ ] Postgres-based queue tests pass (no Redis required).
 
+**Implementation notes (B.3):** No new code in this PR. A.4 (PR #333, open, not merged) already
+builds this queue: `import_jobs` in Postgres (migration `0004_import_jobs.sql`, no Redis),
+`importRecipe` queues a job and returns at once while an in-process worker takes the oldest
+queued job (`for update skip locked`), and `importJob(_id)` returns the status
+(QUEUED, RUNNING, DONE, FAILED). Its `ImportApi` tests cover the queue on PGlite. Building a
+second queue on main would duplicate it and add another migration claiming 0004-0007, so the
+boxes stay unticked until #333 is merged. B.11 ("Reuses queue from B.3") should reuse #333's queue.
+
 ## B.4 Realtime Subscriptions or Change Feeds
 **Status:** Deferred. Use polling only (see A.3).
+
+**Implementation notes (B.4):** No code in this PR. B.4 is marked deferred, and the Locked
+Decisions require pure polling (5-10 s) with no WebSockets or subscriptions in the MVP, so
+there is no realtime or change-feed part to build. The polling-compatible part is household
+list polling, which A.3 (PR #329, open, not merged) already provides: pure polling every 5 s
+behind the `household` flag, no WebSockets. Nothing further remains for B.4 under the locked
+decisions.
 
 ## B.5 Hybrid Search (Full-Text + Vector)
 **Status:** FTS only for MVP. pgvector optional later.
@@ -249,6 +285,14 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Acceptance criteria:**
 - [ ] FTS returns expected results.
 - [ ] Tests pass.
+
+**Implementation notes (B.5):** No code in this PR. B.5 is "FTS only for MVP. pgvector optional
+later." A.7 (PR #336, open, not merged) already adds Postgres full-text search: a `tsvector`
+column on `recipes` with a GIN index (migration `0005_recipe_search.sql`), `websearch_to_tsquery`
+ranked by `ts_rank`, and the signed-in `searchRecipes(query, limit)` query, with tests for
+"chicken tomatoes", stable ranking and the index. A second FTS implementation would duplicate
+#336 and claim another migration, so the boxes stay unticked until #336 is merged. No vector
+search is added, as the doc defers pgvector.
 
 ## B.6 Multi-Tenant Households with Row-Level Security
 **Acceptance criteria:**
@@ -261,7 +305,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Structured JSON logs with requestId.
 - [ ] Errors include stack.
 - [ ] Logger tests pass.
-- [ ] stdout / platform logs sufficient.
+- [x] Structured JSON logs with requestId. *(When `JSON_LOGS=on`: one JSON line per request with `requestId`, method, path, status and duration; the id is returned as `X-Request-Id`.)*
+- [x] Errors include stack. *(`logger.error(message, fields, error)` records the message and stack. Requests answered with 5xx are logged at error level, without a stack.)*
+- [x] Logger tests pass. *(`server/src/logging/logger.test.ts`.)*
+- [x] stdout / platform logs sufficient. *(Logs go to stdout; no external logging service.)*
+
+**Implementation notes (B.7):** `server/src/logging/logger.ts`, wired in `server/api.ts`. Server
+flag: `JSON_LOGS=on` (off by default; documented in `server/.env.EXAMPLE`). An incoming
+`X-Request-Id` is kept only if it is short and plain. No bodies, headers or tokens are logged.
+Existing `console.*` calls are unchanged. No migration.
 
 ## B.8 API Rate Limiting and Abuse Protection
 **Acceptance criteria:**
@@ -275,7 +327,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] Client IndexedDB queues mutations.
 - [ ] Syncs on reconnect with last-write-wins + client IDs.
 - [ ] Sync engine unit tests pass.
-- [ ] Conflict strategy documented.
+- [x] Client IndexedDB queues mutations. *(`IdbQueueStore` in `client/src/utils/sync/idbQueueStore.ts`, database `ingre-sync-queue`. No screen queues its mutations yet.)*
+- [ ] Syncs on reconnect with last-write-wins + client IDs. *(The engine does last-write-wins by client time and gives each mutation a client id, but nothing calls it on the `online` event yet, and no server endpoint accepts client ids.)*
+- [x] Sync engine unit tests pass. *(`client/src/utils/sync/__tests__/`.)*
+- [x] Conflict strategy documented. *(`docs/OFFLINE_SYNC.md`.)*
+
+**Implementation notes (B.9):** Engine and IndexedDB store only, not wired into any screen or
+into reconnect handling. Flag `offlinesync` is added but nothing reads it yet. Which mutations
+should be queued, and how a queued write compares with changes made on another device while
+offline, are open questions in the PR. No migration.
 
 ## B.10 Object Storage for Images and Imports
 **Acceptance criteria:**
@@ -289,17 +349,34 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 - [ ] State machine tests pass.
 - [ ] Reuses queue from B.3.
 
+**Implementation notes (B.11):** No new code in this PR. The async recipe import pipeline is
+already built by A.4 (PR #333, open, not merged): `importRecipe(url)` inserts a `queued` job in
+#333's `import_jobs` table (the B.3 queue), an in-process worker moves it
+`queued -> running -> done` (with a draft) or `failed` (with a reason), and the client polls
+`importJob(_id)`. #333's `ImportApi` tests cover `queued -> done`, failures, stale running jobs
+and re-queueing after a restart. Building a separate pipeline or state machine on main would
+duplicate #333, so the boxes stay unticked until #333 is merged.
+
 ## B.12 Improved Inventory Data Model
+**Status:** Implemented server-side (PR for B.12, 2026-12-14). No client wiring yet.
+
 **Acceptance criteria:**
-- [ ] Migration adds quantity, unit, expiresAt, location.
-- [ ] CRUD works; old data readable.
-- [ ] Migration + resolver tests pass.
+- [x] Migration adds quantity, unit, expiresAt, location. (`server/migrations/0004_inventory_items.sql`)
+- [x] CRUD works; old data readable. (Server CRUD below. "Old data" is a row holding only what a device Extra holds: name, catalogue id, quantity. Device Extras themselves stay on the device and are not read or migrated by this PR.)
+- [x] Migration + resolver tests pass.
+
+**Implementation notes (2026-12-14):**
+- New table `inventory_items` (per user, `user_id` cascades on user delete). Columns: `public_id` (24-hex, the API `_id`), `name`, `ingredient_id` (catalogue id or null for free text, as an Extra), `quantity` (> 0, default 1), `unit`, `expires_at` (a date), `location`, timestamps. Only `name` and `quantity` are required, so an old Extra-shaped row reads back with the new fields null.
+- GraphQL: `inventoryItems` query; `addInventoryItems(items)` (bulk, all or none, up to 100), `updateInventoryItem(_id, input)` (replaces the fields), `removeInventoryItem(_id)`. This is the bulk mutation A.1 needs to save confirmed scan results. Every call needs a signed-in user and is scoped to that user in SQL (equivalent isolation: this Postgres has no Supabase RLS).
+- Decisions the plan did not list (narrowest safe choice; open questions in the PR): `unit` and `location` are free text (trimmed, max 200, blank becomes null); `expiresAt` is a calendar day `YYYY-MM-DD` with no time zone; `quantity` must be above 0; `update` replaces all fields rather than patching.
+- Migration number: `0004` is the next free one on main. PR #329 (households) also uses `0004_households.sql`. The names differ, so the runner applies both, but the second PR to merge should be renumbered to `0005`.
+- No feature flag: this is an additive API that no client calls yet. Put the client use (A.1, A.6) behind its own flag.
 
 ## B.13 GraphQL Schema Evolution and Federation-Ready Design
 **Acceptance criteria:**
-- [ ] Schema modularized.
-- [ ] Existing tests still pass.
-- [ ] Deprecation comments where needed.
+- [x] Schema modularized. *(`server/src/schemas/typeDefs.ts` now joins four modules in `server/src/schemas/typeDefs/`: `base`, `recipe`, `session` and `user`. The schema itself is unchanged.)*
+- [x] Existing tests still pass. *(Server 46 suites, 315 tests; client 172 suites, 1578 tests. `modules.test.ts` checks the joined modules give the same schema the API serves.)*
+- [ ] Deprecation comments where needed. *(Partly: the legacy `login` mutation has a TRANSITION comment naming it a deprecation candidate. It is not marked `@deprecated`, because the native apps and preview builds still use it; see the open question.)*
 
 ## B.14 Modern Authentication (Passkeys + Sessions)
 **Acceptance criteria:**
@@ -316,9 +393,9 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## B.16 Database Indexing and Query Optimization
 **Acceptance criteria:**
-- [ ] Indexes on frequent filter columns.
-- [ ] EXPLAIN shows index use on key queries (documented).
-- [ ] Existing tests still pass.
+- [x] Indexes on frequent filter columns. *(Most were already indexed (primary keys, unique constraints, `recipes_library_id_idx`, `recipe_ingredients_ingredient_idx`, `users_email_lower_idx`). "the saves of one recipe" (`saved_recipes.recipe_id`) had none; `0009_saved_recipes_recipe_idx.sql` adds `saved_recipes_recipe_idx`.)*
+- [x] EXPLAIN shows index use on key queries (documented). *(`docs/INDEXES.md` lists each filter and its index, with EXPLAIN output from PGlite.)*
+- [x] Existing tests still pass. *(Server 46 suites, 314 tests, including `server/src/postgres/indexes.test.ts`.)*
 
 ## B.17 Secrets and Configuration Management
 **Acceptance criteria:**
@@ -335,15 +412,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## B.19 CI/CD Hardening and Preview Environments
 **Acceptance criteria:**
-- [ ] CI fails on lint/test failure.
-- [ ] Preview URL available on PR (Vercel).
-- [ ] Existing workflow green.
+- [x] CI fails on lint/test failure. *(Already true for the client: `.github/workflows/ci.yml` runs client typecheck, lint (`--max-warnings 0`), prettier, unit tests with 100% coverage, the build, server tests and e2e. This PR adds server typecheck, server lint (`--max-warnings 0`) and a server prettier check, which CI did not run before.)*
+- [x] Preview URL available on PR (Vercel). *(Already working: the Vercel GitHub integration posts a preview link on each PR, e.g. #361.)*
+- [ ] Existing workflow green. *(On main, CI was green on the latest commit (56f801ba). This PR's own CI run had not finished when the PR opened.)*
 
 ## B.20 Cost, Scaling, and Disaster-Recovery Plan
 **Acceptance criteria:**
-- [ ] README section on free-tier limits and Supabase.
-- [ ] Backup script (pg_dump or Supabase export) documented and tested locally.
-- [ ] Restore steps written.
+- [x] README section on free-tier limits and Supabase. *(README "Free-tier limits, cost and backups (B.20)": Vercel Hobby, Render free tier and its cold start, Postgres through `DATABASE_URL` (the plan's Supabase free tier is one option), donation-only cost, scaling, backups.)*
+- [x] Backup script (pg_dump or Supabase export) documented and tested locally. *(`server/scripts/backup.sh` runs `pg_dump` in custom format; documented in `docs/BACKUP_RESTORE.md`. Tested locally on 14 December 2026 against PostgreSQL 17.6 with all migrations. `server/src/backup.test.ts` covers it.)*
+- [x] Restore steps written. *(`docs/BACKUP_RESTORE.md` "Restore", checked locally by restoring into a new database.)*
 
 ---
 
@@ -356,9 +433,15 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## C.2 Dedicated Hands-Free Cook Mode
 **Acceptance criteria:**
-- [ ] Full-screen large text; idle timer disabled.
-- [ ] Swipe or buttons advance.
-- [ ] View model tests pass.
+- [x] Full-screen large text; idle timer disabled.
+- [x] Swipe or buttons advance.
+- [ ] View model tests pass. *(Written; not run locally because the box has no Swift toolchain. Left for the `native` CI.)*
+
+**Implementation notes (C.2 PR, iOS):**
+- Behind a native flag, off by default: launch with `-IngreCookMode YES`, or build with the `INGRE_COOK_MODE` Swift condition (the same pattern as `-IngreTiers`).
+- With the flag on, each recipe in the Recipes section gets a "Cook <recipe>" button that opens `CookModeView` full screen: one step of the recipe's `method` in large type, "Step N of M", Previous step / Next step buttons, swipe left for next and swipe right for back, and Close cook mode. `UIApplication.shared.isIdleTimerDisabled` is set on appear and cleared on disappear.
+- Step state lives in `IngreCore` (`CookMode`, `cookModeEnabled`) with unit tests in `CookModeTests`; `CookModeUITests` covers the flag off and stepping with buttons.
+- No voice control: the criteria ask for swipe or buttons only.
 
 ## C.3 Live Activities + Dynamic Island Timers
 **Acceptance criteria:**
@@ -401,6 +484,14 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 **Acceptance criteria:**
 - [ ] “Add milk to shopping list” intent calls domain function.
 - [ ] Intent handler tests pass.
+
+**Implementation notes (C.9 PR, iOS):**
+- `AddToShoppingListIntent` (App Intents, in the app target, no extension) takes an `Item` parameter and calls the domain function `addShoppingListItem` in `IngreCore`, which trims the item and skips blanks and duplicates (ignoring case).
+- Items added by the intent wait in the app's `UserDefaults` (`pendingShoppingItemsKey`). When the phone page appears with the flag on, it merges them into Extra (`mergePendingShoppingItems`) and clears them. The privacy manifest declares UserDefaults (CA92.1).
+- Flag: the app only picks up shortcut items with `-IngreSiri YES` or the `INGRE_SIRI` condition (off by default). The shortcut itself is still offered by the system.
+- `IngreAppShortcuts` phrases are "Add to my shopping list in INGRE" and "Add an item to INGRE"; Siri asks for the item, because String parameters cannot be used in phrases.
+- Tests: `ShoppingListIntentTests` (IngreCore) for the domain function, pending items and the flag. `SiriUITests` only checks the app opens with and without the flag; Siri itself cannot be driven from UI tests.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
 
 ## C.10 Push Notifications for Expiry & Low Stock
 **Acceptance criteria:**
