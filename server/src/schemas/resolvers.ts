@@ -13,6 +13,12 @@ import { makeUserPro } from './resolvers/user/makeUserPro'
 import { submitStorePurchase } from './resolvers/user/submitStorePurchase'
 import { saveRecipe } from './resolvers/recipe/saveRecipe'
 import { removeRecipe } from './resolvers/recipe/removeRecipe'
+import {
+  addInventoryItems,
+  inventoryItems,
+  removeInventoryItem,
+  updateInventoryItem
+} from './resolvers/inventory/inventory'
 import { login } from './resolvers/session/login'
 import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
 import { addMealPlanEntry } from './resolvers/mealPlan/addMealPlanEntry'
@@ -34,7 +40,8 @@ export const resolvers = {
     getMealPlan,
     getRecipe,
     getNumSavedRecipes,
-    getSavedRecipes
+    getSavedRecipes,
+    inventoryItems
   },
   Mutation: {
     addUser,
@@ -42,6 +49,9 @@ export const resolvers = {
     submitStorePurchase,
     saveRecipe,
     removeRecipe,
+    addInventoryItems,
+    updateInventoryItem,
+    removeInventoryItem,
     addMealPlanEntry,
     moveMealPlanEntry,
     removeMealPlanEntry,

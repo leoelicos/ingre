@@ -17,6 +17,9 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.2: cook mode, only with the `cookmode` flag
+    var cookMode = false
+    @State private var cooking: StoredRecipe?
     @State private var query = ""
     @State private var memory = ListMemory()
     @State private var open = true
@@ -50,6 +53,10 @@ struct PhoneView: View {
                         if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
                     }
                     .frame(minHeight: 44)
+                    if cookMode {
+                        Button("Cook \(recipe.name)") { cooking = recipe }
+                            .frame(minHeight: 44)
+                    }
                     if opened.contains(recipe.id) {
                         HStack {
                             Text("Portions")
@@ -94,6 +101,17 @@ struct PhoneView: View {
             .padding(16)
         }
         .onAppear { open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false) }
+        .fullScreenCover(isPresented: Binding(
+            get: { cooking != nil },
+            set: { if !$0 { cooking = nil } }
+        )) {
+            if let recipe = cooking {
+                CookModeView(
+                    recipeName: recipe.name,
+                    steps: catalogueRecipes.first { $0.id == recipe.id }?.method ?? []
+                )
+            }
+        }
     }
 
     @ViewBuilder private var exploreBody: some View {
@@ -118,6 +136,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_COOK_MODE
+private let cookModeCompiledIn = true
+#else
+private let cookModeCompiledIn = false
+#endif
+
 #if INGRE_TIERS
 private let tiersCompiledIn = true
 #else
@@ -127,6 +151,8 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
+    private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
     private let tiers = tiersEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: tiersCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
@@ -134,7 +160,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil)
+            PhoneView(plans: plans, account: tiers ? account : nil, cookMode: cookMode)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account

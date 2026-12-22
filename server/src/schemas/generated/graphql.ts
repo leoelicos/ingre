@@ -72,6 +72,27 @@ export type IngredientInput = {
   quantity: Scalars['Float']['input']
 }
 
+export type InventoryItem = {
+  _id: Scalars['ID']['output']
+  expiresAt?: Maybe<Scalars['String']['output']>
+  /** catalogue id; null for free text */
+  ingredientId?: Maybe<Scalars['String']['output']>
+  location?: Maybe<Scalars['String']['output']>
+  name: Scalars['String']['output']
+  quantity: Scalars['Float']['output']
+  unit?: Maybe<Scalars['String']['output']>
+}
+
+export type InventoryItemInput = {
+  /** YYYY-MM-DD */
+  expiresAt?: InputMaybe<Scalars['String']['input']>
+  ingredientId?: InputMaybe<Scalars['String']['input']>
+  location?: InputMaybe<Scalars['String']['input']>
+  name: Scalars['String']['input']
+  quantity: Scalars['Float']['input']
+  unit?: InputMaybe<Scalars['String']['input']>
+}
+
 /** A.13: the meal planning calendar; days are "YYYY-MM-DD" */
 export type MealPlanEntry = {
   _id: Scalars['ID']['output']
@@ -80,16 +101,25 @@ export type MealPlanEntry = {
 }
 
 export type Mutation = {
+  /** adds up to 100 items, all or none */
+  addInventoryItems: Array<InventoryItem>
   addMealPlanEntry: MealPlanEntry
   addUser: Auth
   login: Auth
   makeUserPro: User
   moveMealPlanEntry: MealPlanEntry
+  removeInventoryItem: Scalars['Boolean']['output']
   removeMealPlanEntry: Scalars['Boolean']['output']
   removeRecipe: Scalars['Boolean']['output']
   saveRecipe: Recipe
   /** #314: a native app's purchase, verified with the store. purchaseToken is Google's purchase token or Apple's signed transaction (JWS) */
   submitStorePurchase: StoreSubscription
+  /** replaces the item's fields with the input */
+  updateInventoryItem: InventoryItem
+}
+
+export type MutationAddInventoryItemsArgs = {
+  items: Array<InventoryItemInput>
 }
 
 export type MutationAddMealPlanEntryArgs = {
@@ -119,6 +149,10 @@ export type MutationMakeUserProArgs = {
   tier?: InputMaybe<Tier>
 }
 
+export type MutationRemoveInventoryItemArgs = {
+  _id: Scalars['ID']['input']
+}
+
 export type MutationRemoveRecipeArgs = {
   recipeId: Scalars['ID']['input']
 }
@@ -131,6 +165,11 @@ export type MutationSubmitStorePurchaseArgs = {
   platform: StorePlatform
   productId: Scalars['String']['input']
   purchaseToken: Scalars['String']['input']
+}
+
+export type MutationUpdateInventoryItemArgs = {
+  _id: Scalars['ID']['input']
+  input: InventoryItemInput
 }
 
 export type PortionsChange = {
@@ -150,6 +189,7 @@ export type Query = {
   getRecipe: Recipe
   getSavedRecipes: Array<Recipe>
   getUser: User
+  inventoryItems: Array<InventoryItem>
 }
 
 export type QueryCheckEmailAlreadyExistsArgs = {

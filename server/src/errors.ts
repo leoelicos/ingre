@@ -26,6 +26,14 @@ export class NotFoundError extends GraphQLError {
   }
 }
 
+/** The input is well-formed GraphQL but not an acceptable value. */
+export class InvalidInputError extends GraphQLError {
+  constructor(message: string) {
+    super(message, { extensions: { code: 'BAD_USER_INPUT' } })
+    this.name = 'InvalidInputError'
+  }
+}
+
 export class ConflictError extends GraphQLError {
   constructor(message: string) {
     super(message, { extensions: { code: 'CONFLICT' } })
