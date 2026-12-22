@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.5: shared recipe queue, only with the `shareimport` flag
+    var shareImport = false
     /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
     var appearanceOverride = false
     @State private var appearance = AppearanceChoice.initial
@@ -69,12 +71,15 @@ struct PhoneView: View {
                                 memory = setPortions(memory, recipe.id, recipe.portions - 1)
                             }
                             .disabled(recipe.portions <= 1)
+                            .accessibilityHint(portionsButtonHint(more: false, portions: recipe.portions))
                             .frame(minHeight: 44)
                             Text("\(recipe.portions)")
+                                .accessibilityLabel(portionsLabel(recipe.portions))
                             Button("More portions") {
                                 memory = setPortions(memory, recipe.id, recipe.portions + 1)
                             }
                             .disabled(recipe.portions >= 12)
+                            .accessibilityHint(portionsButtonHint(more: true, portions: recipe.portions))
                             .frame(minHeight: 44)
                         }
                         ForEach(recipe.lines.filter { $0.quantity > 0 }, id: \.ingredientId) { line in
@@ -87,6 +92,9 @@ struct PhoneView: View {
                             }
                         }
                     }
+                }
+                if shareImport {
+                    SharedRecipeSection()
                 }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra).frame(minHeight: 44)
@@ -156,6 +164,10 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_SHARE_IMPORT
+private let shareImportCompiledIn = true
+#else
+private let shareImportCompiledIn = false
 /// nil follows the system
 private func schemeOverride(for choice: AppearanceChoice) -> ColorScheme? {
     switch choice.forcedScheme {
@@ -192,6 +204,11 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
+    private let shareImport = shareImportEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: shareImportCompiledIn
+    )
     /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
     private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
@@ -208,7 +225,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, appearanceOverride: appearanceOverride)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account

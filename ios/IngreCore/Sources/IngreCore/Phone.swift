@@ -88,14 +88,14 @@ public func setPortions(_ memory: ListMemory, _ id: String, _ portions: Int) -> 
     guard let copy = memory.copies[id] else { return memory }
     let next = clampPortions(Double(portions))
     if next == copy.portions { return memory }
-    let factor = Double(next) / Double(max(copy.portions, 1))
     var updated = copy
     updated.portions = next
+    // C.11: the same math as the web scaler. Lines are kept, even at 0, as before.
     updated.lines = copy.lines.map { line in
         Line(
             ingredientId: line.ingredientId,
             name: line.name,
-            quantity: line.quantity * factor,
+            quantity: scaleQuantity(line.quantity, from: Double(max(copy.portions, 1)), to: Double(next)),
             measure: line.measure
         )
     }
