@@ -24,6 +24,7 @@ The events D.6 stores, from `client/src/utils/analytics/events.ts`:
 - `ticket_added`
 - `mode_switched`
 - `war_room_item_added`
+- `recipe_viewed`
 
 The response is `{ events: [{ name, count }], total }`, with 0 for an event never logged. The rows are anonymous (no user id), so counts are totals across everyone who opted in.
 

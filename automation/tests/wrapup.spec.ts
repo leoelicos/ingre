@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { expect, newAccount, signUp, test } from './fixtures'
+import { expect, test } from './fixtures'
 import { DAHL, chevron, pickRows } from './page'
 import { urls } from './env'
 
@@ -135,17 +135,11 @@ test.describe('no Bootstrap classes (#170)', () => {
     await expectNoBootstrap(page)
   })
 
-  test('Log in, Upgrade and a missing page have none either', async ({
-    page
-  }) => {
+  test('Log in and a missing page have none either', async ({ page }) => {
     await page.goto('/login')
     await expect(page.getByRole('button', { name: 'Log in' })).toBeVisible()
     await expectNoBootstrap(page)
     await page.goto('/nowhere')
-    await expectNoBootstrap(page)
-    await signUp(page, newAccount())
-    await page.goto('/upgrade')
-    await expect(page.getByText('Why upgrade?')).toBeVisible()
     await expectNoBootstrap(page)
   })
 

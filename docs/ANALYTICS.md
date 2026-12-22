@@ -12,6 +12,7 @@ events table (this replaces the local-only decision on #222): an event is sent o
 | `suggestion_shown`    | a suggested recipe is put in front of the user                                              | `recipeId`                                           | helper only: no suggestions on `main` yet (#204) |
 | `mode_switched`       | the guidance mode changes                                                                   | `from`, `to`                                         | helper only: no modes on `main` yet (#206)       |
 | `war_room_item_added` | an item is captured in the war room                                                         | `item`                                               | helper only: no war room on `main` yet (#207)    |
+| `recipe_viewed`       | a recipe is opened with See recipe (A.20)                                                   | `recipeId`                                           | yes                                              |
 
 ## Use
 
@@ -38,7 +39,7 @@ Read the log in the browser console: `JSON.parse(localStorage['ingre.analytics.e
 
 A plain description of what the app records today. It is **not legal text** and is **not reviewed yet**: the owner decides the final wording and whether a formal privacy policy is needed.
 
-- **What is recorded.** One entry per event: its name, the time (ISO 8601, UTC) and a few plain values. The events are `ingredient_searched`, `suggestion_shown`, `ticket_added`, `mode_switched` and `war_room_item_added`. The table above says when each fires and what it holds.
+- **What is recorded.** One entry per event: its name, the time (ISO 8601, UTC) and a few plain values. The events are `ingredient_searched`, `suggestion_shown`, `ticket_added`, `mode_switched`, `war_room_item_added` and `recipe_viewed`. The table above says when each fires and what it holds.
 - **Where it stays.** Always in this browser's `localStorage` under `ingre.analytics.events`, newest 200 entries only. There are no cookies and no identifiers, and entries are not linked to an account.
 - **Sending (opt-in).** By default nothing is sent. If `?flags=analytics` is on, a prompt asks whether to share anonymous usage. Only if you choose **Share** is each new event also sent to the server (`POST /analytics/events`) and stored in the Postgres table `analytics_events` (migration `0010_analytics_events.sql`). The server stores nothing unless its `ANALYTICS_EVENTS` setting is `on`. A sent row holds the event name, the time, and plain counts or ids (`ingredients`, `recipes`, `recipeId`, `from`, `to`). It holds no user, account, IP address, cookie or device id. **Stop sharing** turns sending off again; rows already sent are anonymous and cannot be traced back to you.
 - **Text you typed.** Two events keep a short piece of text you typed: `ingredient_searched` keeps the Explore search text (`query`) and `war_room_item_added` keeps the captured item (`item`). They stay on the device: they are never sent, and the server drops them if they arrive. Names, emails and anything typed into account forms are never logged.

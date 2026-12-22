@@ -1,12 +1,22 @@
 import '@testing-library/jest-dom'
-import { act, fireEvent, render, screen } from '@testing-library/react'
+import {
+  act,
+  fireEvent,
+  render,
+  renderHook,
+  screen
+} from '@testing-library/react'
 import { axe, toHaveNoViolations } from 'jest-axe'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { ExploreProvider, useExplore } from '../../utils/explore/ExploreContext'
 import type { Listener } from '../../utils/voice/types'
 import type { VoiceSetup } from '../../utils/voice/useVoiceCapture'
-import { VoiceCommands } from '../VoiceCommands'
+import { CROSSED_KEY, EXTRAS_KEY } from '../../utils/storage/shoppingState'
+import { parseStringSet, useStored } from '../../utils/storage/useStored'
+import { addExtraToStorage } from '../../utils/voice/addExtra'
+import { catalogue } from '../../utils/library/recipeLibrary'
+import { VoiceCommands, resultText } from '../VoiceCommands'
 
 expect.extend(toHaveNoViolations)
 
@@ -16,7 +26,7 @@ const engine = (_lang: string, listener: Listener) => {
   starts += 1
   listeners.push(listener)
   listener.listening()
-  return { stop: jest.fn(), cancel: jest.fn() }
+  return { stop: () => listener.end(), cancel: jest.fn() }
 }
 const setup = (): VoiceSetup => ({
   abilities: { webSpeech: true, record: false },
@@ -86,6 +96,12 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
       screen.getByRole('button', { name: 'Allow microphone' })
     )
     expect(starts).toBe(1)
+    await userEvent.click(
+      screen.getByRole('button', { name: 'Stop listening' })
+    )
+    expect(
+      screen.getByRole('button', { name: 'Start listening' })
+    ).toBeInTheDocument()
   })
 
   it('Scenario: a mocked "add milk" adds milk to Extra', async () => {
@@ -115,6 +131,7 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     fireEvent.change(box, { target: { value: 'dance' } })
     await userEvent.click(screen.getByRole('button', { name: 'Run command' }))
     expect(status()).toHaveTextContent(/didn’t understand/)
+    await userEvent.click(screen.getByRole('button', { name: 'Run command' }))
     expect(starts).toBe(0)
   })
 
@@ -122,5 +139,24 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     const { container } = show()
     await openPanel()
     expect(await axe(container)).toHaveNoViolations()
+  })
+
+  it('Scenario: resultText formats notFound cleanly', () => {
+    expect(resultText({ kind: 'notFound', term: 'unicorn' })).toContain(
+      'unicorn'
+    )
+  })
+
+  it('Scenario: addExtraToStorage un-crosses an item and notifies mounted readers', () => {
+    const milk = catalogue.find((item) => /milk/i.test(item.name))!
+    localStorage.setItem(CROSSED_KEY, JSON.stringify([milk.id]))
+    const fallback = new Set<string>()
+    const { result } = renderHook(() =>
+      useStored(CROSSED_KEY, parseStringSet, fallback)
+    )
+    expect(result.current[0].has(milk.id)).toBe(true)
+    act(() => addExtraToStorage(milk))
+    expect(result.current[0].has(milk.id)).toBe(false)
+    expect(localStorage.getItem(EXTRAS_KEY)).toContain(milk.id)
   })
 })

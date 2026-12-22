@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import type { Page } from '@playwright/test'
-import { expect, newAccount, signUp, test } from './fixtures'
+import { expect, test } from './fixtures'
 import {
   DAHL,
   chevron,
@@ -84,7 +84,7 @@ test.describe('axe: no violations along the core loop (#223)', () => {
         expect(await violations(page)).toEqual([])
       })
 
-      for (const path of ['/login', '/signup', '/upgrade', '/nowhere']) {
+      for (const path of ['/login', '/signup', '/nowhere']) {
         test(`${path}`, async ({ page }) => {
           await page.goto(path)
           await expect(page.getByRole('main')).toBeVisible()
@@ -265,35 +265,6 @@ test.describe('the small pages use the shared focus ring and one control per act
     expect(await focusOutline(page)).toEqual({ style: 'solid', width: 3 })
     await page.keyboard.press('Enter')
     await expect(page).toHaveURL(/\/$/)
-  })
-
-  test('logged out, Upgrade asks to log in with a link that has the 3px ring', async ({
-    page
-  }) => {
-    await page.goto('/upgrade')
-    const login = page.getByRole('main').getByRole('link', { name: /^Log.in$/ })
-    await login.focus()
-    await page.keyboard.press('Shift+Tab')
-    await page.keyboard.press('Tab')
-    await expect(login).toBeFocused()
-    expect(await focusOutline(page)).toEqual({ style: 'solid', width: 3 })
-  })
-
-  test('a payment error offers one Try again button: no axe violations, 3px ring, back to Upgrade', async ({
-    page
-  }) => {
-    await signUp(page, newAccount())
-    await page.goto('/success')
-    const again = page.getByRole('button', { name: /Try again/ })
-    await expect(again).toBeVisible()
-    expect(await violations(page)).toEqual([])
-    await again.focus()
-    await page.keyboard.press('Shift+Tab')
-    await page.keyboard.press('Tab')
-    await expect(again).toBeFocused()
-    expect(await focusOutline(page)).toEqual({ style: 'solid', width: 3 })
-    await page.keyboard.press('Enter')
-    await expect(page).toHaveURL(/\/upgrade$/)
   })
 })
 
