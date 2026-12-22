@@ -156,7 +156,13 @@ export const fetchPage = async (
     )
     if (response.status >= 300 && response.status < 400) {
       if (response.location === null) break
-      url = parseImportUrl(new URL(response.location, url).href)
+      let nextHref: string
+      try {
+        nextHref = new URL(response.location, url).href
+      } catch {
+        throw new ImportError('The site redirected to an invalid address.')
+      }
+      url = parseImportUrl(nextHref)
       continue
     }
     if (response.status < 200 || response.status >= 300)

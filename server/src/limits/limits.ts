@@ -15,6 +15,7 @@ import {
 
 export const MAX_REQUESTS_PER_MINUTE = 100
 export const MAX_QUERY_DEPTH = 10
+export const MAX_TRACKED_IPS = 10_000
 const WINDOW_MS = 60_000
 
 export const limitsEnabled = (
@@ -27,7 +28,10 @@ interface Window {
 }
 
 /** Fixed one-minute windows per IP. */
-export const createRateLimiter = (now: () => number = Date.now) => {
+export const createRateLimiter = (
+  now: () => number = Date.now,
+  maxTrackedIps: number = MAX_TRACKED_IPS
+) => {
   const windows = new Map<string, Window>()
   const prune = (time: number): void => {
     for (const [ip, window] of windows)
@@ -40,6 +44,11 @@ export const createRateLimiter = (now: () => number = Date.now) => {
       const window = windows.get(ip)
       if (window === undefined || time - window.start >= WINDOW_MS) {
         prune(time)
+        while (windows.size >= maxTrackedIps) {
+          const oldest = windows.keys().next().value
+          if (oldest === undefined) break
+          windows.delete(oldest)
+        }
         windows.set(ip, { count: 1, start: time })
         return true
       }

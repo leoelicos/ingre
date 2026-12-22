@@ -215,6 +215,20 @@ describe('httpGet (the transport, against a local server)', () => {
     )
   })
 
+  it('rejects a malformed redirect location header cleanly', async () => {
+    await expect(
+      fetchPage('https://recipes.example.com/start', {
+        resolve: async () => ['93.184.216.34'],
+        get: async () => ({
+          status: 302,
+          location: 'http://[::1',
+          contentType: null,
+          body: ''
+        })
+      })
+    ).rejects.toThrow('The site redirected to an invalid address.')
+  })
+
   it('reports a connection that fails', async () => {
     await expect(
       httpGet(new URL('http://example.test:1/'), '127.0.0.1')

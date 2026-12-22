@@ -61,6 +61,17 @@ describe('extractRecipe (A.4: structured data only)', () => {
     ).toBeNull()
   })
 
+  it('does not crash on out-of-range numeric HTML entities', () => {
+    const html = `<script type="application/ld+json">${JSON.stringify({
+      '@type': 'Recipe',
+      name: 'Soup &#9999999999; &#x110000;',
+      recipeIngredient: ['1 cup &#9999999999; stock']
+    })}</script>`
+    const draft = extractRecipe(html, URL_OF)
+    expect(draft?.name).toBe('Soup &#9999999999; &#x110000;')
+    expect(draft?.ingredients[0]?.name).toContain('&#9999999999;')
+  })
+
   it('uses two portions when the yield says nothing, and trims long lists', () => {
     const lines = Array.from(
       { length: MAX_IMPORT_LINES + 5 },

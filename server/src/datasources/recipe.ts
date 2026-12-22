@@ -171,17 +171,27 @@ export class RecipeApi extends SqlStore {
       return recipe
     })
 
-  public getRecipe = (publicId: string): Promise<RecipePopulated | null> =>
-    // B.2: cached for 5 minutes when CATALOGUE_CACHE=on
+  public getRecipe = (
+    publicId: string,
+    userId?: string
+  ): Promise<RecipePopulated | null> =>
+    // B.2: cached for 5 minutes when CATALOGUE_CACHE=on; scoped to caller when userId is given
     cachedCatalogueRead(
-      recipeCacheKey(publicId),
+      recipeCacheKey(publicId, userId),
       async () =>
         (
-          await selectRecipes(
-            this.sql,
-            'from recipes r where r.public_id = $1',
-            [publicId]
-          )
+          await (userId === undefined
+            ? selectRecipes(this.sql, 'from recipes r where r.public_id = $1', [
+                publicId
+              ])
+            : selectRecipes(
+                this.sql,
+                `from recipes r
+                 join saved_recipes s on s.recipe_id = r.id
+                 join users u on u.id = s.user_id
+                 where r.public_id = $1 and u.public_id = $2`,
+                [publicId, userId]
+              ))
         )[0] ?? null
     )
 
@@ -232,6 +242,9 @@ export class RecipeApi extends SqlStore {
       [recipeId, userId]
     )
     if (deleted.length === 0) throw new NotFoundError('Recipe does not exist!')
-    await forgetCached(recipeCacheKey(recipeId))
+    await Promise.all([
+      forgetCached(recipeCacheKey(recipeId)),
+      forgetCached(recipeCacheKey(recipeId, userId))
+    ])
   }
 }

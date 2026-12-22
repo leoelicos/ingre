@@ -8,8 +8,8 @@ export const getRecipe = async (
   { _id }: { _id: string },
   { dataSources, user }: MyContext
 ): Promise<RecipePopulated> => {
-  requireUser(user)
-  const recipe = await dataSources.recipeApi.getRecipe(_id)
+  const { _id: userId } = requireUser(user)
+  const recipe = await dataSources.recipeApi.getRecipe(_id, userId)
   if (!recipe) throw new NotFoundError('could not find recipe')
   return toRecipePopulated(recipe)
 }

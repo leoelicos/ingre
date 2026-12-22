@@ -210,3 +210,24 @@ describe('POST /analytics/events', () => {
     expect(res.headers['Access-Control-Allow-Origin']).toBe('*')
   })
 })
+
+describe('parseIncomingEvent bounds', () => {
+  it('rejects oversized prop strings and non-finite numbers', () => {
+    expect(
+      parseIncomingEvent({
+        name: 'ticket_added',
+        at,
+        consent: true,
+        props: { recipeId: 'r'.repeat(129) }
+      })
+    ).toBeNull()
+    expect(
+      parseIncomingEvent({
+        name: 'ticket_added',
+        at,
+        consent: true,
+        props: { ingredients: Number.NaN }
+      })
+    ).toBeNull()
+  })
+})

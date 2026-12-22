@@ -59,7 +59,7 @@ const contextValue = {
   headers: {},
   dataSources: {
     recipeApi: {
-      getRecipe: (e: unknown) => mockGetRecipe(e)
+      getRecipe: (id: unknown, userId: unknown) => mockGetRecipe(id, userId)
     }
   },
   user: mockUser
@@ -118,7 +118,7 @@ describe('getRecipe', () => {
     const { errors, data = {} } = singleResult(result)
     expect(data?.['getRecipe']).toStrictEqual(populatedRecipe)
     expect(errors).toBe(undefined)
-    expect(mockGetRecipe).toHaveBeenCalled()
+    expect(mockGetRecipe).toHaveBeenCalledWith(recipeId, mockUser._id)
   })
 
   it('should throw an error if the recipe is not found', async () => {

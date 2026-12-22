@@ -270,3 +270,108 @@ describe('postgresRlsEnabled', () => {
     if (before !== undefined) process.env['POSTGRES_RLS'] = before
   })
 })
+
+describe('extended RLS policies (0014)', () => {
+  const EXTENDED_TABLES = [
+    'inventory_items',
+    'meal_plan_entries',
+    'import_jobs',
+    'uploads',
+    'passkeys',
+    'household_members',
+    'household_items'
+  ]
+
+  it('isolates inventory, meal plan, import jobs, uploads, passkeys and households per user', async () => {
+    const raw = new PGlite()
+    const db = fromPglite(raw)
+    try {
+      await migrate(db, listMigrations())
+      const users = await db.query(
+        "insert into users (email, first_name, last_name) values ('u1@example.com','U','1'), ('u2@example.com','U','2') returning id, public_id"
+      )
+      const u1Id = String(users[0]?.['id'])
+      const u1Pub = String(users[0]?.['public_id'])
+      const u2Id = String(users[1]?.['id'])
+      const u2Pub = String(users[1]?.['public_id'])
+
+      for (const [uid, pub, code] of [
+        [u1Id, u1Pub, 'ABCDEFGH'],
+        [u2Id, u2Pub, 'JKLMNPQR']
+      ] as const) {
+        await db.query(
+          'insert into inventory_items (user_id, name, quantity) values ($1, $2, 1)',
+          [uid, 'Milk']
+        )
+        await db.query(
+          "insert into meal_plan_entries (user_id, day, library_id) values ($1, '2026-12-22', 'lib-1')",
+          [uid]
+        )
+        await db.query(
+          "insert into import_jobs (user_id, url) values ($1, 'https://example.com/r')",
+          [uid]
+        )
+        await db.query(
+          "insert into uploads (key, owner_public_id, content_type, data_base64, size_bytes) values ($1, $2, 'text/plain', 'YQ==', 1)",
+          ['key-' + pub, pub]
+        )
+        await db.query(
+          "insert into passkeys (credential_id, user_public_id, public_key) values ($1, $2, 'pk')",
+          ['cred-' + pub, pub]
+        )
+        const [hh] = await db.query(
+          'insert into households (invite_code) values ($1) returning id',
+          [code]
+        )
+        await db.query(
+          'insert into household_members (household_id, user_id) values ($1, $2)',
+          [hh?.['id'], uid]
+        )
+        await db.query(
+          'insert into household_items (household_id, name, added_by) values ($1, $2, $3)',
+          [hh?.['id'], 'Bread', uid]
+        )
+      }
+
+      await db.exec(
+        'create role ingre_rls_ext nosuperuser nobypassrls;' +
+          ' grant usage on schema public to ingre_rls_ext;' +
+          ' grant select, insert, update, delete on all tables in schema public to ingre_rls_ext;'
+      )
+
+      const countsFor = async (userId: string) =>
+        withUserRls(db, userId, async (tx) => {
+          await tx.exec('set local role ingre_rls_ext')
+          const out: Record<string, number> = {}
+          for (const table of EXTENDED_TABLES) {
+            const [row] = await tx.query(
+              'select count(*)::int as n from ' + table
+            )
+            out[table] = Number(row?.['n'])
+          }
+          return out
+        })
+
+      expect(await countsFor(u1Id)).toEqual({
+        inventory_items: 1,
+        meal_plan_entries: 1,
+        import_jobs: 1,
+        uploads: 1,
+        passkeys: 1,
+        household_members: 1,
+        household_items: 1
+      })
+      expect(await countsFor(u2Id)).toEqual({
+        inventory_items: 1,
+        meal_plan_entries: 1,
+        import_jobs: 1,
+        uploads: 1,
+        passkeys: 1,
+        household_members: 1,
+        household_items: 1
+      })
+    } finally {
+      await raw.close()
+    }
+  })
+})

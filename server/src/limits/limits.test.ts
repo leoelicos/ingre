@@ -219,3 +219,14 @@ describe('limitValidationRules (B.8)', () => {
     }
   })
 })
+
+describe('createRateLimiter memory cap', () => {
+  it('caps tracked IPs to prevent unbounded memory growth', () => {
+    const limiter = createRateLimiter(() => 1000, 3)
+    expect(limiter.hit('1.1.1.1')).toBe(true)
+    expect(limiter.hit('2.2.2.2')).toBe(true)
+    expect(limiter.hit('3.3.3.3')).toBe(true)
+    expect(limiter.hit('4.4.4.4')).toBe(true)
+    expect(limiter.size()).toBe(3)
+  })
+})

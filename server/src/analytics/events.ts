@@ -31,8 +31,12 @@ export interface IncomingEvent {
 /** The only props stored: counts and ids. Free text (query, item) and anything else is dropped. */
 const KEPT_PROPS = ['ingredients', 'recipes', 'recipeId', 'from', 'to']
 
+const MAX_PROP_STRING_LENGTH = 128
+
 const isValue = (value: unknown): value is Value =>
-  ['string', 'number', 'boolean'].includes(typeof value)
+  (typeof value === 'string' && value.length <= MAX_PROP_STRING_LENGTH) ||
+  (typeof value === 'number' && Number.isFinite(value)) ||
+  typeof value === 'boolean'
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null && !Array.isArray(value)

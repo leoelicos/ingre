@@ -134,16 +134,27 @@ interface Challenge {
   expires: number
 }
 
+const MAX_REGISTRATION_CHALLENGES = 10_000
 const registrationChallenges = new Map<string, Challenge>()
 
 export const rememberRegistrationChallenge = (
   userId: string,
   challenge: string
-) =>
-  registrationChallenges.set(userId, {
+) => {
+  const now = Date.now()
+  for (const [id, entry] of registrationChallenges) {
+    if (entry.expires <= now) registrationChallenges.delete(id)
+  }
+  while (registrationChallenges.size >= MAX_REGISTRATION_CHALLENGES) {
+    const oldest = registrationChallenges.keys().next().value
+    if (oldest === undefined) break
+    registrationChallenges.delete(oldest)
+  }
+  return registrationChallenges.set(userId, {
     challenge,
-    expires: Date.now() + CHALLENGE_TTL_MS
+    expires: now + CHALLENGE_TTL_MS
   })
+}
 
 export const takeRegistrationChallenge = (userId: string): string | null => {
   const found = registrationChallenges.get(userId)
@@ -154,6 +165,7 @@ export const takeRegistrationChallenge = (userId: string): string | null => {
 export const rememberLoginChallenge = async (
   challenge: string
 ): Promise<void> => {
+  await db().query('delete from passkey_challenges where expires_at <= now()')
   await db().query(
     'insert into passkey_challenges (challenge, expires_at) values ($1, $2)',
     [challenge, new Date(Date.now() + CHALLENGE_TTL_MS)]

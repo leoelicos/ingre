@@ -48,7 +48,10 @@ export const readUserFromAuthHeader = (
     : null
   if (!token) return null
   try {
-    const payload = jwt.verify(token, secret, { maxAge: expiration })
+    const payload = jwt.verify(token, secret, {
+      algorithms: ['HS256'],
+      maxAge: expiration
+    })
     const parsed = tokenPayloadSchema.safeParse(payload)
     return parsed.success ? parsed.data.data : null
   } catch {
@@ -80,5 +83,8 @@ export const signToken = (user: SignableUser): string => {
     ),
     numSavedRecipes: user.savedRecipes.length
   }
-  return jwt.sign({ data }, secret, { expiresIn: expiration })
+  return jwt.sign({ data }, secret, {
+    algorithm: 'HS256',
+    expiresIn: expiration
+  })
 }
