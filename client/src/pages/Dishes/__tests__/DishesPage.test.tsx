@@ -165,7 +165,7 @@ describe('dish view', () => {
     global.fetch = jest.fn(
       () =>
         new Promise((resolve) => {
-          settle = resolve
+          settle = resolve as unknown as typeof settle
         })
     ) as typeof fetch
     const view = renderAt('/dishes')
@@ -266,7 +266,7 @@ describe('dish view', () => {
     global.fetch = jest.fn(
       () =>
         new Promise((resolve) => {
-          settle = resolve
+          settle = resolve as unknown as typeof settle
         })
     ) as typeof fetch
     const view = renderAt('/dishes/alpha')
