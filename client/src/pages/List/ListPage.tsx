@@ -12,7 +12,9 @@ import { useSaved } from '../../utils/saved/useSaved'
 import { useMarkFirstEndToEnd } from '../../utils/tier/upsell'
 import type { ExploreProps } from './Explore'
 import { ExploreSheet, savedIdsOf } from './Explore'
+import { ExpiryPantry } from './ExpiryPantry'
 import { ExtraSheet } from './Extra'
+import { MealPlanner } from './MealPlanner'
 import type { FabMode } from './Fab'
 import { Fab, useFabMode } from './Fab'
 import { INGREDIENTS_ID, Ingredients, useIngredients } from './Ingredients'
@@ -57,6 +59,8 @@ export const ListPage: FC = () => {
   const explore = useExplore()
   useTabArrival(explore)
   const list = useChips()
+  const expiry = useFlag('expiry')
+  const planner = useFlag('planner')
   useMarkFirstEndToEnd(useFlag('tiers'), list.chips, list.pickedIds.size)
   const ingredients = useIngredients(list)
   const [params, setParams] = useSearchParams()
@@ -115,6 +119,8 @@ export const ListPage: FC = () => {
           />
           <Ingredients state={ingredients} />
         </div>
+        {expiry && <ExpiryPantry />}
+        {planner && <MealPlanner loggedIn={loggedIn} />}
         <p
           role="status"
           className="sr-only"

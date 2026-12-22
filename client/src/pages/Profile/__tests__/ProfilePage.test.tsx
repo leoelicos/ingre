@@ -88,6 +88,27 @@ describe('Profile page (#227)', () => {
     expect(screen.getByRole('link', { name: 'Log in' })).toBeInTheDocument()
   })
 
+  it('household list (A.3): a link for signed-in people, only with the flag', () => {
+    logIn(false)
+    renderProfile([savedQuery([])])
+    expect(
+      screen.queryByRole('link', { name: 'Open the household list' })
+    ).toBeNull()
+    localStorage.setItem('ingre.flags', '["household"]')
+    renderProfile([savedQuery([])])
+    expect(
+      screen.getByRole('link', { name: 'Open the household list' })
+    ).toHaveAttribute('href', '/household')
+  })
+
+  it('household list (A.3): no link when signed out, even with the flag', () => {
+    localStorage.setItem('ingre.flags', '["household"]')
+    renderProfile()
+    expect(
+      screen.queryByRole('link', { name: 'Open the household list' })
+    ).toBeNull()
+  })
+
   it('names saved recipes in library order, ignoring unknown ids', () => {
     expect(savedNames(new Set(['dahl', 'nope']))).toEqual(['Red lentil dahl'])
     expect(savedNames(new Set())).toEqual([])

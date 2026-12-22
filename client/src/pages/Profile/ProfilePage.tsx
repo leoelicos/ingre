@@ -7,9 +7,12 @@ import { PageMain } from '../../components/SkipLink'
 import { SAVED_PATH } from '../../components/AccountMenu/accountItems'
 import { useAuth } from '../../hooks/useAuth'
 import { useAuthContext } from '../../utils/auth/AuthContext'
+import { useFlag } from '../../utils/flags/useFlag'
 import { changeTitle } from '../../utils/changeTitle'
 import { library } from '../../utils/library/recipeLibrary'
 import { useSaved } from '../../utils/saved/useSaved'
+import { useFlag } from '../../utils/flags/useFlag'
+import { SavedSkeleton } from './SavedSkeleton'
 import { LanguageSection } from './LanguageSection'
 import { PreferencesForm } from './PreferencesForm'
 
@@ -76,9 +79,26 @@ const Account: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
   )
 }
 
+/** Household list (A.3): behind its flag, for signed-in people. */
+const HouseholdLink: FC = () => {
+  const t = useT()
+  return (
+    <div>
+      <Link
+        to="/household"
+        className={LINK}
+      >
+        {t('household.open')}
+      </Link>
+    </div>
+  )
+}
+
 const Saved: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
   const t = useT()
-  const names = savedNames(useSaved(loggedIn).ids)
+  const { ids, loading } = useSaved(loggedIn)
+  const names = savedNames(ids)
+  const skeleton = useFlag('optimistic') && loading
   return (
     <section
       aria-labelledby="profile-saved"
@@ -91,7 +111,8 @@ const Saved: FC<{ loggedIn: boolean }> = ({ loggedIn }) => {
         {t('profile.saved')}
       </h2>
       {!loggedIn && <p className="m-0 text-text">{t('profile.savedLogin')}</p>}
-      {loggedIn && names.length === 0 && (
+      {skeleton && <SavedSkeleton label={t('saved.loading')} />}
+      {loggedIn && !skeleton && names.length === 0 && (
         <p className="m-0 text-text">{t('profile.savedNone')}</p>
       )}
       {names.length > 0 && (
@@ -126,6 +147,7 @@ export const ProfilePage: FC = () => {
   const t = useT()
   useEffect(() => changeTitle(t('profile.title')), [t])
   const loggedIn = useAuthContext()[0].loggedIn
+  const household = useFlag('household')
   return (
     <PageMain className="mx-auto flex w-full max-w-layout flex-col gap-6 px-gutter pb-8 pt-4">
       <h1 className="m-0 text-2xl font-semibold text-text">
@@ -133,6 +155,7 @@ export const ProfilePage: FC = () => {
       </h1>
       <Account loggedIn={loggedIn} />
       <Saved loggedIn={loggedIn} />
+      {household && loggedIn && <HouseholdLink />}
       <LanguageSection />
       <PreferencesForm />
     </PageMain>
