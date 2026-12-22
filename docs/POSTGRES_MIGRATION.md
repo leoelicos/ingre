@@ -24,6 +24,7 @@ Postgres host is approved.
 | Schema v1 (SQL)                               | `server/migrations/0001_init.sql`                   |
 | Firebase uid on users (Firebase Auth)         | `server/migrations/0002_firebase_uid.sql`           |
 | Cutover: public id, payment columns, webhooks | `server/migrations/0003_cutover.sql`                |
+| Inventory items (B.12)                        | `server/migrations/0004_inventory_items.sql`        |
 | Migration runner (ledger, one tx per file)    | `server/src/postgres/migrate.ts`                    |
 | The API's pool (`DATABASE_URL`), schema check | `server/config/connection.ts`, `src/postgres/db.ts` |
 | Datasources (parameterised SQL)               | `server/src/datasources/*.ts`                       |
