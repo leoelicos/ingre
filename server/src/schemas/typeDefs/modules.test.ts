@@ -41,14 +41,14 @@ describe('B.13 modular schema', () => {
     const served = makeExecutableSchema({ typeDefs })
     const fields = Object.keys(served.getQueryType()?.getFields() ?? {}).sort()
     expect(fields).toEqual([
-        'checkEmailAlreadyExists',
-        'getNumSavedRecipes',
-        'getRecipe',
-        'getSavedRecipes',
-        'getUser',
-        'importJob',
-        'inventoryItems'
-])
+      'checkEmailAlreadyExists',
+      'getNumSavedRecipes',
+      'getRecipe',
+      'getSavedRecipes',
+      'getUser',
+      'importJob',
+      'inventoryItems'
+    ])
   })
 
   it('notes the legacy login as a deprecation candidate without deprecating it', () => {
