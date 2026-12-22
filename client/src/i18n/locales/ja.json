@@ -157,6 +157,11 @@
     "removeQuestion": "{{source}}から{{name}}を削除しますか？",
     "amountSeparator": "、"
   },
+  "substitutes": {
+    "title": "代用品",
+    "use": "{{name}}の代わりに{{substitute}}を使う",
+    "none": "この材料の代用品は登録されていません。"
+  },
   "plus": {
     "add": "材料を追加",
     "addTo": "{{recipe}}に材料を追加",
