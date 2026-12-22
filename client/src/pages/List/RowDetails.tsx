@@ -30,6 +30,7 @@ import { chipChevronId, rowScope, sourceFieldId } from './chipText'
 import { MeasurementCheck } from './MeasurementAudit'
 import { PlusArea, PlusButton } from './PlusArea'
 import { ServingScaler } from './ServingScaler'
+import { Substitutes } from './Substitutes'
 import { Method, Notes, ROW_HEADING } from './RecipeRows'
 import { useFocusAfterRender, usePanel } from './usePanel'
 
@@ -167,6 +168,7 @@ const CopyChips: FC<{ entry: CopyEntry; list: ChipsState; chips: Chip[] }> = ({
   chips
 }) => {
   const t = useT()
+  const substitutions = useFlag('substitutions')
   const { panel, show } = usePanel()
   const focusAfterRender = useFocusAfterRender()
   const scope = rowScope(entry.recipe.id)
@@ -209,6 +211,17 @@ const CopyChips: FC<{ entry: CopyEntry; list: ChipsState; chips: Chip[] }> = ({
           }}
         />
         <ChipAllergens chip={chip} />
+        {substitutions && (
+          <Substitutes
+            id={chip.id}
+            name={chip.name}
+            onAccept={(item) => {
+              /* the swap is the two edits a person could make by hand: remove, then add at 1 */
+              list.setAmount(entry.recipe.id, chip.id, 0)
+              if (!has(item.id)) list.setAmount(entry.recipe.id, item.id, 1)
+            }}
+          />
+        )}
       </>
     )
   }
