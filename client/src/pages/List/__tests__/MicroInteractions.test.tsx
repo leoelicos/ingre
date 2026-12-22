@@ -63,7 +63,12 @@ describe('Feature: list-add animation when a recipe is picked (A.16)', () => {
   })
 
   it('Scenario: HiddenNote Clear button presses down with micro flag on', () => {
-    render(<HiddenNote hidden={2} onClear={() => {}} />)
+    render(
+      <HiddenNote
+        hidden={2}
+        onClear={() => {}}
+      />
+    )
     expect(pressed().length).toBeGreaterThan(0)
   })
 })
