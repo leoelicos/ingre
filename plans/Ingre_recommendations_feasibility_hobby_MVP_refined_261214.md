@@ -783,10 +783,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 **Status:** Unblocked for assets. Registration later.
 
 **Acceptance criteria:**
-- [ ] Screenshots and preview video assets created and stored in repo.
-- [ ] Handoff / NSUserActivity for current recipe (code + tests).
-- [ ] Marketing copy matches brand guide.
-- [ ] No Apple Developer account required yet.
+- [ ] Screenshots and preview video assets created and stored in repo. *(Not done: needs the app running on a simulator or device, and this box has no Xcode. See the PR's open questions.)*
+- [ ] Handoff / NSUserActivity for current recipe (code + tests). *(Implemented behind `-IngreHandoff YES` in `IngreCore/Handoff.swift` with `HandoffTests`; not yet confirmed by the `native` CI.)*
+- [ ] Marketing copy matches brand guide. *(Blocked: the brand guide is D.2, which is not on main, and the copy is a product decision.)*
+- [ ] No Apple Developer account required yet. *(Nothing here needs one; the `native` CI builds for the simulator without signing. Not yet confirmed.)*
 
 ---
 
@@ -900,9 +900,11 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.15 Social Proof & Community Touchpoints
 **Acceptance criteria:**
-- [ ] GitHub link and “made by” present.
-- [ ] Optional static testimonials.
-- [ ] Component tests pass.
+- [ ] GitHub link and “made by” present. *(A footer with a GitHub link to the repository and a "Made by" line is added behind the `credits` flag, off by default. The "Made by" line names nobody yet, because who it credits is the owner's copy. Left unticked until that is decided and the flag is considered.)*
+- [ ] Optional static testimonials. *(None added: no testimonials were provided, and inventing them is not allowed.)*
+- [x] Component tests pass. *(`client/src/components/Credits/__tests__/Credits.test.tsx`: 7 tests pass, including axe and the flag off and on.)*
+
+*Implementation note (D.15): see the open questions in the PR.*
 
 ## D.16 Performance & Perceived Quality Benchmarks
 **Acceptance criteria:**
@@ -930,8 +932,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.19 Design QA & Cross-Device Review Process
 **Acceptance criteria:**
-- [ ] PR template checklist includes web + iOS screenshot review.
-- [ ] Checklist present.
+- [x] PR template checklist includes web + iOS screenshot review. *(`.github/pull_request_template.md`, new on this branch, asks for web screenshots at 390 px and 1280 px (and 320 px) and iOS simulator screenshots. Conflicts with D.12's template in open PR #398.)*
+- [x] Checklist present. *(`docs/DESIGN_QA.md` has the same checklist; a client test keeps the two copies the same.)*
+
+*Implementation note (D.19): see the open questions in the PR.*
 
 ## D.20 Brand Health Dashboard
 **Acceptance criteria:**

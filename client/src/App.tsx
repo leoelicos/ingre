@@ -23,6 +23,7 @@ import { VoiceCommands } from './components/VoiceCommands'
 import { useServerFlags } from './utils/flags/useServerFlags'
 
 import { BottomNav } from './components/BottomNav/BottomNav'
+import { Credits } from './components/Credits/Credits'
 import { SeasonalBanner } from './components/SeasonalBanner/SeasonalBanner'
 import { PageMain, SkipLink } from './components/SkipLink'
 import { BrandHealth } from './pages/Admin/BrandHealth'
@@ -145,6 +146,7 @@ export const SiteAnalytics: FC<{ mode: string }> = ({ mode }) =>
  */
 export const Ingre: FC = () => {
   const [locale] = useLocale()
+  const credits = useFlag('credits')
   const help = useFlag('help')
   changeTitle(translate('list.title'))
   return (
@@ -307,6 +309,8 @@ export const Ingre: FC = () => {
                       />
                     </Routes>
                   </FirstRun>
+                  {/* D.15: GitHub link and "Made by", only with the credits flag. */}
+                  {credits && <Credits />}
                   <VoiceCommands />
                   <BottomNav />
                   <ColdStartNotice />

@@ -406,6 +406,11 @@
     "message": "ページが見つかりません",
     "goHome": "ホームへ戻る"
   },
+  "credits": {
+    "label": "ingréについて",
+    "madeBy": "制作者",
+    "github": "GitHub リポジトリ"
+  },
   "help": {
     "title": "ヘルプ",
     "empty": "まだ質問はありません。"
