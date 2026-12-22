@@ -17,14 +17,16 @@ struct RootView: View {
     var plans: PlansModel?
     var account: AccountSession?
     var splitView = false
+    /// C.2: cook mode, forwarded to both layouts
+    var cookMode = false
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
 
     var body: some View {
         switch splitLayout(enabled: splitView, regularWidth: horizontalSizeClass == .regular) {
         case .stack:
-            PhoneView(plans: plans, account: account)
+            PhoneView(plans: plans, account: account, cookMode: cookMode)
         case .split:
-            SplitView(plans: plans, account: account)
+            SplitView(plans: plans, account: account, cookMode: cookMode)
         }
     }
 }
@@ -35,6 +37,9 @@ struct RootView: View {
 struct SplitView: View {
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.2: cook mode, only with the `cookmode` flag
+    var cookMode = false
+    @State private var cooking: StoredRecipe?
     @State private var state = SplitViewState()
     @State private var query = ""
     @State private var memory = ListMemory()
@@ -63,6 +68,17 @@ struct SplitView: View {
             }
         }
         .accessibilityIdentifier("split-view")
+        .fullScreenCover(isPresented: Binding(
+            get: { cooking != nil },
+            set: { if !$0 { cooking = nil } }
+        )) {
+            if let recipe = cooking {
+                CookModeView(
+                    recipeName: recipe.name,
+                    steps: splitCatalogueRecipes.first { $0.id == recipe.id }?.method ?? []
+                )
+            }
+        }
     }
 
     private var selection: Binding<PhoneSection?> {
@@ -90,6 +106,10 @@ struct SplitView: View {
                     if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
                 }
                 .frame(minHeight: 44)
+                if cookMode {
+                    Button("Cook \(recipe.name)") { cooking = recipe }
+                        .frame(minHeight: 44)
+                }
                 if opened.contains(recipe.id) {
                     HStack {
                         Text("Portions")
