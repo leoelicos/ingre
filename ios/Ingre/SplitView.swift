@@ -27,12 +27,15 @@ struct RootView: View {
     var ocr = false
     var barcode = false
     var localStore = false
+    var expiryAlerts = false
+    var badgesOn = false
+    var handoffOn = false
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
 
     var body: some View {
         switch splitLayout(enabled: splitView, regularWidth: horizontalSizeClass == .regular) {
         case .stack:
-            PhoneView(localStore: localStore, barcode: barcode, ocr: ocr, cookTimer: cookTimer, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, siri: siri, cookMode: cookMode)
+            PhoneView(handoffOn: handoffOn, badgesOn: badgesOn, expiryAlerts: expiryAlerts, localStore: localStore, barcode: barcode, ocr: ocr, cookTimer: cookTimer, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, siri: siri, cookMode: cookMode)
         case .split:
             SplitView(cookMode: cookMode, siri: siri)
         }

@@ -319,6 +319,11 @@
     "signupFailed": "Couldn't sign you up.",
     "creatingAccount": "Creating your account…"
   },
+  "credits": {
+    "label": "About ingré",
+    "madeBy": "Made by",
+    "github": "GitHub"
+  },
   "help": {
     "title": "Help",
     "empty": "No questions yet."
@@ -685,6 +690,16 @@
     "loadFailed": "The dish index did not load.",
     "count": "{{count}} dishes"
   },
+  "brandHealth": {
+    "title": "Brand health",
+    "loading": "Loading brand health.",
+    "unauthorized": "This page is for admins only. Sign in with an admin account.",
+    "error": "Brand health could not load. Try again later.",
+    "note": "Counts of events shared by people who opted in to analytics.",
+    "event": "Event",
+    "count": "Count",
+    "total": "Total"
+  },
   "scaler": {
     "title": "Serving scaler",
     "servings": "Servings",
@@ -742,5 +757,38 @@
     "leave": "Leave household",
     "changeFailed": "That change did not save, so the list is back as it was.",
     "open": "Open the household list"
+  },
+  "importRecipe": {
+    "title": "Import a recipe",
+    "intro": "Paste the address of a recipe page. Our server reads the page, and you check and change the recipe before anything is saved. It only works for pages that publish their recipe as structured data. Instagram, TikTok and other social posts are not supported.",
+    "address": "Recipe page address",
+    "import": "Import recipe",
+    "byHand": "Type the recipe in by hand",
+    "queued": "Waiting to start…",
+    "running": "Reading the page…",
+    "ready": "The recipe is ready to check below.",
+    "saved": "Saved {{name}} to your recipes.",
+    "saveFailed": "Could not save the recipe. Try again.",
+    "checkTitle": "Check the recipe",
+    "checkIntro": "Nothing is saved until you press Save recipe.",
+    "name": "Recipe name",
+    "servings": "Servings",
+    "ingredients": "Ingredients",
+    "quantityOf": "Amount of ingredient {{n}}",
+    "unitOf": "Unit of ingredient {{n}}",
+    "nameOf": "Name of ingredient {{n}}",
+    "remove": "Remove ingredient {{n}}",
+    "addIngredient": "Add an ingredient",
+    "stepsTitle": "Steps on the page (for checking, not saved)",
+    "source": "Open the page it came from",
+    "save": "Save recipe",
+    "saving": "Saving…",
+    "discard": "Discard",
+    "problemName": "Give the recipe a name.",
+    "problemPortions": "Servings must be a whole number from 1 to 100.",
+    "problemIngredients": "Add at least one ingredient with a name.",
+    "problemQuantity": "Every ingredient needs an amount above 0.",
+    "listTitle": "Recipes you imported",
+    "listEmpty": "None yet."
   }
 }

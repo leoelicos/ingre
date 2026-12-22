@@ -3,6 +3,7 @@ import type {
   MealPlanEntry,
   Household,
   HouseholdItem,
+  ImportJob,
   Operation,
   RecipeVariables,
   SavedRecipe,
@@ -115,11 +116,10 @@ export const CREATE_HOUSEHOLD: Operation<{ createHousehold: Household }> = gql`,
   mutation CreateHousehold {,
     createHousehold {,
       inviteCode,
-      memberCount
-    }
-  }
-`
-
+      memberCount,
+    },
+  },
+`,
 export const MOVE_MEAL_PLAN_ENTRY: Operation<,
   { moveMealPlanEntry: MealPlanEntry },
   { id: string; day: string },
@@ -136,11 +136,10 @@ export const JOIN_HOUSEHOLD: Operation<,
   mutation JoinHousehold($code: String!) {,
     joinHousehold(code: $code) {,
       inviteCode,
-      memberCount
-    }
-  }
-`
-
+      memberCount,
+    },
+  },
+`,
 export const REMOVE_MEAL_PLAN_ENTRY: Operation<,
   { removeMealPlanEntry: boolean },
   { id: string },
@@ -180,6 +179,22 @@ export const REMOVE_HOUSEHOLD_ITEM: Operation<,
   { removeHouseholdItem: boolean },
   { itemId: string },
   mutation RemoveHouseholdItem($itemId: ID!) {,
-    removeHouseholdItem(itemId: $itemId)
-  }
-`
+    removeHouseholdItem(itemId: $itemId),
+  },
+`,
+/** A.4: queues the import of a recipe page; the job is polled with GET_IMPORT_JOB. */,
+export const IMPORT_RECIPE: Operation<,
+  { importRecipe: ImportJob },
+  { url: string },
+  mutation ImportRecipe($url: String!) {,
+    importRecipe(url: $url) {,
+      url,
+      status,
+      error,
+      draft {,
+        portions,
+        sourceUrl,
+        steps,
+        ingredients {,
+          quantity,
+          measure

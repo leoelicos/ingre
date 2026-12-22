@@ -23,8 +23,10 @@ import { VoiceCommands } from './components/VoiceCommands'
 import { useServerFlags } from './utils/flags/useServerFlags'
 
 import { BottomNav } from './components/BottomNav/BottomNav'
+import { Credits } from './components/Credits/Credits'
 import { SeasonalBanner } from './components/SeasonalBanner/SeasonalBanner'
 import { PageMain, SkipLink } from './components/SkipLink'
+import { BrandHealth } from './pages/Admin/BrandHealth'
 import { Login } from './pages/Admin/Login'
 import { OwnerAnalytics } from './pages/Admin/OwnerAnalytics'
 import { NoMatch } from './pages/Admin/NoMatch'
@@ -36,6 +38,7 @@ import { DemoPage } from './pages/Demo/DemoPage'
 import { IdeasPage } from './pages/Ideas/IdeasPage'
 import { HelpPage } from './pages/Help/HelpPage'
 import { useFlag } from './utils/flags/useFlag'
+import { ImportPage } from './pages/Import/ImportPage'
 import { ProfilePage } from './pages/Profile/ProfilePage'
 import { HouseholdPage } from './pages/Household/HouseholdPage'
 
@@ -140,6 +143,7 @@ export const SiteAnalytics: FC<{ mode: string }> = ({ mode }) =>
  */
 export const Ingre: FC = () => {
   const [locale] = useLocale()
+  const credits = useFlag('credits')
   const help = useFlag('help')
   changeTitle(translate('list.title'))
   return (
@@ -186,6 +190,10 @@ export const Ingre: FC = () => {
                         element={<IdeasPage />}
                       />
                       <Route
+                        path="/import"
+                        element={<ImportPage />}
+                      />
+                      <Route
                         path="/profile"
                         element={<ProfilePage />}
                       />
@@ -204,6 +212,11 @@ export const Ingre: FC = () => {
                       <Route
                         path="/tapoff"
                         element={<WorkspaceRedirect />}
+                      />
+                      {/* D.20: brand health dashboard (behind ?flags=brandhealth, admins only) */}
+                      <Route
+                        path="/admin/brand-health"
+                        element={<BrandHealth />}
                       />
                       <Route
                         path="/owner"
@@ -269,6 +282,8 @@ export const Ingre: FC = () => {
                       />
                     </Routes>
                   </FirstRun>
+                  {/* D.15: GitHub link and "Made by", only with the credits flag. */}
+                  {credits && <Credits />}
                   <VoiceCommands />
                   <BottomNav />
                   <ColdStartNotice />

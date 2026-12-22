@@ -1,5 +1,6 @@
 import express, { json, urlencoded } from 'express'
 import cors from 'cors'
+import { brandHealthHandler } from './src/brandHealth/route'
 import { ApolloServer } from '@apollo/server'
 import { expressMiddleware } from '@as-integrations/express4'
 import { resolvers } from './src/schemas/resolvers'
@@ -30,6 +31,10 @@ export const startApi = async (port: string | number): Promise<void> => {
   await server.start()
   // B.1: liveness check for the host and for uptime pings
   app.get('/health', health)
+  // D.20: brand health dashboard for admins (answers 404 unless BRAND_HEALTH=on)
+  const brandHealth = brandHealthHandler()
+  app.options('/admin/brand-health', brandHealth.preflight)
+  app.get('/admin/brand-health', brandHealth)
   // D.6: opt-in analytics events (stores nothing unless ANALYTICS_EVENTS=on)
   const analyticsEvents = analyticsEventsHandler()
   app.options('/analytics/events', analyticsEvents.preflight)

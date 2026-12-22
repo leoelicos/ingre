@@ -9,6 +9,7 @@ import { passkeyTypeDefs } from './passkey'
 import { uploadTypeDefs } from './upload'
 import { mealPlanTypeDefs } from './mealPlan'
 import { householdTypeDefs } from './household'
+import { importTypeDefs } from './importJob'
 import { typeDefs } from '../typeDefs'
 
 /* B.13: the GraphQL schema split into modules (base, recipe, inventory, session, user). */
@@ -36,7 +37,8 @@ describe('B.13 modular schema', () => {
         passkeyTypeDefs,
         uploadTypeDefs,
         mealPlanTypeDefs,
-        householdTypeDefs
+        householdTypeDefs,
+        importTypeDefs
       ].join('\n')
     })
     const served = makeExecutableSchema({ typeDefs })
@@ -56,6 +58,7 @@ describe('B.13 modular schema', () => {
       'getSavedRecipes',
       'featureFlags',
       'getUser',
+      'importJob',
       'inventoryItems',
       'searchRecipes',
       'upload'

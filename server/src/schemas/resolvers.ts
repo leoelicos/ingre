@@ -19,6 +19,7 @@ import {
   removeInventoryItem,
   updateInventoryItem
 } from './resolvers/inventory/inventory'
+import { importJob, importRecipe } from './resolvers/import/import'
 import { login } from './resolvers/session/login'
 import { upload, uploadFile } from './resolvers/upload/upload'
 import { getMealPlan } from './resolvers/mealPlan/getMealPlan'
@@ -64,7 +65,8 @@ export const resolvers = {
     featureFlags,
     upload,
     getHousehold,
-    getHouseholdItems
+    getHouseholdItems,
+    importJob
   },
   Mutation: {
     addUser,
@@ -87,6 +89,7 @@ export const resolvers = {
     leaveHousehold,
     addHouseholdItem,
     setHouseholdItemChecked,
-    removeHouseholdItem
+    removeHouseholdItem,
+    importRecipe
   }
 }
