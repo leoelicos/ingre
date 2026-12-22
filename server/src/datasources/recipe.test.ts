@@ -113,6 +113,16 @@ describe('RecipeApi', () => {
     })
   })
 
+  it('scopes getRecipe to the signed-in user to prevent cross-user IDOR', async () => {
+    const owner = await insertUser({ email: 'owner-idor@example.com' })
+    const other = await insertUser({ email: 'other-idor@example.com' })
+    const recipe = await saveTestRecipe({ name: 'Private Recipe' })
+    await userApi.addRecipeToUser({ userId: owner, recipeId: recipe._id })
+
+    expect(await recipeApi.getRecipe(recipe._id, owner)).toEqual(recipe)
+    expect(await recipeApi.getRecipe(recipe._id, other)).toBeNull()
+  })
+
   it('returns null for an unknown recipe', async () => {
     expect(await recipeApi.getRecipe(newPublicId())).toBeNull()
   })

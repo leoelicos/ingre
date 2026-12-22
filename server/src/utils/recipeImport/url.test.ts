@@ -61,6 +61,10 @@ describe('parseImportUrl', () => {
     ['https://app.localhost/a', 'That address is not a public website.'],
     ['https://printer.local/a', 'That address is not a public website.'],
     ['https://db.internal/a', 'That address is not a public website.'],
+    ['https://localhost./a', 'That address is not a public website.'],
+    ['https://db.internal./a', 'That address is not a public website.'],
+    ['https://metadata.goog/a', 'That address is not a public website.'],
+    ['https://ip6-localhost/a', 'That address is not a public website.'],
     ['http://127.0.0.1/a', 'That address is not a public website.'],
     ['http://[::1]/a', 'That address is not a public website.'],
     [

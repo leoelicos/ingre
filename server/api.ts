@@ -11,6 +11,7 @@ import { health } from './src/health'
 import { analyticsEventsHandler } from './src/analytics/route'
 import { limitValidationRules, rateLimit } from './src/limits/limits'
 import { requestLogger } from './src/logging/logger'
+import { securityHeaders } from './src/security/headers'
 
 /**
  * The API: Express + Apollo on /graphql. Call it once the database is set
@@ -18,6 +19,9 @@ import { requestLogger } from './src/logging/logger'
  */
 export const startApi = async (port: string | number): Promise<void> => {
   const app = express()
+  app.disable('x-powered-by')
+  app.set('trust proxy', 1)
+  app.use(securityHeaders())
   // B.7: one JSON log line per request, with a requestId, when JSON_LOGS=on
   app.use(requestLogger())
   // B.8: 100 requests per minute per IP, 429 above that, when RATE_LIMIT=on

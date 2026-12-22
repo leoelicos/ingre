@@ -185,3 +185,16 @@ describe('isolation: another household never sees or changes this one', () => {
     )
   })
 })
+
+describe('input length bounds', () => {
+  it('rejects oversized item names and ingredient ids', async () => {
+    const { ada } = await people()
+    await api.createHousehold(ada)
+    await expect(api.addItem(ada, { name: 'a'.repeat(201) })).rejects.toThrow(
+      'Item name must be at most 200 characters'
+    )
+    await expect(
+      api.addItem(ada, { name: 'Milk', ingredientId: 'i'.repeat(101) })
+    ).rejects.toThrow('Ingredient id is too long')
+  })
+})

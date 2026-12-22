@@ -70,7 +70,8 @@ export const isPublicAddress = (address: string): boolean => {
 }
 
 const NOT_PUBLIC = 'That address is not a public website.'
-const LOCAL_NAME = /(^|\.)(localhost|local|internal)$/i
+const LOCAL_NAME =
+  /(^|\.)(localhost|local|internal|ip6-localhost|ip6-loopback|metadata\.goog)$/i
 
 /** The page to import from what was typed: http(s) on a standard port, public by name or address. */
 export const parseImportUrl = (text: string): URL => {
@@ -95,7 +96,7 @@ export const parseImportUrl = (text: string): URL => {
     throw new InvalidInputError(
       'Addresses with a user name or password cannot be imported.'
     )
-  const host = url.hostname.replace(/^\[|\]$/g, '')
+  const host = url.hostname.replace(/^\[|\]$/g, '').replace(/\.+$/, '')
   if (LOCAL_NAME.test(host) || (isIP(host) !== 0 && !isPublicAddress(host)))
     throw new InvalidInputError(NOT_PUBLIC)
   if (url.port !== '')

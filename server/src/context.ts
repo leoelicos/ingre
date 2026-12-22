@@ -50,7 +50,10 @@ export const userOfAuthorization = async (
   try {
     return await findUser(await verify(token))
   } catch (error) {
-    console.warn('Firebase sign-in refused', error)
+    console.warn(
+      'Firebase sign-in refused',
+      error instanceof Error ? error.message : 'invalid token'
+    )
     return null
   }
 }
