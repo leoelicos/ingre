@@ -110,50 +110,67 @@ export const GET_RECIPE: Operation<{ getRecipe: Recipe }, { id: string }> = gql`
   }
 `
 
-/** The signed-in user's meal plan from one day to another, inclusive (A.13). */,
-export const GET_MEAL_PLAN: Operation<,
+/** The signed-in user's meal plan from one day to another, inclusive (A.13). */
+export const GET_MEAL_PLAN: Operation<
   { getMealPlan: MealPlanEntry[] },
-  { from: string; to: string },
-> = gql`,
-  query MealPlan($from: String!, $to: String!) {,
-    getMealPlan(from: $from, to: $to) {,
-      _id,
-      day,
-      libraryId,
-/** A.3: the household you are in, or null. Polled. */,
-export const GET_HOUSEHOLD: Operation<{ getHousehold: Household | null }> = gql`,
-  query GetHousehold {,
-    getHousehold {,
-      inviteCode,
-      memberCount,
-    },
-  },
-`,
-/** A.3: the household's shared list. Polled. */,
-export const GET_HOUSEHOLD_ITEMS: Operation<{,
-  getHouseholdItems: HouseholdItem[],
-}> = gql`,
-  query GetHouseholdItems {,
-    getHouseholdItems {,
-      name,
-      ingredientId,
-      checked,
-/** A.4: where an import has got to. */,
-export const GET_IMPORT_JOB: Operation<,
+  { from: string; to: string }
+> = gql`
+  query MealPlan($from: String!, $to: String!) {
+    getMealPlan(from: $from, to: $to) {
+      _id
+      day
+      libraryId
+    }
+  }
+`
+
+/** A.3: the household you are in, or null. Polled. */
+export const GET_HOUSEHOLD: Operation<{ getHousehold: Household | null }> = gql`
+  query GetHousehold {
+    getHousehold {
+      _id
+      inviteCode
+      memberCount
+    }
+  }
+`
+
+/** A.3: the household's shared list. Polled. */
+export const GET_HOUSEHOLD_ITEMS: Operation<{
+  getHouseholdItems: HouseholdItem[]
+}> = gql`
+  query GetHouseholdItems {
+    getHouseholdItems {
+      _id
+      name
+      ingredientId
+      checked
+    }
+  }
+`
+
+/** A.4: where an import has got to. */
+export const GET_IMPORT_JOB: Operation<
   { importJob: ImportJob },
-  { id: string },
-  query GetImportJob($id: ID!) {,
-    importJob(_id: $id) {,
-      url,
-      status,
-      error,
-      draft {,
-        portions,
-        sourceUrl,
-        steps,
-        ingredients {,
-          quantity,
+  { id: string }
+> = gql`
+  query GetImportJob($id: ID!) {
+    importJob(_id: $id) {
+      _id
+      url
+      status
+      error
+      draft {
+        name
+        portions
+        sourceUrl
+        steps
+        ingredients {
+          name
+          quantity
           measure
+        }
+      }
     }
   }
 `

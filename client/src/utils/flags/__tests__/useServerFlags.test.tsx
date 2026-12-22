@@ -19,7 +19,7 @@ describe('B.15 useServerFlags', () => {
         mocks={[
           {
             request: { query: FEATURE_FLAGS_QUERY },
-            result: { data: { featureFlags: ['tiers', 'nope'] } }
+            result: { data: { featureFlags: ['analytics', 'nope'] } }
           }
         ]}
       >
@@ -28,7 +28,7 @@ describe('B.15 useServerFlags', () => {
     )
     await waitFor(() =>
       expect(localStorage.getItem(SERVER_FLAGS_KEY)).toBe(
-        JSON.stringify(['tiers'])
+        JSON.stringify(['analytics'])
       )
     )
   })
