@@ -73,6 +73,8 @@ targets:
     platform: iOS
     sources:
       - IngreTests
+      - path: IngreTests/Fixtures
+        buildPhase: resources
       - path: Ingre.storekit
         buildPhase: resources
     dependencies:

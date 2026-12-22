@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.6: photo text scanning, only with the `ocr` flag
+    var ocr = false
     /// C.3: cook timer Live Activity, only with the `cooktimer` flag
     var cookTimer = false
     /// C.5: shared recipe queue, only with the `shareimport` flag
@@ -99,6 +101,9 @@ struct PhoneView: View {
                             }
                         }
                     }
+                }
+                if ocr {
+                    OCRScanSection(catalogueNames: catalogueIngredients.map(\.name), extras: $extras)
                 }
                 if cookTimer {
                     CookTimerControl()
@@ -188,6 +193,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_OCR
+private let ocrCompiledIn = true
+#else
+private let ocrCompiledIn = false
+#endif
+
 #if INGRE_COOK_TIMER
 private let cookTimerCompiledIn = true
 #else
@@ -254,6 +265,8 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
+    private let ocr = ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn)
     /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
     private let cookTimer = cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn)
     /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
@@ -286,7 +299,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer)
+            RootView(plans: plans, account: tiers ? account : nil, splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
