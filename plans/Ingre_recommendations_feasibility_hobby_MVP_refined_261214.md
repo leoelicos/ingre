@@ -468,6 +468,14 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 - [ ] Queues via App Group; processes when app opens.
 - [ ] Payload parser tests pass.
 
+**Implementation notes (C.5 PR, iOS, partial):**
+- No Share Extension target was added, to avoid another iOS app extension while #369 and #370 each add `IngreWidgets` (and #369's simulator job failed). So the first two boxes stay unticked.
+- `IngreCore` gets `sharedRecipeURL(from:)`, which finds the first http(s) URL in a shared payload (bare URL or text containing one) and rejects other schemes, and `SharedRecipeQueue`, an ordered queue without duplicates that survives JSON round trips and treats missing or bad data as empty. Tested by `SharedRecipeTests`.
+- Behind a native flag, off by default (`-IngreShareImport YES` or the `INGRE_SHARE_IMPORT` condition): a "Shared recipes" section above Extra lists queued URLs, lets one be removed, and accepts a pasted link as the manual way in until a Share Extension exists. The queue is kept in the app's `UserDefaults`; the privacy manifest declares UserDefaults (CA92.1).
+- Queued URLs are not imported yet: the iOS app has no recipe import, and A.4 (#333) is web and server only.
+- `SharedRecipeUITests` covers the flag off and queueing then removing a pasted link.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI.
+
 ## C.6 On-Device Camera / OCR for Recipes & Pantry
 **Acceptance criteria:**
 - [ ] Vision framework extracts text from fixture image.

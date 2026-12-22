@@ -17,6 +17,8 @@ struct PhoneView: View {
     /// #314: Plans, only with the `tiers` flag
     var plans: PlansModel?
     var account: AccountSession?
+    /// C.5: shared recipe queue, only with the `shareimport` flag
+    var shareImport = false
     /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
     var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
@@ -85,6 +87,9 @@ struct PhoneView: View {
                         }
                     }
                 }
+                if shareImport {
+                    SharedRecipeSection()
+                }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra).frame(minHeight: 44)
                 Button("Add") {
@@ -144,6 +149,12 @@ struct PhoneView: View {
     }
 }
 
+#if INGRE_SHARE_IMPORT
+private let shareImportCompiledIn = true
+#else
+private let shareImportCompiledIn = false
+#endif
+
 #if INGRE_SIRI
 private let siriCompiledIn = true
 #else
@@ -165,6 +176,11 @@ private let tiersCompiledIn = false
 @main
 struct IngreApp: App {
     /// #208/#314: off by default; `-IngreTiers YES` (UI tests) or the INGRE_TIERS condition turns it on
+    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
+    private let shareImport = shareImportEnabled(
+        arguments: ProcessInfo.processInfo.arguments,
+        compiledIn: shareImportCompiledIn
+    )
     /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
     private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
@@ -176,7 +192,7 @@ struct IngreApp: App {
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
