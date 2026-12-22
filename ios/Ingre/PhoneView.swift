@@ -67,8 +67,9 @@ struct PhoneView: View {
                 }
                 if open {
                     TextField("Search ingredients and recipes", text: $query)
+                        .textFieldStyle(.roundedBorder)
                         .accessibilityLabel("Search ingredients and recipes")
-                        .frame(minHeight: 44)
+                        .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                     exploreBody
                 }
                 Text("Ingredients").font(.title2).accessibilityAddTraits(.isHeader)
@@ -157,7 +158,9 @@ struct PhoneView: View {
                     SharedRecipeSection()
                 }
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
-                TextField("Add an extra", text: $extra).frame(minHeight: 44)
+                TextField("Add an extra", text: $extra)
+                    .textFieldStyle(.roundedBorder)
+                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                 Button("Add") {
                     let name = extra.trimmingCharacters(in: .whitespacesAndNewlines)
                     if !name.isEmpty {
@@ -418,9 +421,10 @@ struct IngreApp: App {
                         showOnboarding = false
                     }
                 } else {
-                    RootView(splitView: splitView, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn, handoffOn: handoffOn)
+                    RootView(splitView: splitView, cookMode: cookMode, siri: siri, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn, handoffOn: handoffOn)
                 }
             }
+            .tint(Color("AppPrimary"))
         }
     }
 }
