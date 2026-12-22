@@ -110,7 +110,8 @@
     "failed": "Couldn't update your saved recipes. Try again.",
     "save": "Save",
     "saveRecipe": "Save {{name}}",
-    "unsaveRecipe": "Unsave {{name}}"
+    "unsaveRecipe": "Unsave {{name}}",
+    "loading": "Loading saved recipes…"
   },
   "ingredients": {
     "title": "Ingredients",
@@ -141,6 +142,33 @@
     "filter": "Filter extra",
     "empty": "Nothing extra yet. Add staples and anything else below."
   },
+  "photoscan": {
+    "title": "Scan a photo",
+    "intro": "Take or choose a photo of what you have. We suggest items and you check them before anything is added.",
+    "privacy": "The photo stays on this device. Nothing is uploaded.",
+    "take": "Take a photo",
+    "choose": "Choose a photo",
+    "consent": "Scanning downloads a {{megabytes}} MB model to this device once. After that it works offline. Download it now?",
+    "consentYes": "Download and scan",
+    "consentNo": "Not now",
+    "working": "Scanning the photo…",
+    "downloading": "Downloading the model",
+    "failed": "The scan did not work. Type what you have instead.",
+    "none": "Nothing recognised in that photo. Type what you have instead.",
+    "list": "Items to add",
+    "itemName": "Name of item {{n}}",
+    "confidence": "{{percent}}% match. Please confirm.",
+    "manual": "Added by you",
+    "remove": "Remove {{name}}",
+    "typeLabel": "Type an item to add",
+    "addItem": "Add item",
+    "empty": "No items yet. Scan a photo or type an item.",
+    "confirm_one": "Add {{count}} item to Extra",
+    "confirm_other": "Add {{count}} items to Extra",
+    "added_one": "{{count}} item added to Extra",
+    "added_other": "{{count}} items added to Extra",
+    "unknown": "Not in our list, so not added: {{names}}"
+  },
   "fab": {
     "recipe": "Recipe",
     "pantry": "Pantry Item",
@@ -164,10 +192,23 @@
     "removeQuestion": "Remove {{name}} from {{source}}?",
     "amountSeparator": ", "
   },
-  "scaler": {
-    "title": "Serving scaler",
-    "servings": "Servings",
-    "line": "{{name}}: {{amount}}"
+  "pantry": {
+    "title": "Pantry expiry",
+    "empty": "Nothing in your pantry yet.",
+    "alert_one": "{{count}} item expires within {{days}} days: {{names}}",
+    "alert_other": "{{count}} items expire within {{days}} days: {{names}}",
+    "ingredient": "Ingredient",
+    "useBy": "Use by",
+    "add": "Add to pantry",
+    "remove": "Remove {{name}}",
+    "removeShort": "Remove",
+    "badge": {
+      "expired": "Expired",
+      "today": "Expires today",
+      "tomorrow": "Expires tomorrow",
+      "days_one": "Expires in {{count}} day",
+      "days_other": "Expires in {{count}} days"
+    }
   },
   "substitutes": {
     "title": "Substitutes",
@@ -355,6 +396,10 @@
     "thanks": "Thank you for your purchase!",
     "reference": "Your purchase reference is <token/>",
     "redirect": "You will now be redirected to the home page."
+  },
+  "help": {
+    "title": "Help",
+    "empty": "No questions yet."
   },
   "notFound": {
     "message": "Page Not Found",
@@ -660,6 +705,15 @@
     "next": "Next",
     "pageSize": "Rows per page"
   },
+  "ownerAnalytics": {
+    "title": "Owner analytics",
+    "local": "Counts from this device’s event log only. Nothing is sent anywhere.",
+    "event": "Event",
+    "days7": "Last 7 days",
+    "days30": "Last 30 days",
+    "listsCreated": "Lists created",
+    "recipesViewed": "Recipes viewed"
+  },
   "dish": {
     "indexTitle": "Dishes",
     "indexIntro": "Traditional dishes from the library. This is a reading page, not a shopping list.",
@@ -682,5 +736,10 @@
     "loading": "Loading dishes.",
     "loadFailed": "The dish index did not load.",
     "count": "{{count}} dishes"
+  },
+  "scaler": {
+    "title": "Serving scaler",
+    "servings": "Servings",
+    "line": "{{name}}: {{amount}}"
   }
 }
