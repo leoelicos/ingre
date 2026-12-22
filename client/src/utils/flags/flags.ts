@@ -22,7 +22,8 @@ export const FLAGS = [
   'export',
   'cookwith',
   'cookmode',
-  'nutrition'
+  'nutrition',
+  'voicecommands'
 ] as const
 export type Flag = (typeof FLAGS)[number]
 

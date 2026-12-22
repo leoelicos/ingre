@@ -17,6 +17,7 @@ import {
 import { Analytics } from '@vercel/analytics/react'
 import AnalyticsConsent from './components/AnalyticsConsent/AnalyticsConsent'
 import { Header } from './components/Header'
+import { VoiceCommands } from './components/VoiceCommands'
 import { useServerFlags } from './utils/flags/useServerFlags'
 
 import { BottomNav } from './components/BottomNav/BottomNav'
@@ -285,6 +286,7 @@ export const Ingre: FC = () => {
                       />
                     </Routes>
                   </FirstRun>
+                  <VoiceCommands />
                   <BottomNav />
                   <AnalyticsConsent />
                   <SiteAnalytics mode={APP_MODE} />

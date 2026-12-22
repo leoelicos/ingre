@@ -230,9 +230,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.15 Voice Commands for Search, Add, and Navigation
 **Acceptance criteria:**
-- [ ] Mocked transcript “add milk” / “search pasta” triggers correct action.
-- [ ] Command parser unit tests pass.
-- [ ] Web Speech API with button fallback.
+- [x] Mocked transcript “add milk” / “search pasta” triggers correct action.
+- [x] Command parser unit tests pass.
+- [x] Web Speech API with button fallback.
+
+**Implementation notes (PR `feat/a15-voice-commands`):**
+- Extends the existing voice code (#207, the War room): `useVoiceCapture`, `browserSetup` (Web Speech, or the free on-device model where the browser has none) and the War room's spoken-ingredient matching (`captureSpoken`). Nothing is duplicated, and there is no paid speech API.
+- New: `utils/voice/commands.ts` (parser and actions for add / search / go to), `utils/voice/addExtra.ts` (writes the same stored extras as the list's own add), and `components/VoiceCommands.tsx`, a "Voice commands" button and panel on every page, behind the `voicecommands` flag.
+- The microphone is only used after the person presses "Allow microphone" in the panel. Typing a command in "Type a command" is always available as the fallback.
+- "add milk" adds milk to Extra. "search pasta" opens Explore with the query "pasta". "go to" / "open" / "show" plus explore, inventory, cook or profile navigates there.
+- Stored values now tell mounted readers in the same tab when they change (`subscribeStored`), so an extra added by voice shows on the list straight away.
+- Commands are English only for now.
 
 ## A.16 Micro-Interactions and Delightful Feedback
 **Acceptance criteria:**

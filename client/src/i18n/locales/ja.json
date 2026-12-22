@@ -705,6 +705,22 @@
     "next": "次へ",
     "pageSize": "1ページの行数"
   },
+  "voiceCommands": {
+    "title": "音声コマンド",
+    "help": "「add milk」「search pasta」「go to profile」などを試してください。",
+    "permission": "音声コマンドはマイクを使います。許可するまで開始しません。",
+    "allow": "マイクを許可",
+    "notNow": "今はしない",
+    "listen": "聞き取りを開始",
+    "stop": "聞き取りを停止",
+    "type": "コマンドを入力",
+    "run": "コマンドを実行",
+    "added": "{{name}}を追加しました",
+    "searched": "{{term}}を検索中",
+    "went": "完了",
+    "notFound": "{{term}}が見つかりませんでした",
+    "unknown": "「{{text}}」を理解できませんでした"
+  },
   "nutrition": {
     "title": "栄養（およその値）",
     "perServing": "1人分：{{energyKcal}} kcal、たんぱく質 {{proteinG}} g、脂質 {{fatG}} g、炭水化物 {{carbsG}} g",

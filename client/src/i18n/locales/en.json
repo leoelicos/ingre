@@ -722,6 +722,22 @@
     "next": "Next",
     "pageSize": "Rows per page"
   },
+  "voiceCommands": {
+    "title": "Voice commands",
+    "help": "Try “add milk”, “search pasta” or “go to profile”.",
+    "permission": "Voice commands use your microphone. Nothing starts until you allow it.",
+    "allow": "Allow microphone",
+    "notNow": "Not now",
+    "listen": "Start listening",
+    "stop": "Stop listening",
+    "type": "Type a command",
+    "run": "Run command",
+    "added": "Added {{name}}",
+    "searched": "Searching for {{term}}",
+    "went": "Done",
+    "notFound": "Couldn’t find {{term}}",
+    "unknown": "Sorry, I didn’t understand “{{text}}”"
+  },
   "nutrition": {
     "title": "Nutrition (approximate)",
     "perServing": "Per serving: {{energyKcal}} kcal, protein {{proteinG}} g, fat {{fatG}} g, carbs {{carbsG}} g",
