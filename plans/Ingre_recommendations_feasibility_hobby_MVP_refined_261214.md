@@ -734,8 +734,10 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 
 ## D.18 Seasonal & Campaign Coordination
 **Acceptance criteria:**
-- [ ] Banner or content controlled by flag or date range.
-- [ ] Flag tests pass.
+- [ ] Banner or content controlled by flag or date range. *(The control is built: a banner shows only when the `seasonal` flag is on and today is inside a campaign's date range. No campaign is defined and the banner has no content, because seasons, dates and wording are the owner's decisions, so nothing is ever shown yet.)*
+- [x] Flag tests pass. *(11 tests pass: date-range rules, the flag, and the banner in the app with the flag off and on.)*
+
+*Implementation note (D.18): see the open questions in the PR.*
 
 ## D.19 Design QA & Cross-Device Review Process
 **Acceptance criteria:**
