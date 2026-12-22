@@ -22,6 +22,9 @@ struct PhoneView: View {
     /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
     var appearanceOverride = false
     @State private var appearance = AppearanceChoice.initial
+    /// C.16: a short tap on add, only with the `-IngreHaptics YES` flag
+    var hapticsOn = false
+    private var haptics: HapticPlayer { HapticPlayer(enabled: hapticsOn, feedback: SystemHaptics()) }
     /// C.9: pick up items added by Siri or Shortcuts, only with the `siri` flag
     var siri = false
     /// C.2: cook mode, only with the `cookmode` flag
@@ -103,6 +106,7 @@ struct PhoneView: View {
                     if !name.isEmpty {
                         extras.append(name)
                         extra = ""
+                        haptics.play(.added)
                     }
                 }
                 .frame(minHeight: 44)
@@ -158,7 +162,10 @@ struct PhoneView: View {
 
     private func recipeButtons(_ recipes: [CatalogRecipe]) -> some View {
         ForEach(recipes, id: \.id) { recipe in
-            Button(recipe.name) { memory = pickCatalogue(memory, recipe, catalogueNames) }
+            Button(recipe.name) {
+                memory = pickCatalogue(memory, recipe, catalogueNames)
+                haptics.play(.added)
+            }
                 .frame(minHeight: 44)
         }
     }
@@ -181,6 +188,10 @@ private func schemeOverride(for choice: AppearanceChoice) -> ColorScheme? {
 private let appearanceCompiledIn = true
 #else
 private let appearanceCompiledIn = false
+#if INGRE_HAPTICS
+private let hapticsCompiledIn = true
+#else
+private let hapticsCompiledIn = false
 #endif
 
 #if INGRE_SIRI
@@ -219,13 +230,15 @@ struct IngreApp: App {
         arguments: ProcessInfo.processInfo.arguments,
         compiledIn: appearanceCompiledIn
     )
+    /// C.16: off by default; `-IngreHaptics YES` or the INGRE_HAPTICS condition turns it on
+    private let hapticsOn = hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn)
     @State private var account = AccountSession()
     @State private var plans: PlansModel?
     @State private var updates: Task<Void, Never>?
 
     var body: some Scene {
         WindowGroup {
-            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride)
+            PhoneView(plans: plans, account: tiers ? account : nil, siri: siri, cookMode: cookMode, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn)
                 .task {
                     guard tiers, plans == nil else { return }
                     let session = account
