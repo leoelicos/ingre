@@ -136,10 +136,17 @@ Status: **All hard blockers resolved. Ready for agent implementation.**
 
 ## A.8 Serving Scaler with Automatic Quantity Adjustments
 **Acceptance criteria:**
-- [ ] Pure function doubles quantities on 2→4 servings.
-- [ ] Handles fractions and common units.
-- [ ] Client UI updates live.
-- [ ] Unit tests covering edge cases pass.
+- [x] Pure function doubles quantities on 2→4 servings.
+- [x] Handles fractions and common units.
+- [x] Client UI updates live.
+- [x] Unit tests covering edge cases pass.
+
+**Implementation notes (A.8, branch `feat/a8-serving-scaler`):**
+- Pure functions in `client/src/utils/servings/scale.ts`: `scaleQuantity(quantity, from, to)` (2 to 4 doubles; bad servings leave the quantity, a bad quantity gives 0), `scaledLines` (every used line, unit kept, removed lines dropped) and `scaledAmountText` (the app's own amount wording: decimals for g and ml, quarter fractions for spoons, cups and counts).
+- UI: `client/src/pages/List/ServingScaler.tsx` in an opened Recipes row, behind the `scaler` flag (`?flags=scaler`). Servings 1 to 12 with minus and plus buttons; the amounts update as the number changes. It starts at the copy's portions and only previews, so the list and the copy are not changed.
+- The existing Portions field (#182) already scales a copy's amounts and the shopping list with it. This item adds the pure scaler and the preview; it does not change that field.
+- No server, migration, AI or network use.
+- Not done (outside the stated MVP): unit conversion when scaling (for example 3 tsp to 1 tbsp), rounding counted items to whole numbers, and changing the list from the scaler.
 
 ## A.9 High-Fidelity Visual Recipe Cards + Refreshed Masonry
 **Acceptance criteria:**
