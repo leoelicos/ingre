@@ -1,5 +1,9 @@
 // C.7: barcode lookup. Validation, Open Food Facts client and confirmation; the camera scanner is in the app.
 import Foundation
+#if canImport(FoundationNetworking)
+// Linux (the swift test job) keeps URLSession and URLRequest in FoundationNetworking.
+import FoundationNetworking
+#endif
 
 /// A product found for a barcode.
 public struct BarcodeProduct: Equatable, Sendable {
