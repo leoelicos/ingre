@@ -453,6 +453,14 @@ duplicate #333, so the boxes stay unticked until #333 is merged.
 - [ ] “Add milk to shopping list” intent calls domain function.
 - [ ] Intent handler tests pass.
 
+**Implementation notes (C.9 PR, iOS):**
+- `AddToShoppingListIntent` (App Intents, in the app target, no extension) takes an `Item` parameter and calls the domain function `addShoppingListItem` in `IngreCore`, which trims the item and skips blanks and duplicates (ignoring case).
+- Items added by the intent wait in the app's `UserDefaults` (`pendingShoppingItemsKey`). When the phone page appears with the flag on, it merges them into Extra (`mergePendingShoppingItems`) and clears them. The privacy manifest declares UserDefaults (CA92.1).
+- Flag: the app only picks up shortcut items with `-IngreSiri YES` or the `INGRE_SIRI` condition (off by default). The shortcut itself is still offered by the system.
+- `IngreAppShortcuts` phrases are "Add to my shopping list in INGRE" and "Add an item to INGRE"; Siri asks for the item, because String parameters cannot be used in phrases.
+- Tests: `ShoppingListIntentTests` (IngreCore) for the domain function, pending items and the flag. `SiriUITests` only checks the app opens with and without the flag; Siri itself cannot be driven from UI tests.
+- Not built locally (no Swift toolchain on the box); left to the `native` CI. Boxes stay unticked until CI confirms.
+
 ## C.10 Push Notifications for Expiry & Low Stock
 **Acceptance criteria:**
 - [ ] Local notification scheduled 1 day before expiry.
