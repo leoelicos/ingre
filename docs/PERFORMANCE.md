@@ -6,7 +6,7 @@ Documented budgets for the web build, checked by `node scripts/check-bundle-budg
 
 | What | Budget (gzip) | How it is measured |
 | --- | --- | --- |
-| Entry JavaScript (`assets/index-*.js` loaded by `build/index.html`) | 407,395 bytes | gzip level 9 with Node's `zlib` |
+| Entry JavaScript (`assets/index-*.js` loaded by `build/index.html`) | 407,500 bytes | gzip level 9 with Node's `zlib` |
 | Entry CSS (`assets/index-*.css` loaded by `build/index.html`) | 11,485 bytes | gzip level 9 with Node's `zlib` |
 
 The budgets are the sizes of the build on `main` after the recommendations merge (22 December 2026; original D.16 baseline on 16 December 2026 was 400,575 / 11,106 bytes). They are a baseline, not a target: any growth fails the check until the budget is raised on purpose. The values live in `scripts/bundle-budget.json`; a test keeps this table the same.

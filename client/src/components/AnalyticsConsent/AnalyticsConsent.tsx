@@ -8,7 +8,7 @@ import {
 type Choice = 'yes' | 'no' | 'unset'
 
 const BUTTON =
-  'inline-flex min-h-[44px] items-center rounded-control border border-border bg-bg px-3 font-semibold text-text focus-visible:focus-ring'
+  'min-h-[44px] rounded-control border border-border bg-bg px-3 text-text focus-visible:focus-ring'
 
 const readChoice = (): Choice => {
   if (hasAnalyticsConsent()) return 'yes'
@@ -41,58 +41,52 @@ const AnalyticsConsent = () => {
   return (
     <section
       aria-label="Anonymous usage sharing"
-      className="fixed bottom-16 left-2 right-2 z-50 flex flex-col gap-2 rounded-card border border-border bg-surface p-3 text-sm text-text shadow-card"
+      className="fixed bottom-16 left-2 right-2 z-50 flex flex-wrap items-center gap-2 rounded-card border border-border bg-surface p-3 text-sm text-text shadow-card"
     >
       {choice === 'unset' && (
         <>
-          <p className="m-0">
+          <p className="m-0 w-full">
             Share anonymous usage (which recipes are viewed and added, no names
             or search text) to help improve ingré?
           </p>
-          <div className="flex flex-wrap gap-2">
-            <button
-              type="button"
-              className={BUTTON}
-              onClick={() => choose('yes')}
-            >
-              Share
-            </button>
-            <button
-              type="button"
-              className={BUTTON}
-              onClick={() => choose('no')}
-            >
-              No thanks
-            </button>
-          </div>
+          <button
+            type="button"
+            className={BUTTON}
+            onClick={() => choose('yes')}
+          >
+            Share
+          </button>
+          <button
+            type="button"
+            className={BUTTON}
+            onClick={() => choose('no')}
+          >
+            No thanks
+          </button>
         </>
       )}
       {choice === 'yes' && (
         <>
           <p className="m-0">You share anonymous usage.</p>
-          <div>
-            <button
-              type="button"
-              className={BUTTON}
-              onClick={() => choose('no')}
-            >
-              Stop sharing
-            </button>
-          </div>
+          <button
+            type="button"
+            className={BUTTON}
+            onClick={() => choose('no')}
+          >
+            Stop sharing
+          </button>
         </>
       )}
       {choice === 'no' && (
         <>
           <p className="m-0">You do not share usage.</p>
-          <div>
-            <button
-              type="button"
-              className={BUTTON}
-              onClick={() => setChoice('unset')}
-            >
-              Change
-            </button>
-          </div>
+          <button
+            type="button"
+            className={BUTTON}
+            onClick={() => setChoice('unset')}
+          >
+            Change
+          </button>
         </>
       )}
     </section>
