@@ -34,9 +34,9 @@ export const optimisticSaved = (
   __typename: 'Recipe',
   _id: 'optimistic-' + (input.libraryId ?? input.name),
   name: input.name,
-  portions: input.portions ?? 1,
+  portions: input.portions,
   ingredients: [],
-  picture_url: input.picture_url ?? null,
+  picture_url: input.picture_url,
   libraryId: input.libraryId ?? null,
   instructions: null,
   customisations: []

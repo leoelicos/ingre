@@ -12,7 +12,7 @@ import {
 import { recipeById } from '../../../test/library'
 import { newCopy, saveInput } from '../../balance/copies'
 import { catalogue } from '../../library/recipeLibrary'
-import { useSaved } from '../useSaved'
+import { optimisticSaved, useSaved } from '../useSaved'
 
 const dahl = recipeById('dahl')
 const input = saveInput(dahl, newCopy('dahl'), catalogue)
@@ -106,5 +106,21 @@ describe('Feature: Optimistic hearts (A.17)', () => {
       wrapper: wrapper([])
     })
     expect(result.current.loading).toBe(false)
+  })
+
+  it('Scenario: optimisticSaved falls back to name when libraryId is null', () => {
+    const placeholder = optimisticSaved({ ...input, libraryId: null })
+    expect(placeholder._id).toBe('optimistic-' + input.name)
+    expect(placeholder.libraryId).toBeNull()
+  })
+
+  it('Scenario: save update does not duplicate an existing recipe id', async () => {
+    const existing = savedRecipe('other', 'saved-dahl')
+    const { result } = renderHook(() => useSaved(true), {
+      wrapper: wrapper([savedQuery([existing]), saveMock('dahl')])
+    })
+    await waitFor(() => expect(result.current.loading).toBe(false))
+    act(() => result.current.toggle('dahl', input))
+    await waitFor(() => expect(result.current.ids.has('other')).toBe(true))
   })
 })
