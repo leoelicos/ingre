@@ -303,7 +303,15 @@ search is added, as the doc defers pgvector.
 - [ ] Client IndexedDB queues mutations.
 - [ ] Syncs on reconnect with last-write-wins + client IDs.
 - [ ] Sync engine unit tests pass.
-- [ ] Conflict strategy documented.
+- [x] Client IndexedDB queues mutations. *(`IdbQueueStore` in `client/src/utils/sync/idbQueueStore.ts`, database `ingre-sync-queue`. No screen queues its mutations yet.)*
+- [ ] Syncs on reconnect with last-write-wins + client IDs. *(The engine does last-write-wins by client time and gives each mutation a client id, but nothing calls it on the `online` event yet, and no server endpoint accepts client ids.)*
+- [x] Sync engine unit tests pass. *(`client/src/utils/sync/__tests__/`.)*
+- [x] Conflict strategy documented. *(`docs/OFFLINE_SYNC.md`.)*
+
+**Implementation notes (B.9):** Engine and IndexedDB store only, not wired into any screen or
+into reconnect handling. Flag `offlinesync` is added but nothing reads it yet. Which mutations
+should be queued, and how a queued write compares with changes made on another device while
+offline, are open questions in the PR. No migration.
 
 ## B.10 Object Storage for Images and Imports
 **Acceptance criteria:**
