@@ -26,6 +26,9 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
       # macos-15 defaults to Xcode 16.4 (Swift 6.1); IngreCore needs Swift 6.2.
       - name: Select Xcode 26
         run: |
@@ -38,9 +41,6 @@ jobs:
           sudo xcode-select -s "$XCODE_APP/Contents/Developer"
           xcodebuild -version
           swift --version
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22.x
       - name: Copy the catalogue
         run: node scripts/copy-native-library.mjs
       - name: Install XcodeGen
