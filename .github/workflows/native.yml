@@ -23,7 +23,7 @@ jobs:
 
   ios-simulator:
     # Standard GitHub-hosted macOS runner (not a larger runner).
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
