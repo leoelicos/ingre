@@ -3,8 +3,23 @@ name: native
 on:
   push:
     branches: [main]
+    paths:
+      - "ios/**"
+      - ".github/workflows/native.yml"
+      - "scripts/copy-native-library.mjs"
+      - "client/src/data/ingredients.json"
+      - "client/src/data/recipes.json"
+      - "client/src/data/substitutions.json"
   pull_request:
     branches: [main]
+    paths:
+      - "ios/**"
+      - ".github/workflows/native.yml"
+      - "scripts/copy-native-library.mjs"
+      - "client/src/data/ingredients.json"
+      - "client/src/data/recipes.json"
+      - "client/src/data/substitutions.json"
+  workflow_dispatch:
 
 jobs:
   ios:
@@ -63,6 +78,12 @@ jobs:
           ')
           echo "Using simulator $UDID"
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+      # Boot the simulator before XCTest starts, so the first app.launch() calls
+      # don't time out while a cold simulator is still booting.
+      - name: Boot the simulator
+        run: |
+          xcrun simctl boot "${{ steps.simulator.outputs.udid }}" || true
+          xcrun simctl bootstatus "${{ steps.simulator.outputs.udid }}" -b
       - name: UI tests on the simulator
         run: >-
           xcodebuild test
