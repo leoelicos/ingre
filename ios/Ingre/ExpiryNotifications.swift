@@ -48,7 +48,9 @@ struct ExpiryAlertsSection: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("Expiry reminders").font(.title2).accessibilityAddTraits(.isHeader)
-            TextField("Item name", text: $name).frame(minHeight: 44)
+            TextField("Item name", text: $name)
+                .accessibilityLabel("Item name")
+                .frame(minHeight: 44)
             DatePicker("Expires on", selection: $expiresOn, displayedComponents: .date)
                 .frame(minHeight: 44)
             Button("Add expiry item") {
@@ -61,7 +63,7 @@ struct ExpiryAlertsSection: View {
             }
             .frame(minHeight: 44)
             ForEach(items) { item in
-                HStack {
+                AdaptiveRow {
                     Text("\(item.name), expires \(item.expiresOn.formatted(date: .abbreviated, time: .omitted))")
                     Spacer()
                     Button("Remove \(item.name)") {
@@ -78,7 +80,7 @@ struct ExpiryAlertsSection: View {
             }
             if askPermission {
                 Text("Allow notifications? INGRE will remind you at 9:00 the day before an item expires. Reminders stay on this device.")
-                HStack {
+                AdaptiveRow {
                     Button("Allow notifications") {
                         askPermission = false
                         Task {
@@ -100,5 +102,6 @@ struct ExpiryAlertsSection: View {
                 Text(status)
             }
         }
+        .announcesStatusChanges(of: status)
     }
 }

@@ -125,3 +125,17 @@ public func savePlan(_ entries: [PlanEntry], to file: URL) -> Bool {
         return false
     }
 }
+
+/// A plan day ("YYYY-MM-DD") written out for people and VoiceOver, for example "Mon 21 Dec 2026".
+/// The stored day is unchanged; only what is shown and read changes (the raw ISO day is read
+/// digit by digit or as a subtraction by VoiceOver). A day that cannot be parsed is returned as is.
+public func planDayLabel(_ day: String, locale: Locale = .current) -> String {
+    guard let date = atNoon(day) else { return day }
+    let formatter = DateFormatter()
+    formatter.locale = locale
+    formatter.calendar = utc
+    formatter.timeZone = utc.timeZone
+    formatter.setLocalizedDateFormatFromTemplate("EEE d MMM y")
+    // Some locales put a comma after the weekday ("Mon, 21 Dec 2026"); drop it so the label reads evenly.
+    return formatter.string(from: date).replacingOccurrences(of: ",", with: "")
+}

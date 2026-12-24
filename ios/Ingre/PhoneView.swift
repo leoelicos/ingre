@@ -63,6 +63,8 @@ struct PhoneView: View {
                     Text("Explore").font(.title2).accessibilityAddTraits(.isHeader)
                     Spacer()
                     Button(open ? "Hide Explore" : "Show Explore") { open.toggle() }
+                        .accessibilityValue(disclosureValue(expanded: open))
+                        .accessibilityHint(exploreToggleHint(open: open))
                         .frame(minHeight: 44)
                 }
                 if open {
@@ -89,6 +91,8 @@ struct PhoneView: View {
                         activity.userInfo = info.userInfo
                         activity.isEligibleForHandoff = info.isEligibleForHandoff
                     }
+                    .accessibilityValue(disclosureValue(expanded: opened.contains(recipe.id)))
+                    .accessibilityHint(recipeDisclosureHint(expanded: opened.contains(recipe.id)))
                     .frame(minHeight: 44)
                     if badgesOn {
                         let line = containsLine(recipeAllergens(
@@ -114,7 +118,7 @@ struct PhoneView: View {
                             .frame(minHeight: 44)
                     }
                     if opened.contains(recipe.id) {
-                        HStack {
+                        AdaptiveRow {
                             Text("Portions")
                             Button("Fewer portions") {
                                 memory = setPortions(memory, recipe.id, recipe.portions - 1)
@@ -135,11 +139,7 @@ struct PhoneView: View {
                             Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
                         }
                     } else {
-                        HStack {
-                            ForEach(closedChips(recipe.lines.filter { $0.quantity > 0 }.map(\.name)), id: \.name) { chip in
-                                Text(chip.name).frame(minHeight: 44)
-                            }
-                        }
+                        ClosedRecipeChips(names: recipe.lines.filter { $0.quantity > 0 }.map(\.name))
                     }
                 }
                 if expiryAlerts {
@@ -160,6 +160,7 @@ struct PhoneView: View {
                 Text("Extra").font(.title2).accessibilityAddTraits(.isHeader)
                 TextField("Add an extra", text: $extra)
                     .textFieldStyle(.roundedBorder)
+                    .accessibilityLabel("Add an extra")
                     .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                 Button("Add") {
                     let name = extra.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -169,6 +170,7 @@ struct PhoneView: View {
                         haptics.play(.added)
                     }
                 }
+                .accessibilityHint("Adds the typed item to Extra")
                 .frame(minHeight: 44)
                 ForEach(extras, id: \.self) { Text($0).frame(minHeight: 44) }
                 if appearanceOverride {

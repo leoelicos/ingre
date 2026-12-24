@@ -58,6 +58,7 @@ struct OCRScanSection: View {
                 .frame(minHeight: 44)
             }
         }
+        .announcesStatusChanges(of: status)
         .onChange(of: item) {
             guard let item else { return }
             Task { await scan(item) }

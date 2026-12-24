@@ -3,8 +3,23 @@ name: native
 on:
   push:
     branches: [main]
+    paths:
+      - "ios/**"
+      - ".github/workflows/native.yml"
+      - "scripts/copy-native-library.mjs"
+      - "client/src/data/ingredients.json"
+      - "client/src/data/recipes.json"
+      - "client/src/data/substitutions.json"
   pull_request:
     branches: [main]
+    paths:
+      - "ios/**"
+      - ".github/workflows/native.yml"
+      - "scripts/copy-native-library.mjs"
+      - "client/src/data/ingredients.json"
+      - "client/src/data/recipes.json"
+      - "client/src/data/substitutions.json"
+  workflow_dispatch:
 
 jobs:
   ios:
@@ -23,12 +38,24 @@ jobs:
 
   ios-simulator:
     # Standard GitHub-hosted macOS runner (not a larger runner).
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22.x
+      # macos-15 defaults to Xcode 16.4 (Swift 6.1); IngreCore needs Swift 6.2.
+      - name: Select Xcode 26
+        run: |
+          XCODE_APP=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$XCODE_APP" ]; then
+            echo "No Xcode 26 installation found under /Applications" >&2
+            ls -la /Applications
+            exit 1
+          fi
+          sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          xcodebuild -version
+          swift --version
       - name: Copy the catalogue
         run: node scripts/copy-native-library.mjs
       - name: Install XcodeGen
@@ -51,6 +78,12 @@ jobs:
           ')
           echo "Using simulator $UDID"
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+      # Boot the simulator before XCTest starts, so the first app.launch() calls
+      # don't time out while a cold simulator is still booting.
+      - name: Boot the simulator
+        run: |
+          xcrun simctl boot "${{ steps.simulator.outputs.udid }}" || true
+          xcrun simctl bootstatus "${{ steps.simulator.outputs.udid }}" -b
       - name: UI tests on the simulator
         run: >-
           xcodebuild test

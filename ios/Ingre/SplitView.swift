@@ -57,12 +57,18 @@ struct SplitView: View {
     @State private var opened: Set<String> = []
     @State private var extra = ""
     @State private var extras: [String] = []
+    /// Keeps the sidebar reachable: it can be shown again from the detail pane's sidebar button.
+    @State private var columnVisibility = NavigationSplitViewVisibility.automatic
 
     var body: some View {
-        NavigationSplitView {
+        NavigationSplitView(columnVisibility: $columnVisibility) {
             List(splitSidebarSections(), id: \.self, selection: selection) { section in
-                Text(section.rawValue).frame(minHeight: 44)
+                Text(section.rawValue)
+                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                    .contentShape(Rectangle())
+                    .accessibilityAddTraits(state.detail == section ? .isSelected : [])
             }
+            .navigationTitle("INGRE")
         } detail: {
             NavigationStack {
                 ScrollView {
@@ -106,8 +112,9 @@ struct SplitView: View {
         switch state.detail {
         case .explore:
             TextField("Search ingredients and recipes", text: $query)
+                .textFieldStyle(.roundedBorder)
                 .accessibilityLabel("Search ingredients and recipes")
-                .frame(minHeight: 44)
+                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
             exploreBody
         case .ingredients:
             ForEach(shopLines(recipeCopies(memory), splitCatalogueNames, splitCatalogueCategories), id: \.key) { line in
@@ -119,39 +126,43 @@ struct SplitView: View {
                 Button(recipe.name) {
                     if opened.contains(recipe.id) { opened.remove(recipe.id) } else { opened.insert(recipe.id) }
                 }
+                .accessibilityValue(disclosureValue(expanded: opened.contains(recipe.id)))
+                .accessibilityHint(recipeDisclosureHint(expanded: opened.contains(recipe.id)))
                 .frame(minHeight: 44)
                 if cookMode {
                     Button("Cook \(recipe.name)") { cooking = recipe }
                         .frame(minHeight: 44)
                 }
                 if opened.contains(recipe.id) {
-                    HStack {
+                    AdaptiveRow {
                         Text("Portions")
                         Button("Fewer portions") {
                             memory = setPortions(memory, recipe.id, recipe.portions - 1)
                         }
                         .disabled(recipe.portions <= 1)
+                        .accessibilityHint(portionsButtonHint(more: false, portions: recipe.portions))
                         .frame(minHeight: 44)
                         Text("\(recipe.portions)")
+                            .accessibilityLabel(portionsLabel(recipe.portions))
                         Button("More portions") {
                             memory = setPortions(memory, recipe.id, recipe.portions + 1)
                         }
                         .disabled(recipe.portions >= 12)
+                        .accessibilityHint(portionsButtonHint(more: true, portions: recipe.portions))
                         .frame(minHeight: 44)
                     }
                     ForEach(recipe.lines.filter { $0.quantity > 0 }, id: \.ingredientId) { line in
                         Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
                     }
                 } else {
-                    HStack {
-                        ForEach(closedChips(recipe.lines.filter { $0.quantity > 0 }.map(\.name)), id: \.name) { chip in
-                            Text(chip.name).frame(minHeight: 44)
-                        }
-                    }
+                    ClosedRecipeChips(names: recipe.lines.filter { $0.quantity > 0 }.map(\.name))
                 }
             }
         case .extra:
-            TextField("Add an extra", text: $extra).frame(minHeight: 44)
+            TextField("Add an extra", text: $extra)
+                .textFieldStyle(.roundedBorder)
+                .accessibilityLabel("Add an extra")
+                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
             Button("Add") {
                 let name = extra.trimmingCharacters(in: .whitespacesAndNewlines)
                 if !name.isEmpty {
@@ -159,6 +170,7 @@ struct SplitView: View {
                     extra = ""
                 }
             }
+            .accessibilityHint("Adds the typed item to Extra")
             .frame(minHeight: 44)
             ForEach(extras, id: \.self) { Text($0).frame(minHeight: 44) }
         }

@@ -13,24 +13,24 @@ struct PlannerSection: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
         Text("Meal plan").font(.title2).accessibilityAddTraits(.isHeader)
-        HStack {
+        AdaptiveRow {
             Button("Previous week") { monday = addDays(monday, -7) }.frame(minHeight: 44)
-            Text("Week of \(monday)")
+            Text("Week of \(planDayLabel(monday))")
             Button("Next week") { monday = addDays(monday, 7) }.frame(minHeight: 44)
         }
         ForEach(weekDays(monday), id: \.self) { day in
-            Text(day).font(.headline)
+            Text(planDayLabel(day)).font(.headline).accessibilityAddTraits(.isHeader)
             ForEach(plan.filter { $0.day == day }, id: \.id) { entry in
                 let name = recipes.first { $0.id == entry.libraryId }?.name ?? entry.libraryId
-                HStack {
+                AdaptiveRow {
                     Text(name)
-                    Button("Remove \(name) on \(day)") {
+                    Button("Remove \(name) on \(planDayLabel(day))") {
                         plan = planReducer(plan, .remove(id: entry.id))
                     }
                     .frame(minHeight: 44)
                 }
             }
-            Menu("Add a recipe on \(day)") {
+            Menu("Add a recipe on \(planDayLabel(day))") {
                 ForEach(recipes, id: \.id) { recipe in
                     Button(recipe.name) {
                         plan = planReducer(plan, .add(id: UUID().uuidString, day: day, libraryId: recipe.id))

@@ -40,12 +40,14 @@ struct CookTimerLiveActivity: Widget {
                 }
             } compactLeading: {
                 Image(systemName: "timer")
+                    .accessibilityLabel("Cook timer")
             } compactTrailing: {
                 Text(timerInterval: context.state.range, countsDown: true)
                     .monospacedDigit()
                     .frame(maxWidth: 44)
             } minimal: {
                 Image(systemName: "timer")
+                    .accessibilityLabel("Cook timer")
             }
         }
     }

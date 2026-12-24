@@ -27,6 +27,7 @@ struct SharedRecipeSection: View {
         VStack(alignment: .leading, spacing: 8) {
             Text("Shared recipes").font(.title2).accessibilityAddTraits(.isHeader)
             TextField("Paste a shared recipe link", text: $input)
+                .accessibilityLabel("Paste a shared recipe link")
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .frame(minHeight: 44)
@@ -47,8 +48,10 @@ struct SharedRecipeSection: View {
                 Text("No shared recipes waiting.")
             }
             ForEach(queue.urls, id: \.self) { url in
-                HStack {
-                    Text(url).lineLimit(1)
+                AdaptiveRow {
+                    // C.14: a long link wraps instead of being cut off with an ellipsis.
+                    Text(url)
+                        .fixedSize(horizontal: false, vertical: true)
                     Spacer()
                     Button("Remove \(url)") {
                         queue.remove(url)
@@ -58,6 +61,7 @@ struct SharedRecipeSection: View {
                 }
             }
         }
+        .announcesStatusChanges(of: message)
         .onAppear { queue = SharedRecipeStore.load() }
     }
 }

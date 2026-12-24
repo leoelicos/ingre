@@ -15,4 +15,19 @@ final class AccessibilityTests: XCTestCase {
         XCTAssertEqual(portionsButtonHint(more: false, portions: 1), "Already at the fewest, 1 portion")
         XCTAssertEqual(portionsButtonHint(more: true, portions: 12), "Already at the most, 12 portions")
     }
+
+    func testADisclosureSaysWhetherItIsExpandedOrCollapsed() {
+        XCTAssertEqual(disclosureValue(expanded: true), "Expanded")
+        XCTAssertEqual(disclosureValue(expanded: false), "Collapsed")
+    }
+
+    func testARecipeRowSaysWhatTappingItWillDo() {
+        XCTAssertEqual(recipeDisclosureHint(expanded: false), "Shows the ingredients and portions")
+        XCTAssertEqual(recipeDisclosureHint(expanded: true), "Hides the ingredients and portions")
+    }
+
+    func testTheExploreToggleSaysWhatTappingItWillDo() {
+        XCTAssertEqual(exploreToggleHint(open: true), "Hides the search and recipe suggestions")
+        XCTAssertEqual(exploreToggleHint(open: false), "Shows the search and recipe suggestions")
+    }
 }
