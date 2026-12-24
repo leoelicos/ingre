@@ -414,9 +414,13 @@ Checklist:
       screenshots, descriptions and listings are not in the repository.
 - [ ] **Privacy.** `ios/Ingre/PrivacyInfo.xcprivacy` declares no tracking; collected data is
       email address and purchase history, linked to the account, for app functionality.
-      `docs/PRIVACY.md` says no privacy policy has been written and there is no privacy
-      policy link in the app; both stores ask for a privacy policy URL, so the owner needs to
-      write or approve one.
+      `docs/PRIVACY.md` records privacy messaging. A draft privacy policy, adapted from the
+      Basecamp open-source policies (CC BY 4.0), is in `docs/PRIVACY_POLICY.md`. It is not
+      approved and not linked from the app. Both stores ask for a privacy policy URL, so before
+      launch the owner needs to review the draft (ideally with legal advice), fill in its
+      bracketed placeholders (`[ENTITY_NAME]`, `[SUPPORT_EMAIL]`, `[EFFECTIVE_DATE]`, hosting
+      regions, backup and retention periods, children's minimum age, privacy regulator, and what
+      Vercel Web Analytics records), and decide where it is published and linked.
 - [ ] **Build numbers.** Raise `versionCode` and `CURRENT_PROJECT_VERSION` for every upload.
 
 ## 6. Rollback
