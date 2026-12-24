@@ -26,6 +26,18 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
+      # macos-15 defaults to Xcode 16.4 (Swift 6.1); IngreCore needs Swift 6.2.
+      - name: Select Xcode 26
+        run: |
+          XCODE_APP=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$XCODE_APP" ]; then
+            echo "No Xcode 26 installation found under /Applications" >&2
+            ls -la /Applications
+            exit 1
+          fi
+          sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          xcodebuild -version
+          swift --version
       - uses: actions/setup-node@v4
         with:
           node-version: 22.x
