@@ -36,7 +36,7 @@ The response is `{ events: [{ name, count }], total }`, with 0 for an event neve
 
 ## Turning it on
 
-1. Merge D.6 (#392) and run migrations.
+1. Merge D.6 (#392) and run migrations. (Both are done: D.6 is merged, and all 15 migrations were applied on production Neon Postgres on 22 December 2026.)
 2. Set `ADMIN_USER_IDS` to the admin's Firebase UID, and `BRAND_HEALTH=on`, on the server.
 3. Set `ANALYTICS_EVENTS=on` (D.6) so events are stored.
 4. Open `/admin/brand-health?flags=brandhealth` while signed in as that admin.
