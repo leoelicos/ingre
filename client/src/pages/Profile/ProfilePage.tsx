@@ -15,6 +15,7 @@ import { SavedSkeleton } from './SavedSkeleton'
 import { LanguageSection } from './LanguageSection'
 import { PreferencesForm } from './PreferencesForm'
 import { AnalyticsSharingSection } from './AnalyticsSharingSection'
+import { DeleteAccountSection } from './DeleteAccountSection'
 
 const LINK =
   'inline-flex min-h-[44px] items-center rounded-control px-3 font-semibold text-primary underline focus-visible:focus-ring'
@@ -159,6 +160,16 @@ export const ProfilePage: FC = () => {
       <LanguageSection />
       <PreferencesForm />
       <AnalyticsSharingSection />
+      {loggedIn && <DeleteAccountSection />}
+      {/* D.17: the public privacy policy, linked for everyone. */}
+      <div>
+        <Link
+          to="/privacy"
+          className={LINK}
+        >
+          {t('privacy.link')}
+        </Link>
+      </div>
     </PageMain>
   )
 }

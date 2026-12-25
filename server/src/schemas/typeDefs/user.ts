@@ -10,6 +10,8 @@ export const userTypeDefs = `
 
   type Mutation {
     addUser(input: UserInput!): Auth!
+    "D.17: deletes the signed-in user's account and its data"
+    deleteAccount: Boolean!
   }
 
   # B.15: the server feature flags that are on (FEATURE_FLAGS)

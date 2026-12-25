@@ -12,11 +12,9 @@ import {
   MAX_TEXT_SIZE,
   MIN_TEXT_SIZE,
   STANDARD_TEXT_SIZE,
-  THEMES,
-  applyAppearance,
-  readAppearance,
-  writeAppearance
+  THEMES
 } from '../../utils/preferences/appearance'
+import { useTheme } from '../../utils/preferences/useTheme'
 import type {
   CheckedField,
   FieldErrors
@@ -250,8 +248,9 @@ export const PreferencesForm: FC = () => {
   const t = useT()
   const id = useId()
   const [settings, updateSettings] = useProfileSettings()
+  const { appearance, saveAppearance } = useTheme()
   const [draft, setDraft] = useState<Draft>(() =>
-    draftFrom(readAppearance(), settings)
+    draftFrom(appearance, settings)
   )
   const [touched, setTouched] = useState<ReadonlySet<CheckedField>>(new Set())
   const [submits, setSubmits] = useState(0)
@@ -277,8 +276,7 @@ export const PreferencesForm: FC = () => {
     }
     setSummary(false)
     const appearance: Appearance = { theme: draft.theme, textSize }
-    writeAppearance(appearance)
-    applyAppearance(appearance)
+    saveAppearance(appearance)
     updateSettings((previous) => ({
       ...previous,
       diet: draft.diet,

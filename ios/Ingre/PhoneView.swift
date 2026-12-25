@@ -19,7 +19,7 @@ struct PhoneView: View {
     /// C.20: Handoff for the open recipe, only with the `-IngreHandoff YES` flag
     var handoffOn = false
     @State private var currentRecipe: String?
-    /// C.18: allergen badges on picked recipes, only with the `-IngreBadges YES` flag
+    /// C.18: allergen, nutrition and diet badges on picked recipes, only with the `-IngreBadges YES` flag
     var badgesOn = false
     /// C.10: local expiry reminders, only with the `expiryalerts` flag
     var expiryAlerts = false
@@ -37,7 +37,8 @@ struct PhoneView: View {
     var shareImport = false
     /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
     var appearanceOverride = false
-    @State private var appearance = AppearanceChoice.initial
+    /// C.15: the saved override, shared with the app root
+    @Environment(\.appearanceModel) private var appearanceModel
     /// C.16: a short tap on add, only with the `-IngreHaptics YES` flag
     var hapticsOn = false
     private var haptics: HapticPlayer { HapticPlayer(enabled: hapticsOn, feedback: SystemHaptics()) }
@@ -55,6 +56,8 @@ struct PhoneView: View {
     @State private var opened: Set<String> = []
     @State private var extra = ""
     @State private var extras: [String] = []
+    /// C.16: shopping-list lines ticked off in this session
+    @State private var ticks = ShoppingTicks()
 
     var body: some View {
         ScrollView {
@@ -76,8 +79,24 @@ struct PhoneView: View {
                 }
                 Text("Ingredients").font(.title2).accessibilityAddTraits(.isHeader)
                 ForEach(shopLines(recipeCopies(memory), catalogueNames, catalogueCategories), id: \.key) { line in
-                    Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
-                        .frame(minHeight: 44, alignment: .leading)
+                    // C.16: tick a line off; ticking it on plays the completion tap when haptics are on
+                    let checked = ticks.isChecked(line.key)
+                    Button {
+                        ticks.toggle(line.key, player: haptics)
+                    } label: {
+                        HStack(spacing: 8) {
+                            Image(systemName: checked ? "checkmark.circle.fill" : "circle")
+                                .accessibilityHidden(true)
+                            Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
+                                .strikethrough(checked)
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityValue(shoppingTickValue(checked: checked))
+                    .accessibilityHint(shoppingTickHint(checked: checked))
+                    .accessibilityAddTraits(checked ? .isSelected : [])
                 }
                 Text("Recipes").font(.title2).accessibilityAddTraits(.isHeader)
                 ForEach(recipeCopies(memory), id: \.id) { recipe in
@@ -102,16 +121,36 @@ struct PhoneView: View {
                         if !line.isEmpty {
                             Text(line)
                                 .font(.footnote)
+                                .foregroundStyle(IngrePalette.accent)
                                 .accessibilityIdentifier("allergen-badge")
                         }
                     }
                     if badgesOn, let usda = usdaNutrition, !recipe.lines.isEmpty {
                         VStack(alignment: .leading, spacing: 2) {
                             ForEach(nutritionBadgeLines(sumNutrition(copy: recipe, catalogue: catalogueIngredients, table: usda.per100g), names: catalogueNames), id: \.self) { line in
-                                Text(line).font(.footnote)
+                                Text(line).font(.footnote).foregroundStyle(IngrePalette.textSecondary)
                             }
                         }
                         .accessibilityIdentifier("nutrition-badge")
+                    }
+                    if badgesOn, !recipe.lines.isEmpty {
+                        // C.18: estimated diet badges, worked out from the ingredients
+                        let diets = recipeDietBadges(
+                            ingredientIds: recipe.lines.filter { $0.quantity > 0 }.map(\.ingredientId),
+                            names: Dictionary(recipe.lines.map { ($0.ingredientId, $0.name) }, uniquingKeysWith: { first, _ in first }),
+                            catalogue: catalogueIngredients
+                        )
+                        let dietLine = dietBadgeLine(diets)
+                        if !dietLine.isEmpty {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(dietLine)
+                                Text(dietBadgeDisclaimer)
+                            }
+                            .font(.footnote)
+                            .accessibilityElement(children: .combine)
+                            .accessibilityLabel("\(dietLine). \(dietBadgeDisclaimer)")
+                            .accessibilityIdentifier("diet-badge")
+                        }
                     }
                     if cookMode {
                         Button("Cook \(recipe.name)") { cooking = recipe }
@@ -175,7 +214,7 @@ struct PhoneView: View {
                 ForEach(extras, id: \.self) { Text($0).frame(minHeight: 44) }
                 if appearanceOverride {
                     Text("Appearance").font(.title2).accessibilityAddTraits(.isHeader)
-                    Picker("Appearance", selection: $appearance) {
+                    Picker("Appearance", selection: appearanceSelection) {
                         ForEach(AppearanceChoice.allCases, id: \.self) { Text($0.label).tag($0) }
                     }
                     .pickerStyle(.segmented)
@@ -187,7 +226,7 @@ struct PhoneView: View {
             }
             .padding(16)
         }
-        .preferredColorScheme(schemeOverride(for: appearance))
+        .ingrePageColours()
         .onAppear {
             open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
             // C.8: restore the saved list and extras
@@ -208,6 +247,8 @@ struct PhoneView: View {
                 recipeNames: recipes.map(\.name),
                 ingredientCount: shopLines(recipes, catalogueNames, catalogueCategories).count
             )
+            // C.16: forget ticks for lines that left the list
+            ticks.keepOnly(Set(shopLines(recipes, catalogueNames, catalogueCategories).map(\.key)))
         }
         .onChange(of: extras) {
             if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
@@ -230,6 +271,14 @@ struct PhoneView: View {
             opened.insert(id)
             currentRecipe = id
         }
+    }
+
+    /// C.15: reads the shared choice and saves a new one for the next launch
+    private var appearanceSelection: Binding<AppearanceChoice> {
+        Binding(
+            get: { appearanceModel?.choice ?? .initial },
+            set: { appearanceModel?.select($0) }
+        )
     }
 
     @ViewBuilder private var exploreBody: some View {
@@ -358,61 +407,149 @@ private let cookModeCompiledIn = true
 private let cookModeCompiledIn = false
 #endif
 
+/// D.9: the server flags kept from the last launch, read once. The refresh at launch keeps the
+/// server's new answer for the next launch, as the web uses it from the next page load.
+enum LaunchServerFlags {
+    static let kept = cachedServerFlags()
+}
+
 @main
 struct IngreApp: App {
+    /// D.9: each feature is on when its own check says so, or when the server flags kept from the
+    /// last launch list it, unless its own launch argument is given (then that argument decides).
     /// C.10: off by default; `-IngreExpiryAlerts YES` (UI tests) or the INGRE_EXPIRY_ALERTS condition turns it on
-    private let expiryAlerts = expiryNotificationsEnabled(
+    private let expiryAlerts = featureEnabled(
+        "-IngreExpiryAlerts",
+        localEnabled: expiryNotificationsEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: expiryAlertsCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: expiryAlertsCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
 
     /// C.8: off by default; `-IngreLocalStore YES` (UI tests) or the INGRE_LOCAL_STORE condition turns it on
-    private let localStore = localStoreEnabled(
+    private let localStore = featureEnabled(
+        "-IngreLocalStore",
+        localEnabled: localStoreEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: localStoreCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: localStoreCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
     /// C.7: off by default; `-IngreBarcode YES` (UI tests) or the INGRE_BARCODE condition turns it on
-    private let barcode = barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn)
+    private let barcode = featureEnabled(
+        "-IngreBarcode",
+        localEnabled: barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
 
     /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
-    private let ocr = ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn)
-    /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
-    private let cookTimer = cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn)
-    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
-    private let shareImport = shareImportEnabled(
+    private let ocr = featureEnabled(
+        "-IngreOCR",
+        localEnabled: ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: shareImportCompiledIn
+        serverFlags: LaunchServerFlags.kept
+    )
+    /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
+    private let cookTimer = featureEnabled(
+        "-IngreCookTimer",
+        localEnabled: cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
+    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
+    private let shareImport = featureEnabled(
+        "-IngreShareImport",
+        localEnabled: shareImportEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: shareImportCompiledIn
+        ),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
     )
 
     /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
-    private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
+    private let siri = featureEnabled(
+        "-IngreSiri",
+        localEnabled: siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
-    private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
+    private let cookMode = featureEnabled(
+        "-IngreCookMode",
+        localEnabled: cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.20: off by default; `-IngreHandoff YES` or the INGRE_HANDOFF condition turns it on
-    private let handoffOn = handoffEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: handoffCompiledIn)
+    private let handoffOn = featureEnabled(
+        "-IngreHandoff",
+        localEnabled: handoffEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: handoffCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.19: off by default; `-IngreOnboarding YES` or the INGRE_ONBOARDING condition turns it on
     @State private var showOnboarding = shouldShowOnboarding(
-        enabled: onboardingEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: onboardingCompiledIn),
+        enabled: featureEnabled(
+            "-IngreOnboarding",
+            localEnabled: onboardingEnabled(
+                arguments: ProcessInfo.processInfo.arguments,
+                compiledIn: onboardingCompiledIn
+            ),
+            arguments: ProcessInfo.processInfo.arguments,
+            serverFlags: LaunchServerFlags.kept
+        ),
         seen: onboardingSeen(at: onboardingFile),
         always: onboardingAlways(arguments: ProcessInfo.processInfo.arguments)
     )
     /// C.18: off by default; `-IngreBadges YES` or the INGRE_BADGES condition turns it on
-    private let badgesOn = badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn)
+    private let badgesOn = featureEnabled(
+        "-IngreBadges",
+        localEnabled: badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
 
     /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
-    private let splitView = splitViewEnabled(
+    private let splitView = featureEnabled(
+        "-IngreSplitView",
+        localEnabled: splitViewEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: splitViewCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: splitViewCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
     /// C.15: off by default; `-IngreAppearance YES` or the INGRE_APPEARANCE condition turns it on
-    private let appearanceOverride = appearanceOverrideEnabled(
+    private let appearanceOverride = featureEnabled(
+        "-IngreAppearance",
+        localEnabled: appearanceOverrideEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: appearanceCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: appearanceCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
+    /// C.15: the saved appearance override (System, Light or Dark), read once at launch
+    @State private var appearanceModel = AppearanceModel()
     /// C.16: off by default; `-IngreHaptics YES` or the INGRE_HAPTICS condition turns it on
-    private let hapticsOn = hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn)
+    private let hapticsOn = featureEnabled(
+        "-IngreHaptics",
+        localEnabled: hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.17: off by default; `-IngrePlanner YES` or the INGRE_PLANNER condition turns it on
-    private let plannerOn = plannerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: plannerCompiledIn)
+    private let plannerOn = featureEnabled(
+        "-IngrePlanner",
+        localEnabled: plannerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: plannerCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
 
     var body: some Scene {
         WindowGroup {
@@ -426,7 +563,12 @@ struct IngreApp: App {
                     RootView(splitView: splitView, cookMode: cookMode, siri: siri, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn, handoffOn: handoffOn)
                 }
             }
-            .tint(Color("AppPrimary"))
+            .tint(IngrePalette.primary)
+            .environment(\.appearanceModel, appearanceModel)
+            .preferredColorScheme(schemeOverride(for: appearanceModel.choice))
+            // D.9: ask the server for its flags in the background and keep them for the next launch.
+            // Launch never waits for this; offline or a bad answer keeps the last list.
+            .task { await FeatureFlagsClient().refresh() }
         }
     }
 }

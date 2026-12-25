@@ -273,7 +273,17 @@
     "savedCount_other": "{{count}} saved recipes",
     "savedNone": "No saved recipes yet. Open a recipe in Explore and tap its heart.",
     "savedOpen": "Open saved recipes in Explore",
-    "savedLogin": "Saved recipes show here once you log in."
+    "savedLogin": "Saved recipes show here once you log in.",
+    "delete": {
+      "heading": "Delete account",
+      "hint": "Deleting your account removes your account and the data saved in it from our servers. This cannot be undone.",
+      "start": "Delete account",
+      "confirmQuestion": "Are you sure? Your account and its saved data will be deleted.",
+      "confirm": "Yes, delete my account",
+      "cancel": "Cancel",
+      "deleting": "Deleting your account…",
+      "failed": "Your account could not be deleted. Please try again."
+    }
   },
   "language": {
     "title": "Language",
@@ -779,7 +789,7 @@
     "nameOf": "Name of ingredient {{n}}",
     "remove": "Remove ingredient {{n}}",
     "addIngredient": "Add an ingredient",
-    "stepsTitle": "Steps on the page (for checking, not saved)",
+    "stepsTitle": "Steps on the page (saved with the recipe)",
     "source": "Open the page it came from",
     "save": "Save recipe",
     "saving": "Saving…",
@@ -805,5 +815,9 @@
     "failed_one": "1 change could not sync — it is still waiting",
     "failed_other": "{{count}} changes could not sync — they are still waiting",
     "syncNow": "Sync now"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "link": "Privacy policy"
   }
 }

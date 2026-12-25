@@ -42,4 +42,32 @@ describe('Feature: System-aware theming (A.10)', () => {
     act(() => result.current.setTheme('light'))
     expect(readAppearance()).toEqual({ theme: 'light', textSize: 150 })
   })
+
+  it('Scenario: the stored appearance, text size included, is read back', () => {
+    localStorage.setItem(
+      APPEARANCE_KEY,
+      JSON.stringify({ theme: 'dark', textSize: 150 })
+    )
+    expect(renderHook(() => useTheme()).result.current.appearance).toEqual({
+      theme: 'dark',
+      textSize: 150
+    })
+  })
+
+  it('Scenario: saving an appearance stores and applies the theme and text size together', () => {
+    const { result } = renderHook(() => useTheme())
+    act(() => result.current.saveAppearance({ theme: 'dark', textSize: 125 }))
+    expect(result.current.theme).toBe('dark')
+    expect(result.current.appearance).toEqual({ theme: 'dark', textSize: 125 })
+    expect(document.documentElement.dataset['theme']).toBe('dark')
+    expect(document.documentElement.style.fontSize).toBe('20px')
+    expect(readAppearance()).toEqual({ theme: 'dark', textSize: 125 })
+    act(() => result.current.saveAppearance({ theme: 'system', textSize: 100 }))
+    expect(result.current.appearance).toEqual({
+      theme: 'system',
+      textSize: 100
+    })
+    expect(document.documentElement.hasAttribute('data-theme')).toBe(false)
+    expect(document.documentElement.style.fontSize).toBe('')
+  })
 })

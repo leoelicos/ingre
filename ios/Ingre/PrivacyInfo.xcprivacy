@@ -8,7 +8,9 @@
 	  and sent App Store transactions was removed (D.13). The list widget (C.4)
 	  shares a list snapshot through the App Group's UserDefaults (reason 1C8F.1). Expiry reminders (C.10)
 	  keep their items in the app's UserDefaults (reason CA92.1). Siri and Shortcuts items (C.9)
-	  wait in the app's UserDefaults (reason CA92.1). Shared recipe import (C.5) keeps its queue in the app's UserDefaults too.
+	  wait in the app's UserDefaults (reason CA92.1). Shared recipe import (C.5) keeps its queue in the App Group's UserDefaults, where the Safari Share Extension adds shared links (reason 1C8F.1). Server feature flags (D.9)
+	  keep the last list the server sent in the app's UserDefaults (reason CA92.1). The appearance override (C.15)
+	  is saved in the app's UserDefaults as well.
 	  Update this file whenever that changes (see docs/MOBILE.md).
 	-->
 	<key>NSPrivacyTracking</key>
@@ -21,7 +23,9 @@
 	<array>
 		<!-- C.4: the list snapshot is shared with the list widget through the App Group's UserDefaults -->
 		<!-- C.10: expiry items are kept in the app's UserDefaults -->
-		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults; C.5: so does the queue of shared recipe URLs -->
+		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults; C.5: the queue of shared recipe URLs is in the App Group's UserDefaults -->
+		<!-- D.9: the last server feature flags are kept in the app's UserDefaults -->
+		<!-- C.15: the appearance override (System, Light or Dark) is saved in the app's UserDefaults -->
 		<dict>
 			<key>NSPrivacyAccessedAPIType</key>
 			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>

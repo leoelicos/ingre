@@ -2,7 +2,7 @@
  * Draft privacy policy adapted from the Basecamp open-source policies (CC BY 4.0). It must carry
  * the required attribution, use the temporary placeholders for entity, support email and effective
  * date, keep bracketed placeholders for other owner details the repository does not have, and stay true to the code: no self-service account deletion or account data export exists,
- * analytics sending is opt-in, and the draft is not linked from the app until the owner approves it.
+ * analytics sending is opt-in; since D.17 the draft is shown on the public /privacy page.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'fs'
 import { join } from 'path'
@@ -89,14 +89,17 @@ describe('docs/PRIVACY_POLICY.md (draft privacy policy)', () => {
     )
   })
 
-  it('says there is no self-service account deletion or account data export, matching the code', () => {
+  it('describes self-service account deletion and account data export as the code has them', () => {
     const code = sources(['server/src', 'client/src'])
     const hasDeletion = /deleteAccount|deleteMyAccount|deleteUser\b/.test(code)
     const hasExport = /exportAccount|exportMyData|accountExport/i.test(code)
-    expect(hasDeletion).toBe(false)
+    expect(hasDeletion).toBe(true)
     expect(hasExport).toBe(false)
+    expect(POLICY).toContain(
+      'You can delete your account yourself with "Delete account" on the Profile page'
+    )
     expect(POLICY).toMatch(
-      /does \*\*not\*\* currently have a self-service "delete my account" or "download all my data" button/
+      /does \*\*not\*\* currently have a self-service "download all my data" button/
     )
   })
 
@@ -108,12 +111,12 @@ describe('docs/PRIVACY_POLICY.md (draft privacy policy)', () => {
     )
   })
 
-  it('says the draft is not linked from the app', () => {
+  it('records that the draft is shown on the public /privacy page', () => {
     const linked = sourceFiles(join(ROOT, 'client', 'src')).some((file) =>
       /PRIVACY_POLICY/i.test(readFileSync(file, 'utf8'))
     )
-    expect(linked).toBe(false)
+    expect(linked).toBe(true)
     const record = readFileSync(join(ROOT, 'docs', 'PRIVACY.md'), 'utf8')
-    expect(record).toContain('Privacy policy link in the app: none')
+    expect(record).toContain('Privacy policy link in the app: present')
   })
 })

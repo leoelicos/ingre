@@ -13,7 +13,7 @@ struct OnboardingView: View {
         VStack(alignment: .leading, spacing: 16) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    Text(state.progress).font(.footnote)
+                    Text(state.progress).font(.footnote).foregroundStyle(IngrePalette.textSecondary)
                     Text(state.step.title)
                         .font(.title)
                         .fixedSize(horizontal: false, vertical: true)
@@ -35,6 +35,7 @@ struct OnboardingView: View {
             }
         }
         .padding(24)
+        .ingrePageColours()
     }
 
     private func finishIfDone() {

@@ -159,7 +159,7 @@ describe('Import a recipe (A.4)', () => {
     expect(seen[0]).toMatchObject({
       name: 'Dahl',
       portions: 4,
-      instructions: URL_A,
+      instructions: `1. Fry the onion.\n2. Simmer for 20 minutes.\n\nSource: ${URL_A}`,
       libraryId: null,
       ingredients: [
         { name: 'red lentils', quantity: 200, measure: 'g' },
