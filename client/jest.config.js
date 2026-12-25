@@ -15,6 +15,8 @@ module.exports = {
     '<rootDir>/src/**/*.{spec,test}.{js,jsx,ts,tsx}'
   ],
   transform: {
+    /* D.17: the privacy policy Markdown, imported as text (Vite ?raw) */
+    '^.+\\.md$': '<rootDir>/src/test/rawMarkdown.js',
     '^.+\\.(ts|tsx)$': [
       'ts-jest',
       {
@@ -30,6 +32,8 @@ module.exports = {
     ]
   },
   moduleNameMapper: {
+    /* D.17: Vite ?raw imports resolve to the Markdown file, read as text by the transform */
+    '^(.*\\.md)\\?raw$': '$1',
     '\\.(css|scss|sass)$': '<rootDir>/src/test/styleMock.js',
     '^react-router/dom$':
       '<rootDir>/node_modules/react-router/dist/development/dom-export.js',
