@@ -25,6 +25,9 @@ targets:
       - sdk: WidgetKit.framework
       - target: IngreWidgets
         embed: true
+      # C.5: Safari Share Extension
+      - target: IngreShareExtension
+        embed: true
     entitlements:
       path: Ingre/Ingre.entitlements
 
@@ -66,6 +69,35 @@ targets:
       TARGETED_DEVICE_FAMILY: "1"
       GENERATE_INFOPLIST_FILE: YES
       PRODUCT_BUNDLE_IDENTIFIER: com.leoelicos.ingre.widgets
+      SKIP_INSTALL: YES
+
+  # C.5: Safari Share Extension, hands a shared web URL to the app through the App Group
+  IngreShareExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - IngreShareExtension
+    dependencies:
+      - package: IngreCore
+      - sdk: SwiftUI.framework
+    entitlements:
+      path: IngreShareExtension/IngreShareExtension.entitlements
+    info:
+      path: IngreShareExtension/Info.plist
+      properties:
+        CFBundleDisplayName: INGRE
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+              NSExtensionActivationSupportsText: true
+    settings:
+      SWIFT_VERSION: "6.0"
+      TARGETED_DEVICE_FAMILY: "1,2"
+      GENERATE_INFOPLIST_FILE: YES
+      PRODUCT_BUNDLE_IDENTIFIER: com.leoelicos.ingre.ShareExtension
       SKIP_INSTALL: YES
 
   IngreUITests:
