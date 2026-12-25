@@ -1,7 +1,7 @@
 /*
  * Draft privacy policy adapted from the Basecamp open-source policies (CC BY 4.0). It must carry
- * the required attribution, keep bracketed placeholders for owner details the repository does not
- * have, and stay true to the code: no self-service account deletion or account data export exists,
+ * the required attribution, use the temporary placeholders for entity, support email and effective
+ * date, keep bracketed placeholders for other owner details the repository does not have, and stay true to the code: no self-service account deletion or account data export exists,
  * analytics sending is opt-in, and the draft is not linked from the app until the owner approves it.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'fs'
@@ -55,10 +55,32 @@ describe('docs/PRIVACY_POLICY.md (draft privacy policy)', () => {
     }
   })
 
-  it('keeps placeholders for owner details that are not in the repository', () => {
-    expect(POLICY).toContain('[ENTITY_NAME]')
-    expect(POLICY).toContain('[SUPPORT_EMAIL]')
-    expect(POLICY).toContain('[EFFECTIVE_DATE]')
+  it('uses the temporary placeholders for entity, support email and effective date', () => {
+    expect(POLICY).toContain('ingré is operated by Ingre Entity.')
+    expect(POLICY).toContain('*Last updated: 2030*')
+    expect(
+      POLICY.match(
+        /contact us at info@ingre\.com|get in touch at info@ingre\.com/g
+      )
+    ).toHaveLength(2)
+    for (const token of [
+      '[ENTITY_NAME]',
+      '[SUPPORT_EMAIL]',
+      '[EFFECTIVE_DATE]'
+    ]) {
+      expect(POLICY).not.toContain(token)
+    }
+  })
+
+  it('says the entity, support email and effective date are temporary placeholders', () => {
+    expect(POLICY).toMatch(/temporary placeholders for now/)
+    expect(POLICY).toMatch(
+      /not final and must be confirmed or replaced before launch/
+    )
+  })
+
+  it('keeps bracketed placeholders for owner details that are not in the repository', () => {
+    expect(POLICY).toContain('[OWNER:')
   })
 
   it('does not carry over Basecamp-specific details', () => {

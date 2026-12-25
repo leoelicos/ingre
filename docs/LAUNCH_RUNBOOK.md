@@ -418,9 +418,11 @@ Checklist:
       Basecamp open-source policies (CC BY 4.0), is in `docs/PRIVACY_POLICY.md`. It is not
       approved and not linked from the app. Both stores ask for a privacy policy URL, so before
       launch the owner needs to review the draft (ideally with legal advice), fill in its
-      bracketed placeholders (`[ENTITY_NAME]`, `[SUPPORT_EMAIL]`, `[EFFECTIVE_DATE]`, hosting
-      regions, backup and retention periods, children's minimum age, privacy regulator, and what
-      Vercel Web Analytics records), and decide where it is published and linked.
+      remaining bracketed placeholders (hosting regions, backup and retention periods,
+      children's minimum age, privacy regulator, and what Vercel Web Analytics records),
+      confirm or replace the temporary placeholders filled in for now (entity "Ingre Entity",
+      support email "info@ingre.com", effective date "2030"), and decide where it is published
+      and linked.
 - [ ] **Build numbers.** Raise `versionCode` and `CURRENT_PROJECT_VERSION` for every upload.
 
 ## 6. Rollback

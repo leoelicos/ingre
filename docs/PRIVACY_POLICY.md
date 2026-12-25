@@ -1,12 +1,12 @@
 # ingré privacy policy (draft)
 
-> **Draft for review. Not yet approved or published.** This draft was adapted from the [Basecamp open-source policies](https://github.com/basecamp/policies) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It describes what ingré does on `main` as of 25 December 2026. Words in square brackets, such as `[SUPPORT_EMAIL]`, are details the repository does not contain and the owner must fill in. It needs human (ideally legal) review before it is published or given to the App Store or Google Play.
+> **Draft for review. Not yet approved or published.** This draft was adapted from the [Basecamp open-source policies](https://github.com/basecamp/policies) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It describes what ingré does on `main` as of 25 December 2026. The entity name, support email and effective date are filled in with temporary placeholders for now ("Ingre Entity", "info@ingre.com" and "2030"); they are not final and must be confirmed or replaced before launch. Other words in square brackets, such as `[OWNER: ...]`, are details the repository does not contain and the owner must fill in. It needs human (ideally legal) review before it is published or given to the App Store or Google Play.
 
-*Last updated: [EFFECTIVE_DATE]*
+*Last updated: 2030*
 
 The privacy of your data — and it is your data, not ours! — is a big deal to us. In this policy, we lay out: what data we collect and why; how your data is handled; and your rights with respect to your data. We never sell your data: never have, never will.
 
-ingré is a free recipe and shopping-list app for home cooks. It runs as a web app at [https://ingre.vercel.app](https://ingre.vercel.app) and as iOS and Android apps. ingré is operated by [ENTITY_NAME]. This policy applies to all of these apps and to the ingré server behind them.
+ingré is a free recipe and shopping-list app for home cooks. It runs as a web app at [https://ingre.vercel.app](https://ingre.vercel.app) and as iOS and Android apps. ingré is operated by Ingre Entity. This policy applies to all of these apps and to the ingré server behind them.
 
 This policy is split into sections:
 
@@ -109,7 +109,7 @@ We aim to apply the same data rights to everyone, wherever you live. Some of the
 * **Right to Complain.** You have the right to complain to the appropriate privacy regulator. [OWNER: name the regulator(s), for example the OAIC in Australia, if applicable.]
 * **Right to Non-Discrimination.** We will not treat you differently because you exercised your privacy rights.
 
-**How to use these rights today.** You can see and change much of your content in the app, and delete individual recipes, list items, pantry items, meal plan entries and household items. ingré does **not** currently have a self-service "delete my account" or "download all my data" button. To ask for access, a copy, correction or deletion of your account and its data, contact us at [SUPPORT_EMAIL]. We may need to verify your identity before responding.
+**How to use these rights today.** You can see and change much of your content in the app, and delete individual recipes, list items, pantry items, meal plan entries and household items. ingré does **not** currently have a self-service "delete my account" or "download all my data" button. To ask for access, a copy, correction or deletion of your account and its data, contact us at info@ingre.com. We may need to verify your identity before responding.
 
 ## How we secure your data
 
@@ -135,7 +135,7 @@ ingré's web app is hosted by Vercel, its server by Render, and its database by 
 
 We may update this policy as needed to reflect new practices or legal requirements. When we make a significant change, we will refresh the date at the top of this page.
 
-Have any questions, comments, or concerns about this privacy policy, your data, or your rights? Please get in touch at [SUPPORT_EMAIL].
+Have any questions, comments, or concerns about this privacy policy, your data, or your rights? Please get in touch at info@ingre.com.
 
 ---
 

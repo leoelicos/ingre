@@ -1,6 +1,6 @@
 # Privacy and trust messaging (D.17)
 
-**This file is not a privacy policy and not legal text.** It is a record of where privacy and trust messaging stands for D.17. A privacy policy is legal text and the owner's to write or approve. A draft, adapted from the Basecamp open-source policies (CC BY 4.0), is in [`docs/PRIVACY_POLICY.md`](PRIVACY_POLICY.md); it is not approved, still has bracketed placeholders for owner details, and is not linked from the app.
+**This file is not a privacy policy and not legal text.** It is a record of where privacy and trust messaging stands for D.17. A privacy policy is legal text and the owner's to write or approve. A draft, adapted from the Basecamp open-source policies (CC BY 4.0), is in [`docs/PRIVACY_POLICY.md`](PRIVACY_POLICY.md); it is not approved, still has bracketed placeholders for owner details plus temporary placeholders for the entity, support email and effective date, and is not linked from the app.
 
 - Human review: not done
 - Privacy policy link in the app: none
