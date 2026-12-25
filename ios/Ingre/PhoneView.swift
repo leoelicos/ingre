@@ -55,6 +55,8 @@ struct PhoneView: View {
     @State private var opened: Set<String> = []
     @State private var extra = ""
     @State private var extras: [String] = []
+    /// C.16: shopping-list lines ticked off in this session
+    @State private var ticks = ShoppingTicks()
 
     var body: some View {
         ScrollView {
@@ -76,8 +78,24 @@ struct PhoneView: View {
                 }
                 Text("Ingredients").font(.title2).accessibilityAddTraits(.isHeader)
                 ForEach(shopLines(recipeCopies(memory), catalogueNames, catalogueCategories), id: \.key) { line in
-                    Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
-                        .frame(minHeight: 44, alignment: .leading)
+                    // C.16: tick a line off; ticking it on plays the completion tap when haptics are on
+                    let checked = ticks.isChecked(line.key)
+                    Button {
+                        ticks.toggle(line.key, player: haptics)
+                    } label: {
+                        HStack(spacing: 8) {
+                            Image(systemName: checked ? "checkmark.circle.fill" : "circle")
+                                .accessibilityHidden(true)
+                            Text("\(capitaliseFirst(line.name)) \(formatQuantity(line.quantity, line.measure))")
+                                .strikethrough(checked)
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityValue(shoppingTickValue(checked: checked))
+                    .accessibilityHint(shoppingTickHint(checked: checked))
+                    .accessibilityAddTraits(checked ? .isSelected : [])
                 }
                 Text("Recipes").font(.title2).accessibilityAddTraits(.isHeader)
                 ForEach(recipeCopies(memory), id: \.id) { recipe in
@@ -208,6 +226,8 @@ struct PhoneView: View {
                 recipeNames: recipes.map(\.name),
                 ingredientCount: shopLines(recipes, catalogueNames, catalogueCategories).count
             )
+            // C.16: forget ticks for lines that left the list
+            ticks.keepOnly(Set(shopLines(recipes, catalogueNames, catalogueCategories).map(\.key)))
         }
         .onChange(of: extras) {
             if localStore { LocalStore.save(LocalSnapshot(memory: memory, extras: extras)) }
