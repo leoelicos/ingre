@@ -19,7 +19,7 @@ struct PhoneView: View {
     /// C.20: Handoff for the open recipe, only with the `-IngreHandoff YES` flag
     var handoffOn = false
     @State private var currentRecipe: String?
-    /// C.18: allergen badges on picked recipes, only with the `-IngreBadges YES` flag
+    /// C.18: allergen, nutrition and diet badges on picked recipes, only with the `-IngreBadges YES` flag
     var badgesOn = false
     /// C.10: local expiry reminders, only with the `expiryalerts` flag
     var expiryAlerts = false
@@ -132,6 +132,25 @@ struct PhoneView: View {
                             }
                         }
                         .accessibilityIdentifier("nutrition-badge")
+                    }
+                    if badgesOn, !recipe.lines.isEmpty {
+                        // C.18: estimated diet badges, worked out from the ingredients
+                        let diets = recipeDietBadges(
+                            ingredientIds: recipe.lines.filter { $0.quantity > 0 }.map(\.ingredientId),
+                            names: Dictionary(recipe.lines.map { ($0.ingredientId, $0.name) }, uniquingKeysWith: { first, _ in first }),
+                            catalogue: catalogueIngredients
+                        )
+                        let dietLine = dietBadgeLine(diets)
+                        if !dietLine.isEmpty {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(dietLine)
+                                Text(dietBadgeDisclaimer)
+                            }
+                            .font(.footnote)
+                            .accessibilityElement(children: .combine)
+                            .accessibilityLabel("\(dietLine). \(dietBadgeDisclaimer)")
+                            .accessibilityIdentifier("diet-badge")
+                        }
                     }
                     if cookMode {
                         Button("Cook \(recipe.name)") { cooking = recipe }
