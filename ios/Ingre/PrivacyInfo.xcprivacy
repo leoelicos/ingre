@@ -8,7 +8,7 @@
 	  and sent App Store transactions was removed (D.13). The list widget (C.4)
 	  shares a list snapshot through the App Group's UserDefaults (reason 1C8F.1). Expiry reminders (C.10)
 	  keep their items in the app's UserDefaults (reason CA92.1). Siri and Shortcuts items (C.9)
-	  wait in the app's UserDefaults (reason CA92.1). Shared recipe import (C.5) keeps its queue in the app's UserDefaults too.
+	  wait in the app's UserDefaults (reason CA92.1). Shared recipe import (C.5) keeps its queue in the App Group's UserDefaults, where the Safari Share Extension adds shared links (reason 1C8F.1).
 	  Update this file whenever that changes (see docs/MOBILE.md).
 	-->
 	<key>NSPrivacyTracking</key>

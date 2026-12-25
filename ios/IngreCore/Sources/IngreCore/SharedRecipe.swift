@@ -16,6 +16,10 @@ public func sharedRecipeURL(from payload: String) -> String? {
     return nil
 }
 
+/// C.5: the most shared recipe URLs kept waiting at once. When a new URL arrives and the queue is
+/// full, the oldest waiting URL is dropped so the queue cannot grow without bound.
+public let sharedRecipeQueueLimit = 20
+
 /// Recipe URLs waiting to be imported, in the order they were shared.
 public struct SharedRecipeQueue: Codable, Equatable, Sendable {
     public private(set) var urls: [String]
@@ -27,21 +31,43 @@ public struct SharedRecipeQueue: Codable, Equatable, Sendable {
                 seen.append(clean)
             }
         }
+        // Keep the newest entries when a stored queue is over the limit.
+        if seen.count > sharedRecipeQueueLimit {
+            seen.removeFirst(seen.count - sharedRecipeQueueLimit)
+        }
         self.urls = seen
     }
 
     public var isEmpty: Bool { urls.isEmpty }
 
     /// Adds the web URL found in the payload, unless it is already queued. Returns the URL, or nil if none.
+    /// A new URL added to a full queue drops the oldest waiting URL.
     @discardableResult
     public mutating func enqueue(payload: String) -> String? {
         guard let url = sharedRecipeURL(from: payload) else { return nil }
-        if !urls.contains(url) { urls.append(url) }
+        if !urls.contains(url) {
+            urls.append(url)
+            if urls.count > sharedRecipeQueueLimit {
+                urls.removeFirst(urls.count - sharedRecipeQueueLimit)
+            }
+        }
         return url
     }
 
     public mutating func remove(_ url: String) {
         urls.removeAll { $0 == url }
+    }
+
+    /// Removes and returns the oldest waiting URL, or nil when nothing is waiting.
+    @discardableResult
+    public mutating func dequeue() -> String? {
+        guard !urls.isEmpty else { return nil }
+        return urls.removeFirst()
+    }
+
+    /// Removes every waiting URL.
+    public mutating func clear() {
+        urls.removeAll()
     }
 
     private enum CodingKeys: String, CodingKey { case urls }
@@ -58,6 +84,82 @@ public struct SharedRecipeQueue: Codable, Equatable, Sendable {
             return SharedRecipeQueue()
         }
         return queue
+    }
+}
+
+/// C.5: the App Group shared by the app, the list widget and the Safari Share Extension.
+public let sharedRecipeAppGroup = "group.com.leoelicos.ingre"
+
+/// C.5: the App Group UserDefaults key holding the encoded queue of shared recipe URLs.
+public let sharedRecipeQueueKey = "sharedRecipeQueue"
+
+/// C.5: the queue of shared recipe URLs in the App Group's UserDefaults.
+/// The Share Extension enqueues URLs here; the app reads, removes and clears them.
+/// Every change re-reads the stored queue first, so a URL the extension added is not overwritten.
+public struct SharedRecipeAppGroupStore {
+    private let defaults: UserDefaults
+
+    /// Uses the given defaults, for example `UserDefaults(suiteName: sharedRecipeAppGroup)`.
+    public init(defaults: UserDefaults) {
+        self.defaults = defaults
+    }
+
+    /// Opens the App Group (or another suite). Nil when the suite cannot be opened.
+    public init?(suiteName: String = sharedRecipeAppGroup) {
+        guard let defaults = UserDefaults(suiteName: suiteName) else { return nil }
+        self.defaults = defaults
+    }
+
+    public func load() -> SharedRecipeQueue {
+        SharedRecipeQueue.decode(defaults.data(forKey: sharedRecipeQueueKey))
+    }
+
+    public func save(_ queue: SharedRecipeQueue) {
+        guard let data = try? JSONEncoder().encode(queue) else { return }
+        defaults.set(data, forKey: sharedRecipeQueueKey)
+    }
+
+    /// Adds the web URL found in the payload to the stored queue. Returns the URL, or nil if none.
+    @discardableResult
+    public func enqueue(payload: String) -> String? {
+        var queue = load()
+        guard let url = queue.enqueue(payload: payload) else { return nil }
+        save(queue)
+        return url
+    }
+
+    /// Removes and returns the oldest waiting URL, or nil when nothing is waiting.
+    public func dequeue() -> String? {
+        var queue = load()
+        guard let url = queue.dequeue() else { return nil }
+        save(queue)
+        return url
+    }
+
+    /// Removes one waiting URL.
+    public func remove(_ url: String) {
+        var queue = load()
+        queue.remove(url)
+        save(queue)
+    }
+
+    /// Removes every waiting URL.
+    public func clear() {
+        defaults.removeObject(forKey: sharedRecipeQueueKey)
+    }
+
+    /// Moves URLs queued before the App Group was used (the app's own UserDefaults) into the shared
+    /// queue, keeping their order ahead of anything already shared, then forgets the old copy.
+    /// Returns the merged queue.
+    @discardableResult
+    public func adoptLegacyQueue(from legacy: UserDefaults, key: String = sharedRecipeQueueKey) -> SharedRecipeQueue {
+        let old = SharedRecipeQueue.decode(legacy.data(forKey: key))
+        guard !old.isEmpty else { return load() }
+        var merged = old
+        for url in load().urls { merged.enqueue(payload: url) }
+        save(merged)
+        legacy.removeObject(forKey: key)
+        return merged
     }
 }
 
