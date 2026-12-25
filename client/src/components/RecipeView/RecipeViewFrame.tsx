@@ -19,7 +19,7 @@ const OPEN_BUTTON =
   'inline-flex min-h-12 items-center gap-2 self-start rounded-control border border-border bg-surface px-4 font-semibold text-text focus-visible:focus-ring'
 
 /**
- * An opened recipe's details, plus "Open full screen" and the catalogue story. The details
+ * An opened recipe's details, plus the full-screen opener and the catalogue story. The details
  * stay inline as before (Explore's "See recipe" still expands in place); the full-screen
  * view shows the same details, with the same actions, and the story.
  *
@@ -54,7 +54,7 @@ export const RecipeViewFrame: FC<{
         className={OPEN_BUTTON}
       >
         <span aria-hidden="true">⤢</span>
-        {t('recipeView.openFullScreen')}
+        {t('recipeView.openFullScreenLabel', { title })}
       </button>
       {!open && body}
       {open && (

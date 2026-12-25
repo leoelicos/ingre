@@ -335,7 +335,7 @@ export const DishDetailPage: FC = () => {
           className="inline-flex min-h-12 items-center gap-2 rounded-control border border-border bg-surface px-4 font-semibold text-text focus-visible:focus-ring"
         >
           <span aria-hidden="true">⤢</span>
-          {t('recipeView.openFullScreen')}
+          {t('recipeView.openFullScreenLabel', { title: dish.name })}
         </button>
       </div>
       <header className="flex flex-col gap-1">
