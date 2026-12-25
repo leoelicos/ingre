@@ -7,7 +7,8 @@ native iOS and Android apps still need before a store release.
 Every command, setting, file name, table and index below was checked against the code on
 `main` (`e076cc28`, 22 December 2026). Where this page says what production answered, that
 is a read-only check made on 22 December 2026 at about 6:45 PM Sydney time; check again on
-launch day.
+launch day. The migration status in [section 1](#1-neon-postgres-migrations-0004-to-0015)
+was updated on 25 December 2026.
 
 Rules for whoever runs this:
 
@@ -20,8 +21,10 @@ Rules for whoever runs this:
 ## 0. Order of operations
 
 1. Back up the production database ([section 1.1](#11-before-migrating-back-up)).
-2. Apply the pending migrations `0004` to `0015` and verify them with read-only queries
-   ([section 1](#1-neon-postgres-migrations-0004-to-0015)).
+2. Migrations `0004` to `0015` are already applied on production (done on 22 December
+   2026). Confirm with the read-only queries
+   ([section 1](#1-neon-postgres-migrations-0004-to-0015)), and apply any migration that
+   `main` adds later.
 3. Deploy the backend on Render and smoke-test it ([section 2](#2-render-backend-ingre-backend)).
 4. Deploy the frontend on Vercel, check the bundle budget and smoke-test it
    ([section 3](#3-vercel-frontend-ingre)).
@@ -33,7 +36,18 @@ The server refuses to start on a schema with pending migrations (`assertMigrated
 `server/src/postgres/db.ts` stops with `Pending migrations: ... (run npm run pg -- migrate)`),
 so step 2 comes before step 3 whenever `main` adds a migration.
 
+**Status (25 December 2026):** all 15 migrations, `0001_init.sql` to
+`0015_query_performance_indexes.sql`, are applied and verified on the production Neon
+Postgres database (project `wild-pine-16495350`, branch `main`). They were applied on
+22 December 2026, after the snapshot `backup-pre-0004-0015-20261222` was taken. No
+migration is pending, so the database no longer holds back any feature flag.
+
 ## 1. Neon Postgres migrations (`0004` to `0015`)
+
+**Done.** `0004` to `0015` were applied and verified on production Neon Postgres
+(`wild-pine-16495350`, branch `main`) on 22 December 2026, after the snapshot
+`backup-pre-0004-0015-20261222`. The steps below stay as the procedure for checking the
+database, and for any migration added later.
 
 Migrations are the `NNNN_name.sql` files in `server/migrations/`. The runner
 (`server/src/postgres/migrate.ts`) keeps the applied names in the `schema_migrations` table
@@ -345,7 +359,8 @@ Details of each flag are in [`docs/FEATURE_FLAGS.md`](FEATURE_FLAGS.md).
 `substitutions`, `photoscan`, `expiry`, `micro`, `optimistic`, `scaler`, `cards`,
 `export`, `cookwith`, `cookmode`, `nutrition`, `voicecommands`, `coldstart`.
 
-**Stage 2: after the Neon migrations.**
+**Stage 2: needs the Neon migrations (applied on 22 December 2026, so nothing is missing
+on the database side).**
 
 | Flag | Needs |
 | --- | --- |
@@ -372,8 +387,8 @@ Details of each flag are in [`docs/FEATURE_FLAGS.md`](FEATURE_FLAGS.md).
 **Not in a rollout.** `offlinesync` is not wired up (nothing reads it). `events` has no
 listener yet, so turning it on changes nothing visible.
 
-Suggested `FEATURE_FLAGS` value after stages 1 and 2, once `0006`, `0012` and `0013` are
-verified:
+Suggested `FEATURE_FLAGS` value after stages 1 and 2 (`0006`, `0012` and `0013` were
+applied and verified on 22 December 2026):
 
 ```text
 substitutions,photoscan,expiry,micro,optimistic,scaler,cards,export,cookwith,cookmode,nutrition,voicecommands,coldstart,planner,household,recipeimport

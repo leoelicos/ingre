@@ -3,6 +3,7 @@ import {
   blankDraft,
   fromImport,
   problemWith,
+  toInstructions,
   toRecipeInput,
   type EditableDraft
 } from '../draft'
@@ -60,7 +61,7 @@ describe('recipe import draft (A.4)', () => {
       )
   })
 
-  it('builds the saveRecipe input: source link, default picture, no named rows dropped', () => {
+  it('builds the saveRecipe input: steps and source link, default picture, no named rows dropped', () => {
     const draft: EditableDraft = {
       ...fromImport(imported),
       name: ' Dahl ',
@@ -91,9 +92,32 @@ describe('recipe import draft (A.4)', () => {
       ],
       picture_url: '',
       libraryId: null,
-      instructions: 'https://example.com/dahl',
+      instructions: '1. Fry.\n2. Simmer.\n\nSource: https://example.com/dahl',
       customisations: { added: [], removed: [], changed: [], portions: null }
     })
-    expect(toRecipeInput({ ...draft, sourceUrl: '' }).instructions).toBeNull()
+    expect(toRecipeInput({ ...draft, sourceUrl: '' }).instructions).toBe(
+      '1. Fry.\n2. Simmer.'
+    )
+    // No steps: the source link alone, as imported recipes were saved before.
+    expect(toRecipeInput({ ...draft, steps: [] }).instructions).toBe(
+      'https://example.com/dahl'
+    )
+    expect(
+      toRecipeInput({ ...draft, steps: [], sourceUrl: '' }).instructions
+    ).toBeNull()
+  })
+
+  it('writes steps as numbered lines, skipping blank ones, with the source last', () => {
+    expect(
+      toInstructions(
+        ['  Fry.  ', '', '   ', 'Simmer.'],
+        'https://example.com/d'
+      )
+    ).toBe('1. Fry.\n2. Simmer.\n\nSource: https://example.com/d')
+    expect(toInstructions(['Fry.'], '')).toBe('1. Fry.')
+    expect(toInstructions(['  '], 'https://example.com/d')).toBe(
+      'https://example.com/d'
+    )
+    expect(toInstructions([], '')).toBeNull()
   })
 })

@@ -90,7 +90,8 @@ struct ClosedRecipeChips: View {
     var body: some View {
         WrappingChipsLayout {
             ForEach(closedChips(names), id: \.name) { chip in
-                Text(chip.name).frame(minHeight: 44)
+                // C.15: chips use the secondary text colour asset
+                Text(chip.name).foregroundStyle(IngrePalette.textSecondary).frame(minHeight: 44)
             }
         }
         .accessibilityElement(children: .combine)
