@@ -1,6 +1,8 @@
-import { render, screen, fireEvent } from '@testing-library/react'
+import { render, screen, fireEvent, act } from '@testing-library/react'
 import AnalyticsConsent from '../AnalyticsConsent'
 import {
+  CONSENT_KEY,
+  DECLINED_KEY,
   hasAnalyticsConsent,
   setAnalyticsConsent
 } from '../../../utils/analytics/consent'
@@ -11,6 +13,8 @@ beforeEach(() => localStorage.clear())
 const flagOn = () =>
   localStorage.setItem(FLAGS_KEY, JSON.stringify(['analytics']))
 
+const banner = () => screen.queryByRole('region', { name: /anonymous usage/i })
+
 describe('AnalyticsConsent', () => {
   it('shows nothing while the analytics flag is off', () => {
     const { container } = render(<AnalyticsConsent />)
@@ -20,42 +24,69 @@ describe('AnalyticsConsent', () => {
   it('asks for opt-in when the flag is on and nothing was chosen', () => {
     flagOn()
     render(<AnalyticsConsent />)
-    const banner = screen.getByRole('region', { name: /anonymous usage/i })
-    expect(banner).toBeTruthy()
-    expect(banner.className).toContain('bg-surface')
-    expect(banner.className).toContain('text-text')
+    const prompt = screen.getByRole('region', { name: /anonymous usage/i })
+    expect(prompt.className).toContain('bg-surface')
+    expect(prompt.className).toContain('text-text')
     const share = screen.getByRole('button', { name: 'Share' })
     expect(share.className).toContain('min-h-[44px]')
     expect(share.className).toContain('focus-visible:focus-ring')
-    fireEvent.click(share)
-    expect(hasAnalyticsConsent()).toBe(true)
-    expect(screen.getByRole('button', { name: 'Stop sharing' })).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'No thanks' })).toBeTruthy()
   })
 
-  it('records a refusal', () => {
+  it('disappears after Share, and stays gone on a re-render', () => {
     flagOn()
-    render(<AnalyticsConsent />)
+    const { rerender } = render(<AnalyticsConsent />)
+    fireEvent.click(screen.getByRole('button', { name: 'Share' }))
+    expect(hasAnalyticsConsent()).toBe(true)
+    expect(banner()).toBeNull()
+    rerender(<AnalyticsConsent />)
+    expect(banner()).toBeNull()
+  })
+
+  it('disappears after No thanks, and stays gone on a re-render', () => {
+    flagOn()
+    const { rerender } = render(<AnalyticsConsent />)
     fireEvent.click(screen.getByRole('button', { name: 'No thanks' }))
     expect(hasAnalyticsConsent()).toBe(false)
-    expect(screen.queryByRole('button', { name: 'Share' })).toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: 'Change' }))
-    expect(screen.getByRole('button', { name: 'Share' })).toBeTruthy()
+    expect(localStorage.getItem(DECLINED_KEY)).toBe('true')
+    expect(banner()).toBeNull()
+    rerender(<AnalyticsConsent />)
+    expect(banner()).toBeNull()
   })
 
-  it('lets someone who opted in stop sharing', () => {
+  it('disappears when the choice is changed elsewhere, such as on Profile', () => {
     flagOn()
-    setAnalyticsConsent(true)
     render(<AnalyticsConsent />)
-    fireEvent.click(screen.getByRole('button', { name: 'Stop sharing' }))
-    expect(hasAnalyticsConsent()).toBe(false)
+    expect(banner()).not.toBeNull()
+    act(() => setAnalyticsConsent(true))
+    expect(banner()).toBeNull()
+  })
+
+  it('follows a change made in another tab', () => {
+    flagOn()
+    render(<AnalyticsConsent />)
+    localStorage.setItem(DECLINED_KEY, 'true')
+    act(() => {
+      window.dispatchEvent(
+        new StorageEvent('storage', { key: DECLINED_KEY, newValue: 'true' })
+      )
+    })
+    expect(banner()).toBeNull()
   })
 })
 
 describe('AnalyticsConsent on a later visit', () => {
-  it('remembers a refusal', () => {
+  it('stays hidden after an earlier refusal', () => {
     flagOn()
-    localStorage.setItem('ingre.analytics.consent.declined', 'true')
+    localStorage.setItem(DECLINED_KEY, 'true')
     render(<AnalyticsConsent />)
-    expect(screen.getByRole('button', { name: 'Change' })).toBeTruthy()
+    expect(banner()).toBeNull()
+  })
+
+  it('stays hidden after an earlier opt-in', () => {
+    flagOn()
+    localStorage.setItem(CONSENT_KEY, 'true')
+    render(<AnalyticsConsent />)
+    expect(banner()).toBeNull()
   })
 })
