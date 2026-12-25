@@ -10,7 +10,9 @@ import {
 
 /**
  * B.1: while a GraphQL request has been waiting longer than COLD_START_DELAY_MS,
- * shows a status message that the free-tier server may be waking up.
+ * shows a status message that the free-tier server may be waking up. It sits just under
+ * the sticky header, across the screen, so the bottom-right floating buttons and the
+ * voice commands control never cover it.
  * Behind the `coldstart` flag (`?flags=coldstart`).
  */
 export const ColdStartNotice: FC = () => {
@@ -31,7 +33,7 @@ export const ColdStartNotice: FC = () => {
   return (
     <div
       role="status"
-      className="fixed inset-x-0 bottom-16 z-50 mx-auto flex w-fit max-w-[90vw] items-center gap-2 rounded-full px-4 py-2 shadow-lg"
+      className="fixed inset-x-3 top-[calc(var(--safe-top)+4.75rem)] z-50 mx-auto flex w-fit max-w-[calc(100vw-1.5rem)] items-center gap-2 rounded-card px-4 py-2 text-center shadow-lg"
       style={{
         background: 'var(--color-surface)',
         color: 'var(--color-text-strong)'
@@ -40,7 +42,7 @@ export const ColdStartNotice: FC = () => {
       <span
         aria-hidden="true"
         data-testid="cold-start-spinner"
-        className="inline-block h-4 w-4 rounded-full border-2 border-current border-t-transparent motion-safe:animate-spin"
+        className="inline-block h-4 w-4 shrink-0 rounded-full border-2 border-current border-t-transparent motion-safe:animate-spin"
       />
       <span>{translate('coldStart.waking')}</span>
     </div>

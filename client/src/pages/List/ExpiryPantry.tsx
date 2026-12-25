@@ -129,13 +129,17 @@ export const ExpiryPantry: FC<{ today?: string }> = ({
             onChange={(e) => setExpiresAt(e.target.value)}
           />
         </label>
-        <button
-          type="button"
-          className={BUTTON}
-          onClick={add}
-        >
-          {translate('pantry.add')}
-        </button>
+        {/* On a phone the button takes its own line on the left, so the floating
+            "+ Pantry Item" button in the bottom-right corner never covers it. */}
+        <div className="basis-full desk:basis-auto">
+          <button
+            type="button"
+            className={BUTTON}
+            onClick={add}
+          >
+            {translate('pantry.add')}
+          </button>
+        </div>
       </div>
     </section>
   )
