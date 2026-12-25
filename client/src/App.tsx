@@ -116,6 +116,12 @@ const Credits = lazy(() =>
     default: mod.Credits
   }))
 )
+/* B.9: the pending-sync status, loaded only with the offlinesync flag. */
+const OfflineSyncStatus = lazy(() =>
+  import('./components/OfflineSyncStatus').then((mod) => ({
+    default: mod.OfflineSyncStatus
+  }))
+)
 const VoiceCommands = lazy(() =>
   import('./components/VoiceCommands').then((mod) => ({
     default: mod.VoiceCommands
@@ -201,6 +207,7 @@ export const Ingre: FC = () => {
   const credits = useFlag('credits')
   const help = useFlag('help')
   const voiceCommands = useFlag('voicecommands')
+  const offlineSync = useFlag('offlinesync')
   changeTitle(translate('list.title'))
   return (
     <LocaleBoundary locale={locale}>
@@ -357,6 +364,11 @@ export const Ingre: FC = () => {
                   )}
                   <BottomNav />
                   <ColdStartNotice />
+                  {offlineSync && (
+                    <PanelBoundary>
+                      <OfflineSyncStatus />
+                    </PanelBoundary>
+                  )}
                   <AnalyticsConsent />
                   <SiteAnalytics mode={APP_MODE} />
                 </GuestsProvider>

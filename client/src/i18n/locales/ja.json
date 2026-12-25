@@ -790,6 +790,11 @@
     "retry": "もう一度試す",
     "reload": "ページを再読み込み"
   },
+  "offlineSync": {
+    "waiting_other": "同期待ちの変更が{{count}}件あります — オンラインに戻ると同期されます",
+    "failed_other": "{{count}}件の変更を同期できませんでした — まだ同期待ちです",
+    "syncNow": "今すぐ同期"
+  },
   "privacy": {
     "title": "プライバシーポリシー",
     "link": "プライバシーポリシー"
