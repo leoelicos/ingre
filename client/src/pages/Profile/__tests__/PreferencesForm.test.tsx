@@ -2,7 +2,11 @@ import '@testing-library/jest-dom'
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { axe, toHaveNoViolations } from 'jest-axe'
-import { APPEARANCE_KEY, THEMES } from '../../../utils/preferences/appearance'
+import {
+  APPEARANCE_KEY,
+  THEMES,
+  readAppearance
+} from '../../../utils/preferences/appearance'
 import { SETTINGS_KEY } from '../../../utils/profile/settings'
 import {
   ALLERGEN_FAMILIES,
@@ -217,6 +221,17 @@ describe('Preferences form: submit', () => {
     await user.click(save())
     expect(root.hasAttribute('data-theme')).toBe(false)
     expect(root.style.fontSize).toBe('')
+  })
+
+  it('keeps a chosen theme as a draft until preferences are saved', async () => {
+    const { user } = setup()
+    await user.click(screen.getByRole('radio', { name: 'Dark' }))
+    expect(screen.getByRole('radio', { name: 'Dark' })).toBeChecked()
+    expect(root.hasAttribute('data-theme')).toBe(false)
+    expect(localStorage.getItem(APPEARANCE_KEY)).toBeNull()
+    await user.click(save())
+    expect(root.dataset['theme']).toBe('dark')
+    expect(readAppearance().theme).toBe('dark')
   })
 
   it('works by keyboard alone: arrows choose, Space ticks, Enter submits', async () => {
