@@ -65,9 +65,14 @@ struct SplitView: View {
             List(splitSidebarSections(), id: \.self, selection: selection) { section in
                 Text(section.rawValue)
                     .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                    // C.15: rows use the surface colour asset
+                    .listRowBackground(IngrePalette.surface)
                     .contentShape(Rectangle())
                     .accessibilityAddTraits(state.detail == section ? .isSelected : [])
             }
+            // C.15: the sidebar uses the page background colour asset
+            .scrollContentBackground(.hidden)
+            .background(IngrePalette.background)
             .navigationTitle("INGRE")
         } detail: {
             NavigationStack {
@@ -79,6 +84,7 @@ struct SplitView: View {
                     .padding(16)
                 }
                 .navigationTitle(state.detail.rawValue)
+                .ingrePageColours()
             }
         }
         .accessibilityIdentifier("split-view")
