@@ -21,7 +21,7 @@
 	<array>
 		<!-- C.4: the list snapshot is shared with the list widget through the App Group's UserDefaults -->
 		<!-- C.10: expiry items are kept in the app's UserDefaults -->
-		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults; C.5: so does the queue of shared recipe URLs -->
+		<!-- C.9: items added by Siri or Shortcuts wait in the app's UserDefaults; C.5: the queue of shared recipe URLs is in the App Group's UserDefaults -->
 		<dict>
 			<key>NSPrivacyAccessedAPIType</key>
 			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
