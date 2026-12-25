@@ -14,6 +14,7 @@ import { useSaved } from '../../utils/saved/useSaved'
 import { SavedSkeleton } from './SavedSkeleton'
 import { LanguageSection } from './LanguageSection'
 import { PreferencesForm } from './PreferencesForm'
+import { AnalyticsSharingSection } from './AnalyticsSharingSection'
 
 const LINK =
   'inline-flex min-h-[44px] items-center rounded-control px-3 font-semibold text-primary underline focus-visible:focus-ring'
@@ -157,6 +158,7 @@ export const ProfilePage: FC = () => {
       {household && loggedIn && <HouseholdLink />}
       <LanguageSection />
       <PreferencesForm />
+      <AnalyticsSharingSection />
     </PageMain>
   )
 }
