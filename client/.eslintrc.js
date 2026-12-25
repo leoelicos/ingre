@@ -26,6 +26,8 @@ module.exports = {
   plugins: ['@typescript-eslint', 'react', 'react-hooks', 'import', 'prettier'],
   rules: {
     'prettier/prettier': 'error',
+    // no leftover debug logging in the app (console.error and warn stay for real failures)
+    'no-console': ['error', { allow: ['error', 'warn'] }],
     // roughly mirrors the subset of rules eslint-config-react-app enforced
     'react/jsx-no-undef': 'error',
     'react/jsx-uses-vars': 'warn',
@@ -54,6 +56,11 @@ module.exports = {
     {
       files: ['src/i18n/**'],
       rules: { 'no-restricted-imports': 'off' }
+    },
+    {
+      // one deliberate report in a unit test (rank.test.ts prints the shortlist sizes)
+      files: ['**/__tests__/**', '**/*.test.{ts,tsx}'],
+      rules: { 'no-console': ['error', { allow: ['error', 'warn', 'info'] }] }
     },
     {
       files: ['**/*.{ts,tsx}'],
