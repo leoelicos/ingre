@@ -1,14 +1,22 @@
 import { useT } from '../../i18n'
 import type { FC } from 'react'
-import { useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { changeTitle } from '../../utils/changeTitle'
+import { DishStorySection } from '../../components/RecipeView/DishStorySection'
+
 import {
   filterDishes,
   searchDishes,
   siblingDishes,
   type IndexedDish
 } from '../../utils/library/dishLibrary'
+
+const FullScreenRecipeModal = lazy(() =>
+  import('../../components/RecipeView/FullScreenRecipeModal').then((mod) => ({
+    default: mod.FullScreenRecipeModal
+  }))
+)
 
 type RawDish = {
   id: string
@@ -250,6 +258,7 @@ export const DishDetailPage: FC = () => {
   const t = useT()
   const { id } = useParams()
   const { dishes, failed } = useDishes()
+  const [fullScreen, setFullScreen] = useState(false)
   const dish = (dishes ?? []).find((item) => item.id === id)
 
   useEffect(() => {
@@ -311,12 +320,24 @@ export const DishDetailPage: FC = () => {
 
   return (
     <article className="mx-auto flex w-full max-w-layout flex-col gap-4 px-4 py-4">
-      <Link
-        className="text-sm text-primary focus-visible:focus-ring"
-        to="/dishes"
-      >
-        {t('dish.back')}
-      </Link>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <Link
+          className="text-sm text-primary focus-visible:focus-ring"
+          to="/dishes"
+        >
+          {t('dish.back')}
+        </Link>
+        <button
+          type="button"
+          aria-haspopup="dialog"
+          aria-label={t('recipeView.openFullScreenLabel', { title: dish.name })}
+          onClick={() => setFullScreen(true)}
+          className="inline-flex min-h-12 items-center gap-2 rounded-control border border-border bg-surface px-4 font-semibold text-text focus-visible:focus-ring"
+        >
+          <span aria-hidden="true">⤢</span>
+          {t('recipeView.openFullScreen')}
+        </button>
+      </div>
       <header className="flex flex-col gap-1">
         <h1 className="text-2xl font-semibold text-text">{dish.name}</h1>
         {dish.nameLine ? (
@@ -348,6 +369,7 @@ export const DishDetailPage: FC = () => {
       {dish.description ? (
         <p className="text-text">{dish.description}</p>
       ) : null}
+      <DishStorySection catalogueId={dish.id} />
       <p className="text-text">
         {attest}
         {source ? ` ${source.title}.` : ''}
@@ -389,6 +411,31 @@ export const DishDetailPage: FC = () => {
             ))}
           </ul>
         </section>
+      ) : null}
+      {fullScreen ? (
+        <Suspense fallback={null}>
+          <FullScreenRecipeModal
+            title={dish.name}
+            isOpen={fullScreen}
+            onClose={() => setFullScreen(false)}
+          >
+            {dish.nameLine ? (
+              <p className="m-0 text-text-secondary">{dish.nameLine}</p>
+            ) : null}
+            <p className="m-0 text-text">
+              <span className="text-text-secondary">{t('dish.cuisine')}: </span>
+              {dish.cuisine}
+            </p>
+            {dish.description ? (
+              <p className="m-0 text-text">{dish.description}</p>
+            ) : null}
+            <DishStorySection catalogueId={dish.id} />
+            <p className="m-0 text-text">
+              {attest}
+              {source ? ` ${source.title}.` : ''}
+            </p>
+          </FullScreenRecipeModal>
+        </Suspense>
       ) : null}
     </article>
   )

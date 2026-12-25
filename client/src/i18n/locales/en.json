@@ -819,5 +819,19 @@
   "privacy": {
     "title": "Privacy policy",
     "link": "Privacy policy"
+  },
+  "recipeView": {
+    "about": "About this dish",
+    "who": "Who",
+    "what": "What",
+    "where": "Where",
+    "how": "How",
+    "why": "Why",
+    "when": "When",
+    "disambiguation": "Not to be confused with",
+    "openFullScreen": "Open full screen",
+    "openFullScreenLabel": "Open {{title}} full screen",
+    "close": "Close",
+    "closeLabel": "Close {{title}}"
   }
 }
