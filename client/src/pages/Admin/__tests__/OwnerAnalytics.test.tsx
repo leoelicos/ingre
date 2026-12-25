@@ -51,13 +51,13 @@ describe('Feature: Owner analytics page (A.20)', () => {
   })
 
   it('Scenario: flag on and signed out, it sends you to log in', () => {
-    window.history.pushState({}, '', '/owner?flags=analytics')
+    localStorage.setItem('ingre.flags', '["analytics"]')
     show()
     expect(screen.getByText('Log in page')).toBeInTheDocument()
   })
 
   it('Scenario: flag on and signed in, it shows lists created and recipes viewed for 7 and 30 days', () => {
-    window.history.pushState({}, '', '/owner?flags=analytics')
+    localStorage.setItem('ingre.flags', '["analytics"]')
     logIn(false)
     show()
     expect(

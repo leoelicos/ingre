@@ -102,7 +102,7 @@ describe('/privacy route (D.17)', () => {
   })
 
   it('is linked from Profile', async () => {
-    window.history.pushState({}, '', '/profile')
+    window.history.pushState({}, '', '/profile?tab=privacy')
     render(<Ingre />)
     const link = await screen.findByRole('link', { name: 'Privacy policy' })
     expect(link).toHaveAttribute('href', '/privacy')

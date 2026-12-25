@@ -10,7 +10,7 @@ Plan: `plans/Ingre_recommendations_feasibility_hobby_MVP_refined_261214.md`, sec
   - `syncQueued(store, send)` drops the superseded mutations, then sends the rest oldest first. It stops at the first failure, and anything not sent stays queued for the next reconnect.
 - `client/src/utils/sync/idbQueueStore.ts`: the queue in **IndexedDB**, in its own database `ingre-sync-queue` (store `mutations`, keyed by `clientId`).
 - `MemoryQueueStore`: an in-memory store for tests.
-- Flag: `offlinesync` (`?flags=offlinesync`). Off by default; while it is off nothing is queued and no status is shown.
+- Flag: `offlinesync` (turned on in Profile, under Settings, Features). Off by default; while it is off nothing is queued and no status is shown.
 
 ## Conflict strategy
 

@@ -12,7 +12,7 @@ describe('ColdStartNotice (B.1)', () => {
     jest.useFakeTimers()
     localStorage.clear()
     resetPending()
-    window.history.pushState({}, '', '/?flags=coldstart')
+    localStorage.setItem('ingre.flags', '["coldstart"]')
   })
   afterEach(() => {
     jest.useRealTimers()
@@ -64,7 +64,7 @@ describe('ColdStartNotice (B.1)', () => {
   })
 
   it('shows nothing when the coldstart flag is off', () => {
-    window.history.pushState({}, '', '/?flags=')
+    localStorage.setItem('ingre.flags', '[]')
     render(<ColdStartNotice />)
     act(() => {
       trackRequest()

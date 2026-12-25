@@ -35,7 +35,7 @@ describe('Feature: Cook with what you have in Explore (A.19)', () => {
   })
 
   it('Scenario: flag on, the section is "Cook with what you have" and each recipe says how many of your ingredients it uses', () => {
-    window.history.pushState({}, '', '/?flags=cookwith')
+    localStorage.setItem('ingre.flags', '["cookwith"]')
     start()
     expect(region('Cook with what you have')).toBeInTheDocument()
     expect(screen.queryByRole('region', { name: 'Suggestions' })).toBeNull()

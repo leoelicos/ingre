@@ -13,7 +13,7 @@ The plan assumes Supabase. The repo **does not use Supabase**: it uses Firebase 
 - Server events table: added by D.6, PR #392 (`analytics_events`). **This PR depends on #392**; until it is merged, the endpoint answers 503 because the table is missing.
 - Admin role: `ADMIN_USER_IDS`, a comma-separated list of Firebase UIDs, set on the server. Empty means nobody is an admin.
 - Dashboard: `GET /admin/brand-health`, behind `BRAND_HEALTH=on` (off by default, 404 otherwise).
-- Admin view: `/admin/brand-health` on the web, behind `?flags=brandhealth` (off by default).
+- Admin view: `/admin/brand-health` on the web, behind the `brandhealth` flag (off by default; turn it on in Profile, under Settings, Features).
 
 ## Key events counted
 
@@ -39,6 +39,6 @@ The response is `{ events: [{ name, count }], total }`, with 0 for an event neve
 1. Merge D.6 (#392) and run migrations. (Both are done: D.6 is merged, and all 15 migrations were applied on production Neon Postgres on 22 December 2026.)
 2. Set `ADMIN_USER_IDS` to the admin's Firebase UID, and `BRAND_HEALTH=on`, on the server.
 3. Set `ANALYTICS_EVENTS=on` (D.6) so events are stored.
-4. Open `/admin/brand-health?flags=brandhealth` while signed in as that admin.
+4. Turn on `brandhealth` in Profile, under Settings, Features, then open `/admin/brand-health` while signed in as that admin.
 
 A test (`client/src/utils/brandHealth/__tests__/brandHealthDoc.test.ts`) keeps this record in step with the code.

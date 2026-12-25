@@ -165,9 +165,6 @@
     "privacy": "The photo stays on this device. Nothing is uploaded.",
     "take": "Take a photo",
     "choose": "Choose a photo",
-    "consent": "Scanning downloads a {{megabytes}} MB model to this device once. After that it works offline. Download it now?",
-    "consentYes": "Download and scan",
-    "consentNo": "Not now",
     "working": "Scanning the photo…",
     "downloading": "Downloading the model",
     "failed": "The scan did not work. Type what you have instead.",
@@ -184,7 +181,9 @@
     "confirm_other": "Add {{count}} items to Extra",
     "added_one": "{{count}} item added to Extra",
     "added_other": "{{count}} items added to Extra",
-    "unknown": "Not in our list, so not added: {{names}}"
+    "unknown": "Not in our list, so not added: {{names}}",
+    "needsModel": "To scan a photo, download the model first in Settings, under AI & Models. You can still type items.",
+    "openModelSettings": "Open AI & Models settings"
   },
   "fab": {
     "recipe": "Recipe",
@@ -819,5 +818,145 @@
   "privacy": {
     "title": "Privacy policy",
     "link": "Privacy policy"
+  },
+  "settings": {
+    "tabs": "Settings sections",
+    "tab": {
+      "account": "Account",
+      "appearance": "Appearance",
+      "features": "Features",
+      "ai": "AI & Models",
+      "privacy": "Privacy"
+    },
+    "features": {
+      "title": "Features",
+      "intro": "Turn optional features on or off. Your choices are saved on this device and apply straight away.",
+      "groups": "Feature groups",
+      "group": {
+        "cooking": "Cooking & Recipes",
+        "pantry": "Pantry & Lists",
+        "sync": "Sync & Offline",
+        "extras": "UI & Extras"
+      },
+      "on": "On",
+      "off": "Off",
+      "fromServer": "On for everyone from the server. Turn it off here to opt out on this device.",
+      "reset": "Reset all features",
+      "resetDone": "Features reset."
+    },
+    "flags": {
+      "substitutions": {
+        "name": "Substitutes",
+        "description": "Shows substitutes for an ingredient in a recipe, and lets you swap one in."
+      },
+      "scaler": {
+        "name": "Serving scaler",
+        "description": "Shows a serving scaler in a recipe, from 1 to 12 servings. It does not change your list."
+      },
+      "cookwith": {
+        "name": "Uses your ingredients",
+        "description": "Shows how many of your ingredients each suggestion uses."
+      },
+      "cookmode": {
+        "name": "Cook mode",
+        "description": "Adds an Open cook mode link to a recipe and opens the cook mode page."
+      },
+      "nutrition": {
+        "name": "Nutrition and diet filter",
+        "description": "Shows approximate nutrition for a recipe, and a diet choice in the filters."
+      },
+      "recipeimport": {
+        "name": "Recipe import",
+        "description": "Opens the Import page, where you paste a recipe web address."
+      },
+      "cards": {
+        "name": "Recipe cards",
+        "description": "Shows recipe groups in Explore as picture cards instead of rows."
+      },
+      "planner": {
+        "name": "Meal planner",
+        "description": "Shows a weekly meal planner on the list page."
+      },
+      "expiry": {
+        "name": "Pantry expiry dates",
+        "description": "Shows your pantry with expiry dates, and warns about items expiring within 3 days."
+      },
+      "export": {
+        "name": "Export the list",
+        "description": "Adds Copy as text and Download CSV for the Ingredients list."
+      },
+      "household": {
+        "name": "Household list",
+        "description": "Opens the shared household list, joined with an invite code."
+      },
+      "photoscan": {
+        "name": "Photo scan",
+        "description": "Adds Scan a photo to the Extra sheet. The model is downloaded in AI & Models."
+      },
+      "offlinesync": {
+        "name": "Offline sync",
+        "description": "Keeps changes made while offline and sends them when you are back online."
+      },
+      "optimistic": {
+        "name": "Instant saving",
+        "description": "Updates saved recipes at once, and shows a placeholder while they load."
+      },
+      "events": {
+        "name": "List updates in this tab",
+        "description": "Lets parts of the app hear about list changes straight away."
+      },
+      "coldstart": {
+        "name": "Server waking up notice",
+        "description": "Says when the server may be waking up after a quiet spell."
+      },
+      "micro": {
+        "name": "Small animations",
+        "description": "Buttons press down slightly and new items fade in. Still when your device asks for reduced motion."
+      },
+      "voicecommands": {
+        "name": "Voice commands",
+        "description": "Adds a voice commands button. The microphone is used only after you allow it."
+      },
+      "help": {
+        "name": "Help page",
+        "description": "Opens the Help page."
+      },
+      "seasonal": {
+        "name": "Seasonal banner",
+        "description": "Shows a seasonal banner during a campaign."
+      },
+      "credits": {
+        "name": "Made by footer",
+        "description": "Shows a footer with who made the app and a link to the code."
+      },
+      "analytics": {
+        "name": "Anonymous usage sharing",
+        "description": "Asks whether you want to share anonymous usage, and adds the sharing choice to Privacy."
+      },
+      "brandhealth": {
+        "name": "Brand health dashboard",
+        "description": "Opens the brand health dashboard for admins."
+      }
+    },
+    "ai": {
+      "title": "AI & Models",
+      "photoModel": "Photo scan model",
+      "intro": "Photo scan uses a free model that runs on this device. It is about {{megabytes}} MB and downloads once, then works offline.",
+      "privacy": "Photos stay on this device. Nothing is uploaded.",
+      "checking": "Checking this device…",
+      "missing": "Not downloaded.",
+      "downloading": "Downloading: {{percent}}%",
+      "ready": "Downloaded and ready.",
+      "failed": "The download did not finish. Check your connection and try again.",
+      "progress": "Downloading the photo scan model",
+      "download": "Download model ({{megabytes}} MB)",
+      "retry": "Try the download again",
+      "remove": "Remove model",
+      "permission": "The model downloads only when you press Download. Your browser may ask before it uses storage. The camera is used only when you take a photo."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "intro": "Read how ingré handles your data."
+    }
   }
 }

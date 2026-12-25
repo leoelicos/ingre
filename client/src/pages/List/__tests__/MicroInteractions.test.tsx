@@ -29,7 +29,7 @@ describe('Feature: Micro-interactions and delightful feedback (A.16)', () => {
   })
 
   it('Scenario: flag on, buttons press down, and reduced motion keeps them still', () => {
-    window.history.pushState({}, '', '/?flags=micro')
+    localStorage.setItem('ingre.flags', '["micro"]')
     pick('dahl')
     renderList()
     const found = pressed()
@@ -39,7 +39,7 @@ describe('Feature: Micro-interactions and delightful feedback (A.16)', () => {
   })
 
   it('Scenario: flag on, items on the page at load do not animate in', () => {
-    window.history.pushState({}, '', '/?flags=micro')
+    localStorage.setItem('ingre.flags', '["micro"]')
     pick('dahl')
     renderList()
     expect(chip('onion').className).not.toContain(ADD)
@@ -49,7 +49,7 @@ describe('Feature: Micro-interactions and delightful feedback (A.16)', () => {
 describe('Feature: list-add animation when a recipe is picked (A.16)', () => {
   beforeEach(() => {
     localStorage.clear()
-    window.history.pushState({}, '', '/?flags=micro')
+    localStorage.setItem('ingre.flags', '["micro"]')
   })
 
   it('Scenario: chips that arrive with a newly picked recipe animate in', () => {

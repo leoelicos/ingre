@@ -1,6 +1,6 @@
 # Cook mode (A.2)
 
-Behind the `cookmode` feature flag, off by default. `?flags=cookmode` turns it on for this device (see `client/src/utils/flags/flags.ts` for how flags work); `?flags=` turns every flag off.
+Behind the `cookmode` feature flag, off by default. Turn it on in Profile, under Settings, Features (see `client/src/utils/flags/flags.ts` for how flags work).
 
 Plan: `plans/Ingre_recommendations_feasibility_hobby_MVP_refined_261214.md`, section A.2.
 

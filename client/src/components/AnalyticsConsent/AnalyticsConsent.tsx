@@ -10,7 +10,7 @@ const BUTTON =
   'min-h-[44px] rounded-control border border-border bg-bg px-3 text-text focus-visible:focus-ring'
 
 /**
- * D.6: asks whether anonymous usage events may be sent. Shown only with ?flags=analytics,
+ * D.6: asks whether anonymous usage events may be sent. Shown only with the analytics flag,
  * and only until the person chooses. Once they have chosen, it disappears for good, so it
  * never covers the floating add button; the choice can be changed later on the Profile page.
  * English only for now; the wording is the owner's to approve.

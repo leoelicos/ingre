@@ -17,19 +17,26 @@ Every fact below was checked against the code on `main`: `client/src/utils/flags
 
 Source: `client/src/utils/flags/flags.ts`. The known flags are the `FLAGS` list (23 names).
 
-- `?flags=cookmode,export` turns those flags on **for this device** and keeps them in
-  `localStorage` under `ingre.flags` (`FLAGS_KEY`), so they stay on after a reload.
-- `?flags=` (empty) turns every flag kept on the device off again.
-- Unknown names in `?flags=` or in storage are ignored (`isFlag`).
-- Components read a flag with `useFlag('name')` (`client/src/utils/flags/useFlag.ts`). It reads
-  once per mount, so a change shows from the next page load. A few non-component modules call
-  `isEnabled(name, resolveFlags(...))` directly.
+- Each person turns flags on or off in **Profile, under the Features tab** (Settings). The
+  choices are Settings user attributes kept on this device in `localStorage`: flags turned on
+  under `ingre.flags` (`FLAGS_KEY`), flags turned off under `ingre.flags.off` (`FLAGS_OFF_KEY`).
+- The `?flags=` query parameter is no longer read. Flags a device turned on earlier with
+  `?flags=` stay on, because they are kept under the same `ingre.flags` key.
+- Unknown names in storage are ignored (`isFlag`).
+- Components read a flag with `useFlag('name')` (`client/src/utils/flags/useFlag.ts`). It follows
+  Settings, so turning a flag on or off there updates every open screen at once, without a
+  reload. A few non-component modules call `isEnabled(name, resolveFlags())` directly, when
+  they act.
 - **Server flags on the client (B.15).** `useServerFlags` runs once inside `ApolloProvider`
   (`ServerFlags` in `client/src/App.tsx`). It asks the `featureFlags` query and keeps the answer in
   `localStorage` under `ingre.serverFlags` (`SERVER_FLAGS_KEY`). The flags a page runs with are the
   device's flags plus the server's flags. If the server cannot be reached, the device flags are used
   unchanged. A newly listed server flag shows from the next page load.
-- Because `?flags=` clears only `ingre.flags`, a flag the server lists stays on after `?flags=`.
+- A flag the server lists is on unless the person turns it off in Settings. **Reset all
+  features** forgets every Settings choice, so only the flags the server lists stay on.
+- The Profile page is split into Settings tabs: Account, Appearance, Features (with sub-tabs
+  Cooking & Recipes, Pantry & Lists, Sync & Offline, and UI & Extras), AI & Models, and Privacy.
+  `?tab=<id>` opens a tab directly, for example `/profile?tab=ai`.
 
 ## How server flags work
 
@@ -97,7 +104,7 @@ picks it up on the next page load after the app has asked the server.
 
 ## `offlinesync` is not wired up yet
 
-`offlinesync` is in `FLAGS`, so `?flags=offlinesync` stores it, but no code reads it. The offline
+`offlinesync` is in `FLAGS` and can be turned on in Settings, under Features. The offline
 sync queue (`client/src/utils/sync/syncQueue.ts` and `idbQueueStore.ts`, B.9) exists, but no screen
 queues its mutations and nothing calls `syncQueued` on reconnect (`docs/OFFLINE_SYNC.md`). The flag
 stays unwired until a screen uses the queue.

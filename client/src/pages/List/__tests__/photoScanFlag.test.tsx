@@ -22,7 +22,9 @@ it('is in the Extra sheet when the flag is on, and a confirmed item lands in Ext
   localStorage.setItem(FLAGS_KEY, JSON.stringify(['photoscan']))
   renderList()
   const sheet = extra()
-  expect(await sheet.findByLabelText('Choose a photo')).toBeInTheDocument()
+  expect(
+    await sheet.findByRole('link', { name: 'Open AI & Models settings' })
+  ).toHaveAttribute('href', '/profile?tab=ai')
   const user = userEvent.setup()
   await user.type(sheet.getByLabelText('Type an item to add'), 'butter{Enter}')
   await user.click(sheet.getByRole('button', { name: 'Add 1 item to Extra' }))

@@ -37,7 +37,7 @@ describe('Feature: Serving scaler in a recipe row, behind the scaler flag (A.8)'
 
   it('Scenario: 2 to 4 servings doubles every amount, live', async () => {
     const user = userEvent.setup()
-    window.history.pushState({}, '', '/?flags=scaler')
+    localStorage.setItem('ingre.flags', '["scaler"]')
     pick('dahl')
     renderList()
     const scaler = await scalerOf(await openRow(user, 'Red lentil dahl'))
@@ -52,7 +52,7 @@ describe('Feature: Serving scaler in a recipe row, behind the scaler flag (A.8)'
 
   it('Scenario: typing servings scales fractions', async () => {
     const user = userEvent.setup()
-    window.history.pushState({}, '', '/?flags=scaler')
+    localStorage.setItem('ingre.flags', '["scaler"]')
     pick('dahl')
     renderList()
     const scaler = await scalerOf(await openRow(user, 'Red lentil dahl'))
@@ -66,7 +66,7 @@ describe('Feature: Serving scaler in a recipe row, behind the scaler flag (A.8)'
 
   it('Scenario: the scaler does not change the recipe copy on the list', async () => {
     const user = userEvent.setup()
-    window.history.pushState({}, '', '/?flags=scaler')
+    localStorage.setItem('ingre.flags', '["scaler"]')
     pick('dahl')
     renderList()
     const before = localStorage.getItem('ingre.list.copies')
