@@ -273,7 +273,17 @@
     "savedCount_other": "{{count}} saved recipes",
     "savedNone": "No saved recipes yet. Open a recipe in Explore and tap its heart.",
     "savedOpen": "Open saved recipes in Explore",
-    "savedLogin": "Saved recipes show here once you log in."
+    "savedLogin": "Saved recipes show here once you log in.",
+    "delete": {
+      "heading": "Delete account",
+      "hint": "Deleting your account removes your account and the data saved in it from our servers. This cannot be undone.",
+      "start": "Delete account",
+      "confirmQuestion": "Are you sure? Your account and its saved data will be deleted.",
+      "confirm": "Yes, delete my account",
+      "cancel": "Cancel",
+      "deleting": "Deleting your account…",
+      "failed": "Your account could not be deleted. Please try again."
+    }
   },
   "language": {
     "title": "Language",
@@ -798,5 +808,9 @@
     "panelBody": "This section could not load.",
     "retry": "Try again",
     "reload": "Reload page"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "link": "Privacy policy"
   }
 }

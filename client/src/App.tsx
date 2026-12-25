@@ -106,6 +106,11 @@ const Setup = lazy(() =>
 const HelpPage = lazy(() =>
   import('./pages/Help/HelpPage').then((mod) => ({ default: mod.HelpPage }))
 )
+const PrivacyPage = lazy(() =>
+  import('./pages/Privacy/PrivacyPage').then((mod) => ({
+    default: mod.PrivacyPage
+  }))
+)
 const Credits = lazy(() =>
   import('./components/Credits/Credits').then((mod) => ({
     default: mod.Credits
@@ -308,6 +313,11 @@ export const Ingre: FC = () => {
                                 <DishDetailPage />
                               </PageMain>
                             }
+                          />
+                          {/* D.17: /privacy is public: no sign-in and no feature flag. */}
+                          <Route
+                            path="/privacy"
+                            element={<PrivacyPage />}
                           />
                           {/* D.14: /help only with the help flag; otherwise the usual not-found page. */}
                           <Route

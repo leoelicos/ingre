@@ -109,7 +109,7 @@ We aim to apply the same data rights to everyone, wherever you live. Some of the
 * **Right to Complain.** You have the right to complain to the appropriate privacy regulator. [OWNER: name the regulator(s), for example the OAIC in Australia, if applicable.]
 * **Right to Non-Discrimination.** We will not treat you differently because you exercised your privacy rights.
 
-**How to use these rights today.** You can see and change much of your content in the app, and delete individual recipes, list items, pantry items, meal plan entries and household items. ingré does **not** currently have a self-service "delete my account" or "download all my data" button. To ask for access, a copy, correction or deletion of your account and its data, contact us at info@ingre.com. We may need to verify your identity before responding.
+**How to use these rights today.** You can see and change much of your content in the app, and delete individual recipes, list items, pantry items, meal plan entries and household items. You can delete your account yourself with "Delete account" on the Profile page, which removes your account and the data saved in it from our servers. ingré does **not** currently have a self-service "download all my data" button. To ask for access, a copy, correction or deletion of your account and its data, contact us at info@ingre.com. We may need to verify your identity before responding.
 
 ## How we secure your data
 

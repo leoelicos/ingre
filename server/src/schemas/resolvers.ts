@@ -11,6 +11,7 @@ import { getNumSavedRecipes } from './resolvers/user/getNumSavedRecipes'
 import { getSavedRecipes } from './resolvers/recipe/getSavedRecipes'
 
 import { addUser } from './resolvers/user/addUser'
+import { deleteAccount } from './resolvers/user/deleteAccount'
 import { saveRecipe } from './resolvers/recipe/saveRecipe'
 import { removeRecipe } from './resolvers/recipe/removeRecipe'
 import {
@@ -70,6 +71,7 @@ export const resolvers = {
   },
   Mutation: {
     addUser,
+    deleteAccount,
     saveRecipe,
     removeRecipe,
     addInventoryItems,
