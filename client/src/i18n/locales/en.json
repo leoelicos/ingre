@@ -779,7 +779,7 @@
     "nameOf": "Name of ingredient {{n}}",
     "remove": "Remove ingredient {{n}}",
     "addIngredient": "Add an ingredient",
-    "stepsTitle": "Steps on the page (for checking, not saved)",
+    "stepsTitle": "Steps on the page (saved with the recipe)",
     "source": "Open the page it came from",
     "save": "Save recipe",
     "saving": "Saving…",
