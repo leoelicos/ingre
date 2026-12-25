@@ -10,7 +10,10 @@ Strongly vetted common-knowledge restaurant dishes, documented as a reference li
 - name_variations: string[] — other names for this same dish, including spellings. Not separate recipes.
 - name_line: string — one factual line on the name, for under the title. Written only when a source states it. Empty when the name's origin is not stated. No myth, no guess.
 - family: string — dishes that are the same bowl, or the obvious sibling (beef pho and chicken pho). Absent when the dish stands alone.
-- description: string — short note
+- what: string — the food itself, as a noun phrase
+- who: string — who serves or eats it
+- how: string — how it is served or eaten
+- disambiguation: string, nullable — set only when the name could be a different thing. Absent otherwise.
 - cuisine: string
 - category: string — main, appetizer, dessert, drink, etc.
 - core_ingredients: IngredientRef[] — required
