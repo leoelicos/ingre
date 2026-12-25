@@ -358,61 +358,147 @@ private let cookModeCompiledIn = true
 private let cookModeCompiledIn = false
 #endif
 
+/// D.9: the server flags kept from the last launch, read once. The refresh at launch keeps the
+/// server's new answer for the next launch, as the web uses it from the next page load.
+enum LaunchServerFlags {
+    static let kept = cachedServerFlags()
+}
+
 @main
 struct IngreApp: App {
+    /// D.9: each feature is on when its own check says so, or when the server flags kept from the
+    /// last launch list it, unless its own launch argument is given (then that argument decides).
     /// C.10: off by default; `-IngreExpiryAlerts YES` (UI tests) or the INGRE_EXPIRY_ALERTS condition turns it on
-    private let expiryAlerts = expiryNotificationsEnabled(
+    private let expiryAlerts = featureEnabled(
+        "-IngreExpiryAlerts",
+        localEnabled: expiryNotificationsEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: expiryAlertsCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: expiryAlertsCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
 
     /// C.8: off by default; `-IngreLocalStore YES` (UI tests) or the INGRE_LOCAL_STORE condition turns it on
-    private let localStore = localStoreEnabled(
+    private let localStore = featureEnabled(
+        "-IngreLocalStore",
+        localEnabled: localStoreEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: localStoreCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: localStoreCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
     /// C.7: off by default; `-IngreBarcode YES` (UI tests) or the INGRE_BARCODE condition turns it on
-    private let barcode = barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn)
+    private let barcode = featureEnabled(
+        "-IngreBarcode",
+        localEnabled: barcodeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: barcodeCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
 
     /// C.6: off by default; `-IngreOCR YES` (UI tests) or the INGRE_OCR condition turns it on
-    private let ocr = ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn)
-    /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
-    private let cookTimer = cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn)
-    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
-    private let shareImport = shareImportEnabled(
+    private let ocr = featureEnabled(
+        "-IngreOCR",
+        localEnabled: ocrEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: ocrCompiledIn),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: shareImportCompiledIn
+        serverFlags: LaunchServerFlags.kept
+    )
+    /// C.3: off by default; `-IngreCookTimer YES` (UI tests) or the INGRE_COOK_TIMER condition turns it on
+    private let cookTimer = featureEnabled(
+        "-IngreCookTimer",
+        localEnabled: cookTimerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookTimerCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
+    /// C.5: off by default; `-IngreShareImport YES` (UI tests) or the INGRE_SHARE_IMPORT condition turns it on
+    private let shareImport = featureEnabled(
+        "-IngreShareImport",
+        localEnabled: shareImportEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: shareImportCompiledIn
+        ),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
     )
 
     /// C.9: off by default; `-IngreSiri YES` (UI tests) or the INGRE_SIRI condition turns it on
-    private let siri = siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn)
+    private let siri = featureEnabled(
+        "-IngreSiri",
+        localEnabled: siriShortcutsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: siriCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.2: off by default; `-IngreCookMode YES` (UI tests) or the INGRE_COOK_MODE condition turns it on
-    private let cookMode = cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn)
+    private let cookMode = featureEnabled(
+        "-IngreCookMode",
+        localEnabled: cookModeEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: cookModeCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.20: off by default; `-IngreHandoff YES` or the INGRE_HANDOFF condition turns it on
-    private let handoffOn = handoffEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: handoffCompiledIn)
+    private let handoffOn = featureEnabled(
+        "-IngreHandoff",
+        localEnabled: handoffEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: handoffCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.19: off by default; `-IngreOnboarding YES` or the INGRE_ONBOARDING condition turns it on
     @State private var showOnboarding = shouldShowOnboarding(
-        enabled: onboardingEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: onboardingCompiledIn),
+        enabled: featureEnabled(
+            "-IngreOnboarding",
+            localEnabled: onboardingEnabled(
+                arguments: ProcessInfo.processInfo.arguments,
+                compiledIn: onboardingCompiledIn
+            ),
+            arguments: ProcessInfo.processInfo.arguments,
+            serverFlags: LaunchServerFlags.kept
+        ),
         seen: onboardingSeen(at: onboardingFile),
         always: onboardingAlways(arguments: ProcessInfo.processInfo.arguments)
     )
     /// C.18: off by default; `-IngreBadges YES` or the INGRE_BADGES condition turns it on
-    private let badgesOn = badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn)
+    private let badgesOn = featureEnabled(
+        "-IngreBadges",
+        localEnabled: badgesEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: badgesCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
 
     /// C.1: off by default; `-IngreSplitView YES` or the INGRE_SPLIT_VIEW condition turns it on
-    private let splitView = splitViewEnabled(
+    private let splitView = featureEnabled(
+        "-IngreSplitView",
+        localEnabled: splitViewEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: splitViewCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: splitViewCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
     /// C.15: off by default; `-IngreAppearance YES` or the INGRE_APPEARANCE condition turns it on
-    private let appearanceOverride = appearanceOverrideEnabled(
+    private let appearanceOverride = featureEnabled(
+        "-IngreAppearance",
+        localEnabled: appearanceOverrideEnabled(
+            arguments: ProcessInfo.processInfo.arguments,
+            compiledIn: appearanceCompiledIn
+        ),
         arguments: ProcessInfo.processInfo.arguments,
-        compiledIn: appearanceCompiledIn
+        serverFlags: LaunchServerFlags.kept
     )
     /// C.16: off by default; `-IngreHaptics YES` or the INGRE_HAPTICS condition turns it on
-    private let hapticsOn = hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn)
+    private let hapticsOn = featureEnabled(
+        "-IngreHaptics",
+        localEnabled: hapticsEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: hapticsCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
     /// C.17: off by default; `-IngrePlanner YES` or the INGRE_PLANNER condition turns it on
-    private let plannerOn = plannerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: plannerCompiledIn)
+    private let plannerOn = featureEnabled(
+        "-IngrePlanner",
+        localEnabled: plannerEnabled(arguments: ProcessInfo.processInfo.arguments, compiledIn: plannerCompiledIn),
+        arguments: ProcessInfo.processInfo.arguments,
+        serverFlags: LaunchServerFlags.kept
+    )
 
     var body: some Scene {
         WindowGroup {
@@ -427,6 +513,9 @@ struct IngreApp: App {
                 }
             }
             .tint(Color("AppPrimary"))
+            // D.9: ask the server for its flags in the background and keep them for the next launch.
+            // Launch never waits for this; offline or a bad answer keeps the last list.
+            .task { await FeatureFlagsClient().refresh() }
         }
     }
 }
