@@ -11,6 +11,7 @@ import { useNavigate } from 'react-router-dom'
 import { translate, useT } from '../i18n'
 import { useExplore } from '../utils/explore/ExploreContext'
 import { useFlag } from '../utils/flags/useFlag'
+import { useKeyboardOpen } from '../utils/layout/keyboard'
 import { addExtraToStorage } from '../utils/voice/addExtra'
 import type { CommandResult } from '../utils/voice/commands'
 import { commandFor } from '../utils/voice/commands'
@@ -63,7 +64,7 @@ const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
     <div
       role="group"
       aria-label={t('voiceCommands.title')}
-      className="flex flex-col gap-2 rounded-card border-2 border-border bg-surface p-3 text-text"
+      className="flex w-full flex-col gap-2 rounded-card border-2 border-border bg-surface p-3 text-text shadow-card"
     >
       <p className="m-0 text-sm">{t('voiceCommands.help')}</p>
       {voice.state.engine !== null &&
@@ -106,7 +107,7 @@ const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
           <input
             value={typed}
             onChange={(event) => setTyped(event.target.value)}
-            className="h-11 rounded-control border border-border bg-surface px-3 text-text focus-visible:focus-ring"
+            className="h-11 w-full min-w-0 max-w-full rounded-control border border-border bg-surface px-3 text-text focus-visible:focus-ring"
           />
         </label>
         <Button
@@ -133,13 +134,26 @@ export const VoiceCommands: FC<{ setup?: () => VoiceSetup }> = ({
   const t = useT()
   const on = useFlag('voicecommands')
   const [open, setOpen] = useState(false)
+  /* The on-screen keyboard covers the bottom of the screen and hides the floating buttons,
+     so while it is up the control goes back into the page flow, where it can scroll into view. */
+  const keyboard = useKeyboardOpen()
   if (!on) return null
   return (
-    <div className="mx-auto flex w-full max-w-layout flex-col gap-2 px-gutter">
+    /* Fixed above the list page's bottom-right floating buttons (the FAB and scroll to top),
+       on every screen width, so neither the trigger nor its open panel is ever under them.
+       The trigger comes first, and the reversed column puts the panel above it. */
+    <div
+      data-voice-commands=""
+      className={
+        keyboard
+          ? 'mx-auto flex w-full max-w-layout flex-col-reverse items-start gap-2 px-gutter pb-4'
+          : 'fixed inset-x-4 bottom-[calc(13rem+env(safe-area-inset-bottom))] z-10 flex flex-col-reverse items-start gap-2'
+      }
+    >
       <Button
         aria-expanded={open}
         onPress={() => setOpen(!open)}
-        className={BUTTON + ' self-end'}
+        className={BUTTON + ' bg-surface'}
       >
         {t('voiceCommands.title')}
       </Button>

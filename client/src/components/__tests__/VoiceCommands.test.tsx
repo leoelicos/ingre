@@ -159,4 +159,59 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     expect(result.current[0].has(milk.id)).toBe(false)
     expect(localStorage.getItem(EXTRAS_KEY)).toContain(milk.id)
   })
+
+  describe('Scenario: the control stays clear of the floating + button', () => {
+    /** A visual viewport whose height a test can change, announcing each change like a browser. */
+    class FakeViewport extends EventTarget {
+      height = 800
+      resizeTo(height: number) {
+        this.height = height
+        this.dispatchEvent(new Event('resize'))
+      }
+    }
+    const install = (viewport: FakeViewport | null) =>
+      Object.defineProperty(window, 'visualViewport', {
+        configurable: true,
+        value: viewport
+      })
+    const dock = () =>
+      screen
+        .getByRole('button', { name: 'Voice commands' })
+        .closest('[data-voice-commands]')
+
+    afterEach(() => install(null))
+
+    it('is fixed above the floating buttons, with its panel opening upwards', async () => {
+      install(null)
+      show()
+      expect(dock()).toHaveClass('fixed', 'inset-x-4', 'flex-col-reverse')
+      expect(dock()?.className).toContain(
+        'bottom-[calc(13rem+env(safe-area-inset-bottom))]'
+      )
+      await openPanel()
+      const panel = screen.getByRole('group', { name: 'Voice commands' })
+      expect(panel).toHaveClass('w-full')
+      expect(
+        screen.getByRole('textbox', { name: 'Type a command' })
+      ).toHaveClass('w-full', 'min-w-0')
+      /* the trigger comes first in the DOM, and the reversed column puts the panel above it */
+      const button = screen.getByRole('button', { name: 'Voice commands' })
+      expect(
+        button.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING
+      ).toBeTruthy()
+    })
+
+    it('goes back into the page flow while the on-screen keyboard is up', () => {
+      const viewport = new FakeViewport()
+      install(viewport)
+      window.innerHeight = 800
+      show()
+      expect(dock()).toHaveClass('fixed')
+      act(() => viewport.resizeTo(420))
+      expect(dock()).not.toHaveClass('fixed')
+      expect(dock()).toHaveClass('flex-col-reverse', 'px-gutter')
+      act(() => viewport.resizeTo(800))
+      expect(dock()).toHaveClass('fixed')
+    })
+  })
 })

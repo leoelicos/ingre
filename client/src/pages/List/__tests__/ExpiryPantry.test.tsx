@@ -104,4 +104,11 @@ describe('Feature: Expiry-aware pantry, behind the expiry flag (A.6)', () => {
     ).toBeInTheDocument()
     expect(screen.getByRole('alert')).toHaveTextContent('butter')
   })
+
+  it('puts Add to pantry on its own line on a phone, clear of the floating + button', () => {
+    window.history.pushState({}, '', '/?flags=expiry')
+    render(<ExpiryPantry today="2026-12-25" />)
+    const add = screen.getByRole('button', { name: 'Add to pantry' })
+    expect(add.parentElement).toHaveClass('basis-full', 'desk:basis-auto')
+  })
 })

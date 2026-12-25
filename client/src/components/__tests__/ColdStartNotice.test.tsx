@@ -72,4 +72,18 @@ describe('ColdStartNotice (B.1)', () => {
     act(() => jest.advanceTimersByTime(COLD_START_DELAY_MS * 2))
     expect(screen.queryByRole('status')).toBeNull()
   })
+
+  it('sits above the floating + button, with a round spinner that is not squashed', () => {
+    render(<ColdStartNotice />)
+    act(() => {
+      trackRequest()
+    })
+    act(() => jest.advanceTimersByTime(COLD_START_DELAY_MS))
+    const status = screen.getByRole('status')
+    expect(status).toHaveClass('fixed', 'inset-x-3', 'rounded-card')
+    expect(status.className).toContain('top-[calc(var(--safe-top)+4.75rem)]')
+    expect(status.className).not.toContain('bottom-16')
+    expect(status.className).not.toContain('rounded-full')
+    expect(screen.getByTestId('cold-start-spinner')).toHaveClass('shrink-0')
+  })
 })
