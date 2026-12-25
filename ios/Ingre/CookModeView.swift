@@ -13,6 +13,7 @@ struct CookModeView: View {
         VStack(alignment: .leading, spacing: 24) {
             Text(cook.progress)
                 .font(.title3)
+                .foregroundStyle(IngrePalette.textSecondary)
                 .accessibilityIdentifier("cook-progress")
             Text(cook.currentStep ?? "This recipe has no method yet.")
                 .font(.largeTitle)
@@ -59,6 +60,7 @@ struct CookModeView: View {
             .font(.title2)
         }
         .padding(24)
+        .ingrePageColours()
         .contentShape(Rectangle())
         .gesture(
             DragGesture(minimumDistance: 20).onEnded { value in

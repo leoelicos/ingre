@@ -14,7 +14,7 @@ export interface EditableDraft {
   readonly name: string
   readonly portions: string
   readonly rows: readonly DraftRow[]
-  /** shown for checking only: recipes have nowhere to keep steps yet */
+  /** shown for checking; saved into the recipe's instructions */
   readonly steps: readonly string[]
   readonly sourceUrl: string
 }
@@ -81,8 +81,26 @@ export const problemWith = (draft: EditableDraft): Problem | null => {
 }
 
 /**
- * The saveRecipe input for a checked draft. The source page is kept as the recipe's instructions
- * link; the default picture is used (no image is fetched from the other site).
+ * The recipe's instructions for a draft: the steps as numbered lines, then the source page.
+ * With no steps it is the source page alone, as imported recipes were saved before; null when
+ * there is neither.
+ */
+export const toInstructions = (
+  steps: readonly string[],
+  sourceUrl: string
+): string | null => {
+  const lines = steps
+    .map((step) => step.trim())
+    .filter((step) => step !== '')
+    .map((step, index) => `${index + 1}. ${step}`)
+  if (lines.length === 0) return sourceUrl === '' ? null : sourceUrl
+  const numbered = lines.join('\n')
+  return sourceUrl === '' ? numbered : `${numbered}\n\nSource: ${sourceUrl}`
+}
+
+/**
+ * The saveRecipe input for a checked draft. The steps and the source page are kept as the
+ * recipe's instructions; the default picture is used (no image is fetched from the other site).
  */
 export const toRecipeInput = (draft: EditableDraft): RecipeInput => ({
   name: draft.name.trim(),
@@ -96,6 +114,6 @@ export const toRecipeInput = (draft: EditableDraft): RecipeInput => ({
   })),
   picture_url: '',
   libraryId: null,
-  instructions: draft.sourceUrl === '' ? null : draft.sourceUrl,
+  instructions: toInstructions(draft.steps, draft.sourceUrl),
   customisations: { added: [], removed: [], changed: [], portions: null }
 })

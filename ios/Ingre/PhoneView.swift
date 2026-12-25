@@ -37,7 +37,8 @@ struct PhoneView: View {
     var shareImport = false
     /// C.15: the appearance picker, only with the `-IngreAppearance YES` flag
     var appearanceOverride = false
-    @State private var appearance = AppearanceChoice.initial
+    /// C.15: the saved override, shared with the app root
+    @Environment(\.appearanceModel) private var appearanceModel
     /// C.16: a short tap on add, only with the `-IngreHaptics YES` flag
     var hapticsOn = false
     private var haptics: HapticPlayer { HapticPlayer(enabled: hapticsOn, feedback: SystemHaptics()) }
@@ -102,13 +103,14 @@ struct PhoneView: View {
                         if !line.isEmpty {
                             Text(line)
                                 .font(.footnote)
+                                .foregroundStyle(IngrePalette.accent)
                                 .accessibilityIdentifier("allergen-badge")
                         }
                     }
                     if badgesOn, let usda = usdaNutrition, !recipe.lines.isEmpty {
                         VStack(alignment: .leading, spacing: 2) {
                             ForEach(nutritionBadgeLines(sumNutrition(copy: recipe, catalogue: catalogueIngredients, table: usda.per100g), names: catalogueNames), id: \.self) { line in
-                                Text(line).font(.footnote)
+                                Text(line).font(.footnote).foregroundStyle(IngrePalette.textSecondary)
                             }
                         }
                         .accessibilityIdentifier("nutrition-badge")
@@ -175,7 +177,7 @@ struct PhoneView: View {
                 ForEach(extras, id: \.self) { Text($0).frame(minHeight: 44) }
                 if appearanceOverride {
                     Text("Appearance").font(.title2).accessibilityAddTraits(.isHeader)
-                    Picker("Appearance", selection: $appearance) {
+                    Picker("Appearance", selection: appearanceSelection) {
                         ForEach(AppearanceChoice.allCases, id: \.self) { Text($0.label).tag($0) }
                     }
                     .pickerStyle(.segmented)
@@ -187,7 +189,7 @@ struct PhoneView: View {
             }
             .padding(16)
         }
-        .preferredColorScheme(schemeOverride(for: appearance))
+        .ingrePageColours()
         .onAppear {
             open = exploreStartsOpen(pickedCount: memory.copies.count, savedRequested: false)
             // C.8: restore the saved list and extras
@@ -230,6 +232,14 @@ struct PhoneView: View {
             opened.insert(id)
             currentRecipe = id
         }
+    }
+
+    /// C.15: reads the shared choice and saves a new one for the next launch
+    private var appearanceSelection: Binding<AppearanceChoice> {
+        Binding(
+            get: { appearanceModel?.choice ?? .initial },
+            set: { appearanceModel?.select($0) }
+        )
     }
 
     @ViewBuilder private var exploreBody: some View {
@@ -485,6 +495,8 @@ struct IngreApp: App {
         arguments: ProcessInfo.processInfo.arguments,
         serverFlags: LaunchServerFlags.kept
     )
+    /// C.15: the saved appearance override (System, Light or Dark), read once at launch
+    @State private var appearanceModel = AppearanceModel()
     /// C.16: off by default; `-IngreHaptics YES` or the INGRE_HAPTICS condition turns it on
     private let hapticsOn = featureEnabled(
         "-IngreHaptics",
@@ -512,7 +524,9 @@ struct IngreApp: App {
                     RootView(splitView: splitView, cookMode: cookMode, siri: siri, shareImport: shareImport, appearanceOverride: appearanceOverride, hapticsOn: hapticsOn, plannerOn: plannerOn, cookTimer: cookTimer, ocr: ocr, barcode: barcode, localStore: localStore, expiryAlerts: expiryAlerts, badgesOn: badgesOn, handoffOn: handoffOn)
                 }
             }
-            .tint(Color("AppPrimary"))
+            .tint(IngrePalette.primary)
+            .environment(\.appearanceModel, appearanceModel)
+            .preferredColorScheme(schemeOverride(for: appearanceModel.choice))
             // D.9: ask the server for its flags in the background and keep them for the next launch.
             // Launch never waits for this; offline or a bad answer keeps the last list.
             .task { await FeatureFlagsClient().refresh() }
