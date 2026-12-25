@@ -3,6 +3,13 @@ import type { Translate } from '../../i18n/useT'
 import type { FC, FormEvent } from 'react'
 import { useEffect, useRef, useState } from 'react'
 import { useApolloClient, useMutation, useQuery } from '@apollo/client'
+import {
+  offlineSyncOn,
+  queueAfterFailure,
+  queueChange,
+  shouldQueueNow
+} from '../../utils/sync/offlineGate'
+import { newOfflineId } from '../../utils/sync/offlineQueue'
 import { Button } from 'react-aria-components'
 import NotLoggedIn from '../../components/NotLoggedIn'
 import { PrimaryButton } from '../../components/PrimaryButton'
@@ -253,6 +260,23 @@ const Importer: FC<{ pollMs: number }> = ({ pollMs }) => {
     setProblem(found)
     if (found !== null) return
     setMessage('')
+    if (shouldQueueNow()) {
+      // B.9: offline, the save waits in the offline queue.
+      const input = toRecipeInput(current)
+      queueChange({
+        key: 'saved-import:' + input.name,
+        kind: 'saveRecipe',
+        payload: { input, localId: newOfflineId() }
+      })
+        .then(() => {
+          setSavedName(input.name)
+          setDraft(null)
+          setJobId(null)
+          setAddress('')
+        })
+        .catch(() => setMessage(t('importRecipe.saveFailed')))
+      return
+    }
     save({
       variables: { input: toRecipeInput(current) },
       onCompleted: ({ saveRecipe }) => {
@@ -262,7 +286,25 @@ const Importer: FC<{ pollMs: number }> = ({ pollMs }) => {
         setJobId(null)
         setAddress('')
       }
-    }).catch(() => setMessage(t('importRecipe.saveFailed')))
+    }).catch(async (error: unknown) => {
+      // B.9: a save that failed because the server could not be reached waits to sync.
+      const input = toRecipeInput(current)
+      const queued =
+        offlineSyncOn() &&
+        (await queueAfterFailure(error, {
+          key: 'saved-import:' + input.name,
+          kind: 'saveRecipe',
+          payload: { input, localId: newOfflineId() }
+        }))
+      if (queued) {
+        setSavedName(input.name)
+        setDraft(null)
+        setJobId(null)
+        setAddress('')
+        return
+      }
+      setMessage(t('importRecipe.saveFailed'))
+    })
   }
 
   const failed = job !== null && job.status === 'FAILED'

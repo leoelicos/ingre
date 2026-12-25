@@ -278,4 +278,50 @@ describe('lazy route code-splitting', () => {
     ).toBeInTheDocument()
     expect(await screen.findByRole('contentinfo')).toBeInTheDocument()
   })
+
+  it('B.9: loads the pending-sync status lazily only with the offlinesync flag', async () => {
+    localStorage.setItem(
+      'ingre.syncQueue',
+      JSON.stringify([
+        {
+          clientId: 'c1',
+          key: 'saved-remove:a',
+          kind: 'removeRecipe',
+          payload: { recipeId: 'a' },
+          updatedAt: 1
+        }
+      ])
+    )
+    Object.defineProperty(navigator, 'onLine', {
+      configurable: true,
+      value: false
+    })
+    try {
+      openAt('/?flags=offlinesync')
+      expect(await screen.findByText(/1 change waiting to sync/)).toBeVisible()
+    } finally {
+      Object.defineProperty(navigator, 'onLine', {
+        configurable: true,
+        value: true
+      })
+    }
+  })
+
+  it('B.9: flag off, no pending-sync status even with queued changes', async () => {
+    localStorage.setItem(
+      'ingre.syncQueue',
+      JSON.stringify([
+        {
+          clientId: 'c1',
+          key: 'k',
+          kind: 'removeRecipe',
+          payload: { recipeId: 'a' },
+          updatedAt: 1
+        }
+      ])
+    )
+    openAt('/')
+    await screen.findAllByRole('heading')
+    expect(screen.queryByText(/waiting to sync/)).toBeNull()
+  })
 })

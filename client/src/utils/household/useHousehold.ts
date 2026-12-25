@@ -4,7 +4,7 @@
  * Changes you make show at once (optimistic) and Apollo takes them back when the server refuses.
  */
 import { useState } from 'react'
-import { useMutation, useQuery } from '@apollo/client'
+import { useApolloClient, useMutation, useQuery } from '@apollo/client'
 import {
   ADD_HOUSEHOLD_ITEM,
   CREATE_HOUSEHOLD,
@@ -22,6 +22,17 @@ import type {
   HouseholdItem
 } from '../../lib/apollo/graphQL/typedefs'
 import { appendItem, dropItem } from './householdCache'
+import {
+  dropQueuedChange,
+  offlineSyncOn,
+  queueAfterFailure,
+  queueChange,
+  queuedChange,
+  replaceQueuedChange,
+  shouldQueueNow
+} from '../sync/offlineGate'
+import type { OfflineChange } from '../sync/offlineGate'
+import { isOfflineId, newOfflineId } from '../sync/offlineQueue'
 
 /** Within the plan's 5 to 10 seconds. */
 export const POLL_INTERVAL_MS = 5000
@@ -50,6 +61,7 @@ const cannotLoad = <T>(query: Polled<T>): boolean =>
   query.error !== undefined && answer(query) === undefined
 
 export const useHousehold = () => {
+  const { cache } = useApolloClient()
   const [failure, setFailure] = useState<Failure | null>(null)
   const fail = (kind: Failure) => () => setFailure(kind)
 
@@ -100,6 +112,90 @@ export const useHousehold = () => {
       await run(...args)
     }
 
+  /* B.9: changes made offline wait in the offline queue and show on the cached list. */
+  const showItem = (item: HouseholdItem) =>
+    appendItem(cache, { addHouseholdItem: item })
+  const showChecked = (itemId: string, checked: boolean) =>
+    cache.updateQuery({ query: GET_HOUSEHOLD_ITEMS }, (cached) =>
+      cached === null
+        ? cached
+        : {
+            getHouseholdItems: cached.getHouseholdItems.map((entry) =>
+              entry._id === itemId ? { ...entry, checked } : entry
+            )
+          }
+    )
+
+  const addLater = async (name: string) => {
+    const localId = newOfflineId()
+    await queueChange({
+      key: 'household-add:' + localId,
+      kind: 'addHouseholdItem',
+      payload: { name, ingredientId: null, localId, checked: false }
+    })
+    showItem({
+      __typename: 'HouseholdItem',
+      _id: localId,
+      name,
+      ingredientId: null,
+      checked: false
+    })
+  }
+
+  const toggleLater = async (item: HouseholdItem) => {
+    const checked = !item.checked
+    if (isOfflineId(item._id)) {
+      const queued = await queuedChange('household-add:' + item._id)
+      if (queued !== undefined) {
+        await replaceQueuedChange('household-add:' + item._id, {
+          ...(queued.payload as object),
+          checked
+        })
+        showChecked(item._id, checked)
+        return
+      }
+    }
+    await queueChange({
+      key: 'household:' + item._id,
+      kind: 'setHouseholdItemChecked',
+      payload: { itemId: item._id, checked }
+    })
+    showChecked(item._id, checked)
+  }
+
+  const removeLater = async (item: HouseholdItem) => {
+    if (
+      isOfflineId(item._id) &&
+      (await dropQueuedChange('household-add:' + item._id)) > 0
+    ) {
+      dropItem(cache, item._id)
+      return
+    }
+    await dropQueuedChange('household:' + item._id)
+    await queueChange({
+      key: 'household:' + item._id,
+      kind: 'removeHouseholdItem',
+      payload: { itemId: item._id }
+    })
+    dropItem(cache, item._id)
+  }
+
+  /**
+   * B.9: sends a change. With onError, Apollo resolves with the error instead of
+   * rejecting. When the server could not be reached and the
+   * flag is on, the change waits in the queue and `show` puts it on the list.
+   */
+  const sendOrQueue = async (
+    send: () => Promise<{ error?: unknown; errors?: unknown }>,
+    change: () => OfflineChange,
+    show: () => void
+  ): Promise<void> => {
+    const outcome = await send()
+    const error = outcome.error ?? outcome.errors
+    if (error === undefined || error === null) return
+    if (offlineSyncOn() && (await queueAfterFailure(error, change()))) show()
+  }
+
   return {
     household,
     items,
@@ -114,34 +210,81 @@ export const useHousehold = () => {
     create: act(() => createMutation()),
     join: act((code: string) => joinMutation({ variables: { code } })),
     leave: act(() => leaveMutation()),
-    add: act((name: string) =>
-      addMutation({
-        variables: { name, ingredientId: null },
-        optimisticResponse: {
-          addHouseholdItem: {
+    add: act(async (name: string) => {
+      if (shouldQueueNow()) {
+        await addLater(name)
+        return
+      }
+      const localId = newOfflineId()
+      await sendOrQueue(
+        () =>
+          addMutation({
+            variables: { name, ingredientId: null },
+            optimisticResponse: {
+              addHouseholdItem: {
+                __typename: 'HouseholdItem',
+                _id: pendingId(),
+                name,
+                ingredientId: null,
+                checked: false
+              }
+            }
+          }),
+        () => ({
+          key: 'household-add:' + localId,
+          kind: 'addHouseholdItem',
+          payload: { name, ingredientId: null, localId, checked: false }
+        }),
+        () =>
+          showItem({
             __typename: 'HouseholdItem',
-            _id: pendingId(),
+            _id: localId,
             name,
             ingredientId: null,
             checked: false
-          }
-        }
-      })
-    ),
-    toggle: act((item: HouseholdItem) =>
-      checkMutation({
-        variables: { itemId: item._id, checked: !item.checked },
-        optimisticResponse: {
-          setHouseholdItemChecked: { ...item, checked: !item.checked }
-        }
-      })
-    ),
-    remove: act((item: HouseholdItem) =>
-      removeMutation({
-        variables: { itemId: item._id },
-        optimisticResponse: { removeHouseholdItem: true },
-        update: (cache) => dropItem(cache, item._id)
-      })
-    )
+          })
+      )
+    }),
+    toggle: act(async (item: HouseholdItem) => {
+      if (shouldQueueNow()) {
+        await toggleLater(item)
+        return
+      }
+      await sendOrQueue(
+        () =>
+          checkMutation({
+            variables: { itemId: item._id, checked: !item.checked },
+            optimisticResponse: {
+              setHouseholdItemChecked: { ...item, checked: !item.checked }
+            }
+          }),
+        () => ({
+          key: 'household:' + item._id,
+          kind: 'setHouseholdItemChecked',
+          payload: { itemId: item._id, checked: !item.checked }
+        }),
+        () => showChecked(item._id, !item.checked)
+      )
+    }),
+    remove: act(async (item: HouseholdItem) => {
+      if (shouldQueueNow()) {
+        await removeLater(item)
+        return
+      }
+      await sendOrQueue(
+        () =>
+          removeMutation({
+            variables: { itemId: item._id },
+            optimisticResponse: { removeHouseholdItem: true },
+            update: (cache) => dropItem(cache, item._id)
+          }),
+        () => ({
+          key: 'household:' + item._id,
+          kind: 'removeHouseholdItem',
+          payload: { itemId: item._id }
+        }),
+        () => dropItem(cache, item._id)
+      )
+    })
   }
 }

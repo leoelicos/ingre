@@ -798,5 +798,12 @@
     "panelBody": "This section could not load.",
     "retry": "Try again",
     "reload": "Reload page"
+  },
+  "offlineSync": {
+    "waiting_one": "1 change waiting to sync — will sync when back online",
+    "waiting_other": "{{count}} changes waiting to sync — will sync when back online",
+    "failed_one": "1 change could not sync — it is still waiting",
+    "failed_other": "{{count}} changes could not sync — they are still waiting",
+    "syncNow": "Sync now"
   }
 }
