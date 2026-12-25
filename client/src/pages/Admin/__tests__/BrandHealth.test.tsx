@@ -21,8 +21,7 @@ const show = (load?: () => Promise<never> | Promise<unknown>) =>
     </MemoryRouter>
   )
 
-const flagOn = () =>
-  window.history.pushState({}, '', '/admin/brand-health?flags=brandhealth')
+const flagOn = () => localStorage.setItem('ingre.flags', '["brandhealth"]')
 
 describe('Feature: Brand health dashboard (D.20)', () => {
   it('Scenario: default loader, signed out (no Firebase token), it says admins only', async () => {

@@ -303,7 +303,7 @@ describe('Feature: the planner is behind the planner flag (A.13)', () => {
     const first = renderList()
     expect(screen.queryByRole('region', { name: 'Meal planner' })).toBeNull()
     first.unmount()
-    window.history.pushState({}, '', '/?flags=planner')
+    localStorage.setItem('ingre.flags', '["planner"]')
     renderList()
     expect(
       await screen.findByRole('region', { name: 'Meal planner' })

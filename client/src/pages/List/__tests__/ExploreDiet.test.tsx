@@ -26,7 +26,7 @@ describe('Explore dietary filter behind the nutrition flag (A.14)', () => {
   })
 
   it('Scenario: flag on, choosing Vegan hides recipes, counts the filter and Clear undoes it', () => {
-    window.history.pushState({}, '', '/?flags=nutrition')
+    localStorage.setItem('ingre.flags', '["nutrition"]')
     renderList()
     openSheet()
     openFilter()

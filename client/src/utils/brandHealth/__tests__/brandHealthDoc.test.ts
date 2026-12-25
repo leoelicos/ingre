@@ -57,7 +57,7 @@ describe('docs/BRAND_HEALTH.md (D.20)', () => {
 
   it('names the client page and its flag, matching the client', () => {
     expect(DOC).toContain('/admin/brand-health')
-    expect(DOC).toContain('?flags=brandhealth')
+    expect(DOC).toContain('`brandhealth` flag')
     expect(FLAGS).toContain('brandhealth')
     expect(read('client/src/App.tsx')).toContain('path="/admin/brand-health"')
   })

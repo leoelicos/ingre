@@ -25,7 +25,8 @@ describe('Seasonal banner in the app (D.18)', () => {
   })
 
   it('is not shown with ?flags=seasonal while no campaign is defined', async () => {
-    open('/?flags=seasonal')
+    localStorage.setItem('ingre.flags', '["seasonal"]')
+    open('/')
     await screen.findByRole('main')
     expect(screen.queryByTestId('seasonal-banner')).toBeNull()
   })

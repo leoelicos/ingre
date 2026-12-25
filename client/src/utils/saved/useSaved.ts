@@ -3,7 +3,7 @@ import { translate } from '../../i18n'
 import type { ApolloCache } from '@apollo/client'
 import { useApolloClient, useMutation, useQuery } from '@apollo/client'
 import { useState } from 'react'
-import { isEnabled, resolveFlags } from '../flags/flags'
+import { useFlag } from '../flags/useFlag'
 import { REMOVE_RECIPE, SAVE_RECIPE } from '../../lib/apollo/graphQL/mutations'
 import { GET_SAVED_RECIPES } from '../../lib/apollo/graphQL/queries'
 import type { SavedRecipe } from '../../lib/apollo/graphQL/typedefs'
@@ -55,10 +55,7 @@ export const optimisticSaved = (
 export const useSaved = (loggedIn: boolean) => {
   const { cache } = useApolloClient()
   const { data, loading } = useQuery(GET_SAVED_RECIPES, { skip: !loggedIn })
-  const optimistic = isEnabled(
-    'optimistic',
-    resolveFlags(window.location.search)
-  )
+  const optimistic = useFlag('optimistic')
   const recipes = data?.getSavedRecipes ?? []
   const [error, setError] = useState('')
   const [save] = useMutation(SAVE_RECIPE, {

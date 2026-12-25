@@ -13,7 +13,7 @@ import {
  * shows a status message that the free-tier server may be waking up. It sits just under
  * the sticky header, across the screen, so the bottom-right floating buttons and the
  * voice commands control never cover it.
- * Behind the `coldstart` flag (`?flags=coldstart`).
+ * Behind the `coldstart` flag (turned on in Settings).
  */
 export const ColdStartNotice: FC = () => {
   const enabled = useFlag('coldstart')

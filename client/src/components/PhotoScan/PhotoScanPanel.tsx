@@ -1,11 +1,15 @@
 import type { ChangeEvent, FC } from 'react'
-import { useState } from 'react'
-import { Button } from 'react-aria-components'
+import { useEffect, useState, useSyncExternalStore } from 'react'
+import { Link } from 'react-router-dom'
 import { useT } from '../../i18n'
 import type { LibraryIngredient } from '../../types/library'
-import { allowModel, modelAllowed } from '../../utils/photoscan/consent'
+import {
+  modelState,
+  refreshModelState,
+  subscribeModelState
+} from '../../utils/photoscan/modelStore'
 import type { Scanner } from '../../utils/photoscan/scan'
-import { PHOTO_MODEL, scanPhoto } from '../../utils/photoscan/scan'
+import { scanPhoto } from '../../utils/photoscan/scan'
 import type { Suggestion } from '../../utils/photoscan/suggest'
 import { resolveNames, suggest } from '../../utils/photoscan/suggest'
 import { ConfirmList } from './ConfirmList'
@@ -14,19 +18,17 @@ import { ConfirmList } from './ConfirmList'
  * Photo scan (A.1), inside the Extra sheet and behind the photoscan flag. A photo from the
  * camera or the files goes to a free model that runs on this device; it suggests items, the
  * person checks and edits them, and only a press on "Add … to Extra" adds anything. The
- * model is downloaded only after the person agrees. Typing items always works, with or
- * without a photo, and when the scan fails.
+ * model is downloaded from Settings, under AI & Models; until it is on this device the
+ * panel links there. Typing items always works, with or without a photo, and when the
+ * scan fails.
  */
 
 type Step =
   | { readonly kind: 'ready' }
-  | { readonly kind: 'ask'; readonly photo: File }
   | { readonly kind: 'working'; readonly progress: number | null }
 
 const PICK =
   'inline-flex min-h-[44px] cursor-pointer items-center justify-center rounded-control border border-text-secondary px-3 font-semibold text-text peer-focus-visible:focus-ring'
-const BUTTON =
-  'inline-flex min-h-[44px] items-center justify-center rounded-control border border-text-secondary px-3 font-semibold text-text data-[focus-visible]:focus-ring'
 
 const PhotoInput: FC<{
   label: string
@@ -61,6 +63,15 @@ export const PhotoScanPanel: FC<{
   const [suggestions, setSuggestions] = useState<readonly Suggestion[]>([])
   const [round, setRound] = useState(0)
   const [message, setMessage] = useState('')
+  const model = useSyncExternalStore(
+    subscribeModelState,
+    modelState,
+    modelState
+  )
+  useEffect(() => {
+    void refreshModelState()
+  }, [])
+  const modelReady = model.kind === 'ready'
 
   const run = async (photo: File): Promise<void> => {
     setMessage(t('photoscan.working'))
@@ -80,8 +91,7 @@ export const PhotoScanPanel: FC<{
   }
 
   const picked = (photo: File): void => {
-    if (modelAllowed()) void run(photo)
-    else setStep({ kind: 'ask', photo })
+    void run(photo)
   }
 
   const confirm = (names: string[]): void => {
@@ -116,27 +126,16 @@ export const PhotoScanPanel: FC<{
       <p className="m-0 text-sm text-text-secondary">
         {t('photoscan.privacy')}
       </p>
-      {step.kind === 'ask' && (
+      {!modelReady && (
         <div className="flex flex-col gap-2">
-          <p className="m-0">
-            {t('photoscan.consent', { megabytes: PHOTO_MODEL.megabytes })}
-          </p>
-          <div className="flex gap-2">
-            <Button
-              onPress={() => {
-                allowModel()
-                void run(step.photo)
-              }}
-              className={BUTTON}
+          <p className="m-0">{t('photoscan.needsModel')}</p>
+          <div>
+            <Link
+              to="/profile?tab=ai"
+              className="inline-flex min-h-[44px] items-center rounded-control px-3 font-semibold text-primary underline focus-visible:focus-ring"
             >
-              {t('photoscan.consentYes')}
-            </Button>
-            <Button
-              onPress={() => setStep({ kind: 'ready' })}
-              className={BUTTON}
-            >
-              {t('photoscan.consentNo')}
-            </Button>
+              {t('photoscan.openModelSettings')}
+            </Link>
           </div>
         </div>
       )}
@@ -156,18 +155,20 @@ export const PhotoScanPanel: FC<{
       </p>
       {step.kind === 'ready' && (
         <>
-          <div className="flex flex-wrap gap-2">
-            <PhotoInput
-              label={t('photoscan.take')}
-              capture
-              onPick={picked}
-            />
-            <PhotoInput
-              label={t('photoscan.choose')}
-              capture={false}
-              onPick={picked}
-            />
-          </div>
+          {modelReady && (
+            <div className="flex flex-wrap gap-2">
+              <PhotoInput
+                label={t('photoscan.take')}
+                capture
+                onPick={picked}
+              />
+              <PhotoInput
+                label={t('photoscan.choose')}
+                capture={false}
+                onPick={picked}
+              />
+            </div>
+          )}
           <ConfirmList
             key={round}
             initial={suggestions}

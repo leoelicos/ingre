@@ -31,7 +31,7 @@ describe('Profile saved recipes while loading (A.17)', () => {
   })
 
   it('Scenario: flag on, skeleton rows while loading, then the saved list', async () => {
-    window.history.pushState({}, '', '/profile?flags=optimistic')
+    localStorage.setItem('ingre.flags', '["optimistic"]')
     show()
     expect(screen.getAllByTestId('saved-skeleton-row')).toHaveLength(3)
     expect(await screen.findByText(/No saved recipes yet/)).toBeInTheDocument()

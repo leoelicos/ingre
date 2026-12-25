@@ -67,7 +67,8 @@ describe('Credits in the app (D.15)', () => {
   })
 
   it('is shown with ?flags=credits', async () => {
-    open('/?flags=credits')
+    localStorage.setItem('ingre.flags', '["credits"]')
+    open('/')
     expect(
       await screen.findByRole('link', { name: 'GitHub' })
     ).toBeInTheDocument()

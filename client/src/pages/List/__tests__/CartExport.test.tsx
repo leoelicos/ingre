@@ -33,7 +33,7 @@ describe('Feature: Copy as text and Download CSV on the Ingredients list (A.18)'
   })
 
   it('Scenario: flag on, Copy as text copies the list and says so', async () => {
-    window.history.pushState({}, '', '/?flags=export')
+    localStorage.setItem('ingre.flags', '["export"]')
     renderList()
     await userEvent.click(screen.getByRole('button', { name: 'Copy as text' }))
     await waitFor(() => expect(copied).toHaveLength(1))
@@ -42,7 +42,7 @@ describe('Feature: Copy as text and Download CSV on the Ingredients list (A.18)'
   })
 
   it('Scenario: flag on, a failed copy says so', async () => {
-    window.history.pushState({}, '', '/?flags=export')
+    localStorage.setItem('ingre.flags', '["export"]')
     copyFails = true
     renderList()
     await userEvent.click(screen.getByRole('button', { name: 'Copy as text' }))
@@ -52,7 +52,7 @@ describe('Feature: Copy as text and Download CSV on the Ingredients list (A.18)'
   })
 
   it('Scenario: flag on, Download CSV saves a CSV file', async () => {
-    window.history.pushState({}, '', '/?flags=export')
+    localStorage.setItem('ingre.flags', '["export"]')
     const click = jest
       .spyOn(HTMLAnchorElement.prototype, 'click')
       .mockImplementation(() => undefined)

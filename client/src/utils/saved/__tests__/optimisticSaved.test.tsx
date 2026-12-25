@@ -24,7 +24,7 @@ const wrapper =
     <MockedProvider mocks={mocks}>{children}</MockedProvider>
 
 const flag = (on: boolean) =>
-  window.history.pushState({}, '', on ? '/?flags=optimistic' : '/')
+  localStorage.setItem('ingre.flags', on ? '["optimistic"]' : '[]')
 
 describe('Feature: Optimistic hearts (A.17)', () => {
   beforeEach(() => {

@@ -22,7 +22,7 @@ describe('switching the app to Japanese', () => {
 
   it('relabels the open page, the header, the tabs and the title, and sets <html lang>', async () => {
     const user = userEvent.setup()
-    openAt('/profile')
+    openAt('/profile?tab=appearance')
     const ja = await screen.findByRole('radio', { name: '日本語' })
     expect(document.title).toBe('Profile')
     await user.click(ja)
@@ -44,7 +44,7 @@ describe('switching the app to Japanese', () => {
 
   it('then every screen opens in Japanese, labels resolved at render time', async () => {
     const user = userEvent.setup()
-    openAt('/profile')
+    openAt('/profile?tab=appearance')
     await user.click(await screen.findByRole('radio', { name: '日本語' }))
     await user.click(screen.getByRole('link', { name: 'さがす' }))
     expect(document.title).toBe('買い物リスト')

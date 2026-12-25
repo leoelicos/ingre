@@ -39,7 +39,7 @@ export const analyticsEndpoint = (graphqlUrl: string): string =>
 
 /** Whether this device may send events now. */
 export const remoteSendingAllowed = (): boolean =>
-  isEnabled('analytics', resolveFlags('')) && hasAnalyticsConsent()
+  isEnabled('analytics', resolveFlags()) && hasAnalyticsConsent()
 
 /** Sends one event. Never throws: analytics must never break the app. */
 export const sendRemote = async (event: LoggedEvent): Promise<void> => {
