@@ -8,6 +8,12 @@ Strongly vetted common-knowledge restaurant dishes, documented as a reference li
 - id: string (primary, e.g. "spag-bol")
 - name: string (max 255) — canonical name
 - name_variations: string[] — other names for this same dish, including spellings. Not separate recipes.
+- name_original: object[] — required. The dish's name in its original language(s). Each entry has:
+  - text: string — the name in the original script
+  - lang: string — ISO 639-1 language code (zh, vi, th, ja, etc.)
+  - romanization: string — optional, standard romanization when useful
+  - note: string — optional, what this name refers to if there are multiple
+  Never replace the original name with a loose English descriptive gloss. The English `name` is a translation or common English form; `name_original` is the searchable authentic term.
 - name_line: string — one factual line on the name, for under the title. Written only when a source states it. Empty when the name's origin is not stated. No myth, no guess.
 - family: string — dishes that are the same bowl, or the obvious sibling (beef pho and chicken pho). Absent when the dish stands alone.
 - what: string — the food itself, as a noun phrase

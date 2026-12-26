@@ -22314,7 +22314,27 @@
         "note": "Wikipedia figure for a typical serving. Independent databases report roughly 475–670 kcal depending on portion size, chicken skin, and sauce."
       },
       "basis": "Wikipedia infobox (accessed 2026-12-26). Fibre and sodium vary widely by sauce and portion; not fixed on the primary source."
-    }
+    },
+    "name_original": [
+      {
+        "text": "文昌雞",
+        "lang": "zh",
+        "romanization": "Wénchāng jī",
+        "note": "The breed and the white-cut ancestor dish from Wenchang, Hainan."
+      },
+      {
+        "text": "海南雞飯",
+        "lang": "zh",
+        "romanization": "Hǎinán jī fàn",
+        "note": "Common Chinese name for the Nanyang / Singapore form."
+      },
+      {
+        "text": "ข้าวมันไก่",
+        "lang": "th",
+        "romanization": "khao man gai",
+        "note": "Thai name, literally chicken-fat rice."
+      }
+    ]
   },
   {
     "id": "hallaca",
