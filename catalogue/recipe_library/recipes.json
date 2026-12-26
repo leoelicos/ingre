@@ -800083,7 +800083,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "cushta",
@@ -800123,7 +800124,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "radapertizacion",
@@ -800163,24 +800165,45 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "rasamalai",
     "name": "Rasamalai",
     "name_variations": [],
-    "what": "El ras malai es un postre indio, popular en todo el sur de Asia. Fue creado en Bengala Occidental por el cocinero bengalí K. C. Das en 1930.​​ Es uno de los postres más famosos de esa región.​ Está basado en la rasagula, que fue inventada por el padre de K. C. Das,​​ Nobin Chandra Das en el año 1868.​",
-    "who": null,
+    "what": "Flattened paneer or rasgulla balls steeped in thickened sweet milk flavoured with cardamom, saffron and nuts.",
+    "who": "Bengali sweet makers and home kitchens.",
     "how": [
-      "Prepare Rasamalai."
+      "Prepare or use ready rasgullas or fresh chhena, flatten into discs.",
+      "Reduce milk with sugar, cardamom and saffron until slightly thickened.",
+      "Soak the cooled discs in the milk for several hours so they absorb the flavour.",
+      "Garnish with sliced almonds, pistachios and saffron."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Bengal (India and Bangladesh)",
+    "when": "Festive dessert",
+    "why": "A classic Bengali sweet",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "cuisine": "Indian",
+    "category": "dessert",
+    "core_ingredients": [
+      {
+        "ingredient_id": "chhena",
+        "quantity_note": "or rasgulla discs"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity_note": "reduced with sugar"
+      },
+      {
+        "ingredient_id": "cardamom",
+        "quantity_note": "flavouring"
+      },
+      {
+        "ingredient_id": "saffron",
+        "quantity_note": "optional"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -800188,22 +800211,30 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Rasamalai",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Rasamalai",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Rasmalai Recipe – Veg Recipes of India",
+        "url": "https://www.vegrecipesofindia.com/rasmalai-recipe/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Rasamalai. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Rasamalai. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Rasamalai. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Rasamalai. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Rasamalai. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the classic chhena discs in sweetened flavoured milk.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Bengal",
+      "lineage": "Bengali sweet tradition",
+      "notes": "Name means 'juicy cream'."
+    },
+    "reference_context": "Popular festive and everyday Bengali mithai.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Bengali dessert of soft chhena discs soaked in sweetened, cardamom-and-saffron milk.",
+    "history": "A well-known Bengali dessert of fresh cheese balls soaked in cardamom-saffron milk.",
+    "name_original": [
+      {
+        "text": "রসমালাই",
+        "lang": "bn"
+      }
+    ]
   },
   {
     "id": "cultivo-de-celulas-de-insecto",
@@ -800243,7 +800274,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "tres-musicos",
@@ -800283,7 +800315,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "joloches",
@@ -800323,7 +800356,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "acido-laurico",
@@ -800409,24 +800443,45 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "umm-ali",
     "name": "Umm Ali",
     "name_variations": [],
-    "what": "Umm Ali, Om Ali u Oumm Ali (árabe egipcio: ام على, \"La madre de Ali\") es un postre egipcio tradicional. A base de pasta de hojaldre (o pan) y almendras. Se lo suele servir caliente, pudiéndoselo acompañar con una cuchara de helado. Se caracteriza por su aroma a almendras.​​",
-    "who": null,
+    "what": "Layers of puff pastry or phyllo, raisins, coconut and nuts soaked in sweetened milk, topped with cream and baked until golden.",
+    "who": "Egyptian kitchens.",
     "how": [
-      "Prepare Umm Ali."
+      "Bake or use leftover pastry pieces and layer them in a dish with nuts, raisins and coconut.",
+      "Pour hot sweetened milk over the layers.",
+      "Top with whipped cream or thick cream and a little sugar.",
+      "Bake until the top is golden and the pastry is soft underneath."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Egypt",
+    "when": "Dessert, often for gatherings",
+    "why": "A classic Egyptian pudding",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "cuisine": "Egyptian",
+    "category": "dessert",
+    "core_ingredients": [
+      {
+        "ingredient_id": "puff-pastry",
+        "quantity_note": "or phyllo or bread"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity_note": "sweetened"
+      },
+      {
+        "ingredient_id": "nuts",
+        "quantity_note": "almonds, pistachios"
+      },
+      {
+        "ingredient_id": "cream",
+        "quantity_note": "for topping"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -800434,39 +800489,74 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Umm Ali",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Umm_Ali",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Umm Ali – The Mediterranean Dish",
+        "url": "https://www.themediterraneandish.com/umm-ali-egyptian-bread-pudding/",
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Om Ali – Alphafoodie",
+        "url": "https://www.alphafoodie.com/om-ali-egyptian-bread-pudding/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Umm Ali. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Umm Ali. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Umm Ali. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Umm Ali. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Umm Ali. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the classic pastry-milk-nuts baked pudding.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Egypt",
+      "lineage": "Egyptian dessert tradition",
+      "notes": "Name means 'Mother of Ali'."
+    },
+    "reference_context": "Beloved Egyptian comfort dessert.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Egyptian dessert of broken pastry or bread soaked in sweet milk, baked with nuts and cream.",
+    "history": "A traditional Egyptian baked pudding of pastry soaked in sweet milk with nuts and cream.",
+    "name_original": [
+      {
+        "text": "أم علي",
+        "lang": "ar"
+      }
+    ]
   },
   {
     "id": "sheer-korma",
     "name": "Sheer korma",
     "name_variations": [],
-    "what": "Sheer korma denominado también Sheer Khurma, que significa leche con dátiles en idioma urdu, es un plato dulce típico de la cocina de la India y Pakistán. Se trata de un pudding elaborado con vermicelli, leche, azafrán, azúcar, dátiles (Khurma), así como diversas especies y ghee.​ No existe una forma o receta única de preparación, cada cocinero/a lo prepara con estos ingredientes siguiendo sus propios gustos o los de la tradición familiar.​ Se suele preparar en las...",
-    "who": null,
+    "what": "Thin vermicelli simmered in sweetened milk with dates, almonds, pistachios and cardamom, often for Eid.",
+    "who": "Pakistani and North Indian households.",
     "how": [
-      "Prepare Sheer korma."
+      "Fry or toast fine vermicelli and nuts in ghee.",
+      "Add milk, sugar, cardamom and sliced dates; simmer gently until the vermicelli is soft and the milk has thickened slightly.",
+      "Finish with saffron if desired and extra nuts.",
+      "Serve warm or chilled."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Pakistan and northern India",
+    "when": "Eid and festive occasions",
+    "why": "A celebratory dessert",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "cuisine": "Pakistani",
+    "category": "dessert",
+    "core_ingredients": [
+      {
+        "ingredient_id": "vermicelli",
+        "quantity_note": "fine seviyan"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity_note": "sweetened"
+      },
+      {
+        "ingredient_id": "dates",
+        "quantity_note": "dried, sliced"
+      },
+      {
+        "ingredient_id": "cardamom",
+        "quantity_note": "flavouring"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -800474,22 +800564,37 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Sheer korma",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Sheer_korma",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Sheer Khurma – Recipe52",
+        "url": "https://recipe52.com/sheer-khurma-recipe-pakistani/",
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Sheer Khurma – Mirchi Tales",
+        "url": "https://www.mirchitales.com/sheer-khurma-eid-dessert/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Sheer korma. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Sheer korma. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Sheer korma. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Sheer korma. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Sheer korma. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the classic vermicelli-milk-dates-nuts method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "South Asia",
+      "lineage": "Eid dessert tradition",
+      "notes": "Sheer means milk; korma here refers to the dates."
+    },
+    "reference_context": "Standard Eid morning or festive pudding.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Pakistani and Indian festive milk pudding of vermicelli, dates, nuts and cardamom.",
+    "history": "A traditional festive milk pudding served especially at Eid across Pakistan and India.",
+    "name_original": [
+      {
+        "text": "شیر خرمہ",
+        "lang": "ur"
+      }
+    ]
   },
   {
     "id": "burgeranch",
@@ -800529,7 +800634,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "pasta-de-hojaldre",
@@ -800569,7 +800675,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "receptor-de-gusto",
@@ -800609,7 +800716,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "jabon-de-acero-inoxidable",
@@ -800649,7 +800757,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "xicolatada",
@@ -800689,7 +800798,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "eurochocolate",
@@ -800729,7 +800839,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "banadora",
@@ -800769,7 +800880,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "chispas-de-chocolate",
@@ -800809,7 +800921,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "chocolataire",
@@ -800849,7 +800962,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "papas-fritas-cubiertas-de-chocolate",
@@ -800889,7 +801003,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "barco-de-platano",
@@ -800929,7 +801044,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "pastel-de-frijoles",
@@ -800969,7 +801085,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "taza-frozie",
@@ -801020,7 +801137,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "cuerda-del-timpano",
@@ -801060,7 +801178,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "avgofeta",
@@ -801100,7 +801219,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "germen-de-cereal",
@@ -801140,7 +801260,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "superbeef",
@@ -801180,7 +801301,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "tarta-de-mantequilla",
@@ -801220,7 +801342,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "alimentos-saludables",
@@ -801260,7 +801383,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "banadesa",
@@ -801300,7 +801424,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "lengua-de-res",
@@ -801340,24 +801465,45 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "pollo-tatsuta",
     "name": "Pollo Tatsuta",
     "name_variations": [],
-    "what": "Pollo Tatsuta (チキンタツタ) es un estilo de pollo frito japonés. Tatsuta indica una forma de cocinar, que son un tipo de frituras. Después de marinar la carne/pescado, se rocía la carne con el japonés katakuri-ko (fécula de patata) antes de freír. Se puede utilizar el almidón de maíz, si no se tiene katakuriko. Los platos tatsuta se cocinan con carne de cerdo o la caballa también. También se puede servir con pan para el almuerzo como una especie de sándwich.",
-    "who": null,
+    "what": "Bite-sized chicken pieces marinated in soy, sake and ginger, dusted with potato starch and deep-fried until crisp.",
+    "who": "Japanese kitchens and izakaya.",
     "how": [
-      "Prepare Pollo Tatsuta."
+      "Cut chicken into bite-sized pieces and marinate in soy sauce, sake, grated ginger and garlic.",
+      "Dust thoroughly with potato starch (katakuriko).",
+      "Fry in oil at moderate heat until cooked through and the crust is crisp, optionally finishing hotter for extra colour.",
+      "Drain and serve with lemon."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Japan",
+    "when": "Snack or side",
+    "why": "A popular fried chicken style",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "cuisine": "Japanese",
+    "category": "main",
+    "core_ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity_note": "thigh pieces"
+      },
+      {
+        "ingredient_id": "soy-sauce",
+        "quantity_note": "for marinade"
+      },
+      {
+        "ingredient_id": "potato-starch",
+        "quantity_note": "for coating"
+      },
+      {
+        "ingredient_id": "ginger",
+        "quantity_note": "grated"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -801365,22 +801511,37 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Pollo Tatsuta",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Pollo_Tatsuta",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Chicken Tatsuta Age – Sudachi",
+        "url": "https://sudachirecipes.com/chicken-tatsuta-age/",
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Japanese Fried Chicken (Tatsuta-Age) – Milk Street",
+        "url": "https://www.177milkstreet.com/recipes/japanese-fried-chicken-tatsuta-age",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Pollo Tatsuta. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Pollo Tatsuta. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Pollo Tatsuta. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Pollo Tatsuta. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Pollo Tatsuta. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the soy-sake marinade and potato-starch coating of tatsuta-age.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Japan",
+      "lineage": "Japanese agemono tradition",
+      "notes": "A specific style of karaage using potato starch."
+    },
+    "reference_context": "Common home and izakaya fried chicken.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Japanese fried chicken marinated in soy and sake then coated in potato starch.",
+    "history": "Tatsuta-age is a classic Japanese method of marinated, starch-coated fried chicken.",
+    "name_original": [
+      {
+        "text": "竜田揚げ",
+        "lang": "ja"
+      }
+    ]
   },
   {
     "id": "fosfatidos-de-amonio",
@@ -801420,7 +801581,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "queso-costeno",
@@ -801460,24 +801622,45 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "puntarelle",
     "name": "Puntarelle",
     "name_variations": [],
-    "what": "El Puntarelle también conocido como \"Cicoria Catalogna\" ó \"Cicoria asparago\", es un tipo de achicoria que se cultiva habitualmente en Italia, sobre todo en la zona de Roma, donde es muy apreciado por su gusto amargo.",
-    "who": "Italian kitchens and trattorie.",
+    "what": "The pale shoots of Catalogna chicory sliced thin, soaked until they curl, and tossed with an anchovy-garlic vinaigrette.",
+    "who": "Roman kitchens.",
     "how": [
-      "Prepare Puntarelle."
+      "Separate the pale shoots from the head and slice them lengthwise.",
+      "Soak in ice water until they curl and crisp.",
+      "Make a dressing by mashing anchovy and garlic, then whisking with vinegar and olive oil.",
+      "Toss the drained shoots with the dressing and parsley or capers if desired."
     ],
-    "where": "Italy",
-    "when": null,
-    "why": null,
+    "where": "Rome, Italy",
+    "when": "Winter and early spring",
+    "why": "A classic Roman salad",
     "disambiguation": null,
     "cuisine": "Italian",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "category": "salad",
+    "core_ingredients": [
+      {
+        "ingredient_id": "puntarelle",
+        "quantity_note": "shoots"
+      },
+      {
+        "ingredient_id": "anchovy",
+        "quantity_note": "for dressing"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity_note": "for dressing"
+      },
+      {
+        "ingredient_id": "olive-oil",
+        "quantity_note": "for dressing"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -801485,50 +801668,74 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Puntarelle",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Puntarelle",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Puntarelle Alla Romana – Serious Eats",
+        "url": "https://www.seriouseats.com/puntarelle-alla-romana-recipe-7091445",
+        "accessed": "2026-12-26",
+        "verified": true
       },
       {
         "kind": "opened-page",
-        "title": "Puntarelle",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q1633480",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "Puntarelle Alla Romana – Saveur",
+        "url": "https://www.saveur.com/recipes/puntarelle-alla-romana/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Puntarelle. The lead was read. Cuisine stays Italian. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Puntarelle. The lead does not name one origin. Cuisine stays Italian. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Puntarelle. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Puntarelle. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Puntarelle. No tight frame naming one cuisine was applied. Cuisine stays Italian. Score stays 3.",
+    "source_notes": "Cooklang follows the classic curled shoots with anchovy-garlic dressing.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Rome",
+      "lineage": "Roman salad tradition",
+      "notes": "Seasonal winter chicory."
+    },
+    "reference_context": "Iconic Roman vegetable preparation.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Roman salad of curly chicory shoots dressed with anchovy, garlic and vinegar.",
+    "history": "A traditional Roman way of preparing the bitter chicory shoots with a robust anchovy dressing.",
+    "name_original": [
+      {
+        "text": "Puntarelle alla romana",
+        "lang": "it"
+      }
+    ]
   },
   {
     "id": "pastel-whoopie",
     "name": "Pastel Whoopie",
     "name_variations": [],
-    "what": "El Whoopie pie es un dulce estadounidense considerado tanto una galleta como un pastel. Se hace con dos piezas de pastel de chocolate (a veces de calabaza) con crema dulce o glaseado intercalado entre ellos.​",
-    "who": null,
+    "what": "Two round chocolate cake-like cookies sandwiched around a sweet filling, popular in New England and Pennsylvania Dutch areas.",
+    "who": "New England and Amish/Pennsylvania Dutch bakers.",
     "how": [
-      "Prepare Pastel Whoopie."
+      "Mix a soft chocolate cake batter and drop rounds onto baking sheets.",
+      "Bake until just set and cool completely.",
+      "Sandwich pairs with a buttercream, flour-based cream or marshmallow filling.",
+      "Serve at room temperature."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Northeastern United States",
+    "when": "Snack or dessert",
+    "why": "A regional American treat",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "cuisine": "American",
+    "category": "dessert",
+    "core_ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity_note": "for cakes"
+      },
+      {
+        "ingredient_id": "cocoa",
+        "quantity_note": "for cakes"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity_note": "for filling"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity_note": "for filling"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -801536,22 +801743,37 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Pastel Whoopie",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Pastel_Whoopie",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Classic Chocolate Whoopie Pies – King Arthur Baking",
+        "url": "https://www.kingarthurbaking.com/recipes/classic-chocolate-whoopie-pies-recipe",
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Whoopie Pies – Sugar Spun Run",
+        "url": "https://sugarspunrun.com/gobs-whoopie-pies/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Pastel Whoopie. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Pastel Whoopie. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Pastel Whoopie. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Pastel Whoopie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Pastel Whoopie. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the classic soft chocolate cakes with creamy filling.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "United States (New England / Pennsylvania Dutch)",
+      "lineage": "American regional baking",
+      "notes": "Also known as gobs."
+    },
+    "reference_context": "Traditional New England and Amish treat.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "American sandwich cookie of soft chocolate cakes filled with a creamy or marshmallow filling.",
+    "history": "A longstanding American sandwich cake popular in New England and among Pennsylvania Dutch bakers.",
+    "name_original": [
+      {
+        "text": "Whoopie pie",
+        "lang": "en"
+      }
+    ]
   },
   {
     "id": "pastel-de-roca",
@@ -801602,7 +801824,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "rosette-pastel",
@@ -801642,7 +801865,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "reshte-joshkar",
@@ -801693,7 +801917,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "glutamato-monopotasico",
@@ -801733,7 +801958,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "diglutamato-de-calcio",
@@ -801773,7 +801999,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "glutamato-de-amonio",
@@ -801813,7 +802040,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "agente-espumante",
@@ -801899,7 +802127,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "diglutamato-de-magnesio",
@@ -801939,7 +802168,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "guanilato-de-calcio",
@@ -801979,7 +802209,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "guanilato-disodico",
@@ -802019,7 +802250,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "inosinato-de-calcio",
@@ -802059,7 +802291,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "semilla-sintetica",
@@ -802099,7 +802332,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "embriogenesis-somatica",
@@ -802139,7 +802373,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "silfio",
@@ -802179,7 +802414,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "flammulina-velutipes",
@@ -802219,7 +802455,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "explanto",
@@ -802259,7 +802496,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "hibridacion-somatica",
@@ -802299,7 +802537,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "pastel-de-semilla-de-alcaravea",
@@ -802350,7 +802589,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "breweriana",
@@ -802390,7 +802630,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "manta-termica-agricola",
@@ -802430,7 +802671,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "oleorresina-de-pimenton",
@@ -802470,7 +802712,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "benzoato-de-potasio",
@@ -802510,7 +802753,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "baipas-gastrico",
@@ -802550,7 +802794,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "benzoato-de-calcio",
@@ -802590,7 +802835,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "disulfito-de-sodio",
@@ -802630,7 +802876,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "bioconservacion",
@@ -802670,7 +802917,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "desoxigenacion",
@@ -802710,7 +802958,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "naturhouse",
@@ -802750,7 +802999,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "vegetarianismo-jaina",
@@ -802790,7 +803040,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "tortitas-de-santa-clara",
@@ -802841,7 +803092,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "chufi",
@@ -802881,7 +803133,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "limada",
@@ -802921,7 +803174,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "fed-batch",
@@ -802961,7 +803215,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "invernal",
@@ -803001,7 +803256,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "umu-pae",
@@ -803041,7 +803297,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "jalea-de-flores",
@@ -803081,7 +803338,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "nutricionismo",
@@ -803121,7 +803379,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "criba",
@@ -803161,7 +803420,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "el-pequeno-sultan",
@@ -803201,7 +803461,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "geofagia",
@@ -803241,7 +803502,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "politica-alimentaria",
@@ -803281,7 +803543,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "agrocentrismo",
@@ -803367,7 +803630,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "goma-gellan",
@@ -803407,7 +803671,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "acetato-de-isoamilo",
@@ -803493,7 +803758,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "acetoina",
@@ -803579,7 +803845,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "butirato-de-amilo",
@@ -803619,7 +803886,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "pentanoato-de-etilo",
@@ -803659,7 +803927,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "desnutricion-infantil",
@@ -803699,7 +803968,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "corazon-de-melon",
@@ -803739,7 +804009,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "sulmtaler",
@@ -803779,7 +804050,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "borjomi-agua",
@@ -803819,7 +804091,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "biotecnologia-aplicada",
@@ -803859,7 +804132,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "caballo-bayo-comida",
@@ -803899,7 +804173,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "agente-de-recubrimiento",
@@ -803985,7 +804260,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "caldo-de-salchicha",
@@ -804025,7 +804301,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "centro-cultural-coreano-en-espana",
@@ -804065,7 +804342,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "jbs-s-a",
@@ -804105,7 +804383,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "la-siega-del-heno",
@@ -804145,7 +804424,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "la-boda-campesina",
@@ -804185,7 +804465,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "capitan-iglo",
@@ -804225,7 +804506,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "real-posito-de-madrid",
@@ -804265,7 +804547,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "poder-de-los-alimentos",
@@ -804305,7 +804588,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "fumarato-de-amonio",
@@ -804345,7 +804629,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "tosta-de-bagel",
@@ -804396,7 +804681,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "propil-parahidroxibenzoato",
@@ -804436,7 +804722,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "alginato-de-propilenglicol",
@@ -804476,7 +804763,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "enzima-cortadora-infrecuente",
@@ -804516,7 +804804,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "cultivo-de-cobertura",
@@ -804556,7 +804845,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "indicacion-geografica-protegida",
@@ -804596,7 +804886,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "planticuerpo",
@@ -804636,7 +804927,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "fasnacht-pastel",
@@ -804676,7 +804968,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "carne-de-vibora",
@@ -804716,7 +805009,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "carne-de-burro",
@@ -804756,7 +805050,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "matanza-de-ganado",
@@ -804796,7 +805091,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "maltodextrina",
@@ -804836,7 +805132,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "botillo-del-bierzo",
@@ -804876,7 +805173,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "deliciosa-marta",
@@ -804916,7 +805214,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "el-vinedo-rojo",
@@ -804956,7 +805255,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "papas-mayo",
@@ -804996,7 +805296,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "ayate",
@@ -805036,7 +805337,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "cebiche",
@@ -805076,7 +805378,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "bufe-de-ensaladas",
@@ -805116,7 +805419,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "sancocho-dominicano",
@@ -805156,7 +805460,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "rimonabant",
@@ -805196,7 +805501,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "biodesinfeccion",
@@ -805236,7 +805542,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "manteca-de-coco",
@@ -805276,7 +805583,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "ley-del-minimo-de-liebig",
@@ -805316,7 +805624,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "la-embriaguez-de-noe-giovanni-bellini",
@@ -805356,7 +805665,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "anorexia-sintoma",
@@ -805396,7 +805706,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "chocolates-el-rey",
@@ -805436,7 +805747,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "las-espigadoras",
@@ -805476,7 +805788,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "horno-de-tierra",
@@ -805516,7 +805829,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "trastorno-de-la-conducta-alimentaria-no-especificado",
@@ -805556,7 +805870,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "paracentrotus-lividus",
@@ -805596,7 +805911,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "forschungsanstalt-geisenheim",
@@ -805636,7 +805952,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "paladar-cuba",
@@ -805676,7 +805993,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "five-guys",
@@ -805716,7 +806034,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "carbonacion",
@@ -805756,7 +806075,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "aquarius-bebida",
@@ -805796,7 +806116,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "retrato-de-vicenc-nubiola",
@@ -805836,7 +806157,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "uliche",
@@ -805876,7 +806198,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "sopaipleto",
@@ -805916,7 +806239,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "basque-culinary-center",
@@ -805956,7 +806280,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "reina-mundial-del-banano",
@@ -805996,7 +806321,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "asuero-y-haman-en-la-fiesta-de-ester",
@@ -806036,7 +806362,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "bodegon-con-zapato-viejo",
@@ -806076,7 +806403,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "concurso-mundial-de-bruselas",
@@ -806116,7 +806444,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "perfiles-de-paises-de-la-fao",
@@ -806156,7 +806485,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "chanchamito",
@@ -806196,7 +806526,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "manea",
@@ -806236,7 +806567,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "calor-humedo",
@@ -806276,7 +806608,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "calor-seco",
@@ -806316,7 +806649,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "furanosa",
@@ -806357,7 +806691,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "peptido-yy",
@@ -806397,7 +806732,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "institut-des-sciences-et-industries-du-vivant-et-de-l-environnement",
@@ -806437,7 +806773,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "restriccion-calorica",
@@ -806477,7 +806814,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "isoesquizomero",
@@ -806517,7 +806855,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "pasta-de-letras",
@@ -806557,7 +806896,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "comida-de-difunto",
@@ -806597,7 +806937,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "pocilga",
@@ -806637,7 +806978,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "fuddruckers",
@@ -806677,7 +807019,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "lagares-entre-las-vinas",
@@ -806717,7 +807060,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "envase-de-alimentos",
@@ -806757,7 +807101,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "jehotang",
@@ -806797,7 +807142,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "laduree",
@@ -806837,7 +807183,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "churchjela",
@@ -806877,7 +807224,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "naryn-comida",
@@ -806917,7 +807265,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "manecilla-tecnologia",
@@ -806957,7 +807306,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "rajas",
@@ -807008,7 +807358,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "hambre-mundial",
@@ -807048,7 +807399,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "mbaipy",
@@ -807099,7 +807451,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "butirometria",
@@ -807139,7 +807492,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "decoracion-de-huevos",
@@ -807179,7 +807533,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "trompo-alimenticio",
@@ -807219,7 +807574,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "banco-de-alimentos-asturias",
@@ -807259,7 +807615,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "suprema-comida",
@@ -807299,7 +807656,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "cocineros-argentinos",
@@ -807350,7 +807708,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "te-tailandes",
@@ -807401,7 +807760,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "fuente-recipiente",
@@ -807441,7 +807801,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "dieta-dash",
@@ -807481,7 +807842,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "soda-jerk",
@@ -807521,7 +807883,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "interactomica",
@@ -807561,7 +807924,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "secretomica",
@@ -807601,7 +807965,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "carboximetilcelulosa",
@@ -807641,7 +808006,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "brahma-gallina",
@@ -807692,7 +808058,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "general-nutrition-centers",
@@ -807732,7 +808099,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "albahaca-genovesa",
@@ -807783,7 +808151,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "tomate-san-marzano",
@@ -807834,7 +808203,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "substituto-del-queso",
@@ -807874,7 +808244,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "arquitectura-de-aliste",
@@ -807914,7 +808285,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "consejo-regulador-de-una-denominacion-de-origen",
@@ -807954,7 +808326,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "anentome-helena",
@@ -807994,7 +808367,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "tyson-foods",
@@ -808034,24 +808408,45 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "caldosa",
     "name": "Caldosa",
     "name_variations": [],
-    "what": "La Caldosa es un plato típico Cubano elaborado a base de viandas, carnes, especias y gran diversidad de vegetales. No confundir con la caldosa (plato costarricense a base de pescado).",
-    "who": null,
+    "what": "A thick communal soup-stew of meat and viandas (yuca, malanga, boniato, calabaza, plantain) thickened with sofrito, associated with Las Tunas.",
+    "who": "Cuban cooks, especially for neighbourhood gatherings.",
     "how": [
-      "Prepare Caldosa."
+      "Simmer pork and/or chicken with bay leaf until tender.",
+      "Add hard root vegetables (yuca, corn) then softer ones (malanga, plantain, calabaza, potato).",
+      "Stir in a sofrito of onion, pepper, garlic, cumin and oregano.",
+      "Mash some of the vegetables to thicken; season and serve for a crowd."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Cuba (especially Las Tunas)",
+    "when": "Community gatherings and celebrations",
+    "why": "A festive communal stew",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "cuisine": "Cuban",
+    "category": "main",
+    "core_ingredients": [
+      {
+        "ingredient_id": "pork",
+        "quantity_note": "or chicken, bone-in"
+      },
+      {
+        "ingredient_id": "yuca",
+        "quantity_note": "and other viandas"
+      },
+      {
+        "ingredient_id": "plantain",
+        "quantity_note": "green"
+      },
+      {
+        "ingredient_id": "corn",
+        "quantity_note": "on the cob pieces"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -808059,22 +808454,37 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Caldosa",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Caldosa",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Caldosa – Amigo Foods",
+        "url": "https://blog.amigofoods.com/caldosa/",
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Caldosa Cubana – Aroma de Cuba",
+        "url": "https://aromadecuba.com/en/blog/2026-02-12-caldosa-cubana/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Caldosa. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Caldosa. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Caldosa. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Caldosa. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Caldosa. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the classic meat-and-viandas communal stew with sofrito.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Cuba (Las Tunas)",
+      "lineage": "Cuban party-stew tradition",
+      "notes": "Famous from a 1979 Las Tunas version and subsequent song."
+    },
+    "reference_context": "Neighbourhood celebration dish.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Cuban party stew of pork or chicken with root vegetables, plantain, corn and sofrito.",
+    "history": "A thick Cuban stew of meats and starchy vegetables made in large pots for gatherings, particularly linked to Las Tunas.",
+    "name_original": [
+      {
+        "text": "Caldosa",
+        "lang": "es"
+      }
+    ]
   },
   {
     "id": "tenedores-sobre-cuchillos",
@@ -808125,7 +808535,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "cafe-gurzuf",
@@ -808165,7 +808576,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "superclasico-pelicula",
@@ -808216,24 +808628,41 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
   },
   {
     "id": "lomo-al-trapo",
     "name": "Lomo al trapo",
     "name_variations": [],
-    "what": "El lomo al trapo es un plato colombiano de relativamente reciente[¿cuándo?] aparición, principalmente preparado y consumido en la ciudad de Bogotá y sus zonas aledañas. Su mayor atractivo se centra en la técnica de cocción utilizada, que permite la conservación de los jugos naturales de la carne y de su sabor.",
-    "who": null,
+    "what": "Whole beef loin coated in coarse salt, wrapped in a damp cotton cloth, and roasted on the fire so the salt crusts and the meat stays juicy.",
+    "who": "Colombian cooks, especially around Bogotá.",
     "how": [
-      "Prepare Lomo al trapo."
+      "Lay a damp cotton cloth and cover it with a thick layer of coarse salt.",
+      "Place the whole tenderloin on the salt, wrap tightly and tie with cotton string.",
+      "Cook directly on coals or in a chimney fire, turning occasionally, until the desired internal temperature.",
+      "Rest, crack open the salt crust, brush off excess salt, slice and serve."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Colombia (especially Bogotá and the Sabana)",
+    "when": "Gatherings around a fire",
+    "why": "A dramatic roasting method",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "cuisine": "Colombian",
+    "category": "main",
+    "core_ingredients": [
+      {
+        "ingredient_id": "beef-tenderloin",
+        "quantity_note": "whole centre cut"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity_note": "coarse, thick layer"
+      },
+      {
+        "ingredient_id": "cotton-cloth",
+        "quantity_note": "for wrapping"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -808241,22 +808670,37 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Lomo al trapo",
-        "author": "",
-        "year": "",
+        "title": "Lomo al Trapo – Serious Eats",
+        "url": "https://www.seriouseats.com/lomo-al-trapo-colombian-cloth-wrapped-salt-crusted-beef-tenderloin-recipe",
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Lomo al trapo – Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Lomo_al_trapo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Lomo al trapo. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Lomo al trapo. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Lomo al trapo. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Lomo al trapo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Lomo al trapo. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the traditional salt-cloth wrap cooked on coals.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Colombia",
+      "lineage": "Colombian fire-roasting tradition",
+      "notes": "Particularly associated with Bogotá and chimneys."
+    },
+    "reference_context": "Celebrated Colombian technique for whole tenderloin.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Colombian beef tenderloin wrapped in a salt-coated cloth and cooked directly on coals.",
+    "history": "A distinctive Colombian method in which the loin is protected by a salt-encrusted cloth while roasting over open fire.",
+    "name_original": [
+      {
+        "text": "Lomo al trapo",
+        "lang": "es"
+      }
+    ]
   },
   {
     "id": "sopa-de-arroz-con-carne-en-polvo",
