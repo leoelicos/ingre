@@ -22214,7 +22214,7 @@
     "when": "Everyday hawker and home dish; national dish of Singapore.",
     "why": "To make the most of a chicken: poach for tender meat and stock, cook rice in the fat and broth, serve with bright sauces.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
+    "cuisine": "Chinese",
     "category": "main",
     "core_ingredients": [
       {
@@ -22301,7 +22301,7 @@
         "note": "Primary source for history (Wenchang chicken, Hainanese immigrants, Singapore national dish status, Yet Con, Swee Kee, Wang Yiyuan), preparation (sub-boiling poach, ice bath, rice in stock and fat with ginger, garlic, pandan), service (chilli-garlic sauce, dark soy, ginger, cucumber), associated cuisines, and 670 kcal per serving."
       }
     ],
-    "source_notes": "Cooklang based on original-language Chinese sources for 白切文昌雞 and 雞油飯 (下厨房 and corroborating Hainan accounts), not solely on English glosses. Key steps: salt, 三浸三燙, steep just below a simmer, chopstick test, ice bath, render fat for the rice. English Wikipedia supplies the Singapore / Nanyang history and national-dish status. Cuisine remains Unspecified because the dish is attested in Hainan, Singapore, Malaysia, Thailand and elsewhere.",
+    "source_notes": "Cooklang based on original-language Chinese sources for 白切文昌雞 and 雞油飯 (下厨房 and corroborating Hainan accounts), not solely on English glosses. Key steps: salt, 三浸三燙, steep just below a simmer, chopstick test, ice bath, render fat for the rice. English Wikipedia supplies the Singapore / Nanyang history and national-dish status. Cuisine is Chinese (Hainanese origin as 文昌雞 / 白切雞飯). Adoption in Singapore, Malaysia, Thailand and elsewhere is recorded in where and restaurant_presence; it does not unset the cuisine. Authenticity score remains separate.",
     "from_scratch_notes": "Pilot revised 2026-12-26: Cooklang aligned to original-language 白切 + 雞飯 method. Original-language recipe source recorded.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hainanese chicken rice. Opened page describes origin in Hainanese immigrant adaptation of Wenchang chicken and strong association with Singaporean cuisine as a national dish, while also naming other Southeast Asian countries. Score 4 (opened reference names the dish and a primary cuisine association; full Hainanese-tradition source not yet opened).",
