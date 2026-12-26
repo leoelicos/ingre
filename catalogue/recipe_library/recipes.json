@@ -108941,8 +108941,37 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, or insufficient traditional recipe evidence in this slice."
+    "is_authentic": true,
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banane-flambee",
+      "dish_name": "Banane flambée",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "French flambéed banana dessert; restaurant and home preparation",
+      "context_notes": "Classic French dessert technique. Commercial and domestic.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 15,
+        "1B_omission_sensitivity": 9,
+        "1C_lived_reach_max": {
+          "commercial": 11,
+          "domestic_kinship": 10,
+          "applied_max": 11
+        },
+        "2A_repeat_table": 10,
+        "2B_pantry_realism": 13,
+        "3A_functional_fulfilment": 10,
+        "3B_framing_honesty": 10
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 78,
+      "classification": "ADAPTIVE_COMMUNITY_STAPLE"
+    },
+    "authenticity_classification": "ADAPTIVE_COMMUNITY_STAPLE",
+    "authenticity_final_score": 78,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "banane-melba",
@@ -108993,8 +109022,37 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "is_authentic": true,
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banane-melba",
+      "dish_name": "Banane Melba",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Banana Melba dessert (bananas with ice cream and raspberry sauce); restaurant classic",
+      "context_notes": "Variant of peach Melba. Commercial dessert.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 14,
+        "1B_omission_sensitivity": 8,
+        "1C_lived_reach_max": {
+          "commercial": 10,
+          "domestic_kinship": 8,
+          "applied_max": 10
+        },
+        "2A_repeat_table": 9,
+        "2B_pantry_realism": 12,
+        "3A_functional_fulfilment": 9,
+        "3B_framing_honesty": 9
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 71,
+      "classification": "ADAPTIVE_COMMUNITY_STAPLE"
+    },
+    "authenticity_classification": "ADAPTIVE_COMMUNITY_STAPLE",
+    "authenticity_final_score": 71,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "banane-plantain-frite",
