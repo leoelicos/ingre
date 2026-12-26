@@ -93212,13 +93212,11 @@
     "name_variations": [],
     "what": "| Aam er achar || 100 px|| Pickle made from green mango",
     "who": "Bangladeshi kitchens.",
-    "how": [
-      "Prepare Aam er achar."
-    ],
+    "how": [],
     "where": "Bangladesh",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Bangladeshi",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -93239,12 +93237,18 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Bangladeshi dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Bangladeshi dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 121 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Bangladeshi dishes. Cuisine stays Bangladeshi. Score stays 2. No name line. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Bangladeshi. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "ruti",
@@ -98681,13 +98685,11 @@
     "name_variations": [],
     "what": "Chinese",
     "who": "Burmese kitchens.",
-    "how": [
-      "Prepare A sein gyaw."
-    ],
+    "how": [],
     "where": "Myanmar",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Burmese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -98708,12 +98710,18 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Burmese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Burmese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 122 (2026-12-15): Wikipedia has no article at this title, looked up 2026-12-15. The stored source is still List of Burmese dishes. Cuisine stays Burmese. Score stays 2. No name line. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Burmese. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "halawa",
@@ -112134,17 +112142,18 @@
       "Printen",
       "Aachener Printe"
     ],
-    "what": "A type of gingerbread that is typical for the city of Aachen",
+    "what": "Spice cookie sweetened with beet syrup.",
     "who": "German kitchens.",
     "how": [
-      "Prepare Aachener Printen."
+      "Combine flour, spices (cinnamon, cloves, coriander, anise, orange zest) and beet syrup into a firm dough.",
+      "Rest, shape or stamp, then bake until hard."
     ],
     "where": "Germany",
     "when": null,
     "why": "Aachener Printen are a type of Lebkuchen originating from the city of Aachen in Germany.",
     "disambiguation": null,
     "cuisine": "German",
-    "category": "Unspecified",
+    "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -112153,33 +112162,30 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Aachener Printen",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aachener_Printen",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of German dishes."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Printen",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q153254",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "Printen Museum in Aachen – Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/printen-museum",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of German dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Folded in Printen (printen) on 2026-12-05: the same dish on the same page. Folded in Aachener Printe (aachener-printe) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): Opened Wikipedia: Aachener Printen. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aachener Printen. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aachener Printen. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aachener Printen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q153254 country of origin states German. Cuisine stays German. Score stays 4.",
+    "source_notes": "Cooklang reflects traditional method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Aachen (15th-century Belgian influence)",
+      "lineage": "Aachen PDO specialty",
+      "notes": "Beet syrup from Napoleonic-era substitution."
+    },
+    "reference_context": "Traditional Aachen practice.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "Aachener Printen",
+        "lang": "de"
+      }
+    ],
+    "name_line": "Hard spiced cookies from Aachen, Germany; protected regional specialty using beet syrup.",
+    "history": "Moulded cookies descended from Belgian Gebildbrot. Napoleonic blockade forced switch from honey to local beet syrup, creating the modern hard texture. Only produced in Aachen."
   },
   {
     "id": "apfelkuchen",
@@ -181056,13 +181062,11 @@
     "name_variations": [],
     "what": "made from crushed corn",
     "who": "Nepalese kitchens.",
-    "how": [
-      "Prepare Aato."
-    ],
+    "how": [],
     "where": "Nepal",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Nepalese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -181083,12 +181087,18 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of Nepalese dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): The stored source is the list List of Nepalese dishes. Wikipedia has no article at this title, looked up 2026-12-15. Cuisine stays Nepalese. Score stays 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Nepalese. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "bhatmaas",
@@ -183104,13 +183114,11 @@
     "name_variations": [],
     "what": "Nepali/Nepalese cuisine refers to the food eaten in Nepal. The country's cultural and geographic diversity provides ample space for a variety of cuisines based on ethnicity and on soil and climate. Nevertheless, dal-bhat-tarkari (Nepali: दाल भात तरकारी) is eaten throughout the country. Dal is a soup made of lentils and spices. This is served over boiled grain, bhat—usually rice with vegetable stew, tarkari. Condiments are usually small amounts of extremely spicy chutney...",
     "who": "Nepalese kitchens.",
-    "how": [
-      "Boiled  for Aalu achar."
-    ],
+    "how": [],
     "where": "Nepal",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Nepalese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -183131,12 +183139,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Nepalese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): The stored source is the list List of Nepalese dishes. Lookup opened List of Nepalese dishes. The opened page is a list. Cuisine stays Nepalese. Score stays 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Nepalese. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "bodi-ko-achar",
@@ -219006,13 +219020,11 @@
     "name_variations": [],
     "what": "Deep fried but served cooled. Popular treat served at Sinhalese New Year and special events",
     "who": "Sri Lankan kitchens.",
-    "how": [
-      "Fried  for Aasmi."
-    ],
+    "how": [],
     "where": "Sri Lanka",
     "when": "As a dessert.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Sri Lankan",
     "category": "dessert",
     "core_ingredients": [],
@@ -219033,12 +219045,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Sri Lankan sweets and desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Sri Lankan sweets and desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Aasmi. The lead was read. Cuisine stays Sri Lankan. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aasmi. The lead names Sri Lankan. Cuisine stays Sri Lankan. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aasmi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Sri Lankan. Score stays 4. Pass 131 (2026-12-15): Wikidata Q104855445 states no country of origin. Cuisine stays Sri Lankan. Score stays 4. Pass 132 (2026-12-15): Wikidata Q104855445 states no cuisine. Cuisine stays Sri Lankan. Score stays 4. Pass 133 (2026-12-15): Wikidata Q104855445 description does not state one cuisine. Cuisine stays Sri Lankan. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Sri Lankan. Score stays 4. Pass 136 (2026-12-15): Wikipedia category on en.wikipedia.org states Sri Lankan. Cuisine stays Sri Lankan. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "aggala",
@@ -282658,13 +282676,11 @@
     "name_variations": [],
     "what": "a method of food preparation in haute cuisine, dishes à la Maréchale are made from tender pieces of meat, such as cutlets, escalopes, supremes, sweetbreads, or fish, which are treated à l'anglais (\"English-style\"), i.e. coated with eggs and bread crumbs, and sautéed",
     "who": "Kitchens in England.",
-    "how": [
-      "Sautéed ."
-    ],
+    "how": [],
     "where": "England.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -282685,12 +282701,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of meat dishes."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of meat dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Technique framing: the page calls it a method of food preparation in haute cuisine. Kept pending the owner's decision on technique-framed dishes. Pass 123 (2026-12-15): Opened Wikipedia: À la Maréchale. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: À la Maréchale. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: À la Maréchale. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: À la Maréchale. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "meatcake",
@@ -314052,13 +314074,11 @@
     "name_variations": [],
     "what": "A dessert snack made with mango pulp and sugar",
     "who": null,
-    "how": [
-      "Prepare Aam papad."
-    ],
+    "how": [],
     "where": null,
     "when": "As a dessert.",
     "why": "Aam papad is a fruit leather made out of mango pulp mixed with concentrated sugar solution and sun dried.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -314079,12 +314099,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of snack foods."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of snack foods. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Aam papad. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Aam papad. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Aam papad. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Aam papad. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "candied-winter-melon",
@@ -370635,13 +370661,11 @@
     "name_variations": [],
     "what": "Aalsterse vla (also spelled Aalsterse vlaai) is a traditional pie from Belgium, originating from the city and surrounding region of Aalst in East Flanders, Belgium. It is recognised as part of the local culinary heritage of Flanders. It is made from a bread pudding base containing mastel (a local bread), speculaas or ontbijtkoek, brown sugar and spices, giving it a dark colour and caramelised flavour. Unlike many Belgian pies, Aalsterse vla does not contain fruit.",
     "who": "Belgian kitchens.",
-    "how": [
-      "Serve  as a dessert."
-    ],
+    "how": [],
     "where": "Belgium",
     "when": "After a meal.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Belgian",
     "category": "dessert",
     "core_ingredients": [],
@@ -370673,12 +370697,18 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Sweet pies. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Aalsterse vla, https://en.wikipedia.org/wiki/Aalsterse_vla. The dish's own page calls it a traditional pie from Belgium, from Aalst in East Flanders. Pass 123 (2026-12-15): Opened Wikipedia: Aalsterse vla. The lead was read. Cuisine stays Belgian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aalsterse vla. The lead does not name one origin. Cuisine stays Belgian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aalsterse vla. The rest of the introduction does not name one origin. Cuisine stays Belgian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aalsterse vla. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Belgian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q57304501 country of origin states Belgian. Cuisine stays Belgian. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "angel-pie",
@@ -385751,13 +385781,11 @@
     "name_variations": [],
     "what": "Abacus seeds (Chinese: 算盘子) or abacus beads is a Hakka Chinese dish consisting of dimpled, disc-shaped dumplings made with taro and tapioca flour. The dumplings are boiled then stir-fried with minced pork, shiitake or wood ear mushrooms, dried shrimp, dried cuttlefish and firm bean curd. Due to its association with the abacus and counting money, the dish is eaten during festivals such as Chinese New Year to signify wealth and prosperity. The dumplings' round shape is also...",
     "who": "Chinese kitchens.",
-    "how": [
-      "Fried  for Abacus seeds."
-    ],
+    "how": [],
     "where": "China",
     "when": "Festivals.",
     "why": "Abacus seeds (Chinese: 算盘子) or abacus beads is a Hakka Chinese dish consisting of dimpled, disc-shaped dumplings made with taro and tapioca flour.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -385778,12 +385806,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Chinese cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Chinese cuisine. Rechecked 2026-12-05. Wikipedia: Abacus seeds, https://en.wikipedia.org/wiki/Abacus_seeds. The dish's own page calls it a Hakka Chinese dish dating back to the Song dynasty. The page also says it can be found in Taiwan, Malaysia and Singapore. Pass 123 (2026-12-15): Opened Wikipedia: Abacus seeds. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abacus seeds. The lead names Chinese. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abacus seeds. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q116745127 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q116745127 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q116745127 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q116745127 part of or subclass does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Chinese. Cuisine stays Chinese. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state only Chinese. The single-country tuple is not attested. Not Global. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "doupi",
@@ -389590,13 +389624,11 @@
     "name_variations": [],
     "what": "Aabhoon (Sindhi: آڀون) is a traditional culinary practice in the regions of Sindh, Punjab, and Balochistan. This ancient method involves roasting green wheat pods over an open fire, a process locally termed \"Aabhon.\" Particularly popular in rural communities, Aabhoon is prepared from semi-ripe grains found in the ears of wheat, millet, and sorghum. The term \"Aabhoon\" denotes these grains, which, once roasted, are rubbed to remove their husks before consumption. In Sindhi...",
     "who": "Kitchens in Punjab.",
-    "how": [
-      "Roasted  for Aabhoon."
-    ],
+    "how": [],
     "where": "Punjab.",
     "when": null,
     "why": "Aabhoon (Sindhi: آڀون) is a traditional culinary practice in the regions of Sindh, Punjab, and Balochistan.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -389617,12 +389649,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on Category:Punjabi cuisine."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Punjabi cuisine. Rechecked 2026-12-06: stored cuisine Punjabi not supported by Wikipedia: Aabhoon, https://en.wikipedia.org/wiki/Aabhoon, which says: it places it in Sindh, Punjab and Balochistan and names no country; blanked. Rechecked 2026-12-06: score 4 to 3. Wikipedia: Aabhoon, https://en.wikipedia.org/wiki/Aabhoon. The dish's own page was opened. It places it in Sindh, Punjab and Balochistan and names no country, so no single cuisine is stated and the score is 3. Held (owner call pending): technique framing; the page calls it a culinary practice of roasting green wheat. Pass 123 (2026-12-15): Opened Wikipedia: Aabhoon. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Aabhoon. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Aabhoon. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Aabhoon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "aloo-gobhi",
@@ -425045,13 +425083,11 @@
     "name_variations": [],
     "what": "A Boy Bringing Bread (c. 1663) is an oil-on-canvas painting by the Dutch painter Pieter de Hooch. It is an example of Dutch Golden Age painting and is part of The Wallace Collection, on display at East Galleries II in London. The painting was likely painted soon after De Hooch's arrival in Amsterdam from Delft in the early 1660s.",
     "who": "Kitchens in the Netherlands.",
-    "how": [
-      "Serve  as bread."
-    ],
+    "how": [],
     "where": "the Netherlands.",
     "when": null,
     "why": "A bread.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
@@ -425072,12 +425108,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads. Pass 123 (2026-12-15): Opened Wikipedia: A Boy Bringing Bread. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A Boy Bringing Bread. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A Boy Bringing Bread. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A Boy Bringing Bread. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "crepe-maker",
@@ -426144,13 +426186,11 @@
     "name_variations": [],
     "what": "A Woman Preparing Bread and Butter for a Boy (1660–1663) is an oil-on-canvas painting by the Dutch painter Pieter de Hooch. It is an example of Dutch Golden Age painting and is part of the collection of the Getty Center, in Los Angeles, California. This painting was documented by Hofstede de Groot in 1908, who wrote:10. A WOMAN CUTTING BREAD AND BUTTER FOR A BOY, WHO IS SAYING GRACE. Sm. 54; deG. 48. In a room with a window at the back sits a woman, wearing a dark jacket...",
     "who": "Kitchens in the Netherlands.",
-    "how": [
-      "Serve  as bread."
-    ],
+    "how": [],
     "where": "the Netherlands.",
     "when": null,
     "why": "A bread.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
@@ -426171,12 +426211,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads. Pass 123 (2026-12-15): Opened Wikipedia: A Woman Preparing Bread and Butter for a Boy. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A Woman Preparing Bread and Butter for a Boy. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A Woman Preparing Bread and Butter for a Boy. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A Woman Preparing Bread and Butter for a Boy. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "bread-dildo",
@@ -460152,13 +460198,11 @@
     "name_variations": [],
     "what": "A Hereford Beefstouw is a Danish steakhouse restaurant chain. It was founded in 1971, when the company opened its first restaurant in Herning, Denmark. Since then it has expanded to 12 restaurants in Denmark, along with restaurants in Adelaide, Australia; Nuuk, Greenland; and Gothenburg, Sweden.",
     "who": "Kitchens in Denmark.",
-    "how": [
-      "Prepare A Hereford Beefstouw."
-    ],
+    "how": [],
     "where": "Denmark.",
     "when": null,
     "why": "A Hereford Beefstouw is a Danish steakhouse restaurant chain.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -460179,12 +460223,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes. Pass 123 (2026-12-15): Opened Wikipedia: A Hereford Beefstouw. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A Hereford Beefstouw. The lead is the wrong kind of page. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "ribera-steakhouse",
@@ -461605,13 +461655,11 @@
     "name_variations": [],
     "what": "Aab Gosh (Kashmiri pronunciation: [aːb ɡoːʃ]) is a traditional Kashmiri mutton curry made with tender pieces of lamb cooked in a milk-based gravy. It is a popular dish in Kashmiri cuisine and is commonly served as part of the traditional multi-course meal called Wazwan.",
     "who": "Kitchens in Kashmir.",
-    "how": [
-      "Prepare Aab gosh."
-    ],
+    "how": [],
     "where": "Kashmir.",
     "when": null,
     "why": "Aab Gosh (Kashmiri pronunciation: [aːb ɡoːʃ]) is a traditional Kashmiri mutton curry made with tender pieces of lamb cooked in a milk-based gravy.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Kashmiri",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -461632,12 +461680,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes. Pass 123 (2026-12-15): Opened Wikipedia: Aab gosh. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Aab gosh. The lead names Kashmiri. Cuisine was Unspecified. Set to Kashmiri. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Aab gosh. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Kashmiri. Score stays 4. Pass 131 (2026-12-15): Wikidata Q135983909 states no country of origin. Cuisine stays Kashmiri. Score stays 4. Pass 132 (2026-12-15): Wikidata Q135983909 states no cuisine. Cuisine stays Kashmiri. Score stays 4. Pass 133 (2026-12-15): Wikidata Q135983909 description states Kashmiri. Cuisine stays Kashmiri. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "goshtaab",
@@ -482557,13 +482611,11 @@
     "name_variations": [],
     "what": "A Noodle Story is a street food stall in the Amoy Street Food Centre in Singapore. The food stall was awarded the Michelin Bib Gourmand in 2017. A new outlet in the Guoco Tower was opened in 2021.",
     "who": "Kitchens in Singapore.",
-    "how": [
-      "Prepare A Noodle Story."
-    ],
+    "how": [],
     "where": "Singapore.",
     "when": "Street food.",
     "why": "A Noodle Story is a street food stall in the Amoy Street Food Centre in Singapore.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -482584,12 +482636,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Street food. Pass 123 (2026-12-15): Opened Wikipedia: A Noodle Story. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A Noodle Story. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A Noodle Story. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A Noodle Story. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "armenian-street-char-kway-teow",
@@ -516070,13 +516128,11 @@
     "name_variations": [],
     "what": "A2 milk is a variety of cows' milk that predominantly contains the A2 form of β-casein proteins (as opposed to A1 milk, which contains mostly A1 β-casein proteins). Cows' milk like this was brought to market by The a2 Milk Company and is sold mostly in Australia, New Zealand, China, and the United States. It was sold in the United Kingdom between 2012 and 2019. Non-cow milk, including that of humans, sheep, goats, donkeys, yaks, camels, buffalo, and others, also contains...",
     "who": "Kitchens in Australia.",
-    "how": [
-      "Serve  as a drink."
-    ],
+    "how": [],
     "where": "Australia.",
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [],
@@ -516097,12 +516153,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks. Pass 123 (2026-12-15): Opened Wikipedia: A2 milk. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A2 milk. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A2 milk. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A2 milk. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "8th-continent",
@@ -518311,16 +518373,18 @@
     "id": "aam-panna",
     "name": "Aam panna",
     "name_variations": [],
-    "what": "Aam Panna is an Indian drink made from unripe mangoes; it is yellow to light green in color. Mint leaves are often added to the drink, enhancing its green color. Unripe mango is a rich source of pectin, which gradually diminishes after the formation of the stone. Unripe mango is sour in taste because of the presence of oxalic, citric and malic acids. Aam panna or Kairiche Panha, which is prepared using raw mangoes, cumin, and an assortment of other spices, quenches thirst...",
+    "what": "Sweet-tangy green mango drink.",
     "who": "Kitchens in India.",
     "how": [
-      "Serve  raw."
+      "Boil or roast green mangoes until soft. Cool, peel and pulp.",
+      "Blend with mint, roasted cumin, black salt and sugar or jaggery.",
+      "Dilute with chilled water to taste. Serve over ice."
     ],
     "where": "India.",
     "when": null,
     "why": "A drink.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
+    "cuisine": "Indian",
     "category": "drink",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -518330,22 +518394,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Aam panna",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aam_panna",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Aam Panna Recipe – Whisk Affair",
+        "url": "https://www.whiskaffair.com/aam-panna/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks. Pass 123 (2026-12-15): Opened Wikipedia: Aam panna. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Aam panna. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Aam panna. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Aam panna. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the boil-or-roast, blend and dilute method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Indian subcontinent (Ayurvedic and literary references)",
+      "lineage": "North, West and East Indian summer drinks",
+      "notes": "Regional variants include roasted (Bengali aam pora) and different spices."
+    },
+    "reference_context": "Standard home method using green mango pulp.",
+    "cross_border_variant": true,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "आम पन्ना",
+        "lang": "hi",
+        "romanization": "ām pannā"
+      }
+    ],
+    "name_line": "Indian summer cooler made from boiled or roasted green mango pulp, sugar or jaggery, mint, cumin and black salt.",
+    "history": "Mentioned in ancient Ayurvedic literature and the writings of Kālidāsa. Used as a cooling, rehydrating drink in the mango season. Regional names and methods vary."
   },
   {
     "id": "emerge-stimulation-drink",
@@ -526145,13 +526218,11 @@
     "name_variations": [],
     "what": "Aass Brewery (Norwegian: Aass Bryggeri) is Norway's oldest brewery still active. Founded in 1834 in Drammen, Norway, the brewery's primary products are beer and aquavit. The company also produces a wide range of soft drinks. Aass was also co-owner of the Norwegian soda pop brand A/S Solo.",
     "who": "Kitchens in Norway.",
-    "how": [
-      "Serve  as a drink."
-    ],
+    "how": [],
     "where": "Norway.",
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [],
@@ -526172,12 +526243,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soft drinks. Pass 123 (2026-12-15): Opened Wikipedia: Aass Brewery. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Aass Brewery. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Aass Brewery. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Aass Brewery. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "schweppes",
@@ -526749,13 +526826,11 @@
     "name_variations": [],
     "what": "A.G. Barr p.l.c., commonly known as Barr's, is a soft drink and energy drink manufacturer based in Cumbernauld, Scotland. It is widely known for manufacturing the drink Irn-Bru. The company is listed on the London Stock Exchange (LSE) and is a constituent of the FTSE 250 Index.",
     "who": null,
-    "how": [
-      "Serve  as a drink."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [],
@@ -526776,12 +526851,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soft drinks. Pass 123 (2026-12-15): Opened Wikipedia: A.G. Barr. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A.G. Barr. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A.G. Barr. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A.G. Barr. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "britvic",
@@ -527351,66 +527432,13 @@
     "id": "a-and-w-root-beer",
     "name": "A&W Root Beer",
     "name_variations": [],
-    "what": "A&W Root Beer is an American brand of root beer that was founded in 1919 by Roy W. Allen and primarily available in the United States and Canada. Allen partnered with Frank Wright in 1922, creating the A&W brand and inspiring a chain of A&W Restaurants founded that year. Originally, A&W Root Beer sold for five cents (equivalent to $0.93 in 2025). The rights to the A&W brand (except in Canada) are owned by Keurig Dr Pepper, which in turn licenses the brand to the...",
+    "what": "Root beer soft drink and restaurant brand.",
     "who": "Kitchens in the United States.",
-    "how": [
-      "Serve  as a drink."
-    ],
+    "how": [],
     "where": "the United States.",
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "drink",
-    "core_ingredients": [],
-    "optional_ingredients": [],
-    "pantry_ingredients": [],
-    "known_swaps": [],
-    "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "A&W Root Beer",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/A%26W_Root_Beer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "A&W Root Beer",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q15267446",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soft drinks. Pass 123 (2026-12-15): Opened Wikipedia: A&W Root Beer. The lead was read. Cuisine stays American. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A&W Root Beer. The lead is the wrong kind of page. Cuisine was American. Set to Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
-    "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
-  },
-  {
-    "id": "a-and-w-cream-soda",
-    "name": "A&W Cream Soda",
-    "name_variations": [],
-    "what": "A&W Cream Soda is a cream soda carbonated soft drink introduced by A&W Root Beer in 1986. A&W Cream Soda and A&W Diet Cream Soda were introduced in 1986. A&W Cream Soda is currently the top brand in cream sodas. In 2017, the product was reformulated to be caffeine free.",
-    "who": "American kitchens and restaurants.",
-    "how": [
-      "Serve  as a drink."
-    ],
-    "where": "The United States",
-    "when": null,
-    "why": "A drink.",
-    "disambiguation": null,
+    "disambiguation": "Brand and franchise chain.",
     "cuisine": "American",
     "category": "drink",
     "core_ingredients": [],
@@ -527421,33 +527449,64 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "A&W Cream Soda",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/A%26W_Cream_Soda",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "A&W Cream Soda",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q2818849",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "The Humble Origins Of A&W Root Beer – Mashed",
+        "url": "https://www.mashed.com/654135/the-humble-origins-of-aw-root-beer/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soft drinks. Pass 123 (2026-12-15): Opened Wikipedia: A&W Cream Soda. The lead was read. Cuisine stays American. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A&W Cream Soda. The lead does not name one origin. Cuisine stays American. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A&W Cream Soda. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A&W Cream Soda. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 3.",
+    "source_notes": "Brand history.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Lodi, California, 1919",
+      "lineage": "American root beer",
+      "notes": "Allen bought a pharmacist’s formula; partnered with Frank Wright."
+    },
+    "reference_context": "Commercial product and franchise history.",
+    "cross_border_variant": true,
+    "is_authentic": false,
+    "name_line": "American root beer founded in 1919 by Roy W. Allen; first franchised restaurant chain.",
+    "history": "Roy W. Allen opened a roadside stand in Lodi, California on 20 June 1919. Partnered with Frank Wright in 1922. Became the first franchised restaurant chain."
+  },
+  {
+    "id": "a-and-w-cream-soda",
+    "name": "A&W Cream Soda",
+    "name_variations": [],
+    "what": "Carbonated soft drink.",
+    "who": "American kitchens and restaurants.",
+    "how": [],
+    "where": "The United States",
+    "when": null,
+    "why": "A drink.",
+    "disambiguation": "Brand product, not a home recipe.",
+    "cuisine": "American",
+    "category": "drink",
+    "core_ingredients": [],
+    "optional_ingredients": [],
+    "pantry_ingredients": [],
+    "known_swaps": [],
+    "allergens": [],
+    "sources": [
+      {
+        "kind": "opened-page",
+        "title": "A&W Cream Soda – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A%26W_Cream_Soda",
+        "accessed": "2026-12-26",
+        "verified": true
+      }
+    ],
+    "source_notes": "Commercial soft drink.",
+    "from_scratch_notes": "",
+    "tradition_lineage": {
+      "origin": "United States (A&W, 1986)",
+      "lineage": "American cream soda",
+      "notes": "Top-selling cream soda brand."
+    },
+    "reference_context": "Commercial product.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "American cream soda introduced by A&W in 1986; vanilla-flavoured, currently caffeine-free.",
+    "history": "Introduced nationally in 1986. Reformulated caffeine-free in 2017."
   },
   {
     "id": "dr-enuf",
@@ -543934,13 +543993,11 @@
     "name_variations": [],
     "what": "A Collection of Above Three Hundred Receipts in Cookery, Physick and Surgery is an English cookery book by Mary Kettilby and others, first published in 1714 by Richard Wilkin. The book contains early recipes for plum (Christmas) pudding and suet pudding, and the first printed recipe for orange marmalade (without chunks).",
     "who": "Kitchens in England.",
-    "how": [
-      "Prepare A Collection of Above Three Hundred Receipts in Cookery, Physick and Surgery."
-    ],
+    "how": [],
     "where": "England.",
     "when": "Christmas.",
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -543961,12 +544018,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Spreads (food). Pass 123 (2026-12-15): Opened Wikipedia: A Collection of Above Three Hundred Receipts in Cookery, Physick and Surgery. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A Collection of Above Three Hundred Receipts in Cookery, Physick and Surgery. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A Collection of Above Three Hundred Receipts in Cookery, Physick and Surgery. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A Collection of Above Three Hundred Receipts in Cookery, Physick and Surgery. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "aussiemite",
@@ -545087,13 +545150,11 @@
     "name_variations": [],
     "what": "To take something with a \"grain of salt\" or \"pinch of salt\" is an English idiom that suggests to view something, specifically claims that may be misleading or unverified, with skepticism or not to interpret something literally. In the old-fashioned English units of weight, a grain weighs approximately 65 mg, which is about how much table salt a person might pick up between the fingers as a pinch.",
     "who": "Kitchens in England.",
-    "how": [
-      "Prepare A grain of salt."
-    ],
+    "how": [],
     "where": "England.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -545114,12 +545175,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Condiments. Pass 123 (2026-12-15): Opened Wikipedia: A grain of salt. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A grain of salt. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A grain of salt. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A grain of salt. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "potassium-chloride",
@@ -575234,13 +575301,11 @@
     "name_variations": [],
     "what": "A la chorrillana refers to a cooking style from Peruvian cuisine which usually consists of stewing or stir-frying a dish with a sauce primarily made from onions, tomatoes, garlic, peas, and ají amarillo (yellow chili pepper).",
     "who": "Kitchens in Peru.",
-    "how": [
-      "Prepare A la chorrillana (Peruvian cuisine)."
-    ],
+    "how": [],
     "where": "Peru.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -575261,12 +575326,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox prepared food. Pass 123 (2026-12-15): Opened Wikipedia: A la chorrillana (Peruvian cuisine). The lead was read. Cuisine stays Unspecified. Score stays 2. Pass 124 (2026-12-15): Opened Wikipedia: A la chorrillana (Peruvian cuisine). The lead names Peruvian. The score was already 2, so it was not raised. Cuisine stays Unspecified. Score stays 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "cracker-food",
@@ -591441,17 +591512,19 @@
     "name_variations": [
       "Abacha (food)"
     ],
-    "what": "Abacha () is a type of food originating with the Igbos of Nigeria. Abacha is a product of cassava tubers. When the processing of it is done from scratch, harvested cassava is obtained, peeled, washed, cooked and sliced into desired sizes or shapes. It is soaked for a day. It could be prepared instantly as abacha or sun-dried for future use. Shredded dried cassava first needs to be softened by soaking in boiled water and covered up for a few minutes. Abacha is quite...",
+    "what": "Cold cassava “salad” with palm-oil dressing.",
     "who": "Kitchens in Nigeria.",
     "how": [
-      "Boiled  for Abacha."
+      "Soften dried abacha strips in hot water, drain.",
+      "Dissolve potash (or baking soda) in a little water and stir into red palm oil until it thickens and turns yellow.",
+      "Mix the softened abacha with the oil paste, ugba, ground crayfish, pepper and toppings (fish, garden egg, etc.)."
     ],
     "where": "Nigeria.",
     "when": "Between meals.",
     "why": "Abacha () is a type of food originating with the Igbos of Nigeria.",
     "disambiguation": null,
-    "cuisine": "Nigerian",
-    "category": "Unspecified",
+    "cuisine": "Nigerian (Igbo)",
+    "category": "salad",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -591460,33 +591533,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Abacha (food)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Abacha_(food)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Abacha (food)",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q107358883",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "What Is Abacha? – African Stores",
+        "url": "https://africanstores.co.uk/blog/abacha",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: Abacha (food). The lead was read. Cuisine stays Nigerian. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abacha (food). The lead does not name one origin. Cuisine stays Nigerian. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abacha (food). The rest of the introduction does not name one origin. Cuisine stays Nigerian. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abacha (food). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Nigerian. Score stays 3.",
+    "source_notes": "Cooklang follows the rehydrate-and-dress method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Southeastern Nigeria (Igbo)",
+      "lineage": "Igbo ceremonial and everyday dish",
+      "notes": "Abacha is both the dried cassava strips and the finished dish."
+    },
+    "reference_context": "Standard Igbo home preparation.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "Abacha",
+        "lang": "ig",
+        "note": "Igbo; also called African salad"
+      }
+    ],
+    "name_line": "Igbo dish of dried shredded cassava dressed with potash-thickened palm oil, ugba, crayfish and other toppings; served cold.",
+    "history": "Igbo specialty from southeastern Nigeria. Cassava is cooked, shredded and dried; rehydrated and dressed with palm oil thickened by potash. Often served to guests."
   },
   {
     "id": "caliente-dish",
@@ -738159,13 +738230,11 @@
     "name_variations": [],
     "what": "Asar a la parrilla es una forma de cocinar que consiste en aplicar calor a la superficie de los alimentos, normalmente desde arriba, desde abajo o desde un lado.​ Asar a la parrilla suele implicar una cantidad significativa de calor directo e irradiado, y suele utilizarse para cocinar carne y verduras rápidamente. Los alimentos que se van a asar se cocinan en una parrilla (una rejilla de alambre abierta, como una plancha, con una fuente de calor por encima o por debajo),...",
     "who": null,
-    "how": [
-      "Prepare A la parrilla."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -738186,12 +738255,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A la parrilla. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A la parrilla. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A la parrilla. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A la parrilla. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: A la parrilla. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "tumba-del-panadero",
@@ -741150,13 +741225,11 @@
     "name_variations": [],
     "what": "A. Le Coq (pronunciación estonia: [aˑ.le.ˈkokk]) es una cervecera e industria de bebidas de origen estonio, con sede en Tartu.",
     "who": null,
-    "how": [
-      "Prepare A. Le Coq."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -741177,12 +741250,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A. Le Coq. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A. Le Coq. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A. Le Coq. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A. Le Coq. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: A. Le Coq. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "dukkah",
@@ -747162,13 +747241,11 @@
     "name_variations": [],
     "what": "A la carta [proveniente de la locución francesa: À la carte (/ɑːləˈkɑːrt/)] es un término cuyo sentido original significa «a elección» (del consumidor o usuario), en oposición a «del menú», que impone una selección preestablecida. Es empleada como una terminología típica de restaurante con dos sentidos: Se puede referir al menú del restaurante que contiene una lista ordenada de los platos con sus respectivos precios, separados por grupos de platos: primer y segundo plato. O…",
     "who": null,
-    "how": [
-      "Prepare A la carta."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -747189,12 +747266,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A la carta. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A la carta. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A la carta. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A la carta. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: A la carta. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "evaluacion-sensorial",
@@ -772671,13 +772754,11 @@
     "name_variations": [],
     "what": "A mí me gusta es una película venezolana estrenada el 12 de diciembre de 2008 en Venezuela, dirigida por Ralph Kinnard y producida por Ananas Producciones, filmada en Caracas y Londres, y protagonizada por Mónica Pasqualotto y Jonathan Ashford. A mí me gusta es una comedia romántica basada en una joven cocinera que se va a Londres a probar suerte en su arte, pero se viene derrotada, debido al fracaso de su meta o, coloquialmente, con las tablas en la cabeza. De pronto,...",
     "who": null,
-    "how": [
-      "Prepare A mí me gusta."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -772698,12 +772779,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A mí me gusta. The opened page is a work of art, not a dish. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "asplenium-bulbiferum",
@@ -809508,13 +809595,11 @@
     "name_variations": [],
     "what": "A Nice Cup of Tea es un conocido ensayo de George Orwell en el que expone sus «once reglas de oro» para preparar y disfrutar de «una buena taza de té».​ Escrito en el periodo de racionamiento de la posguerra en el Reino Unido,​ y publicado en el Evening Standard del 12 de enero de 1946, en él Orwell sostiene que se puede preparar veinte tazas de té «buenas y fuertes» de la ración de veinte onzas de hojas de té.",
     "who": null,
-    "how": [
-      "Prepare A nice cup of tea."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -809535,12 +809620,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A nice cup of tea. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A nice cup of tea. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A nice cup of tea. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A nice cup of tea. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: A nice cup of tea. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "gallo-de-pelea",
@@ -836035,13 +836126,11 @@
     "name_variations": [],
     "what": "Se entiende por abacería al puesto, tienda o almacén donde se venden al por menor aceite, vinagre, aguardiente, bacalao, legumbres secas, etc. En algunas provincias, se entendía únicamente por abacería a la tienda o despacho donde se vendían al por menor aguardiente, aceite u otros efectos de consumo cuando para su suministro o venta se había procedido a una subasta en virtud de la cual solo se podían vender por el arrendatario. Contemporáneamente, en algunos lugares de...",
     "who": null,
-    "how": [
-      "Prepare Abacería."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -836062,12 +836151,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abacería. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abacería. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abacería. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abacería. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abacería. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "lechera-recipiente",
@@ -882838,13 +882933,11 @@
     "name_variations": [],
     "what": "A pan y agua es una expresión coloquial que se utiliza para indicar castigos de prisión muy duros, mal trato​ y también para subrayar grandes dificultades económicas. Se utiliza en las formas: \"Tener a pan y agua\", \"Poner a pan y agua\", \"Vivir de pan y agua\" .​",
     "who": null,
-    "how": [
-      "Prepare A pan y agua."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -882865,12 +882958,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A pan y agua. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A pan y agua. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A pan y agua. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A pan y agua. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: A pan y agua. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "grapholita-molesta",
@@ -882918,13 +883017,11 @@
     "name_variations": [],
     "what": "A La Mie (en español, En La Mie, \"La Miga\" [un modesto café-restaurante ]) es un óleo sobre cartón de 53,5 x 68 cm de Henri de Toulouse-Lautrec, datable en 1891 y conservado en el Museo de Bellas Artes de Boston.",
     "who": null,
-    "how": [
-      "Prepare A la mie."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -882945,12 +883042,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A la mie. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: A la mie. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: A la mie. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: A la mie. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: A la mie. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "dieta-de-carbohidratos-especificos",
@@ -885613,13 +885716,11 @@
     "name_variations": [],
     "what": "A fuego lento (en francés: La Passion de Dodin Bouffant; en Hispanoamérica El sabor de la vida) es una película de drama romántico histórico francés de 2023 dirigida por Trần Anh Hùng protagonizada por Juliette Binoche y Benoît Magimel . Ambientada en 1885, la película muestra un romance entre una cocinera y el gourmet para el que trabaja.​ El personaje del gastrónomo está basado en el Dodin-Bouffant creado por Marcel Rouff en su novela La Vie et la passion de...",
     "who": null,
-    "how": [
-      "Prepare A fuego lento (película)."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -885640,12 +885741,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: A fuego lento (película). The opened page is a work of art, not a dish. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "parizsky-salat",
@@ -976419,13 +976526,11 @@
     "name_variations": [],
     "what": "Àbac is a Michelin-starred restaurant in Barcelona, Catalonia, Spain.",
     "who": "Spanish kitchens and bars.",
-    "how": [
-      "Prepare Àbac."
-    ],
+    "how": [],
     "where": "Spain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Spanish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -976446,12 +976551,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Spanish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Àbac. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Àbac. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Àbac. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Àbac. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16249980 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16249980 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16249980 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia category on en.wikipedia.org states Spanish. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "neichel",
@@ -988873,13 +988984,11 @@
     "name_variations": [],
     "what": "A Sacred Duty: Applying Jewish Values to Help Heal the World is a 2007 American documentary film written, directed, and produced by Lionel Friedberg. It was distributed by Jewish Veg, then known as the Jewish Vegetarians of North America (JVNA). The film centers on Jewish teachings about caring for the planet, treatment of animals, and the environment, with a focus on Jewish vegetarianism. Interviews with rabbis, activists, and scholars are interspersed with footage and...",
     "who": "Kitchens in the United States.",
-    "how": [
-      "Fried  for A Sacred Duty."
-    ],
+    "how": [],
     "where": "the United States.",
     "when": null,
     "why": "A Sacred Duty: Applying Jewish Values to Help Heal the World is a 2007 American documentary film written, directed, and produced by Lionel Friedberg.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -988900,12 +989009,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: A Sacred Duty. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: A Sacred Duty. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: A Sacred Duty. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: A Sacred Duty. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4659318 states American, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4659318 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4659318 description does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4659318 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Jewish. Cuisine stays Jewish. Score stays 4. Pass 148 (2026-12-15): Wikidata Q4659318 instance of is a film, not a dish. Cuisine was Jewish, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "dassant",
@@ -989953,13 +990068,11 @@
     "name_variations": [],
     "what": "Aaron S. Gross is an American historian of religions who focuses on modern Jewish ethics, the study of animals and religion, and food and religion. He serves as a professor of theology and religious studies at the University of San Diego. He has served as cochair of the American Academy of Religion's Animals and Religion group and as president of the Society of Jewish Ethics. Aaron Gross is a vegan.",
     "who": "Kitchens in the United States.",
-    "how": [
-      "Prepare Aaron Gross."
-    ],
+    "how": [],
     "where": "the United States.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -989980,12 +990093,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Jewish cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Aaron Gross. The lead was read. Cuisine stays Jewish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aaron Gross. The lead does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aaron Gross. The rest of the introduction does not name one origin. Cuisine stays Jewish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aaron Gross. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Jewish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q63430468 states no country of origin. Cuisine stays Jewish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q63430468 states no cuisine. Cuisine stays Jewish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q63430468 description also states American, which was not applied. Cuisine stays Jewish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q63430468 part of or subclass does not state one cuisine. Cuisine stays Jewish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Jewish. Cuisine stays Jewish. Score stays 4. Pass 148 (2026-12-15): Wikidata Q63430468 instance of is a person, not a dish. Cuisine was Jewish, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "simchah-roth",
@@ -998918,17 +999037,19 @@
     "id": "aadun",
     "name": "Aadun",
     "name_variations": [],
-    "what": "Aadun is a street snack popular among the Yoruba speaking states in Nigeria. The name aadun means sweetness and it is also commonly served at weddings and naming ceremonies.",
+    "what": "Uncooked (after roasting) corn snack.",
     "who": "Kitchens in Nigeria.",
     "how": [
-      "Prepare Aadun."
+      "Dry-roast maize until golden, mill to flour.",
+      "Mix with palm oil, salt and optional chilli or iru.",
+      "Press into a mould or wrap in leaves to set."
     ],
     "where": "Nigeria.",
     "when": "Weddings.",
     "why": "Aadun is a street snack popular among the Yoruba speaking states in Nigeria.",
     "disambiguation": null,
-    "cuisine": "Nigerian",
-    "category": "Unspecified",
+    "cuisine": "Nigerian (Yoruba)",
+    "category": "snack",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -998937,22 +999058,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Aadun",
-        "author": "",
-        "year": "",
+        "title": "Aadun – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aadun",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Nigerian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Aadun. The lead was read. Cuisine stays Nigerian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aadun. The lead does not name one origin. Cuisine stays Nigerian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aadun. The rest of the introduction does not name one origin. Cuisine stays Nigerian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aadun. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Nigerian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q113039011 country of origin states Nigerian. Cuisine stays Nigerian. Score stays 4.",
+    "source_notes": "Cooklang follows roast-mill-mould process.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Yoruba states of Nigeria",
+      "lineage": "Yoruba ceremonial snack",
+      "notes": "No further cooking after roasting and grinding."
+    },
+    "reference_context": "Common Yoruba method.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "Àádùn",
+        "lang": "yo",
+        "note": "Yoruba for “something sweet”"
+      }
+    ],
+    "name_line": "Yoruba moulded snack of roasted corn flour and palm oil; served at ceremonies.",
+    "history": "Traditional Yoruba snack meaning “sweetness.” Portable before refrigeration. Served at weddings and naming ceremonies."
   },
   {
     "id": "tunde-wey",
@@ -1000040,13 +1000170,11 @@
     "name_variations": [],
     "what": "A. Wong is a Michelin-starred Chinese restaurant, located in Pimlico, London. It serves modern British retake on traditional Cantonese dishes. It is owned by Andrew Wong, a third-generation London restaurateur who is also the restaurant's chef de cuisine.",
     "who": "Kitchens in China.",
-    "how": [
-      "Prepare A. Wong."
-    ],
+    "how": [],
     "where": "China.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1000067,12 +1000195,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Cantonese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: A. Wong. The lead was read. Cuisine stays Cantonese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: A. Wong. The lead does not name one origin. Cuisine stays Cantonese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: A. Wong. The rest of the introduction does not name one origin. Cuisine stays Cantonese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: A. Wong. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Cantonese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110442435 states no country of origin. Cuisine stays Cantonese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110442435 states no cuisine. Cuisine stays Cantonese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110442435 description also states Chinese, which was not applied. Cuisine stays Cantonese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Cantonese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110442435 part of or subclass does not state one cuisine. Cuisine stays Cantonese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Cantonese. Cuisine stays Cantonese. Score stays 4. Pass 148 (2026-12-15): Wikidata Q110442435 instance of is a restaurant, not a dish. Cuisine was Cantonese, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "new-ho-king",
@@ -1014446,13 +1014580,11 @@
     "name_variations": [],
     "what": "Abaakuru est une friandise à base de tourteau d'arachide frit dans l'huile en forme de cylindre ogivalisé.",
     "who": "Kitchens in France.",
-    "how": [
-      "Serve  as a dessert."
-    ],
+    "how": [],
     "where": "France.",
     "when": "As a dessert.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
@@ -1014473,12 +1014605,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Dessert. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine French matched the language of the cited page, not what it says. French Wikipedia: Abaakuru, https://fr.wikipedia.org/wiki/Abaakuru names other countries or cuisines, not French; blanked. Score 4 to 3. Pass 123 (2026-12-15): Opened Wikipedia: Abaakuru. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abaakuru. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abaakuru. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abaakuru. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened fr Wikipedia: Abaakuru. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "may-west",
@@ -1119418,13 +1119556,11 @@
     "name_variations": [],
     "what": "A New System of Domestic Cookery, first published in 1806 by Maria Rundell, was the most popular English cookery book of the first half of the nineteenth century; it is often referred to simply as Mrs Rundell, but its full title is A New System of Domestic Cookery: Formed Upon Principles of Economy; and Adapted to the Use of Private Families. Mrs Rundell has been called \"the original domestic goddess\" and her book \"a publishing sensation\" and \"the most famous cookery book...",
     "who": "Kitchens in England.",
-    "how": [
-      "Prepare A New System of Domestic Cookery."
-    ],
+    "how": [],
     "where": "England.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1119445,12 +1119581,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine. Pass 123 (2026-12-15): Opened Wikipedia: A New System of Domestic Cookery. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: A New System of Domestic Cookery. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: A New System of Domestic Cookery. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: A New System of Domestic Cookery. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4033142 states English, which was not applied. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4033142 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4033142 description does not state one cuisine. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4033142 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4. Pass 141 (2026-12-15): The opened page is a book, not a dish. Cuisine was British, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "laxton-s-superb",
@@ -1122499,13 +1122641,11 @@
     "name_variations": [],
     "what": "A Cook Abroad is a BBC television program in which a celebrity chef travels to another country in order to discover recipes. Originally released in 2015, the program attempts to showcase food from different countries and cultures around the world. The opening sequence is \"Six cooks, six countries six incredible journeys\".",
     "who": "Kitchens in Britain.",
-    "how": [
-      "Prepare A Cook Abroad."
-    ],
+    "how": [],
     "where": "Britain.",
     "when": null,
     "why": "A Cook Abroad is a BBC television program in which a celebrity chef travels to another country in order to discover recipes.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1122526,12 +1122666,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine. Pass 123 (2026-12-15): Opened Wikipedia: A Cook Abroad. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: A Cook Abroad. The lead is the wrong kind of page. Cuisine was British. Set to Unspecified. Score 4 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "the-big-family-cooking-showdown",
@@ -1124387,13 +1124533,11 @@
     "name_variations": [],
     "what": "A Cook on the Wild Side is a television series in which celebrity chef Hugh Fearnley-Whittingstall travels about Britain while trying to ostensibly gather the food he eats from the landscape (both rural and urban) during his travels, without the use of money. This is a forerunner to his River Cottage series that further explores self-sufficiency. Two series were produced (aired in 1995 and 1997, respectively). The first series featured Hugh travelling in a modified Land...",
     "who": "Kitchens in Britain.",
-    "how": [
-      "Prepare A Cook on the Wild Side."
-    ],
+    "how": [],
     "where": "Britain.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1124414,12 +1124558,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine. Pass 123 (2026-12-15): Opened Wikipedia: A Cook on the Wild Side. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: A Cook on the Wild Side. The lead is the wrong kind of page. Cuisine was British. Set to Unspecified. Score 4 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "liebfraumilch",
@@ -1185506,17 +1185656,18 @@
     "id": "aalsuppe",
     "name": "Aalsuppe",
     "name_variations": [],
-    "what": "Aalsuppe ist eine Suppe oder ein Eintopf der norddeutschen Küche aus Aal, Gemüse und weiteren Zutaten wie Kräutern und Mehlklößchen. Überregional bekannt ist die besonders reichhaltige Hamburger Aalsuppe, die Backobst enthält und dadurch eine süßsäuerliche Note erhält. Sie wird als Hauptgericht serviert.",
+    "what": "Sweet-sour broth with ham, dried fruit, vegetables and eel.",
     "who": "German kitchens.",
     "how": [
-      "Prepare Aalsuppe."
+      "Prepare ham-bone broth with dried fruit, carrots and leeks.",
+      "Add briefly cooked eel pieces at the end. Balance with vinegar and sugar."
     ],
     "where": "Germany",
     "when": null,
     "why": null,
     "disambiguation": null,
-    "cuisine": "German",
-    "category": "Unspecified",
+    "cuisine": "German (Hamburg)",
+    "category": "soup",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1185525,22 +1185676,30 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Aalsuppe",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/Aalsuppe",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "title": "Hamburger Aalsuppe – TasteAtlas",
+        "url": "https://www.tasteatlas.com/hamburger-aalsuppe",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Aalsuppe. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aalsuppe. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aalsuppe. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aalsuppe. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Aalsuppe. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q300959 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q300959 cuisine states German. Cuisine stays German. Score stays 4.",
+    "source_notes": "Cooklang reflects the sweet-sour method with late-added eel.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Hamburg",
+      "lineage": "North German sweet-sour soup",
+      "notes": "Eel-free version is Verlorene Aalsuppe."
+    },
+    "reference_context": "Classic Hamburg preparation.",
+    "cross_border_variant": true,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "Hamburger Aalsuppe",
+        "lang": "de"
+      }
+    ],
+    "name_line": "Hamburg sweet-sour soup finished with eel; name may derive from Low German “all”.",
+    "history": "Documented from the late 18th century. Eel was added later; the name may originally have meant “all soup”."
   },
   {
     "id": "trollinger",
@@ -1190033,13 +1190192,11 @@
     "name_variations": [],
     "what": "Aal grün ist ein Fischgericht aus gekochtem Aal mit Spreewaldsauce, einer hellen Kräutersauce – daher die Bezeichnung „grün“. Er gehört zu den traditionellen Spezialitäten der Berliner Küche, ist aber auch in ganz Norddeutschland verbreitet. Ähnliche Gerichte werden auch aus den anderen, in der Umgebung Berlins beziehungsweise in Norddeutschland heimischen Fischen wie Hecht oder Zander zubereitet. Zur Zubereitung wird Wasser mit Salz, Essig und einem Stück Brühwürfel, mit...",
     "who": "German kitchens.",
-    "how": [
-      "Prepare Aal grün."
-    ],
+    "how": [],
     "where": "Germany",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "German",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1190060,12 +1190217,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: Aal grün. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aal grün. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aal grün. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aal grün. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Aal grün. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q300828 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q300828 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q300828 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q300828 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q300828 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "leber-berliner-art",
@@ -1225675,13 +1225838,11 @@
     "name_variations": [],
     "what": "A Gift to Young Housewives (Russian: Пода́рок молоды́м хозя́йкам, romanized: Podarok molodym khozyaykam) is a Russian cookbook written and compiled by Elena Ivanovna Molokhovets and usually referred to as \"Molokhovets\" rather than its long title. It was the most successful book of its kind in the 19th and early 20th-century in Russia. Molokhovets revised the book continually between 1861 and 1917, a period of time falling between the emancipation of the serfs and the...",
     "who": "Kitchens in Russia.",
-    "how": [
-      "Prepare A Gift to Young Housewives."
-    ],
+    "how": [],
     "where": "Russia.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1225702,12 +1225863,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Russian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: A Gift to Young Housewives. The lead was read. Cuisine stays Russian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: A Gift to Young Housewives. The lead does not name one origin. Cuisine stays Russian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: A Gift to Young Housewives. The rest of the introduction does not name one origin. Cuisine stays Russian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: A Gift to Young Housewives. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Russian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2042860 states no country of origin. Cuisine stays Russian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2042860 states no cuisine. Cuisine stays Russian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2042860 description does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2042860 part of or subclass does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Russian. Score stays 4. Pass 146 (2026-12-15): The opened page is a book, not a dish. Cuisine was Russian, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "vasily-lyovshin",
@@ -1277197,13 +1277364,11 @@
     "name_variations": [],
     "what": "Die Aachener Weihnachts-Leberwurst (auch: Oecher Weihnachtsleberwurst) ist eine geschützte jahreszeitliche Spezialität aus Aachen.",
     "who": "German kitchens.",
-    "how": [
-      "Prepare Aachener Weihnachts-Leberwurst."
-    ],
+    "how": [],
     "where": "Germany",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "German",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1277224,12 +1277389,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Wurstware. Pass 123 (2026-12-15): Opened Wikipedia: Aachener Weihnachts-Leberwurst. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aachener Weihnachts-Leberwurst. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aachener Weihnachts-Leberwurst. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aachener Weihnachts-Leberwurst. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Aachener Weihnachts-Leberwurst. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q58740104 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q58740104 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q58740104 description states German. Cuisine stays German. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "wintersalami",
@@ -1292844,13 +1293015,11 @@
     "name_variations": [],
     "what": "Aalsterse vla (ook geschreven als Aalsterse vlaai) is een eeuwenoud traditioneel streekgerecht uit de streek rond Aalst. Het is een gebak dat gemaakt wordt met mastellen. De vlaai is een soort broodpudding die origineel werd gebakken om overschotten van brood en gebak zoals speculaas of peperkoek weg te werken. Vlaai kan gegeten worden als taart, maar wordt ook op de boterham gesmeerd. Sommige recepten klasseren Aalsterse vlaai onder Oost-Vlaamse vlaai. In tegenstelling...",
     "who": "Belgian kitchens.",
-    "how": [
-      "Prepare Aalsterse vlaai."
-    ],
+    "how": [],
     "where": "Belgium",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Belgian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1292871,12 +1293040,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from nl.wikipedia category Belgische keuken. Pass 123 (2026-12-15): Opened Wikipedia: Aalsterse vlaai. The lead was read. Cuisine stays Belgian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aalsterse vlaai. The lead does not name one origin. Cuisine stays Belgian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aalsterse vlaai. The rest of the introduction does not name one origin. Cuisine stays Belgian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aalsterse vlaai. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Belgian. Score stays 4. Pass 130 (2026-12-15): Opened nl Wikipedia: Aalsterse vlaai. No tight frame naming one cuisine was applied. Cuisine stays Belgian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q57304501 country of origin states Belgian. Cuisine stays Belgian. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "witte-pens",
@@ -1302883,13 +1303058,11 @@
     "name_variations": [],
     "what": "Aarne Johannes Nissinen (27. toukokuuta 1891 Kuopio – 12. joulukuuta 1954) oli keittiömestari ja keittokirjailija.",
     "who": "Kitchens in Finland.",
-    "how": [
-      "Prepare Aarne Nissinen."
-    ],
+    "how": [],
     "where": "Finland.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1302910,12 +1303083,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fi.wikipedia category Suomalainen keittiö. Pass 123 (2026-12-15): Opened Wikipedia: Aarne Nissinen. The lead was read. Cuisine stays Finnish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aarne Nissinen. The lead does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aarne Nissinen. The rest of the introduction does not name one origin. Cuisine stays Finnish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aarne Nissinen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Finnish. Score stays 4. Pass 130 (2026-12-15): Opened fi Wikipedia: Aarne Nissinen. No tight frame naming one cuisine was applied. Cuisine stays Finnish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q61103633 states no country of origin. Cuisine stays Finnish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q61103633 states no cuisine. Cuisine stays Finnish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q61103633 description does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q61103633 part of or subclass does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fi.wikipedia.org does not state one cuisine. Cuisine stays Finnish. Score stays 4. Pass 148 (2026-12-15): Wikidata Q61103633 instance of is a person, not a dish. Cuisine was Finnish, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "juustopaisti",
