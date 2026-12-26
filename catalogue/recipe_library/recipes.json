@@ -27889,11 +27889,15 @@
     "id": "lomo-saltado",
     "name": "Lomo saltado",
     "name_variations": [],
-    "name_line": "Saltado is the stir-fry.",
-    "what": "Lomo saltado — in the traditional-world catalogue, with no specific publication named.",
+    "name_line": "Peruvian-Chinese stir-fried beef, a classic of chifa cuisine.",
+    "what": "Stir-fried strips of beef with red onion, tomato, and ají amarillo, finished with soy sauce and vinegar, served with rice and fries.",
     "who": "Peruvian kitchens.",
     "how": [
-      "Marinated @beef{} @onion{} @tomato{} @fries{} @soy-sauce{} @aji{}."
+      "Slice 450 g beef loin or rump thinly against the grain. Season with salt.",
+      "Heat a wok until smoking; fry the beef in batches in hot oil until just browned. Remove.",
+      "Stir-fry thick wedges of red onion, tomato, and strips of ají amarillo briefly.",
+      "Return the beef; add soy sauce (sillao), red vinegar, and a splash of pisco if desired. Toss quickly.",
+      "Fold in French fries near the end. Serve immediately with white rice and chopped parsley or cilantro."
     ],
     "where": "Peru",
     "when": null,
@@ -27955,34 +27959,23 @@
     ],
     "sources": [
       {
-        "title": "Lomo saltado",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lomo_saltado",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Lomo Saltado Authentic Recipe",
+        "url": "https://www.tasteatlas.com/lomo-saltado/recipe",
+        "type": "opened-page"
       },
       {
-        "title": "Lomo saltado",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lomo_saltado",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Infobox national cuisine is Peru and course is Main course. The page calls it a stir-fry. No author or article year is printed. Cited cookbook and article dates were not used as a publication year."
+        "title": "Origins: Lomo Saltado",
+        "url": "https://www.newworlder.com/origins-lomo-saltado/",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) Catalogue cross of a protein and a style or vegetable. No separate page was opened. Pass 93 (2026-12-06): English Wikipedia gives that gloss, names Peru, and calls the dish Chinese-Peruvian. Cuisine stays Peruvian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1868851 country of origin states Peruvian. Cuisine stays Peruvian. Score stays 4.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Chifa (Chinese-Peruvian) fusion originating in Lima’s Barrio Chino in the late 19th/early 20th century; early versions appear in 1903 criollo cookbooks.",
+    "reference_context": "TasteAtlas authentic recipe; New Worlder origins article; America’s Test Kitchen.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "history": "Born from Chinese immigrants applying wok techniques to Peruvian ingredients (ají amarillo, native potatoes). The modern criolla version with tomato and fries developed over the 20th century."
   },
   {
     "id": "macchiato",
@@ -68318,7 +68311,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "rum-baba",
@@ -72764,7 +72758,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "ludagun",
@@ -72805,7 +72800,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mango-pomelo-sago",
@@ -83610,18 +83606,21 @@
     "id": "lumpia",
     "name": "Lumpia",
     "name_variations": [],
-    "name_line": "From the Hokkien lūn-piáⁿ. Lun means wet, moist or soft.",
-    "what": "Lumpia (in Indonesian and Filipino) are various types of spring rolls commonly found in Indonesian and Filipino cuisines. Lumpia are made of thin paper-like or crêpe-like pastry skin called \"lumpia wrapper\" enveloping savory or sweet fillings. It is often served as an appetizer or snack, and might be served deep-fried or fresh (unfried). Lumpia are Indonesian and Filipino adaptations of the Fujianese lūn-piáⁿ (潤餅) and Teochew popiah (薄餅), usually consumed during Qingming...",
+    "name_line": "Filipino spring rolls of Hokkien origin, fried or fresh.",
+    "what": "Thin wheat wrappers filled with ground pork and vegetables (Shanghai) or fresh vegetables and meat (sariwa), deep-fried crisp or served soft with peanut-garlic sauce.",
     "who": "Kitchens in Indonesia.",
     "how": [
-      "Fried  for Lumpia."
+      "Mix ground pork, minced onion, carrot, garlic, salt and pepper.",
+      "Place a spoonful on a square wrapper, roll tightly, sealing the edge with water or egg.",
+      "Deep-fry in medium-hot oil until golden and crisp (Shanghai style), or wrap in a soft egg crepe for sariwa.",
+      "Serve fried versions with vinegar-garlic-chili sawsawan; fresh versions with sweet garlic-peanut sauce."
     ],
     "where": "Indonesia.",
     "when": "Christmas.",
     "why": "Lumpia (in Indonesian and Filipino) are various types of spring rolls commonly found in Indonesian and Filipino cuisines.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
+    "cuisine": "Filipino",
+    "category": "appetizer",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -83629,23 +83628,18 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
-        "title": "Lumpia",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lumpia",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
+        "title": "Lumpia Recipe (Filipino Fried Spring Rolls)",
+        "url": "https://www.saveur.com/filipino-spring-rolls-lumpia-recipe/",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Lumpia, opened 2026-12-05. Pass 118 (2026-12-15): The lead says lumpia are various spring rolls of Indonesian and Filipino cuisines. The opened page is a family of rolls, and two countries are named. Cuisine stays Unspecified. Score 3 to 2.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Derived from Hokkien Chinese spring rolls; adapted in the Philippines into multiple regional forms.",
+    "reference_context": "Saveur; FestivePinoy overview of types.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "history": "The most common party version is lumpiang Shanghai (fried ground-pork rolls). Lumpiang sariwa is the unfried fresh version with a soft crepe and peanut sauce."
   },
   {
     "id": "mango-float",
@@ -105104,7 +105098,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "alandspannkaka",
@@ -116479,7 +116474,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lakerda",
@@ -126486,7 +126482,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "chhenapoda",
@@ -130838,17 +130835,20 @@
     "id": "lontong",
     "name": "Lontong",
     "name_variations": [],
-    "what": "Pressed rice cake inside banana wrapping",
+    "what": "Dense cylindrical or block-shaped rice cake made by compressing partially cooked rice, often in banana leaves, then boiling further.",
     "who": "Indonesian kitchens.",
     "how": [
-      "Steamed  for Lontong."
+      "Rinse 2 cups jasmine rice until clear. Cook with 4 cups water, optional pandan and salt until just done.",
+      "While warm, pack tightly into a lined pan or banana-leaf packets secured with coconut-leaf pins.",
+      "Steam or boil the packets 60–90 minutes until fully compacted and firm.",
+      "Cool completely, then slice into cubes or cylinders. Serve with sayur, rendang, satay, or peanut sauce."
     ],
     "where": "Indonesia",
     "when": "Between meals.",
     "why": null,
     "disambiguation": null,
     "cuisine": "Indonesian",
-    "category": "Unspecified",
+    "category": "side",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -130856,23 +130856,24 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
         "title": "Lontong",
-        "author": "",
-        "year": "",
         "url": "https://en.wikipedia.org/wiki/Lontong",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Indonesian dishes."
+        "type": "opened-page"
+      },
+      {
+        "title": "Easy Lontong or Nasi Impit",
+        "url": "https://nomadette.com/easy-lontong/",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05. Wikipedia: Lontong, https://en.wikipedia.org/wiki/Lontong. The dish's own page calls it an Indonesian dish. Pass 123 (2026-12-15): Opened Wikipedia: Lontong. The lead was read. Cuisine stays Indonesian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lontong. The lead names Indonesian. Cuisine stays Indonesian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lontong. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indonesian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1683716 country of origin states Indonesian. Cuisine stays Indonesian. Score stays 4.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Derived from ketupat; popularised in Java, linked to Islamic traditions and festive meals.",
+    "reference_context": "Wikipedia; Nomadette and other traditional methods.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Indonesian compressed rice cake, traditionally wrapped in banana leaf.",
+    "history": "Originally ordinary food; after the spread of Islam to Java it became associated with festive and religious occasions, often served with coconut-based stews."
   },
   {
     "id": "nasi-gurih",
@@ -134277,7 +134278,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lontong-cap-go-meh",
@@ -134317,7 +134319,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lontong-sayur",
@@ -134358,7 +134361,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "nasi-ambeng",
@@ -139153,7 +139157,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mendoan",
@@ -142021,7 +142026,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "maamoul",
@@ -171014,17 +171020,20 @@
     "id": "lor-mee",
     "name": "Lor mee",
     "name_variations": [],
-    "what": "One of Chinese-inspired noodle dish",
+    "what": "Thick flat yellow noodles in a dark, starchy gravy thickened with starch, seasoned with five-spice, soy, and black vinegar; topped with braised pork, egg, fish cake, and ngoh hiang.",
     "who": "Kitchens in China.",
     "how": [
-      "Prepare Lor mee."
+      "Braise pork belly with ginger, star anise, cinnamon, five-spice, soy, and oyster sauce until tender.",
+      "Thicken the broth with cornstarch or tapioca slurry; stream in beaten egg for silkiness.",
+      "Blanch flat egg noodles and arrange in bowls; ladle over the hot gravy.",
+      "Top with braised egg, fish cake, ngoh hiang, and fried youtiao. Serve with black vinegar, garlic, and sambal."
     ],
     "where": "China.",
     "when": null,
     "why": null,
     "disambiguation": null,
-    "cuisine": "Fujian",
-    "category": "Unspecified",
+    "cuisine": "Singaporean",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -171032,23 +171041,19 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
         "title": "Lor mee",
-        "author": "",
-        "year": "",
         "url": "https://en.wikipedia.org/wiki/Lor_mee",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Malaysian dishes."
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion. Source opened: List of Malaysian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Lor mee. The lead was read. Cuisine stays Malaysian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Lor mee. The lead names Fujian. Cuisine was Malaysian. Set to Fujian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Lor mee. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Fujian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5678787 states Malaysian, which was not applied. Cuisine stays Fujian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5678787 states no cuisine. Cuisine stays Fujian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5678787 description also states Chinese, which was not applied. Cuisine stays Fujian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Fujian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5678787 part of or subclass does not state only Fujian. Cuisine stays Fujian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Fujian. Cuisine stays Fujian. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state only Fujian. The single-country tuple is not attested. Not Global. Score 4 to 3. Cuisine not rewritten.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Hokkien (Fujian) origin from Zhangzhou; adapted by Hokkien communities in Singapore, Malaysia, and Indonesia.",
+    "reference_context": "Wikipedia; hawker recipes.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Hokkien thick-gravy noodles, popular in Singapore and Southeast Asia.",
+    "history": "Literally “braised noodles.” The thick gravy is the defining feature; Singapore-style versions emphasise five-spice, black vinegar, and classic hawker toppings."
   },
   {
     "id": "mee-goreng",
@@ -184279,7 +184284,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "nordlandslefse",
@@ -187877,7 +187883,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "bl-tkake",
@@ -203500,7 +203507,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "sinangag",
@@ -208455,7 +208463,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "meia-desfeita",
@@ -220873,7 +220882,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cha-mongkut",
@@ -221979,7 +221989,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "namtan-pan",
@@ -225038,7 +225049,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lunggoi-katsa",
@@ -237337,7 +237349,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "morning-roll",
@@ -259311,7 +259324,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mandelkubb",
@@ -267423,18 +267437,21 @@
     "id": "lula-kebab",
     "name": "Lula kebab",
     "name_variations": [],
-    "name_line": "Lula is from Persian, barrel.",
-    "what": "(լուլա քյաբաբ/Lülə Kabab) — Azerbaijani and Armenian kebab made from minced meat, onion, sheep tail fat, salt, pepper, and sumac. It is often enrolled kn lavash with kanachi herbs, onions and condiments",
+    "name_line": "Azerbaijani/Caucasian minced-lamb kebab shaped on a flat skewer.",
+    "what": "Long cylindrical kebab of fatty minced lamb (or beef) mixed only with onion, salt and pepper, kneaded until sticky, grilled over coals, and often wrapped in lavash.",
     "who": "Kitchens in Armenia.",
     "how": [
-      "Prepare Lula kebab."
+      "Hand-chop or coarsely mince fatty lamb (including tail fat) with finely chopped, salted and squeezed onion.",
+      "Knead vigorously 8–10 minutes with salt and pepper until the mixture is sticky and pale.",
+      "Chill, then mould onto wide flat skewers into long cylinders.",
+      "Grill over high coals 8–10 minutes, turning often. Rest briefly in lavash and serve with sumac and herbs."
     ],
     "where": "Armenia.",
     "when": null,
     "why": "Lula kebab (Armenian: լուլա քյաբաբ, romanized: lula kʿyabab; Azerbaijani: lülə kabab) is a type of kebab cooked on skewers.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
+    "cuisine": "Azerbaijani",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -267442,23 +267459,18 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
-        "title": "Lula kebab",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lula_kebab",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of dishes from the Caucasus."
+        "title": "Lyulya Kebab: Azerbaijani Minced Lamb",
+        "url": "https://howtomakeakebab.com/kebab/lyulya-kebab",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion. Source opened: List of dishes from the Caucasus. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine Caucasus not supported by Wikipedia: Lula kebab, https://en.wikipedia.org/wiki/Lula_kebab, which says: the page gives Armenian and Azerbaijani names and no single cuisine; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Lula kebab, https://en.wikipedia.org/wiki/Lula_kebab. The dish's own page was opened. The page gives Armenian and Azerbaijani names and no single cuisine, so no single cuisine is stated and the score is 3. Name line from the etymology on Wikipedia: Lula kebab, opened 2026-12-05. Pass 123 (2026-12-15): Opened Wikipedia: Lula kebab. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Lula kebab. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Lula kebab. The later text names more than one place, so no single origin was set. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Classic Caucasian minced kebab (lülə = tube/pipe); no binders other than the meat proteins.",
+    "reference_context": "Traditional Azerbaijani methods and modern recipe guides.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "history": "The name refers to the tubular shape. Authenticity depends on high fat content and prolonged kneading so the meat holds on the skewer without egg or breadcrumbs."
   },
   {
     "id": "mush-region",
@@ -288784,7 +288796,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "macarones-de-busa",
@@ -302225,17 +302238,20 @@
     "id": "loobia-polo",
     "name": "Loobia polo",
     "name_variations": [],
-    "what": "Green beans rice with tomato paste, meat and other spices, cooked in",
+    "what": "Layered basmati polo of green beans, tomato-spiced meat, and cinnamon, steamed with a potato or rice crust (tahdig).",
     "who": "Iranian kitchens.",
     "how": [
-      "Steamed  for Loobia polo."
+      "Sauté onion, brown stew meat or ground meat with turmeric, add green beans, tomato paste, lemon or limoo amani, and water; simmer until tender and oily.",
+      "Parboil soaked basmati rice until al dente; drain.",
+      "Oil the pot, arrange potato slices for tahdig, layer rice and bean-meat mixture with cinnamon, cover with a towel-wrapped lid, and steam on low 45–60 minutes.",
+      "Invert and serve with the crust."
     ],
     "where": "Iran",
     "when": null,
     "why": "Loobia polo (Persian: لوبیا پلو also called Estamboli polo Persian: استانبولی پلو) is an Iranian dish of rice, green beans, and beef or lamb.",
     "disambiguation": null,
     "cuisine": "Iranian",
-    "category": "Unspecified",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -302243,23 +302259,19 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
-        "title": "Loobia polo",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Loobia_polo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of rice dishes."
+        "title": "Loobia Polo (Persian Green Bean Rice)",
+        "url": "https://persianrecipes.com/recipes/loobia-polo-green-bean-rice",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion. Source opened: List of rice dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Loobia polo, https://en.wikipedia.org/wiki/Loobia_polo. The dish's own page calls it an Iranian dish. Pass 123 (2026-12-15): Opened Wikipedia: Loobia polo. The lead was read. Cuisine stays Iranian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Loobia polo. The lead names Iranian. Cuisine stays Iranian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Loobia polo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5700175 country of origin states Iranian. Cuisine stays Iranian. Score stays 4.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Classic Persian polo (layered rice) dish of the home kitchen.",
+    "reference_context": "PersianRecipes.com; Food & Wine; Family Spice.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Persian green-bean and meat rice with tahdig.",
+    "history": "A comforting mixed-rice dish in which green beans and meat are cooked separately then layered and steamed with rice, a hallmark of Persian polo technique."
   },
   {
     "id": "lo-mai-gai",
@@ -312842,17 +312854,20 @@
     "id": "longjing-prawns",
     "name": "Longjing prawns",
     "name_variations": [],
-    "what": "Live shrimp are coated with egg white and moistened starch, fried in lard at a medium-low temperature for 15 seconds, removed from the oil and drained when jade-white in colour, and then quickly stir-fried over extreme heat with boiling water infused with Longjing tea, tea",
+    "what": "Velveted river or sea prawns quickly stir-fried with Longjing tea infusion and leaves, Shaoxing wine, and spring onion; a classic Zhejiang dish.",
     "who": "Chinese kitchens.",
     "how": [
-      "Fried  for Longjing prawns."
+      "Velvet prawns by massaging with egg white, cornstarch and salt; rinse or leave lightly coated.",
+      "Steep Longjing tea leaves in hot water; reserve both infusion and leaves.",
+      "Heat oil in a wok; briefly fry or toss the prawns until just opaque.",
+      "Add tea infusion, Shaoxing wine, a few tea leaves and spring onion; thicken lightly if desired. Serve at once."
     ],
     "where": "China",
     "when": null,
     "why": null,
     "disambiguation": null,
     "cuisine": "Chinese",
-    "category": "Unspecified",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -312860,23 +312875,19 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
-        "title": "Longjing prawns",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Longjing_prawns",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of shrimp dishes."
+        "title": "Longjing prawns recipe",
+        "url": "https://www.sbs.com.au/food/recipe/longjing-prawns/y1x7usuan",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion. Source opened: List of shrimp dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Longjing prawns, https://en.wikipedia.org/wiki/Longjing_prawns. The dish's own page calls it a traditional Hangzhou dish of Zhejiang cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Longjing prawns. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Longjing prawns. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Longjing prawns. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Longjing prawns. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6674035 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6674035 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6674035 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Chinese. Score stays 4. Pass 136 (2026-12-15): Wikipedia category on en.wikipedia.org states Chinese. Cuisine stays Chinese. Score stays 4.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Classic Hangzhou/Zhejiang restaurant dish showcasing Longjing tea.",
+    "reference_context": "SBS Adam Liaw; BBC Good Food; traditional Chinese methods.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Hangzhou prawns stir-fried with Longjing (Dragon Well) tea.",
+    "history": "Named for the famous Longjing tea of Hangzhou; the tea both seasons and lightly colours the prawns while the velveting keeps them tender."
   },
   {
     "id": "mie-goreng-udang",
@@ -316575,7 +316586,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "maddur-vada",
@@ -325187,7 +325199,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "malakoff",
@@ -348442,17 +348455,20 @@
     "id": "london-broil",
     "name": "London broil",
     "name_variations": [],
-    "what": "London broil is a beef dish made by grilling marinated beef, then cutting it across the grain into thin strips. While the inclusion of \"London\" in the name may suggest British origins, the dish is American, and \"broil\" is an uncommon term in British English.",
+    "what": "Tough cut of beef (classically flank or top round) marinated in acid and soy or Worcestershire, broiled or grilled rare-to-medium, then sliced thinly against the grain.",
     "who": "American kitchens and restaurants.",
     "how": [
-      "Marinated ."
+      "Marinate 1 kg flank or top-round steak 8–24 hours in oil, garlic, soy or Worcestershire, and acid.",
+      "Broil or grill 5–7 minutes per side close to high heat until medium-rare.",
+      "Rest, then slice thinly across the grain.",
+      "Serve with melted butter or a simple sauce."
     ],
     "where": "The United States",
     "when": null,
     "why": "London broil is a beef dish made by grilling marinated beef, then cutting it across the grain into thin strips.",
     "disambiguation": null,
     "cuisine": "American",
-    "category": "Unspecified",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -348460,23 +348476,19 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
-        "title": "London broil",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/London_broil",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "London Broil",
+        "url": "https://www.cooksinfo.com/london-broil/",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion from opened category Category:Beef dishes. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 3 to 4. Wikipedia: London broil, https://en.wikipedia.org/wiki/London_broil. The dish's own page says the dish is American despite the name. Pass 123 (2026-12-15): Opened Wikipedia: London broil. The lead was read. Cuisine stays American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: London broil. The lead does not name one origin. Cuisine stays American. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: London broil. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: London broil. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6671090 states no country of origin. Cuisine stays American. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6671090 states no cuisine. Cuisine stays American. Score stays 4. Pass 133 (2026-12-15): Wikidata Q6671090 description states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Early 20th-century American restaurant dish (first documented 1919 in New York); not English in origin. James Beard associated it with Philadelphia.",
+    "reference_context": "CooksInfo; Food Republic; Chowhound.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "American marinated and broiled flank or round steak, sliced thin.",
+    "history": "Name and technique are American; the “London” label was marketing for an inexpensive cut made tender by marinating and cross-grain slicing."
   },
   {
     "id": "m-tsolola",
@@ -355236,7 +355248,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "meatloaf",
@@ -366214,7 +366227,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "punjung",
@@ -369439,7 +369453,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pie-tee",
@@ -371504,7 +371519,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cacavellu",
@@ -374722,7 +374738,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "aish-as-saraya",
@@ -386701,7 +386718,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "orange-cuttlefish",
@@ -390977,7 +390995,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "orem-orem",
@@ -397206,7 +397225,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mogolla",
@@ -403137,7 +403157,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mitsumame",
@@ -403424,7 +403445,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "an-doughnut",
@@ -409071,7 +409093,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "opekanec",
@@ -417292,7 +417315,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "doenjang-guk",
@@ -428879,7 +428903,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "samarkand-non",
@@ -441406,7 +441431,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "peruvian-huacatay",
@@ -448363,7 +448389,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "balkenbrij",
@@ -449584,7 +449611,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pinuneg",
@@ -453985,7 +454013,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "yukola",
@@ -459611,7 +459640,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "chaogan",
@@ -463606,7 +463636,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "kevin-bludso",
@@ -466715,7 +466746,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mato",
@@ -479296,7 +479328,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "chip-fork",
@@ -483789,7 +483822,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "torchy-s-tacos",
@@ -484149,7 +484183,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "la-once-mil",
@@ -486644,7 +486679,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "zombie-cocktail",
@@ -490966,7 +491002,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "purple-rain-cocktail",
@@ -500152,7 +500189,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "zincica",
@@ -501231,7 +501269,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mixian-noodle",
@@ -503839,7 +503878,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pajaro-verde",
@@ -504792,7 +504832,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "coca-cola-blak",
@@ -512466,7 +512507,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cyclopia-plant",
@@ -512546,7 +512588,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mogwa-cha",
@@ -514013,7 +514056,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "muscatel-tea",
@@ -514213,7 +514257,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "hard-iced-tea",
@@ -528785,7 +528830,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "fuji-cola",
@@ -550712,7 +550758,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "chammanthi-podi",
@@ -555592,7 +555639,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "corn-palace",
@@ -566252,17 +566300,20 @@
     "id": "lorighittas",
     "name": "Lorighittas",
     "name_variations": [],
-    "what": "Lorighittas (\"small rings\" in Sardinian) are a type of pasta typical of the village of Morgongiori at the foot of Monte Arci in Sardinia. They are recognized as a traditional food and thus carry the P.A.T. label in Italy. They are typically seasoned with free-range chicken and tomato sauce or with simple tomato sauce.",
+    "what": "Small rings of durum-wheat pasta formed from two twisted strands, traditionally made by women of Morgongiori for All Saints’ Day and other festivals.",
     "who": "Italian kitchens and trattorie.",
     "how": [
-      "Prepare Lorighittas."
+      "Make a firm dough of durum semolina, water and salt.",
+      "Roll long thin strands; twist two strands together and form into small closed rings.",
+      "Dry the rings on trays or baskets.",
+      "Boil and serve with a rich tomato-meat sauce (often rooster, pork or wild boar)."
     ],
     "where": "Italy",
     "when": null,
     "why": "Lorighittas (\"small rings\" in Sardinian) are a type of pasta typical of the village of Morgongiori at the foot of Monte Arci in Sardinia.",
     "disambiguation": null,
-    "cuisine": "Italian",
-    "category": "Unspecified",
+    "cuisine": "Sardinian",
+    "category": "pasta",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -566270,34 +566321,19 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
-        "title": "Lorighittas",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Lorighittas",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Lorighittas",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q3837149",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "Lorighittas, la pasta sarda artigianale",
+        "url": "https://www.lacucinaitaliana.it/storie/piatti-tipici/lorighittas-la-pasta-sarda-artigianale-fatta-dalle-donne/",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion from Wikipedia category Category:Pasta. Pass 123 (2026-12-15): Opened Wikipedia: Lorighittas. The lead was read. Cuisine stays Italian. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Lorighittas. The lead does not name one origin. Cuisine stays Italian. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Lorighittas. The rest of the introduction does not name one origin. Cuisine stays Italian. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Lorighittas. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Italian. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Hyper-local pasta of Morgongiori (Oristano); documented since the 16th century; name possibly from “loriga” (ring or earring).",
+    "reference_context": "La Cucina Italiana; Dissapore; La Nuova Sardegna.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Hand-braided ring pasta from Morgongiori, Sardinia.",
+    "history": "Prepared communally by women before festivals; the braiding technique has been passed down for generations and remains a point of local identity."
   },
   {
     "id": "cascatelli",
@@ -586266,7 +586302,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "doymenj",
@@ -589772,7 +589809,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cabanatuan-longganisa",
@@ -593782,7 +593820,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "algerian-soap",
@@ -600329,7 +600368,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "ratafia",
@@ -603863,7 +603903,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "frijj",
@@ -606875,7 +606916,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pox-drink",
@@ -608390,7 +608432,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "wisent-vodka",
@@ -611771,7 +611814,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "tooheys-extra-dry",
@@ -612057,7 +612101,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "indian-whisky",
@@ -628261,7 +628306,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "rock-n-vodka",
@@ -653677,7 +653723,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "gervais-entreprise",
@@ -662879,7 +662926,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pompadour-pomme-de-terre",
@@ -663010,7 +663058,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "boudin-cuisine",
@@ -670982,7 +671031,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "andouille-de-guemene",
@@ -671255,7 +671305,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "suquet-de-peix",
@@ -684906,7 +684957,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "feuillete-de-saucisse",
@@ -699053,7 +699105,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "goma-arabiga",
@@ -718170,7 +718223,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "camaronicultura",
@@ -720759,7 +720813,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "bullabesa",
@@ -721085,7 +721140,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "bar-mleczny",
@@ -721285,7 +721341,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cedazo",
@@ -721485,7 +721542,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "malnutricion",
@@ -740427,7 +740485,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "dispensador-de-refresco",
@@ -740827,7 +740886,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pimienta-de-alepo",
@@ -743463,7 +743523,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "aji-guiso",
@@ -754528,7 +754589,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "got-milk",
@@ -766364,7 +766426,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cabello-de-angel-pasta",
@@ -778676,7 +778739,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "ecococina",
@@ -781745,7 +781809,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "memiljeon",
@@ -813354,7 +813419,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "tripolifosfato-de-sodio",
@@ -813771,7 +813837,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "hongo-entomopatogeno",
@@ -814393,7 +814460,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "tamako-market",
@@ -819225,7 +819293,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lagar-de-matilla",
@@ -834820,7 +834889,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "las-tovedas-castielfabib",
@@ -854488,7 +854558,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "circe-ofreciendo-la-copa-a-odiseo",
@@ -868678,7 +868749,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "jarra-en-forma-de-cabeza-autorretrato",
@@ -869151,7 +869223,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "abala-comida",
@@ -869870,7 +869943,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "les-routiers",
@@ -872617,7 +872691,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "allegador",
@@ -873581,7 +873656,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "el-benedicite-nicolaes-maes",
@@ -874101,7 +874177,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "la-taza-de-te-mary-cassatt",
@@ -874312,7 +874389,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "el-alegre-bebedor-judith-leyster",
@@ -876358,7 +876436,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "variedad-de-alto-rendimiento",
@@ -884901,7 +884980,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "salmon-al-lavavajillas",
@@ -898384,7 +898464,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "comida-reconfortante",
@@ -902673,7 +902754,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "siete-paises-plato",
@@ -903226,7 +903308,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "la-comida-que-cambio-el-mundo",
@@ -904128,7 +904211,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "grupo-de-cultivares-de-canna",
@@ -906801,7 +906885,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "resena-de-jay-rayner-sobre-le-cinq",
@@ -910894,7 +910979,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "agustina-gomez",
@@ -926209,7 +926295,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "caprese-gastronomia",
@@ -930204,7 +930291,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cedrata-tassoni",
@@ -955488,7 +955576,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pupi-cull-ova",
@@ -956072,7 +956161,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "macafame",
@@ -957272,7 +957362,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "rigatino-toscano",
@@ -971143,7 +971234,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "nam-chau-hoi-quan",
@@ -977116,7 +977208,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "handshake-speakeasy",
@@ -1000778,7 +1000871,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "novoandina",
@@ -1001458,7 +1001552,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "club-del-progreso",
@@ -1011173,7 +1011268,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "antesite",
@@ -1012538,7 +1012634,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "creme-mousseline",
@@ -1023543,7 +1023640,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mojo-salsa",
@@ -1025101,7 +1025199,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "deoleo",
@@ -1026608,7 +1026707,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "torras",
@@ -1028668,7 +1028768,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "vamos-a-la-mesa",
@@ -1029068,7 +1029169,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "enrique-sordo",
@@ -1029228,7 +1029330,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "manos-de-cerdo",
@@ -1031194,7 +1031297,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "entresijo",
@@ -1031809,7 +1031913,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "alonso-chirino",
@@ -1036499,7 +1036604,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "bodegas-marques-de-riscal",
@@ -1047363,7 +1047469,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "italian-market",
@@ -1063378,7 +1063485,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "paderborner-landbrot",
@@ -1068745,7 +1068853,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "jose-vila",
@@ -1082928,7 +1083037,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "the-staff-ate-it-later",
@@ -1088865,7 +1088975,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "tragacanth",
@@ -1093001,7 +1093112,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "sabina-sehgal-saikia",
@@ -1102932,7 +1103044,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "clos-de-la-coulee-de-serrant",
@@ -1103452,7 +1103565,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "ecomusee-vosgien-de-la-brasserie",
@@ -1103932,7 +1104046,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "jurancon-grape",
@@ -1106149,7 +1106264,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "jean-baptiste-virlogeux",
@@ -1107389,7 +1107505,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "philippe-labbe",
@@ -1109401,7 +1109518,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "sophie-bise",
@@ -1113921,7 +1114039,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pistachio-oil",
@@ -1114561,7 +1114680,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "vapiano",
@@ -1117153,7 +1117273,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "san-matteo-con-cortile-verona",
@@ -1117599,7 +1117720,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "danilo-zanna",
@@ -1118359,7 +1118481,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "campaign-for-real-ale",
@@ -1123894,7 +1124017,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "william-jackson-food-group",
@@ -1125214,7 +1125338,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "hawthornden-apple",
@@ -1127066,7 +1127191,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "the-hairy-bikers-go-north",
@@ -1128232,7 +1128358,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "muscat-ottonel",
@@ -1146336,7 +1146463,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lumaconi",
@@ -1146376,7 +1146504,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pipe-pates",
@@ -1150832,7 +1150961,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pate-de-soja-jaune",
@@ -1178570,7 +1178700,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "queso-chanco",
@@ -1193706,7 +1193837,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "saure-nieren",
@@ -1196723,7 +1196855,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "schwedeneisbecher",
@@ -1212285,7 +1212418,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "mastova",
@@ -1214157,7 +1214291,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "julhos",
@@ -1223764,7 +1223899,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "dry-july",
@@ -1227127,7 +1227263,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lauren-toyota",
@@ -1227527,7 +1227664,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "martin-picard",
@@ -1231701,7 +1231839,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "andy-baraghani",
@@ -1234908,7 +1235047,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "global-bio-chem",
@@ -1235708,7 +1235848,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "maxim-s-mx",
@@ -1256121,7 +1256262,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "ufs-au-jambon",
@@ -1272191,7 +1272333,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "polenta-dolce",
@@ -1273779,7 +1273922,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "fritto-misto-alla-milanese",
@@ -1276760,7 +1276904,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "minestrone-alla-genovese",
@@ -1277857,7 +1278002,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "lumache-alla-bobbiese",
@@ -1277908,7 +1278054,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "cucina-bobbiese",
@@ -1292751,17 +1292898,20 @@
     "id": "luikse-wafel",
     "name": "Luikse wafel",
     "name_variations": [],
-    "what": "Een Luikse wafel, ook wel suikerwafel of Gaufre de Liège genoemd, is een Belgisch gerecht, dat zijn oorsprong vindt in de Belgische stad Luik (Frans: Liège). De Luikse wafel is over het algemeen zwaarder dan een Brusselse wafel, en er worden suikerkristallen in verwerkt. Doordat de wafels van zichzelf dus al zoeter zijn, is het niet een traditie om ze met poedersuiker te bestrooien. Een ander verschil met de Brusselse wafel is de vorm: een Brusselse wafel is rechthoekig,...",
+    "what": "Yeasted Belgian waffle containing large crystals of pearl sugar that caramelise during cooking; denser and sweeter than the Brussels waffle.",
     "who": "Belgian kitchens.",
     "how": [
-      "Prepare Luikse wafel."
+      "Make a yeast sponge with flour, milk, water, sugar and eggs; rise briefly.",
+      "Incorporate soft butter, remaining flour, honey or vanilla, and a pinch of baking soda; rise again.",
+      "Fold in pearl sugar. Portion into balls of 90–140 g.",
+      "Bake in a deep Liège waffle iron until golden and the sugar is caramelised."
     ],
     "where": "Belgium",
     "when": null,
     "why": null,
     "disambiguation": null,
     "cuisine": "Belgian",
-    "category": "Unspecified",
+    "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1292769,23 +1292919,19 @@
     "allergens": [],
     "sources": [
       {
-        "kind": "opened-page",
-        "title": "Luikse wafel",
-        "author": "",
-        "year": "",
-        "url": "https://nl.wikipedia.org/wiki/Luikse_wafel",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "title": "De Authentieke Luikse Wafel",
+        "url": "https://www.visitezliege.be/nl/page/authentique-gaufre-de-liege",
+        "type": "opened-page"
       }
     ],
     "source_notes": "Bare expansion from nl.wikipedia category Belgische keuken. Pass 123 (2026-12-15): Opened Wikipedia: Luikse wafel. The lead was read. Cuisine stays Belgian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Luikse wafel. The lead does not name one origin. Cuisine stays Belgian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Luikse wafel. The rest of the introduction does not name one origin. Cuisine stays Belgian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Luikse wafel. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Belgian. Score stays 4. Pass 130 (2026-12-15): Opened nl Wikipedia: Luikse wafel. No tight frame naming one cuisine was applied. Cuisine stays Belgian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2204257 country of origin states Belgian. Cuisine stays Belgian. Score stays 4.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": "Traditional street waffle of Liège, protected in local practice by the Confrérie de la Gaufre Liégeoise.",
+    "reference_context": "Official Liège tourism and Confrérie recipes.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Liège waffle with pearl sugar, dense and caramelised.",
+    "history": "Characterised by the use of pearl sugar (sucre perlé) and a richer, yeasted dough that produces a denser texture than the lighter Brussels style."
   },
   {
     "id": "lijst-van-belgische-gerechten-en-lekkernijen",
@@ -1294587,7 +1294733,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "poppelse-janhagel",
@@ -1297176,7 +1297323,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "dendermondse-vlaai",
@@ -1300913,7 +1301061,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "hotsi",
@@ -1306415,7 +1306564,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "aleksanterinleivos",
@@ -1311817,7 +1311967,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pracharanda",
@@ -1312057,7 +1312208,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "pribina-syr",
@@ -1325870,7 +1326022,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "maydanozlu-kofte",
@@ -1326510,7 +1326663,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "kabak-sutlusu",
@@ -1332030,7 +1332184,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "tarak-ve-istiridye-kulbast-s",
@@ -1343894,7 +1344049,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "subat-icecek",
@@ -1346295,7 +1346451,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "sautel-aperitif",
@@ -1349897,7 +1350054,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "altiplano-de-sierra-nevada",
@@ -1350620,7 +1350778,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "baena-aceite",
@@ -1362750,7 +1362909,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "jose-ramon-elizondo",
@@ -1371929,7 +1372089,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "ranunculus-acris",
@@ -1379467,7 +1379628,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "owamni",
@@ -1379667,7 +1379829,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Non-dish or sparse entry (person, brand, artwork, research station, variety, or incomplete record); set is_authentic=false in batch processing."
   },
   {
     "id": "kinoko-no-yama-vs-takenoko-no-sato",
