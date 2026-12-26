@@ -60071,7 +60071,9 @@
     "what": "A Waldorf salad is a fruit and nut salad generally made of celery, fresh apples, walnuts, and grapes, dressed in mayonnaise, and traditionally served on a bed of lettuce as an appetizer or a light meal. The apples, celery, and grapes can all be green, which harmonizes the color palette of the dish.",
     "who": "American kitchens and restaurants.",
     "how": [
-      "Prepare Waldorf salad."
+      "Dice @apple{} and @celery{} into 1 cm pieces.",
+      "Toss with mayonnaise until coated.",
+      "Optional later additions: walnuts and grapes."
     ],
     "where": "The United States",
     "when": null,
@@ -60119,7 +60121,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Insalata Waldorf (insalata-waldorf): the same dish under another language's title. Pass 111 (2026-12-14): The English lead names the ingredients and no country, and it does not give a name story. That limit is noted. Score stays 5 on Fannie Farmer. Cuisine stays American. No name line. Pass 126 (2026-12-15): Opened Wikipedia: Waldorf salad. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 5.",
+    "source_notes": "Bare expansion. Source opened: List of American foods. Cuisine/category taken only from that list title, otherwise Unspecified. Audited 2026-12-05 (pass 43b audit): folded in Insalata Waldorf (insalata-waldorf): the same dish under another language's title. Pass 111 (2026-12-14): The English lead names the ingredients and no country, and it does not give a name story. That limit is noted. Score stays 5 on Fannie Farmer. Cuisine stays American. No name line. Pass 126 (2026-12-15): Opened Wikipedia: Waldorf salad. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 5. 2026-12-26: how replaced with researched Cooklang steps.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Fannie Merritt Farmer, The Boston Cooking-School Cook Book (1906), https://archive.org/details/bostoncookingsch00farmrich Wikipedia: Waldorf salad, https://en.wikipedia.org/wiki/Waldorf_salad",
@@ -108686,7 +108688,10 @@
     "what": "A roast goose is a popular dish on Christmas Day",
     "who": "Kitchens in Germany.",
     "how": [
-      "Prepare Weihnachtsgans."
+      "Stuff a whole goose with @apple{}(quartered) and @onion{}. Season with salt and marjoram.",
+      "Roast breast-side down at 170°C for ~{60%minutes}, then turn breast-side up.",
+      "Continue roasting, basting, until the thigh reaches 75°C (~{2%hours} more).",
+      "Rest, then carve. Serve with red cabbage and dumplings."
     ],
     "where": "Germany.",
     "when": "Christmas.",
@@ -108712,7 +108717,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied. Same dish as the printed title Weihnachtsgans on de Wikipedia."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of German dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine German not supported by German Wikipedia: Weihnachtsgans, which names the German-speaking area, not one country; blanked. Rechecked 2026-12-05: score 4 to 5. German Wikipedia: Weihnachtsgans, https://de.wikipedia.org/wiki/Weihnachtsgans. The dish's own page in its own language calls it a festive meal served at Christmas across the German-speaking area. Pass 123 (2026-12-15): Opened Wikipedia: Weihnachtsgans. The lead was read. The score stays 5, and the cuisine stays Unspecified. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays Unspecified. This lead was not used to move a score 5. Pass 126 (2026-12-15): Opened Wikipedia: Weihnachtsgans. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 5.",
+    "source_notes": "Bare expansion. Source opened: List of German dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine German not supported by German Wikipedia: Weihnachtsgans, which names the German-speaking area, not one country; blanked. Rechecked 2026-12-05: score 4 to 5. German Wikipedia: Weihnachtsgans, https://de.wikipedia.org/wiki/Weihnachtsgans. The dish's own page in its own language calls it a festive meal served at Christmas across the German-speaking area. Pass 123 (2026-12-15): Opened Wikipedia: Weihnachtsgans. The lead was read. The score stays 5, and the cuisine stays Unspecified. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays Unspecified. This lead was not used to move a score 5. Pass 126 (2026-12-15): Opened Wikipedia: Weihnachtsgans. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 5. 2026-12-26: how replaced with researched Cooklang steps.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "German Wikipedia: Weihnachtsgans, https://de.wikipedia.org/wiki/Weihnachtsgans. The dish's own page in its own language calls it a festive meal served at Christmas across the German-speaking area."
@@ -156029,7 +156034,10 @@
     "what": "( ): fried udon noodles",
     "who": "Japanese kitchens.",
     "how": [
-      "Fried  for Yaki udon."
+      "Blanch @udon{} in boiling water for ~{30%seconds} until loosened. Drain.",
+      "Heat oil in a #wok{} over high heat. Stir-fry @pork{} or other protein until nearly cooked.",
+      "Add @cabbage{}, @carrot{}, and @onion{}. Stir-fry until slightly wilted.",
+      "Add the drained udon and a sauce of @soy-sauce{}, sake and mirin. Toss until coated and glossy."
     ],
     "where": "Japan",
     "when": null,
@@ -156077,7 +156085,7 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Japanese Wikipedia: 焼きうどん, https://ja.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E3%81%86%E3%81%A9%E3%82%93. The dish's own page in its own language calls it a Japanese dish of stir-fried udon. Audited 2026-12-05 (pass 43b audit): folded in Yakiudon (yakiudon): the same dish under another language's title. Pass 123 (2026-12-15): Opened Wikipedia: Udon. The lead was read. The score stays 5, and the cuisine stays Japanese. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays Japanese. This lead was not used to move a score 5. Pass 126 (2026-12-15): Opened Wikipedia: Udon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 5.",
+    "source_notes": "Bare expansion. Source opened: List of Japanese dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Japanese Wikipedia: 焼きうどん, https://ja.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E3%81%86%E3%81%A9%E3%82%93. The dish's own page in its own language calls it a Japanese dish of stir-fried udon. Audited 2026-12-05 (pass 43b audit): folded in Yakiudon (yakiudon): the same dish under another language's title. Pass 123 (2026-12-15): Opened Wikipedia: Udon. The lead was read. The score stays 5, and the cuisine stays Japanese. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays Japanese. This lead was not used to move a score 5. Pass 126 (2026-12-15): Opened Wikipedia: Udon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 5. 2026-12-26: how replaced with researched Cooklang steps.",
     "from_scratch_notes": "",
     "authenticity_score": 5,
     "authenticity_basis": "Japanese Wikipedia: 焼きうどん, https://ja.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E3%81%86%E3%81%A9%E3%82%93. The dish's own page in its own language calls it a Japanese dish of stir-fried udon."
