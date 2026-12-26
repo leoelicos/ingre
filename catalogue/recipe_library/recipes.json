@@ -29497,7 +29497,11 @@
     "what": "Traditional Noodle Dish From Sapporo, Japan",
     "who": "Japanese kitchens.",
     "how": [
-      "Prepare @noodles{} @miso{} @chashu{} @soft-egg{} @nori{} @scallion{} for Miso ramen."
+      "Sauté @ginger{} @garlic{} and shallot in sesame oil in a #pot{}.",
+      "Add miso paste and cook briefly. Pour in broth and bring to a simmer.",
+      "Add protein if using and simmer until cooked. Season to taste.",
+      "Cook ramen noodles separately according to package. Soft-boil eggs if desired.",
+      "Assemble bowls with noodles, broth, toppings, and half eggs."
     ],
     "where": "Japan",
     "when": null,
@@ -31384,7 +31388,10 @@
     "what": "Neapolitan pizza — in the traditional-world catalogue, with no specific publication named.",
     "who": "Italian kitchens and trattorie.",
     "how": [
-      "Prepare @flour{} @yeast{} @tomato{} @mozzarella{} @wheat-flour{} @natural-neapolitan-yeast-or-brewer-s-yeast{} for Neapolitan pizza."
+      "Mix tipo 00 flour, water, salt and yeast into a dough. Knead and proof for several hours or overnight.",
+      "Stretch dough by hand into a thin base with a raised cornicione.",
+      "Top with crushed San Marzano tomatoes (raw sauce), fresh mozzarella, basil and a drizzle of olive oil.",
+      "Bake in a very hot oven (ideally wood-fired at 430°C+, or home oven max with stone) for 60–90 seconds until leopard-spotted."
     ],
     "where": "Italy",
     "when": null,
@@ -31833,7 +31840,10 @@
     "what": "Nigiri sushi — in the traditional-world catalogue, with no specific publication named.",
     "who": "Japanese kitchens.",
     "how": [
-      "Serve @sushi-rice{} @fish{} @nori{} @wasabi{} @ginger{} @soy-sauce{} raw."
+      "Prepare seasoned sushi rice and cool to room temperature.",
+      "With wet hands, form small oblong balls of rice.",
+      "Slice fish (such as tuna, salmon, or shrimp) thinly.",
+      "Drape the fish over the rice and gently press to form the nigiri. Serve with soy sauce and wasabi."
     ],
     "where": "Japan",
     "when": null,
@@ -35520,7 +35530,10 @@
     "what": "Beef phở, the everyday Vietnamese bowl. Pho, phở bò, beef pho, and pho soup are this dish. A cut such as tripe is still this bowl. Chicken is the sibling, not a spelling.",
     "who": "Vietnamese kitchens and pho shops.",
     "how": [
-      "Prepare @rice-noodles{} @beef-bones{} @star-anise{} @cinnamon{} @ginger{} @onion{} for Phở."
+      "Parboil beef bones, rinse. Char @onion{} and @ginger{}.",
+      "Simmer bones with charred aromatics, star anise, cinnamon and other spices on low for several hours, skimming regularly. Season with fish sauce.",
+      "Cook rice noodles separately. Slice beef paper-thin.",
+      "Assemble bowls: noodles, raw beef (it cooks in the hot broth), broth, and fresh herbs, @bean-sprouts{}, lime, chili."
     ],
     "where": "Vietnam",
     "when": "A national dish.",
@@ -49442,7 +49455,10 @@
     "what": "Tonkotsu ramen — in the traditional-world catalogue, with no specific publication named.",
     "who": "Japanese kitchens.",
     "how": [
-      "Prepare @noodles{} @pork-bones{} @chashu{} @soft-egg{} @nori{} @scallion{} for Tonkotsu ramen."
+      "Simmer pork bones for many hours (or pressure cook) until the broth is rich, creamy and opaque. Skim as needed.",
+      "Prepare tare (seasoning base) and aroma oil.",
+      "Cook ramen noodles separately.",
+      "Assemble bowls: tare, hot broth, noodles, chashu pork, soft egg, and toppings."
     ],
     "where": "Japan",
     "when": null,
@@ -118198,7 +118214,9 @@
     "what": "Chicken tikka is a chicken dish in South Asia and amongst the South Asian diaspora. It derives from Mughal cuisine, as the Mughals brought the tandoor oven from Central Asia and the Persian habit of marinating meat in yogurt, combined with the Indian habit of cooking with spices. The dish gave rise to the British chicken tikka masala.",
     "who": "Kitchens in Iran.",
     "how": [
-      "Prepare Chicken Tikka."
+      "Marinate @chicken{} in yogurt with spices, @garlic{} and @ginger{}.",
+      "Grill or pan-sear until charred and cooked through.",
+      "Serve with mint chutney, onions, and naan or rice."
     ],
     "where": "Iran.",
     "when": null,
