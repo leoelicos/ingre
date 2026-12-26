@@ -109859,7 +109859,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banco-de-alimentos",
+      "dish_name": "Banco de Alimentos",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Food bank; charitable organization, not a dish",
+      "context_notes": "Institution. Not culinary.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (organization)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banco-de-alimentos-asturias",
@@ -109900,7 +109917,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic."
+    "history": "Non-cookable, brand, technique, sparse entry or not a distinct traditional dish in this slice; marked non-authentic.",
+    "authenticity_evaluation": {
+      "id": "banco-de-alimentos-asturias",
+      "dish_name": "Banco de Alimentos Asturias",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Asturias food bank; charitable organization, not a dish",
+      "context_notes": "Institution. Not culinary.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (organization)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banco-de-alimentos-bogota",
