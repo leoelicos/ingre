@@ -109511,7 +109511,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banc-dels-aliments-de-barcelona",
+      "dish_name": "Banc dels Aliments de Barcelona",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Barcelona food bank organization; not a dish",
+      "context_notes": "Charity. Not culinary.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (organization)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banchetti",
@@ -109552,7 +109569,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banchetti",
+      "dish_name": "Banchetti",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Italian banquet or feast tradition; social dining practice",
+      "context_notes": "Historical and cultural dining form. Not a single dish.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (event)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banchetto-nuziale-di-bona-sforza-e-sigismondo-i-di-polonia",
