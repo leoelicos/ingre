@@ -612915,17 +612915,15 @@
     "id": "1792-bourbon",
     "name": "1792 Bourbon",
     "name_variations": [],
-    "what": "1792 Bourbon, formerly known as Ridgewood Reserve 1792 and 1792 Ridgemont Reserve, is a Kentucky straight Bourbon whiskey produced since 2002 by the Barton 1792 Distillery in Bardstown, Kentucky. The brand and distillery have been owned by the Sazerac Company since 2009. It is part of a line of small-batch bourbons aimed at the high-end liquor market. It is sold at 93.7 U.S. proof (46.85% alcohol by volume). The name of the bourbon is a reference to the year Kentucky...",
-    "who": null,
-    "how": [
-      "Prepare 1792 Bourbon."
-    ],
+    "what": "Small-batch Kentucky straight bourbon, 93.7 proof.",
+    "who": "Premium bourbon drinkers.",
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Commercial bourbon brand, not a recipe.",
     "cuisine": "Unspecified",
-    "category": "Unspecified",
+    "category": "drink",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -612934,22 +612932,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "1792 Bourbon",
-        "author": "",
-        "year": "",
+        "title": "1792 Bourbon – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/1792_Bourbon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: 1792 Bourbon. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 1792 Bourbon. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 1792 Bourbon. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 1792 Bourbon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "No home recipe. Distillery production only.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Bardstown, Kentucky (Barton Distillery, est. 1879)",
+      "lineage": "Kentucky straight bourbon",
+      "notes": "Originally Ridgewood Reserve 1792; renamed after trademark dispute with Woodford Reserve."
+    },
+    "reference_context": "Standard bourbon mash bill, new charred oak ageing; exact bill proprietary.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Kentucky straight bourbon (2002) from Barton 1792 Distillery, named for the year Kentucky became a state.",
+    "history": "Introduced 2002 by Barton. Named for Kentucky statehood (1792). Owned by Sazerac since 2009. Line includes Small Batch, Full Proof, aged expressions and a rye."
   },
   {
     "id": "stranahan-s-colorado-whiskey",
@@ -616979,17 +616979,15 @@
     "id": "1800-tequila",
     "name": "1800 Tequila",
     "name_variations": [],
-    "what": "1800 Tequila is a Mexican brand of tequila owned by the Beckmann family, who also own the Jose Cuervo tequila brand. The blue agave tequila is bottled in Jalisco, Mexico. 1800 is named after the year tequila was first aged in oak casks, and is sold throughout the world. In the United States, the brand is distributed by the Beckmann family's company, Proximo Spirits.",
-    "who": "Kitchens in Mexico.",
-    "how": [
-      "Prepare 1800 Tequila."
-    ],
+    "what": "100% blue-agave tequila (blanco, reposado, añejo, cristalino, etc.).",
+    "who": "Premium tequila drinkers worldwide; owned by the Beckmann/Cuervo family.",
+    "how": [],
     "where": "Mexico.",
     "when": null,
     "why": "1800 Tequila is a Mexican brand of tequila owned by the Beckmann family, who also own the Jose Cuervo tequila brand.",
-    "disambiguation": null,
+    "disambiguation": "Commercial tequila brand, not a recipe.",
     "cuisine": "Unspecified",
-    "category": "Unspecified",
+    "category": "drink",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -616998,22 +616996,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "1800 Tequila",
-        "author": "",
-        "year": "",
+        "title": "1800 Tequila – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/1800_Tequila",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Story – 1800 Tequila",
+        "url": "https://global.1800tequila.com/about/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: 1800 Tequila. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 1800 Tequila. The lead is the wrong kind of page. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "No home recipe. Industrial tequila.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Jalisco, Mexico (Cuervo/Beckmann family)",
+      "lineage": "Super-premium aged tequila",
+      "notes": "Name commemorates first successful oak ageing of tequila ~1800."
+    },
+    "reference_context": "Standard 100% agave tequila process; commercial ageing and bottling.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Mexican super-premium tequila (launched 1960s as Cuervo 1800) named for the year tequila was first successfully aged in wood.",
+    "history": "Launched as a sipping tequila (originally Cuervo 1800). Named for the year tequila was first aged in oak. Owned by the Beckmann family (José Cuervo). Crest features Mayan pyramid, JB initials and “trabajo, pasión, honestidad”."
   },
   {
     "id": "hangar-1-vodka",
@@ -1117770,17 +1117777,15 @@
     "id": "167-regiment-rlc",
     "name": "167 Regiment RLC",
     "name_variations": [],
-    "what": "167 Regiment is a reserve regiment of the British Army's Royal Logistic Corps.",
-    "who": "British kitchens.",
-    "how": [
-      "Prepare 167 Regiment RLC."
-    ],
+    "what": "Military unit, not a dish.",
+    "who": "Army Reserve chefs and logistics specialists.",
+    "how": [],
     "where": "Britain",
     "when": null,
     "why": "167 Regiment is a reserve regiment of the British Army's Royal Logistic Corps..",
-    "disambiguation": null,
+    "disambiguation": "Army regiment, not a recipe. Specialises in catering support.",
     "cuisine": "British",
-    "category": "Unspecified",
+    "category": "military unit",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1117789,22 +1117794,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "167 Regiment RLC",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/167_Regiment_RLC",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "title": "167 Regiment RLC – British Army",
+        "url": "https://www.army.mod.uk/learn-and-explore/about-the-army/corps-regiments-and-units/royal-logistic-corps/reserve-units/167-catering-support-regiment-rlc",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine. Pass 123 (2026-12-15): Opened Wikipedia: 167 Regiment RLC. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: 167 Regiment RLC. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: 167 Regiment RLC. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: 167 Regiment RLC. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q5051924 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q5051924 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q5051924 description does not state one cuisine. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q5051924 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays British. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "No civilian recipe. Military recipes are not published as home Cooklang.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "British Army (formed 1993 from earlier catering corps)",
+      "lineage": "British military catering",
+      "notes": "Hosts Exercise Army Sustainer and runs the Army Reserve School of Catering."
+    },
+    "reference_context": "Military catering practice; recipes follow MOD ration and field-cooking standards, not civilian home recipes.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "British Army Reserve catering-support regiment (Royal Logistic Corps) based in Grantham; provides field and mess catering.",
+    "history": "Formed 1993 when the Army Catering Corps was absorbed into the Royal Logistic Corps. Provides reserve catering support worldwide. Runs the Army Reserve School of Catering and annual cookery competitions."
   },
   {
     "id": "lancashire-tea",
@@ -1122771,17 +1122778,15 @@
     "id": "1900-english-beer-poisoning",
     "name": "1900 English beer poisoning",
     "name_variations": [],
-    "what": "In 1900, more than 6,000 people in England were poisoned by arsenic-tainted beer, with more than 70 of the affected dying as a result. The food safety crisis was caused by arsenic entering the supply chain through impure sugar which had been made with contaminated sulphuric acid. The illness was prevalent across the Midlands and North West England, with Manchester being the most heavily affected. Originally misdiagnosed as alcoholic neuropathy, the main epidemic was only...",
-    "who": "British kitchens.",
-    "how": [
-      "Prepare 1900 English beer poisoning."
-    ],
+    "what": "Food-safety incident, not a recipe.",
+    "who": "Beer drinkers in Manchester, Salford, the Midlands and North West England.",
+    "how": [],
     "where": "Britain",
     "when": null,
     "why": "In 1900, more than 6,000 people in England were poisoned by arsenic-tainted beer, with more than 70 of the affected dying as a result.",
-    "disambiguation": null,
+    "disambiguation": "Historical poisoning outbreak, not a dish or recipe.",
     "cuisine": "British",
-    "category": "Unspecified",
+    "category": "incident",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1122790,22 +1122795,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "1900 English beer poisoning",
-        "author": "",
-        "year": "",
+        "title": "1900 English beer poisoning – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/1900_English_beer_poisoning",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "An Account of the Epidemic… – PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2036791/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category British cuisine. Pass 123 (2026-12-15): Opened Wikipedia: 1900 English beer poisoning. The lead was read. Cuisine stays British. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: 1900 English beer poisoning. The lead does not name one origin. Cuisine stays British. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: 1900 English beer poisoning. The rest of the introduction does not name one origin. Cuisine stays British. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: 1900 English beer poisoning. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays British. Score stays 4. Pass 131 (2026-12-15): Wikidata Q55600440 states no country of origin. Cuisine stays British. Score stays 4. Pass 132 (2026-12-15): Wikidata Q55600440 states no cuisine. Cuisine stays British. Score stays 4. Pass 133 (2026-12-15): Wikidata Q55600440 description does not state one cuisine. Cuisine stays British. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays British. Score stays 4. Pass 137 (2026-12-15): Wikidata Q55600440 part of or subclass does not state one cuisine. Cuisine stays British. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only British. Cuisine stays British. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state only British. The single-country tuple is not attested. Not Global. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Not a recipe. Historical incident only.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "England (1900)",
+      "lineage": "Food-safety / brewing contamination history",
+      "notes": "Arsenic entered via contaminated invert sugar (sulphuric acid) and also from malt dried over arsenic-bearing fuels."
+    },
+    "reference_context": "Documented public-health investigation; not a culinary practice.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Mass arsenic poisoning of beer drinkers in northern and midland England in 1900–1901; >6,000 affected, >70 deaths.",
+    "history": "In 1900 more than 6,000 people in England were poisoned by arsenic-tainted beer; more than 70 died. Contaminated invert sugar (made with impure sulphuric acid) supplied by Bostock & Co. was the main vector. A later 1902 Halifax outbreak was linked to arsenic in malt-drying fuel. Led to stricter controls on brewing ingredients."
   },
   {
     "id": "comber-earlies",
