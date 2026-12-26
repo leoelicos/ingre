@@ -109627,7 +109627,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banchetto-nuziale-di-bona-sforza-e-sigismondo-i-di-polonia",
+      "dish_name": "Banchetto nuziale di Bona Sforza e Sigismondo I di Polonia",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Historical wedding banquet of Bona Sforza and Sigismund I; specific historical event, not a dish",
+      "context_notes": "Historical event. Not a prepared food item.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (historical event)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banco-agrario-de-colombia",
@@ -109668,7 +109685,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banco-agrario-de-colombia",
+      "dish_name": "Banco Agrario de Colombia",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Colombian agricultural bank; financial institution, not a dish",
+      "context_notes": "Bank. Not culinary.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (institution)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banco-agricola-de-china",
