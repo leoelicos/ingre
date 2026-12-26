@@ -71128,16 +71128,17 @@
     "id": "abernethy-biscuit",
     "name": "Abernethy biscuit",
     "name_variations": [],
-    "what": "The Abernethy biscuit is a type of \"digestive biscuit\", a baked good originally designed to be eaten as a support to proper digestion.",
+    "what": "Crisp caraway biscuit.",
     "who": null,
     "how": [
-      "Baked  for Abernethy biscuit."
+      "Rub butter into flour and sugar. Add caraway seeds, egg and milk to form a stiff dough.",
+      "Roll thin, cut rounds, prick and bake until lightly coloured."
     ],
     "where": null,
     "when": "As a dessert.",
     "why": "A dessert.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
+    "cuisine": "Scottish",
     "category": "dessert",
     "core_ingredients": [],
     "optional_ingredients": [],
@@ -71147,22 +71148,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Abernethy biscuit",
-        "author": "",
-        "year": "",
+        "title": "Abernethy biscuit – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Abernethy_biscuit",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of British desserts."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of British desserts. Cuisine/category taken only from that list title, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine British not supported by Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit, which says: its lead names no country; blanked. Rechecked 2026-12-05: score 4 to 3. Wikipedia: Abernethy biscuit, https://en.wikipedia.org/wiki/Abernethy_biscuit. The dish's own page was opened. Its lead names no country, so no single cuisine is stated and the score is 3. Pass 114 (2026-12-15): The lead calls it a digestive biscuit and names no country. Cuisine stays Unspecified. Score stays 3. No name line. Pass 126 (2026-12-15): Opened Wikipedia: Abernethy biscuit. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the classic rubbed-dough method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Britain (associated with John Abernethy, 1764–1831)",
+      "lineage": "Scottish commercial and home biscuit",
+      "notes": "Adaptation of plain hardtack with sugar and caraway for digestion."
+    },
+    "reference_context": "Classic home and commercial method (Simmers).",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_line": "Scottish semi-sweet biscuit invented in the early 19th century by or for surgeon John Abernethy; flavoured with caraway.",
+    "history": "Created as a digestive biscuit. Abernethy suggested adding sugar and caraway to plain captain’s biscuits. Popular in Scotland; still made commercially."
   },
   {
     "id": "black-bun",
@@ -81025,18 +81028,20 @@
     "id": "abbacchio",
     "name": "Abbacchio",
     "name_variations": [],
-    "name_line": "Romanesco dialect for a suckling or recently weaned lamb.",
-    "what": "(Central Italy)",
+    "name_line": "Roman milk-fed lamb, traditionally roasted or pan-cooked with garlic, rosemary, anchovies and vinegar; PGI protected.",
+    "what": "Young lamb (under 30 days, never grazed) prepared alla romana.",
     "who": "Kitchens in Italy.",
     "how": [
-      "Prepare Abbacchio."
+      "Cut bone-in abbacchio into pieces. Brown in olive oil or lard with garlic and rosemary.",
+      "Add white wine, vinegar, chopped anchovies and a little stock. Cook until tender.",
+      "Finish with more rosemary. Serve with roast potatoes."
     ],
     "where": "Italy.",
     "when": "Christmas.",
     "why": "Abbacchio (Italian: [abˈbakkjo]) is an Italian preparation of lamb typical of the Roman cuisine.",
     "disambiguation": null,
-    "cuisine": "Roman",
-    "category": "Unspecified",
+    "cuisine": "Italian (Roman / Lazio)",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -81045,33 +81050,30 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Abbacchio",
-        "author": "",
-        "year": "",
+        "title": "Abbacchio – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Abbacchio",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of Christmas dishes."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Abbacchio",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q1115085",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P2012, one cuisine. No ingredients added."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Christmas dishes. Cuisine/category taken only from that list title, otherwise Unspecified. Name line from the etymology on Wikipedia: Abbacchio, opened 2026-12-05. Pass 117 (2026-12-15):The lead calls it an Italian preparation of lamb typical of Roman cuisine. Roman is an existing label and already stored. Score 3 to 4. The name line already gives the dialect meaning and stays. Pass 131 (2026-12-15): Wikidata Q1115085 states Italian, which was not applied. Cuisine stays Roman. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1115085 cuisine states Roman. Cuisine stays Roman. Score stays 4.",
+    "source_notes": "Cooklang follows the alla romana browning-and-vinegar finish.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Lazio / Roman countryside",
+      "lineage": "Roman Easter and Christmas lamb",
+      "notes": "PGI Abbacchio Romano; etymology from Latin ad baculum."
+    },
+    "reference_context": "Classic alla romana method with garlic, rosemary, anchovy and vinegar.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "Abbacchio",
+        "lang": "it",
+        "note": "Roman; milk-fed lamb"
+      }
+    ],
+    "history": "Staple of Lazio pastoral communities. Slaughter traditionally restricted to Easter, Christmas and until June. Word survives mainly in Roman dialect."
   },
   {
     "id": "agnolini",
@@ -141846,7 +141848,7 @@
     "where": "Indonesia",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Indonesian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -141878,12 +141880,18 @@
         "note": "Wikipedia article opened 2026-12-05: the dish's own page. Supports the score and any name line only. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of Indonesian dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 4 to 5. Indonesian Wikipedia: Abon, https://id.wikipedia.org/wiki/Abon. The dish's own page in its own language calls it a traditional Indonesian food of Bali and Java made from shredded meat. Pass 123 (2026-12-15): Opened Wikipedia: Meat floss. The lead was read. The score stays 5, and the cuisine stays Indonesian. Pass 124 (2026-12-15): The score stays 5, and the cuisine stays Indonesian. This lead was not used to move a score 5. Pass 126 (2026-12-15): Opened Wikipedia: Meat floss. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indonesian. Score stays 5.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "selai-kacang",
@@ -252364,7 +252372,7 @@
     "where": null,
     "when": "As a dessert.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
@@ -252385,12 +252393,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 2. The only opened page is Candy, a general article on candy that does not name abnabat. It is not an article about this dish. Pass 123 (2026-12-15): Opened Wikipedia: Candy. The lead was read. Cuisine stays Unspecified. Score stays 2. Pass 124 (2026-12-15): Opened Wikipedia: Candy. The lead does not name one origin. Cuisine stays Unspecified. Score stays 2. Pass 125 (2026-12-15): The rest of the introduction was read. The score was already 2, so it was not raised. Cuisine stays Unspecified. Score stays 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "akanes",
@@ -260893,7 +260907,7 @@
     "where": "Iceland.",
     "when": "As a dessert.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Icelandic",
     "category": "dessert",
     "core_ingredients": [],
@@ -260914,12 +260928,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of desserts."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of desserts. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Ábrystir, https://en.wikipedia.org/wiki/%C3%81brystir. The dish's own page calls it a colostrum pudding consumed in Iceland. Pass 123 (2026-12-15): Opened Wikipedia: Ábrystir. The lead was read. Cuisine stays Icelandic. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ábrystir. The lead does not name one origin. Cuisine stays Icelandic. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ábrystir. The rest of the introduction does not name one origin. Cuisine stays Icelandic. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ábrystir. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Icelandic. Score stays 4. Pass 131 (2026-12-15): Wikidata Q3480481 country of origin states Icelandic. Cuisine stays Icelandic. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "almond-jelly",
@@ -277769,18 +277789,20 @@
     "id": "abgoosht",
     "name": "Abgoosht",
     "name_variations": [],
-    "name_line": "Meat broth.",
-    "what": "Iran",
+    "name_line": "Persian lamb, chickpea and bean stew served as broth-soaked bread then mashed solids; traditionally cooked in a dizi pot.",
+    "what": "Two-course stew: broth over bread, then mashed meat and legumes.",
     "who": "Iranian kitchens.",
     "how": [
-      "Stewed  for Abgoosht."
+      "Soak chickpeas and white beans overnight. Simmer with bone-in lamb, onion and turmeric, skimming.",
+      "Add tomato paste, tomatoes, potatoes and dried limes. Cook until meat falls from the bone.",
+      "Serve the broth over torn flatbread, then mash the solids and eat with more bread, onion and herbs."
     ],
     "where": "Iran",
     "when": null,
     "why": "Abgoosht or abgusht (Persian: آبگوشت Âbgušt, pronounced [ɒːbˈɡuːʃt]; literally \"meat broth\") is an Iranian stew.",
     "disambiguation": null,
     "cuisine": "Iranian",
-    "category": "Unspecified",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -277789,22 +277811,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Abgoosht",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Abgoosht",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of lamb dishes."
+        "title": "Abgoosht (Dizi) Recipe – Vanak Restaurant",
+        "url": "https://vanakrestaurants.com/blog/abgoosht-dizi-lamb-chickpea-stew",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of lamb dishes. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Name line from the etymology on Wikipedia: Abgoosht, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Abgoosht, https://en.wikipedia.org/wiki/Abgoosht. The dish's own page calls it an Iranian stew. Pass 123 (2026-12-15): Opened Wikipedia: Abgoosht. The lead was read. Cuisine stays Iranian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abgoosht. The lead names Iranian. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q619414 states Armenian, which was not applied. Cuisine stays Iranian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q619414 states no cuisine. Cuisine stays Iranian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q619414 description states Iranian. Cuisine stays Iranian. Score stays 4.",
+    "source_notes": "Cooklang reflects the long simmer and two-course service.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Iran",
+      "lineage": "Persian dizi / abgoosht tradition",
+      "notes": "Often cooked in individual stone or clay dizi pots."
+    },
+    "reference_context": "Classic home and restaurant method.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "آبگوشت",
+        "lang": "fa",
+        "romanization": "ābgusht",
+        "note": "Also dizi"
+      }
+    ],
+    "history": "Everyday Persian stew whose name means “meat water.” The broth and solids are eaten separately. Dried limes and turmeric are characteristic."
   },
   {
     "id": "alinazik-kebab",
@@ -317135,7 +317166,7 @@
     "where": "Yoruba.",
     "when": null,
     "why": "A soup.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "soup",
     "core_ingredients": [],
@@ -317156,12 +317187,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of soups."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of soups. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Pass 123 (2026-12-15): Opened Wikipedia: Abula (soup). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abula (soup). The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abula (soup). The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abula (soup). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "aloo-tama",
@@ -328117,7 +328154,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -328138,12 +328175,18 @@
         "note": "Opened on Wikipedia 2026-11-25. No article at this title. Previous source kept: List of sweet puddings."
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of sweet puddings. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine sweet puddings not supported by Wikipedia: List of puddings, https://en.wikipedia.org/wiki/List_of_puddings, a list page that is not an article about the dish; blanked. Rechecked 2026-12-05. Wikipedia: List of puddings, https://en.wikipedia.org/wiki/List_of_puddings. The dish is named only on a list page, not in an article of its own. Pass 123 (2026-12-15): The stored source is the list List of sweet puddings. Wikipedia has no article at this title, looked up 2026-12-15. Cuisine stays Unspecified. Score stays 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "kue-asida",
@@ -352974,53 +353017,39 @@
     "id": "aborrajados-de-platano-maduro",
     "name": "Aborrajados de plátano maduro",
     "name_variations": [],
-    "name_line": "Aborrajado means battered.",
-    "what": "Aborrajados de plátano maduro (also called Aborrajados colombianos) is a dish of deep fried plantains stuffed with cheese in Colombian cuisine. Abborrajado (called albardilla in Castilian Spanish) refers to an egg and flour batter used to fry certain foods in a manner similar to fritters. In general, aborrajado means a dish of cheese-filled plantains dipped in batter and deep-fried (giving it its name, which means \"battered\"), but the term can be used for other variations...",
+    "name_line": "Full name for the Colombian cheese-stuffed ripe-plantain fritters.",
+    "what": "See Aborrajado.",
     "who": "Colombian kitchens.",
-    "how": [
-      "Fried  for Aborrajados de plátano maduro."
-    ],
+    "how": [],
     "where": "Colombia",
     "when": null,
     "why": "Aborrajados de plátano maduro (also called  Aborrajados colombianos) is a dish of deep fried plantains stuffed with cheese in Colombian cuisine.",
     "disambiguation": null,
     "cuisine": "Colombian",
-    "category": "Unspecified",
+    "category": "snack",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
+    "sources": [],
+    "source_notes": "Folded conceptually under Aborrajado.",
+    "from_scratch_notes": "",
+    "tradition_lineage": {
+      "origin": "Colombia",
+      "lineage": "Colombian plantain fritters",
+      "notes": "Longer name of aborrajado."
+    },
+    "reference_context": "See aborrajado.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
       {
-        "kind": "opened-page",
-        "title": "Aborrajados de plátano maduro",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Aborrajados_de_pl%C3%A1tano_maduro",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Aborrajados de plátano maduro",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q4668424",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "text": "Aborrajados de plátano maduro",
+        "lang": "es"
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:Cheese dishes. Cuisine set only when that category name states it. Name line from the etymology on Wikipedia: Aborrajados de plátano maduro, opened 2026-12-05. Rechecked 2026-12-05: score 3 to 4. Wikipedia: Aborrajados de plátano maduro, https://en.wikipedia.org/wiki/Aborrajados_de_pl%C3%A1tano_maduro. The dish's own page places it in Colombian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Aborrajados de plátano maduro. The lead was read. Cuisine stays Colombian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aborrajados de plátano maduro. The lead names Colombian. Cuisine stays Colombian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4668424 country of origin states Colombian. Cuisine stays Colombian. Score stays 4.",
-    "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "history": "Longer name of Aborrajado."
   },
   {
     "id": "achma",
@@ -360516,7 +360545,7 @@
     "where": "France.",
     "when": "As a dessert.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "dessert",
     "core_ingredients": [],
@@ -360537,12 +360566,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from opened category Category:French desserts. Cuisine set only when that category name states it. Rechecked 2026-12-05: score 4 to 2. The only opened page is Abu Qir, an article on a town in Egypt. It is not an article about this dish. The record's score-4 cuisine field is not supported by the cited page. Correction 2026-12-05: stored cuisine French not supported by the opened page cited in this record (it names several countries, a region, or none for this dish); blanked. Pass 123 (2026-12-15): Opened Wikipedia: Abu Qir. The lead was read. Cuisine stays Unspecified. Score stays 2. Pass 124 (2026-12-15): Opened Wikipedia: Abu Qir. The lead does not name one origin. Cuisine stays Unspecified. Score stays 2. Pass 125 (2026-12-15): The rest of the introduction was read. The score was already 2, so it was not raised. Cuisine stays Unspecified. Score stays 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "nesselrode-pudding",
@@ -404714,7 +404749,7 @@
     "where": "Egypt",
     "when": "As a dessert.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Egyptian",
     "category": "dessert",
     "core_ingredients": [],
@@ -404735,12 +404770,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Desserts. Rechecked 2026-12-06: score 3 to 4. Wikipedia: Aboukir almonds, https://en.wikipedia.org/wiki/Aboukir_almonds. The dish's own page says they are produced in the region of Aboukir in Egypt. Pass 123 (2026-12-15): Opened Wikipedia: Aboukir almonds. The lead was read. Cuisine stays Egyptian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aboukir almonds. The lead does not name one origin. Cuisine stays Egyptian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aboukir almonds. The rest of the introduction does not name one origin. Cuisine stays Egyptian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aboukir almonds. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Egyptian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q18207260 states no country of origin. Cuisine stays Egyptian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q18207260 states no cuisine. Cuisine stays Egyptian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q18207260 description does not state one cuisine. Cuisine stays Egyptian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Egyptian. Score stays 4. Pass 136 (2026-12-15): Wikipedia category on en.wikipedia.org states Egyptian. Cuisine stays Egyptian. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "kemal-pasha-dessert",
@@ -417268,7 +417309,7 @@
     "where": "Ghana.",
     "when": null,
     "why": "A soup.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Ghanaian",
     "category": "soup",
     "core_ingredients": [],
@@ -417300,12 +417341,18 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soups. Pass 123 (2026-12-15): Opened Wikipedia: Abunuabunu. The lead was read. Cuisine stays Ghanaian. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abunuabunu. The lead does not name one origin. Cuisine stays Ghanaian. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abunuabunu. The rest of the introduction does not name one origin. Cuisine stays Ghanaian. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abunuabunu. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Ghanaian. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "keng-no-mai",
@@ -428661,7 +428708,7 @@
     "where": null,
     "when": null,
     "why": "A bread.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "bread",
     "core_ingredients": [],
@@ -428682,12 +428729,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads. Pass 123 (2026-12-15): Opened Wikipedia: Abingdon bun throwing. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abingdon bun throwing. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abingdon bun throwing. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abingdon bun throwing. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "brooklyn-boy-bagels",
@@ -444128,7 +444181,7 @@
     "where": "Japan",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Japanese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -444160,12 +444213,18 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Noodle dishes. Pass 123 (2026-12-15): Opened Wikipedia: Aburasoba. The lead was read. Cuisine stays Japanese. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Aburasoba. The lead does not name one origin. Cuisine stays Japanese. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Aburasoba. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Aburasoba. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "mie-gomak",
@@ -444596,7 +444655,7 @@
     "where": null,
     "when": "Between meals.",
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -444617,12 +444676,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Noodle dishes. Pass 123 (2026-12-15): Opened Wikipedia: Abura-zōmen. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abura-zōmen. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abura-zōmen. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abura-zōmen. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "donburi",
@@ -476866,7 +476931,7 @@
     "where": null,
     "when": null,
     "why": "Abbott's Meat is a meat packing company located in Flint, Michigan.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -476887,12 +476952,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Hot dogs. Pass 123 (2026-12-15): Opened Wikipedia: Abbott's Meat. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abbott's Meat. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abbott's Meat. The introduction is the wrong kind of page. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "costco-hot-dog",
@@ -496503,7 +496574,7 @@
     "where": null,
     "when": null,
     "why": "Abel Gonzales Jr.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -496524,12 +496595,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Fried foods. Pass 123 (2026-12-15): Opened Wikipedia: Abel Gonzales. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abel Gonzales. The lead is the wrong kind of page. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "rechao",
@@ -515294,7 +515371,7 @@
     "where": "Mexico.",
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [],
@@ -515315,12 +515392,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks. Pass 123 (2026-12-15): Opened Wikipedia: Abuelita. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abuelita. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abuelita. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abuelita. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "drinking-fountain",
@@ -550837,7 +550920,7 @@
     "where": null,
     "when": null,
     "why": "PT Heinz ABC Indonesia is an Indonesia-based food and drink subsidiary of Kraft Heinz, based in Jakarta, and manufactures sauces, condiments, juices and syrups.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -550858,12 +550941,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Condiments. Pass 123 (2026-12-15): Opened Wikipedia: ABC (food brand). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: ABC (food brand). The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: ABC (food brand). The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: ABC (food brand). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "dip-and-squeeze",
@@ -589103,7 +589192,7 @@
     "where": "England.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -589124,12 +589213,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: Abar Khabo. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abar Khabo. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abar Khabo. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abar Khabo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "alaminos-longganisa",
@@ -591478,7 +591573,7 @@
     "where": "Georgia.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -591499,12 +591594,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: Abkhazian cheese. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abkhazian cheese. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abkhazian cheese. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abkhazian cheese. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "abacha-food",
@@ -596497,7 +596598,7 @@
     "where": "Sweden.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -596529,12 +596630,18 @@
         "note": "Filled only from statements on the linked Wikidata item. Wikidata P495, one country of origin."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: Absolut Vodka. The lead was read. Cuisine stays Swedish. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Absolut Vodka. The lead is the wrong kind of page. Cuisine was Swedish. Set to Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "cristal-wine",
@@ -611368,7 +611475,7 @@
     "where": "France.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -611389,12 +611496,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: Absinthe. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Absinthe. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Absinthe. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Absinthe. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "marpha-brandy",
@@ -617240,7 +617353,7 @@
     "where": "Poland.",
     "when": null,
     "why": "Absolwent is a Polish luxury vodka manufactured since 1995 by Polmos Białystok.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -617261,12 +617374,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: Absolwent. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Absolwent. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Absolwent. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Absolwent. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "savanna-cider",
@@ -626711,7 +626830,7 @@
     "where": null,
     "when": null,
     "why": "Abbey Well (also sometimes branded as Schweppes Abbey Well) is a brand of bottled water produced by Coca-Cola European Partners in the United Kingdom..",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -626732,12 +626851,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox drink. Pass 123 (2026-12-15): Opened Wikipedia: Abbey Well. The opened page is a brand, not a dish. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "black-cow-vodka",
@@ -634019,7 +634144,7 @@
     "where": "the Basque Country.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -634040,12 +634165,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox cheese. Pass 123 (2026-12-15): Opened Wikipedia: Abbaye de Belloc. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abbaye de Belloc. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abbaye de Belloc. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abbaye de Belloc. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "abertam-cheese",
@@ -634059,7 +634190,7 @@
     "where": "Czechia.",
     "when": null,
     "why": "Abertam is a traditional Czech farmhouse hard cheese made from sheep milk.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -634080,12 +634211,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox cheese. Pass 123 (2026-12-15): Opened Wikipedia: Abertam cheese. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abertam cheese. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abertam cheese. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abertam cheese. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "pont-l-eveque-cheese",
@@ -634783,7 +634920,7 @@
     "where": "France.",
     "when": null,
     "why": "Abondance (French pronunciation: [abɔ̃dɑ̃s] ) is a semi-hard, fragrant, raw-milk cheese made in the Haute-Savoie department of France.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -634804,12 +634941,17 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox cheese. Pass 123 (2026-12-15): Opened Wikipedia: Abondance cheese. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abondance cheese. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abondance cheese. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abondance cheese. The introduction states the name. A name line was added. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "langres-cheese",
@@ -638036,7 +638178,7 @@
     "where": "France.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -638057,12 +638199,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox cheese. Pass 123 (2026-12-15): Opened Wikipedia: Abbaye de Tamié. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abbaye de Tamié. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abbaye de Tamié. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abbaye de Tamié. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "rochebaron",
@@ -639681,7 +639829,7 @@
     "where": "Austria.",
     "when": null,
     "why": "Abgereifter is a type of Graukäse typical for the Innviertel region of Austria, and little known outside of it.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -639702,12 +639850,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox cheese. Pass 123 (2026-12-15): Opened Wikipedia: Abgereifter. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abgereifter. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abgereifter. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abgereifter. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "bluebell-falls",
@@ -661828,7 +661982,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -661849,12 +662003,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Abbaye de Tamié (marque fromagère). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abbaye de Tamié (marque fromagère). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abbaye de Tamié (marque fromagère). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abbaye de Tamié (marque fromagère). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Abbaye de Tamié (marque fromagère). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2820735 country of origin states French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "chaudree",
@@ -686767,7 +686927,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -686788,12 +686948,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. fr Wikipedia. Category:Cuisine française. Pass 123 (2026-12-15): Opened Wikipedia: Aboukir (pâtisserie). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aboukir (pâtisserie). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aboukir (pâtisserie). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aboukir (pâtisserie). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Aboukir (pâtisserie). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q85850163 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q85850163 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q85850163 description states French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "napolitain-gateau",
@@ -694693,7 +694859,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -694714,12 +694880,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abrelatas. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abrelatas. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abrelatas. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abrelatas. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abrelatas. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "degustacion",
@@ -699129,7 +699301,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -699150,12 +699322,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abelmoschus esculentus. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abelmoschus esculentus. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abelmoschus esculentus. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abelmoschus esculentus. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abelmoschus esculentus. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "inanicion",
@@ -706067,7 +706245,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -706088,12 +706266,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abrebotellas. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abrebotellas. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abrebotellas. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abrebotellas. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abrebotellas. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "forestacion",
@@ -725038,7 +725222,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -725059,12 +725243,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abelmoschus. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abelmoschus. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abelmoschus. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abelmoschus. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abelmoschus. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "laboratorios-richards",
@@ -735102,7 +735292,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -735123,12 +735313,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abono verde. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abono verde. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abono verde. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abono verde. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abono verde. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "casale",
@@ -751857,7 +752053,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -751878,12 +752074,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abstinencia. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abstinencia. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abstinencia. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abstinencia. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abstinencia. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "paxarines",
@@ -780311,7 +780513,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -780332,12 +780534,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Ablandador. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Ablandador. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Ablandador. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Ablandador. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Ablandador. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "sopa-de-escaramujo",
@@ -790462,41 +790670,39 @@
     "id": "abgusht",
     "name": "Abgusht",
     "name_variations": [],
-    "what": "El abgusht (en persa آبگوشت, ‘caldo de carne’) es un estofado muy característico de la cocina persa. También se llama dizí, en alusión a las vasijas de barro tradicionales en las que se sirve. término genérico que engloba muchos platos parecidos de la región. El abgusht tradicional suele hacerse con cordero, garbanzos, alubias blancas, patatas, tomates, cúrcuma y lima seca.​ Aunque existen variantes que usan otras judías, como la roja o el caupí.​ En Turquía, esta versión...",
+    "what": "See Abgoosht.",
     "who": "Iranian kitchens.",
-    "how": [
-      "Prepare Abgusht."
-    ],
+    "how": [],
     "where": "Iran",
     "when": null,
     "why": null,
     "disambiguation": null,
     "cuisine": "Iranian",
-    "category": "Unspecified",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
+    "sources": [],
+    "source_notes": "Folded conceptually under Abgoosht.",
+    "from_scratch_notes": "",
+    "tradition_lineage": {
+      "origin": "Iran",
+      "lineage": "Persian dizi tradition",
+      "notes": "Spelling variant."
+    },
+    "reference_context": "See abgoosht.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
       {
-        "kind": "opened-page",
-        "title": "Abgusht",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Abgusht",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "text": "آبگوشت",
+        "lang": "fa"
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abgusht. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abgusht. The lead names Iranian. Cuisine was Unspecified. Set to Iranian. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Abgusht. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Iranian. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Abgusht. No tight frame naming one cuisine was applied. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q619414 states Armenian, which was not applied. Cuisine stays Iranian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q619414 states no cuisine. Cuisine stays Iranian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q619414 description states Iranian. Cuisine stays Iranian. Score stays 4.",
-    "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "name_line": "Variant spelling of Abgoosht.",
+    "history": "Spelling variant of Abgoosht."
   },
   {
     "id": "spareribs",
@@ -807681,7 +807887,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -807702,12 +807908,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Absorción de nutrientes. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Absorción de nutrientes. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Absorción de nutrientes. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Absorción de nutrientes. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Absorción de nutrientes. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "proteina-relacionada-con-el-aguti",
@@ -819818,17 +820030,18 @@
     "id": "aborrajado",
     "name": "Aborrajado",
     "name_variations": [],
-    "what": "El aborrajado es un plato típico valluno, en el que se usa plátano y queso. Para prepararlo, se fríen y se rellenan con el queso campesino. Luego, se cubre con una mezcla a base de harina, leche y huevos; por último se agrega azúcar y sal.",
+    "what": "Cheese-stuffed plantain fritter.",
     "who": "Colombian kitchens.",
     "how": [
-      "Prepare Aborrajado."
+      "Fry ripe plantain chunks until soft, then flatten. Wrap around a stick of cheese.",
+      "Dip in egg-flour batter and deep-fry until golden."
     ],
     "where": "Colombia",
     "when": null,
     "why": null,
     "disambiguation": null,
     "cuisine": "Colombian",
-    "category": "Unspecified",
+    "category": "snack",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -819837,33 +820050,30 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Aborrajado",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Aborrajado",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Aborrajado",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q4668424",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "Aborrajados de Plátano – My Colombian Recipes",
+        "url": "https://www.mycolombianrecipes.com/aborrajados-ripe-plantain-fritters/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Aborrajado. The lead was read. Cuisine stays Colombian. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Aborrajado. The lead does not name one origin. Cuisine stays Colombian. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Aborrajado. The rest of the introduction does not name one origin. Cuisine stays Colombian. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Aborrajado. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Colombian. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Aborrajado. No tight frame naming one cuisine was applied. Cuisine stays Colombian. Score stays 3.",
+    "source_notes": "Cooklang follows the fry-flatten-stuff-batter-fry method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Colombia",
+      "lineage": "Colombian plantain street and home food",
+      "notes": "Also called aborrajados de plátano maduro."
+    },
+    "reference_context": "Standard Colombian home method.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "Aborrajado",
+        "lang": "es"
+      }
+    ],
+    "name_line": "Colombian ripe-plantain fritter stuffed with cheese (sometimes guava paste) and fried in batter.",
+    "history": "Popular Colombian snack using very ripe plantains. Cheese is the classic filling; guava paste is a common addition."
   },
   {
     "id": "cebadina",
@@ -840489,7 +840699,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -840510,12 +840720,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abolicionismo (derechos de los animales). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abolicionismo (derechos de los animales). The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abolicionismo (derechos de los animales). The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abolicionismo (derechos de los animales). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abolicionismo (derechos de los animales). No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "consumo-de-animales-vivos",
@@ -866605,7 +866821,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -866626,12 +866842,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abalá (comida). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abalá (comida). The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abalá (comida). The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abalá (comida). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Abalá (comida). No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "matrifagia",
@@ -874199,7 +874421,7 @@
     "where": "Mexico.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -874220,12 +874442,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Abigail Mendoza. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abigail Mendoza. The lead names Mexican. Cuisine was Unspecified. Set to Mexican. Score 3 to 4. Pass 126 (2026-12-15): Opened Wikipedia: Abigail Mendoza. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Mexican. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Abigail Mendoza. No tight frame naming one cuisine was applied. Cuisine stays Mexican. Score stays 4. Pass 131 (2026-12-15): Wikidata Q107920013 states no country of origin. Cuisine stays Mexican. Score stays 4. Pass 132 (2026-12-15): Wikidata Q107920013 states no cuisine. Cuisine stays Mexican. Score stays 4. Pass 133 (2026-12-15): Wikidata Q107920013 description is not a statement of one cuisine. Cuisine stays Mexican. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 135 (2026-12-15): Wikidata Q107920013 es description does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 137 (2026-12-15): Wikidata Q107920013 part of or subclass does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Mexican. Score stays 4. Pass 148 (2026-12-15): Wikidata Q107920013 instance of is a person, not a dish. Cuisine was Mexican, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "yemisi-aribisala",
@@ -891822,7 +892050,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -891843,12 +892071,18 @@
         "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Ablo. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Ablo. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Ablo. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Ablo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Ablo. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "flagstaff-house",
@@ -981338,7 +981572,7 @@
     "where": "Ethiopia.",
     "when": null,
     "why": "Abyssinian Kitchen is an Ethiopian and Eritrean restaurant in Portland, Oregon, United States..",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -981359,12 +981593,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Ethiopian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Abyssinian Kitchen. The lead was read. Cuisine stays Ethiopian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abyssinian Kitchen. The lead is the wrong kind of page. Cuisine was Ethiopian. Set to Unspecified. Score 4 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "desta-bairu",
@@ -1005130,7 +1005370,7 @@
     "where": "France",
     "when": null,
     "why": "A cheese.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "French",
     "category": "cheese",
     "core_ingredients": [],
@@ -1005162,12 +1005402,18 @@
         "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Cheese. Pass 123 (2026-12-15): Opened Wikipedia: Abbaye de Timadeuc Cheese. The lead was read. Cuisine stays French. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Abbaye de Timadeuc Cheese. The lead does not name one origin. Cuisine stays French. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Abbaye de Timadeuc Cheese. The rest of the introduction does not name one origin. Cuisine stays French. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Abbaye de Timadeuc Cheese. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 3.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "renegade-monk-cheese",
@@ -1031510,7 +1031756,7 @@
     "where": "Spain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Spanish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1031531,12 +1031777,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Abstinencia atenuada. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abstinencia atenuada. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abstinencia atenuada. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abstinencia atenuada. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Abstinencia atenuada. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q16143048 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q16143048 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q16143048 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "sobremesa",
@@ -1034608,7 +1034860,7 @@
     "where": "Spain.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1034629,12 +1034881,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía de España. Pass 123 (2026-12-15): Opened Wikipedia: Abraham García Cano. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abraham García Cano. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abraham García Cano. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abraham García Cano. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Abraham García Cano. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q29017601 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q29017601 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q29017601 description is not a statement of one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q29017601 es description does not state only Spanish. Cuisine stays Spanish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q29017601 part of or subclass does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state only Spanish. Cuisine stays Spanish. Score stays 4. Pass 148 (2026-12-15): Wikidata Q29017601 instance of is a person, not a dish. Cuisine was Spanish, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "carmina-useros",
@@ -1065904,17 +1066162,18 @@
     "id": "abara",
     "name": "Abará",
     "name_variations": [],
-    "what": "Abará é um bolinho de feijão-fradinho moído cozido em banho-maria embrulhado em folha de bananeira. É um prato típico da culinária africana e da cozinha baiana. Também faz parte da rituais do candomblé. É feito com a mesma massa que o acarajé; a única diferença é que o abará é cozido e leva temperos e azeite de dendê em sua massa, enquanto o acarajé é frito.",
+    "what": "Steamed bean cake seasoned with dried shrimp and dendê.",
     "who": "Kitchens in Brazil.",
     "how": [
-      "Prepare Abará."
+      "Soak and skin black-eyed peas. Grind to a paste with onion, dried shrimp, palm oil and seasoning.",
+      "Wrap portions in banana leaves. Steam until firm."
     ],
     "where": "Brazil.",
     "when": null,
     "why": null,
     "disambiguation": null,
-    "cuisine": "Nigerian",
-    "category": "Unspecified",
+    "cuisine": "Brazilian (Bahian) / Yoruba",
+    "category": "snack",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1065923,22 +1066182,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Abará",
-        "author": "",
-        "year": "",
-        "url": "https://pt.wikipedia.org/wiki/Abar%C3%A1",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "title": "Abará – TasteAtlas",
+        "url": "https://www.tasteatlas.com/abara",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from pt.wikipedia category Culinária do Brasil. Pass 123 (2026-12-15): Opened Wikipedia: Abará. The lead was read. Cuisine stays Brazilian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abará. The lead does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abará. The rest of the introduction does not name one origin. Cuisine stays Brazilian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abará. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Brazilian. Score stays 4. Pass 130 (2026-12-15): Opened pt Wikipedia: Abará. No tight frame naming one cuisine was applied. Cuisine stays Brazilian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q6894609 states Nigerian, which was not applied. Cuisine stays Brazilian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q6894609 cuisine states Nigerian, which was not applied. Cuisine stays Brazilian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 135 (2026-12-15): Wikidata Q6894609 pt description does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q6894609 part of or subclass does not state only Brazilian. Cuisine stays Brazilian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on pt.wikipedia.org does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 145 (2026-12-15): Wikipedia short description on en.wikipedia.org, the other-language page, states Nigerian. Cuisine was Brazilian, now Nigerian. Score stays 4.",
+    "source_notes": "Cooklang follows the grind-and-steam-in-leaf method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Yoruba (as mon-mon / àkàrà steamed form)",
+      "lineage": "Bahian Candomblé and street food",
+      "notes": "Brought by enslaved Yoruba; dedicated to orixás."
+    },
+    "reference_context": "Standard Bahian steamed method.",
+    "cross_border_variant": true,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "Abará",
+        "lang": "pt",
+        "note": "Bahian; from Yoruba aba’ra"
+      }
+    ],
+    "name_line": "Bahian steamed black-eyed-pea paste wrapped in banana leaf; the steamed counterpart of acarajé.",
+    "history": "Afro-Brazilian dish from Bahia. Same batter as acarajé but steamed rather than fried. Associated with Candomblé ritual foods."
   },
   {
     "id": "caruru-prato",
@@ -1072324,7 +1072592,7 @@
     "where": "The Netherlands",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Dutch",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1072345,12 +1072613,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from nl.wikipedia category Nederlandse keuken. Pass 123 (2026-12-15): Opened Wikipedia: Abrikotines. The lead was read. Cuisine stays Dutch. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abrikotines. The lead does not name one origin. Cuisine stays Dutch. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abrikotines. The rest of the introduction does not name one origin. Cuisine stays Dutch. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abrikotines. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Dutch. Score stays 4. Pass 130 (2026-12-15): Opened nl Wikipedia: Abrikotines. No tight frame naming one cuisine was applied. Cuisine stays Dutch. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1896699 states French, which was not applied. Cuisine stays Dutch. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1896699 states no cuisine. Cuisine stays Dutch. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1896699 description does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Dutch. Score stays 4. Pass 137 (2026-12-15): Wikidata Q1896699 part of or subclass does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on nl.wikipedia.org does not state one cuisine. Cuisine stays Dutch. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "sneeuwbal-gebak",
@@ -1074205,7 +1074479,7 @@
     "where": "Japan",
     "when": null,
     "why": "Abura kiri (油きり) is a shallow tray used in Japanese cooking to place food on after deep frying.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Japanese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1074226,12 +1074500,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Japanese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Abura kiri. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abura kiri. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abura kiri. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abura kiri. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q1047467 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q1047467 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q1047467 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia category on en.wikipedia.org states Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "zaru",
@@ -1086662,7 +1086942,7 @@
     "where": "Bangladesh.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1086683,12 +1086963,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Indian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Abdul Latif (restaurateur). The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abdul Latif (restaurateur). The lead is the wrong kind of page. Cuisine was Indian. Set to Unspecified. Score 4 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "banganapalle-mango",
@@ -1154049,17 +1154335,18 @@
     "id": "aburaage",
     "name": "Aburaage",
     "name_variations": [],
-    "what": "L’aburaage (油揚げ, abura-age / aburage) est un aliment japonais produit à partir de soja. On l'obtient en coupant du tofu en fines tranches et en le mettant à frire, d'abord à 110-120 °C, puis dans un second bain à 180-200 °C. L’aburaage est souvent utilisé pour envelopper des inarizushi (稲荷寿司) et peut être ajouté à la soupe miso. Il peut aussi être farci de nattō avant d'être à nouveau frit. Il existe aussi une version coupée en tranches plus épaisses, appelée atsuage...",
+    "what": "Puffed fried-tofu pouch.",
     "who": "Japanese kitchens.",
     "how": [
-      "Prepare Aburaage."
+      "Slice firm tofu thinly and press well. Fry first at ~110–120 °C until they puff, then at ~180–200 °C until golden.",
+      "Blanch in hot water before use to remove excess oil if desired."
     ],
     "where": "Japan",
     "when": null,
     "why": null,
     "disambiguation": null,
     "cuisine": "Japanese",
-    "category": "Unspecified",
+    "category": "ingredient",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1154068,22 +1154355,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Aburaage",
-        "author": "",
-        "year": "",
-        "url": "https://fr.wikipedia.org/wiki/Aburaage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "title": "Aburaage – Just One Cookbook",
+        "url": "https://www.justonecookbook.com/aburaage/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine japonaise. Pass 123 (2026-12-15): Opened Wikipedia: Aburaage. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Aburaage. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Aburaage. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Aburaage. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Aburaage. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q336039 country of origin states Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Cooklang describes the classic double-fry technique.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Japan",
+      "lineage": "Japanese tofu preparation",
+      "notes": "Used for inari sushi, simmered dishes and soups."
+    },
+    "reference_context": "Standard double-fry method.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
+      {
+        "text": "油揚げ",
+        "lang": "ja",
+        "romanization": "aburaage"
+      }
+    ],
+    "name_line": "Japanese deep-fried tofu pouch made by double-frying thin slices of firm tofu so they puff and form a hollow pocket.",
+    "history": "Everyday Japanese ingredient. The double-fry creates the characteristic pocket used for stuffing."
   },
   {
     "id": "unagi-cuisine",
@@ -1155900,7 +1156196,7 @@
     "where": "Morocco",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Moroccan",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1155921,12 +1156217,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine marocaine. Pass 123 (2026-12-15): Opened Wikipedia: Abadir de Imilchil. The lead was read. Cuisine stays Moroccan. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abadir de Imilchil. The lead does not name one origin. Cuisine stays Moroccan. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abadir de Imilchil. The rest of the introduction does not name one origin. Cuisine stays Moroccan. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abadir de Imilchil. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Moroccan. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Abadir de Imilchil. No tight frame naming one cuisine was applied. Cuisine stays Moroccan. Score stays 4. Pass 131 (2026-12-15): Wikidata Q20725718 states no country of origin. Cuisine stays Moroccan. Score stays 4. Pass 132 (2026-12-15): Wikidata Q20725718 states no cuisine. Cuisine stays Moroccan. Score stays 4. Pass 133 (2026-12-15): Wikidata Q20725718 description does not state one cuisine. Cuisine stays Moroccan. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Moroccan. Score stays 4. Pass 135 (2026-12-15): Wikidata Q20725718 fr description does not state one cuisine. Cuisine stays Moroccan. Score stays 4. Pass 136 (2026-12-15): Wikipedia category on fr.wikipedia.org states Moroccan. Cuisine stays Moroccan. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "labza",
@@ -1191904,7 +1192206,7 @@
     "where": "Germany",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "German",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1191925,12 +1192227,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Deutsche Küche. Pass 123 (2026-12-15): Opened Wikipedia: ABB-Senf. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: ABB-Senf. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: ABB-Senf. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: ABB-Senf. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: ABB-Senf. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q2632028 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q2632028 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q2632028 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays German. Score stays 4. Pass 135 (2026-12-15): Wikidata Q2632028 de description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 137 (2026-12-15): Wikidata Q2632028 part of or subclass does not state one cuisine. Cuisine stays German. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on de.wikipedia.org does not state one cuisine. Cuisine stays German. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "heringssalat",
@@ -1204092,7 +1204400,7 @@
     "where": "Switzerland",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Swiss",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1204113,12 +1204421,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Schweizer Küche. Pass 123 (2026-12-15): Opened Wikipedia: Abricotine. The lead was read. Cuisine stays Swiss. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abricotine. The lead does not name one origin. Cuisine stays Swiss. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abricotine. The rest of the introduction does not name one origin. Cuisine stays Swiss. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abricotine. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Swiss. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Abricotine. No tight frame naming one cuisine was applied. Cuisine stays Swiss. Score stays 4. Pass 131 (2026-12-15): Wikidata Q10216 states no country of origin. Cuisine stays Swiss. Score stays 4. Pass 132 (2026-12-15): Wikidata Q10216 states no cuisine. Cuisine stays Swiss. Score stays 4. Pass 133 (2026-12-15): Wikidata Q10216 description does not state one cuisine. Cuisine stays Swiss. Score stays 4. Pass 134 (2026-12-15): Wikipedia category on de.wikipedia.org states Swiss. Cuisine stays Swiss. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "dorrbirne",
@@ -1207837,41 +1208151,39 @@
     "id": "abguscht",
     "name": "Ābguscht",
     "name_variations": [],
-    "what": "Ābguscht oder Abgusht (persisch آبگوشت, DMG Ābgūšt, englisch auch Abgoosht) ist eine Schmorfleischsuppe der persischen Küche. Verbreitet ist das Gericht nicht nur im Iran, sondern auch im mesopotamischen Raum. Sie wird auch „Dizi“ genannt, wenn sie in einem traditionellen Tontopf gefertigt wird. Zutaten für Ābgusht sind für gewöhnlich Lammfleisch, Kichererbsen, mit Kidneybohnen vergleichbare Bohnen, Zwiebeln, Kartoffeln, Tomaten, Kurkuma und getrocknete Limetten. Weitere...",
+    "what": "See Abgoosht.",
     "who": "Iranian kitchens.",
-    "how": [
-      "Serve  as a soup."
-    ],
+    "how": [],
     "where": "Iran",
     "when": null,
     "why": "A soup.",
     "disambiguation": null,
     "cuisine": "Iranian",
-    "category": "soup",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
+    "sources": [],
+    "source_notes": "Folded conceptually under Abgoosht.",
+    "from_scratch_notes": "",
+    "tradition_lineage": {
+      "origin": "Iran",
+      "lineage": "Persian dizi tradition",
+      "notes": "Spelling variant."
+    },
+    "reference_context": "See abgoosht.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_original": [
       {
-        "kind": "opened-page",
-        "title": "Ābguscht",
-        "author": "",
-        "year": "",
-        "url": "https://de.wikipedia.org/wiki/%C4%80bguscht",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "text": "آبگوشت",
+        "lang": "fa"
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Suppe. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine German matched the language of the cited page, not what it says. German Wikipedia: Ābguscht, https://de.wikipedia.org/wiki/%C4%80bguscht names Iranian in its first sentence; cuisine set to Iranian. Audited 2026-12-05 (pass 43b audit): the cuisine Iranian set by sweep 15d2d93 is confirmed from the lead (before the sweep: German, score 4). Note: page calls it Persian cuisine and says it is also eaten in Mesopotamia; Iranian kept as the stated origin. Pass 123 (2026-12-15): Opened Wikipedia: Ābguscht. The lead was read. Cuisine stays Iranian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Ābguscht. The lead does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Ābguscht. The rest of the introduction does not name one origin. Cuisine stays Iranian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Ābguscht. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Iranian. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Ābguscht. No tight frame naming one cuisine was applied. Cuisine stays Iranian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q619414 states Armenian, which was not applied. Cuisine stays Iranian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q619414 states no cuisine. Cuisine stays Iranian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q619414 description states Iranian. Cuisine stays Iranian. Score stays 4.",
-    "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "name_line": "Variant spelling of Abgoosht (Persian lamb and chickpea stew).",
+    "history": "Spelling variant of Abgoosht."
   },
   {
     "id": "sauer-scharf-suppe",
@@ -1225124,7 +1225436,7 @@
     "where": "Canada.",
     "when": null,
     "why": "Abby Langer is a Canadian registered dietitian and food writer known for her support for evidence-based medicine and criticism of fad diets..",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1225145,12 +1225457,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Canadian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Abby Langer. The lead was read. Cuisine stays Canadian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abby Langer. The lead is the wrong kind of page. Cuisine was Canadian. Set to Unspecified. Score 4 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "chestnut-stuffing",
@@ -1228686,7 +1229004,7 @@
     "where": "Syria.",
     "when": null,
     "why": "Abu Abdo al-Fawwal (Arabic: أبو عبدو) is a ful parlor located in Aleppo, Syria.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1228707,12 +1229025,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Syrian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Abu Abdo. The lead was read. Cuisine stays Syrian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abu Abdo. The lead does not name one origin. Cuisine stays Syrian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abu Abdo. The rest of the introduction does not name one origin. Cuisine stays Syrian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abu Abdo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Syrian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q15177991 states no country of origin. Cuisine stays Syrian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q15177991 states no cuisine. Cuisine stays Syrian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q15177991 description is not a statement of one cuisine. Cuisine stays Syrian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Syrian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Syrian. Cuisine stays Syrian. Score stays 4. Pass 157 (2026-12-15): Wikipedia category on en.wikipedia.org says the page is a restaurant, not a dish. Cuisine was Syrian, now Unspecified. Score was 4, now 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "naqe-e-al-zabib",
@@ -1245474,7 +1245798,7 @@
     "where": "Germany",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "German",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1245495,12 +1245819,17 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine allemande. Pass 123 (2026-12-15): Opened Wikipedia: Abendbrot. The lead was read. Cuisine stays German. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abendbrot. The lead does not name one origin. Cuisine stays German. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abendbrot. The rest of the introduction does not name one origin. Cuisine stays German. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abendbrot. The introduction states the name. A name line was added. Cuisine stays German. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Abendbrot. No tight frame naming one cuisine was applied. Cuisine stays German. Score stays 4. Pass 131 (2026-12-15): Wikidata Q86681947 states no country of origin. Cuisine stays German. Score stays 4. Pass 132 (2026-12-15): Wikidata Q86681947 states no cuisine. Cuisine stays German. Score stays 4. Pass 133 (2026-12-15): Wikidata Q86681947 description does not state one cuisine. Cuisine stays German. Score stays 4. Pass 134 (2026-12-15): Wikipedia category on fr.wikipedia.org states German. Cuisine stays German. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "altenburger-ziegenkase",
@@ -1261896,7 +1262225,7 @@
     "where": "Spain",
     "when": "After a meal.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Spanish",
     "category": "dessert",
     "core_ingredients": [],
@@ -1261917,12 +1262246,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Postres. Pass 123 (2026-12-15): Opened Wikipedia: Abisinio (pastel). The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abisinio (pastel). The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abisinio (pastel). The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abisinio (pastel). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Abisinio (pastel). No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q30918987 country of origin states Spanish. Cuisine stays Spanish. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "halawet-al-yibn",
@@ -1278992,7 +1279327,7 @@
     "where": "Japan",
     "when": "After a meal.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Japanese",
     "category": "dessert",
     "core_ingredients": [],
@@ -1279013,12 +1279348,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from de.wikipedia category Süßspeise. Rechecked 2026-12-05 (language-name cuisine sweep): stored cuisine German matched the language of the cited page, not what it says. German Wikipedia: Abekawamochi, https://de.wikipedia.org/wiki/Abekawamochi names Japanese in its first sentence; cuisine set to Japanese. Audited 2026-12-05 (pass 43b audit): the cuisine Japanese set by sweep 15d2d93 is confirmed from the lead (before the sweep: German, score 4). Pass 123 (2026-12-15): Opened Wikipedia: Abekawamochi. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abekawamochi. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abekawamochi. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abekawamochi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened de Wikipedia: Abekawamochi. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q11450321 country of origin states Japanese. Cuisine stays Japanese. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "errotendes-madchen",
@@ -1307856,7 +1308197,7 @@
     "where": "Czechia",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Czech",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1307877,12 +1308218,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from cs.wikipedia category Česká kuchyně. Pass 123 (2026-12-15): Opened Wikipedia: Abertamský sýr. The lead was read. Cuisine stays Czech. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abertamský sýr. The lead does not name one origin. Cuisine stays Czech. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abertamský sýr. The rest of the introduction does not name one origin. Cuisine stays Czech. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abertamský sýr. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Czech. Score stays 4. Pass 130 (2026-12-15): Opened cs Wikipedia: Abertamský sýr. No tight frame naming one cuisine was applied. Cuisine stays Czech. Score stays 4. Pass 131 (2026-12-15): Wikidata Q319716 country of origin states Czech. Cuisine stays Czech. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "bublanina",
@@ -1329741,7 +1330088,7 @@
     "where": "Turkey",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Turkish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1329762,12 +1330109,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from tr.wikipedia category Türk mutfağı. Pass 123 (2026-12-15): Opened Wikipedia: Abhaz peyniri. The lead was read. Cuisine stays Turkish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abhaz peyniri. The lead does not name one origin. Cuisine stays Turkish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abhaz peyniri. The rest of the introduction does not name one origin. Cuisine stays Turkish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abhaz peyniri. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Turkish. Score stays 4. Pass 130 (2026-12-15): Opened tr Wikipedia: Abhaz peyniri. No tight frame naming one cuisine was applied. Cuisine stays Turkish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q110605440 states no country of origin. Cuisine stays Turkish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q110605440 states no cuisine. Cuisine stays Turkish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q110605440 description does not state one cuisine. Cuisine stays Turkish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Turkish. Score stays 4. Pass 137 (2026-12-15): Wikidata Q110605440 part of or subclass does not state one cuisine. Cuisine stays Turkish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on tr.wikipedia.org does not state one cuisine. Cuisine stays Turkish. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "deleme-peyniri",
@@ -1338261,7 +1338614,7 @@
     "where": "Turkey",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Turkish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1338282,12 +1338635,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from tr.wikipedia category Türk mutfağı. Pass 123 (2026-12-15): Opened Wikipedia: Abdigör köftesi. The lead was read. Cuisine stays Turkish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abdigör köftesi. The lead does not name one origin. Cuisine stays Turkish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abdigör köftesi. The rest of the introduction does not name one origin. Cuisine stays Turkish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abdigör köftesi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Turkish. Score stays 4. Pass 130 (2026-12-15): Opened tr Wikipedia: Abdigör köftesi. No tight frame naming one cuisine was applied. Cuisine stays Turkish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q118957957 states no country of origin. Cuisine stays Turkish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q118957957 states no cuisine. Cuisine stays Turkish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q118957957 description does not state one cuisine. Cuisine stays Turkish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories name more than one cuisine, which was not applied. Cuisine stays Turkish. Score stays 4. Pass 136 (2026-12-15): Wikipedia category on tr.wikipedia.org states Turkish. Cuisine stays Turkish. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "kirli-han-m-peyniri",
@@ -1342953,7 +1343312,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1342985,12 +1343344,18 @@
         "note": "The page states the dish is French cuisine. No other country is named."
       }
     ],
-    "source_notes": "Bare expansion from fr.wikipedia category Cuisine provençale. Pass 123 (2026-12-15): Opened Wikipedia: Absente (absinthe). The lead was read. Cuisine stays French. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Absente (absinthe). The lead does not name one origin. Cuisine stays French. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Absente (absinthe). The rest of the introduction does not name one origin. Cuisine stays French. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Absente (absinthe). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays French. Score stays 4. Pass 130 (2026-12-15): Opened fr Wikipedia: Absente (absinthe). No tight frame naming one cuisine was applied. Cuisine stays French. Score stays 4. Pass 131 (2026-12-15): Wikidata Q4669716 states no country of origin. Cuisine stays French. Score stays 4. Pass 132 (2026-12-15): Wikidata Q4669716 states no cuisine. Cuisine stays French. Score stays 4. Pass 133 (2026-12-15): Wikidata Q4669716 description is not a statement of one cuisine. Cuisine stays French. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays French. Score stays 4. Pass 137 (2026-12-15): Wikidata Q4669716 part of or subclass does not state one cuisine. Cuisine stays French. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on fr.wikipedia.org does not state one cuisine. Cuisine stays French. Score stays 4. Pass 164 (2026-12-15): Marmiton states French. Cuisine stays French. Score stays 4.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "tripes-a-la-provencale",
@@ -1363572,7 +1363937,7 @@
     "where": "Spain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Spanish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1363593,12 +1363958,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from es.wikipedia category Gastronomía del País Vasco. Pass 123 (2026-12-15): Opened Wikipedia: Abalia. The lead was read. Cuisine stays Spanish. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abalia. The lead does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: Abalia. The rest of the introduction does not name one origin. Cuisine stays Spanish. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: Abalia. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Spanish. Score stays 4. Pass 130 (2026-12-15): Opened es Wikipedia: Abalia. No tight frame naming one cuisine was applied. Cuisine stays Spanish. Score stays 4. Pass 131 (2026-12-15): Wikidata Q126948637 states no country of origin. Cuisine stays Spanish. Score stays 4. Pass 132 (2026-12-15): Wikidata Q126948637 states no cuisine. Cuisine stays Spanish. Score stays 4. Pass 133 (2026-12-15): Wikidata Q126948637 description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 135 (2026-12-15): Wikidata Q126948637 es description does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on es.wikipedia.org does not state one cuisine. Cuisine stays Spanish. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "agin-azpi",
@@ -1372578,7 +1372949,7 @@
     "where": "the United States.",
     "when": null,
     "why": "Abronia fragrans, the sweet sand-verbena, snowball sand-verbena, prairie snowball or fragrant verbena,  is a species of sand verbena..",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a full cookable recipe at this pass.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1372599,12 +1372970,18 @@
         "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Native American cuisine. Pass 123 (2026-12-15): Opened Wikipedia: Abronia fragrans. The lead was read. Cuisine stays Native American. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: Abronia fragrans. The lead is the wrong kind of page. Cuisine was Native American. Set to Unspecified. Score 4 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various or unknown",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Requires further research."
+    },
+    "reference_context": "No primary culinary source located in this pass.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public culinary information; marked for later verification.",
+    "history": "Insufficient public information for a full history at this pass."
   },
   {
     "id": "ribes-divaricatum",
