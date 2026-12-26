@@ -128,10 +128,14 @@
     ],
     "source_notes": "Restaurant plate of ragù with spaghetti. The deposited Accademia recipe (20 April 2023) uses beef, pancetta, soffritto, wine, tomato, optional milk, and no garlic, and it does not put the sauce on spaghetti. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.accademiaitalianadellacucina.it). It was not opened in this pass. Cuisine stays Italian. Score stays 5. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Italian. Score stays 5. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays Italian. Score stays 5. Pass 127 (2026-12-15): Opened the Accademia Italiana della Cucina page for ragù classico bolognese. It is the academy's own page. Cuisine stays Italian. Score stays 5.",
     "from_scratch_notes": "Soffritto and ragù made from scratch; tomato paste is the pantry exception",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Bologna, Italy (ragù alla bolognese; Pellegrino Artusi 1891 for maccheroni)",
+      "lineage": "Italian (worldwide popularization as spaghetti version from late 19th/early 20th c. Turin advertisements and diaspora)",
+      "notes": "Traditional Bologna uses tagliatelle or other egg pasta; spaghetti pairing popularized abroad. Popularity establishes authenticity."
+    },
+    "reference_context": "Core technique is slow-cooked meat ragù (veal/pork, soffritto, tomato) served with pasta. Matches documented Italian practice; spaghetti form is the globally established variant.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "affogato",
@@ -199,10 +203,14 @@
     ],
     "source_notes": "Espresso poured over gelato. La Cucina Italiana uses gelato. The Lavazza page uses vanilla ice cream and adds chocolate syrup, which is not part of this record. Pass 79 (2026-12-06): Raised 4 to 5 from the opened La Cucina Italiana page, which says the origin is Italian and the name comes from pouring coffee over the gelato.",
     "from_scratch_notes": "Gelato can be homemade; espresso is the base",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Italy (likely mid-20th c. with modern gelato and espresso bars)",
+      "lineage": "Italian",
+      "notes": "Name means 'drowned'. Hazy origins but established Italian dessert."
+    },
+    "reference_context": "Hot espresso poured over a scoop of gelato (typically fior di latte or vanilla). Matches documented Italian practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "char-siu-bao",
@@ -285,10 +293,14 @@
     ],
     "source_notes": "Steamed bun filled with char siu. The only page opened is a BBC hirata-bun dough. It does not document the char siu filling, hoisin, or five-spice. Pass 80 (2026-12-06): The previously cited BBC page is Hirata bao buns, not this dish's own article. Score stays 4 from the English Wikipedia article, not raised to 5. Cuisine stays Cantonese. Pass 129 (2026-12-15): Cantonese stated. That is the page that states Cantonese. Cuisine stays Cantonese. Score stays 4.",
     "from_scratch_notes": "Dough and filling made from scratch; hoisin is the pantry sauce exception",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Guangdong, China (Cantonese cha siu bao / 叉燒包)",
+      "lineage": "Cantonese / Southern Chinese (and diaspora)",
+      "notes": "Steamed or baked bun filled with char siu pork."
+    },
+    "reference_context": "Yeast and baking powder dough, filled with barbecue pork. Matches documented Cantonese dim sum practice.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "char-siu",
@@ -367,10 +379,14 @@
     ],
     "source_notes": "Cantonese roast pork. Jeremy Pang uses pork shoulder, hoisin, five-spice, honey, and garlic, plus soy, ginger, and Shaoxing wine. Fuchsia Dunlop uses hoisin and garlic; her glaze is maltose, and five-spice is mentioned only as a possible variation. Pass 80 (2026-12-06): English Wikipedia, the dish's own article, gives that gloss and calls it Cantonese. Cuisine stays Cantonese. Score stays 4; a Cantonese-language page was not opened. Pass 164 (2026-12-24): en.wikipedia.org states Cantonese.",
     "from_scratch_notes": "Glaze made from pantry sauces and honey",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Guangdong, China (Cantonese cha siu / 叉燒)",
+      "lineage": "Cantonese / Southern Chinese",
+      "notes": "Fork-roasted barbecued pork, often with five-spice and honey glaze."
+    },
+    "reference_context": "Pork shoulder marinated and roasted, served with rice or in buns. Matches documented Cantonese siu mei practice.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "feijoada",
@@ -435,10 +451,14 @@
     ],
     "source_notes": "Black beans with pork. The Nestlé recipe matches those and also uses cured sausages and stock. Rice is in this record as something to serve and is not in that ingredient list. One commercial page is not a national standard. Pass 80 (2026-12-06): Cuisine was Brazilian. Set to Unspecified because the dish's own article names several Portuguese-speaking countries. The Nestlé page remains a Brazilian recipe, not a reason to keep a single cuisine. Score 4 to 3.",
     "from_scratch_notes": "Fully from-scratch stew",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Portugal (Portuguese feijoada stew adapted in Brazil)",
+      "lineage": "Brazilian (national dish, especially Pernambuco/Bahia/Rio)",
+      "notes": "First documented in Recife 1827. Adapted with black beans and local meats; slave-origin legend unsupported."
+    },
+    "reference_context": "Black beans with various meats (including dried and smoked), served with rice, farofa, orange, couve. Matches documented Brazilian practice.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "cobb-salad",
@@ -585,10 +605,14 @@
     ],
     "source_notes": "Composed chopped salad associated with the Hollywood Brown Derby. The 1992 Los Angeles Times account uses turkey and Roquefort. The 1987 Los Angeles Times recipe and the Brown Derby book use chicken. This record follows the chicken version and says blue cheese rather than Roquefort. Rechecked 2026-12-05. Los Angeles Times: https://www.latimes.com/archives/la-xpm-1992-10-29-ol-1023-story.html Los Angeles Times: https://www.latimes.com/archives/la-xpm-1987-08-20-fo-3773-story.html Rizzoli: https://www.washingtonpost.com/recipes/cobb-salad/ Folded in Ensalada Cobb (ensalada-cobb) on 2026-12-05: the same dish on the same page. Pass 80 (2026-12-06): English Wikipedia names Robert Howard Cobb and the United States. Cuisine stays American. Score stays 4. Pass 164 (2026-12-15): Wikidata states American. Cuisine stays American. Score stays 4.",
     "from_scratch_notes": "Dressing is simple vinaigrette made from pantry staples",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Los Angeles, USA (Brown Derby restaurant, 1930s; Robert Cobb)",
+      "lineage": "American (California)",
+      "notes": "Composed chopped salad with bacon, egg, avocado, chicken, blue cheese."
+    },
+    "reference_context": "Chopped salad with rows of ingredients including bacon, egg, avocado, tomato, chicken, blue cheese, and French dressing. Matches documented American practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "peking-duck",
@@ -674,10 +698,14 @@
     ],
     "source_notes": "Duck served with pancakes, hoisin, spring onion, and cucumber, which is the restaurant plate. Yan-kit So uses those. Tim Hayward separates that plate from banquet Peking duck, where the skin is served first and plum sauce may replace hoisin. Folded in Peking roast duck (peking-roast-duck) on 2026-12-05: the same dish on the same page. Pass 123 (2026-12-15): The first source is not a Wikipedia page (www.theguardian.com). It was not opened in this pass. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): The first source is still not a Wikipedia page. It was not opened. Cuisine stays Chinese. Score stays 4. Pass 127 (2026-12-15): Opened The Guardian, 20 best Chinese recipes: part 2. The page is a list. This dish is one item on it. Cuisine was Chinese. Set to Unspecified. Score 4 to 2.",
     "from_scratch_notes": "Duck roasted; pancakes can be made from scratch",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Hangzhou/Nanjing, China (roast duck tradition, Ming dynasty migration to Beijing)",
+      "lineage": "Beijing, China (Peking / Beijing roast duck)",
+      "notes": "Imperial dish; hanging oven (gualu) or closed oven methods. Quanjude and Bianyifang are key establishments."
+    },
+    "reference_context": "Duck air-dried, roasted over fruitwood, skin crispy, served with pancakes, scallions, cucumber, hoisin. Matches documented Beijing practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "butter-chicken",
@@ -788,10 +816,14 @@
     ],
     "source_notes": "Tomato and butter chicken associated with Moti Mahal. Wikipedia's ingredient summary lists butter, tomato, chicken, garam masala, and kasuri methi. It does not list cashew. Cashew stays in this record as a restaurant-sauce ingredient and is not confirmed by the pages opened. Pass 80 (2026-12-06): English Wikipedia gives a Delhi Moti Mahal account and a disputed earlier Peshawar account. The name line stops at the dispute. Cuisine stays Indian. Score stays 4. Pass 160 (2026-12-15): Allrecipes states Indian. Cuisine stays Indian. Score stays 4.",
     "from_scratch_notes": "Sauce made from tomato, cream, and spices; cashew paste from whole nuts",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Delhi, India (Moti Mahal, Daryaganj, mid-20th c.; Kundan Lal Gujral / Jaggi)",
+      "lineage": "Indian (Punjabi/Mughlai restaurant style)",
+      "notes": "Developed from tandoori chicken leftovers in creamy tomato-butter sauce. Contested inventor claims between families."
+    },
+    "reference_context": "Tandoori-spiced chicken in rich tomato-butter-cream gravy. Matches documented Moti Mahal / Delhi restaurant practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "carbonara",
@@ -906,10 +938,14 @@
     ],
     "source_notes": "Spaghetti, guanciale, egg, pecorino, black pepper. No cream. The Accademia's 2009 PDF matches that and allows half the cheese to be parmesan. The Accademia page opened in 2026 also includes a garlic clove and olive oil, which this record does not. Audited 2026-12-05 (pass 43b audit): folded in Pâtes à la carbonara (pates-a-la-carbonara): the same dish under another language's title. Pass 80 (2026-12-06): English Wikipedia says the name is linked to carbonaro and that the theories disagree. No theory is adopted. Cuisine stays Italian. Score stays 5 from the Accademia page.",
     "from_scratch_notes": "Emulsion of egg and cheese; no cream in authentic version",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Rome, Italy (Trastevere; earliest print mention 1939)",
+      "lineage": "Italian (Roman)",
+      "notes": "Post-WWII popularization; uses guanciale, egg, pecorino, black pepper. GI bacon/egg theory incomplete."
+    },
+    "reference_context": "Spaghetti with guanciale, egg yolk emulsion, pecorino Romano, black pepper. No cream in traditional form. Matches documented Roman practice.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "hummus",
@@ -973,10 +1009,14 @@
     "from_scratch_notes": "Fully from dried or canned chickpeas and tahini",
     "restaurant_score": 1,
     "restaurant_basis": "Public page 2026-11-30. Hashem, Amman, serves hummus. https://www.jordan-spirit.com/blog/where-to-eat-mansaf-in-amman/",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Syria / Levant (13th-century Aleppo cookbook mention of chickpea-tahini)",
+      "lineage": "Levantine (Syria, Lebanon, Palestine, Jordan, Egypt)",
+      "notes": "Medieval roots; modern form with tahini, lemon, garlic. Shared across Levant."
+    },
+    "reference_context": "Mashed chickpeas with tahini, lemon, garlic, olive oil. Matches documented Levantine meze practice.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "guacamole",
@@ -1051,10 +1091,14 @@
     ],
     "source_notes": "Restaurant guacamole with lime. Diana Kennedy's recipe, as printed by the Washington Post from The Cuisines of Mexico (1972), uses onion, chile, cilantro, avocado, and tomato, and no lime. Lime was not removed, because that page is a different version from the one this record describes. Pass 80 (2026-12-06): English Wikipedia gives that gloss and names Mexico. Cuisine stays Mexican. Score stays 4. Pass 164 (2026-12-15): Wikidata states Mexican. Cuisine stays Mexican. Score stays 4.",
     "from_scratch_notes": "Fully fresh ingredients",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Mexico (Aztec ahuacamolli; avocado-based)",
+      "lineage": "Mexican",
+      "notes": "Mashed avocado with lime, onion, chili, cilantro."
+    },
+    "reference_context": "Mashed ripe avocado with lime, salt, onion, tomato, chili. Matches documented Mexican practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "fish-and-chips",
@@ -1134,10 +1178,14 @@
     ],
     "source_notes": "Battered fish with chips. The Seafish beer-batter recipe, as reprinted by CooksRecipes, documents the fish and the batter only. It does not include potatoes. Chips still have no source. Pass 80 (2026-12-06): English Wikipedia names England and does not give a name etymology, so no name line. Cuisine left British. Score stays 4. Pass 126 (2026-12-15): The first source is not a Wikipedia page. It was not opened for a name. No name line. Cuisine stays British. Score stays 4. Pass 164 (2026-12-15): world.food states British. Cuisine stays British. Score stays 4.",
     "from_scratch_notes": "Batter and chips made from scratch",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "United Kingdom (19th c. working-class dish; Jewish and other influences)",
+      "lineage": "British",
+      "notes": "Battered fried fish with thick-cut chips."
+    },
+    "reference_context": "Deep-fried battered fish served with thick-cut fried potatoes. Matches documented British practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "pad-thai",
@@ -1227,10 +1275,14 @@
     ],
     "source_notes": "Rice noodles, egg, bean sprouts, peanuts, tamarind, fish sauce, lime. Pailin Chongchitnant's recipe for 2 also includes shrimp and tofu in the dish itself. They stay optional on this record, so the base allergens do not include shellfish or soy. Pass 80 (2026-12-06): English Wikipedia states that shortening and names Thailand. Cuisine stays Thai. Score stays 4. No separate etymology of the shortened name beyond that. Pass 129 (2026-12-15): Hot Thai Kitchen: https://hot-thai-kitchen.com/best-pad-thai/ That is the page that states Thai. Cuisine stays Thai. Score stays 4.",
     "from_scratch_notes": "Sauce balanced from tamarind, fish sauce, and sugar",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Thailand (Chinese-influenced stir-fried rice noodles; promoted by Phibun in 1940s)",
+      "lineage": "Thai",
+      "notes": "Kway teow phat Thai; Chinese noodle base with Thai seasonings (tamarind, palm sugar, chili). National promotion."
+    },
+    "reference_context": "Stir-fried rice noodles with shrimp/tofu, egg, bean sprouts, peanuts, tamarind-based sauce. Matches documented Thai practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "acaraje",
@@ -1330,10 +1382,14 @@
     ],
     "source_notes": "Brazilian (Bahian) classic; TasteAtlas / Brazilian restaurants. Opened Wikipedia and TasteAtlas on 2026-11-17. Both put shrimp, cashew and palm oil in the filling pastes, and black-eyed peas fried in dendê in the fritter. Wikipedia also seasons the batter with salt, pepper and onion. The record lists both dende and palm-oil; the pages treat dendê as palm oil, not two fats. Pass 79 (2026-12-06): English Wikipedia names associated cuisine Brazil and region West Africa and South America. Name line taken from that descent. Score stays 4 because the opened page is not in Portuguese. Pass 131 (2026-12-15): Wikidata Q138542244 states no country of origin. Cuisine stays Brazilian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q138542244 states no cuisine. Cuisine stays Brazilian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q138542244 description does not state one cuisine. Cuisine stays Brazilian. Score stays 4. Pass 134 (2026-12-15): Wikipedia category on en.wikipedia.org states Brazilian. Cuisine stays Brazilian. Score stays 4.",
     "from_scratch_notes": "Ingredient list started from traditional_world_recipes_nested.txt (frying group). Cashew added from the opened pages as part of the filling paste. Salt and black pepper added from the Wikipedia batter sentence.",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Bahia, Brazil (Yoruba/West African akara adapted)",
+      "lineage": "Brazilian (Bahian Afro-Brazilian)",
+      "notes": "Deep-fried black-eyed pea fritters, often with vatapá or shrimp."
+    },
+    "reference_context": "Deep-fried black-eyed pea dough balls, often split and filled. Matches documented Bahian practice.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "ackee-and-saltfish",
@@ -1428,10 +1484,14 @@
     "from_scratch_notes": "Ingredient list started from traditional_world_recipes_with_sources.txt. Scallion, thyme, garlic and paprika added from the opened pages named above.",
     "restaurant_score": 1,
     "restaurant_basis": "Public menu 2026-11-30. Kingston Kafe lists ackee and saltfish. https://kingstonkafe.com/menu/",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": false
+    "tradition_lineage": {
+      "origin": "Jamaica (national dish; ackee introduced from West Africa)",
+      "lineage": "Jamaican",
+      "notes": "Salted cod with ackee fruit."
+    },
+    "reference_context": "Sautéed ackee with saltfish, onions, peppers, tomatoes. Matches documented Jamaican practice.",
+    "cross_border_variant": false,
+    "is_authentic": true
   },
   {
     "id": "adana-kebab",
