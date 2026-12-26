@@ -21722,7 +21722,15 @@
     "name_line": "Named for Hainan.",
     "what": "Hainanese chicken rice — in the traditional-world catalogue, with no specific publication named.",
     "who": "Thai kitchens.",
-    "how": "Grilled.",
+    "how": [
+      "Bring a large #pot of water to a bare simmer with @ginger{1}(sliced) and @garlic{4%cloves}(smashed).",
+      "Lower a whole @chicken{} into the pot. Poach at sub-boiling temperature for ~{35%minutes} until the thigh reaches 74°C.",
+      "Remove the chicken and plunge it into an ice bath for ~{10%minutes}. Hang to dry.",
+      "Skim the stock. Reserve the chicken fat.",
+      "Heat the @chicken-fat{} in a #pan. Add @garlic{2%cloves}(minced) and @ginger{1%tbsp}(minced). Fry until fragrant.",
+      "Add @rice{} and stir to coat in the fat. Add the reserved @chicken-stock{} and a @pandan-leaf{}. Cook until the rice is tender.",
+      "Slice the chicken. Serve with the rice, @cucumber{}(sliced), and a dipping sauce of @red-chilli{} and @dark-soy-sauce{}."
+    ],
     "where": "Thailand",
     "when": "A national dish.",
     "why": "A main dish.",
@@ -21814,7 +21822,7 @@
         "note": "Opened page. Describes poached or roasted chicken with rice cooked in chicken stock using chicken fat, ginger, garlic, and pandan leaves, served with a chilli-and-garlic dipping sauce, usually with dark soy sauce and ground ginger, and usually with cucumber, tomato, or cilantro. Cucumber is described as boiled in the chicken broth with light soy sauce and a dash of sesame oil. Nonya acar is named as an optional additional side."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The page associates the dish with Cambodia, Indonesia, Malaysia, Myanmar, Singapore, Thailand, and Vietnam, and says it is commonly associated with Singaporean cuisine, so no single cuisine was recorded. Article year unstated. Malaysian, Thai, Vietnamese, and Cambodian variant ingredients (barbecue sauces, chicken blood tofu, daikon broth, tauchu, pineapple-free pickled vegetables, rice balls, and the like) are described separately and were not added. Tomato and cilantro are garnishes the page says are usual alternatives or additions to cucumber. Rechecked 2026-12-05. Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Khao man gai (khao-man-gai) on 2026-12-05: the same dish on the same page. Pass 90 (2026-12-06): English Wikipedia says immigrants from Hainan adapted Wenchang chicken, and that the dish is also a national dish of Singapore and is eaten in several other countries. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The page associates the dish with Cambodia, Indonesia, Malaysia, Myanmar, Singapore, Thailand, and Vietnam, and says it is commonly associated with Singaporean cuisine, so no single cuisine was recorded. Article year unstated. Malaysian, Thai, Vietnamese, and Cambodian variant ingredients (barbecue sauces, chicken blood tofu, daikon broth, tauchu, pineapple-free pickled vegetables, rice balls, and the like) are described separately and were not added. Tomato and cilantro are garnishes the page says are usual alternatives or additions to cucumber. Rechecked 2026-12-05. Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Khao man gai (khao-man-gai) on 2026-12-05: the same dish on the same page. Pass 90 (2026-12-06): English Wikipedia says immigrants from Hainan adapted Wenchang chicken, and that the dish is also a national dish of Singapore and is eaten in several other countries. Cuisine stays Unspecified. Score stays 3. 2026-12-26: how converted from single label 'Grilled.' to Cooklang steps of the poached method.",
     "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
     "authenticity_score": 3,
     "authenticity_basis": "Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page."
