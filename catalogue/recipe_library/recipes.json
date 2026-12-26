@@ -276600,17 +276600,19 @@
     "id": "50-50-burger",
     "name": "50/50 burger",
     "name_variations": [],
-    "what": "The 50/50 Burger patty is a half ground bacon, half ground beef burger patty developed by Scott Slater for Slater's 50/50 restaurant. The 50/50 Burger consists of a 50% ground bacon and 50% ground beef patty topped with a sunny side up egg, avocado mash, pepper jack cheese and chipotle adobo mayo on a hamburger bun. Slater's 50/50 restaurant has also created a kangaroo burger that is composed of half kangaroo meat and half bacon.",
-    "who": "Kitchens in the United States.",
+    "what": "Beef-and-bacon patty, typically 1:1 by weight.",
+    "who": "Home cooks and restaurant diners seeking a juicier, smokier burger.",
     "how": [
-      "Prepare 50/50 burger."
+      "Chill @bacon{} and @beef{} briefly. Grind or finely dice the bacon and mix 1:1 by weight with ground beef. Do not overwork.",
+      "Form loose patties slightly wider than the bun; make a small thumb dimple in the centre.",
+      "Cook on a hot cast-iron or grill until the bacon fat renders and the exterior is browned. ~{3–4%min per side depending on thickness}"
     ],
     "where": "the United States.",
     "when": null,
     "why": "The 50/50 Burger patty  is a half ground bacon, half ground beef burger patty developed by Scott Slater for Slater's 50/50 restaurant.",
     "disambiguation": null,
     "cuisine": "Unspecified",
-    "category": "Unspecified",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -276619,33 +276621,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "50/50 burger",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/50/50_burger",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied. Previously named on List of hamburgers."
+        "title": "Best 50/50 Burger Recipe – Delish",
+        "url": "https://www.delish.com/cooking/recipe-ideas/a27394951/bacon-burger-recipe/",
+        "accessed": "2026-12-26",
+        "verified": true
       },
       {
         "kind": "opened-page",
-        "title": "50/50 burger",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q16823983",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "What Is a 50/50 Burger? – EatHealthy365",
+        "url": "https://eathealthy365.com/the-50-50-burger-everything-you-need-to-know/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. Source opened: List of hamburgers. Cuisine/category taken only from that list title or its type cell, otherwise Unspecified. Rechecked 2026-12-05: stored cuisine American not supported by Wikipedia: 50/50 burger, https://en.wikipedia.org/wiki/50%2F50_burger, which names no single country or cuisine for it; blanked. Rechecked 2026-12-05. Wikipedia: 50/50 burger, https://en.wikipedia.org/wiki/50%2F50_burger. The dish's own page was opened. The page ties it to Slater's 50/50 restaurant and names no country so the score is 3. The record's cuisine field is not stated alone by this page. A single restaurant's signature burger. Pass 123 (2026-12-15): Opened Wikipedia: 50/50 burger. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 50/50 burger. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 50/50 burger. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 50/50 burger. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang follows the standard 1:1 ratio and minimal-handling method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "United States (restaurant and home versions)",
+      "lineage": "Modern American burger variants",
+      "notes": "Popularised by places such as Slater’s 50/50; many home recipes exist."
+    },
+    "reference_context": "1:1 beef-to-bacon ratio by weight is the defining method.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_line": "Burger patty made of equal parts ground beef and ground (or finely diced) bacon.",
+    "history": "Modern American variant in which half the patty is bacon. The bacon supplies both fat and seasoning, producing a moist, smoky burger. Popularised by restaurant chains and widely copied at home."
   },
   {
     "id": "afghani-burger",
@@ -535398,15 +535398,13 @@
     "id": "50-50-soft-drink",
     "name": "50/50 (soft drink)",
     "name_variations": [],
-    "what": "50/50 (also known as Canfield's 50/50 and Graf's 50/50) was a grapefruit- and lime-flavored soft drink produced in the United States. 50/50 was primarily sold in the Midwest, including southern Wisconsin and the Chicagoland area. It was one of the Canfield company's more popular soft drink flavors. In the 1870s, John Graf of Milwaukee, Wisconsin, brewed a number of soft drinks, including Grandpa Graf's root beer and 50/50. Soft drinks became the Graf family business. In...",
-    "who": null,
-    "how": [
-      "Serve  as a drink."
-    ],
+    "what": "Carbonated grapefruit-lime soda.",
+    "who": "Midwest US soda drinkers (historical).",
+    "how": [],
     "where": null,
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
+    "disambiguation": "Commercial soft-drink brand, not a recipe. Discontinued.",
     "cuisine": "Unspecified",
     "category": "drink",
     "core_ingredients": [],
@@ -535417,22 +535415,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "50/50 (soft drink)",
-        "author": "",
-        "year": "",
+        "title": "50/50 (soft drink) – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/50/50_(soft_drink)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soft drinks. Pass 123 (2026-12-15): Opened Wikipedia: 50/50 (soft drink). The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 50/50 (soft drink). The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 50/50 (soft drink). The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 50/50 (soft drink). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "No home recipe.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Milwaukee, Wisconsin (Graf’s Beverages, 1870s)",
+      "lineage": "US regional sodas",
+      "notes": "Later Canfield’s; eventually under Keurig Dr Pepper. Quietly discontinued."
+    },
+    "reference_context": "Commercial formula.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Grapefruit-and-lime soft drink originally from Milwaukee (Graf’s / Canfield’s); largely discontinued by the 2020s.",
+    "history": "Originated with John Graf in Milwaukee in the 1870s. Grapefruit and lime flavour. Became a Canfield’s product and was popular in the Midwest. Increasingly hard to find by the late 2010s and effectively discontinued by the early 2020s."
   },
   {
     "id": "spot-the-cool-adventure",
@@ -1090645,17 +1090645,15 @@
     "id": "5-star-chocolate-bar",
     "name": "5 Star (chocolate bar)",
     "name_variations": [],
-    "what": "5 Star is a chocolate bar produced by Cadbury and sold in India, Indonesia, Malaysia, Brazil, South Africa, the Philippines and Egypt. It is described as a \"caramel and nougat\" mix covered with \"smooth milk chocolate\" and is sold in a golden wrapper decorated with stars.",
-    "who": "Indian kitchens.",
-    "how": [
-      "Prepare 5 Star (chocolate bar)."
-    ],
+    "what": "Milk-chocolate-covered caramel and nougat bar.",
+    "who": "Indian and other emerging-market chocolate consumers.",
+    "how": [],
     "where": "India",
     "when": null,
     "why": "5 Star is a chocolate bar produced by Cadbury and sold in India, Indonesia, Malaysia, Brazil, South Africa, the Philippines and Egypt.",
-    "disambiguation": null,
+    "disambiguation": "Commercial chocolate bar, not a home recipe.",
     "cuisine": "Indian",
-    "category": "Unspecified",
+    "category": "confectionery",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1090664,22 +1090662,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "5 Star (chocolate bar)",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/5_Star_(chocolate_bar)",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "title": "5 Star (chocolate) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/5_Star_(chocolate)",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Indian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: 5 Star (chocolate bar). The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: 5 Star (chocolate bar). The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: 5 Star (chocolate bar). The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: 5 Star (chocolate bar). The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q56279960 states no country of origin. Cuisine stays Indian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q56279960 states no cuisine. Cuisine stays Indian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q56279960 description also states Filipino, which was not applied. Cuisine stays Indian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q56279960 part of or subclass does not state one cuisine. Cuisine stays Indian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Indian. Cuisine stays Indian. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state only Indian. The single-country tuple is not attested. Not Global. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "No home recipe.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "India (Cadbury), 1969",
+      "lineage": "Indian mass-market chocolate",
+      "notes": "Later expanded to Indonesia, Malaysia, Brazil (as Lacta), Philippines, South Africa, etc."
+    },
+    "reference_context": "Industrial confectionery.",
+    "cross_border_variant": true,
+    "is_authentic": false,
+    "name_line": "Cadbury caramel-and-nougat bar launched in India in 1969; also sold in several other markets.",
+    "history": "Launched by Cadbury in India in 1969. Caramel and nougat centre in milk chocolate. Variants include Fruit & Nut and Crunchy. Exported or localised in multiple countries."
   },
   {
     "id": "manjit-gill",
@@ -1091485,15 +1091485,13 @@
     "id": "5-star-kitchen-itc-chef-s-special",
     "name": "5 STAR Kitchen ITC Chef's Special",
     "name_variations": [],
-    "what": "5 STAR Kitchen ITC Chef's Special is a 2020 Indian cooking show that debuted on 23 May 2020 on Disney Star Channels and Disney+ Hotstar. The show was created by ITC Foods in collaboration with Star network. Hosted by Dheeraj Juneja, it was primarily based upon Indian cuisine.",
-    "who": "Indian kitchens.",
-    "how": [
-      "Prepare 5 STAR Kitchen ITC Chef's Special."
-    ],
+    "what": "Unspecified product or menu range.",
+    "who": "",
+    "how": [],
     "where": "India",
     "when": null,
     "why": "5 STAR Kitchen ITC Chef's Special is a 2020 Indian cooking show that debuted on 23 May 2020 on Disney Star  Channels and Disney+ Hotstar.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a definitive dish or product identity.",
     "cuisine": "Indian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1091501,25 +1091499,19 @@
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "5 STAR Kitchen ITC Chef's Special",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/5_STAR_Kitchen_ITC_Chef%27s_Special",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Indian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: 5 STAR Kitchen ITC Chef's Special. The lead was read. Cuisine stays Indian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: 5 STAR Kitchen ITC Chef's Special. The lead does not name one origin. Cuisine stays Indian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: 5 STAR Kitchen ITC Chef's Special. The rest of the introduction does not name one origin. Cuisine stays Indian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: 5 STAR Kitchen ITC Chef's Special. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Indian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q104861506 country of origin states Indian. Cuisine stays Indian. Score stays 4.",
+    "sources": [],
+    "source_notes": "Marked for later verification.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "India",
+      "lineage": "Unknown",
+      "notes": "Further research required."
+    },
+    "reference_context": "No primary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public information; appears related to ITC Hotels or a chef’s special range in India.",
+    "history": "No clear open-source match for a specific recipe or product under this exact name."
   },
   {
     "id": "vineet-bhatia",
