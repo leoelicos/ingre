@@ -108802,7 +108802,36 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "authenticity_evaluation": {
+      "id": "bananas-foster",
+      "dish_name": "Bananas Foster",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "New Orleans restaurant dessert (bananas flambéed with butter, brown sugar, rum, served over ice cream); commercial and home recreation",
+      "context_notes": "Iconic New Orleans dish originating at Brennan's. Strong commercial presence, some domestic.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 16,
+        "1B_omission_sensitivity": 10,
+        "1C_lived_reach_max": {
+          "commercial": 13,
+          "domestic_kinship": 10,
+          "applied_max": 13
+        },
+        "2A_repeat_table": 12,
+        "2B_pantry_realism": 13,
+        "3A_functional_fulfilment": 10,
+        "3B_framing_honesty": 10
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 84,
+      "classification": "ADAPTIVE_COMMUNITY_STAPLE"
+    },
+    "authenticity_classification": "ADAPTIVE_COMMUNITY_STAPLE",
+    "authenticity_final_score": 84,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "banane-au-barbecue",
@@ -108843,7 +108872,36 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banane-au-barbecue",
+      "dish_name": "Banane au barbecue",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Grilled banana preparation; occasional home or outdoor cooking",
+      "context_notes": "Simple grilled fruit. Limited fixed tradition.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_MODULAR_SEASONAL",
+      "scores": {
+        "1A_zero_friction": 10,
+        "1B_omission_sensitivity": 5,
+        "1C_lived_reach_max": {
+          "commercial": 6,
+          "domestic_kinship": 8,
+          "applied_max": 8
+        },
+        "2A_repeat_table": 7,
+        "2B_pantry_realism": 12,
+        "3A_functional_fulfilment": 8,
+        "3B_framing_honesty": 8
+      },
+      "caps_or_overrides_applied": "TAG_MODULAR_SEASONAL cap 60",
+      "final_score": 50,
+      "classification": "INSTITUTIONAL_OR_MODULAR"
+    },
+    "authenticity_classification": "INSTITUTIONAL_OR_MODULAR",
+    "authenticity_final_score": 50,
+    "authenticity_structural_tag": "TAG_MODULAR_SEASONAL",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "banane-flambee",
