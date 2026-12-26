@@ -22201,14 +22201,14 @@
     "what": "Poached chicken served with rice cooked in chicken stock and fat, chilli-garlic sauce, and cucumber.",
     "who": "Hawker centres, food courts, and home kitchens across Singapore and Southeast Asia.",
     "how": [
-      "Remove excess fat from the cavity of a whole @chicken{1–1.5%kg} (ideally a small bird). Reserve the fat.",
-      "Bring a large #pot of water to a boil with @ginger{}(sliced) and @garlic{} or scallion.",
-      "Lower the chicken into the boiling water and lift it out three times (三提三放), draining the cavity each time, so the skin sets evenly.",
-      "Return the chicken to the pot. Reduce to a bare simmer (sub-boiling) and steep for ~{25–35%minutes}, until the thickest part of the thigh reaches 74°C.",
+      "Rub a whole @chicken{1–1.5%kg} inside and out with salt. Reserve the cavity fat.",
+      "Bring a large #pot of water to a boil with @ginger{}(sliced) and scallion or @garlic{}.",
+      "Lower the chicken and lift it out three times (三浸三燙 / 三提三放), draining the cavity each time, so the skin sets evenly.",
+      "Return the chicken. Reduce to a bare simmer (約90°C, 冒小泡不翻滾) and steep ~{20–30%minutes}. Test: a chopstick inserted into the thickest part of the thigh should come out without blood.",
       "Remove and immediately plunge into an ice bath for ~{10–15%minutes}. Hang or rest to dry. Rub with a little sesame oil if desired.",
-      "Skim the stock. Render the reserved @chicken-fat{} in a #pan. Fry minced @garlic{} and @ginger{} until fragrant.",
-      "Add rinsed @rice{} and stir to coat. Add reserved @chicken-stock{} and a @pandan-leaf{} (optional). Cook until tender (雞飯).",
-      "Chop the chicken through the bone. Serve at room temperature with the rice, @cucumber{}, a dip of minced @red-chilli{}, garlic, ginger and soy, and @dark-soy-sauce{}."
+      "Skim the stock. Render the reserved @chicken-fat{} in a #pan. Fry minced @garlic{} until fragrant.",
+      "Add rinsed @rice{} and stir to coat in the fat. Add the reserved stock and a @pandan-leaf{} (optional, common in Nanyang versions). Cook until tender (雞飯 / 雞油飯).",
+      "Chop the chicken through the bone. Serve at room temperature with the rice, @cucumber{}, a dip of crushed garlic, soy and sesame oil (or ginger, garlic and 小青桔 juice), and @dark-soy-sauce{}."
     ],
     "where": "Singapore (most associated); also Malaysia, Thailand, Indonesia, Vietnam, Cambodia; roots in Hainan, China.",
     "when": "Everyday hawker and home dish; national dish of Singapore.",
@@ -22279,6 +22279,17 @@
     ],
     "sources": [
       {
+        "title": "白切文昌鸡 / 文昌雞飯做法",
+        "author": "",
+        "year": "",
+        "url": "https://m.xiachufang.com/recipe/100518625/",
+        "publication": "下厨房 (and corroborating Chinese accounts of 白切文昌雞 and 雞油飯)",
+        "accessed": "2026-12-26",
+        "kind": "opened-page",
+        "verified": true,
+        "note": "Original-language method: salt the bird, dunk and drain the cavity, continue cooking, test with chopstick (no blood), cool, chop. Dip of crushed garlic, soy and sesame oil. Use the reserved chicken fat for 雞油飯. Corroborated by other Chinese sources describing 三浸三燙, ice bath, and rice fried in chicken fat then cooked in the stock."
+      },
+      {
         "title": "Hainanese chicken rice",
         "author": "",
         "year": "",
@@ -22290,8 +22301,8 @@
         "note": "Primary source for history (Wenchang chicken, Hainanese immigrants, Singapore national dish status, Yet Con, Swee Kee, Wang Yiyuan), preparation (sub-boiling poach, ice bath, rice in stock and fat with ginger, garlic, pandan), service (chilli-garlic sauce, dark soy, ginger, cucumber), associated cuisines, and 670 kcal per serving."
       }
     ],
-    "source_notes": "Wikipedia (English) opened 2026-12-26 for the Singapore and Nanyang history. Chinese sources (Baidu Baike, Hainan provincial material, and culinary accounts) confirm the ancestor dish is 文昌雞, prepared by 白切 with the three-dunk method, and that 雞飯 is the rice cooked in the stock and fat. Cuisine remains Unspecified because the dish is attested across Hainan, Singapore, Malaysia, Thailand and elsewhere. 鑊氣 is not the governing technique; the method is gentle poaching.",
-    "from_scratch_notes": "Pilot dossier revised 2026-12-26 to include original-language terms (文昌雞, 白切, 三提三放, 雞飯) where they name the technique more precisely than the English gloss.",
+    "source_notes": "Cooklang based on original-language Chinese sources for 白切文昌雞 and 雞油飯 (下厨房 and corroborating Hainan accounts), not solely on English glosses. Key steps: salt, 三浸三燙, steep just below a simmer, chopstick test, ice bath, render fat for the rice. English Wikipedia supplies the Singapore / Nanyang history and national-dish status. Cuisine remains Unspecified because the dish is attested in Hainan, Singapore, Malaysia, Thailand and elsewhere.",
+    "from_scratch_notes": "Pilot revised 2026-12-26: Cooklang aligned to original-language 白切 + 雞飯 method. Original-language recipe source recorded.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hainanese chicken rice. Opened page describes origin in Hainanese immigrant adaptation of Wenchang chicken and strong association with Singaporean cuisine as a national dish, while also naming other Southeast Asian countries. Score 4 (opened reference names the dish and a primary cuisine association; full Hainanese-tradition source not yet opened).",
     "history": "Adapted by Hainanese immigrants from 文昌雞 (Wénchāng jī), one of the four famous Hainan dishes (海南四大名菜), dating to the Qing dynasty. The name first belongs to a small, slow-grown breed from Wenchang (文昌), Hainan, traditionally free-ranged then cage-fattened on coconut, peanut bran and banyan seeds. The classic preparation is 白切 (bái qiē, white-cut): the bird is dunked three times in boiling water (三提三放) to set the skin evenly, then steeped just below a simmer, ice-bathed, and served chopped with a dip of ginger, garlic, soy and often 小青桔 (calamansi). Rice cooked in the stock and rendered fat is 雞飯 (jī fàn). Overseas Hainanese in the Nanyang adapted this into the dish now known as Hainanese chicken rice. In Singapore it became a national dish of hawker centres; historic names include Yet Con (early 1940s) and Swee Kee (1947–1997). A Hainan saying runs: 無雞不成席，無文昌雞不成宴.",

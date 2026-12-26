@@ -18,7 +18,8 @@ Strongly vetted common-knowledge restaurant dishes, documented as a reference li
 - family: string — dishes that are the same bowl, or the obvious sibling (beef pho and chicken pho). Absent when the dish stands alone.
 - what: string — the food itself, as a noun phrase
 - who: string — who serves or eats it
-- how: string — how it is served or eaten
+- how: string[] — Cooklang steps. Based on an original-language recipe or an original-tradition source, not solely on an English gloss. The original-language source must be recorded in `sources`.
+- sources must include at least one original-language recipe or original-tradition source when one can be located. English translations are supplementary.
 - disambiguation: string, nullable — set only when the name could be a different thing. Absent otherwise.
 - cuisine: string
 - category: string — main, appetizer, dessert, drink, etc.
