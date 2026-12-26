@@ -22301,10 +22301,8 @@
         "note": "Primary source for history (Wenchang chicken, Hainanese immigrants, Singapore national dish status, Yet Con, Swee Kee, Wang Yiyuan), preparation (sub-boiling poach, ice bath, rice in stock and fat with ginger, garlic, pandan), service (chilli-garlic sauce, dark soy, ginger, cucumber), associated cuisines, and 670 kcal per serving."
       }
     ],
-    "source_notes": "Cooklang based on original-language Chinese sources for 白切文昌雞 and 雞油飯 (下厨房 and corroborating Hainan accounts), not solely on English glosses. Key steps: salt, 三浸三燙, steep just below a simmer, chopstick test, ice bath, render fat for the rice. English Wikipedia supplies the Singapore / Nanyang history and national-dish status. Cuisine is Chinese (Hainanese origin as 文昌雞 / 白切雞飯). Adoption in Singapore, Malaysia, Thailand and elsewhere is recorded in where and restaurant_presence; it does not unset the cuisine. Authenticity score remains separate.",
+    "source_notes": "Provenance model: origin Hainan (文昌雞), lineage Singapore/Malaysia. Cooklang based on original-language Chinese 白切文昌雞 / 雞油飯 sources and English Wikipedia for the Singapore national-dish history. Thai form (khao man gai) is a separate lineage, not recorded here. cross_border_variant true. is_authentic true because lineage, primary source, and core technique are all present.",
     "from_scratch_notes": "Pilot revised 2026-12-26: Cooklang aligned to original-language 白切 + 雞飯 method. Original-language recipe source recorded.",
-    "authenticity_score": 5,
-    "authenticity_basis": "Score 5. National dish of Singapore. Opened English Wikipedia page names it, its Hainanese origin as an adaptation of 文昌雞, and its status as Singapore’s national dish. Original-language Chinese sources (下厨房 and corroborating Hainan accounts of 白切文昌雞 and 雞油飯) give the traditional method: 三浸三燙, sub-simmer steep, chopstick test, ice bath, and rice cooked in the rendered fat and stock. A source from the dish’s own tradition was opened.",
     "history": "Adapted by Hainanese immigrants from 文昌雞 (Wénchāng jī), one of the four famous Hainan dishes (海南四大名菜), dating to the Qing dynasty. The name first belongs to a small, slow-grown breed from Wenchang (文昌), Hainan, traditionally free-ranged then cage-fattened on coconut, peanut bran and banyan seeds. The classic preparation is 白切 (bái qiē, white-cut): the bird is dunked three times in boiling water (三提三放) to set the skin evenly, then steeped just below a simmer, ice-bathed, and served chopped with a dip of ginger, garlic, soy and often 小青桔 (calamansi). Rice cooked in the stock and rendered fat is 雞飯 (jī fàn). Overseas Hainanese in the Nanyang adapted this into the dish now known as Hainanese chicken rice. In Singapore it became a national dish of hawker centres; historic names include Yet Con (early 1940s) and Swee Kee (1947–1997). A Hainan saying runs: 無雞不成席，無文昌雞不成宴.",
     "cultural_context": "In Hainan the white-cut bird is the test of the breed; the rice is secondary. In Singapore the reverse is often said: the rice is the point. Thai form is ข้าวมันไก่ (khao man gai, “chicken-fat rice”). Malaysian forms include nasi ayam and, in Malacca and Muar, chicken rice balls. Service is at room temperature with cucumber, a chilli-garlic sauce, dark soy, and ground ginger. Pandan (班蘭葉 / 香蘭葉) is common in the rice in Singapore and Malaysia.",
     "restaurant_presence": "Ubiquitous in Singaporean hawker centres and food courts. Historic names include Yet Con (early 1940s) and Swee Kee (1947–1997). Popular in Malaysian hawker and restaurant settings (notably Ipoh) and as khao man gai in Thailand (Pratunam and other neighbourhoods). Also found in Indonesian, Vietnamese, and Cambodian commercial kitchens.",
@@ -22345,7 +22343,15 @@
         "romanization": "khao man gai",
         "note": "Thai name, literally chicken-fat rice."
       }
-    ]
+    ],
+    "tradition_lineage": {
+      "origin": "Hainan, China (文昌雞 / 白切)",
+      "lineage": "Singapore/Malaysia (海南雞飯)",
+      "notes": "Adapted by Hainanese immigrants. Distinct from the Thai lineage (ข้าวมันไก่ / khao man gai)."
+    },
+    "reference_context": "Core technique is 白切: three dunks (三浸三燙), sub-simmer steep, chopstick test, ice bath. Rice is 雞飯 / 雞油飯 cooked in the rendered fat and stock. Matches documented Singapore/Malaysia practice and the Hainan ancestor method.",
+    "cross_border_variant": true,
+    "is_authentic": true
   },
   {
     "id": "hallaca",
