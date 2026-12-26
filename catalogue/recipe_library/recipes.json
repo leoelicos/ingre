@@ -10,7 +10,12 @@
     "what": "Classic Italian-American / restaurant version of ragù with pasta",
     "who": "Italian kitchens and trattorie.",
     "how": [
-      "Prepare @ground-beef{} @onion{} @carrot{} @celery{} @tomato{} @tomato-paste{} for Spaghetti Bolognese."
+      "Finely dice @onion{} @carrot{} @celery{} and mince @garlic{}.",
+      "Heat @olive-oil{} in a large #pot{} over medium heat. Sauté the vegetables until softened, about ~{10%minutes}.",
+      "Increase heat and add @ground-beef{}. Cook until browned, breaking up any lumps.",
+      "Stir in @tomato-paste{}, then add @red-wine{} and reduce by half.",
+      "Add @tomato{} (canned or fresh), a splash of @milk{}, and season. Simmer gently for ~{60%minutes} or longer, stirring occasionally until rich and thickened.",
+      "Cook @pasta{} (spaghetti) in salted water until al dente. Serve topped with the sauce and grated @parmesan{} if desired."
     ],
     "where": "Italy",
     "when": null,
@@ -671,7 +676,11 @@
     "what": "Creamy tomato curry",
     "who": "Indian kitchens.",
     "how": [
-      "Prepare @chicken{} @tomato{} @cream{} @butter{} @cashew{} @garlic{} for Butter Chicken."
+      "Marinate @chicken{} pieces in yogurt with @garam-masala{} and spices if available.",
+      "Heat @butter{} and oil in a #pan{}. Sear the chicken until lightly golden, then set aside.",
+      "In the same pan, sauté @onion{} and @garlic{} until golden. Add spices and bloom briefly.",
+      "Add @tomato{} (puréed) and cook until oil separates. Stir in @cream{} and a little sugar or @fenugreek{} if using.",
+      "Return the chicken to the sauce and simmer until tender and sauce is thickened. Garnish and serve with rice or naan."
     ],
     "where": "India",
     "when": null,
@@ -780,7 +789,10 @@
     "what": "Pasta with guanciale, egg, and pecorino",
     "who": "Italian kitchens and trattorie.",
     "how": [
-      "Prepare @pasta{} @guanciale{} @egg{} @pecorino{} @black-pepper{} @salt{} for Spaghetti Carbonara."
+      "Cut @guanciale{} into batons. Cook in a dry #pan{} over medium heat until crisp and fat has rendered, ~{5%minutes}.",
+      "Meanwhile, whisk @egg{} (including yolks) with grated @pecorino{} and plenty of @black-pepper{}.",
+      "Cook @pasta{} (spaghetti) in salted boiling water until al dente. Reserve some pasta water, then drain.",
+      "Off the heat, toss the hot pasta with the guanciale and its fat, then quickly stir in the egg mixture, loosening with pasta water to form a creamy sauce. Serve immediately."
     ],
     "where": "Italy",
     "when": null,
@@ -1031,7 +1043,10 @@
     "what": "Battered fried fish with chips",
     "who": "British kitchens.",
     "how": [
-      "Fried @fish{} @flour{} @beer{} @potato{} @salt{} @oil{} for Fish and Chips."
+      "Cut @potato{} into chips and fry or roast until golden and crisp.",
+      "Make a batter with @flour{} and @beer{}. Season @fish{} fillets.",
+      "Dip fish in batter and deep-fry in hot oil until golden and cooked through.",
+      "Serve the fish with the chips, and traditionally with mushy peas or tartare sauce."
     ],
     "where": "Britain",
     "when": null,
@@ -1110,7 +1125,11 @@
     "what": "Stir-fried rice noodles with tamarind and peanuts",
     "who": "Thai kitchens.",
     "how": [
-      "Fried @rice-noodles{} @egg{} @bean-sprouts{} @peanuts{} @tamarind{} @fish-sauce{} for Pad Thai."
+      "Soak @rice-noodles{} in hot water until pliable but firm, then drain.",
+      "Mix a sauce from @tamarind{}, @fish-sauce{}, and sugar (palm sugar preferred).",
+      "Heat oil in a #wok{} over high heat. Cook protein if using, set aside. Add @egg{} and scramble.",
+      "Add the noodles and sauce, toss vigorously until coated and noodles separate.",
+      "Add @bean-sprouts{} and greens, toss briefly. Serve with crushed @peanuts{}, @lime{}, and chili if desired."
     ],
     "where": "Thailand",
     "when": null,
@@ -6623,7 +6642,11 @@
     "what": "Biryani — in the traditional-world catalogue, with no specific publication named.",
     "who": "Indian kitchens.",
     "how": [
-      "Marinated @basmati-rice{} @meat{} @yogurt{} @fried-onion{} @saffron{} @mint{}."
+      "Marinate meat in yogurt and spices.",
+      "Par-cook @basmati-rice{} or @rice{} with saffron and whole spices until nearly done.",
+      "Layer the meat and rice in a heavy #pot{}, add fried onions, @mint{}, and saffron milk.",
+      "Seal and dum-cook (steam) on low heat for ~{20%minutes} until fragrant and rice is fully cooked.",
+      "Gently fluff and serve."
     ],
     "where": "India",
     "when": "At weddings.",
@@ -33240,7 +33263,11 @@
     "what": "Spanish (Valencian) classic",
     "who": "Spanish kitchens and bars.",
     "how": [
-      "Prepare @rice{} @saffron{} @onion{} @garlic{} @tomato{} @olive-oil{} for Paella."
+      "Sauté @onion{} and @garlic{} in @olive-oil{} in a wide #pan{} (paella pan preferred).",
+      "Add @tomato{} and cook down. Stir in @rice{} and toast briefly.",
+      "Pour in hot broth with @saffron{}, add protein or seafood at appropriate times.",
+      "Simmer without stirring until rice is al dente and socarrat (crust) forms on the bottom, ~{20%minutes}.",
+      "Rest briefly off heat, then serve."
     ],
     "where": "Spain",
     "when": null,
@@ -39258,7 +39285,11 @@
     "what": "Risotto — in the traditional-world catalogue, with no specific publication named.",
     "who": "Italian kitchens and trattorie.",
     "how": [
-      "Prepare @rice{} @broth{} @butter{} @onion{} @white-wine{} @parmesan{} for Risotto."
+      "Heat @broth{} and keep warm.",
+      "In a #pan{}, melt @butter{} and sauté @onion{} until soft.",
+      "Add @rice{} (arborio or carnaroli) and toast briefly. Add @white-wine{} and stir until absorbed.",
+      "Add warm broth one ladle at a time, stirring constantly until each addition is absorbed. Continue until rice is creamy and al dente, ~{18%minutes}.",
+      "Off heat, stir in more @butter{} and @parmesan{}. Season and serve immediately."
     ],
     "where": "Italy",
     "when": null,
@@ -145985,7 +146016,11 @@
     "what": "Lasagna, also known by the plural form lasagne, is a type of pasta made in wide, flat sheets. It originates in Italian cuisine, where it is served in a number of ways, but is most often served as a casserole made by stacked layers of pasta, alternating with fillings that could consist of meat, dairy, vegetables, and sauces. Typically, cooked pasta is assembled with the aforementioned fillings, topped with grated cheese, and then baked in an oven (al forno). Regional...",
     "who": "Italian kitchens and trattorie.",
     "how": [
-      "Baked  for Lasagna."
+      "Prepare a slow-cooked ragu with ground meat, @onion{} @carrot{} @celery{} @tomato{} and @tomato-paste{}, simmering for 1.5–2 hours.",
+      "Make a béchamel (or use ricotta mixture) with @butter{} flour milk and cheese.",
+      "Layer no-boil or pre-cooked lasagna sheets with ragu and béchamel/cheese in a baking #dish{}.",
+      "Repeat layers, top with cheese, cover and bake at 180°C for ~{40%minutes}, then uncover to brown.",
+      "Rest before slicing and serving."
     ],
     "where": "Italy",
     "when": null,
@@ -169513,7 +169548,10 @@
     "what": "A taco (US: , UK: , Spanish: [ˈtako]) is a traditional Mexican dish consisting of a small hand-sized corn- or wheat-based tortilla topped with a filling. The tortilla is then folded around the filling and eaten by hand. A taco can be made with a variety of fillings, including beef, pork, chicken, seafood, beans, vegetables, and cheese, and garnished with various condiments, such as salsa, guacamole, or sour cream, and vegetables, such as lettuce, coriander, onion,...",
     "who": "Mexican kitchens and taquerias.",
     "how": [
-      "Prepare Tacos."
+      "Season and cook ground meat or shredded protein with spices, @onion{} and @garlic{} until browned and sauced.",
+      "Warm or fry corn or flour tortillas until pliable.",
+      "Fill tortillas with the meat, then top with salsa, onion, cilantro, and other desired garnishes.",
+      "Serve immediately with lime."
     ],
     "where": "Mexico",
     "when": null,
