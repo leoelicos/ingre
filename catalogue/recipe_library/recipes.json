@@ -109243,8 +109243,37 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "is_authentic": true,
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "bananinha",
+      "dish_name": "Bananinha",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Brazilian banana sweet or candy; commercial and home confection",
+      "context_notes": "Common Brazilian sweet. Domestic and commercial.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 15,
+        "1B_omission_sensitivity": 9,
+        "1C_lived_reach_max": {
+          "commercial": 11,
+          "domestic_kinship": 12,
+          "applied_max": 12
+        },
+        "2A_repeat_table": 11,
+        "2B_pantry_realism": 14,
+        "3A_functional_fulfilment": 10,
+        "3B_framing_honesty": 10
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 81,
+      "classification": "ADAPTIVE_COMMUNITY_STAPLE"
+    },
+    "authenticity_classification": "ADAPTIVE_COMMUNITY_STAPLE",
+    "authenticity_final_score": 81,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "bananya",
@@ -109285,7 +109314,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "bananya",
+      "dish_name": "Bananya",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Anime character (cat in banana); not a dish",
+      "context_notes": "Media reference. Not culinary.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (media)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banaras-lal-bharwamirch",
