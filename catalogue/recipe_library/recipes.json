@@ -22197,18 +22197,18 @@
       "Hai Nam chicken",
       "Chicken rice"
     ],
-    "name_line": "Named for Hainan; adapted from Wenchang chicken by Hainanese immigrants.",
+    "name_line": "Named for Hainan; adapted from 文昌雞 (Wénchāng jī), the white-cut chicken of Wenchang.",
     "what": "Poached chicken served with rice cooked in chicken stock and fat, chilli-garlic sauce, and cucumber.",
     "who": "Hawker centres, food courts, and home kitchens across Singapore and Southeast Asia.",
     "how": [
-      "Remove excess fat from the cavity of a whole @chicken{1.5–1.8%kg}. Reserve the fat.",
-      "Bring a large #pot of water to a bare simmer with @ginger{4–5}(sliced) and @garlic{4%cloves}(smashed).",
-      "Lower the chicken into the pot. Poach at sub-boiling temperature for ~{35%minutes} (or until the thickest part of the thigh reaches 74°C / 165°F).",
-      "Remove the chicken and immediately plunge it into an ice bath for ~{10–15%minutes}. Hang or rest to dry. Rub with a little sesame oil if desired.",
-      "Skim the stock. Render the reserved @chicken-fat{} in a #pan over medium heat.",
-      "Add minced @garlic{} and @ginger{} to the fat and fry until fragrant.",
-      "Add rinsed @rice{} and stir to coat. Add reserved @chicken-stock{} and a @pandan-leaf{} (optional). Cook until the rice is tender.",
-      "Slice the chicken. Serve at room temperature with the rice, @cucumber{}(sliced, often boiled in the broth), a dipping sauce of minced @red-chilli{} and garlic, @dark-soy-sauce{}, and ground ginger. Optional garnishes: tomato, cilantro."
+      "Remove excess fat from the cavity of a whole @chicken{1–1.5%kg} (ideally a small bird). Reserve the fat.",
+      "Bring a large #pot of water to a boil with @ginger{}(sliced) and @garlic{} or scallion.",
+      "Lower the chicken into the boiling water and lift it out three times (三提三放), draining the cavity each time, so the skin sets evenly.",
+      "Return the chicken to the pot. Reduce to a bare simmer (sub-boiling) and steep for ~{25–35%minutes}, until the thickest part of the thigh reaches 74°C.",
+      "Remove and immediately plunge into an ice bath for ~{10–15%minutes}. Hang or rest to dry. Rub with a little sesame oil if desired.",
+      "Skim the stock. Render the reserved @chicken-fat{} in a #pan. Fry minced @garlic{} and @ginger{} until fragrant.",
+      "Add rinsed @rice{} and stir to coat. Add reserved @chicken-stock{} and a @pandan-leaf{} (optional). Cook until tender (雞飯).",
+      "Chop the chicken through the bone. Serve at room temperature with the rice, @cucumber{}, a dip of minced @red-chilli{}, garlic, ginger and soy, and @dark-soy-sauce{}."
     ],
     "where": "Singapore (most associated); also Malaysia, Thailand, Indonesia, Vietnam, Cambodia; roots in Hainan, China.",
     "when": "Everyday hawker and home dish; national dish of Singapore.",
@@ -22290,12 +22290,12 @@
         "note": "Primary source for history (Wenchang chicken, Hainanese immigrants, Singapore national dish status, Yet Con, Swee Kee, Wang Yiyuan), preparation (sub-boiling poach, ice bath, rice in stock and fat with ginger, garlic, pandan), service (chilli-garlic sauce, dark soy, ginger, cucumber), associated cuisines, and 670 kcal per serving."
       }
     ],
-    "source_notes": "Wikipedia opened 2026-12-26. Confirms adaptation from Wenchang chicken by Hainanese immigrants; Singapore national-dish status and hawker ubiquity; multi-country presence (Malaysia, Thailand as khao man gai, etc.). Cuisine remains Unspecified because the page associates the dish with several countries and does not name a single cuisine alone. Method is the traditional poached (not grilled or roasted) version. Nutrition figure taken from Wikipedia infobox; other databases vary by portion.",
-    "from_scratch_notes": "Pilot dossier 2026-12-26: history, restaurant presence, home method, professional notes, make-ahead, storage, and nutrition added from opened Wikipedia page and corroborating culinary sources. Ingredients and Cooklang method refined to the poached tradition.",
+    "source_notes": "Wikipedia (English) opened 2026-12-26 for the Singapore and Nanyang history. Chinese sources (Baidu Baike, Hainan provincial material, and culinary accounts) confirm the ancestor dish is 文昌雞, prepared by 白切 with the three-dunk method, and that 雞飯 is the rice cooked in the stock and fat. Cuisine remains Unspecified because the dish is attested across Hainan, Singapore, Malaysia, Thailand and elsewhere. 鑊氣 is not the governing technique; the method is gentle poaching.",
+    "from_scratch_notes": "Pilot dossier revised 2026-12-26 to include original-language terms (文昌雞, 白切, 三提三放, 雞飯) where they name the technique more precisely than the English gloss.",
     "authenticity_score": 4,
     "authenticity_basis": "Wikipedia: Hainanese chicken rice. Opened page describes origin in Hainanese immigrant adaptation of Wenchang chicken and strong association with Singaporean cuisine as a national dish, while also naming other Southeast Asian countries. Score 4 (opened reference names the dish and a primary cuisine association; full Hainanese-tradition source not yet opened).",
-    "history": "Adapted by Hainanese immigrants from Hainan province in southern China from Wenchang chicken (文昌雞), one of four important Hainan dishes dating to the Qing dynasty. The Hainanese in China traditionally used the Wenchang breed and cooked rice in the leftover stock (Wenchang chicken rice). Overseas Hainanese in the Nanyang (Southeast Asia) adapted it. In Singapore it was born of frugality among servant-class immigrants. The first chicken-rice restaurants opened during the Japanese occupation in World War II (Yet Con in the early 1940s). Wang Yiyuan is said to have sold chicken rice balls wrapped in banana leaves in the 1920s. Moh Lee Twee popularised it in the 1950s through Swee Kee Chicken Rice (1947–1997). Widely considered one of the national dishes of Singapore and commonly associated with Singaporean cuisine, while variants exist across the region.",
-    "cultural_context": "In Singapore the rice is considered the most important part. Served at room temperature with cucumber (often boiled in the broth), chilli-garlic dipping sauce, dark soy, and ground ginger. Thai version is khao man gai (“chicken fat rice”), often with a clear broth (nam sup) and a sauce that may include tauchu. Malaysian versions include nasi ayam and, in Malacca and Muar, chicken rice balls. Vietnamese and Cambodian forms also exist. Nonya acar is sometimes served as an additional side in Singapore.",
+    "history": "Adapted by Hainanese immigrants from 文昌雞 (Wénchāng jī), one of the four famous Hainan dishes (海南四大名菜), dating to the Qing dynasty. The name first belongs to a small, slow-grown breed from Wenchang (文昌), Hainan, traditionally free-ranged then cage-fattened on coconut, peanut bran and banyan seeds. The classic preparation is 白切 (bái qiē, white-cut): the bird is dunked three times in boiling water (三提三放) to set the skin evenly, then steeped just below a simmer, ice-bathed, and served chopped with a dip of ginger, garlic, soy and often 小青桔 (calamansi). Rice cooked in the stock and rendered fat is 雞飯 (jī fàn). Overseas Hainanese in the Nanyang adapted this into the dish now known as Hainanese chicken rice. In Singapore it became a national dish of hawker centres; historic names include Yet Con (early 1940s) and Swee Kee (1947–1997). A Hainan saying runs: 無雞不成席，無文昌雞不成宴.",
+    "cultural_context": "In Hainan the white-cut bird is the test of the breed; the rice is secondary. In Singapore the reverse is often said: the rice is the point. Thai form is ข้าวมันไก่ (khao man gai, “chicken-fat rice”). Malaysian forms include nasi ayam and, in Malacca and Muar, chicken rice balls. Service is at room temperature with cucumber, a chilli-garlic sauce, dark soy, and ground ginger. Pandan (班蘭葉 / 香蘭葉) is common in the rice in Singapore and Malaysia.",
     "restaurant_presence": "Ubiquitous in Singaporean hawker centres and food courts. Historic names include Yet Con (early 1940s) and Swee Kee (1947–1997). Popular in Malaysian hawker and restaurant settings (notably Ipoh) and as khao man gai in Thailand (Pratunam and other neighbourhoods). Also found in Indonesian, Vietnamese, and Cambodian commercial kitchens.",
     "yield": "4–6 servings",
     "times": {
@@ -22305,7 +22305,7 @@
     },
     "make_ahead": "Chicken can be poached, ice-bathed, and held refrigerated for up to 2 days; slice just before serving. Chilli-garlic sauce and ginger sauce keep 3–5 days in the fridge. Rice is best cooked fresh; stock can be made ahead and refrigerated or frozen.",
     "storage": "Refrigerate sliced chicken and rice separately up to 2 days. Reheat rice with a splash of stock; serve chicken cold or gently warmed. Stock freezes well for 2–3 months. Do not freeze assembled plates.",
-    "home_notes": "Poach at a bare simmer (sub-boiling); a hard boil toughens the meat and tears the skin. Ice bath is essential for the glossy, gelatinous skin. Hang or rest to dry before slicing. Reserve and render the cavity fat for the rice. Pandan is traditional in Singaporean and Malaysian versions but optional. Serve chicken at room temperature.",
+    "home_notes": "The governing technique is 白切, not grilling or high-heat wok work (鑊氣). Poach at a bare simmer after the initial three dunks; a rolling boil toughens the meat and splits the skin. Ice bath is essential for the glossy, gelatinous skin. Hang or rest to dry before chopping. Reserve and render the cavity fat for the 雞飯. Pandan is traditional in the Nanyang versions but not required for the Hainan white-cut.",
     "professional": "Hawker and restaurant kitchens poach multiple birds in large pots or dedicated chicken boilers, holding the ice-bathed birds cold. Rice is cooked in large batches with rendered fat and stock; sauces are prepped in volume. The dish scales well for service: chicken and sauces hold, rice is finished to order or held briefly. Traditional Hainan method used older birds; Singaporean hawker practice shifted toward younger, plumper birds and a pure chicken stock (no pork base).",
     "nutrition": {
       "per_serving": {
