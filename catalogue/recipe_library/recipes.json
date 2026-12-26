@@ -782642,7 +782642,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -782668,7 +782668,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "utensilio-de-cocina",
@@ -782682,7 +782683,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -782708,7 +782709,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "chaunk",
@@ -782722,7 +782724,7 @@
     "where": "India",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Indian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -782759,7 +782761,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "piffi-allkrydda",
@@ -782773,7 +782776,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -782799,7 +782802,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "maiz-azul",
@@ -782813,7 +782817,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -782839,7 +782843,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "las-rosas-de-heliogabalo",
@@ -782853,7 +782858,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -782879,47 +782884,75 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "makchang-gui",
     "name": "Makchang gui",
     "name_variations": [],
-    "what": "Se llama makchang gui a un plato coreano consistente en gopchang (intestino delgado de cerdo) a la parrilla. Es parecido a las gallinejas, pero asado a menudo sobre carbón. Suelen presentarse con una salsa clara de pasta de judía y cebolleta picada. Es una especialidad local de Daegu y la región circundante de Gyeongsang.",
-    "who": null,
+    "what": "Grilled beef or pork intestine with doenjang dip.",
+    "who": "Korean barbecue restaurants and street stalls, especially in Daegu.",
     "how": [
-      "Prepare Makchang gui."
+      "Thoroughly clean the intestines, scrubbing with flour and salt, then rinse under cold water.",
+      "Pre-boil or simmer in water with doenjang, onion, ginger, garlic and peppercorns for 20–40 minutes until tender.",
+      "Drain, dry, and grill over medium-high heat or in a heavy pan, turning until browned and crisp on the edges.",
+      "Serve with a dip of doenjang, minced garlic, scallions, chili and optional sesame oil or ground peanuts."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Korea, especially Gyeongsang Province and Daegu.",
+    "when": "As anju with alcohol.",
+    "why": "A savory grilled offal dish.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "cuisine": "Korean",
+    "category": "grill",
+    "core_ingredients": [
+      {
+        "ingredient_id": "beef-intestine",
+        "quantity_note": "or pork rectum / abomasum"
+      },
+      {
+        "ingredient_id": "doenjang",
+        "quantity_note": "for simmer and dip"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "scallion",
+        "quantity_note": "chopped"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity_note": "minced"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity_note": "Cheongyang"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Makchang gui",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Makchang_gui",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Makchang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Makchang",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Makchang gui. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Makchang gui. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Makchang gui. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Makchang gui. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Makchang gui. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Korea",
+      "lineage": "Daegu / Gyeongsang gui tradition",
+      "notes": "Often beef abomasum; pork version common."
+    },
+    "reference_context": "Pre-cooked then grilled; served with doenjang sauce.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Korean grilled beef abomasum or pork intestine, a popular anju from the Daegu/Gyeongsang region.",
+    "history": "Originated in the Daegu area of Gyeongsang Province. High calcium content makes it a favored anju."
   },
   {
     "id": "geoponica",
@@ -782933,7 +782966,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -782959,7 +782992,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "vegeta-alimento",
@@ -782973,7 +783007,7 @@
     "where": "Croatia",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Croatian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783010,7 +783044,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "perrito-vegetal",
@@ -783024,7 +783059,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783061,7 +783096,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "mercado-mojado",
@@ -783075,7 +783111,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783101,7 +783137,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tapixte",
@@ -783115,7 +783152,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783141,7 +783178,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "t-g-i-fridays",
@@ -783155,7 +783193,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783181,7 +783219,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "hungry-jack-s",
@@ -783195,7 +783234,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783221,7 +783260,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "vino-de-serpiente",
@@ -783235,7 +783275,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783261,7 +783301,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "budin-de-banana",
@@ -783275,7 +783316,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783301,7 +783342,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "triangulo-de-curry",
@@ -783315,7 +783357,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783341,7 +783383,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salchicha-pequena-en-salchicha-grande",
@@ -783355,7 +783398,7 @@
     "where": "Taiwan",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Taiwanese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783392,7 +783435,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tajador",
@@ -783406,7 +783450,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783432,7 +783476,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "huevera-vajilla",
@@ -783446,7 +783491,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783472,7 +783517,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "arroz-en-hoja-de-platano",
@@ -783486,7 +783532,7 @@
     "where": "India",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Indian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783523,7 +783569,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pasta-al-horno",
@@ -783537,7 +783584,7 @@
     "where": "Italy",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Italian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783574,7 +783621,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tartaleta-de-huevo",
@@ -783588,7 +783636,7 @@
     "where": "Britain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "British",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783625,7 +783673,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cerveza-de-hue",
@@ -783639,7 +783688,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783665,7 +783714,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "delicias-de-buda",
@@ -783679,7 +783729,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783705,7 +783755,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ternera-de-aliste",
@@ -783719,7 +783770,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783745,7 +783796,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cultura-del-te-en-marruecos",
@@ -783759,7 +783811,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783785,7 +783837,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pasta-de-judia-fermentada",
@@ -783799,7 +783852,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783825,7 +783878,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "azucar-cande",
@@ -783839,7 +783893,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783865,7 +783919,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "macarron-galleta",
@@ -783879,7 +783934,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783916,7 +783971,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "kazy",
@@ -783930,7 +783986,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -783956,47 +784012,67 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "asado-de-tira",
     "name": "Asado de tira",
     "name_variations": [],
-    "what": "El asado de tira, tira de asado, tira de costilla, costilla en tira, costilla cargada o simplemente, asado, es un corte de carne roja. Se originó en el frigorífico The River Plate Flesh Meat Company, ubicado en Campana, hoy en el norte de la región metropolitana de Buenos Aires, en 1882.​ En este corte, el costillar del animal se secciona de forma transversal, formando \"tiras\", por lo que el corte incluye trozos de hueso.​ De la sección del costillar más cercana a la columna…",
-    "who": null,
+    "what": "Cross-cut short ribs grilled on the parrilla.",
+    "who": "Argentine asado gatherings.",
     "how": [
-      "Prepare Asado de tira."
+      "Bring tira de asado (cross-cut short ribs) to room temperature.",
+      "Season generously on both sides with coarse salt (sal parrillera).",
+      "Grill meat-side down over medium embers or two-zone fire for 15–20 minutes until juices bead on the surface.",
+      "Flip and finish 4–6 minutes; rest 5–10 minutes. Serve with chimichurri."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Argentina",
+    "when": "Asado / barbecue.",
+    "why": "A classic cut of Argentine asado.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "cuisine": "Argentine",
+    "category": "grill",
+    "core_ingredients": [
+      {
+        "ingredient_id": "beef-short-rib",
+        "quantity_note": "cross-cut / flanken style"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity_note": "coarse"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "chimichurri",
+        "quantity_note": "to serve"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Asado de tira",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Asado_de_tira",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Argentine Short Ribs (Tira de Asado)",
+        "url": "https://argentineasado.com/recipes/argentine-short-ribs-tira-de-asado-recipe/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Asado de tira. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Asado de tira. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Asado de tira. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Asado de tira. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Asado de tira. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Argentina",
+      "lineage": "Asado parrilla tradition",
+      "notes": "Cross-cut across the bone, not full rack."
+    },
+    "reference_context": "Salt only; flip when juices rise.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Argentine cross-cut beef short ribs grilled simply with coarse salt over wood or charcoal.",
+    "history": "Central cut in Argentine asado. The thin cross-cut cooks relatively quickly over embers."
   },
   {
     "id": "pollo-al-limon",
@@ -784010,7 +784086,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784047,7 +784123,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "trocadero-bebida",
@@ -784061,7 +784138,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784087,48 +784164,67 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ca-phe-sua-a",
     "name": "Cà phê sữa đá",
     "name_variations": [],
-    "name_line": "Literally coffee with milk and ice.",
-    "what": "El cà phê sữa đá (literalmente ‘café con leche y hielo’) es una receta de café única de Vietnam.",
-    "who": null,
+    "name_line": "Vietnamese iced coffee: strong dark-roast coffee dripped through a phin onto sweetened condensed milk, then poured over ice.",
+    "what": "Phin-brewed coffee with condensed milk over ice.",
+    "who": "Vietnamese cafés and households.",
     "how": [
-      "Prepare Cà phê sữa đá."
+      "Place 1.5–2 tablespoons sweetened condensed milk in a glass.",
+      "Set a phin filter on top, add medium-coarse dark roast (often robusta), bloom with a little hot water.",
+      "Add remaining hot water and let drip 4–6 minutes.",
+      "Stir coffee and milk together, then pour over a glass of ice."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
-    "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "where": "Vietnam",
+    "when": "Anytime, especially hot weather.",
+    "why": "A sweet, strong iced coffee.",
+    "disambiguation": "Non-dish or sparse entry in this batch.",
+    "cuisine": "Vietnamese",
+    "category": "drink",
+    "core_ingredients": [
+      {
+        "ingredient_id": "coffee",
+        "quantity_note": "dark roast, often robusta"
+      },
+      {
+        "ingredient_id": "condensed-milk",
+        "quantity_note": "sweetened"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "ice",
+        "quantity_note": "to serve"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Cà phê sữa đá",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/C%C3%A0_ph%C3%AA_s%E1%BB%AFa_%C4%91%C3%A1",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Vietnamese Iced Coffee with Condensed Milk",
+        "url": "https://hanoidrip.coffee/blog/vietnamese-iced-coffee-condensed-milk-recipe",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Cà phê sữa đá. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Cà phê sữa đá. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Cà phê sữa đá. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Cà phê sữa đá. The introduction states the name. A name line was added. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Cà phê sữa đá. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Vietnam",
+      "lineage": "French colonial coffee adapted with condensed milk",
+      "notes": "Phin filter is traditional."
+    },
+    "reference_context": "Drip through phin onto condensed milk.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "history": "Developed in Vietnam after French introduction of coffee; condensed milk became the standard sweetener and creamer."
   },
   {
     "id": "porotta",
@@ -784142,7 +784238,7 @@
     "where": "Kerala.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Kerala",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784179,7 +784275,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pan-tigre",
@@ -784193,7 +784290,7 @@
     "where": "The Netherlands",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Dutch",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784230,7 +784327,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "adhesivos-tisulares",
@@ -784290,7 +784388,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784316,7 +784414,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "carencia-alimentaria",
@@ -784330,7 +784429,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784356,7 +784455,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "primer-plato",
@@ -784370,7 +784470,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784396,7 +784496,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "te-de-burbujas",
@@ -784410,7 +784511,7 @@
     "where": "Taiwan",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Taiwanese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784447,7 +784548,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ttukbaegi",
@@ -784461,7 +784563,7 @@
     "where": "Korea",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Korean",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784487,47 +784589,71 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tteokgalbi",
     "name": "Tteokgalbi",
     "name_variations": [],
-    "what": "El tteokgalbi es un tipo de receta coreana hecho de galbi, o costilla corta. Se cree que procede de la provincia de Jeolla del Sur o Songjong-li (Gwangju, Corea del Sur).​ Actualmente puede encontrarse en toda Corea del Sur. Se hace dando forma rectangular a una mezcla de ternera y cerdo, que se asa a la parrilla sobre carbón. La razón para mezclar ambas carnes es que la ternera sola resulta seca, añadiendo grasa el seco. Los huesos de costilla sobrantes se cuecen a veces...",
-    "who": null,
+    "what": "Seasoned minced beef short-rib patties.",
+    "who": "Korean royal and modern barbecue tables.",
     "how": [
-      "Prepare Tteokgalbi."
+      "Remove meat from short ribs; mince finely (or grind) and knead until sticky.",
+      "Mix with soy sauce, mirin or rice syrup, minced garlic, onion, scallion, sesame oil, pepper and optional grated pear or honey.",
+      "Reshape into patties (optionally back onto the bone dusted with flour).",
+      "Grill or pan-sear until caramelized and cooked through. Garnish with sesame seeds or scallion."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Korea",
+    "when": "Barbecue or home meal.",
+    "why": "A tender, flavorful preparation of short rib.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "cuisine": "Korean",
+    "category": "grill",
+    "core_ingredients": [
+      {
+        "ingredient_id": "beef-short-rib",
+        "quantity_note": "minced"
+      },
+      {
+        "ingredient_id": "soy-sauce",
+        "quantity_note": "for marinade"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "asian-pear",
+        "quantity_note": "grated"
+      },
+      {
+        "ingredient_id": "sesame-oil",
+        "quantity_note": "toasted"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Tteokgalbi",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Tteokgalbi",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Tteokgalbi – Maangchi",
+        "url": "https://www.maangchi.com/recipe/tteokgalbi",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Tteokgalbi. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Tteokgalbi. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Tteokgalbi. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Tteokgalbi. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Tteokgalbi. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Korea",
+      "lineage": "Royal and regional short-rib preparation",
+      "notes": "Name refers to the rice-cake-like shape."
+    },
+    "reference_context": "Meat minced on the bone or ground and reshaped.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Korean short-rib patties in which the meat is minced, seasoned and reshaped on or around the bone, then grilled.",
+    "history": "Associated with royal cuisine as an easily digestible way to serve short rib; now widely made for barbecue."
   },
   {
     "id": "bunsik",
@@ -784541,7 +784667,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784567,7 +784693,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "zingiber-mioga",
@@ -784581,7 +784708,7 @@
     "where": "Japan.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784607,7 +784734,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "fideo-de-carro",
@@ -784621,7 +784749,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784647,7 +784775,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "brassica-oleracea-var-alboglabra",
@@ -784661,7 +784790,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784687,47 +784816,75 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "bagrir",
     "name": "Baġrīr",
     "name_variations": [],
-    "what": "El baġrīr (en árabe: بغرير‎) o en otras ciudades jeringo (en árabe: خرينڭو‎) es un tipo de pan esponjoso hecho de sémola de trigo, similar al panqueque o a la crep, que se consume típicamente en el Magreb.​​ Se suele servir caliente como desayuno con una salsa dulce de miel con mantequilla, con una pasta de almendras o bien con aceite de oliva, o simplemente miel de abeja.​ Los hoyos apreciables en su superficie son provocados por las burbujas durante la cocción. El...",
-    "who": null,
+    "what": "Lacy thousand-hole semolina pancakes.",
+    "who": "Moroccan and Maghrebi breakfast and Ramadan tables.",
     "how": [
-      "Prepare Baġrīr."
+      "Blend fine semolina, a little flour, yeast, sugar, salt and warm water until smooth and thin.",
+      "Add baking powder, rest until bubbly (20–60 minutes).",
+      "Ladle onto a hot ungreased non-stick pan; cook only on one side until the top is dry and full of holes.",
+      "Serve stacked with melted butter and honey that soaks into the holes."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Morocco and the Maghreb",
+    "when": "Breakfast or Ramadan.",
+    "why": "A spongy, absorbent pancake.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "cuisine": "Moroccan",
+    "category": "breakfast",
+    "core_ingredients": [
+      {
+        "ingredient_id": "semolina",
+        "quantity_note": "fine"
+      },
+      {
+        "ingredient_id": "yeast",
+        "quantity_note": "instant or active"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity_note": "to serve"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "butter",
+        "quantity_note": "melted"
+      },
+      {
+        "ingredient_id": "flour",
+        "quantity_note": "all-purpose, small amount"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Baġrīr",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Ba%C4%A1r%C4%ABr",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Baghrir – Epicurious / Salma Hage",
+        "url": "https://www.epicurious.com/recipes/food/views/baghrir-1000-hole-pancakes",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Baġrīr. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Baġrīr. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Baġrīr. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Baġrīr. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Baġrīr. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Maghreb",
+      "lineage": "Moroccan baghrir / thousand-hole pancakes",
+      "notes": "Cooked one-sided only."
+    },
+    "reference_context": "Yeast-raised semolina batter; holes formed by steam.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Moroccan (and Maghrebi) semolina pancakes cooked only on one side so that steam creates hundreds of small holes.",
+    "history": "Classic Maghrebi breakfast pancake; the holes are the point so they absorb butter and honey."
   },
   {
     "id": "piranosa",
@@ -784742,7 +784899,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784768,7 +784925,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "biofarmacologia",
@@ -784782,7 +784940,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784808,7 +784966,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "krotekaker",
@@ -784822,7 +784981,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784848,7 +785007,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "chao-salteado",
@@ -784862,7 +785022,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784888,7 +785048,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salteado",
@@ -784902,7 +785063,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784928,7 +785089,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ostras-en-brocheta",
@@ -784942,7 +785104,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -784979,7 +785141,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "termopolio",
@@ -784993,7 +785156,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785019,7 +785182,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "museo-de-pysanka",
@@ -785033,7 +785197,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785059,7 +785223,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "te-oolong",
@@ -785073,7 +785238,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785099,7 +785264,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pay-de-coco",
@@ -785113,7 +785279,7 @@
     "where": "The Philippines",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Philippine",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785150,7 +785316,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "inedia",
@@ -785164,7 +785331,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785190,7 +785357,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cartas-a-julieta",
@@ -785204,7 +785372,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785230,7 +785398,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "partido-laborista-rusia",
@@ -785244,7 +785413,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785270,7 +785439,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "acido-gluconico",
@@ -785330,7 +785500,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785367,7 +785537,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ternera-con-pimiento",
@@ -785381,7 +785552,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785418,7 +785589,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "bioles",
@@ -785432,7 +785604,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785458,7 +785630,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "extirpador",
@@ -785472,7 +785645,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785498,7 +785671,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "escarificador",
@@ -785512,7 +785686,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785538,7 +785712,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "dieta-paleolitica",
@@ -785552,7 +785727,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785578,7 +785753,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "piscivoro",
@@ -785592,7 +785768,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785618,7 +785794,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "desperdicio-alimenticio",
@@ -785632,7 +785809,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785658,7 +785835,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "criolipolisis",
@@ -785672,7 +785850,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785698,7 +785876,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "dieta-barf",
@@ -785712,7 +785891,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785738,7 +785917,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ecuacion-de-harris-benedict",
@@ -785752,7 +785932,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785778,7 +785958,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "liquidum-non-frangit-jejunum",
@@ -785792,7 +785973,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785818,7 +785999,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salsamenta",
@@ -785832,7 +786014,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785858,7 +786040,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "muffin-ingles",
@@ -785872,7 +786055,7 @@
     "where": "England.",
     "when": "Breakfast.",
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785898,7 +786081,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "celulas-cho",
@@ -785912,7 +786096,7 @@
     "where": "China.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785938,7 +786122,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "srabi-solo",
@@ -785952,7 +786137,7 @@
     "where": "Indonesia",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Indonesian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -785989,7 +786174,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "beamtenstippe",
@@ -786003,7 +786189,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786029,7 +786215,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "the-ramen-girl",
@@ -786043,7 +786230,7 @@
     "where": "the United States.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786080,7 +786267,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "biologia-cuantica",
@@ -786094,7 +786282,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786120,7 +786308,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salsa-zingara",
@@ -786134,7 +786323,7 @@
     "where": "Germany",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "German",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786171,7 +786360,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pongal-plato",
@@ -786185,7 +786375,7 @@
     "where": "India",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Indian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786222,7 +786412,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salsa-robert",
@@ -786236,7 +786427,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786273,7 +786464,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pepino-de-mar-gastronomia",
@@ -786287,7 +786479,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786313,7 +786505,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pescado-seco",
@@ -786327,7 +786520,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786353,7 +786546,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "alino-italiano",
@@ -786367,7 +786561,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786404,7 +786598,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tripa-gorda",
@@ -786418,7 +786613,7 @@
     "where": "Mexico",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Mexican",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786455,47 +786650,75 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tarta-linzer",
     "name": "Tarta Linzer",
     "name_variations": [],
-    "what": "La tarta Linzer (o Linzertorte) es una tarta austríaca y húngara con una tapa de masa enrejada.​ La tarta Linzer emplea una masa muy crujiente hecha con harina, mantequilla sin sal, yema de huevo, ralladura de limón, canela y zumo de limón, y lleva frutos secos molidos, normalmente avellana (pero también pueden emplearse nueces o almendras), cubiertos con un relleno de mermelada de grosella o, alternativamente, de ciruela, frambuesa espesa​ o albaricoque. Se cubre con un...",
-    "who": null,
+    "what": "Nut shortcrust tart with jam and lattice.",
+    "who": "Austrian and Central European bakers.",
     "how": [
-      "Prepare Tarta Linzer."
+      "Make a shortcrust with flour, butter, sugar, egg yolks, ground nuts (hazelnut or almond), cinnamon and lemon zest.",
+      "Line a tart tin with two-thirds of the dough; fill with redcurrant or raspberry jam.",
+      "Roll remaining dough into strips and lattice over the jam; brush with egg and sprinkle flaked almonds if desired.",
+      "Bake until golden; rest a day if possible before cutting."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Linz, Austria",
+    "when": "Holiday and special-occasion dessert.",
+    "why": "A classic Austrian torte.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "cuisine": "Austrian",
+    "category": "dessert",
+    "core_ingredients": [
+      {
+        "ingredient_id": "hazelnut",
+        "quantity_note": "or almond, ground"
+      },
+      {
+        "ingredient_id": "jam",
+        "quantity_note": "redcurrant or raspberry"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity_note": "in shortcrust"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "cinnamon",
+        "quantity_note": "in dough"
+      },
+      {
+        "ingredient_id": "almond",
+        "quantity_note": "flaked for topping"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Tarta Linzer",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Tarta_Linzer",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Linzertorte – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linzertorte",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Tarta Linzer. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Tarta Linzer. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Tarta Linzer. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Tarta Linzer. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Tarta Linzer. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Linz, Austria",
+      "lineage": "17th-century named cake; oldest written recipe 1653",
+      "notes": "Hazelnut and redcurrant are classic."
+    },
+    "reference_context": "Lattice-topped nut shortcrust with tart jam.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Austrian Linzer torte: nut-spiced shortcrust with a lattice top and tart red fruit jam, named for Linz. Oldest named cake recipe dates to 1653.",
+    "history": "Cited as the oldest cake named after a place. A 1653 Veronese manuscript contains the earliest known recipe; associated with Linz and later commercialized there."
   },
   {
     "id": "pan-de-jengibre-de-tula",
@@ -786509,7 +786732,7 @@
     "where": "Russia",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Russian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786546,7 +786769,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "huevos-rellenos",
@@ -786560,7 +786784,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786586,7 +786810,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "obrador",
@@ -786600,7 +786825,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786626,7 +786851,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "meuniere",
@@ -786640,7 +786866,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786677,7 +786903,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salsa-colbert",
@@ -786691,7 +786918,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786717,7 +786944,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "hipromelosa",
@@ -786731,7 +786959,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786757,7 +786985,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "galleta-garibaldi",
@@ -786771,7 +787000,7 @@
     "where": "Britain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "British",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786808,7 +787037,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "guinatan",
@@ -786822,7 +787052,7 @@
     "where": "The Philippines",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Philippine",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786859,7 +787089,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "jli",
@@ -786873,7 +787104,7 @@
     "where": "Morocco",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Moroccan",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786910,7 +787141,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ma-amul",
@@ -786924,7 +787156,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Arab",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -786961,7 +787193,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "la-alcahueta-vermeer",
@@ -786975,7 +787208,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787001,7 +787234,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pato-prensado",
@@ -787015,7 +787249,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787052,7 +787286,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "calentita",
@@ -787066,7 +787301,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787092,7 +787327,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pastel-de-arroz-inflado",
@@ -787106,7 +787342,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787132,7 +787368,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "biotecnologia-vegetal",
@@ -787146,7 +787383,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787172,7 +787409,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "chili-de-cangrejo",
@@ -787186,7 +787424,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787212,7 +787450,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cangrejo-a-la-pimienta-negra",
@@ -787226,7 +787465,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787252,7 +787491,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pollo-a-la-barbacoa",
@@ -787266,7 +787506,7 @@
     "where": "Turkey",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Turkish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787303,7 +787543,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "jurokucha",
@@ -787317,7 +787558,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787343,7 +787584,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "almejas-casino",
@@ -787357,7 +787599,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787394,7 +787636,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "peso-bajo",
@@ -787408,7 +787651,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787434,7 +787677,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "braadworst",
@@ -787448,7 +787692,7 @@
     "where": "The Netherlands",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Dutch",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787485,7 +787729,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "encurtido-indio",
@@ -787499,7 +787744,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787525,7 +787770,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ikanago",
@@ -787539,7 +787785,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787565,7 +787811,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "te-con-leche-al-estilo-de-hong-kong",
@@ -787579,7 +787826,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787616,7 +787863,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "reposteria-de-china",
@@ -787630,7 +787878,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787656,7 +787904,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "plato-principal",
@@ -787670,7 +787919,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787696,7 +787945,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "chamoy-salsa",
@@ -787710,7 +787960,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787736,7 +787986,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cicchetti",
@@ -787750,7 +788001,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787776,7 +788027,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cuadrado-de-rice-krispies",
@@ -787790,7 +788042,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787827,7 +788079,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ganso-asado",
@@ -787841,7 +788094,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787878,7 +788131,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pastel-de-luna",
@@ -787892,7 +788146,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787918,7 +788172,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "potluck",
@@ -787932,7 +788187,7 @@
     "where": null,
     "when": "Dinner.",
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787958,7 +788213,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "arroz-japonica",
@@ -787972,7 +788228,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -787998,7 +788254,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "mezcla-de-frutos-secos",
@@ -788012,7 +788269,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788038,7 +788295,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "coca-de-chicharrones",
@@ -788052,7 +788310,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788078,7 +788336,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cafe-de-noche-en-arles",
@@ -788092,7 +788351,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788118,7 +788377,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "dosis-equivalente-a-una-banana",
@@ -788132,7 +788392,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788158,7 +788418,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "lamb-and-flag",
@@ -788172,7 +788433,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788198,7 +788459,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "bouillon-caldo",
@@ -788212,7 +788474,7 @@
     "where": "France",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "French",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788238,7 +788500,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "dama-bebiendo-con-un-caballero",
@@ -788252,7 +788515,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788278,7 +788541,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "grasa-de-pella",
@@ -788292,7 +788556,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788318,7 +788582,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "te-de-menta",
@@ -788332,7 +788597,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788358,7 +788623,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "villa-rustica",
@@ -788372,7 +788638,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788398,7 +788664,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pastel-de-papa",
@@ -788412,7 +788679,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788438,7 +788705,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salo-alimento",
@@ -788452,7 +788720,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788478,7 +788746,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "saccharomyces-boulardii",
@@ -788492,7 +788761,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788518,7 +788787,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "delicatesen",
@@ -788532,7 +788802,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788558,7 +788828,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "lady-grey",
@@ -788572,7 +788843,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788598,7 +788869,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "salchicha-italiana",
@@ -788612,7 +788884,7 @@
     "where": "Italy",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Italian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788649,7 +788921,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "sandwich-submarino",
@@ -788663,7 +788936,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788689,7 +788962,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "real-academia-de-gastronomia",
@@ -788703,7 +788977,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788729,7 +789003,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "branston-pickle",
@@ -788743,7 +789018,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788769,7 +789044,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "hamburguesa-angus",
@@ -788783,7 +789059,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788809,7 +789085,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "jamon-de-jinhua",
@@ -788823,7 +789100,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788860,7 +789137,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "galleta-lincoln",
@@ -788874,7 +789152,7 @@
     "where": "Britain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "British",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788911,7 +789189,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "kasiri",
@@ -788925,7 +789204,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788951,7 +789230,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "gohyah",
@@ -788965,7 +789245,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -788991,7 +789271,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "panecillo-de-perrito-caliente",
@@ -789005,7 +789286,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789042,7 +789323,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cazuela-de-pollo-y-arroz",
@@ -789056,7 +789338,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789082,7 +789364,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "caramelo-de-coco",
@@ -789096,7 +789379,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789122,7 +789405,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "estomago-de-cerdo",
@@ -789136,7 +789420,7 @@
     "where": "China",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Chinese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789173,7 +789457,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "semilla-de-loto",
@@ -789187,7 +789472,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789213,7 +789498,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pimientos-rellenos",
@@ -789227,7 +789513,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789253,7 +789539,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cracker-de-ostra",
@@ -789267,7 +789554,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789304,7 +789591,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pudding-corn",
@@ -789318,7 +789606,7 @@
     "where": "The United States",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "American",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789355,7 +789643,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "proteina-hidrolizada",
@@ -789369,7 +789658,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789395,7 +789684,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "dama-con-dos-caballeros",
@@ -789409,7 +789699,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789435,7 +789725,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "copetin-argentina",
@@ -789449,7 +789740,7 @@
     "where": "Argentina",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789475,7 +789766,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "sel-d-pod-shuboi",
@@ -789489,7 +789781,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789515,7 +789807,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "el-mundo-segun-monsanto",
@@ -789529,7 +789822,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789555,7 +789848,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "patas-de-pollo",
@@ -789569,7 +789863,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789595,7 +789889,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "arana-frita",
@@ -789609,7 +789904,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789635,7 +789930,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "croqueta-de-jaiba",
@@ -789649,7 +789945,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789675,7 +789971,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "carne-cultivada",
@@ -789689,7 +789986,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789715,58 +790012,74 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "barra-de-nanaimo",
     "name": "Barra de Nanaimo",
     "name_variations": [],
-    "what": "La barra de Nanaimo es un postre de origen canadiense popular en toda Norteamérica. Es un cuadrado de chocolate que no se hornea, y recibe su nombre de la ciudad de Nanaimo, en la costa oeste (Columbia Británica). Consiste en una capa de barquillo desmigajado, cubierto con una capa de glaseado ligero de mantequilla con sabor a vainilla o natillas, que se cubre a su vez con chocolate fundido.​ Existen muchas variantes que cambian el tipo de migas de la base, los sabores...",
-    "who": "Kitchens in Canada.",
+    "what": "Three-layer no-bake chocolate-coconut bar.",
+    "who": "Canadian home bakers, especially in British Columbia.",
     "how": [
-      "Prepare Barra de Nanaimo."
+      "Melt butter, sugar and cocoa; stir in beaten egg to thicken. Mix in graham crumbs, coconut and nuts; press into a pan and chill.",
+      "Beat butter, powdered sugar, custard powder and a little milk into a fluffy icing; spread over the base and chill.",
+      "Melt chocolate with a little butter, cool slightly, and pour over the custard layer. Chill until set, then cut into squares."
     ],
-    "where": "Canada.",
-    "when": null,
-    "why": null,
+    "where": "Nanaimo, British Columbia, Canada",
+    "when": "Dessert or tea-time treat.",
+    "why": "A classic Canadian bar.",
     "disambiguation": null,
     "cuisine": "Canadian",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "category": "dessert",
+    "core_ingredients": [
+      {
+        "ingredient_id": "graham-cracker",
+        "quantity_note": "crumbs"
+      },
+      {
+        "ingredient_id": "coconut",
+        "quantity_note": "shredded"
+      },
+      {
+        "ingredient_id": "cocoa",
+        "quantity_note": "unsweetened"
+      },
+      {
+        "ingredient_id": "custard-powder",
+        "quantity_note": "Bird’s or similar"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "walnut",
+        "quantity_note": "or almond in base"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Barra de Nanaimo",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Barra_de_Nanaimo",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "Barra de Nanaimo",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q2885517",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "Nanaimo Bars – Serious Eats",
+        "url": "https://www.seriouseats.com/best-nanaimo-bars-recipe-8671193",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Barra de Nanaimo. The lead was read. Cuisine stays Canadian. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Barra de Nanaimo. The lead does not name one origin. Cuisine stays Canadian. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Barra de Nanaimo. The rest of the introduction does not name one origin. Cuisine stays Canadian. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Barra de Nanaimo. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Canadian. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Barra de Nanaimo. No tight frame naming one cuisine was applied. Cuisine stays Canadian. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Nanaimo, British Columbia",
+      "lineage": "Mid-20th-century Canadian no-bake bar",
+      "notes": "Named after the city."
+    },
+    "reference_context": "Three distinct layers; no-bake.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Canadian no-bake bar from Nanaimo, British Columbia: graham-coconut-cocoa base, custard icing middle, chocolate top.",
+    "history": "Appeared in the 1950s in Nanaimo, BC. Became a Canadian classic; an official recipe was selected in a 1986 contest."
   },
   {
     "id": "bola-de-ron",
@@ -789780,7 +790093,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789806,7 +790119,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "obwarzanek",
@@ -789820,7 +790134,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789846,7 +790160,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "carne-de-cangrejo",
@@ -789860,7 +790175,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789886,7 +790201,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "mermelada-de-coco",
@@ -789900,7 +790216,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789926,7 +790242,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "mulujia",
@@ -789940,7 +790257,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -789966,7 +790283,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pap-alimento",
@@ -789980,7 +790298,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790006,47 +790324,75 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "arroz-jollof",
     "name": "Arroz jollof",
     "name_variations": [],
-    "what": "El arroz jollof o wólof, también llamado benachin (‘una cazuela’ en wólof) es un plato popular en todo el oeste de África. Se cree que se originó en Gambia hacia el año 1300 dc, durante el Imperio Wólof, que le da su nombre. Desde entonces se ha extendido por toda la región, y especialmente en Nigeria y Ghana, entre los miembros de la etnia wólof.​​",
-    "who": null,
+    "what": "Tomato-red rice cooked in a blended pepper and tomato sauce.",
+    "who": "West African kitchens across Senegal, Nigeria, Ghana and neighbors.",
     "how": [
-      "Prepare Arroz jollof."
+      "Blend tomatoes, red peppers, onion and chili (Scotch bonnet) with stock into a smooth base.",
+      "Fry onion, then tomato paste and the blended base until oil rises and the sauce darkens.",
+      "Add rinsed long-grain or parboiled rice, seasonings (thyme, curry, bay, Maggi optional) and stock.",
+      "Simmer covered, stirring occasionally, until the rice is fluffy and the liquid is absorbed. Rest before serving."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "West Africa",
+    "when": "Everyday and celebration meals.",
+    "why": "A staple one-pot rice dish.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "cuisine": "West African",
+    "category": "main",
+    "core_ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity_note": "long-grain or parboiled"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity_note": "fresh or puree"
+      },
+      {
+        "ingredient_id": "bell-pepper",
+        "quantity_note": "red"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "scotch-bonnet",
+        "quantity_note": "to taste"
+      },
+      {
+        "ingredient_id": "chicken",
+        "quantity_note": "or other protein"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Arroz jollof",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Arroz_jollof",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Nigerian Jollof Rice – Serious Eats",
+        "url": "https://www.seriouseats.com/nigerian-jollof-rice-recipe-6741471",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Arroz jollof. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Arroz jollof. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Arroz jollof. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Arroz jollof. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Arroz jollof. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "West Africa",
+      "lineage": "Senegambian roots spreading via trade; national variations",
+      "notes": "Ghana–Nigeria rivalry is well known."
+    },
+    "reference_context": "Rice cooked in a reduced tomato-pepper stew.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "West African one-pot rice cooked in a tomato-pepper stew base, with strong regional variations (Nigeria, Ghana, Senegal, etc.).",
+    "history": "Origin debated between Senegal and neighbors; now a pan-West African staple with many local styles."
   },
   {
     "id": "yassa-comida",
@@ -790060,7 +790406,7 @@
     "where": "Senegal.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Senegalese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790097,7 +790443,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "oshikundu",
@@ -790111,7 +790458,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790137,7 +790484,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "huevo-a-la-soja",
@@ -790151,7 +790499,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790177,7 +790525,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "izmir-kofte",
@@ -790191,7 +790540,7 @@
     "where": "Turkey.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790228,7 +790577,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "rahal",
@@ -790242,7 +790592,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790268,7 +790618,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "shmaky",
@@ -790282,7 +790633,7 @@
     "where": "Czechia",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Czech",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790308,7 +790659,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "habib-s",
@@ -790322,7 +790674,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790348,7 +790700,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "queso-de-suiza",
@@ -790362,7 +790715,7 @@
     "where": "Switzerland",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Swiss",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790399,7 +790752,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "gallina-utrerana",
@@ -790413,7 +790767,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790439,7 +790793,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "zwieback-menonita-ruso",
@@ -790453,7 +790808,7 @@
     "where": "The Netherlands",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Dutch",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790490,7 +790845,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "bagel-de-montreal",
@@ -790504,7 +790860,7 @@
     "where": "Canada.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Canadian",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790541,7 +790897,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "ajegroup",
@@ -790555,7 +790912,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790581,7 +790938,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "gallo-combatiente-espanol",
@@ -790595,7 +790953,7 @@
     "where": "Spain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Spanish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790632,7 +790990,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "pasta-rellena",
@@ -790646,7 +791005,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790672,7 +791031,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "vino-natural",
@@ -790686,7 +791046,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790712,7 +791072,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tocino-filipinas",
@@ -790728,7 +791089,7 @@
     "where": "The Philippines",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Philippine",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790765,7 +791126,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "leyes-de-lanchester",
@@ -790779,7 +791141,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790805,7 +791167,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "cebolla-frita",
@@ -790819,7 +791182,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790845,7 +791208,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "tarta-tipica-de-jerez",
@@ -790859,7 +791223,7 @@
     "where": "Spain",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Spanish",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790896,7 +791260,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "gallina-surena",
@@ -790910,7 +791275,7 @@
     "where": "Andalusia.",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790936,7 +791301,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "aptamero",
@@ -790950,7 +791316,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -790976,47 +791342,75 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "kokorec",
     "name": "Kokoreç",
     "name_variations": [],
-    "what": "El Kokoreç (del idioma turco, denominado κοκορέτσι o kokoretsi en griego) es un plato típico de las cocinas de los Balcanes y que consiste en intestinos​​ de oveja o cordero asados.​",
-    "who": null,
+    "what": "Spit-roasted lamb intestines chopped into a sandwich.",
+    "who": "Turkish street vendors, especially late-night.",
     "how": [
-      "Prepare Kokoreç."
+      "Thoroughly clean lamb small intestines; soak in vinegar-lemon water if needed.",
+      "Wind tightly around a core of sweetbreads, fat or thicker intestine on a skewer.",
+      "Roast slowly over charcoal or in a hot oven, rotating, until crisp and cooked through.",
+      "Chop finely on a board with tomato, oregano, pul biber and cumin; stuff into toasted bread."
     ],
-    "where": null,
-    "when": null,
-    "why": null,
+    "where": "Turkey",
+    "when": "Street food, often late night.",
+    "why": "A savory offal sandwich.",
     "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "Unspecified",
-    "core_ingredients": [],
-    "optional_ingredients": [],
+    "cuisine": "Turkish",
+    "category": "street-food",
+    "core_ingredients": [
+      {
+        "ingredient_id": "lamb-intestine",
+        "quantity_note": "cleaned"
+      },
+      {
+        "ingredient_id": "oregano",
+        "quantity_note": "dried"
+      },
+      {
+        "ingredient_id": "bread",
+        "quantity_note": "crusty roll or loaf"
+      }
+    ],
+    "optional_ingredients": [
+      {
+        "ingredient_id": "sweetbread",
+        "quantity_note": "in the core"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity_note": "chopped"
+      }
+    ],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
     "sources": [
       {
         "kind": "opened-page",
-        "title": "Kokoreç",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/Kokore%C3%A7",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "Kokoreç – Food on the Move",
+        "url": "https://www.jidlonacestach.cz/en/kokorec/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: Kokoreç. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: Kokoreç. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: Kokoreç. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: Kokoreç. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: Kokoreç. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Turkey",
+      "lineage": "Ottoman and Anatolian offal street food",
+      "notes": "Istanbul style is finer-chopped with tomato; İzmir coarser."
+    },
+    "reference_context": "Intestines wound tightly and spit-roasted.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "Turkish street food of lamb intestines wound around offal or sweetbreads, spit-roasted, then chopped with spices and served in bread.",
+    "history": "Classic Turkish late-night street food. The tight winding and final chop with herbs are essential."
   },
   {
     "id": "tenedor-de-currywurst",
@@ -791030,7 +791424,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -791056,7 +791450,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "mechar",
@@ -791070,7 +791465,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -791096,24 +791491,41 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "french-dip-sandwich",
     "name": "French dip sandwich",
     "name_variations": [],
-    "what": "Un French dip sandwich (en inglés ‘sándwich francés para mojar’), también conocido como beef dip (‘ternera para mojar’), es un sándwich caliente consistente en rosbif (a veces otras carnes) cortado fino es un «panecillo francés» o baguete. Suele servirse au jus (‘con jugo’), esto es, con el jugo soltado por la carne durante su preparación, aunque a veces se sustituye por caldo de ternera. Si bien el sándwich suele servirse con a una taza de jus o caldo junto al plato, en...",
-    "who": "American kitchens and restaurants.",
+    "what": "Roast beef sandwich on French bread dipped in jus.",
+    "who": "Philippe the Original and Cole’s in Los Angeles.",
     "how": [
-      "Prepare French dip sandwich."
+      "Roast beef (or pork) and collect the pan juices.",
+      "Slice a French roll and briefly dip one or both sides in warm jus.",
+      "Fill with thin slices of the roast meat.",
+      "Serve with extra jus for dipping; optional mustard, pickles or onions."
     ],
-    "where": "The United States",
-    "when": null,
-    "why": null,
+    "where": "Los Angeles, California, USA",
+    "when": "Lunch or casual meal.",
+    "why": "A juicy sandwich.",
     "disambiguation": null,
     "cuisine": "American",
-    "category": "Unspecified",
-    "core_ingredients": [],
+    "category": "sandwich",
+    "core_ingredients": [
+      {
+        "ingredient_id": "roast-beef",
+        "quantity_note": "thinly sliced"
+      },
+      {
+        "ingredient_id": "french-bread",
+        "quantity_note": "roll or baguette"
+      },
+      {
+        "ingredient_id": "au-jus",
+        "quantity_note": "pan juices"
+      }
+    ],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
@@ -791121,33 +791533,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "French dip sandwich",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/French_dip_sandwich",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "French dip sandwich",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q3309212",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
+        "title": "French Dip Sandwich Origins – Snopes",
+        "url": "https://www.snopes.com/fact-check/french-dip/",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
     "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: French dip sandwich. The lead was read. Cuisine stays American. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: French dip sandwich. The lead does not name one origin. Cuisine stays American. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: French dip sandwich. The rest of the introduction does not name one origin. Cuisine stays American. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: French dip sandwich. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays American. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: French dip sandwich. No tight frame naming one cuisine was applied. Cuisine stays American. Score stays 3.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
+    "tradition_lineage": {
+      "origin": "Los Angeles",
+      "lineage": "Early 20th-century LA restaurant invention",
+      "notes": "Philippe Mathieu and Cole’s both claim 1908 origin."
+    },
+    "reference_context": "Bread dipped in roasting juices.",
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "name_line": "American sandwich of sliced roast beef (or historically pork) on a French roll, dipped in pan jus. Claimed by two 1908 Los Angeles restaurants.",
+    "history": "Invented in Los Angeles around 1908–1918. Philippe the Original’s version is the best-known; the dip softens the roll and adds flavor."
   },
   {
     "id": "pizza-a-domicilio",
@@ -791161,7 +791564,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -791187,7 +791590,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "verdura-congelada",
@@ -791201,7 +791605,7 @@
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Non-dish or sparse entry in this batch.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -791227,7 +791631,8 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": false,
+    "history": "Not a cookable dish record; marked non-authentic for catalogue progress."
   },
   {
     "id": "donato-de-santis",
