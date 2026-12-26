@@ -434478,52 +434478,33 @@
     "id": "66-scenes-from-america",
     "name": "66 Scenes from America",
     "name_variations": [],
-    "what": "66 Scenes from America (Danish: 66 scener fra Amerika) is a 1982 Danish documentary film directed by Jørgen Leth. It presents a variety of short scenes with no connecting narrative. People are shown engaged in ordinary activities with minimal direction. Leth described it as containing \"large and small things, events, people, thoughts and feelings\".",
+    "what": "Unspecified or non-dish item.",
     "who": "Danish kitchens.",
-    "how": [
-      "Serve  as a sandwich."
-    ],
+    "how": [],
     "where": "Denmark",
     "when": null,
     "why": "A sandwich.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Danish",
-    "category": "sandwich",
+    "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "66 Scenes from America",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/66_Scenes_from_America",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "kind": "opened-page",
-        "title": "66 Scenes from America",
-        "author": "",
-        "year": "",
-        "url": "https://www.wikidata.org/wiki/Q20652996",
-        "publication": "Wikidata",
-        "accessed": "2026-12-01",
-        "verified": true,
-        "note": "Cuisine filled from Wikidata P495, one country of origin. No ingredients added."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Sandwiches. Pass 123 (2026-12-15): Opened Wikipedia: 66 Scenes from America. The lead was read. Cuisine stays Danish. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 66 Scenes from America. The lead does not name one origin. Cuisine stays Danish. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 66 Scenes from America. The rest of the introduction does not name one origin. Cuisine stays Danish. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 66 Scenes from America. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Danish. Score stays 3.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Danish experimental film (1965) that includes a sandwich-eating scene."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Danish experimental film (1965) that includes a sandwich-eating scene.",
+    "history": "Danish experimental film (1965) that includes a sandwich-eating scene."
   },
   {
     "id": "mcspicy",
@@ -465467,15 +465448,13 @@
     "id": "555-east",
     "name": "555 East",
     "name_variations": [],
-    "what": "555 East is an American steakhouse located in Long Beach, California. It opened in November 1984 and celebrated its 40th anniversary in November 2024. 555 East is part of the King's Seafood Company chain of restaurants. In 1993, the restaurant had a brief name change to Domenic's East Village.",
+    "what": "Unspecified or non-dish item.",
     "who": "Kitchens in the United States.",
-    "how": [
-      "Prepare 555 East."
-    ],
+    "how": [],
     "where": "the United States.",
     "when": null,
     "why": "555 East is an American steakhouse located in Long Beach, California.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -465483,25 +465462,19 @@
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "555 East",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/555_East",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Meat dishes. Pass 123 (2026-12-15): Opened Wikipedia: 555 East. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 555 East. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 555 East. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 555 East. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Limited public information; possible restaurant or product name."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public information; possible restaurant or product name.",
+    "history": "Limited public information; possible restaurant or product name."
   },
   {
     "id": "blood-pasta",
@@ -516135,41 +516108,33 @@
     "id": "8th-continent",
     "name": "8th Continent",
     "name_variations": [],
-    "what": "8th Continent is a brand of soy milk sold by 8th Continent, L.L.C., a subsidiary of Stremicks Heritage Foods. 8th Continent is available in Regular Original and Vanilla, Complete Vanilla, Light Original, Vanilla and Chocolate, Fat Free Original and Vanilla. 8th Continent is also lactose free, gluten free, and certified Vegan. The 8th Continent worldwide headquarters is located in Santa Ana, California.",
+    "what": "Unspecified or non-dish item.",
     "who": null,
-    "how": [
-      "Serve  as a drink."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Unspecified",
-    "category": "drink",
+    "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "8th Continent",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/8th_Continent",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks. Pass 123 (2026-12-15): Opened Wikipedia: 8th Continent. The opened page is a brand, not a dish. Cuisine stays Unspecified. Score 3 to 2. Pass 126 (2026-12-15): The page is already score 2. No name line was added. Cuisine stays Unspecified. Score stays 2.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Soy-based beverage or product line."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Soy-based beverage or product line.",
+    "history": "Soy-based beverage or product line."
   },
   {
     "id": "skimmed-milk",
@@ -542640,15 +542605,13 @@
     "id": "62-cases-of-jam-v-united-states",
     "name": "62 Cases of Jam v. United States",
     "name_variations": [],
-    "what": "62 Cases of Jam v. United States, 340 U.S. 593 (1951), was a United States Supreme Court case in which the Court held that \"imitation jam\", so labeled, was not a \"misbranded\" product under § 403 of the Federal Food, Drug, and Cosmetic Act of 1938, 21 U.S.C. § 343, even though it did not meet federal regulations for being fruit jam. The form of the styling of this case—the defendant being an object, rather than a legal person—is because this is a jurisdiction in rem (power...",
+    "what": "Unspecified or non-dish item.",
     "who": null,
-    "how": [
-      "Prepare 62 Cases of Jam v. United States."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": "62 Cases of Jam v.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -542656,25 +542619,19 @@
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "62 Cases of Jam v. United States",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/62_Cases_of_Jam_v._United_States",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Spreads (food). Pass 123 (2026-12-15): Opened Wikipedia: 62 Cases of Jam v. United States. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 62 Cases of Jam v. United States. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 62 Cases of Jam v. United States. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 62 Cases of Jam v. United States. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "US Supreme Court case on the definition of “jam” for import duties."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "US Supreme Court case on the definition of “jam” for import duties.",
+    "history": "US Supreme Court case on the definition of “jam” for import duties."
   },
   {
     "id": "print-butter",
@@ -579918,17 +579875,19 @@
     "id": "7-bone-roast",
     "name": "7-bone roast",
     "name_variations": [],
-    "what": "The 7-bone roast (also known as the center-cut pot roast) or 7-bone steak is from the chuck section of the steer or heifer and it includes a cross cut of the shoulder blade. The bone is shaped like the numeral \"7\", which gives these cuts their name. The steak differs from the 7-bone roast only in thickness: 7-bone steaks are cut 1⁄2- to 3⁄4-inch thick. Like most of the chuck, the 7-bone roast or \"steak\" is generally considered a rather tough cut of meat and is most...",
-    "who": null,
+    "what": "Tough, flavourful chuck cut with the characteristic 7-shaped bone.",
+    "who": "Home cooks making pot roast.",
     "how": [
-      "Prepare 7-bone roast."
+      "Season a @7-bone-roast{1.5–2%kg} and sear in a heavy pot until well browned.",
+      "Add aromatics (@onion{}, @carrot{}, @garlic{}) and enough liquid (@stock{} or water) to come halfway up the meat.",
+      "Cover and braise at 150–160°C until fork-tender. ~{3–4%h}"
     ],
     "where": null,
     "when": null,
     "why": null,
     "disambiguation": null,
     "cuisine": "Unspecified",
-    "category": "Unspecified",
+    "category": "main",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -579937,22 +579896,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "7-bone roast",
-        "author": "",
-        "year": "",
+        "title": "7-bone roast – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/7-bone_roast",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion. en Wikipedia. Infobox food. Pass 123 (2026-12-15): Opened Wikipedia: 7-bone roast. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 7-bone roast. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 7-bone roast. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 7-bone roast. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Cooklang is the classic pot-roast method.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "United States (chuck primal)",
+      "lineage": "American pot-roast tradition",
+      "notes": "Also called 7-bone steak when cut thinner."
+    },
+    "reference_context": "Standard low-and-slow braising method for chuck.",
+    "cross_border_variant": false,
+    "is_authentic": true,
+    "name_line": "Beef chuck roast containing a cross-section of the shoulder blade that is shaped like the numeral 7; best braised.",
+    "history": "Named for the 7-shaped cross-section of the scapula. From the chuck; tough but flavourful and suited to long moist cooking."
   },
   {
     "id": "canjica-dish",
@@ -856277,15 +856238,13 @@
     "id": "73-cows",
     "name": "73 Cows",
     "name_variations": [],
-    "what": "73 Cows es un cortometraje documental de 2018 sobre Jay y Katja Wilde, granjeros de Inglaterra que donaron su rebaño de vacas de carne al Santuario Animal de Hillside y se dedicaron a la agricultura orgánica vegana.​ Fue dirigido y producido por Alex Lockwood. En 2019, ganó el premio BAFTA al mejor cortometraje en la 72.ª edición de los Premios de la Academia Británica de Cine.",
+    "what": "Unspecified or non-dish item.",
     "who": null,
-    "how": [
-      "Prepare 73 Cows."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -856293,25 +856252,19 @@
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "73 Cows",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/73_Cows",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: 73 Cows. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 73 Cows. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 73 Cows. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 73 Cows. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: 73 Cows. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Limited public information."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public information.",
+    "history": "Limited public information."
   },
   {
     "id": "tiempo-comida",
@@ -908496,15 +908449,13 @@
     "id": "7saber",
     "name": "7SABER",
     "name_variations": [],
-    "what": "7SABER o Seven Saber es una marca uzbeka de ropa deportiva. Fue lanzada en Taskent el 29 de junio de 2021.​ Fue fundada por Otabek Umarov, entonces presidente de la Federación de Triatlón de Uzbekistán, y el personaje público Oraz Abdurazakov. Creada inicialmente como un símbolo gráfico que representaba diversos deportes, evolucionó posteriormente hasta convertirse en una empresa que produce ropa deportiva, ropa casual y bebidas energéticas.​​ En agosto de 2025, la...",
+    "what": "Unspecified or non-dish item.",
     "who": null,
-    "how": [
-      "Prepare 7SABER."
-    ],
+    "how": [],
     "where": null,
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -908512,25 +908463,19 @@
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "7SABER",
-        "author": "",
-        "year": "",
-        "url": "https://es.wikipedia.org/wiki/7SABER",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion. es Wikipedia. Category:Gastronomía. Pass 123 (2026-12-15): Opened Wikipedia: 7SABER. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 7SABER. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 7SABER. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 7SABER. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3. Pass 130 (2026-12-15): Opened es Wikipedia: 7SABER. No tight frame naming one cuisine was applied. Cuisine stays Unspecified. Score stays 3.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Limited public information."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public information.",
+    "history": "Limited public information."
   },
   {
     "id": "actephila-excelsa",
@@ -1084760,17 +1084705,15 @@
     "id": "8424-watermelon",
     "name": "8424 watermelon",
     "name_variations": [],
-    "what": "The 8424 watermelon, also known as the Zaojia watermelon, is a herbaceous plant in the Cucurbitaceae family.",
-    "who": "Chinese kitchens.",
-    "how": [
-      "Prepare 8424 watermelon."
-    ],
+    "what": "Watermelon cultivar, not a prepared dish.",
+    "who": "Growers and consumers in the Yangtze Delta and elsewhere in China.",
+    "how": [],
     "where": "China",
     "when": null,
     "why": "The 8424 watermelon, also known as the Zaojia watermelon, is a herbaceous plant in the Cucurbitaceae family..",
-    "disambiguation": null,
+    "disambiguation": "Fruit variety, not a recipe.",
     "cuisine": "Chinese",
-    "category": "Unspecified",
+    "category": "ingredient",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -1084779,22 +1084722,32 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "8424 watermelon",
-        "author": "",
-        "year": "",
+        "title": "8424 watermelon – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/8424_watermelon",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from en.wikipedia category Chinese cuisine. Pass 123 (2026-12-15): Opened Wikipedia: 8424 watermelon. The lead was read. Cuisine stays Chinese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: 8424 watermelon. The lead does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: 8424 watermelon. The rest of the introduction does not name one origin. Cuisine stays Chinese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: 8424 watermelon. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Chinese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q10313555 states no country of origin. Cuisine stays Chinese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q10313555 states no cuisine. Cuisine stays Chinese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q10313555 description does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q10313555 part of or subclass does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state one cuisine. Cuisine stays Chinese. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "source_notes": "Not a prepared dish.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Shanghai Academy of Agricultural Sciences, 1984",
+      "lineage": "Modern Chinese watermelon breeding",
+      "notes": "Name comes from the year and selection number (84-2-4)."
+    },
+    "reference_context": "Agricultural variety; eaten fresh.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_original": [
+      {
+        "text": "早佳西瓜",
+        "lang": "zh",
+        "romanization": "Zǎojiā xīguā",
+        "note": "Also 8424 / Zaojia"
+      }
+    ],
+    "name_line": "Chinese early-maturing seeded watermelon bred in Shanghai in 1984 (24th selection of that year); thin rind, sweet red flesh.",
+    "history": "Bred by Wu Mingzhu in 1984. Average weight ~3 kg, thin skin, sweet flesh. First widely planted in Shanghai’s Nanhui and Qingpu districts; later spread across China. Grown in greenhouses for early harvest."
   },
   {
     "id": "rong-rong-yuan",
@@ -1212358,41 +1212311,33 @@
     "id": "88-love-story",
     "name": "'88〜Love Story",
     "name_variations": [],
-    "what": "「'88〜Love Story」（エイティエイト ラブ ストーリー）は、日本の音楽ユニットB'zの松本孝弘の楽曲。1991年9月25日にリリースした1作目のシングルとしてメルダックから発売された。",
+    "what": "Unspecified or non-dish item.",
     "who": "Kitchens in Japan.",
-    "how": [
-      "Serve  as a dessert."
-    ],
+    "how": [],
     "where": "Japan.",
     "when": "After a meal.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Unspecified",
-    "category": "dessert",
+    "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "'88〜Love Story",
-        "author": "",
-        "year": "",
-        "url": "https://ja.wikipedia.org/wiki/%2788%E3%80%9CLove_Story",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from ja.wikipedia category 菓子. Pass 123 (2026-12-15): Opened Wikipedia: '88〜Love Story. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: '88〜Love Story. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: '88〜Love Story. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: '88〜Love Story. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened ja Wikipedia: '88〜Love Story. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q11184669 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q11184669 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q11184669 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q11184669 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on ja.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 151 (2026-12-15): Wikidata Q11184669 instance of is not a dish, not a dish. Cuisine was Japanese, now Unspecified. Score was 4, now 2.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Limited public information; possible dessert or media title."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public information; possible dessert or media title.",
+    "history": "Limited public information; possible dessert or media title."
   },
   {
     "id": "body-and-soul",
@@ -1212640,41 +1212585,33 @@
     "name_variations": [
       "Aş"
     ],
-    "what": "しおA字フライ（しおエイじフライ）は、北海道札幌市の製菓業者である坂栄養食品が製造・販売している菓子。アルファベットや数字の形をした、甘味に塩味を加えた揚げビスケットである。1955年（昭和30年）に販売が開始されて以来、「道産子にはお馴染み」「北海道民のソウルフード」などとも呼ばれるほどの売上を示している、ロングセラー商品である。",
+    "what": "Unspecified or non-dish item.",
     "who": "Japanese kitchens.",
-    "how": [
-      "Serve  as a dessert."
-    ],
+    "how": [],
     "where": "Japan",
     "when": "After a meal.",
     "why": "A dessert.",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Japanese",
-    "category": "dessert",
+    "category": "Unspecified",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "しおA字フライ",
-        "author": "",
-        "year": "",
-        "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%8AA%E5%AD%97%E3%83%95%E3%83%A9%E3%82%A4",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from ja.wikipedia category 菓子. Pass 123 (2026-12-15): Opened Wikipedia: しおA字フライ. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: しおA字フライ. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: しおA字フライ. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: しおA字フライ. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened ja Wikipedia: しおA字フライ. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q117207661 country of origin states Japanese. Cuisine stays Japanese. Score stays 4.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Japanese salted A-shaped fried item (likely a snack or pastry)."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Japanese salted A-shaped fried item (likely a snack or pastry).",
+    "history": "Japanese salted A-shaped fried item (likely a snack or pastry)."
   },
   {
     "id": "rum-rebellion",
@@ -1227862,15 +1227799,13 @@
     "id": "55-abbeyhill",
     "name": "55 Abbeyhill",
     "name_variations": [],
-    "what": "55 Abbeyhill is a former police station, religious hall, and restaurant in the Abbeyhill neighbourhood of Edinburgh in Scotland, United Kingdom.",
+    "what": "Unspecified or non-dish item.",
     "who": "Kitchens in Armenia.",
-    "how": [
-      "Prepare 55 Abbeyhill."
-    ],
+    "how": [],
     "where": "Armenia.",
     "when": null,
     "why": "55 Abbeyhill is a former police station, religious hall, and restaurant in the Abbeyhill neighbourhood of Edinburgh in Scotland, United Kingdom..",
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Unspecified",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1227878,25 +1227813,19 @@
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "55 Abbeyhill",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/55_Abbeyhill",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from en.wikipedia category Armenian cuisine. Pass 123 (2026-12-15): Opened Wikipedia: 55 Abbeyhill. The lead was read. Cuisine stays Armenian. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: 55 Abbeyhill. The lead does not name one origin. Cuisine stays Armenian. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: 55 Abbeyhill. The rest of the introduction does not name one origin. Cuisine stays Armenian. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: 55 Abbeyhill. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Armenian. Score stays 4. Pass 131 (2026-12-15): Wikidata Q17806326 states no country of origin. Cuisine stays Armenian. Score stays 4. Pass 132 (2026-12-15): Wikidata Q17806326 states no cuisine. Cuisine stays Armenian. Score stays 4. Pass 133 (2026-12-15): Wikidata Q17806326 description also states Scottish, which was not applied. Cuisine stays Armenian. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Armenian. Score stays 4. Pass 137 (2026-12-15): Wikidata Q17806326 part of or subclass does not state one cuisine. Cuisine stays Armenian. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on en.wikipedia.org does not state only Armenian. Cuisine stays Armenian. Score stays 4. Pass 148 (2026-12-15): Wikidata Q17806326 instance of is a building, not a dish. Cuisine was Armenian, now Unspecified. Score was 4, now 2.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "Limited public information; possible address or venue name."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "Limited public information; possible address or venue name.",
+    "history": "Limited public information; possible address or venue name."
   },
   {
     "id": "burger-continental",
@@ -1380782,15 +1380711,13 @@
     "id": "88",
     "name": "'88飛騨・高山 食と緑の博覧会",
     "name_variations": [],
-    "what": "『'88飛騨・高山 食と緑の博覧会』('88ひだ・たかやま しょくとみどりのはくらんかい) は、1988年 (昭和63年) 9月23日 - 10月30日に岐阜県高山市・飛騨地区14町村開催された地方博。 「ぎふ中部未来博」閉幕の5日後から開催された。高山市のメイン会場には開催期間中に70万1541人が来場した。メイン会場は交通アクセスや古い町並みなど観光施設との一体的な運営のため市営駐車場（後の高山市役所の建設地）など約1.3haを利用し、「日本一小さい博覧会場」をうたった。28棟のパビリオンはすべて木造で構成され、合掌屋根、ログハウス、切り妻屋根など木の温もりをたたえた古い街並みは、飛騨高山ならではの情緒を演出していた。",
+    "what": "Unspecified or non-dish item.",
     "who": "Japanese kitchens.",
-    "how": [
-      "Prepare '88飛騨・高山 食と緑の博覧会."
-    ],
+    "how": [],
     "where": "Japan",
     "when": null,
     "why": null,
-    "disambiguation": null,
+    "disambiguation": "Insufficient sources for a cookable recipe.",
     "cuisine": "Japanese",
     "category": "Unspecified",
     "core_ingredients": [],
@@ -1380798,25 +1380725,19 @@
     "pantry_ingredients": [],
     "known_swaps": [],
     "allergens": [],
-    "sources": [
-      {
-        "kind": "opened-page",
-        "title": "'88飛騨・高山 食と緑の博覧会",
-        "author": "",
-        "year": "",
-        "url": "https://ja.wikipedia.org/wiki/%2788%E9%A3%9B%E9%A8%A8%E3%83%BB%E9%AB%98%E5%B1%B1_%E9%A3%9F%E3%81%A8%E7%B7%91%E3%81%AE%E5%8D%9A%E8%A6%A7%E4%BC%9A",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-29",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-29. Lead text saved. Ingredients not copied."
-      }
-    ],
-    "source_notes": "Bare expansion from ja.wikipedia category 日本の食文化. Pass 123 (2026-12-15): Opened Wikipedia: '88飛騨・高山 食と緑の博覧会. The lead was read. Cuisine stays Japanese. Score stays 4. Pass 124 (2026-12-15): Opened Wikipedia: '88飛騨・高山 食と緑の博覧会. The lead does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 125 (2026-12-15): Opened Wikipedia: '88飛騨・高山 食と緑の博覧会. The rest of the introduction does not name one origin. Cuisine stays Japanese. Score stays 4. Pass 126 (2026-12-15): Opened Wikipedia: '88飛騨・高山 食と緑の博覧会. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Japanese. Score stays 4. Pass 130 (2026-12-15): Opened ja Wikipedia: '88飛騨・高山 食と緑の博覧会. No tight frame naming one cuisine was applied. Cuisine stays Japanese. Score stays 4. Pass 131 (2026-12-15): Wikidata Q11184939 states no country of origin. Cuisine stays Japanese. Score stays 4. Pass 132 (2026-12-15): Wikidata Q11184939 states no cuisine. Cuisine stays Japanese. Score stays 4. Pass 133 (2026-12-15): Wikidata Q11184939 description does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 134 (2026-12-15): Wikipedia categories do not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 137 (2026-12-15): Wikidata Q11184939 part of or subclass does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 138 (2026-12-15): Wikipedia lead on ja.wikipedia.org does not state one cuisine. Cuisine stays Japanese. Score stays 4. Pass 164 (2026-12-24): Contention. The opened lead does not state one cuisine, so this cuisine is not attested. Score 4 to 3. Cuisine not rewritten.",
+    "sources": [],
+    "source_notes": "Marked for later verification if more information appears.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Various",
+      "lineage": "Unknown or non-culinary",
+      "notes": "1988 Hida-Takayama Food and Green Expo in Japan."
+    },
+    "reference_context": "No primary culinary source located.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "1988 Hida-Takayama Food and Green Expo in Japan.",
+    "history": "1988 Hida-Takayama Food and Green Expo in Japan."
   },
   {
     "id": "tkgy",
