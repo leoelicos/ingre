@@ -109743,7 +109743,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banco-agricola-de-china",
+      "dish_name": "Banco Agrícola de China",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Agricultural bank of China; financial institution, not a dish",
+      "context_notes": "Bank. Not culinary.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (institution)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banco-agricola-de-venezuela",
@@ -109784,7 +109801,24 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banco-agricola-de-venezuela",
+      "dish_name": "Banco Agrícola de Venezuela",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Agricultural bank of Venezuela; financial institution, not a dish",
+      "context_notes": "Bank. Not culinary.",
+      "gate_0_pass": false,
+      "structural_tag": null,
+      "scores": {},
+      "caps_or_overrides_applied": "Gate 0 fail (institution)",
+      "final_score": null,
+      "classification": "EXCLUDED_NON_DISH"
+    },
+    "authenticity_classification": "EXCLUDED_NON_DISH",
+    "authenticity_final_score": null,
+    "authenticity_structural_tag": null,
+    "authenticity_gate_0_pass": false
   },
   {
     "id": "banco-de-alimentos",
