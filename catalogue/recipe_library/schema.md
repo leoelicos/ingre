@@ -31,23 +31,36 @@ Strongly vetted common-knowledge restaurant dishes, documented as a reference li
 - sources: Source[] — required. A recipe is not added without one.
 - source_notes: string — what the sources support, and where they disagree. This is not a source.
 - from_scratch_notes: string
-- authenticity_score: integer 1–5 — how well the dish is attested. See the rubric. This is not a source.
-- authenticity_basis: string — which evidence set the score. No method, quantity, or ingredient is copied here.
+- tradition_lineage: object — origin, lineage, optional notes. See Provenance.
+- reference_context: string — statement that the method matches a documented practice in the lineage.
+- cross_border_variant: boolean — true when multiple recognized forms exist.
+- is_authentic: boolean — true when lineage, primary source, and core technique all match. See Provenance.
 
-### Authenticity
+### Provenance and authenticity
 
-The score follows sources that were opened. It is not a rank of cuisines. A French book does not outrank a Vietnamese, Chinese, Mexican, or any other national source. Michelin is not a source. Escoffier authenticates French dishes only.
+Authenticity is not exclusive origin. A dish eaten in several countries is not inauthentic. Pho, tacos, bánh mì, and Hainanese chicken rice all have multiple recognized lineages. The record tracks lineage and source fidelity, not a single-country claim.
 
-| Score | Meaning |
-|---|---|
-| 5 | A source from the dish's own tradition was opened and names it. A culinary-school text of that country qualifies. So does the dish's own reference in its own language. |
-| 4 | An opened reference names the dish and a cuisine is stated, but not yet a source from that country itself. |
-| 3 | Its own page was opened, but no cuisine is stated. |
-| 2 | Named only on a list page, not in an article about the dish. |
-| 1 | Catalogue line only. A generated protein-on-a-dish line is a 1 even when the real dish is a 5. |
+#### Fields
 
-- restaurant_score: integer 1, or absent. 1 means a web search found a real restaurant menu that lists this dish. Absent means not searched yet. A 1 is not given because an old article used the word "restaurant." No new dish is added because a menu had it.
-- restaurant_basis: string — the restaurant, the place, and the menu page. No method or quantities copied.
+- tradition_lineage: object — required for finished records
+  - origin: string — where the practice began (e.g. "Hainan, China")
+  - lineage: string — the specific branch this record describes (e.g. "Singapore/Malaysia" or "Thailand")
+  - notes: string — optional, how the lineage relates to the origin
+
+- reference_context: string — required for finished records. A short statement that the ingredients, ratios, and core technique match a documented practice within the stated lineage.
+
+- cross_border_variant: boolean — true when the dish has multiple recognized national or regional forms.
+
+- is_authentic: boolean — true when all three are present:
+  1. has_lineage — tradition_lineage is filled
+  2. has_primary_source — at least one source is opened and is from the lineage (original language, heritage hawker, regional cookbook, or equivalent)
+  3. matches_core_technique — Cooklang follows that source’s governing method
+
+A Singaporean English-language recipe from a heritage hawker is an original-tradition source for the Singapore lineage. An English Wikipedia page alone is not.
+
+Popularity and established practice (national dish, everyday staple) are recorded in the narrative fields. They do not lower the authenticity judgment.
+
+The old 1–5 authenticity_score ladder is retired. Do not use it for new work.
 
 
 ### Source
