@@ -109103,8 +109103,37 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, or insufficient traditional recipe evidence in this slice."
+    "is_authentic": true,
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banane-plantain-frite",
+      "dish_name": "Banane plantain frite",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Fried plantain; everyday staple across West Africa, Caribbean, and Latin America",
+      "context_notes": "Canonical everyday food in multiple regions. High domestic and commercial reach.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 18,
+        "1B_omission_sensitivity": 12,
+        "1C_lived_reach_max": {
+          "commercial": 13,
+          "domestic_kinship": 15,
+          "applied_max": 15
+        },
+        "2A_repeat_table": 14,
+        "2B_pantry_realism": 15,
+        "3A_functional_fulfilment": 10,
+        "3B_framing_honesty": 10
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 94,
+      "classification": "CANONICAL_LIVED_TRADITION"
+    },
+    "authenticity_classification": "CANONICAL_LIVED_TRADITION",
+    "authenticity_final_score": 94,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "banane-taqua",
@@ -109145,7 +109174,36 @@
     "reference_context": null,
     "cross_border_variant": null,
     "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banane-taqua",
+      "dish_name": "Banane taqua",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Regional banana preparation; ambiguous local form",
+      "context_notes": "Low confidence on exact tradition.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 12,
+        "1B_omission_sensitivity": 6,
+        "1C_lived_reach_max": {
+          "commercial": 5,
+          "domestic_kinship": 9,
+          "applied_max": 9
+        },
+        "2A_repeat_table": 8,
+        "2B_pantry_realism": 12,
+        "3A_functional_fulfilment": 8,
+        "3B_framing_honesty": 8
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 63,
+      "classification": "INSTITUTIONAL_OR_MODULAR"
+    },
+    "authenticity_classification": "INSTITUTIONAL_OR_MODULAR",
+    "authenticity_final_score": 63,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "bananinha",
