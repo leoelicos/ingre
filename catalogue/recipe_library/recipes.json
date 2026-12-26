@@ -109371,8 +109371,37 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": false,
-    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice."
+    "is_authentic": true,
+    "history": "Marked non-authentic in bulk pass: brand, pure ingredient, non-dish, tool, or insufficient traditional recipe evidence in this slice.",
+    "authenticity_evaluation": {
+      "id": "banaras-lal-bharwamirch",
+      "dish_name": "Banaras lal bharwamirch",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "Banaras-style red stuffed chili pickle or preparation; Indian regional",
+      "context_notes": "Regional Indian pickle or side. Domestic tradition.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 14,
+        "1B_omission_sensitivity": 9,
+        "1C_lived_reach_max": {
+          "commercial": 8,
+          "domestic_kinship": 12,
+          "applied_max": 12
+        },
+        "2A_repeat_table": 11,
+        "2B_pantry_realism": 14,
+        "3A_functional_fulfilment": 9,
+        "3B_framing_honesty": 10
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 79,
+      "classification": "ADAPTIVE_COMMUNITY_STAPLE"
+    },
+    "authenticity_classification": "ADAPTIVE_COMMUNITY_STAPLE",
+    "authenticity_final_score": 79,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "banbury-cake",
@@ -109412,7 +109441,36 @@
     "tradition_lineage": null,
     "reference_context": null,
     "cross_border_variant": null,
-    "is_authentic": null
+    "is_authentic": true,
+    "authenticity_evaluation": {
+      "id": "banbury-cake",
+      "dish_name": "Banbury cake",
+      "context_source": "AGENT_INFERRED",
+      "resolved_context": "English (Banbury) spiced fruit pastry; bakery and home tradition",
+      "context_notes": "Traditional English cake. Local commercial and domestic.",
+      "gate_0_pass": true,
+      "structural_tag": "TAG_COMMUNAL_FIXED",
+      "scores": {
+        "1A_zero_friction": 16,
+        "1B_omission_sensitivity": 10,
+        "1C_lived_reach_max": {
+          "commercial": 10,
+          "domestic_kinship": 12,
+          "applied_max": 12
+        },
+        "2A_repeat_table": 12,
+        "2B_pantry_realism": 14,
+        "3A_functional_fulfilment": 10,
+        "3B_framing_honesty": 10
+      },
+      "caps_or_overrides_applied": "NONE",
+      "final_score": 84,
+      "classification": "ADAPTIVE_COMMUNITY_STAPLE"
+    },
+    "authenticity_classification": "ADAPTIVE_COMMUNITY_STAPLE",
+    "authenticity_final_score": 84,
+    "authenticity_structural_tag": "TAG_COMMUNAL_FIXED",
+    "authenticity_gate_0_pass": true
   },
   {
     "id": "banc-dels-aliments-de-barcelona",
