@@ -415249,17 +415249,15 @@
     "id": "2007-vietnam-food-scare",
     "name": "2007 Vietnam food scare",
     "name_variations": [],
-    "what": "The 2007 Vietnam food scare was a series of food scandal which exposed contaminated food. Among the issues were formaldehyde in noodles of the national dish, phở, banned pesticides in vegetables and fruit, and cancer-causing chemicals in soy sauce.",
-    "who": "Vietnamese kitchens.",
-    "how": [
-      "Serve  as a soup."
-    ],
+    "what": "Food-safety crisis, not a dish.",
+    "who": "Vietnamese consumers; affected national dishes such as phở.",
+    "how": [],
     "where": "Vietnam",
     "when": "A national dish.",
     "why": "A soup.",
-    "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "soup",
+    "disambiguation": "Food-safety scandal, not a recipe.",
+    "cuisine": "Vietnamese",
+    "category": "historical incident",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -415268,22 +415266,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "2007 Vietnam food scare",
-        "author": "",
-        "year": "",
+        "title": "2007 Vietnam food scare – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2007_Vietnam_food_scare",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Toxic soy sauce, chemical veggies – SMH",
+        "url": "https://www.smh.com.au/world/toxic-soy-sauce-chemical-veggies--food-scares-hit-vietnam-20070912-yib.html",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Soups. Pass 123 (2026-12-15): Opened Wikipedia: 2007 Vietnam food scare. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 2007 Vietnam food scare. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 2007 Vietnam food scare. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 2007 Vietnam food scare. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Not a recipe. Contamination incident only.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "Vietnam, 2007",
+      "lineage": "Southeast Asian food-safety incidents",
+      "notes": "Multiple concurrent problems: formaldehyde in phở, pesticides, soy-sauce contaminants."
+    },
+    "reference_context": "Documented public-health event; no legitimate preparation method.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "2007 series of food-contamination scandals in Vietnam including formaldehyde in phở noodles, banned pesticides on produce, and high 3-MCPD in soy sauce.",
+    "history": "In 2007 Vietnamese authorities and media reported formaldehyde in phở noodles, banned pesticides (including methamidophos) on vegetables and fruit, and elevated 3-MCPD (a possible carcinogen) in soy sauce. Led to consumer boycotts and criticism of fragmented food-safety oversight. Annual food-poisoning cases were already in the hundreds."
   },
   {
     "id": "prezganka",
@@ -423152,17 +423159,15 @@
     "id": "2008-passover-margarine-shortage",
     "name": "2008 Passover margarine shortage",
     "name_variations": [],
-    "what": "During the 2008 Passover season, margarine that is kosher-for-Passover was in short supply in the United States due to several issues, leading to a scramble among kosher consumers to obtain the staple, as it features prominently in many Passover recipes.",
-    "who": null,
-    "how": [
-      "Serve  as bread."
-    ],
+    "what": "Supply shortage of a kosher ingredient, not a dish.",
+    "who": "Ashkenazi Jewish consumers preparing Passover recipes in the United States.",
+    "how": [],
     "where": null,
     "when": null,
     "why": "A bread.",
-    "disambiguation": null,
+    "disambiguation": "Ingredient-supply crisis, not a recipe.",
     "cuisine": "Unspecified",
-    "category": "bread",
+    "category": "historical incident",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -423171,22 +423176,24 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "2008 Passover margarine shortage",
-        "author": "",
-        "year": "",
+        "title": "2008 Passover margarine shortage – Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2008_Passover_margarine_shortage",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Breads. Pass 123 (2026-12-15): Opened Wikipedia: 2008 Passover margarine shortage. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 2008 Passover margarine shortage. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 2008 Passover margarine shortage. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 2008 Passover margarine shortage. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Not a recipe. Supply incident only.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "United States, 2008",
+      "lineage": "Ashkenazi Passover foodways (kitniyot rules)",
+      "notes": "Cottonseed oil used because corn and soy oils are kitniyot and forbidden for many Ashkenazim on Passover."
+    },
+    "reference_context": "Documented market shortage; affected baking and cooking that relied on Passover margarine.",
+    "cross_border_variant": false,
+    "is_authentic": false,
+    "name_line": "2008 US shortage of kosher-for-Passover margarine caused by cottonseed-oil supply constraints and discontinued production.",
+    "history": "Cottonseed-oil supplies tightened as US farmers shifted acreage to corn for ethanol. Several manufacturers reduced or discontinued Passover stick margarine. Stores rationed remaining stock; Haolam and others partially filled the gap with alternative formats. Highlighted the dependence of Ashkenazi Passover baking on a narrow set of permitted fats."
   },
   {
     "id": "challah-cover",
@@ -519619,17 +519626,15 @@
     "id": "2008-chinese-milk-scandal",
     "name": "2008 Chinese milk scandal",
     "name_variations": [],
-    "what": "The 2008 Chinese milk scandal was a significant food safety incident in China. The scandal involved Sanlu Group's milk and infant formula along with other food materials and components being adulterated with the chemical melamine, which resulted in kidney stones and other kidney damage in infants. The chemical was used to increase the nitrogen content of diluted milk, giving it the appearance of higher protein content in order to pass quality control testing. 300,000...",
-    "who": "Kitchens in China.",
-    "how": [
-      "Serve  as a drink."
-    ],
+    "what": "Food-adulteration scandal, not a dish.",
+    "who": "Chinese infants and young children; dairy companies including Sanlu.",
+    "how": [],
     "where": "China.",
     "when": null,
     "why": "A drink.",
-    "disambiguation": null,
-    "cuisine": "Unspecified",
-    "category": "drink",
+    "disambiguation": "Food-safety scandal, not a recipe.",
+    "cuisine": "Chinese",
+    "category": "historical incident",
     "core_ingredients": [],
     "optional_ingredients": [],
     "pantry_ingredients": [],
@@ -519638,22 +519643,31 @@
     "sources": [
       {
         "kind": "opened-page",
-        "title": "2008 Chinese milk scandal",
-        "author": "",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/2008_Chinese_milk_scandal",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-25",
-        "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
+        "title": "The Melamine Incident – PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2799451/",
+        "accessed": "2026-12-26",
+        "verified": true
+      },
+      {
+        "kind": "opened-page",
+        "title": "Chinese Probe Unmasks High-Tech Adulteration – Science",
+        "url": "https://www.science.org/doi/10.1126/science.322.5906.1310",
+        "accessed": "2026-12-26",
+        "verified": true
       }
     ],
-    "source_notes": "Bare expansion from Wikipedia category Category:Non-alcoholic drinks. Pass 123 (2026-12-15): Opened Wikipedia: 2008 Chinese milk scandal. The lead was read. Cuisine stays Unspecified. Score stays 3. Pass 124 (2026-12-15): Opened Wikipedia: 2008 Chinese milk scandal. The lead does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 125 (2026-12-15): Opened Wikipedia: 2008 Chinese milk scandal. The rest of the introduction does not name one origin. Cuisine stays Unspecified. Score stays 3. Pass 126 (2026-12-15): Opened Wikipedia: 2008 Chinese milk scandal. The introduction does not state a name, or the naming words were not a single fact about this dish. No name line. Cuisine stays Unspecified. Score stays 3.",
+    "source_notes": "Not a recipe. Criminal adulteration only.",
     "from_scratch_notes": "",
-    "tradition_lineage": null,
-    "reference_context": null,
-    "cross_border_variant": null,
-    "is_authentic": null
+    "tradition_lineage": {
+      "origin": "China (milk-collection stations), 2008",
+      "lineage": "Chinese food-adulteration history",
+      "notes": "Melamine added to diluted milk to inflate apparent protein content; also linked to earlier pet-food deaths."
+    },
+    "reference_context": "Documented industrial adulteration; no legitimate culinary method.",
+    "cross_border_variant": true,
+    "is_authentic": false,
+    "name_line": "2008 melamine adulteration of Chinese infant formula and milk products that sickened ~300,000 infants and caused at least six deaths.",
+    "history": "Milk-collection stations diluted raw milk with water and added melamine so that crude-protein tests would pass. Contaminated infant formula (especially Sanlu) caused kidney stones and other urinary-tract damage in hundreds of thousands of infants. At least six deaths. Products recalled worldwide. Led to major reforms in Chinese dairy oversight."
   },
   {
     "id": "bouvrage",
