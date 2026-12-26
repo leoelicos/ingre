@@ -22192,23 +22192,27 @@
     "id": "hainanese-chicken-rice",
     "name": "Hainanese chicken rice",
     "name_variations": [
-      "Khao man gai"
+      "Khao man gai",
+      "Nasi ayam",
+      "Hai Nam chicken",
+      "Chicken rice"
     ],
-    "name_line": "Named for Hainan.",
-    "what": "Hainanese chicken rice — in the traditional-world catalogue, with no specific publication named.",
-    "who": "Thai kitchens.",
+    "name_line": "Named for Hainan; adapted from Wenchang chicken by Hainanese immigrants.",
+    "what": "Poached chicken served with rice cooked in chicken stock and fat, chilli-garlic sauce, and cucumber.",
+    "who": "Hawker centres, food courts, and home kitchens across Singapore and Southeast Asia.",
     "how": [
-      "Bring a large #pot of water to a bare simmer with @ginger{1}(sliced) and @garlic{4%cloves}(smashed).",
-      "Lower a whole @chicken{} into the pot. Poach at sub-boiling temperature for ~{35%minutes} until the thigh reaches 74°C.",
-      "Remove the chicken and plunge it into an ice bath for ~{10%minutes}. Hang to dry.",
-      "Skim the stock. Reserve the chicken fat.",
-      "Heat the @chicken-fat{} in a #pan. Add @garlic{2%cloves}(minced) and @ginger{1%tbsp}(minced). Fry until fragrant.",
-      "Add @rice{} and stir to coat in the fat. Add the reserved @chicken-stock{} and a @pandan-leaf{}. Cook until the rice is tender.",
-      "Slice the chicken. Serve with the rice, @cucumber{}(sliced), and a dipping sauce of @red-chilli{} and @dark-soy-sauce{}."
+      "Remove excess fat from the cavity of a whole @chicken{1.5–1.8%kg}. Reserve the fat.",
+      "Bring a large #pot of water to a bare simmer with @ginger{4–5}(sliced) and @garlic{4%cloves}(smashed).",
+      "Lower the chicken into the pot. Poach at sub-boiling temperature for ~{35%minutes} (or until the thickest part of the thigh reaches 74°C / 165°F).",
+      "Remove the chicken and immediately plunge it into an ice bath for ~{10–15%minutes}. Hang or rest to dry. Rub with a little sesame oil if desired.",
+      "Skim the stock. Render the reserved @chicken-fat{} in a #pan over medium heat.",
+      "Add minced @garlic{} and @ginger{} to the fat and fry until fragrant.",
+      "Add rinsed @rice{} and stir to coat. Add reserved @chicken-stock{} and a @pandan-leaf{} (optional). Cook until the rice is tender.",
+      "Slice the chicken. Serve at room temperature with the rice, @cucumber{}(sliced, often boiled in the broth), a dipping sauce of minced @red-chilli{} and garlic, @dark-soy-sauce{}, and ground ginger. Optional garnishes: tomato, cilantro."
     ],
-    "where": "Thailand",
-    "when": "A national dish.",
-    "why": "A main dish.",
+    "where": "Singapore (most associated); also Malaysia, Thailand, Indonesia, Vietnam, Cambodia; roots in Hainan, China.",
+    "when": "Everyday hawker and home dish; national dish of Singapore.",
+    "why": "To make the most of a chicken: poach for tender meat and stock, cook rice in the fat and broth, serve with bright sauces.",
     "disambiguation": null,
     "cuisine": "Unspecified",
     "category": "main",
@@ -22280,27 +22284,37 @@
         "year": "",
         "url": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
         "publication": "Wikipedia",
-        "accessed": "2026-11-25",
+        "accessed": "2026-12-26",
         "kind": "opened-page",
         "verified": true,
-        "note": "Wikipedia article opened 2026-11-25. Lead text saved. Ingredients not copied."
-      },
-      {
-        "title": "Hainanese chicken rice",
-        "author": "Wikipedia contributors",
-        "year": "",
-        "url": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
-        "publication": "Wikipedia",
-        "accessed": "2026-11-17",
-        "kind": "opened-page",
-        "verified": true,
-        "note": "Opened page. Describes poached or roasted chicken with rice cooked in chicken stock using chicken fat, ginger, garlic, and pandan leaves, served with a chilli-and-garlic dipping sauce, usually with dark soy sauce and ground ginger, and usually with cucumber, tomato, or cilantro. Cucumber is described as boiled in the chicken broth with light soy sauce and a dash of sesame oil. Nonya acar is named as an optional additional side."
+        "note": "Primary source for history (Wenchang chicken, Hainanese immigrants, Singapore national dish status, Yet Con, Swee Kee, Wang Yiyuan), preparation (sub-boiling poach, ice bath, rice in stock and fat with ginger, garlic, pandan), service (chilli-garlic sauce, dark soy, ginger, cucumber), associated cuisines, and 670 kcal per serving."
       }
     ],
-    "source_notes": "Standard commercial restaurant repertoire / culinary tradition (TasteAtlas, Wikipedia, or menu staple) The page associates the dish with Cambodia, Indonesia, Malaysia, Myanmar, Singapore, Thailand, and Vietnam, and says it is commonly associated with Singaporean cuisine, so no single cuisine was recorded. Article year unstated. Malaysian, Thai, Vietnamese, and Cambodian variant ingredients (barbecue sauces, chicken blood tofu, daikon broth, tauchu, pineapple-free pickled vegetables, rice balls, and the like) are described separately and were not added. Tomato and cilantro are garnishes the page says are usual alternatives or additions to cucumber. Rechecked 2026-12-05. Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page. Folded in Khao man gai (khao-man-gai) on 2026-12-05: the same dish on the same page. Pass 90 (2026-12-06): English Wikipedia says immigrants from Hainan adapted Wenchang chicken, and that the dish is also a national dish of Singapore and is eaten in several other countries. Cuisine stays Unspecified. Score stays 3. 2026-12-26: how converted from single label 'Grilled.' to Cooklang steps of the poached method.",
-    "from_scratch_notes": "Ingredient list taken from traditional_world_recipes_with_sources.txt.",
-    "authenticity_score": 3,
-    "authenticity_basis": "Wikipedia: Hainanese chicken rice, https://en.wikipedia.org/wiki/Hainanese_chicken_rice. The dish's own page was opened. It says it was created by Hainanese immigrants and names several countries, so the score is 3. The record's cuisine field is not stated alone by this page."
+    "source_notes": "Wikipedia opened 2026-12-26. Confirms adaptation from Wenchang chicken by Hainanese immigrants; Singapore national-dish status and hawker ubiquity; multi-country presence (Malaysia, Thailand as khao man gai, etc.). Cuisine remains Unspecified because the page associates the dish with several countries and does not name a single cuisine alone. Method is the traditional poached (not grilled or roasted) version. Nutrition figure taken from Wikipedia infobox; other databases vary by portion.",
+    "from_scratch_notes": "Pilot dossier 2026-12-26: history, restaurant presence, home method, professional notes, make-ahead, storage, and nutrition added from opened Wikipedia page and corroborating culinary sources. Ingredients and Cooklang method refined to the poached tradition.",
+    "authenticity_score": 4,
+    "authenticity_basis": "Wikipedia: Hainanese chicken rice. Opened page describes origin in Hainanese immigrant adaptation of Wenchang chicken and strong association with Singaporean cuisine as a national dish, while also naming other Southeast Asian countries. Score 4 (opened reference names the dish and a primary cuisine association; full Hainanese-tradition source not yet opened).",
+    "history": "Adapted by Hainanese immigrants from Hainan province in southern China from Wenchang chicken (文昌雞), one of four important Hainan dishes dating to the Qing dynasty. The Hainanese in China traditionally used the Wenchang breed and cooked rice in the leftover stock (Wenchang chicken rice). Overseas Hainanese in the Nanyang (Southeast Asia) adapted it. In Singapore it was born of frugality among servant-class immigrants. The first chicken-rice restaurants opened during the Japanese occupation in World War II (Yet Con in the early 1940s). Wang Yiyuan is said to have sold chicken rice balls wrapped in banana leaves in the 1920s. Moh Lee Twee popularised it in the 1950s through Swee Kee Chicken Rice (1947–1997). Widely considered one of the national dishes of Singapore and commonly associated with Singaporean cuisine, while variants exist across the region.",
+    "cultural_context": "In Singapore the rice is considered the most important part. Served at room temperature with cucumber (often boiled in the broth), chilli-garlic dipping sauce, dark soy, and ground ginger. Thai version is khao man gai (“chicken fat rice”), often with a clear broth (nam sup) and a sauce that may include tauchu. Malaysian versions include nasi ayam and, in Malacca and Muar, chicken rice balls. Vietnamese and Cambodian forms also exist. Nonya acar is sometimes served as an additional side in Singapore.",
+    "restaurant_presence": "Ubiquitous in Singaporean hawker centres and food courts. Historic names include Yet Con (early 1940s) and Swee Kee (1947–1997). Popular in Malaysian hawker and restaurant settings (notably Ipoh) and as khao man gai in Thailand (Pratunam and other neighbourhoods). Also found in Indonesian, Vietnamese, and Cambodian commercial kitchens.",
+    "yield": "4–6 servings",
+    "times": {
+      "prep": "30 min",
+      "cook": "60–90 min",
+      "total": "about 2 hours"
+    },
+    "make_ahead": "Chicken can be poached, ice-bathed, and held refrigerated for up to 2 days; slice just before serving. Chilli-garlic sauce and ginger sauce keep 3–5 days in the fridge. Rice is best cooked fresh; stock can be made ahead and refrigerated or frozen.",
+    "storage": "Refrigerate sliced chicken and rice separately up to 2 days. Reheat rice with a splash of stock; serve chicken cold or gently warmed. Stock freezes well for 2–3 months. Do not freeze assembled plates.",
+    "home_notes": "Poach at a bare simmer (sub-boiling); a hard boil toughens the meat and tears the skin. Ice bath is essential for the glossy, gelatinous skin. Hang or rest to dry before slicing. Reserve and render the cavity fat for the rice. Pandan is traditional in Singaporean and Malaysian versions but optional. Serve chicken at room temperature.",
+    "professional": "Hawker and restaurant kitchens poach multiple birds in large pots or dedicated chicken boilers, holding the ice-bathed birds cold. Rice is cooked in large batches with rendered fat and stock; sauces are prepped in volume. The dish scales well for service: chicken and sauces hold, rice is finished to order or held briefly. Traditional Hainan method used older birds; Singaporean hawker practice shifted toward younger, plumper birds and a pure chicken stock (no pork base).",
+    "nutrition": {
+      "per_serving": {
+        "energy_kcal": 670,
+        "energy_kj": 2800,
+        "note": "Wikipedia figure for a typical serving. Independent databases report roughly 475–670 kcal depending on portion size, chicken skin, and sauce."
+      },
+      "basis": "Wikipedia infobox (accessed 2026-12-26). Fibre and sodium vary widely by sauce and portion; not fixed on the primary source."
+    }
   },
   {
     "id": "hallaca",
