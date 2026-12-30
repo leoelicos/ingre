@@ -21,7 +21,9 @@ import {
   crossOff,
   closeSheet,
   openExtra,
-  toggleInExplore
+  toggleInExplore,
+  closeRecipeView,
+  recipeView
 } from './page'
 
 /* #182 Stage 2: balance-sheet ingredients, per-source amounts, recipe copies, filters. */
@@ -191,6 +193,7 @@ test.describe('Extra (#182)', () => {
     await expect(sourceBox(panel(page, 'Salt'), DAHL)).toHaveValue('0.5')
     await openRow(page, DAHL)
     await expect(chip(page, 'salt', 'row-dahl')).toHaveCount(1)
+    await closeRecipeView(page, DAHL)
     await toggleInExplore(page, DAHL)
     await expect(chip(page, 'salt')).toHaveCount(0)
     await expect(chip(page, 'butter')).toHaveCount(0)
@@ -256,6 +259,7 @@ test.describe('Extra (#182)', () => {
     await openRow(page, DAHL)
     await expect(chipToggle(page, 'salt', 'row-dahl')).toBeChecked()
     await crossOff(page, 'salt', 'row-dahl')
+    await closeRecipeView(page, DAHL)
     await openExtra(page)
     await expect(chipToggle(page, 'salt', 'extra')).not.toBeChecked()
   })
@@ -289,7 +293,7 @@ test.describe('recipe copies (#182)', () => {
     await setBox(sourceBox(panel(page, 'Butter'), DAHL), '30')
     await openRow(page, DAHL)
     await expect(
-      recipesRegion(page).getByText('Butter 15 g → 30 g')
+      recipeView(page, DAHL).getByText('Butter 15 g → 30 g')
     ).toBeVisible()
     await page.reload()
     await expect(row(page, DAHL)).toHaveAttribute('aria-pressed', 'true')
@@ -298,7 +302,7 @@ test.describe('recipe copies (#182)', () => {
     )
     await openRow(page, DAHL)
     await expect(
-      recipesRegion(page).getByText('Butter 15 g → 30 g')
+      recipeView(page, DAHL).getByText('Butter 15 g → 30 g')
     ).toBeVisible()
   })
 
@@ -308,19 +312,21 @@ test.describe('recipe copies (#182)', () => {
     await pickRows(page, DAHL)
     await openRow(page, DAHL)
     const name = `Add an ingredient to ${DAHL}`
-    await recipesRegion(page).getByRole('button', { name }).click()
+    await recipeView(page, DAHL).getByRole('button', { name }).click()
     const area = page.getByRole('group', { name })
     await area.getByRole('tab', { name: 'Dairy' }).click()
     await area.getByRole('button', { name: 'Feta', exact: true }).click()
     await expect(chip(page, 'feta', 'row-dahl')).toHaveCount(1)
     await expect(chip(page, 'feta')).toHaveCount(1)
-    await expect(recipesRegion(page).getByText(/^Added feta /)).toBeVisible()
+    await expect(recipeView(page, DAHL).getByText(/^Added feta /)).toBeVisible()
     const feta = panel(page, 'Feta', 'row-dahl')
     await setBox(sourceBox(feta, DAHL), '0')
     await answer(page, `Remove feta from ${DAHL}?`, 'Yes')
     // an added ingredient taken out again is no longer a customisation
     await expect(chip(page, 'feta')).toHaveCount(0)
-    await expect(recipesRegion(page).getByText(/^Added feta /)).toHaveCount(0)
+    await expect(recipeView(page, DAHL).getByText(/^Added feta /)).toHaveCount(
+      0
+    )
   })
 
   test('the same recipe picked again starts from the original (answers 20, 49)', async ({
@@ -342,17 +348,26 @@ test.describe('recipe copies (#182)', () => {
   }) => {
     await pickRows(page, DAHL)
     await openRow(page, DAHL)
-    await expect(recipesRegion(page).getByText('Contains: milk')).toBeVisible()
+    await expect(
+      recipeView(page, DAHL).getByText('Contains: milk')
+    ).toBeVisible()
     await chevron(page, 'butter', 'row-dahl').click()
     await setBox(sourceBox(panel(page, 'Butter', 'row-dahl'), DAHL), '0')
     await answer(page, `Remove butter from ${DAHL}?`, 'Yes')
-    await expect(recipesRegion(page).getByText('Butter removed')).toBeVisible()
-    await expect(recipesRegion(page).getByText('Contains: milk')).toHaveCount(0)
+    await expect(
+      recipeView(page, DAHL).getByText('Butter removed')
+    ).toBeVisible()
+    await expect(
+      recipeView(page, DAHL).getByText('Contains: milk')
+    ).toHaveCount(0)
+    await closeRecipeView(page, DAHL)
     await openExplore(page)
     await explore(page)
       .getByRole('button', { name: `See recipe: ${DAHL}` })
       .click()
-    await expect(explore(page).getByText('Contains: milk')).toBeVisible()
+    await expect(
+      recipeView(page, DAHL).getByText('Contains: milk')
+    ).toBeVisible()
   })
 
   test('signed in, a copy saves with its customisations (answers 47-48)', async ({
@@ -368,7 +383,7 @@ test.describe('recipe copies (#182)', () => {
         r.url().includes('/graphql') &&
         (r.request().postData() ?? '').includes('saveRecipe')
     )
-    await recipesRegion(page)
+    await recipeView(page, DAHL)
       .getByRole('button', { name: `Save ${DAHL}` })
       .click()
     const response = await responses
@@ -376,7 +391,7 @@ test.describe('recipe copies (#182)', () => {
     const body: unknown = await response.json()
     expect(JSON.stringify(body)).not.toContain('"errors"')
     await expect(
-      recipesRegion(page).getByRole('button', { name: `Unsave ${DAHL}` })
+      recipeView(page, DAHL).getByRole('button', { name: `Unsave ${DAHL}` })
     ).toHaveAttribute('aria-pressed', 'true')
   })
 })
@@ -504,8 +519,10 @@ test.describe('owner decisions (#182)', () => {
       name: `See recipe: ${DAHL}`
     })
     await see.click()
-    const save = explore(page).getByRole('button', { name: `Save ${DAHL}` })
-    const unsave = explore(page).getByRole('button', {
+    const save = recipeView(page, DAHL).getByRole('button', {
+      name: `Save ${DAHL}`
+    })
+    const unsave = recipeView(page, DAHL).getByRole('button', {
       name: `Unsave ${DAHL}`
     })
     const sent = async (click: () => Promise<void>) => {
@@ -520,11 +537,13 @@ test.describe('owner decisions (#182)', () => {
     await expect(unsave).toHaveAttribute('aria-pressed', 'true')
     await unsave.click()
     await expect(save).toBeVisible()
+    await closeRecipeView(page, DAHL)
     await exploreRow(page, DAHL).click()
     await expect(exploreRow(page, DAHL)).toHaveAttribute(
       'aria-pressed',
       'false'
     )
+    await see.click()
     const original = await sent(() => save.click())
     expect(original).toContain('"customisations"')
     expect(original).not.toMatch(/"customisations":\{[^}]*"butter"/)

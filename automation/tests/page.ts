@@ -10,13 +10,29 @@ export const SEARCH = 'Search ingredients and recipes'
 /** Where a chip sits (#182): Ingredients ("chip"), Extra ("extra") or a recipe row ("row-<id>"). */
 export type Scope = 'chip' | 'extra' | `row-${string}`
 
-/** Where a scope's chips sit: the Ingredients or Recipes section, or the Extra sheet (#192). */
+/**
+ * Where a scope's chips sit: the Ingredients or Recipes section, or the Extra sheet (#192).
+ * A recipe row's chips are in that recipe's full-screen view, which is drawn over the page,
+ * outside the Recipes section, so a row scope looks through the whole page.
+ */
 const scopeRegion = (page: Page, scope: Scope): Locator =>
   scope === 'chip'
     ? ingredientsRegion(page)
     : scope === 'extra'
     ? extraRegion(page)
-    : recipesRegion(page)
+    : page.locator('body')
+
+/** A recipe's full-screen view, named by the recipe title. */
+export const recipeView = (page: Page, title: string): Locator =>
+  page.getByRole('dialog', { name: title, exact: true })
+
+/** Closes a recipe's full-screen view with its Close button. */
+export const closeRecipeView = async (page: Page, title: string) => {
+  await recipeView(page, title)
+    .getByRole('button', { name: `Close ${title}` })
+    .click()
+  await expect(recipeView(page, title)).toHaveCount(0)
+}
 
 /** A chip; Ingredients unless a scope says otherwise. */
 export const chip = (page: Page, id: string, scope: Scope = 'chip'): Locator =>

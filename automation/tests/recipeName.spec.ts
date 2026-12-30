@@ -7,7 +7,8 @@ import {
   openExplore,
   pickRows,
   recipesRegion,
-  row
+  row,
+  recipeView
 } from './page'
 
 /*
@@ -76,9 +77,10 @@ test.describe('recipe rows: name and read-only ingredient chips (#191)', () => {
     await recipesRegion(page)
       .getByRole('button', { name: `${DAHL} details` })
       .click()
-    await expect(names(item)).toHaveCount(0)
+    /* the row keeps its read-only names; the editable chips are in the full-screen view */
+    await expect(names(item)).toHaveCount(1)
     await expect(
-      item.locator('[data-scope="row-dahl"][data-chip]')
+      recipeView(page, DAHL).locator('[data-scope="row-dahl"][data-chip]')
     ).toHaveCount(DAHL_NAMES.length)
     await expectNameToggle(row(page, DAHL))
     expect(await codes(page)).toEqual([])
@@ -95,10 +97,11 @@ test.describe('recipe rows: name and read-only ingredient chips (#191)', () => {
     await explore(page)
       .getByRole('button', { name: `See recipe: ${DAHL}` })
       .click()
-    await expect(names(item)).toHaveCount(0)
-    await expect(item.locator('[data-ingredient]')).toHaveCount(
-      DAHL_NAMES.length
-    )
+    /* the row keeps its read-only names; the recipe's ingredients are in the full-screen view */
+    await expect(names(item)).toHaveCount(1)
+    await expect(
+      recipeView(page, DAHL).locator('[data-ingredient]')
+    ).toHaveCount(DAHL_NAMES.length)
     await expectNameToggle(exploreRow(page, DAHL))
     expect(await codes(page)).toEqual([])
   })

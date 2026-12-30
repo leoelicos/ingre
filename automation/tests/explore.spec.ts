@@ -15,7 +15,9 @@ import {
   panel,
   pickRows,
   recipesRegion,
-  searchBox
+  searchBox,
+  recipeView,
+  closeRecipeView
 } from './page'
 import { RECIPE_COUNT } from './library'
 
@@ -135,7 +137,7 @@ test.describe('Explore (#181)', () => {
     ).toHaveCount(RECIPE_COUNT)
   })
 
-  test('results are full recipe rows: tick to pick; "See recipe" expands in place without scrolling away', async ({
+  test('results are full recipe rows: tick to pick; "See recipe" opens the full-screen view without scrolling away', async ({
     page
   }) => {
     await openExplore(page)
@@ -148,12 +150,15 @@ test.describe('Explore (#181)', () => {
     const url = page.url()
     const top = await pageTop(see)
     await see.click()
-    await expect(see).toHaveAttribute('aria-expanded', 'true')
+    await expect(see).toHaveAttribute('aria-haspopup', 'dialog')
+    await expect(recipeView(page, DAHL)).toHaveAttribute('aria-modal', 'true')
     await expect(
-      explore(page).getByRole('heading', { name: 'Method' })
+      recipeView(page, DAHL).getByRole('heading', { name: 'Method' })
     ).toBeVisible()
     expect(page.url()).toBe(url)
     expect(Math.abs((await pageTop(see)) - top)).toBeLessThan(2)
+    await closeRecipeView(page, DAHL)
+    await expect(see).toBeFocused()
     await closeSheet(page)
     await expect(
       recipesRegion(page).getByRole('button', { name: DAHL, exact: true })

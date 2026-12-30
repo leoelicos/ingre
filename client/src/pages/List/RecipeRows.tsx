@@ -1,10 +1,10 @@
 import { translate, useT } from '../../i18n'
 import type { FC, ReactNode } from 'react'
-import { useId, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { Button, ToggleButton } from 'react-aria-components'
 import { Link } from 'react-router-dom'
-import { Chevron, Collapse, MOTION } from '../../components/Collapse'
-import { RecipeViewFrame } from '../../components/RecipeView/RecipeViewFrame'
+import { MOTION } from '../../components/Collapse'
+import { RecipeFullScreen } from '../../components/RecipeView/RecipeViewFrame'
 import { splitTitle } from '../../components/recipeTitle'
 import type { LibraryRecipe } from '../../types/library'
 import type { CopyLine } from '../../utils/balance/copies'
@@ -15,12 +15,12 @@ import { linesAllergens } from '../../utils/guests/guests'
 import { GuestFlag } from './GuestFlag'
 import { IngredientNames } from './IngredientNames'
 
-/** What every row shares: picks, open rows, and what an open row shows. */
+/** What every row shares: picks, and what its full-screen view shows. */
 export interface RowControls {
   readonly pickedIds: ReadonlySet<string>
   readonly onTogglePicked: (recipe: LibraryRecipe) => void
-  readonly openIds: ReadonlySet<string>
-  readonly onToggleOpen: (id: string) => void
+  /** called when a recipe's full-screen view opens (Explore counts it as a view) */
+  readonly onView?: (id: string) => void
   /** Explore's rows open with a "See recipe" button; list rows with a chevron (#181) */
   readonly seeRecipe: boolean
   /** Recipes' rows are recessed into the raised section; Explore's stay raised until picked */
@@ -146,7 +146,7 @@ export const useShownOnce = (open: boolean): boolean => {
 
 /**
  * One recipe row (#179): one tap anywhere selects or unselects it (a toggle button, so
- * VoiceOver reads "selected"); the chevron opens its details inline. No Add button.
+ * VoiceOver reads "selected"); the "See recipe" button or chevron opens its details in a full-screen view. No Add button.
  * Closed, a row shows its name and every ingredient as a read-only chip (#191); open, the
  * editable chips replace them. Never a key-ingredient preview or badges.
  */
@@ -174,8 +174,7 @@ const SwipeRow: FC<{
   controls: RowControls
   swipe: RowSwipe
 }> = ({ row, controls, swipe }) => {
-  const open = controls.openIds.has(row.recipe.id)
-  const drag = useSwipe(swipe.rule, !open, () => swipe.onSwipe(row.recipe))
+  const drag = useSwipe(swipe.rule, true, () => swipe.onSwipe(row.recipe))
   return (
     <RowCard
       row={row}
@@ -195,13 +194,23 @@ const RowCard: FC<{
   const id = useId()
   const { title } = splitTitle(recipe.name)
   const picked = controls.pickedIds.has(recipe.id)
-  const open = controls.openIds.has(recipe.id)
-  const detailsId = `${id}-details`
-  const shown = useShownOnce(open)
+  const [open, setOpen] = useState(false)
+  const opener = useRef<HTMLButtonElement>(null)
+  /*
+   * The full-screen view is unmounted when it closes, so React Aria cannot put focus
+   * back on the button that opened it. Do that here, after the view has gone.
+   */
+  const close = () => setOpen(false)
+  const wasOpen = useRef(false)
+  useEffect(() => {
+    if (wasOpen.current && !open) opener.current?.focus()
+    wasOpen.current = open
+  }, [open])
+  /* a recipe whose full-screen view is open is not swiped away (#192) */
   const swipeable = controls.swipe !== null && !open
   return (
     <li
-      {...drag.handlers}
+      {...(open ? {} : drag.handlers)}
       data-recipe={recipe.id}
       data-swipeable={swipeable}
       style={{
@@ -229,48 +238,50 @@ const RowCard: FC<{
         </span>
       </ToggleButton>
       <Button
+        ref={opener}
         aria-label={
           controls.seeRecipe
             ? t('row.seeRecipeLabel', { title })
             : t('row.details', { title })
         }
-        aria-expanded={open}
-        aria-controls={detailsId}
-        onPress={() => controls.onToggleOpen(recipe.id)}
+        aria-haspopup="dialog"
+        onPress={() => {
+          controls.onView?.(recipe.id)
+          setOpen(true)
+        }}
         className="flex min-h-[44px] min-w-[44px] items-start justify-center gap-1 whitespace-nowrap rounded-r-card p-4 text-sm font-semibold text-text data-[focus-visible]:focus-ring"
       >
         {controls.seeRecipe && <span>{t('row.seeRecipe')}</span>}
-        <Chevron open={open} />
+        <span
+          aria-hidden="true"
+          className="text-lg leading-none"
+        >
+          ⤢
+        </span>
       </Button>
-      {!open && (
-        <IngredientNames
-          lines={row.lines}
-          title={title}
-          scroll={controls.namesScroll}
-          flagged={row.flagged}
-        />
-      )}
+      <IngredientNames
+        lines={row.lines}
+        title={title}
+        scroll={controls.namesScroll}
+        flagged={row.flagged}
+      />
       <GuestFlag
         tags={linesAllergens(row.lines)}
         className="col-span-2 mx-4 mb-4 ml-14"
       />
       {row.note}
-      <Collapse
-        id={detailsId}
-        open={open}
-        className="col-span-2"
-      >
-        {shown && (
-          <div className="flex flex-col gap-4 border-t border-border px-4 pb-4 pt-3 text-text">
-            <RecipeViewFrame
-              recipeId={recipe.id}
-              title={title}
-            >
-              {row.details(title)}
-            </RecipeViewFrame>
+      {open && (
+        <RecipeFullScreen
+          recipeId={recipe.id}
+          title={title}
+          isOpen={open}
+          onClose={close}
+        >
+          <div className="flex flex-col gap-4 text-text">
+            {row.details(title)}
           </div>
-        )}
-      </Collapse>
+        </RecipeFullScreen>
+      )}
     </li>
   )
 }

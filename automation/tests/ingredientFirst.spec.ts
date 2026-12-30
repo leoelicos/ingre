@@ -1,5 +1,11 @@
 import { expect, test } from './fixtures'
-import { explore, openExplore, recipesRegion, searchBox } from './page'
+import {
+  explore,
+  openExplore,
+  recipeView,
+  recipesRegion,
+  searchBox
+} from './page'
 
 /* #204 Ingredient-first core loop: pick ingredients, see what is missing and its cost, add in one action. */
 
@@ -59,11 +65,11 @@ test.describe('ingredient-first core loop (#204)', () => {
   }) => {
     await searchBox(page).fill('apples')
     await explore(page).getByRole('button', { name: 'Use apples' }).click()
-    await expect(suggestions(page).getByText('Method')).toHaveCount(0)
+    await expect(recipeView(page, CHOPS).getByText('Method')).toHaveCount(0)
     await suggestions(page)
       .getByRole('button', { name: `See recipe: ${CHOPS}` })
       .click()
-    await expect(suggestions(page).getByText('Method')).toBeVisible()
+    await expect(recipeView(page, CHOPS).getByText('Method')).toBeVisible()
   })
 
   test('Stop using takes an ingredient out and the suggestions go with it', async ({

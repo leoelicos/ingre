@@ -10,7 +10,8 @@ import {
   region,
   renderList,
   sheet,
-  storedCopies
+  storedCopies,
+  closeRecipeView
 } from '../../../test/renderList'
 import { COPIES_KEY } from '../../../utils/storage/shoppingState'
 
@@ -216,9 +217,26 @@ describe('Scenario: Swipe to delete with Undo (#192)', () => {
     fireEvent.click(
       recipes().getByRole('button', { name: 'Red lentil dahl details' })
     )
-    expect(card('Red lentil dahl')).toHaveAttribute('data-swipeable', 'false')
-    drag(card('Red lentil dahl'), 0, -200)
+    /* the recipe's full-screen view is open over the list, which is hidden from assistive tech */
+    expect(
+      screen.getByRole('dialog', { name: 'Red lentil dahl' })
+    ).toBeVisible()
+    const hiddenCard = (title: string) => {
+      const found = within(
+        screen.getByRole('region', { name: 'Recipes', hidden: true })
+      )
+        .getByRole('button', { name: title, hidden: true })
+        .closest('li')
+      if (found === null) throw new Error(`no card ${title}`)
+      return found
+    }
+    expect(hiddenCard('Red lentil dahl')).toHaveAttribute(
+      'data-swipeable',
+      'false'
+    )
+    drag(hiddenCard('Red lentil dahl'), 0, -200)
     expect(pickedIds()).toEqual(['dahl', 'butter-chicken'])
+    closeRecipeView('Red lentil dahl')
     drag(card('Butter chicken'), 0, -200)
     fireEvent.click(screen.getByRole('button', { name: 'Dismiss' }))
     expect(note()).toBeNull()

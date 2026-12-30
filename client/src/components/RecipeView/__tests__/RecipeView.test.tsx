@@ -1,4 +1,6 @@
 import '@testing-library/jest-dom'
+import type { FC } from 'react'
+import { useState } from 'react'
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { axe } from '../../../test/axe'
@@ -9,7 +11,7 @@ import { LocaleBoundary } from '../../../i18n'
 import { clearStoryCache } from '../../../utils/library/dishStories'
 import { DishStorySection } from '../DishStorySection'
 import { FullScreenRecipeModal } from '../FullScreenRecipeModal'
-import { RecipeViewFrame } from '../RecipeViewFrame'
+import { RecipeFullScreen } from '../RecipeViewFrame'
 
 expect.extend(toHaveNoViolations)
 
@@ -220,48 +222,42 @@ describe('FullScreenRecipeModal', () => {
   })
 })
 
-describe('RecipeViewFrame', () => {
-  const renderFrame = (recipeId: string, title: string) =>
-    render(
+describe('RecipeFullScreen', () => {
+  const Harness: FC<{ recipeId: string; title: string }> = ({
+    recipeId,
+    title
+  }) => {
+    const [open, setOpen] = useState(true)
+    return (
       <LocaleBoundary locale="en">
-        <RecipeViewFrame
-          recipeId={recipeId}
-          title={title}
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
         >
-          <p>Method goes here</p>
-        </RecipeViewFrame>
+          Reopen
+        </button>
+        {open && (
+          <RecipeFullScreen
+            recipeId={recipeId}
+            title={title}
+            isOpen={open}
+            onClose={() => setOpen(false)}
+          >
+            <p>Method goes here</p>
+          </RecipeFullScreen>
+        )}
       </LocaleBoundary>
     )
+  }
 
-  it('keeps the details inline and adds the catalogue story for a matched recipe', async () => {
+  it('shows the details and the catalogue story for a matched recipe in the full-screen dialog', async () => {
     const mock = respond()
-    renderFrame('spaghetti-bolognese', 'Spaghetti bolognese')
-    expect(screen.getByText('Method goes here')).toBeInTheDocument()
-    expect(
-      await screen.findByText('Italian kitchens and trattorie.')
-    ).toBeInTheDocument()
-    expect(mock).toHaveBeenCalledWith('/dishStories/s.json')
-  })
-
-  it('does not fetch a story for a recipe without catalogue metadata', () => {
-    const mock = respond()
-    renderFrame('dahl', 'Red lentil dahl')
-    expect(screen.getByText('Method goes here')).toBeInTheDocument()
-    expect(
-      screen.getByRole('button', { name: 'Open Red lentil dahl full screen' })
-    ).toBeInTheDocument()
-    expect(mock).not.toHaveBeenCalled()
-    expect(screen.queryByTestId('dish-story')).toBeNull()
-  })
-
-  it('opens the full-screen view with the details and story, and closes it with Close', async () => {
-    respond()
-    const user = userEvent.setup()
-    renderFrame('spaghetti-bolognese', 'Spaghetti bolognese')
-    const opener = screen.getByRole('button', {
-      name: 'Open Spaghetti bolognese full screen'
-    })
-    await user.click(opener)
+    render(
+      <Harness
+        recipeId="spaghetti-bolognese"
+        title="Spaghetti bolognese"
+      />
+    )
     const dialog = await screen.findByRole('dialog', {
       name: 'Spaghetti bolognese'
     })
@@ -270,28 +266,76 @@ describe('RecipeViewFrame', () => {
     expect(
       await within(dialog).findByText('Classic ragù with pasta')
     ).toBeInTheDocument()
-    /* the inline copy is not rendered twice while the full-screen view is open */
-    expect(screen.getAllByText('Method goes here')).toHaveLength(1)
+    expect(mock).toHaveBeenCalledWith('/dishStories/s.json')
+    expect(
+      screen.queryByRole('button', { name: /Open .* full screen/ })
+    ).toBeNull()
+  })
+
+  it('shows a recipe without catalogue metadata without fetching a story', async () => {
+    const mock = respond()
+    render(
+      <Harness
+        recipeId="dahl"
+        title="Red lentil dahl"
+      />
+    )
+    const dialog = await screen.findByRole('dialog', {
+      name: 'Red lentil dahl'
+    })
+    expect(within(dialog).getByText('Method goes here')).toBeInTheDocument()
+    expect(mock).not.toHaveBeenCalled()
+    expect(screen.queryByTestId('dish-story')).toBeNull()
+  })
+
+  it('closes with Close, and can be opened again', async () => {
+    respond()
+    const user = userEvent.setup()
+    render(
+      <Harness
+        recipeId="spaghetti-bolognese"
+        title="Spaghetti bolognese"
+      />
+    )
+    const dialog = await screen.findByRole('dialog', {
+      name: 'Spaghetti bolognese'
+    })
     await user.click(
       within(dialog).getByRole('button', { name: 'Close Spaghetti bolognese' })
     )
     expect(screen.queryByRole('dialog')).toBeNull()
-    expect(screen.getByText('Method goes here')).toBeInTheDocument()
+    expect(screen.queryByText('Method goes here')).toBeNull()
+    await user.click(screen.getByRole('button', { name: 'Reopen' }))
+    expect(
+      await screen.findByRole('dialog', { name: 'Spaghetti bolognese' })
+    ).toBeInTheDocument()
   })
 
-  it('opens full screen for a recipe without a story, and closes on Escape', async () => {
+  it('closes on Escape', async () => {
     respond()
     const user = userEvent.setup()
-    renderFrame('custom-import', 'My imported soup')
-    await user.click(
-      screen.getByRole('button', { name: 'Open My imported soup full screen' })
+    render(
+      <Harness
+        recipeId="custom-import"
+        title="My imported soup"
+      />
     )
-    const dialog = await screen.findByRole('dialog', {
-      name: 'My imported soup'
-    })
-    expect(within(dialog).getByText('Method goes here')).toBeInTheDocument()
-    expect(within(dialog).queryByTestId('dish-story')).toBeNull()
+    await screen.findByRole('dialog', { name: 'My imported soup' })
     await user.keyboard('{Escape}')
     expect(screen.queryByRole('dialog')).toBeNull()
+  })
+
+  it('wraps long stored what and how text instead of letting it overflow', async () => {
+    respond()
+    render(
+      <Harness
+        recipeId="spaghetti-bolognese"
+        title="Spaghetti bolognese"
+      />
+    )
+    const what = await screen.findByText('Classic ragù with pasta')
+    expect(what.tagName).toBe('DD')
+    expect(what.className).toContain('[overflow-wrap:anywhere]')
+    expect(what.className).toContain('whitespace-pre-wrap')
   })
 })

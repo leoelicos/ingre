@@ -1,7 +1,7 @@
 import '@testing-library/jest-dom'
 import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { pick, recipes, renderList } from '../../../test/renderList'
+import { pick, recipeView, recipes, renderList } from '../../../test/renderList'
 
 const openRow = async (
   user: ReturnType<typeof userEvent.setup>,
@@ -9,11 +9,8 @@ const openRow = async (
 ) => {
   const chevron = recipes().getByRole('button', { name: `${title} details` })
   await user.click(chevron)
-  const details = document.getElementById(
-    chevron.getAttribute('aria-controls') ?? ''
-  )
-  if (details === null) throw new Error(`no details for ${title}`)
-  return within(details)
+  /* recipes open in their full-screen view, named by the title */
+  return recipeView(title)
 }
 
 const scalerOf = async (row: ReturnType<typeof within>) =>

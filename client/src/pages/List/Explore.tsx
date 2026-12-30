@@ -487,7 +487,6 @@ export const ExploreBody: FC<{ props: ExploreProps; query: string }> = ({
   const t = useT()
   const { selected, guidance } = useExplore()
   const proactive = showsSuggestions(guidance)
-  const [openIds, setOpenIds] = useState<ReadonlySet<string>>(new Set())
   const [filterOpen, setFilterOpen] = useState(props.savedOnly)
   const [guestsOpen, setGuestsOpen] = useState(false)
   const [picked, setPicked] =
@@ -506,14 +505,7 @@ export const ExploreBody: FC<{ props: ExploreProps; query: string }> = ({
   useSearchedEvent(query, counts)
   const controls: RowControls = {
     ...props.rows,
-    openIds,
-    onToggleOpen: (id) => {
-      if (!openIds.has(id)) track('recipe_viewed', { recipeId: id })
-      setOpenIds(
-        (ids) =>
-          new Set(ids.has(id) ? [...ids].filter((x) => x !== id) : [...ids, id])
-      )
-    },
+    onView: (id) => track('recipe_viewed', { recipeId: id }),
     seeRecipe: true,
     recessed: false,
     carousel: false,

@@ -23,7 +23,9 @@ import {
   openExtra,
   toIngredients,
   toTop,
-  crossOff
+  crossOff,
+  recipeView,
+  closeRecipeView
 } from './page'
 
 /* #179: the single page, updated for #181 (Explore picks, no Done) and #192 (one workspace, sheets). */
@@ -282,13 +284,14 @@ test.describe('ingredients-first page (#179)', () => {
     const curry = explore(page).getByRole('button', {
       name: `See recipe: ${CURRY}`
     })
-    await dahl.click()
-    await curry.click()
-    await expect(dahl).toHaveAttribute('aria-expanded', 'true')
-    await expect(curry).toHaveAttribute('aria-expanded', 'true')
-    for (const chevron of [dahl, curry]) {
-      const id = (await chevron.getAttribute('aria-controls')) ?? ''
-      const details = page.locator(`[id="${id}"]`)
+    /* each recipe opens in its own full-screen view; nothing expands inline */
+    for (const [see, title] of [
+      [dahl, DAHL],
+      [curry, CURRY]
+    ] as const) {
+      await see.click()
+      await expect(see).toHaveAttribute('aria-haspopup', 'dialog')
+      const details = recipeView(page, title)
       for (const name of ['Ingredients', 'Method'])
         await expect(details.getByRole('heading', { name })).toBeVisible()
       // #182, answer 32: Explore shows the original at 2 portions, with no picker
@@ -296,6 +299,10 @@ test.describe('ingredients-first page (#179)', () => {
       await expect(
         details.getByRole('textbox', { name: 'Portions' })
       ).toHaveCount(0)
+      await expect(
+        see.locator('xpath=ancestor::li[1]').locator('[data-collapse]')
+      ).toHaveCount(0)
+      await closeRecipeView(page, title)
     }
     await expect(exploreRow(page, DAHL)).toHaveAttribute(
       'aria-pressed',
@@ -415,14 +422,15 @@ test.describe('ingredients-first page (#179)', () => {
     await page.keyboard.press('Enter')
     await expect(onionChevron).toHaveAttribute('aria-expanded', 'true')
 
-    const expanders = [
-      onionChevron,
-      page.getByRole('button', { name: `${DAHL} details` })
-    ]
+    const expanders = [onionChevron]
     for (const button of expanders) {
       await expect(button).toHaveAttribute('aria-expanded', /true|false/)
       expect(await button.evaluate((el) => el.tagName)).toBe('BUTTON')
     }
+    /* a recipe row's details button opens the full-screen view instead of expanding */
+    const details = page.getByRole('button', { name: `${DAHL} details` })
+    await expect(details).toHaveAttribute('aria-haspopup', 'dialog')
+    expect(await details.evaluate((el) => el.tagName)).toBe('BUTTON')
 
     await toIngredients(page)
     await fab(page).focus()

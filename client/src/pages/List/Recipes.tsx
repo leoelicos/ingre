@@ -148,7 +148,6 @@ export const Recipes: FC<{
   const t = useT()
   const desktop = useMinWidth(DESKTOP_MIN_WIDTH)
   const removal = useRemoval(list)
-  const [openIds, setOpenIds] = useState<ReadonlySet<string>>(new Set())
   const [filterOpen, setFilterOpen] = useState(false)
   const [filter, setFilter] = useState<RecipeFilter>(NO_RECIPE_FILTER)
   const shown = list.entries.filter((entry) =>
@@ -212,8 +211,6 @@ export const Recipes: FC<{
           controls={{
             pickedIds: list.pickedIds,
             onTogglePicked: list.togglePicked,
-            openIds,
-            onToggleOpen: (id) => setOpenIds((ids) => toggled(ids, id)),
             seeRecipe: false,
             recessed: true,
             carousel: true,

@@ -1,9 +1,9 @@
 import AxeBuilder from '@axe-core/playwright'
 import type { Locator, Page } from '@playwright/test'
 import { expect, test } from './fixtures'
-import { explore, openExplore } from './page'
+import { explore, openExplore, recipeView } from './page'
 
-/* The measurement audit table in Explore's open rows: semantics, sorting, paging, keyboard, phone width. */
+/* The measurement audit table in a recipe's full-screen view: semantics, sorting, paging, keyboard, phone width. */
 
 const TITLE = 'Spaghetti bolognese'
 const CAPTION = `${TITLE}: measurements per serve`
@@ -11,11 +11,11 @@ const PER_SERVE = 'Per serve (g or ml)'
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']
 
 const opener = (page: Page): Locator =>
-  explore(page).getByRole('button', {
+  recipeView(page, TITLE).getByRole('button', {
     name: `Check measurements: ${TITLE}`
   })
 const table = (page: Page): Locator =>
-  explore(page).getByRole('table', { name: CAPTION })
+  recipeView(page, TITLE).getByRole('table', { name: CAPTION })
 const rowNames = (page: Page) =>
   table(page).getByRole('rowheader').allTextContents()
 const header = (page: Page, name: string): Locator =>
@@ -44,7 +44,7 @@ test.describe('measurement audit table', () => {
       'Celery'
     ])
     await expect(
-      explore(page).getByText('Showing 1–5 of 10 ingredients')
+      recipeView(page, TITLE).getByText('Showing 1–5 of 10 ingredients')
     ).toBeVisible()
 
     const sort = header(page, PER_SERVE).getByRole('button')
@@ -56,23 +56,23 @@ test.describe('measurement audit table', () => {
     )
     // the sheet has its own status too (#192): find the audit's by what it says
     await expect(
-      explore(page)
+      recipeView(page, TITLE)
         .getByRole('status')
         .filter({ hasText: `Sorted by ${PER_SERVE}, descending.` })
     ).toHaveCount(1)
     expect((await rowNames(page))[0]).toBe('Canned crushed tomatoes')
 
-    await explore(page).getByRole('button', { name: 'Next' }).click()
+    await recipeView(page, TITLE).getByRole('button', { name: 'Next' }).click()
     await expect(
-      explore(page).getByText('Page 2 of 2', { exact: true })
+      recipeView(page, TITLE).getByText('Page 2 of 2', { exact: true })
     ).toBeVisible()
     // the sheet has its own status too (#192): find the audit's by what it says
     await expect(
-      explore(page)
+      recipeView(page, TITLE)
         .getByRole('status')
         .filter({ hasText: 'Page 2 of 2. Showing 6–10 of 10 ingredients.' })
     ).toHaveCount(1)
-    await explore(page)
+    await recipeView(page, TITLE)
       .getByRole('combobox', { name: 'Rows per page' })
       .selectOption('20')
     expect(await rowNames(page)).toHaveLength(10)
@@ -93,7 +93,7 @@ test.describe('measurement audit table', () => {
     /* the scroll box is a stop of its own, so the columns can scroll by arrow keys */
     await page.keyboard.press('Tab')
     await expect(
-      explore(page).getByRole('region', { name: CAPTION })
+      recipeView(page, TITLE).getByRole('region', { name: CAPTION })
     ).toBeFocused()
     await page.keyboard.press('Tab')
     await expect(header(page, 'Ingredient').getByRole('button')).toBeFocused()
@@ -113,7 +113,7 @@ test.describe('measurement audit table', () => {
       () => document.documentElement.scrollWidth - window.innerWidth
     )
     expect(overflow).toBeLessThanOrEqual(0)
-    const box = await explore(page)
+    const box = await recipeView(page, TITLE)
       .getByRole('region', { name: CAPTION })
       .boundingBox()
     const viewport = page.viewportSize()

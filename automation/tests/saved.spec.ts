@@ -1,5 +1,12 @@
 import { expect, newAccount, signUp, test } from './fixtures'
-import { DAHL, explore, exploreRow, openExplore } from './page'
+import {
+  DAHL,
+  closeRecipeView,
+  explore,
+  exploreRow,
+  openExplore,
+  recipeView
+} from './page'
 
 test.describe('saved (#182, F4: server hearts; Saved is an Explore filter)', () => {
   test('save from the inline row; the heart comes from the server after a reload; the Saved filter narrows Explore', async ({
@@ -10,11 +17,11 @@ test.describe('saved (#182, F4: server hearts; Saved is an Explore filter)', () 
     const see = () =>
       explore(page).getByRole('button', { name: `See recipe: ${DAHL}` })
     await see().click()
-    await explore(page)
+    await recipeView(page, DAHL)
       .getByRole('button', { name: `Save ${DAHL}` })
       .click()
     await expect(
-      explore(page).getByRole('button', { name: `Unsave ${DAHL}` })
+      recipeView(page, DAHL).getByRole('button', { name: `Unsave ${DAHL}` })
     ).toHaveAttribute('aria-pressed', 'true')
 
     // the heart is on the server, not just this page
@@ -26,8 +33,10 @@ test.describe('saved (#182, F4: server hearts; Saved is an Explore filter)', () 
     await openExplore(page)
     await see().click()
     await expect(
-      explore(page).getByRole('button', { name: `Unsave ${DAHL}` })
+      recipeView(page, DAHL).getByRole('button', { name: `Unsave ${DAHL}` })
     ).toHaveAttribute('aria-pressed', 'true')
+    /* the full-screen view covers Explore: close it to reach the filter */
+    await closeRecipeView(page, DAHL)
 
     await explore(page)
       .getByRole('toolbar', { name: 'Explore actions' })

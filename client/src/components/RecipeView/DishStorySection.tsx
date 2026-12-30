@@ -86,7 +86,9 @@ export const DishStorySection: FC<{ catalogueId: string | null }> = ({
             <dt className="text-xs font-semibold uppercase tracking-wide text-text-secondary">
               {fieldLabel(t, field)}
             </dt>
-            <dd className="m-0 break-words text-text">{text}</dd>
+            <dd className="m-0 min-w-0 max-w-full whitespace-pre-wrap break-words text-text [overflow-wrap:anywhere] [word-break:break-word]">
+              {text}
+            </dd>
           </div>
         ))}
       </dl>
