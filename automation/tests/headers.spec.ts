@@ -13,11 +13,11 @@ const outlineShadow = (row: Locator) =>
     const own = getComputedStyle(el).boxShadow
     const section = el.closest('section')
     return own === 'none' && section !== null
-      ? getComputedStyle(section, '::before').boxShadow
+      ? getComputedStyle(section).boxShadow
       : own
   })
 
-test('Ingredients and Recipes are plain outlined headings with no button or chevron (#181, #192)', async ({
+test('Ingredients and Recipes are plain headings with hairline dividers with no button or chevron (#181, #192)', async ({
   page
 }) => {
   await page.goto('/')
@@ -27,8 +27,10 @@ test('Ingredients and Recipes are plain outlined headings with no button or chev
     await expect(heading).toBeVisible()
     await expect(heading.getByRole('button')).toHaveCount(0)
     await expect(heading.locator('[aria-expanded]')).toHaveCount(0)
-    expect(await outlineShadow(heading.locator('span').first())).not.toBe(
-      'none'
-    )
+    const row = heading.locator('span').first()
+    expect(await outlineShadow(row)).toBe('none')
+    await expect(row).toHaveCSS('border-bottom-width', '1px')
+    await expect(row).toHaveCSS('border-bottom-style', 'solid')
+    await expect(row).toHaveCSS('border-bottom-color', 'rgba(31, 27, 23, 0.14)')
   }
 })

@@ -26,9 +26,9 @@ export const IngreIconLogoEgg = () => (
     src="/images/ingre-icon.svg"
     alt=""
     aria-hidden="true"
-    width={32}
-    height={32}
-    style={{ height: '2rem', width: '2rem' }}
+    width={24}
+    height={24}
+    className="h-6 w-6 shrink-0"
   />
 )
 

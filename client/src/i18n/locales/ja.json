@@ -247,7 +247,7 @@
   "nav": {
     "label": "メイン",
     "explore": "さがす",
-    "inventory": "在庫",
+    "inventory": "パントリー",
     "cook": "料理",
     "profile": "マイページ"
   },
@@ -368,8 +368,8 @@
     "cant": "{{name}}が食べられないもの：{{allergens}}"
   },
   "warRoom": {
-    "title": "作戦室",
-    "open": "作戦室",
+    "title": "キッチン",
+    "open": "キッチン",
     "added": "{{names}}を追加しました",
     "noMatch": "{{terms}}に一致するものはありません",
     "talk": "話す",
@@ -706,7 +706,8 @@
     "copy": "テキストとしてコピー",
     "csv": "CSVをダウンロード",
     "copied": "リストをコピーしました",
-    "copyFailed": "リストをコピーできませんでした"
+    "copyFailed": "リストをコピーできませんでした",
+    "menu": "書き出し"
   },
   "cookWith": {
     "title": "あるもので作る",
@@ -950,5 +951,6 @@
     "openFullScreenLabel": "{{title}}を全画面で開く",
     "close": "閉じる",
     "closeLabel": "{{title}}を閉じる"
-  }
+  },
+  "ingredient_other": "品"
 }

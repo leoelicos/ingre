@@ -395,7 +395,7 @@ describe('Explore sections (#226)', () => {
       explore().getByRole('group', { name: 'Filter ingredients by section' })
     )
 
-  it('marks each ingredient result with its section: a name, and an accent bar', async () => {
+  it('marks each ingredient result with its section: a name, and a tonal fill', async () => {
     const user = userEvent.setup()
     renderList()
     await search(user, 'o')
@@ -408,6 +408,10 @@ describe('Explore sections (#226)', () => {
     results.forEach((result) => {
       expect(result.className).toMatch(/border-l-4/)
       expect(result.getAttribute('data-section')).not.toBeNull()
+      expect(result.className).toMatch(
+        /(?:^| )bg-badge-[a-z]+ text-badge-[a-z]+-ink border-transparent(?: |$)/
+      )
+      expect(result).not.toHaveClass('bg-bg')
     })
   })
 

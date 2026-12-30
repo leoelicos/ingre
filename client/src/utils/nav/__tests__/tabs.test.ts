@@ -1,10 +1,10 @@
 import { activeTabs, tabs } from '../tabs'
 
 describe('tabs (#227)', () => {
-  it('are Explore, Inventory, Cook and Profile, in that order', () => {
+  it('are Discover, Pantry, Cook and Profile, in that order', () => {
     expect(tabs().map((tab) => tab.label)).toEqual([
-      'Explore',
-      'Inventory',
+      'Discover',
+      'Pantry',
       'Cook',
       'Profile'
     ])

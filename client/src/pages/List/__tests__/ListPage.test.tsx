@@ -1,4 +1,6 @@
 import '@testing-library/jest-dom'
+import { readFileSync } from 'fs'
+import { join } from 'path'
 import { act, fireEvent, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MOTION } from '../../../components/Collapse'
@@ -99,7 +101,7 @@ describe('Scenario: Chips from recipes, grouped by category', () => {
     pickInExplore('Potato, cauliflower and chickpea curry')
     expect(hasChipEl('potato')).toBe(0)
     expect(hasChipEl('onion')).toBe(1)
-    expect(region('Ingredients')).toHaveTextContent(/\d+ items/)
+    expect(region('Ingredients')).toHaveTextContent(/\d+ ingredients/)
   })
 })
 
@@ -115,7 +117,9 @@ describe('Scenario: Cross off stays in place', () => {
       within(chipBox('tomato')).getByText('Tomatoes').parentElement
     ).toHaveClass('line-through')
     expect(chipOrder()).toEqual(before)
-    expect(region('Ingredients')).toHaveTextContent(/\d+ items, 1 crossed off/)
+    expect(region('Ingredients')).toHaveTextContent(
+      /\d+ ingredients, 1 crossed off/
+    )
     fireEvent.click(toggleOf('tomato'))
     expect(toggleOf('tomato')).not.toBeChecked()
     expect(toggleOf('tomato')).not.toHaveAccessibleName(/crossed off/)
@@ -213,15 +217,18 @@ describe('Scenario: Category change does not reorder', () => {
     pick('dahl')
     renderList()
     const before = chipOrder()
-    const toneBefore = chip('tomato').className
+    const rowBefore = chip('tomato').className
     await user.click(chevronOf('tomato'))
     const details = panel('Tomatoes details')
+    expect(details).toHaveClass('bg-badge-produce', 'text-badge-produce-ink')
     expect(
       within(details).queryByRole('button', { name: 'Sort now' })
     ).toBeNull()
     await user.click(within(details).getByRole('radio', { name: 'Dairy' }))
     expect(chip('tomato')).toHaveAttribute('data-category', 'Dairy')
-    expect(chip('tomato').className).not.toBe(toneBefore)
+    expect(details).toHaveClass('bg-badge-dairy', 'text-badge-dairy-ink')
+    expect(details).not.toHaveClass('bg-badge-produce')
+    expect(chip('tomato').className).toBe(rowBefore)
     expect(chip('tomato').className).toBe(chip('butter').className)
     expect(toggleOf('tomato')).toHaveAccessibleName(/, Dairy, /)
     expect(chipOrder()).toEqual(before)
@@ -395,19 +402,25 @@ describe('Scenario: Sheets (#192)', () => {
 })
 
 describe('Scenario: Recipe rows', () => {
-  it('one tap selects the row: pressed, bordered, ticked and announced; there is no Add button', () => {
+  it('one tap selects the flat row: hairline divider, ticked and announced; there is no Add button', () => {
     renderList()
     const row = pickFromExplore('Red lentil dahl')
     const inExplore = () =>
       explore().getByRole('button', { name: 'Red lentil dahl' })
     const item = row.closest('li')
     expect(row).toHaveAttribute('aria-pressed', 'false')
-    expect(item).toHaveClass('shadow-raised')
+    expect(item).toHaveClass('border-b', 'border-hairline', 'bg-transparent')
+    expect(item?.className).not.toMatch(/(?:^| )shadow-/)
     expect(within(row).getByTestId('row-check')).toHaveTextContent('')
     fireEvent.click(row)
     expect(row).toHaveAttribute('aria-pressed', 'true')
-    expect(item).toHaveClass('shadow-pressed', 'border-primary')
+    expect(item).toHaveClass('border-b', 'border-hairline', 'bg-transparent')
+    expect(item?.className).not.toMatch(/(?:^| )shadow-/)
     expect(within(row).getByTestId('row-check')).toHaveTextContent('✓')
+    expect(within(row).getByTestId('row-check')).toHaveClass(
+      'border-primary',
+      'bg-primary'
+    )
     expect(pickedIds()).toEqual(['dahl'])
     expect(within(item ?? document.body).getAllByRole('button')).toHaveLength(2)
     closeSheet()
@@ -707,33 +720,32 @@ describe('Scenario: Accessibility', () => {
   })
 })
 
-describe('Scenario: Neumorphic hierarchy', () => {
+describe('Scenario: Flat editorial hierarchy', () => {
   const noFill = (el: HTMLElement) =>
     el.className.split(' ').filter((c) => /^(bg-|from-|to-)/.test(c))
 
-  it('raises the Recipes section, recesses its rows and raises their chips', () => {
+  it('renders the Recipes section, its rows and their ingredients flat on the canvas', () => {
     pick('dahl')
     renderList()
     const section = region('Recipes')
-    expect(section).toHaveClass(
-      'before:border',
-      'before:border-border',
-      'before:shadow-section',
-      'before:bg-transparent'
+    expect(section.className).not.toMatch(
+      /(?:^| )(?:before:)?(?:border|shadow-)/
     )
     expect(noFill(section)).toEqual([])
-    // the header lies flat on the raised section: one raised level at a time
+    // the header lies flat on the canvas with a hairline below it
     const recipesRow = screen.getByRole('heading', {
       level: 2,
       name: 'Recipes'
     }).firstElementChild
     expect(recipesRow).not.toHaveClass('shadow-raised')
+    expect(recipesRow).toHaveClass('border-b', 'border-hairline')
     expect(
       screen.getByRole('heading', { level: 2, name: 'Recipes' })
     ).toHaveClass('focus-visible:focus-ring')
     const row = recipes().getByRole('button', { name: 'Red lentil dahl' })
     const item = row.closest('li') ?? document.body
-    expect(item).toHaveClass('shadow-recessed', 'border-primary')
+    expect(item).toHaveClass('border-b', 'border-hairline')
+    expect(item.className).not.toMatch(/(?:^| )shadow-/)
     expect(item).not.toHaveClass('shadow-pressed')
     expect(noFill(item)).toEqual(['bg-transparent'])
     expect(row).toHaveClass('data-[focus-visible]:focus-ring')
@@ -741,30 +753,54 @@ describe('Scenario: Neumorphic hierarchy', () => {
       recipes().getByRole('button', { name: 'Red lentil dahl details' })
     )
     const rowChip = chip('tomato', 'row-dahl')
-    expect(rowChip).toHaveClass('shadow-chip', 'border')
+    expect(rowChip).toHaveClass('border-b', 'border-hairline', 'text-text')
     expect(noFill(rowChip)).toEqual(['bg-transparent'])
   })
 
-  it('leaves the Ingredients section outline as it was', () => {
+  it('leaves the Ingredients section flat with a hairline under its heading', () => {
     pick('dahl')
     renderList()
     expect(region('Ingredients')).not.toHaveClass('before:shadow-section')
-    expect(
-      screen.getByRole('heading', { level: 2, name: 'Ingredients' })
-        .firstElementChild
-    ).toHaveClass('shadow-raised', 'bg-bg')
+    expect(region('Ingredients').className).not.toMatch(
+      /(?:^| )(?:before:)?(?:border|shadow-|bg-)/
+    )
+    const heading = screen.getByRole('heading', {
+      level: 2,
+      name: 'Ingredients'
+    })
+    expect(heading).toHaveClass('bg-bg')
+    expect(heading.firstElementChild).toHaveClass('border-b', 'border-hairline')
+    expect(heading.firstElementChild).not.toHaveClass('shadow-raised')
   })
 
-  it('chips are raised platforms with an ink edge, no fill or gradient, and flat parts', () => {
+  it('ingredients are flat rows with a hairline divider, no fill or gradient, and flat parts', () => {
     pick('dahl')
     renderList()
     const tomato = chip('tomato')
     expect(tomato).toHaveClass(
       'shadow-chip',
-      'border',
-      'border-badge-produce-ink',
-      'text-badge-produce-ink'
+      'border-b',
+      'border-hairline',
+      'text-text'
     )
+    // Existing shadow classes remain, but their tokens draw no shadow.
+    const theme = readFileSync(
+      join(__dirname, '../../../styles/theme.css'),
+      'utf8'
+    )
+    for (const name of ['section', 'recessed', 'chip', 'chip-pressed']) {
+      const shadows = theme
+        .split(String.fromCharCode(10))
+        .map((line) => line.trim())
+        .filter((line) => line.startsWith('--shadow-' + name + ':'))
+        .map((line) =>
+          line
+            .slice(line.indexOf(':') + 1)
+            .replace(';', '')
+            .trim()
+        )
+      expect(shadows).toEqual(['none', 'none', 'none'])
+    }
     expect(noFill(tomato)).toEqual(['bg-transparent'])
     const check = within(tomato).getByTestId('chip-check')
     const chevron = chevronOf('tomato')

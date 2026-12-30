@@ -58,7 +58,7 @@ export const edgeToneOf = (section: ShopSection): string =>
   EDGE_TONE_CLASSES[sectionTone(section)]
 
 export const SMALL_BUTTON =
-  'inline-flex min-h-[44px] items-center justify-center rounded-pill border-2 border-current px-4 text-sm font-semibold data-[focus-visible]:focus-ring data-[pressed]:opacity-80'
+  'inline-flex min-h-[44px] items-center justify-center rounded-control border border-current px-3.5 font-sans text-sm font-medium data-[focus-visible]:focus-ring data-[pressed]:opacity-80'
 
 /**
  * The tick box drawn in the chip: ticked once crossed off. Flat (no fill or shadow) so only the
@@ -106,14 +106,17 @@ const ChipToggle: FC<{ chip: Chip; view: ChipView; warning: string }> = ({
           {chip.item !== null && <IngredientPicture id={chip.item.id} />}
           {displayName(chip)}
         </span>{' '}
-        <span className="text-xs">{amount}</span>
+        <span className="font-sans text-xs tabular-nums text-text-secondary">
+          {amount}
+        </span>
       </span>
     </Checkbox>
   )
 }
 
 /** What every chip shares: a pill with no fill, so it sits on whatever is behind it. */
-const CHIP_BASE = 'flex items-center gap-1 rounded-pill bg-transparent'
+const CHIP_BASE =
+  'flex items-center gap-1 border-b border-hairline bg-transparent py-0.5'
 
 /** A chip's depth: a small raised platform that sinks in once crossed off. */
 export const chipDepth = (crossed: boolean): string =>
@@ -128,14 +131,14 @@ export const chipClass = (
   chip: Pick<Chip, 'crossed' | 'section' | 'greyed'>
 ): string =>
   chip.greyed
-    ? `${CHIP_BASE} border-2 border-dashed border-text-secondary text-text-secondary`
-    : `${CHIP_BASE} border transition-shadow ${MOTION} ${chipDepth(
+    ? `${CHIP_BASE} border-dashed text-text-secondary`
+    : `${CHIP_BASE} transition-colors ${MOTION} ${chipDepth(
         chip.crossed
-      )} ${edgeToneOf(chip.section)}`
+      )} text-text`
 
 /** The chevron: flat inside the raised chip; it turns while its panel is open. */
 const CHEVRON =
-  'm-1 flex min-h-[36px] min-w-[36px] items-center justify-center rounded-pill data-[focus-visible]:focus-ring'
+  'm-1 flex min-h-[36px] min-w-[36px] items-center justify-center rounded-control text-text-secondary data-[focus-visible]:focus-ring'
 
 /** A chip and its chevron, coloured by its current category. */
 const ChipItem: FC<{ chip: Chip; view: ChipView }> = ({ chip, view }) => {
@@ -264,9 +267,9 @@ const ChipPanel: FC<{ chip: Chip; view: ChipView }> = ({ chip, view }) => {
           <div
             role="group"
             aria-label={t('chip.details', { name: displayName(chip) })}
-            className={`rounded-card border-2 p-1 ${toneOf(chip.section)}`}
+            className={`rounded-card border p-1 ${toneOf(chip.section)}`}
           >
-            <div className="flex flex-col gap-4 rounded-[10px] bg-surface p-3 text-text">
+            <div className="flex flex-col gap-4 rounded-control bg-surface p-3 text-text">
               {view.details(chip)}
             </div>
           </div>
@@ -282,8 +285,8 @@ const ChipPanel: FC<{ chip: Chip; view: ChipView }> = ({ chip, view }) => {
  */
 export const chipListClass = (rows: boolean): string =>
   rows
-    ? 'relative m-0 flex list-none flex-col gap-3 p-0'
-    : 'relative m-0 flex list-none flex-wrap gap-3 p-0'
+    ? 'relative m-0 flex list-none flex-col gap-0 p-0'
+    : 'relative m-0 flex list-none flex-wrap gap-2 p-0'
 
 export const ChipList: FC<{
   chips: readonly Chip[]
@@ -325,7 +328,7 @@ export const ChipGroups: FC<{
       >
         <h3
           id={groupHeadingId(group.section, view.scope)}
-          className="m-0 mb-2 text-sm font-semibold uppercase tracking-wide text-text-secondary"
+          className="m-0 mb-1.5 font-sans text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-text-secondary"
         >
           {categoryLabel(group.section)}
         </h3>

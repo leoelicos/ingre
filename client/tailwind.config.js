@@ -6,6 +6,10 @@ module.exports = {
   theme: {
     extend: {
       /* #192: the one breakpoint. Desktop (two columns, centred modal) from 576px; mobile below */
+      fontFamily: {
+        serif: ['var(--font-serif)'],
+        sans: ['var(--font-sans)']
+      },
       screens: {
         desk: '576px'
       },
@@ -28,6 +32,9 @@ module.exports = {
         /* picked card / active chip background */
         'chip-active': 'var(--color-chip-active)',
         border: 'var(--color-border)',
+        hairline: 'var(--border-hairline)',
+        sage: 'var(--accent-sage)',
+        danger: 'var(--status-danger)',
         /* dims the page behind the discovery sheet and modal (#192) */
         scrim: 'var(--color-scrim)',
         success: 'var(--color-success)',

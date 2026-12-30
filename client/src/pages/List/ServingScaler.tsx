@@ -44,7 +44,7 @@ export const ServingScaler: FC<{
           >
             −
           </Button>
-          <Input className="h-11 w-16 rounded-control border border-border bg-surface px-2 text-center text-text focus-visible:focus-ring" />
+          <Input className="h-11 w-16 rounded-control border border-border bg-surface px-2 text-center font-sans tabular-nums text-text focus-visible:focus-ring" />
           <Button
             slot="increment"
             className="h-11 w-11 rounded-control border border-border bg-surface text-text focus-visible:focus-ring"
@@ -53,9 +53,12 @@ export const ServingScaler: FC<{
           </Button>
         </Group>
       </NumberField>
-      <ul className="m-0 flex list-none flex-col gap-1 p-0 text-sm">
+      <ul className="m-0 flex list-none flex-col p-0 font-sans text-sm tabular-nums">
         {scaledLines(lines, portions, shown).map((line) => (
-          <li key={line.ingredientId}>
+          <li
+            key={line.ingredientId}
+            className="border-b border-hairline py-1.5"
+          >
             {translate('scaler.line', {
               name: capitaliseFirst(line.name),
               amount: scaledAmountText(line)

@@ -132,7 +132,7 @@ test.describe('ingredient chips (#181)', () => {
     ).toBeVisible()
   })
 
-  test('chips do not look joined: each has its own shadow and a gap from its neighbours', async ({
+  test('ingredients are separated by a hairline divider or a gap from their neighbours', async ({
     page
   }) => {
     await pickRows(page, DAHL)
@@ -150,29 +150,38 @@ test.describe('ingredient chips (#181)', () => {
       if (Math.abs(a.y - b.y) < 2)
         expect(b.x - a.right).toBeGreaterThanOrEqual(8)
     }
-    const shadows = await chips.evaluateAll((els) =>
-      els.map((el) => getComputedStyle(el).boxShadow)
+    const dividers = await chips.evaluateAll((els) =>
+      els.map((el) => {
+        const s = getComputedStyle(el)
+        return [s.boxShadow, s.borderBottomWidth, s.borderBottomStyle]
+      })
     )
-    shadows.forEach((s) => expect(s).not.toBe('none'))
+    expect(dividers.length).toBeGreaterThan(0)
+    dividers.forEach((d) => expect(d).toEqual(['none', '1px', 'solid']))
   })
 
-  test('neumorphic chip: a raised platform with no fill or gradient, pressed in once crossed off', async ({
+  test('ingredient row: flat with no fill or gradient, and crossed off without a shadow', async ({
     page
   }) => {
     await pickRows(page, DAHL)
     const tomato = chip(page, 'tomato')
     const shadow = () => tomato.evaluate((el) => getComputedStyle(el).boxShadow)
     const raised = await shadow()
-    expect(raised).not.toBe('none')
-    expect(raised).not.toContain('inset')
+    expect(raised).toBe('none')
     await expect(tomato).toHaveCSS('background-image', 'none')
     await expect(tomato).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
-    await expect(tomato).toHaveCSS('border-top-style', 'solid')
+    await expect(tomato).toHaveCSS('border-bottom-style', 'solid')
+    await expect(tomato).toHaveCSS('border-bottom-width', '1px')
     const check = tomato.getByTestId('chip-check')
     await expect(check).toHaveCSS('box-shadow', 'none')
     await expect(check).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
     await crossOff(page, 'tomato')
-    await expect.poll(shadow).toContain('inset')
+    await expect.poll(shadow).toBe('none')
+    await expect(tomato).toHaveCSS('border-bottom-style', 'solid')
+    await expect(tomato.locator('.line-through')).toHaveCSS(
+      'text-decoration-line',
+      'line-through'
+    )
     await expect(check).toHaveCSS('box-shadow', 'none')
     await expect(check).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
   })

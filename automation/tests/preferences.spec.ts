@@ -6,8 +6,8 @@ import { explore, openExplore } from './page'
 /* The Preferences form on Profile: inline and submit validation, keyboard, and app-wide effect. */
 
 const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']
-const LIGHT_BG = 'rgb(255, 248, 240)'
-const DARK_BG = 'rgb(20, 24, 21)'
+const LIGHT_BG = 'rgb(248, 244, 236)'
+const DARK_BG = 'rgb(24, 22, 19)'
 
 const form = (page: Page): Locator =>
   page.getByRole('form', { name: 'Preferences' })

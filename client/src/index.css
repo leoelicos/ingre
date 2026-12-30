@@ -6,7 +6,7 @@
 
 @layer base {
   html {
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-sans);
     font-size: 16px;
     line-height: 1.5;
   }
@@ -22,8 +22,7 @@
      closing brackets off the start of a line. Not word-break: keep-all, which would stop
      unspaced Japanese wrapping at all and overflow narrow screens. */
   html:lang(ja) {
-    font-family: 'Poppins', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
-      'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif;
+    font-family: var(--font-sans);
     line-break: strict;
     overflow-wrap: anywhere;
   }
@@ -50,7 +49,7 @@
   a {
     color: var(--color-primary);
     text-decoration: underline;
-    text-underline-offset: 2px;
+    text-underline-offset: 3px;
   }
   a:hover {
     color: var(--color-primary);

@@ -105,7 +105,7 @@ const GROUP_HEADING =
   'm-0 mb-2 text-sm font-semibold uppercase tracking-wide text-text-secondary'
 
 const RESULT =
-  'flex min-h-[44px] w-full flex-col items-start rounded-control border-l-4 bg-bg px-3 py-1 text-left text-text shadow-raised data-[pressed]:shadow-pressed data-[focus-visible]:focus-ring'
+  'flex min-h-[44px] w-full flex-col items-start rounded-control border-l-4 px-3 py-1 text-left text-text shadow-raised data-[pressed]:shadow-pressed data-[focus-visible]:focus-ring'
 
 /** An ingredient result: adds it to Extra (#192: the sheet stays open and says so). */
 const IngredientResult: FC<{

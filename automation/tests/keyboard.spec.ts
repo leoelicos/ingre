@@ -48,7 +48,7 @@ test.describe('search placement and keyboard (#228)', () => {
     await page.goto('/')
     await pickRows(page, DAHL, CURRY)
     await scrollDown(page)
-    await nav(page).getByRole('link', { name: 'Explore' }).click()
+    await nav(page).getByRole('link', { name: 'Discover' }).click()
     await expect(searchBox(page)).toBeFocused()
     await expectHigh(page)
   })

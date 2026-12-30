@@ -1,116 +1,104 @@
 /*
- * Ingre theme: the single source of truth for colours and shape.
- * Change a palette by editing the values in this file only.
- * Components must reference these tokens (var(--…)), never raw colours.
+ * Ingre editorial theme: the single source of truth for colours, typography and shape.
+ * Light ("Warm Parchment") and Dark ("Evening Bistro") semantic tokens.
+ * Components must reference these tokens (var(--…)), never raw hex colours.
  */
 :root {
-  /* palette */
-  --palette-cream: #fff8f0;
-  --palette-white: #ffffff;
-  --palette-green: #2f7d4f;
-  --palette-coral: #e8553d;
-  --palette-ink: #2b2b2b;
-  --palette-stone: #6b6460;
-  --palette-amber: #b45309;
+  /* typography */
+  --font-serif: 'Cormorant Garamond', 'EB Garamond', 'Shippori Mincho',
+    'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Source Sans 3', 'Hiragino Kaku Gothic ProN',
+    'Yu Gothic', 'Poppins', 'Open Sans Variable', system-ui, sans-serif;
+
+  /* semantic editorial tokens — Warm Parchment */
+  --bg-canvas: #f8f4ec;
+  --bg-surface: #fffdf8;
+  --ink-primary: #1f1b17;
+  --ink-secondary: #5c544b;
+  --accent-primary: #3b4d3a;
+  --accent-sage: #3b4d3a;
+  --on-accent-primary: #fffdf8;
+  --border-hairline: rgba(31, 27, 23, 0.14);
+  --status-danger: #7a2e2e;
   --palette-yellow: #ffd23f;
 
   /* surfaces */
-  --color-bg: var(--palette-cream); /* page background */
-  --color-surface: var(--palette-white); /* cards, panels */
-  --color-highlight: var(--palette-cream); /* subtle tinted background */
+  --color-bg: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-highlight: #f2ece0;
 
   /* brand */
-  --color-primary: var(--palette-green); /* primary actions/links */
-  --color-on-primary: var(--palette-white); /* text on primary */
-  /* accent: icons and large labels only — never small white text on it */
-  --color-accent: var(--palette-coral);
-  --color-brand: var(--palette-green); /* logo/brand wordmark */
-  --color-success: var(--palette-green); /* completed/checked state */
-  --color-allergen: var(
-    --palette-amber
-  ); /* allergen warnings (.recipe-allergens) */
-  --color-error: var(
-    --palette-amber
-  ); /* form errors: always with words, never colour alone */
+  --color-primary: var(--accent-primary);
+  --color-on-primary: var(--on-accent-primary);
+  --color-accent: var(--status-danger);
+  --color-brand: var(--accent-primary);
+  --color-success: var(--accent-sage);
+  --color-allergen: var(--status-danger);
+  --color-error: var(--status-danger);
 
-  /* the War room's big mic (t34u): yellow in both themes, with ink on it (12:1) */
+  /* the Kitchen's big mic (t34u): yellow in both themes, with ink on it */
   --color-mic: var(--palette-yellow);
-  --color-on-mic: var(--palette-ink);
+  --color-on-mic: #1f1b17;
 
   /* text */
-  --color-text: var(--palette-ink);
-  --color-text-secondary: var(--palette-stone);
-  --color-text-strong: var(--palette-ink); /* high-contrast icons */
-  /* placeholder: ≥4.5:1 on cream */
-  --color-placeholder: #6b7280;
-  /* "Added" pill text on the dinner tint */
-  --color-added-pill: #276b43;
+  --color-text: var(--ink-primary);
+  --color-text-secondary: var(--ink-secondary);
+  --color-text-strong: var(--ink-primary);
+  --color-placeholder: var(--ink-secondary);
+  --color-added-pill: var(--accent-sage);
 
   /* lines */
-  --color-border: var(--palette-stone);
+  --color-border: #736a60;
 
   /* behind the discovery sheet and modal (#192) */
-  --color-scrim: rgba(43, 43, 43, 0.5);
+  --color-scrim: rgba(31, 27, 23, 0.45);
 
   /* card header tint (photo-free) */
-  --color-tint-dinner: #e6f2ea;
-  /* darker shade of the tint for card illustrations */
-  --color-tint-dinner-ink: #8fbf9f;
+  --color-tint-dinner: #ebe5d8;
+  --color-tint-dinner-ink: #5c544b;
   --color-chip-active: var(--color-tint-dinner);
 
-  /* section colours (chips, category tabs): background + ink per shop section (#154); ink on bg >= 6.7:1 */
-  --color-badge-produce: #dcefe2;
-  --color-badge-produce-ink: #1f5a36;
-  --color-badge-meat: #fbdde8;
-  --color-badge-meat-ink: #9d174d;
-  --color-badge-dairy: #f1f0c0;
-  --color-badge-dairy-ink: #4b5200;
-  --color-badge-fruit: #ffdcae;
-  --color-badge-fruit-ink: #8a3f00;
-  --color-badge-seafood: #d3e7fb;
-  --color-badge-seafood-ink: #0b4a8f;
-  --color-badge-deli: #ebe1da;
-  --color-badge-deli-ink: #4e3b2e;
-  --color-badge-bakery: #f4e9cf;
-  --color-badge-bakery-ink: #674708;
-  --color-badge-pantry: #ece4f3;
-  --color-badge-pantry-ink: #5b2f7a;
-  --color-badge-frozen: #d7eff3;
-  --color-badge-frozen-ink: #0b5864;
-  --color-badge-neutral: #e8e6e4;
-  --color-badge-neutral-ink: #4a4542;
+  /* aisle tags: desaturated low-opacity tonal fills with --ink-primary text */
+  --color-badge-produce: #ecece2;
+  --color-badge-produce-ink: #1f1b17;
+  --color-badge-meat: #f0e6e2;
+  --color-badge-meat-ink: #1f1b17;
+  --color-badge-dairy: #f1ede0;
+  --color-badge-dairy-ink: #1f1b17;
+  --color-badge-fruit: #f2e9dc;
+  --color-badge-fruit-ink: #1f1b17;
+  --color-badge-seafood: #e5ebed;
+  --color-badge-seafood-ink: #1f1b17;
+  --color-badge-deli: #ece6de;
+  --color-badge-deli-ink: #1f1b17;
+  --color-badge-bakery: #f1ebd8;
+  --color-badge-bakery-ink: #1f1b17;
+  --color-badge-pantry: #ebe6ec;
+  --color-badge-pantry-ink: #1f1b17;
+  --color-badge-frozen: #e5eceb;
+  --color-badge-frozen-ink: #1f1b17;
+  --color-badge-neutral: #ebe6dc;
+  --color-badge-neutral-ink: #1f1b17;
 
   /* inverse: text on a var(--color-text) background (the Undo note) */
-  --color-inverse-text: var(--palette-white);
+  --color-inverse-text: var(--bg-surface);
 
   /* print: black on white */
   --color-print-ink: #000000;
   --color-print-paper: #ffffff;
 
-  /* elevation */
-  --shadow-card: 0 2px 8px rgba(43, 43, 43, 0.08);
-  /* soft neumorphism for recipe rows (#179): raised, and pressed in once selected */
-  --shadow-raised: 5px 5px 12px rgba(43, 43, 43, 0.16),
-    -5px -5px 12px rgba(255, 255, 255, 0.9);
-  --shadow-pressed: inset 4px 4px 9px rgba(43, 43, 43, 0.18),
-    inset -4px -4px 9px rgba(255, 255, 255, 0.85);
-  /*
-   * neumorphic hierarchy: the Recipes section is raised (large, soft), each recipe row is
-   * recessed into it (smaller, tighter), and each chip is raised again (small). Shadows only
-   * add depth: every level also has an outline of at least 3:1 against its background.
-   */
-  --shadow-section: 8px 8px 20px rgba(43, 43, 43, 0.14),
-    -8px -8px 20px rgba(255, 255, 255, 0.9);
-  --shadow-recessed: inset 3px 3px 6px rgba(43, 43, 43, 0.16),
-    inset -3px -3px 6px rgba(255, 255, 255, 0.85);
-  --shadow-chip: 2px 2px 4px rgba(43, 43, 43, 0.2),
-    -2px -2px 4px rgba(255, 255, 255, 0.9);
-  --shadow-chip-pressed: inset 2px 2px 3px rgba(43, 43, 43, 0.2),
-    inset -2px -2px 3px rgba(255, 255, 255, 0.85);
+  /* elevation (flat editorial geometry) */
+  --shadow-card: 0 1px 3px rgba(31, 27, 23, 0.06);
+  --shadow-raised: 0 1px 2px rgba(31, 27, 23, 0.06);
+  --shadow-pressed: none;
+  --shadow-section: none;
+  --shadow-recessed: none;
+  --shadow-chip: none;
+  --shadow-chip-pressed: none;
 
   /* shape */
-  --radius-card: 12px;
-  --radius-control: 8px;
+  --radius-card: 6px;
+  --radius-control: 4px;
   --radius-pill: 999px;
 
   /* layout */
@@ -122,177 +110,165 @@
 }
 
 /*
- * Dark mode (#165): follows the device setting unless the reader picked Light or Dark in
- * Profile > Preferences, which sets data-theme on <html>. Only the values change; every
- * component keeps using the same tokens, so nothing else needs a dark variant.
- * Text >= 4.5:1 and icons/outlines >= 3:1 on bg and surface (badgeContrast test).
- * The forced-dark block below repeats these values; a test keeps the two identical.
+ * Dark mode ("Evening Bistro"): follows system preference unless data-theme='light' is set.
+ * Forced-dark block below repeats these values.
  */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    /* palette */
-    --palette-night: #141815;
-    --palette-charcoal: #202622;
-    --palette-mint: #74c995;
-    --palette-salmon: #ff8a73;
-    --palette-paper: #f2ede7;
-    --palette-ash: #bdb5ae;
-    --palette-gold: #f5b041;
+    /* semantic editorial tokens — Evening Bistro */
+    --bg-canvas: #181613;
+    --bg-surface: #231f1b;
+    --ink-primary: #ede6da;
+    --ink-secondary: #a99f91;
+    --accent-primary: #c9a96e;
+    --accent-sage: #8fa88b;
+    --on-accent-primary: #181613;
+    --border-hairline: rgba(237, 230, 218, 0.14);
+    --status-danger: #d17d73;
 
     /* surfaces */
-    --color-bg: var(--palette-night);
-    --color-surface: var(--palette-charcoal);
-    --color-highlight: #1a1f1b;
+    --color-bg: var(--bg-canvas);
+    --color-surface: var(--bg-surface);
+    --color-highlight: #1e1b17;
 
     /* brand */
-    --color-primary: var(--palette-mint);
-    --color-on-primary: #0f1a13;
-    --color-accent: var(--palette-salmon);
-    --color-brand: var(--palette-mint);
-    --color-success: var(--palette-mint);
-    --color-allergen: var(--palette-gold);
-    --color-error: var(--palette-gold);
+    --color-primary: var(--accent-primary);
+    --color-on-primary: var(--on-accent-primary);
+    --color-accent: var(--status-danger);
+    --color-brand: var(--accent-primary);
+    --color-success: var(--accent-sage);
+    --color-allergen: var(--status-danger);
+    --color-error: var(--status-danger);
 
     /* text */
-    --color-text: var(--palette-paper);
-    --color-text-secondary: var(--palette-ash);
-    --color-text-strong: #ffffff;
-    --color-placeholder: #a8a09a;
-    --color-added-pill: #8fdcae;
+    --color-text: var(--ink-primary);
+    --color-text-secondary: var(--ink-secondary);
+    --color-text-strong: var(--ink-primary);
+    --color-placeholder: var(--ink-secondary);
+    --color-added-pill: var(--accent-sage);
 
     /* lines */
-    --color-border: #8a827c;
+    --color-border: #8b8175;
 
-    --color-scrim: rgba(0, 0, 0, 0.65);
+    --color-scrim: rgba(15, 13, 11, 0.7);
 
     /* meal tints */
-    --color-tint-dinner: #1f3a2a;
-    --color-tint-dinner-ink: #4f8f66;
+    --color-tint-dinner: #2e2923;
+    --color-tint-dinner-ink: #8fa88b;
     --color-chip-active: var(--color-tint-dinner);
 
-    /* section colours: dark background + light ink per shop section; ink on bg >= 8:1 */
-    --color-badge-produce: #1e3b29;
-    --color-badge-produce-ink: #a6e0bb;
-    --color-badge-meat: #4a1530;
-    --color-badge-meat-ink: #ffc2d9;
-    --color-badge-dairy: #3a3d0e;
-    --color-badge-dairy-ink: #e4e68a;
-    --color-badge-fruit: #4f2a05;
-    --color-badge-fruit-ink: #ffc994;
-    --color-badge-seafood: #12325a;
-    --color-badge-seafood-ink: #a9d0fb;
-    --color-badge-deli: #3a2e26;
-    --color-badge-deli-ink: #e6d3c4;
-    --color-badge-bakery: #3f3210;
-    --color-badge-bakery-ink: #f0d999;
-    --color-badge-pantry: #36234a;
-    --color-badge-pantry-ink: #dcc3f2;
-    --color-badge-frozen: #103c44;
-    --color-badge-frozen-ink: #a3e3ee;
-    --color-badge-neutral: #34312f;
-    --color-badge-neutral-ink: #dcd7d3;
+    /* aisle tags: desaturated low-opacity tonal fills with --ink-primary text */
+    --color-badge-produce: #262b24;
+    --color-badge-produce-ink: #ede6da;
+    --color-badge-meat: #302524;
+    --color-badge-meat-ink: #ede6da;
+    --color-badge-dairy: #2e2c22;
+    --color-badge-dairy-ink: #ede6da;
+    --color-badge-fruit: #302820;
+    --color-badge-fruit-ink: #ede6da;
+    --color-badge-seafood: #23292e;
+    --color-badge-seafood-ink: #ede6da;
+    --color-badge-deli: #2c2723;
+    --color-badge-deli-ink: #ede6da;
+    --color-badge-bakery: #2f2a21;
+    --color-badge-bakery-ink: #ede6da;
+    --color-badge-pantry: #2a252d;
+    --color-badge-pantry-ink: #ede6da;
+    --color-badge-frozen: #222b2c;
+    --color-badge-frozen-ink: #ede6da;
+    --color-badge-neutral: #2b2723;
+    --color-badge-neutral-ink: #ede6da;
 
-    --color-inverse-text: var(--palette-night);
+    --color-inverse-text: var(--bg-canvas);
 
-    /* elevation */
-    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.5);
-    --shadow-raised: 5px 5px 12px rgba(0, 0, 0, 0.6),
-      -4px -4px 10px rgba(255, 255, 255, 0.06);
-    --shadow-pressed: inset 4px 4px 9px rgba(0, 0, 0, 0.65),
-      inset -3px -3px 8px rgba(255, 255, 255, 0.06);
-    --shadow-section: 8px 8px 20px rgba(0, 0, 0, 0.55),
-      -6px -6px 16px rgba(255, 255, 255, 0.05);
-    --shadow-recessed: inset 3px 3px 6px rgba(0, 0, 0, 0.6),
-      inset -2px -2px 5px rgba(255, 255, 255, 0.06);
-    --shadow-chip: 2px 2px 4px rgba(0, 0, 0, 0.6),
-      -1px -1px 3px rgba(255, 255, 255, 0.08);
-    --shadow-chip-pressed: inset 2px 2px 3px rgba(0, 0, 0, 0.6),
-      inset -1px -1px 2px rgba(255, 255, 255, 0.06);
+    /* elevation (flat editorial geometry) */
+    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.32);
+    --shadow-raised: 0 1px 2px rgba(0, 0, 0, 0.28);
+    --shadow-pressed: none;
+    --shadow-section: none;
+    --shadow-recessed: none;
+    --shadow-chip: none;
+    --shadow-chip-pressed: none;
 
     color-scheme: dark;
   }
 }
 
-/* Dark picked in Preferences, whatever the device says: the same values as above. */
 :root[data-theme='dark'] {
-  /* palette */
-  --palette-night: #141815;
-  --palette-charcoal: #202622;
-  --palette-mint: #74c995;
-  --palette-salmon: #ff8a73;
-  --palette-paper: #f2ede7;
-  --palette-ash: #bdb5ae;
-  --palette-gold: #f5b041;
+  /* semantic editorial tokens — Evening Bistro */
+  --bg-canvas: #181613;
+  --bg-surface: #231f1b;
+  --ink-primary: #ede6da;
+  --ink-secondary: #a99f91;
+  --accent-primary: #c9a96e;
+  --accent-sage: #8fa88b;
+  --on-accent-primary: #181613;
+  --border-hairline: rgba(237, 230, 218, 0.14);
+  --status-danger: #d17d73;
 
   /* surfaces */
-  --color-bg: var(--palette-night);
-  --color-surface: var(--palette-charcoal);
-  --color-highlight: #1a1f1b;
+  --color-bg: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-highlight: #1e1b17;
 
   /* brand */
-  --color-primary: var(--palette-mint);
-  --color-on-primary: #0f1a13;
-  --color-accent: var(--palette-salmon);
-  --color-brand: var(--palette-mint);
-  --color-success: var(--palette-mint);
-  --color-allergen: var(--palette-gold);
-  --color-error: var(--palette-gold);
+  --color-primary: var(--accent-primary);
+  --color-on-primary: var(--on-accent-primary);
+  --color-accent: var(--status-danger);
+  --color-brand: var(--accent-primary);
+  --color-success: var(--accent-sage);
+  --color-allergen: var(--status-danger);
+  --color-error: var(--status-danger);
 
   /* text */
-  --color-text: var(--palette-paper);
-  --color-text-secondary: var(--palette-ash);
-  --color-text-strong: #ffffff;
-  --color-placeholder: #a8a09a;
-  --color-added-pill: #8fdcae;
+  --color-text: var(--ink-primary);
+  --color-text-secondary: var(--ink-secondary);
+  --color-text-strong: var(--ink-primary);
+  --color-placeholder: var(--ink-secondary);
+  --color-added-pill: var(--accent-sage);
 
   /* lines */
-  --color-border: #8a827c;
+  --color-border: #8b8175;
 
-  --color-scrim: rgba(0, 0, 0, 0.65);
+  --color-scrim: rgba(15, 13, 11, 0.7);
 
   /* meal tints */
-  --color-tint-dinner: #1f3a2a;
-  --color-tint-dinner-ink: #4f8f66;
+  --color-tint-dinner: #2e2923;
+  --color-tint-dinner-ink: #8fa88b;
   --color-chip-active: var(--color-tint-dinner);
 
-  /* section colours: dark background + light ink per shop section; ink on bg >= 8:1 */
-  --color-badge-produce: #1e3b29;
-  --color-badge-produce-ink: #a6e0bb;
-  --color-badge-meat: #4a1530;
-  --color-badge-meat-ink: #ffc2d9;
-  --color-badge-dairy: #3a3d0e;
-  --color-badge-dairy-ink: #e4e68a;
-  --color-badge-fruit: #4f2a05;
-  --color-badge-fruit-ink: #ffc994;
-  --color-badge-seafood: #12325a;
-  --color-badge-seafood-ink: #a9d0fb;
-  --color-badge-deli: #3a2e26;
-  --color-badge-deli-ink: #e6d3c4;
-  --color-badge-bakery: #3f3210;
-  --color-badge-bakery-ink: #f0d999;
-  --color-badge-pantry: #36234a;
-  --color-badge-pantry-ink: #dcc3f2;
-  --color-badge-frozen: #103c44;
-  --color-badge-frozen-ink: #a3e3ee;
-  --color-badge-neutral: #34312f;
-  --color-badge-neutral-ink: #dcd7d3;
+  /* aisle tags: desaturated low-opacity tonal fills with --ink-primary text */
+  --color-badge-produce: #262b24;
+  --color-badge-produce-ink: #ede6da;
+  --color-badge-meat: #302524;
+  --color-badge-meat-ink: #ede6da;
+  --color-badge-dairy: #2e2c22;
+  --color-badge-dairy-ink: #ede6da;
+  --color-badge-fruit: #302820;
+  --color-badge-fruit-ink: #ede6da;
+  --color-badge-seafood: #23292e;
+  --color-badge-seafood-ink: #ede6da;
+  --color-badge-deli: #2c2723;
+  --color-badge-deli-ink: #ede6da;
+  --color-badge-bakery: #2f2a21;
+  --color-badge-bakery-ink: #ede6da;
+  --color-badge-pantry: #2a252d;
+  --color-badge-pantry-ink: #ede6da;
+  --color-badge-frozen: #222b2c;
+  --color-badge-frozen-ink: #ede6da;
+  --color-badge-neutral: #2b2723;
+  --color-badge-neutral-ink: #ede6da;
 
-  --color-inverse-text: var(--palette-night);
+  --color-inverse-text: var(--bg-canvas);
 
-  /* elevation */
-  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.5);
-  --shadow-raised: 5px 5px 12px rgba(0, 0, 0, 0.6),
-    -4px -4px 10px rgba(255, 255, 255, 0.06);
-  --shadow-pressed: inset 4px 4px 9px rgba(0, 0, 0, 0.65),
-    inset -3px -3px 8px rgba(255, 255, 255, 0.06);
-  --shadow-section: 8px 8px 20px rgba(0, 0, 0, 0.55),
-    -6px -6px 16px rgba(255, 255, 255, 0.05);
-  --shadow-recessed: inset 3px 3px 6px rgba(0, 0, 0, 0.6),
-    inset -2px -2px 5px rgba(255, 255, 255, 0.06);
-  --shadow-chip: 2px 2px 4px rgba(0, 0, 0, 0.6),
-    -1px -1px 3px rgba(255, 255, 255, 0.08);
-  --shadow-chip-pressed: inset 2px 2px 3px rgba(0, 0, 0, 0.6),
-    inset -1px -1px 2px rgba(255, 255, 255, 0.06);
+  /* elevation (flat editorial geometry) */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.32);
+  --shadow-raised: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-pressed: none;
+  --shadow-section: none;
+  --shadow-recessed: none;
+  --shadow-chip: none;
+  --shadow-chip-pressed: none;
 
   color-scheme: dark;
 }

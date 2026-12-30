@@ -26,14 +26,12 @@ describe('App', () => {
     returning()
   })
 
-  it("opens the War room from the header, in the page's one main landmark (#207)", async () => {
+  it("opens the Kitchen from the header, in the page's one main landmark (#207)", async () => {
     openAt('/')
-    await userEvent
-      .setup()
-      .click(screen.getByRole('link', { name: 'War room' }))
+    await userEvent.setup().click(screen.getByRole('link', { name: 'Kitchen' }))
     const heading = await screen.findByRole('heading', {
       level: 1,
-      name: 'War room'
+      name: 'Kitchen'
     })
     expect(screen.getByRole('main')).toContainElement(heading)
     expect(
@@ -43,7 +41,7 @@ describe('App', () => {
 
   it('opens on the one page: the header, Recipes, Ingredients and the FAB, no search (#164, #179, #192)', () => {
     openAt('/')
-    expect(screen.getByRole('link', { name: 'INGRE' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'ingré' })).toHaveAttribute(
       'href',
       '/'
     )

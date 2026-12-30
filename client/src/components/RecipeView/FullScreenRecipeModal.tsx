@@ -10,7 +10,7 @@ import {
 import { useT } from '../../i18n'
 
 const CLOSE_BUTTON =
-  'inline-flex min-h-12 shrink-0 items-center gap-2 rounded-pill border-2 border-primary bg-primary px-4 font-semibold text-on-primary data-[focus-visible]:focus-ring'
+  'inline-flex min-h-11 shrink-0 items-center gap-2 rounded-control border border-primary bg-primary px-4 font-sans text-sm font-medium text-on-primary data-[focus-visible]:focus-ring'
 
 /**
  * A whole-screen view of one recipe. React Aria's modal gives it role="dialog" and
@@ -59,17 +59,17 @@ export const FullScreenRecipeModal: FC<{
       onOpenChange={onClose}
       /* Escape is handled above, so an open inner area can take it first */
       isKeyboardDismissDisabled
-      className="fixed inset-0 z-50 flex bg-bg"
+      className="fixed inset-0 z-50 flex bg-surface"
     >
-      <Modal className="flex h-[100dvh] w-full flex-col bg-bg text-text">
+      <Modal className="flex h-[100dvh] w-full flex-col bg-surface text-text">
         <Dialog
           ref={dialog}
           className="flex min-h-0 flex-1 flex-col outline-none"
         >
-          <header className="sticky top-0 z-10 flex shrink-0 items-center gap-3 border-b border-border bg-surface px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))]">
+          <header className="sticky top-0 z-10 flex shrink-0 items-center gap-4 border-b border-hairline bg-surface px-5 pb-4 pt-[max(1.25rem,env(safe-area-inset-top))]">
             <Heading
               slot="title"
-              className="m-0 min-w-0 flex-1 break-words text-xl font-bold text-text"
+              className="m-0 min-w-0 flex-1 break-words font-serif text-2xl font-medium tracking-[-0.01em] text-text sm:text-3xl"
             >
               {title}
             </Heading>
@@ -82,8 +82,8 @@ export const FullScreenRecipeModal: FC<{
               <span>{t('recipeView.close')}</span>
             </Button>
           </header>
-          <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-4">
-            <div className="mx-auto flex w-full max-w-layout flex-col gap-4">
+          <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-6">
+            <div className="mx-auto flex w-full max-w-layout flex-col gap-6">
               {children}
             </div>
           </div>

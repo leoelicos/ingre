@@ -118,8 +118,8 @@ describe('badge colours', () => {
   })
 
   it('resolves var() references and falls back to the light value', () => {
-    expect(resolve('light', 'color-primary')).toBe('#2f7d4f')
-    expect(resolve('dark', 'color-primary')).toBe('#74c995')
+    expect(resolve('light', 'color-primary')).toBe('#3b4d3a')
+    expect(resolve('dark', 'color-primary')).toBe('#c9a96e')
     expect(resolve('dark', 'color-print-ink')).toBe('#000000')
     expect(resolve('dark', 'no-such-token')).toBe('')
   })

@@ -10,13 +10,13 @@ const tab = (page: Page, name: string): Locator =>
   nav(page).getByRole('link', { name, exact: true })
 
 test.describe('four tabs (#227)', () => {
-  test('Explore, Inventory, Cook and Profile, in that order, with Explore current on load', async ({
+  test('Discover, Pantry, Cook and Profile, in that order, with Discover current on load', async ({
     page
   }) => {
     await page.goto('/')
     const links = nav(page).getByRole('link')
-    await expect(links).toHaveText(['Explore', 'Inventory', 'Cook', 'Profile'])
-    await expect(tab(page, 'Explore')).toHaveAttribute('aria-current', 'page')
+    await expect(links).toHaveText(['Discover', 'Pantry', 'Cook', 'Profile'])
+    await expect(tab(page, 'Discover')).toHaveAttribute('aria-current', 'page')
     await expect(tab(page, 'Cook')).not.toHaveAttribute('aria-current', /.*/)
   })
 
@@ -27,7 +27,7 @@ test.describe('four tabs (#227)', () => {
     const height = page.viewportSize()?.height ?? 0
     const onList = await box(nav(page))
     expect(onList.y + onList.height).toBeCloseTo(height, 0)
-    for (const name of ['Explore', 'Inventory', 'Cook', 'Profile']) {
+    for (const name of ['Discover', 'Pantry', 'Cook', 'Profile']) {
       const h = (await box(tab(page, name))).height
       expect(h).toBeGreaterThanOrEqual(44)
     }
@@ -38,7 +38,7 @@ test.describe('four tabs (#227)', () => {
     expect(await box(nav(page))).toEqual(onList)
   })
 
-  test('Cook takes you to Recipes, Inventory to Ingredients, and each is then the current tab', async ({
+  test('Cook takes you to Recipes, Pantry to Ingredients, and each is then the current tab', async ({
     page
   }) => {
     await page.goto('/')
@@ -49,8 +49,8 @@ test.describe('four tabs (#227)', () => {
     await expect(
       page.getByRole('region', { name: 'Recipes', exact: true })
     ).toBeInViewport()
-    await tab(page, 'Inventory').click()
-    await expect(tab(page, 'Inventory')).toHaveAttribute('aria-current', 'page')
+    await tab(page, 'Pantry').click()
+    await expect(tab(page, 'Pantry')).toHaveAttribute('aria-current', 'page')
     const ingredients = page.getByRole('heading', {
       level: 2,
       name: /^Ingredients/
@@ -60,7 +60,7 @@ test.describe('four tabs (#227)', () => {
 
   test('Explore takes you back to the search, expanded', async ({ page }) => {
     await page.goto('/#cook')
-    await tab(page, 'Explore').click()
+    await tab(page, 'Discover').click()
     await expect(searchBox(page)).toBeFocused()
     await expect(explore(page)).toBeVisible()
   })

@@ -14,15 +14,15 @@ describe('section tones', () => {
     SHOP_SECTIONS.forEach((s) => expect(BADGE_TONES).toContain(sectionTone(s)))
     BADGE_TONES.forEach((tone) =>
       expect(TONE_CLASSES[tone]).toBe(
-        `bg-badge-${tone} text-badge-${tone}-ink border-badge-${tone}-ink`
+        `bg-badge-${tone} text-badge-${tone}-ink border-hairline`
       )
     )
   })
 
-  it('gives every tone a chip edge: ink text and outline, and no fill', () => {
+  it('gives every tone a tonal fill with primary ink and no outline', () => {
     BADGE_TONES.forEach((tone) =>
       expect(EDGE_TONE_CLASSES[tone]).toBe(
-        `text-badge-${tone}-ink border-badge-${tone}-ink`
+        `bg-badge-${tone} text-badge-${tone}-ink border-transparent`
       )
     )
   })

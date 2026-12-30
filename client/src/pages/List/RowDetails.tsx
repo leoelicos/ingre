@@ -79,12 +79,19 @@ const Heart: FC<{
 const OriginalChip: FC<{ line: CopyLine }> = ({ line }) => (
   <li
     data-ingredient={line.ingredientId}
-    className={`flex flex-col rounded-pill border bg-transparent px-3 py-1 leading-tight shadow-chip ${edgeToneOf(
-      startSection(line.item)
-    )}`}
+    className="flex items-baseline justify-between gap-4 border-b border-hairline py-2 leading-snug text-text"
   >
-    <span className="font-semibold">{displayName(line)}</span>
-    <span className="text-xs">
+    <span className="inline-flex min-w-0 items-center gap-2 font-sans font-medium">
+      <span>{displayName(line)}</span>
+      <span
+        className={`rounded-control px-1.5 py-0.5 font-sans text-[0.7rem] ${edgeToneOf(
+          startSection(line.item)
+        )}`}
+      >
+        {startSection(line.item)}
+      </span>
+    </span>
+    <span className="shrink-0 font-sans text-sm tabular-nums text-text-secondary">
       {amountText(line.quantity, line.measure, line.item)}
     </span>
   </li>
@@ -114,7 +121,7 @@ export const OriginalDetails: FC<{
       />
       <div>
         <h3 className={ROW_HEADING}>{translate('ingredients.title')}</h3>
-        <ul className="m-0 mt-2 flex list-none flex-wrap gap-2 p-0">
+        <ul className="m-0 mt-2 flex list-none flex-col p-0">
           {lines.map((line) => (
             <OriginalChip
               key={line.ingredientId}
@@ -159,7 +166,7 @@ const PortionsField: FC<{
   >
     <Label className="text-sm font-semibold">{translate('row.portions')}</Label>
     <Group>
-      <Input className="h-11 w-16 rounded-control border border-border bg-surface px-2 text-center text-text focus-visible:focus-ring" />
+      <Input className="h-11 w-16 rounded-control border border-border bg-surface px-2 text-center font-sans tabular-nums text-text focus-visible:focus-ring" />
     </Group>
   </NumberField>
 )

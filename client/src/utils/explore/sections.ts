@@ -45,18 +45,18 @@ export const SECTION_TONE: Readonly<Record<ExploreSection, BadgeTone>> = {
   other: 'neutral'
 }
 
-/** Left accent bar per section, written out in full so Tailwind can see it. */
+/** Tonal fill per section, written out in full so Tailwind can see it. */
 export const SECTION_ACCENT: Readonly<Record<ExploreSection, string>> = {
-  vegetables: 'border-badge-produce-ink',
-  fruit: 'border-badge-fruit-ink',
-  meat: 'border-badge-meat-ink',
-  seafood: 'border-badge-seafood-ink',
-  dairy: 'border-badge-dairy-ink',
-  deli: 'border-badge-deli-ink',
-  bakery: 'border-badge-bakery-ink',
-  pantry: 'border-badge-pantry-ink',
-  frozen: 'border-badge-frozen-ink',
-  other: 'border-badge-neutral-ink'
+  vegetables: 'bg-badge-produce text-badge-produce-ink border-transparent',
+  fruit: 'bg-badge-fruit text-badge-fruit-ink border-transparent',
+  meat: 'bg-badge-meat text-badge-meat-ink border-transparent',
+  seafood: 'bg-badge-seafood text-badge-seafood-ink border-transparent',
+  dairy: 'bg-badge-dairy text-badge-dairy-ink border-transparent',
+  deli: 'bg-badge-deli text-badge-deli-ink border-transparent',
+  bakery: 'bg-badge-bakery text-badge-bakery-ink border-transparent',
+  pantry: 'bg-badge-pantry text-badge-pantry-ink border-transparent',
+  frozen: 'bg-badge-frozen text-badge-frozen-ink border-transparent',
+  other: 'bg-badge-neutral text-badge-neutral-ink border-transparent'
 }
 
 const FROM_SHOP: Readonly<Record<ShopSection, ExploreSection>> = {

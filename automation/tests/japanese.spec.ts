@@ -49,7 +49,7 @@ test.describe('Japanese (ja)', () => {
       await expect(page).toHaveTitle('買い物リスト')
       await expect(nav(page).getByRole('link')).toHaveText([
         'さがす',
-        '在庫',
+        'パントリー',
         '料理',
         'マイページ'
       ])
@@ -88,15 +88,30 @@ test.describe('Japanese (ja)', () => {
     expect(await violations(page)).toEqual([])
   })
 
-  test('Japanese text uses a Japanese font after Poppins, without keep-all', async ({
+  test('Japanese text uses Japanese sans and Mincho fonts, without keep-all', async ({
     page
   }) => {
     await page.goto('/')
     const style = await page.evaluate(() => {
       const s = getComputedStyle(document.documentElement)
-      return { font: s.fontFamily, wordBreak: s.wordBreak }
+      const heading = document.querySelector('#ingredients-heading-title')
+      if (!heading) throw new Error('Ingredients heading not found')
+      return {
+        font: s.fontFamily,
+        heading: getComputedStyle(heading).fontFamily,
+        wordBreak: s.wordBreak,
+        lineBreak: s.lineBreak,
+        overflowWrap: s.overflowWrap
+      }
     })
-    expect(style.font).toMatch(/^Poppins, "Hiragino Sans".*"Noto Sans JP"/)
+    expect(style.font).toMatch(
+      /^"Plus Jakarta Sans", "Source Sans 3", "Hiragino Kaku Gothic ProN", "Yu Gothic"/
+    )
+    expect(style.heading).toMatch(
+      /^"Cormorant Garamond", "EB Garamond", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho"/
+    )
+    expect(style.lineBreak).toBe('strict')
+    expect(style.overflowWrap).toBe('anywhere')
     expect(style.wordBreak).toBe('normal')
   })
 

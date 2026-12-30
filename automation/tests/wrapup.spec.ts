@@ -58,7 +58,7 @@ const focusInMain = (page: Page) =>
   })
 
 test.describe('self-hosted fonts (#176)', () => {
-  test('Poppins comes from this site, and nothing asks Google Fonts', async ({
+  test('Fonts come from this site, and nothing asks Google Fonts', async ({
     page
   }) => {
     const requested: string[] = []
@@ -68,12 +68,25 @@ test.describe('self-hosted fonts (#176)', () => {
       page.getByRole('heading', { level: 2, name: 'Ingredients' })
     ).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
+    const family = await page.evaluate(
+      () => getComputedStyle(document.body).fontFamily
+    )
+    expect(family).toMatch(
+      /"?Poppins"?, "Open Sans Variable", system-ui, sans-serif$/
+    )
+    // The preferred editorial fonts may be installed locally; always verify the
+    // self-hosted fallback is downloadable from this site.
+    const loaded = await page.evaluate(async () => {
+      const faces = await document.fonts.load('400 16px Poppins')
+      return faces.length > 0 && faces.every((face) => face.status === 'loaded')
+    })
+    expect(loaded).toBe(true)
     expect(
       await page.evaluate(() => document.fonts.check('400 16px Poppins'))
     ).toBe(true)
     expect(
       await page.evaluate(() => getComputedStyle(document.body).fontFamily)
-    ).toMatch(/^"?Poppins"?/)
+    ).toMatch(/^"?Plus Jakarta Sans"?/)
     const fontFiles = requested.filter((u) => /\.woff2?(\?|$)/.test(u))
     expect(fontFiles.some((u) => /poppins/i.test(u))).toBe(true)
     expect(fontFiles.every((u) => u.startsWith(urls.client))).toBe(true)

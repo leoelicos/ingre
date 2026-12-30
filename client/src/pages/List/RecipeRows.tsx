@@ -51,23 +51,24 @@ export interface Row {
   readonly flagged?: ReadonlySet<string>
 }
 
-export const ROW_HEADING = 'm-0 text-sm font-semibold uppercase tracking-wide'
+export const ROW_HEADING =
+  'm-0 font-sans text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-text-secondary'
 
 /** A picked row has a primary border (at least 3:1 on the page) as well as its check mark. */
 export const rowBorder = (picked: boolean): string =>
-  picked ? 'border-primary' : 'border-transparent'
+  picked ? 'border-b border-hairline' : 'border-b border-hairline'
 
 /**
  * A row's depth. In Recipes it is recessed into the raised section, with no fill and a
  * tighter shadow than the section's. In Explore it is raised, and pressed in once picked.
  */
 export const rowDepth = (picked: boolean, recessed: boolean): string => {
-  if (recessed) return 'bg-transparent shadow-recessed'
-  return picked ? 'bg-bg shadow-pressed' : 'bg-bg shadow-raised'
+  if (recessed) return 'bg-transparent'
+  return picked ? 'bg-transparent' : 'bg-transparent'
 }
 
 const rowClass = (picked: boolean, recessed: boolean): string =>
-  `grid grid-cols-[1fr_auto] content-start rounded-card border-2 transition-shadow ${MOTION} ${rowBorder(
+  `grid grid-cols-[1fr_auto] content-start transition-colors ${MOTION} ${rowBorder(
     picked
   )} ${rowDepth(picked, recessed)}`
 
@@ -96,8 +97,8 @@ export const touchClass = (
 /** The rows: a single column, or (#192, Recipes) a snapping sideways row below 576px. */
 export const rowsClass = (carousel: boolean): string =>
   carousel
-    ? 'm-0 flex list-none snap-x snap-mandatory scroll-px-2 gap-4 overflow-x-auto p-2 desk:grid desk:grid-cols-1 desk:overflow-visible desk:p-1'
-    : 'm-0 grid list-none grid-cols-1 gap-4 p-1'
+    ? 'm-0 flex list-none snap-x snap-mandatory scroll-px-2 gap-3 overflow-x-auto py-1 desk:grid desk:grid-cols-1 desk:gap-0 desk:overflow-visible desk:p-0'
+    : 'm-0 grid list-none grid-cols-1 gap-0 p-0'
 
 /** What a row's drag gives it: pointer handlers, how far it has moved, and drag-or-press. */
 export type RowDrag = Pick<
@@ -120,6 +121,25 @@ export const dragOpacity = (offset: number): string =>
   offset === 0 ? '' : String(Math.max(0.3, 1 - offset / 300))
 
 /** The tick in a circle: filled once picked, an empty ring (3:1 against the row) before. */
+/** Compact square recipe thumbnail (48x48 mobile / 56x56 desktop, 4px radius, object-cover). */
+const RecipeThumbnail: FC<{ id: string }> = ({ id }) => (
+  <span
+    aria-hidden="true"
+    data-testid="recipe-thumbnail"
+    className="inline-flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-control bg-highlight desk:h-14 desk:w-14"
+  >
+    <img
+      src={`/recipes/${id}.svg`}
+      alt=""
+      width={56}
+      height={56}
+      loading="lazy"
+      decoding="async"
+      className="h-full w-full object-cover"
+    />
+  </span>
+)
+
 const CheckMark: FC<{ picked: boolean }> = ({ picked }) => (
   <span
     aria-hidden="true"
@@ -227,12 +247,13 @@ const RowCard: FC<{
           if (!drag.wasDrag()) controls.onTogglePicked(recipe)
         }}
         aria-labelledby={`${id}-title`}
-        className="flex min-h-[44px] items-start gap-3 rounded-l-card p-4 text-left data-[focus-visible]:focus-ring"
+        className="flex min-h-[44px] items-center gap-3 rounded-control py-3 pr-2 text-left data-[focus-visible]:focus-ring"
       >
         <CheckMark picked={picked} />
+        <RecipeThumbnail id={recipe.id} />
         <span
           id={`${id}-title`}
-          className="min-w-0 text-lg font-semibold leading-snug text-text"
+          className="min-w-0 font-serif text-xl font-medium leading-snug tracking-[-0.01em] text-text"
         >
           {title}
         </span>
@@ -249,7 +270,7 @@ const RowCard: FC<{
           controls.onView?.(recipe.id)
           setOpen(true)
         }}
-        className="flex min-h-[44px] min-w-[44px] items-start justify-center gap-1 whitespace-nowrap rounded-r-card p-4 text-sm font-semibold text-text data-[focus-visible]:focus-ring"
+        className="flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 whitespace-nowrap rounded-control px-2 py-3 font-sans text-sm font-medium text-text-secondary data-[focus-visible]:focus-ring"
       >
         {controls.seeRecipe && <span>{t('row.seeRecipe')}</span>}
         <span
@@ -267,7 +288,7 @@ const RowCard: FC<{
       />
       <GuestFlag
         tags={linesAllergens(row.lines)}
-        className="col-span-2 mx-4 mb-4 ml-14"
+        className="col-span-2 mb-3 ml-[4.5rem] mr-3 desk:ml-[5rem]"
       />
       {row.note}
       {open && (

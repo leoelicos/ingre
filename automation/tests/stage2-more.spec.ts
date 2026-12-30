@@ -83,7 +83,11 @@ test.describe('recipe copies, more (#182)', () => {
     await crossOff(page, 'tomato')
     await expect(page.getByRole('button', { name: /undo/i })).toHaveCount(0)
     await toolbar(page, 'Ingredients actions')
-      .getByRole('button', { name: 'Refresh' })
+      .getByRole('button', { name: 'Export' })
+      .click()
+    await page
+      .getByRole('menu', { name: 'Export' })
+      .getByRole('menuitem', { name: 'Refresh' })
       .click()
     await answer(
       page,
