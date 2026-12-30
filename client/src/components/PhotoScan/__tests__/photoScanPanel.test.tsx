@@ -1,14 +1,35 @@
 import '@testing-library/jest-dom'
 import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { PHOTO_CONSENT_KEY } from '../../../utils/photoscan/consent'
+import { MemoryRouter } from 'react-router-dom'
 import { findIngredient } from '../../../utils/photoscan/suggest'
 import type { Scanner } from '../../../utils/photoscan/scan'
+import {
+  MODEL_CACHE,
+  resetModelState
+} from '../../../utils/photoscan/modelStore'
 import { PhotoScanPanel } from '../PhotoScanPanel'
 
 /* A.1 integration: mocked model output in, the mutation payload (catalogue items handed to Extra) out. */
 
 const file = new File(['x'], 'pantry.jpg', { type: 'image/jpeg' })
+
+/** A Cache Storage holding the photo model, or nothing. */
+export const fakeCaches = (cached: boolean): CacheStorage => {
+  const urls = cached
+    ? [
+        'https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/main/onnx/model_quantized.onnx'
+      ]
+    : ['https://huggingface.co/other/model/resolve/main/config.json']
+  const cache = {
+    keys: async () => urls.map((url) => ({ url } as Request)),
+    delete: async () => true
+  }
+  return {
+    has: async (name: string) => name === MODEL_CACHE,
+    open: async () => cache
+  } as unknown as CacheStorage
+}
 
 const setup = (
   scan: Scanner,
@@ -16,10 +37,12 @@ const setup = (
 ) => {
   const onAdd = jest.fn()
   render(
-    <PhotoScanPanel
-      scan={scan}
-      onAdd={onAdd}
-    />
+    <MemoryRouter>
+      <PhotoScanPanel
+        scan={scan}
+        onAdd={onAdd}
+      />
+    </MemoryRouter>
   )
   return { onAdd, user: userEvent.setup(options) }
 }
@@ -29,11 +52,18 @@ const detections: Scanner = async () => [
   { label: 'eggs', score: 0.15 }
 ]
 
-beforeEach(() => localStorage.clear())
+beforeEach(() => {
+  localStorage.clear()
+  resetModelState()
+  Object.defineProperty(globalThis, 'caches', {
+    configurable: true,
+    value: fakeCaches(true)
+  })
+})
 
-it('offers a camera and a file input for images, and a manual field, before any scan', () => {
+it('offers a camera and a file input for images, and a manual field, once the model is on the device', async () => {
   setup(detections)
-  const camera = screen.getByLabelText('Take a photo')
+  const camera = await screen.findByLabelText('Take a photo')
   expect(camera).toHaveAttribute('type', 'file')
   expect(camera).toHaveAttribute('accept', 'image/*')
   expect(camera).toHaveAttribute('capture', 'environment')
@@ -46,22 +76,28 @@ it('offers a camera and a file input for images, and a manual field, before any 
   ).toBeInTheDocument()
 })
 
-it('asks before downloading the model, and does nothing if the person says not now', async () => {
-  const scan = jest.fn(detections)
-  const { user } = setup(scan)
-  await user.upload(screen.getByLabelText('Choose a photo'), file)
-  expect(screen.getByText(/downloads a 154 MB model/)).toBeInTheDocument()
-  expect(scan).not.toHaveBeenCalled()
-  await user.click(screen.getByRole('button', { name: 'Not now' }))
-  expect(scan).not.toHaveBeenCalled()
-  expect(localStorage.getItem(PHOTO_CONSENT_KEY)).toBeNull()
-  expect(screen.getByLabelText('Choose a photo')).toBeInTheDocument()
+it('points to AI & Models in Settings, with manual entry, while the model is not downloaded', async () => {
+  Object.defineProperty(globalThis, 'caches', {
+    configurable: true,
+    value: fakeCaches(false)
+  })
+  const { onAdd } = setup(detections)
+  expect(
+    await screen.findByText(/download the model first in Settings/)
+  ).toBeInTheDocument()
+  expect(
+    screen.getByRole('link', { name: 'Open AI & Models settings' })
+  ).toHaveAttribute('href', '/profile?tab=ai')
+  expect(screen.queryByLabelText('Choose a photo')).toBeNull()
+  const user = userEvent.setup()
+  await user.type(screen.getByLabelText('Type an item to add'), 'butter{Enter}')
+  await user.click(screen.getByRole('button', { name: 'Add 1 item to Extra' }))
+  expect(onAdd).toHaveBeenCalledWith(findIngredient('butter'))
 })
 
-it('scans after consent, lists suggestions to confirm, and only then hands items over', async () => {
+it('scans straight away, lists suggestions to confirm, and only then hands items over', async () => {
   const { onAdd, user } = setup(detections)
-  await user.upload(screen.getByLabelText('Take a photo'), file)
-  await user.click(screen.getByRole('button', { name: 'Download and scan' }))
+  await user.upload(await screen.findByLabelText('Take a photo'), file)
   expect(await screen.findByLabelText('Name of item 1')).toHaveValue('tomatoes')
   expect(onAdd).not.toHaveBeenCalled()
   await user.click(screen.getByRole('button', { name: 'Remove eggs' }))
@@ -71,19 +107,16 @@ it('scans after consent, lists suggestions to confirm, and only then hands items
   expect(screen.getByRole('status')).toHaveTextContent('1 item added to Extra')
 })
 
-it('remembers the permission, so the next photo goes straight to the scan', async () => {
+it('scans the next photo straight away too', async () => {
   const scan = jest.fn(detections)
   const { user } = setup(scan)
-  await user.upload(screen.getByLabelText('Choose a photo'), file)
-  await user.click(screen.getByRole('button', { name: 'Download and scan' }))
+  await user.upload(await screen.findByLabelText('Choose a photo'), file)
   await screen.findByLabelText('Name of item 1')
   await user.upload(screen.getByLabelText('Choose a photo'), file)
   await waitFor(() => expect(scan).toHaveBeenCalledTimes(2))
-  expect(screen.queryByRole('button', { name: 'Download and scan' })).toBeNull()
 })
 
 it('shows the download progress while the model loads', async () => {
-  localStorage.setItem(PHOTO_CONSENT_KEY, 'true')
   let finish: () => void = () => undefined
   const scan: Scanner = (_photo, progress) =>
     new Promise((resolve) => {
@@ -91,7 +124,7 @@ it('shows the download progress while the model loads', async () => {
       finish = () => resolve([])
     })
   const { user } = setup(scan)
-  await user.upload(screen.getByLabelText('Choose a photo'), file)
+  await user.upload(await screen.findByLabelText('Choose a photo'), file)
   expect(
     await screen.findByRole('progressbar', { name: 'Downloading the model' })
   ).toHaveAttribute('value', '25')
@@ -102,9 +135,8 @@ it('shows the download progress while the model loads', async () => {
 })
 
 it('says so when the scan fails, and manual entry still works', async () => {
-  localStorage.setItem(PHOTO_CONSENT_KEY, 'true')
   const { onAdd, user } = setup(() => Promise.reject(new Error('offline')))
-  await user.upload(screen.getByLabelText('Choose a photo'), file)
+  await user.upload(await screen.findByLabelText('Choose a photo'), file)
   expect(
     await screen.findByText(
       'The scan did not work. Type what you have instead.'
@@ -135,21 +167,19 @@ it('ignores a pick that is not a photo', async () => {
   const scan = jest.fn(detections)
   const { user } = setup(scan, { applyAccept: false })
   await user.upload(
-    screen.getByLabelText('Choose a photo'),
+    await screen.findByLabelText('Choose a photo'),
     new File(['x'], 'a.txt', { type: 'text/plain' })
   )
   expect(scan).not.toHaveBeenCalled()
-  expect(screen.queryByRole('button', { name: 'Download and scan' })).toBeNull()
 })
 
-it('ignores a pick that was cancelled', () => {
+it('ignores a pick that was cancelled', async () => {
   const scan = jest.fn(detections)
   setup(scan)
-  fireEvent.change(screen.getByLabelText('Choose a photo'), {
+  fireEvent.change(await screen.findByLabelText('Choose a photo'), {
     target: { files: [] }
   })
   expect(scan).not.toHaveBeenCalled()
-  expect(screen.queryByRole('button', { name: 'Download and scan' })).toBeNull()
 })
 
 it('adds nothing and says why when every confirmed name is unknown', async () => {

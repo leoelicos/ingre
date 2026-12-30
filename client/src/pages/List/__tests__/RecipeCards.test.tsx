@@ -90,7 +90,7 @@ describe('Feature: Visual recipe cards in a responsive grid (A.9)', () => {
     explore()
     expect(screen.queryByRole('list', { name: 'Recipe cards' })).toBeNull()
     first.unmount()
-    window.history.pushState({}, '', '/?flags=cards')
+    localStorage.setItem('ingre.flags', '["cards"]')
     renderList()
     explore()
     expect(

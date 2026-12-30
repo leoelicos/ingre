@@ -31,7 +31,7 @@ describe('docs/ANALYTICS.md privacy note', () => {
   it('says sending is opt-in, behind the flag and consent, and what is never logged', () => {
     expect(PRIVACY).toMatch(/nothing is sent/i)
     expect(PRIVACY).toMatch(/opt-in/i)
-    expect(PRIVACY).toContain('`?flags=analytics`')
+    expect(PRIVACY).toContain('`analytics`')
     expect(PRIVACY).toContain('`analytics_events`')
     expect(PRIVACY).toContain('`ANALYTICS_EVENTS`')
     expect(PRIVACY).toMatch(/no cookies/i)

@@ -34,27 +34,28 @@ describe('B.15 server flags on the client', () => {
     expect(storage.getItem(SERVER_FLAGS_KEY)).toBe(
       JSON.stringify(['analytics'])
     )
-    expect(resolveFlags('', storage)).toEqual(['analytics'])
+    expect(resolveFlags(storage)).toEqual(['analytics'])
   })
 
   it('keeps device flags as well as server flags, without duplicates', () => {
     const storage = memory()
     storage.setItem(FLAGS_KEY, JSON.stringify(['analytics']))
     storeServerFlags(['analytics'], storage)
-    expect(resolveFlags('', storage)).toEqual(['analytics'])
-    expect(resolveFlags('?flags=analytics', storage)).toEqual(['analytics'])
+    expect(resolveFlags(storage)).toEqual(['analytics'])
   })
 
   it('changes nothing when the server lists no flags', () => {
     const storage = memory()
-    expect(resolveFlags('', storage)).toEqual([])
+    expect(resolveFlags(storage)).toEqual([])
     storeServerFlags([], storage)
-    expect(resolveFlags('', storage)).toEqual([])
+    expect(resolveFlags(storage)).toEqual([])
   })
 
-  it('lets ?flags= (empty) turn off device flags, but not server flags', () => {
-    const storage = memory()
-    storeServerFlags(['analytics'], storage)
-    expect(resolveFlags('?flags=', storage)).toEqual(['analytics'])
+  it('tells readers in this tab when the server list arrives', () => {
+    localStorage.clear()
+    expect(resolveFlags()).toEqual([])
+    storeServerFlags(['analytics'])
+    expect(resolveFlags()).toEqual(['analytics'])
+    localStorage.clear()
   })
 })

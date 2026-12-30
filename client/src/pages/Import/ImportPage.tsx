@@ -412,6 +412,6 @@ export const ImportScreen: FC<{ pollMs?: number }> = ({ pollMs = POLL_MS }) => {
   )
 }
 
-/** The route: behind the recipeimport flag (?flags=recipeimport), else the not-found page. */
+/** The route: behind the recipeimport flag (turned on in Settings), else the not-found page. */
 export const ImportPage: FC = () =>
   useFlag('recipeimport') ? <ImportScreen /> : <NoMatch />

@@ -246,6 +246,15 @@ describe('dish routes', () => {
   })
 })
 
+const FLAGGED: Readonly<Record<string, string>> = {
+  '/cook/dahl': 'cookmode',
+  '/import': 'recipeimport',
+  '/household': 'household',
+  '/admin/brand-health': 'brandhealth',
+  '/owner': 'analytics',
+  '/help': 'help'
+}
+
 describe('lazy route code-splitting', () => {
   beforeEach(() => {
     localStorage.clear()
@@ -253,16 +262,19 @@ describe('lazy route code-splitting', () => {
   })
 
   it.each([
-    '/cook/dahl?flags=cookmode',
+    '/cook/dahl',
     '/demo',
     '/ideas',
-    '/import?flags=recipeimport',
-    '/household?flags=household',
-    '/admin/brand-health?flags=brandhealth',
-    '/owner?flags=analytics',
+    '/import',
+    '/household',
+    '/admin/brand-health',
+    '/owner',
     '/signup',
-    '/help?flags=help'
+    '/help'
   ])('loads %s lazily inside Suspense', async (path) => {
+    const flag = FLAGGED[path]
+    if (flag !== undefined)
+      localStorage.setItem('ingre.flags', JSON.stringify([flag]))
     openAt(path)
     await waitFor(() => {
       const headings = screen.queryAllByRole('heading')
@@ -272,7 +284,8 @@ describe('lazy route code-splitting', () => {
   })
 
   it('loads flagged shell widgets lazily when enabled', async () => {
-    openAt('/?flags=credits,voicecommands')
+    localStorage.setItem('ingre.flags', '["credits","voicecommands"]')
+    openAt('/')
     expect(
       await screen.findByRole('button', { name: 'Voice commands' })
     ).toBeInTheDocument()
@@ -297,7 +310,8 @@ describe('lazy route code-splitting', () => {
       value: false
     })
     try {
-      openAt('/?flags=offlinesync')
+      localStorage.setItem('ingre.flags', '["offlinesync"]')
+      openAt('/')
       expect(await screen.findByText(/1 change waiting to sync/)).toBeVisible()
     } finally {
       Object.defineProperty(navigator, 'onLine', {

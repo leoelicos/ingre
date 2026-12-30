@@ -32,7 +32,7 @@ export const clearListListeners = (): void => listeners.clear()
 
 const eventsOn = (): boolean => {
   try {
-    return isEnabled('events', resolveFlags(window.location.search))
+    return isEnabled('events', resolveFlags())
   } catch {
     return false
   }

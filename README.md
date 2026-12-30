@@ -20,7 +20,7 @@ tier, and the locked plan decisions accept it rather than paying for an always-o
 
 - `GET /health` returns `200` with `{"status":"ok"}` once the API is listening (it only listens after
   the database is ready). A host can use it as its health check.
-- With the `coldstart` flag on (`?flags=coldstart`), if any GraphQL request is still waiting after
+- With the `coldstart` flag on (turned on in Profile, under Settings, Features), if any GraphQL request is still waiting after
   3 seconds the app shows "Waking up the server. The first request after it has been idle can take
   about a minute." with a spinner, and hides it when the request finishes. With the flag off, each
   screen keeps its usual loading text.

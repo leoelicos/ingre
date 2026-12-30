@@ -279,7 +279,7 @@ export const Ingre: FC = () => {
                             path="/tapoff"
                             element={<WorkspaceRedirect />}
                           />
-                          {/* D.20: brand health dashboard (behind ?flags=brandhealth, admins only) */}
+                          {/* D.20: brand health dashboard (behind the brandhealth flag, admins only) */}
                           <Route
                             path="/admin/brand-health"
                             element={<BrandHealth />}

@@ -40,7 +40,7 @@ describe('Feature: Substitutes in a recipe row, behind the substitutions flag (A
 
   it('Scenario: a known ingredient lists its substitutes and accepting one swaps it in', async () => {
     const user = userEvent.setup()
-    window.history.pushState({}, '', '/?flags=substitutions')
+    localStorage.setItem('ingre.flags', '["substitutions"]')
     pick('dahl')
     renderList()
     await openRow(user, 'Red lentil dahl')
@@ -57,7 +57,7 @@ describe('Feature: Substitutes in a recipe row, behind the substitutions flag (A
 
   it('Scenario: accepting a substitute already in the recipe only removes the original', async () => {
     const user = userEvent.setup()
-    window.history.pushState({}, '', '/?flags=substitutions')
+    localStorage.setItem('ingre.flags', '["substitutions"]')
     pick('dahl')
     renderList()
     await openRow(user, 'Red lentil dahl')
@@ -74,7 +74,7 @@ describe('Feature: Substitutes in a recipe row, behind the substitutions flag (A
 
   it('Scenario: an ingredient with no known substitutes says so', async () => {
     const user = userEvent.setup()
-    window.history.pushState({}, '', '/?flags=substitutions')
+    localStorage.setItem('ingre.flags', '["substitutions"]')
     pick('dahl')
     renderList()
     await openRow(user, 'Red lentil dahl')

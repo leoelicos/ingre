@@ -41,7 +41,7 @@ const Probe = () => {
 }
 
 const show = (flag = true) => {
-  if (flag) window.history.pushState({}, '', '/?flags=voicecommands')
+  if (flag) localStorage.setItem('ingre.flags', '["voicecommands"]')
   return render(
     <MemoryRouter initialEntries={['/']}>
       <ExploreProvider>
