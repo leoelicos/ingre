@@ -72,7 +72,7 @@ test.describe('self-hosted fonts (#176)', () => {
       () => getComputedStyle(document.body).fontFamily
     )
     expect(family).toMatch(
-      /"Poppins", "Open Sans Variable", system-ui, sans-serif$/
+      /"?Poppins"?, "Open Sans Variable", system-ui, sans-serif$/
     )
     // The preferred editorial fonts may be installed locally; always verify the
     // self-hosted fallback is downloadable from this site.
