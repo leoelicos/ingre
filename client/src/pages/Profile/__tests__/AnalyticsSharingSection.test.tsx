@@ -18,7 +18,7 @@ expect.extend(toHaveNoViolations)
 const renderProfile = () =>
   render(
     <MockedProvider mocks={[]}>
-      <MemoryRouter initialEntries={['/profile']}>
+      <MemoryRouter initialEntries={['/profile?tab=privacy']}>
         <AuthProvider>
           <ProfilePage />
         </AuthProvider>

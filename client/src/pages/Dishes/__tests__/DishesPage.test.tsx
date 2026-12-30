@@ -146,7 +146,9 @@ describe('dish view', () => {
     expect(
       await screen.findByRole('heading', { level: 1, name: 'Alpha' })
     ).toBeInTheDocument()
-    expect(global.fetch).toHaveBeenCalledTimes(1)
+    /* the index once, plus the dish's story shard, loaded when the dish opens */
+    expect(global.fetch).toHaveBeenCalledTimes(2)
+    expect(global.fetch).toHaveBeenCalledWith('/dishStories/a.json')
   })
 
   it('says when the index does not load', async () => {

@@ -103,7 +103,7 @@ test.describe('Japanese (ja)', () => {
   test('Profile and Log in read in Japanese, fit the screen and are axe-clean', async ({
     page
   }) => {
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     await expect(
       page.getByRole('heading', { level: 1, name: 'マイページ' })
     ).toBeVisible()
@@ -123,7 +123,7 @@ test.describe('Japanese (ja)', () => {
   test('switches back to English by keyboard alone, and remembers it', async ({
     page
   }) => {
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     const japanese = page.getByRole('radio', { name: '日本語' })
     await japanese.focus()
     await page.keyboard.press('ArrowUp')
@@ -143,7 +143,7 @@ test.describe('Japanese (ja)', () => {
 
 test.describe('an English browser', () => {
   test('starts in English and can pick 日本語 on Profile', async ({ page }) => {
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
     const option = page.getByText('日本語', { exact: true })
     await expect(option).toHaveAttribute('lang', 'ja')

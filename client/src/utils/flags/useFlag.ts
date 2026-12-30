@@ -1,11 +1,12 @@
-import { useState } from 'react'
+import { useCallback, useSyncExternalStore } from 'react'
 import type { Flag } from './flags'
-import { isEnabled, resolveFlags } from './flags'
+import { isEnabled, resolveFlags, subscribeFlags } from './flags'
 
-/** Whether a feature flag is on for this device. Read once per mount. */
+/**
+ * Whether a feature flag is on for this device. Follows Settings: turning the flag
+ * on or off there updates every mounted reader at once, without a reload.
+ */
 export const useFlag = (flag: Flag): boolean => {
-  const [enabled] = useState(() =>
-    isEnabled(flag, resolveFlags(window.location.search))
-  )
-  return enabled
+  const read = useCallback(() => isEnabled(flag, resolveFlags()), [flag])
+  return useSyncExternalStore(subscribeFlags, read, read)
 }

@@ -2,7 +2,7 @@
  * Analytics events for the core loop (#222). Local logging only at first (owner's decision):
  * every event is appended to a capped log in localStorage and nothing leaves the device.
  * D.6 (21 Dec 2026): the owner chose opt-in Postgres event logging. `track` also offers each
- * event to the remote sink (remote.ts), which sends it only with ?flags=analytics and consent.
+ * event to the remote sink (remote.ts), which sends it only with the analytics flag and consent.
  */
 import { readStored, writeStored } from '../storage/storage'
 import { sendRemote } from './remote'
@@ -97,6 +97,6 @@ export const track = <N extends EventName>(
 ): void => {
   const event: LoggedEvent = { name, at: new Date().toISOString(), props }
   store([...readEvents(), event])
-  // D.6: also sent to the server only with ?flags=analytics and an explicit opt-in
+  // D.6: also sent to the server only with the analytics flag and an explicit opt-in
   void sendRemote(event)
 }

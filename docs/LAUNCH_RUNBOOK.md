@@ -339,7 +339,7 @@ same build and check in `test (22.x)`.
       list and sign-in work at 320 px wide and on desktop.
 - [ ] With the browser's network panel open, GraphQL requests go to
       `https://ingre-backend.onrender.com/graphql` and succeed.
-- [ ] `?flags=` clears device flags; `?flags=<name>` turns a flag on for that device only.
+- [ ] Profile shows the Settings tabs, and turning a feature on or off under Features applies straight away.
 
 ### 3.4 What production showed on 22 December 2026
 
@@ -351,8 +351,8 @@ The latest Production deployment on record was commit `99f181aa`. The commit sta
 
 All 23 client flags (`FLAGS` in `client/src/utils/flags/flags.ts`) are off by default. A
 flag goes on for every visitor by adding its name to `FEATURE_FLAGS` on Render; each visitor
-picks it up on the next page load after the app has asked the server. `?flags=a,b` turns
-flags on for one device only, which is how to try a flag in production before listing it.
+picks it up on the next page load after the app has asked the server. Each person can
+also turn a flag on for their own device in Profile, under Settings, Features, which is how to try a flag in production before listing it.
 Details of each flag are in [`docs/FEATURE_FLAGS.md`](FEATURE_FLAGS.md).
 
 **Stage 1: safe to turn on now (client only, nothing missing in code).**
@@ -373,7 +373,7 @@ on the database side).**
 | Flag | Needs |
 | --- | --- |
 | `analytics` | `0010_analytics_events.sql` and `ANALYTICS_EVENTS=on`. Also held by stage 4: the consent wording is the owner's to approve. |
-| `brandhealth` | `0010_analytics_events.sql`, `BRAND_HEALTH=on`, the viewer's Firebase UID in `ADMIN_USER_IDS`, and `FIREBASE_SERVICE_ACCOUNT_JSON` set. Admin-only; leave it out of `FEATURE_FLAGS` and open it with `?flags=brandhealth` on the admin's device if preferred. |
+| `brandhealth` | `0010_analytics_events.sql`, `BRAND_HEALTH=on`, the viewer's Firebase UID in `ADMIN_USER_IDS`, and `FIREBASE_SERVICE_ACCOUNT_JSON` set. Admin-only; leave it out of `FEATURE_FLAGS` and turn it on in Profile, under Settings, Features, on the admin's device if preferred. |
 
 **Stage 4: blocked on owner copy or decisions.**
 

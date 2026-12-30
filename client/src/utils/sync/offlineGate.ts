@@ -25,7 +25,7 @@ export interface OfflineChange {
 
 /** Whether the `offlinesync` flag is on for this device. */
 export const offlineSyncOn = (): boolean =>
-  isEnabled('offlinesync', resolveFlags(window.location.search))
+  isEnabled('offlinesync', resolveFlags())
 
 /** Whether the browser says it is offline. */
 export const browserOffline = (): boolean => navigator.onLine === false

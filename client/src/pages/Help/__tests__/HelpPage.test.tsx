@@ -48,7 +48,8 @@ describe('/help route (D.14)', () => {
   })
 
   it('shows the Help page with ?flags=help', async () => {
-    open('/help?flags=help')
+    localStorage.setItem('ingre.flags', '["help"]')
+    open('/help')
     expect(
       await screen.findByRole('heading', { name: 'Help', level: 1 })
     ).toBeVisible()

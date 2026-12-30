@@ -40,7 +40,7 @@ test.describe('Preferences form', () => {
   test('checks a field once it is left, and on submit shows a summary that takes focus', async ({
     page
   }) => {
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     await textSize(page).fill('300')
     await expect(textSize(page)).toHaveAttribute('aria-invalid', 'false')
     await textSize(page).press('Tab')
@@ -64,7 +64,7 @@ test.describe('Preferences form', () => {
     page
   }) => {
     await page.emulateMedia({ colorScheme: 'light' })
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     await form(page).getByRole('radio', { name: 'Dark' }).check()
     await textSize(page).fill('150')
     await save(page).click()
@@ -82,7 +82,7 @@ test.describe('Preferences form', () => {
     page
   }) => {
     await page.emulateMedia({ colorScheme: 'dark' })
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     expect(await background(page)).toBe(DARK_BG)
     await form(page).getByRole('radio', { name: 'Light' }).check()
     await save(page).click()
@@ -95,7 +95,7 @@ test.describe('Preferences form', () => {
   })
 
   test('a diet saved here is the one Explore filters by', async ({ page }) => {
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     await form(page).getByRole('radio', { name: 'Vegetarian' }).check()
     await form(page).getByRole('checkbox', { name: 'Milk' }).check()
     await save(page).click()
@@ -110,7 +110,7 @@ test.describe('Preferences form', () => {
   })
 
   test('works by keyboard alone', async ({ page }) => {
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     await form(page).getByRole('radio', { name: 'Match my device' }).focus()
     await page.keyboard.press('ArrowDown')
     await expect(form(page).getByRole('radio', { name: 'Light' })).toBeChecked()
@@ -140,7 +140,7 @@ test.describe('Preferences form', () => {
   test('at the largest text size the page still fits the screen', async ({
     page
   }) => {
-    await page.goto('/profile')
+    await page.goto('/profile?tab=appearance')
     await textSize(page).fill('200')
     await save(page).click()
     await expect(saved(page)).toHaveText('Preferences saved.')
@@ -156,7 +156,7 @@ test.describe('Preferences form', () => {
       page
     }) => {
       await page.emulateMedia({ colorScheme: scheme })
-      await page.goto('/profile')
+      await page.goto('/profile?tab=appearance')
       await expect(form(page)).toBeVisible()
       expect(await violations(page)).toEqual([])
       await textSize(page).fill('')

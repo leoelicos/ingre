@@ -84,7 +84,7 @@ describe('Feature: Expiry-aware pantry, behind the expiry flag (A.6)', () => {
   it('Scenario: the list page shows it only with the flag on, using today by default', async () => {
     renderList()
     expect(screen.queryByRole('region', { name: 'Pantry expiry' })).toBeNull()
-    window.history.pushState({}, '', '/?flags=expiry')
+    localStorage.setItem('ingre.flags', '["expiry"]')
     const soon = new Date()
     soon.setDate(soon.getDate() + 1)
     localStorage.setItem(
@@ -106,7 +106,7 @@ describe('Feature: Expiry-aware pantry, behind the expiry flag (A.6)', () => {
   })
 
   it('puts Add to pantry on its own line on a phone, clear of the floating + button', () => {
-    window.history.pushState({}, '', '/?flags=expiry')
+    localStorage.setItem('ingre.flags', '["expiry"]')
     render(<ExpiryPantry today="2026-12-25" />)
     const add = screen.getByRole('button', { name: 'Add to pantry' })
     expect(add.parentElement).toHaveClass('basis-full', 'desk:basis-auto')

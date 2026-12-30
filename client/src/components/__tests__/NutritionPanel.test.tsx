@@ -55,7 +55,7 @@ describe('Feature: Nutrition shown on an open Explore recipe behind the nutritio
   })
 
   it('Scenario: flag on, an open Explore recipe shows the nutrition and the disclaimer', async () => {
-    window.history.pushState({}, '', '/?flags=nutrition')
+    localStorage.setItem('ingre.flags', '["nutrition"]')
     render(
       <OriginalDetails
         recipe={recipeById('spaghetti-bolognese')}
