@@ -384,7 +384,7 @@ on the database side).**
 | `credits` | Who the "Made by" line credits. |
 | `analytics` | Approval of the consent prompt wording (English only for now). |
 
-**Not in a rollout.** `offlinesync` is not wired up (nothing reads it). `events` has no
+**Not in a rollout.** `offlinesync` is wired up (#439) and can be turned on in Profile, under Settings, Features; it is left out of the suggested list because no server endpoint accepts client ids yet, so a resent add could be applied twice. `events` has no
 listener yet, so turning it on changes nothing visible.
 
 Suggested `FEATURE_FLAGS` value after stages 1 and 2 (`0006`, `0012` and `0013` were
