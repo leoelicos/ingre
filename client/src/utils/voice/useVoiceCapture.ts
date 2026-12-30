@@ -8,6 +8,12 @@ import { locale } from '../../i18n'
 import type { Abilities } from './engine'
 import { chooseEngine, fallbackFor, speechLang } from './engine'
 import {
+  denyMic,
+  micDenied,
+  useMicPermission,
+  useMicPermissionChange
+} from './micPermission'
+import {
   decodeTo16k,
   firstUseMegabytes,
   meterWith,
@@ -79,6 +85,16 @@ export const useVoiceCapture = (
     latest.current = onHeard
   })
   useEffect(() => () => session.current?.cancel(), [])
+  useMicPermission()
+  useMicPermissionChange((denied) => {
+    if (denied) {
+      session.current?.cancel()
+      session.current = null
+      dispatch({ type: 'error', error: 'denied' })
+    } else {
+      dispatch({ type: 'clearDenied' })
+    }
+  })
 
   const run = (kind: EngineKind): void => {
     let done = false
@@ -103,6 +119,7 @@ export const useVoiceCapture = (
       error: (error) => {
         over()
         const next = fallbackFor(kind, error, voice.abilities)
+        if (error === 'denied') denyMic()
         if (next === null) dispatch({ type: 'error', error })
         else run(next)
       }
@@ -114,7 +131,12 @@ export const useVoiceCapture = (
 
   const engine = state.engine
   const start = (): void => {
-    if (engine !== null && session.current === null) run(engine)
+    if (engine !== null && session.current === null) {
+      if (micDenied()) {
+        denyMic()
+        dispatch({ type: 'error', error: 'denied' })
+      } else run(engine)
+    }
   }
   const stop = (): void => session.current?.stop()
   return {

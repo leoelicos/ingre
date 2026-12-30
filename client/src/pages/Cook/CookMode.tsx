@@ -1,5 +1,5 @@
 import type { FC } from 'react'
-import { useReducer } from 'react'
+import { useReducer, useRef } from 'react'
 import {
   Button,
   Dialog,
@@ -7,6 +7,7 @@ import {
   Modal,
   ModalOverlay
 } from 'react-aria-components'
+import { MicDeniedNote } from '../../components/MicDeniedNote'
 import { useT } from '../../i18n'
 import type { LibraryRecipe } from '../../types/library'
 import { cookReducer, initialCook } from '../../utils/cook/steps'
@@ -29,11 +30,7 @@ const SMALL_BUTTON =
   'inline-flex min-h-[44px] items-center justify-center rounded-control border border-text-secondary px-3 font-semibold text-text data-[focus-visible]:focus-ring'
 
 const voiceProblem = (t: ReturnType<typeof useT>, error: VoiceError): string =>
-  error === 'denied'
-    ? t('cook.voiceDenied')
-    : error === 'noSpeech'
-    ? t('cook.voiceNoSpeech')
-    : t('cook.voiceFailed')
+  error === 'noSpeech' ? t('cook.voiceNoSpeech') : t('cook.voiceFailed')
 
 export const CookMode: FC<{
   recipe: LibraryRecipe
@@ -54,6 +51,7 @@ export const CookMode: FC<{
   const screen = useWakeLock(wakeLock)
   const voice = useCookVoice(speech, (type) => move({ type, steps }))
   const text = recipe.method[state.index]
+  const micButton = useRef<HTMLButtonElement>(null)
 
   return (
     <ModalOverlay
@@ -123,6 +121,7 @@ export const CookMode: FC<{
           <div className="flex flex-col gap-2 text-sm text-text-secondary">
             {voice.supported ? (
               <Button
+                ref={micButton}
                 aria-pressed={voice.listening}
                 onPress={voice.toggle}
                 className={SMALL_BUTTON}
@@ -140,7 +139,10 @@ export const CookMode: FC<{
                 {t('cook.voiceHint')}
               </p>
             )}
-            {voice.error !== null && (
+            {voice.supported && (
+              <MicDeniedNote restoreFocus={() => micButton.current?.focus()} />
+            )}
+            {voice.error !== null && voice.error !== 'denied' && (
               <p
                 role="alert"
                 className="m-0"

@@ -147,7 +147,6 @@
     "voiceStop": "音声操作を止める",
     "voiceHint": "聞いています。英語で「next」「previous」「repeat」と言ってください。",
     "voiceUnsupported": "音声操作には音声認識に対応したブラウザーが必要です。ボタンはどこでも使えます。",
-    "voiceDenied": "マイクがブロックされているため、音声操作はオフです。ボタンを使ってください。",
     "voiceNoSpeech": "声が聞こえませんでした。「音声操作を始める」を押してもう一度試してください。",
     "voiceFailed": "ここでは音声操作が使えません。ボタンを使ってください。",
     "screenMayTurnOff": "調理中に画面が消えることがあります。"
@@ -626,6 +625,10 @@
   },
   "coldStart": {
     "waking": "サーバーを起動しています。しばらく使われていない場合、最初のリクエストには1分ほどかかることがあります。"
+  },
+  "micPermission": {
+    "dismiss": "マイクに関するお知らせを閉じる",
+    "dismissShort": "閉じる"
   },
   "voiceCommands": {
     "title": "音声コマンド",

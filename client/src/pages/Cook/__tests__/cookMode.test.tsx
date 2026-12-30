@@ -188,9 +188,20 @@ describe('voice commands', () => {
       screen.getByRole('button', { name: 'Start voice commands' })
     )
     act(() => Fake.last?.onerror?.({ error: 'not-allowed' }))
-    expect(screen.getByRole('alert')).toHaveTextContent(
-      'The microphone is blocked, so voice commands are off. Use the buttons.'
+    expect(
+      screen.getByText(
+        'The microphone is blocked. Allow it in your browser or phone settings, or type instead.'
+      )
+    ).toHaveAttribute('aria-live', 'polite')
+    await user.click(
+      screen.getByRole('button', { name: 'Dismiss microphone note' })
     )
+    expect(
+      screen.queryByRole('button', { name: 'Dismiss microphone note' })
+    ).toBeNull()
+    expect(
+      screen.getByRole('button', { name: 'Start voice commands' })
+    ).toHaveFocus()
     expect(
       screen.getByRole('button', { name: 'Start voice commands' })
     ).toHaveAttribute('aria-pressed', 'false')

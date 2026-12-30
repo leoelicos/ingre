@@ -166,7 +166,7 @@ describe('the big yellow mic on the bar’s edge', () => {
     expect(live()).toHaveTextContent('Working out what you said')
     act(() => run?.listener.end())
     expect(talk()).toHaveAttribute('aria-pressed', 'false')
-    expect(live()).toHaveTextContent('')
+    expect(live()).toBeEmptyDOMElement()
     expect(live()).toHaveClass('sr-only')
   })
 
@@ -180,6 +180,28 @@ describe('the big yellow mic on the bar’s edge', () => {
     expect(live()).toHaveTextContent('Downloading the speech model: 5 of 34 MB')
     act(() => run?.listener.error('denied'))
     expect(live()).toHaveTextContent('The microphone is blocked.')
+    expect(live().parentElement).toHaveAttribute('data-mic-denied', '')
+    expect(live().parentElement).toHaveClass('bg-surface')
+    expect(live()).not.toHaveClass('absolute')
+    const dismiss = screen.getByRole('button', {
+      name: 'Dismiss microphone note'
+    })
+    await user.click(dismiss)
+    expect(live()).toBeEmptyDOMElement()
+    expect(talk()).toHaveFocus()
+    await user.click(talk())
+    expect(voice.runs).toHaveLength(1)
+    expect(live()).toHaveTextContent('The microphone is blocked.')
+    const again = screen.getByRole('button', {
+      name: 'Dismiss microphone note'
+    })
+    fireEvent.keyDown(again, { key: 'ArrowLeft' })
+    expect(live()).toHaveTextContent('The microphone is blocked.')
+    fireEvent.keyDown(again, { key: 'Escape' })
+    expect(live()).toBeEmptyDOMElement()
+    expect(talk()).toHaveFocus()
+    fireEvent.keyDown(live(), { key: 'Escape' })
+    expect(live()).toBeEmptyDOMElement()
   })
 })
 
