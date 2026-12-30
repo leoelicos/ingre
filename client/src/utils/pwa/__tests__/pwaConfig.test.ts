@@ -57,7 +57,8 @@ describe('PWA options (A.11)', () => {
     expect(workbox().globIgnores).toEqual([
       '**/Purchases.es-*.js',
       '**/transformers.web-*.js',
-      '**/dishIndex.json'
+      '**/dishIndex.json',
+      '**/dishStories/*.json'
     ])
   })
 

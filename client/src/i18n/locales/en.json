@@ -958,5 +958,18 @@
       "title": "Privacy",
       "intro": "Read how ingré handles your data."
     }
+  },
+  "recipeView": {
+    "about": "About this dish",
+    "who": "Who",
+    "what": "What",
+    "where": "Where",
+    "how": "How",
+    "why": "Why",
+    "when": "When",
+    "disambiguation": "Not to be confused with",
+    "openFullScreenLabel": "Open {{title}} full screen",
+    "close": "Close",
+    "closeLabel": "Close {{title}}"
   }
 }

@@ -4,6 +4,7 @@ import { useId, useState } from 'react'
 import { Button, ToggleButton } from 'react-aria-components'
 import { Link } from 'react-router-dom'
 import { Chevron, Collapse, MOTION } from '../../components/Collapse'
+import { RecipeViewFrame } from '../../components/RecipeView/RecipeViewFrame'
 import { splitTitle } from '../../components/recipeTitle'
 import type { LibraryRecipe } from '../../types/library'
 import type { CopyLine } from '../../utils/balance/copies'
@@ -261,7 +262,12 @@ const RowCard: FC<{
       >
         {shown && (
           <div className="flex flex-col gap-4 border-t border-border px-4 pb-4 pt-3 text-text">
-            {row.details(title)}
+            <RecipeViewFrame
+              recipeId={recipe.id}
+              title={title}
+            >
+              {row.details(title)}
+            </RecipeViewFrame>
           </div>
         )}
       </Collapse>
