@@ -87,8 +87,42 @@ test.describe('self-hosted fonts (#176)', () => {
     expect(
       await page.evaluate(() => getComputedStyle(document.body).fontFamily)
     ).toMatch(/^"?Plus Jakarta Sans"?/)
+    // The new editorial fonts are downloaded automatically for the page itself.
+    await expect
+      .poll(() =>
+        page.evaluate(() =>
+          [...document.fonts]
+            .filter((face) => face.status === 'loaded')
+            .map((face) => face.family.replace(/["']/g, ''))
+            .filter(
+              (family, index, all) =>
+                ['Cormorant Garamond', 'Plus Jakarta Sans'].includes(family) &&
+                all.indexOf(family) === index
+            )
+            .sort()
+        )
+      )
+      .toEqual(['Cormorant Garamond', 'Plus Jakarta Sans'])
+    await expect(page.locator('#ingredients-heading-title')).toHaveCSS(
+      'font-family',
+      /^"Cormorant Garamond", "EB Garamond", "Shippori Mincho"/
+    )
+    await expect(
+      page
+        .getByRole('toolbar', { name: 'Ingredients actions' })
+        .getByRole('button', { name: 'Filter' })
+    ).toHaveCSS('font-family', /^"Plus Jakarta Sans", "Source Sans 3"/)
     const fontFiles = requested.filter((u) => /\.woff2?(\?|$)/.test(u))
     expect(fontFiles.some((u) => /poppins/i.test(u))).toBe(true)
+    expect(fontFiles.some((u) => /cormorant-garamond-latin-500/.test(u))).toBe(
+      true
+    )
+    expect(fontFiles.some((u) => /plus-jakarta-sans-latin-/.test(u))).toBe(true)
+    expect(
+      fontFiles
+        .filter((u) => /cormorant-garamond|plus-jakarta-sans/.test(u))
+        .every((u) => u.endsWith('.woff2'))
+    ).toBe(true)
     expect(fontFiles.every((u) => u.startsWith(urls.client))).toBe(true)
     expect(requested.filter((u) => GOOGLE_FONTS.test(u))).toEqual([])
   })
