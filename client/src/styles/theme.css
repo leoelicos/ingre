@@ -8,7 +8,7 @@
   --font-serif: 'Cormorant Garamond', 'EB Garamond', 'Shippori Mincho',
     'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', 'Source Sans 3', 'Hiragino Kaku Gothic ProN',
-    'Yu Gothic', system-ui, sans-serif;
+    'Yu Gothic', 'Poppins', 'Open Sans Variable', system-ui, sans-serif;
 
   /* semantic editorial tokens — Warm Parchment */
   --bg-canvas: #f8f4ec;

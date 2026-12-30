@@ -46,11 +46,13 @@ describe('Explore sections (#226)', () => {
     catalogue.forEach((i) => {
       const section = exploreSectionOf(i)
       expect(EXPLORE_SECTIONS).toContain(section)
-      expect(SECTION_ACCENT[section]).toMatch(/^border-badge-[a-z]+-ink$/)
+      expect(SECTION_ACCENT[section]).toMatch(
+        /^bg-badge-[a-z]+ text-badge-[a-z]+-ink border-transparent$/
+      )
     })
     EXPLORE_SECTIONS.forEach((section) =>
       expect(SECTION_ACCENT[section]).toBe(
-        `border-badge-${SECTION_TONE[section]}-ink`
+        `bg-badge-${SECTION_TONE[section]} text-badge-${SECTION_TONE[section]}-ink border-transparent`
       )
     )
   })
