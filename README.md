@@ -8,7 +8,7 @@
 
 *Recipes have traditionally been built from ingredients. **ingré** reverses the loop: pick the meals you want to cook, and the app builds a clean, aisle-grouped shopping list automatically—or start from what is already in your kitchen and discover what you can cook next.*
 
-This document serves two audiences: engineers maintaining the monorepo (web, API, iOS, and Android) and the incoming visual designer preparing to refresh the user interface, colour palette, and surface geometry across responsive viewports and native mobile screens. Every route, token, interaction pattern, and constraint below reflects the codebase on `main` (`f60832c6`), with December 2026 pull requests still awaiting merge clearly marked as **pending merge**.
+This document serves two audiences: engineers maintaining the monorepo (web, API, iOS, and Android) and the incoming visual designer preparing to refresh the user interface, colour palette, and surface geometry across responsive viewports and native mobile screens. Every route, token, interaction pattern, and constraint below reflects the codebase on `main` (`9ddf283a`), with the one December 2026 pull request still awaiting merge, [PR #442](https://github.com/leoelicos/ingre/pull/442), clearly marked as **pending merge**.
 
 ---
 
@@ -25,7 +25,7 @@ This document serves two audiences: engineers maintaining the monorepo (web, API
    - [List export, offline sync, photo scan, and voice commands](#list-export-offline-sync-photo-scan-and-voice-commands)
    - [Dish library, War room capture, Ideas, Demo, and onboarding](#dish-library-war-room-capture-ideas-demo-and-onboarding)
    - [Account, shared household lists, recipe import, and privacy](#account-shared-household-lists-recipe-import-and-privacy)
-   - [Pending merge: full-screen recipe view and tabbed Settings](#pending-merge-full-screen-recipe-view-and-tabbed-settings)
+   - [Full-screen recipe view and tabbed Settings](#full-screen-recipe-view-and-tabbed-settings)
    - [Native mobile apps (iOS and Android)](#native-mobile-apps-ios-and-android)
 4. [Information architecture for the designer](#information-architecture-for-the-designer)
    - [Route and sitemap inventory](#route-and-sitemap-inventory)
@@ -90,20 +90,21 @@ During December 2026, roughly 80 planned improvements from `plans/Ingre_recommen
 | [#439](https://github.com/leoelicos/ingre/pull/439) | Web | Wired the `localStorage` offline sync queue (`ingre.syncQueue`) and status indicator behind the `offlinesync` flag. |
 | [#443](https://github.com/leoelicos/ingre/pull/443) | Tooling | Upgraded type-checking to TypeScript `7.1.2` alongside the TypeScript 6 compiler API. |
 
-### Pending merge (open PRs)
+| [#440](https://github.com/leoelicos/ingre/pull/440) | Web | Added a full-screen recipe view, opened from an **Open <Recipe> full screen** button inside an expanded recipe, with portions, interactive ingredient chips, method steps, allergen notes, and an **About this dish** section showing whichever of the seven catalogue fields (`who`, `what`, `where`, `how`, `why`, `when`, `disambiguation`) the dish has. Recipe rows still expand inline as well; removing that inline expansion is a separate follow-up. |
+| [#441](https://github.com/leoelicos/ingre/pull/441) | Web | Split Profile into five Settings tabs (**Account**, **Appearance**, **Features**, **AI & Models**, **Privacy**) with four sub-tabs under **Features**; removed `?flags=` query-parameter activation in favour of persistent per-device toggle switches stored in `localStorage` (`ingre.flags` and `ingre.flags.off`); and moved the 154 MB on-device photo-scan model download and removal controls into **AI & Models**. |
+
+### Pending merge (open PR)
 
 > [!IMPORTANT]
-> The three pull requests below are **not yet merged into `main`**. Their screenshots in this README were captured from their live Vercel preview deployments and are explicitly labelled **pending merge** so the design team can factor them into the upcoming redesign without confusing them with current production behaviour.
+> [PR #442](https://github.com/leoelicos/ingre/pull/442) is **not yet merged into `main`**.
 
-- **[PR #440](https://github.com/leoelicos/ingre/pull/440) (pending merge):** Replaces inline recipe method expansion with a dedicated full-screen recipe modal dialog that displays portions, interactive ingredient chips, method steps, allergen notes, and an **About this dish** section populated from the seven catalogue fields (`who`, `what`, `where`, `how`, `why`, `when`, `disambiguation`) with natural text wrapping.
-- **[PR #441](https://github.com/leoelicos/ingre/pull/441) (pending merge):** Splits `/profile` into five top-level Settings tabs (**Account**, **Appearance**, **Features**, **AI & Models**, **Privacy**) with four sub-tabs under **Features**; removes `?flags=` query-parameter activation in favour of persistent per-device toggle switches; and moves the 154 MB on-device photo-scan model download/removal controls into **AI & Models**.
 - **[PR #442](https://github.com/leoelicos/ingre/pull/442) (pending merge):** Adds `plans/RECIPE_CATALOGUE_MIGRATION_PLAN.md`, outlining a phased migration connecting the 30 cookable recipes to the 32,483-dish reference library without breaking saved recipes or meal plans.
 
 ---
 
 ## Feature tour (visual snapshots)
 
-Every screenshot below was captured directly from the live production site (`https://ingre.vercel.app`) or, where marked **pending merge**, from the corresponding Vercel preview deployment. No real user credentials were used; authenticated-only routes are shown in their signed-out gate state with their signed-in behaviour documented from source.
+Every screenshot below was captured directly from the live production site (`https://ingre.vercel.app`) or, for the full-screen recipe view and the tabbed Settings, from the Vercel preview deployments of [PR #440](https://github.com/leoelicos/ingre/pull/440) and [PR #441](https://github.com/leoelicos/ingre/pull/441) before they merged. No real user credentials were used; authenticated-only routes are shown in their signed-out gate state with their signed-in behaviour documented from source.
 
 ### Core workspace across viewports, themes, and languages
 
@@ -147,7 +148,7 @@ Explore opens as a slide-up bottom sheet on mobile (`<576px`) and a centred moda
 Expanding a picked recipe reveals its portion counter, interactive ingredient chips (each chip can be ticked off or edited), allergen notes, and—when the respective flags are enabled—a **Serving scaler** preview (1–12 servings without mutating the shopping list), one-tap **Substitutions** that swap an ingredient in place, approximate per-serving **Nutrition** from bundled USDA FoodData Central figures, and an **Open cook mode** link.
 
 ![Expanded Spaghetti bolognese recipe row on desktop showing portion control, 1-to-12 serving scaler preview, scaled ingredient amounts, and interactive aisle-tinted chips](docs/readme/09-recipe-details-scaler-subs.webp)
-*Desktop (1440×900) with flags `scaler,substitutions,nutrition,cookmode`. On `main`, details expand inside the card; [PR #440](https://github.com/leoelicos/ingre/pull/440) moves full recipe reading into a dedicated full-screen modal.*
+*Desktop (1440×900) with flags `scaler,substitutions,nutrition,cookmode`. Details expand inside the card, and [PR #440](https://github.com/leoelicos/ingre/pull/440) adds an **Open <Recipe> full screen** button that shows the same details in a dedicated full-screen modal.*
 
 ---
 
@@ -234,21 +235,21 @@ These routes expand **ingré** beyond the active shopping list into discovery, f
 
 ---
 
-### Pending merge: full-screen recipe view and tabbed Settings
+### Full-screen recipe view and tabbed Settings
 
 > [!IMPORTANT]
-> The screenshots in this subsection come from the Vercel preview deployments of open **[PR #440](https://github.com/leoelicos/ingre/pull/440)** and **[PR #441](https://github.com/leoelicos/ingre/pull/441)**. They represent the target information architecture for the upcoming redesign and are not live on `ingre.vercel.app` yet.
+> Both features are live on `ingre.vercel.app`: [PR #440](https://github.com/leoelicos/ingre/pull/440) and [PR #441](https://github.com/leoelicos/ingre/pull/441) are merged into `main`. The screenshots in this subsection were captured from their Vercel preview deployments before the merge.
 
-#### Full-screen recipe modal with the seven dish fields — *Pending merge ([PR #440](https://github.com/leoelicos/ingre/pull/440))*
+#### Full-screen recipe modal with the seven dish fields — *Live ([PR #440](https://github.com/leoelicos/ingre/pull/440))*
 
-Replaces inline recipe method expansion with a full-viewport modal dialog (**Open <Recipe> full screen** / **See recipe**). Inside the modal, users see portions, interactive ingredient chips, full method steps, allergen notes, and a new **About this dish** panel presenting whichever of the seven `recipes.json` fields exist for the dish (`WHO`, `WHAT`, `WHERE`, `HOW`, `WHY`, `WHEN`, `DISAMBIGUATION`), displayed as stored with clean text wrapping.
+Adds a full-viewport modal dialog, opened with **Open <Recipe> full screen** from the expanded recipe. For now the recipe row still expands inline as well. Inside the modal, users see portions, interactive ingredient chips, full method steps, allergen notes, and a new **About this dish** panel presenting whichever of the seven `recipes.json` fields exist for the dish (`WHO`, `WHAT`, `WHERE`, `HOW`, `WHY`, `WHEN`, `DISAMBIGUATION`), displayed as stored with clean text wrapping.
 
 | Full-Screen Recipe Modal — Desktop (1440×900, PR #440 preview) | Full-Screen Recipe Modal — Mobile (390×844, PR #440 preview) |
 | :---: | :---: |
 | ![Full-screen Shakshuka recipe modal on desktop showing Portions, interactive ingredient chips, Method, Allergen notes, and the About this dish section with WHO, WHAT, WHERE, HOW, and WHY cards](docs/readme/27-pr440-recipe-modal-desktop.webp) | ![Full-screen Shakshuka recipe modal on mobile showing sticky header with Close pill, Portions, and vertical list of ingredient chips](docs/readme/28-pr440-recipe-modal-mobile.webp) |
 | *Two-column grid for short dish metadata cards; full-width card for longer `WHAT` descriptions.* | *Full-height scrollable sheet with a 44 px+ pill Close button in the top right.* |
 
-#### Tabbed Settings, per-feature toggles, and in-Settings AI model download — *Pending merge ([PR #441](https://github.com/leoelicos/ingre/pull/441))*
+#### Tabbed Settings, per-feature toggles, and in-Settings AI model download — *Live ([PR #441](https://github.com/leoelicos/ingre/pull/441))*
 
 Reorganises `/profile` into five accessible ARIA tabs (**Account**, **Appearance**, **Features**, **AI & Models**, **Privacy**) with `/profile?tab=<id>` deep-linking and keyboard arrow navigation. Under **Features**, four sub-tabs (**Cooking & Recipes**, **Pantry & Lists**, **Sync & Offline**, **UI & Extras**) expose every optional feature as a persistent on/off switch (replacing `?flags=` query parameters) with a **Reset all features** action. Under **AI & Models**, users inspect, download, or remove the 154 MB on-device photo-scan model with a live progress bar.
 
@@ -492,7 +493,7 @@ Each ingredient chip and aisle group uses a dedicated background + ink token pai
 <details>
 <summary>Expand all 23 client feature flags and server flags (from <code>docs/FEATURE_FLAGS.md</code>)</summary>
 
-On `main`, flags are toggled per device via `?flags=<name1>,<name2>` (cleared with `?flags=`) and persisted in `localStorage` (`ingre.flags`). In pending [PR #441](https://github.com/leoelicos/ingre/pull/441), query parameters are removed and every flag becomes a toggle switch in **Profile → Features**.
+Since [PR #441](https://github.com/leoelicos/ingre/pull/441), the `?flags=` query parameter is no longer read. Every flag is an on/off switch in **Profile → Settings → Features**, grouped into the sub-tabs **Cooking & Recipes**, **Pantry & Lists**, **Sync & Offline**, and **UI & Extras**. A person's choices are kept on that device in `localStorage`: flags turned on under `ingre.flags`, and flags turned off under `ingre.flags.off`, so a flag the server turns on for everyone can still be switched off on one device. **Reset all features** clears both lists, leaving only the flags the server lists in `FEATURE_FLAGS`. A change applies to open screens straight away, without a reload. Flags a device turned on earlier with `?flags=` stay on, because they were kept under the same `ingre.flags` key.
 
 | Flag | Default | What it enables |
 | --- | --- | --- |
