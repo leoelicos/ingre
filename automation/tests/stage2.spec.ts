@@ -150,9 +150,18 @@ test.describe('balance-sheet ingredients (#182)', () => {
     await pickRows(page, DAHL)
     await chevron(page, 'butter').click()
     await setBox(sourceBox(panel(page, 'Butter'), DAHL), '30')
-    const refresh = toolbar(page, 'Ingredients actions').getByRole('button', {
-      name: 'Refresh'
-    })
+    const refresh = {
+      click: async () => {
+        await toolbar(page, 'Ingredients actions')
+          .getByRole('button', { name: 'Export' })
+          .click()
+        await page
+          .getByRole('menu', { name: 'Export' })
+          .getByRole('menuitem', { name: 'Refresh' })
+          .click()
+        await expect(page.getByRole('menu', { name: 'Export' })).toHaveCount(0)
+      }
+    }
     const ask = 'Reset every recipe to its original ingredients and 2 portions?'
     await refresh.click()
     await answer(page, ask, 'No')

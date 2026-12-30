@@ -170,13 +170,18 @@ describe('Feature: Balance-sheet ingredients (#182)', () => {
     await user.click(chevronOf('butter'))
     await setBox(user, box('Butter details', /^Red lentil dahl, /), '30')
     const refresh = toolbar('Ingredients actions').getByRole('button', {
-      name: 'Refresh'
+      name: 'Export'
     })
-    await user.click(refresh)
+    const chooseRefresh = async () => {
+      await user.click(refresh)
+      await user.click(screen.getByRole('menuitem', { name: 'Refresh' }))
+      expect(screen.queryByRole('menu', { name: 'Export' })).toBeNull()
+    }
+    await chooseRefresh()
     await answer(user, refreshQuestion(), 'No')
     expect(refresh).toHaveFocus()
     expect(toggleOf('butter')).toHaveAccessibleName(/^Butter, 30 g, /)
-    await user.click(refresh)
+    await chooseRefresh()
     await answer(user, refreshQuestion(), 'Yes')
     expect(toggleOf('butter')).toHaveAccessibleName(/^Butter, 15 g, /)
     expect(screen.queryByRole('group', { name: refreshQuestion() })).toBeNull()

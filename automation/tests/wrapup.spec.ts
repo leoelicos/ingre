@@ -58,7 +58,7 @@ const focusInMain = (page: Page) =>
   })
 
 test.describe('self-hosted fonts (#176)', () => {
-  test('Poppins comes from this site, and nothing asks Google Fonts', async ({
+  test('Fonts come from this site, and nothing asks Google Fonts', async ({
     page
   }) => {
     const requested: string[] = []
@@ -73,7 +73,7 @@ test.describe('self-hosted fonts (#176)', () => {
     ).toBe(true)
     expect(
       await page.evaluate(() => getComputedStyle(document.body).fontFamily)
-    ).toMatch(/^"?Poppins"?/)
+    ).toMatch(/^"?Plus Jakarta Sans"?/)
     const fontFiles = requested.filter((u) => /\.woff2?(\?|$)/.test(u))
     expect(fontFiles.some((u) => /poppins/i.test(u))).toBe(true)
     expect(fontFiles.every((u) => u.startsWith(urls.client))).toBe(true)

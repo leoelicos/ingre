@@ -9,7 +9,7 @@ import { Header, LOGO_TEXT } from '../Header'
 addFontAwesome()
 
 describe('Header (#164, #192)', () => {
-  it('shows only the logo, the War room button and the account icon: search moved to the discovery sheet (#192, #207)', () => {
+  it('shows only the logo, the Kitchen button and the account icon: search moved to the discovery sheet (#192, #207)', () => {
     render(
       <MockedProvider mocks={[]}>
         <MemoryRouter>
@@ -25,7 +25,7 @@ describe('Header (#164, #192)', () => {
     expect(logo).toHaveClass('focus-visible:focus-ring')
     /* the egg alone, below sm, is still a 44px tap target (#296) */
     expect(logo).toHaveClass('min-h-[44px]', 'min-w-[44px]')
-    const warRoom = header.getByRole('link', { name: 'War room' })
+    const warRoom = header.getByRole('link', { name: 'Kitchen' })
     expect(warRoom).toHaveAttribute('href', '/war-room')
     expect(header.getAllByRole('link')).toEqual([logo, warRoom])
     expect(header.queryByRole('searchbox')).toBeNull()

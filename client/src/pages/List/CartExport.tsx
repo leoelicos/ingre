@@ -41,9 +41,9 @@ export const ExportMenu: FC<{
   const triggerRef = useRef<HTMLButtonElement>(null)
   const menuRef = useRef<HTMLDivElement>(null)
 
-  const close = (restoreFocus: boolean): void => {
+  const close = (): void => {
     setOpen(false)
-    if (restoreFocus) triggerRef.current?.focus()
+    triggerRef.current?.focus()
   }
 
   useEffect(() => {
@@ -57,7 +57,7 @@ export const ExportMenu: FC<{
     const onKeyDown = (event: globalThis.KeyboardEvent): void => {
       if (event.key === 'Escape') {
         event.preventDefault()
-        close(true)
+        close()
       }
     }
     document.addEventListener('mousedown', onPointerDown)
@@ -70,9 +70,9 @@ export const ExportMenu: FC<{
 
   const onMenuKeyDown = (event: KeyboardEvent<HTMLDivElement>): void => {
     const items = Array.from(
-      menuRef.current?.querySelectorAll<HTMLButtonElement>(
+      event.currentTarget.querySelectorAll<HTMLButtonElement>(
         '[role="menuitem"]'
-      ) ?? []
+      )
     )
     const idx = items.indexOf(document.activeElement as HTMLButtonElement)
     if (event.key === 'ArrowDown') {
@@ -95,12 +95,12 @@ export const ExportMenu: FC<{
       () => setMessage(translate('cartExport.copied')),
       () => setMessage(translate('cartExport.copyFailed'))
     )
-    close(true)
+    close()
   }
 
   const download = (): void => {
     downloadFile(listCsv(chips), 'ingre-list.csv')
-    close(true)
+    close()
   }
 
   const refresh = (): void => {

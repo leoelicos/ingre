@@ -12,9 +12,9 @@ import {
 } from './page'
 
 /*
- * Neumorphic hierarchy: the Recipes section is raised, each recipe row is recessed into it
- * and each chip is raised again. Edges never rely on the shadow alone: every outline is at
- * least 3:1 against the page (WCAG 1.4.11), measured from the computed colours.
+ * Flat editorial hierarchy: the Recipes section, recipe rows and ingredient rows sit on the
+ * canvas and are separated by hairline dividers. Text and focus indicators meet WCAG contrast,
+ * measured from the computed colours.
  */
 
 type Rgb = readonly [number, number, number]
@@ -71,9 +71,9 @@ const openDahl = async (page: Page) => {
 
 const SCHEMES = ['light', 'dark'] as const
 
-test.describe('neumorphic hierarchy', () => {
+test.describe('flat editorial hierarchy', () => {
   for (const scheme of SCHEMES) {
-    test(`${scheme}: raised section, recessed rows, raised chips, each with a 3:1 edge`, async ({
+    test(`${scheme}: flat section, recipe rows and ingredient rows with hairline dividers`, async ({
       page
     }) => {
       await page.emulateMedia({ colorScheme: scheme })
@@ -82,43 +82,44 @@ test.describe('neumorphic hierarchy', () => {
       await openDahl(page)
       const bg = await pageBackground(page)
 
+      const divider =
+        scheme === 'light'
+          ? 'rgba(31, 27, 23, 0.14)'
+          : 'rgba(237, 230, 218, 0.14)'
       const section = recipesRegion(page)
-      expect(await outlineCss(section, 'box-shadow')).not.toBe('none')
-      expect(await outlineCss(section, 'box-shadow')).not.toContain('inset')
-      expect(await outlineCss(section, 'background-color')).toBe(
-        'rgba(0, 0, 0, 0)'
-      )
-      expect(await outlineCss(section, 'background-image')).toBe('none')
+      expect(await outlineCss(section, 'content')).toBe('none')
+      expect(await css(section, 'box-shadow')).toBe('none')
+      expect(await css(section, 'border-top-width')).toBe('0px')
+      expect(await css(section, 'background-image')).toBe('none')
       await expect(section).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
-      expect(
-        contrast(await outlineCss(section, 'border-top-color'), bg)
-      ).toBeGreaterThanOrEqual(3)
-      expect(await outlineCss(section, 'border-top-width')).toBe('1px')
+      expect(contrast(await css(section, 'color'), bg)).toBeGreaterThanOrEqual(
+        4.5
+      )
 
       const item = recipeItem(page)
-      expect(await css(item, 'box-shadow')).toContain('inset')
+      expect(await css(item, 'box-shadow')).toBe('none')
       await expect(item).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
-      expect(
-        contrast(await css(item, 'border-top-color'), bg)
-      ).toBeGreaterThanOrEqual(3)
+      await expect(item).toHaveCSS('border-bottom-width', '1px')
+      await expect(item).toHaveCSS('border-bottom-color', divider)
+      expect(contrast(await css(item, 'color'), bg)).toBeGreaterThanOrEqual(4.5)
 
       for (const c of [
         chip(page, 'tomato'),
         chip(page, 'tomato', 'row-dahl')
       ]) {
-        expect(await css(c, 'box-shadow')).not.toBe('none')
-        expect(await css(c, 'box-shadow')).not.toContain('inset')
+        expect(await css(c, 'box-shadow')).toBe('none')
         await expect(c).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
         await expect(c).toHaveCSS('background-image', 'none')
-        expect(
-          contrast(await css(c, 'border-top-color'), bg)
-        ).toBeGreaterThanOrEqual(3)
+        await expect(c).toHaveCSS('border-bottom-width', '1px')
+        await expect(c).toHaveCSS('border-bottom-color', divider)
         expect(contrast(await css(c, 'color'), bg)).toBeGreaterThanOrEqual(4.5)
       }
     })
   }
 
-  test('Ingredients keeps its section outline as it was', async ({ page }) => {
+  test('Ingredients section remains flat without an outline', async ({
+    page
+  }) => {
     await page.goto('/')
     await pickRows(page, DAHL)
     const ingredients = ingredientsRegion(page)

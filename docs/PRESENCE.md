@@ -10,7 +10,7 @@ Status: **Not reviewed yet.** The owner (Leo) has not read or approved this.
 | ------------------------------------ | --------------------------------------------- | ------- |
 | Browser tab and page title           | `client/index.html`                           | "ingré" |
 | Web app manifest (installed web app) | `client/public/manifest.json`                 | "ingre" |
-| Web header wordmark                  | `client/src/components/Header.tsx`            | "INGRE" |
+| Web header wordmark                  | `client/src/components/Header.tsx`            | "ingré" |
 | iOS display name                     | `ios/project.yml`                             | "INGRE" |
 | Android display name                 | `android/app/src/main/res/values/strings.xml` | "INGRE" |
 

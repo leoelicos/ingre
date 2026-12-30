@@ -20,10 +20,10 @@ test.describe('dark mode', () => {
   test('follows the device setting', async ({ page }) => {
     await page.emulateMedia({ colorScheme: 'light' })
     await page.goto('/')
-    expect(await background(page)).toBe('rgb(255, 248, 240)')
+    expect(await background(page)).toBe('rgb(248, 244, 236)')
 
     await page.emulateMedia({ colorScheme: 'dark' })
-    expect(await background(page)).toBe('rgb(20, 24, 21)')
+    expect(await background(page)).toBe('rgb(24, 22, 19)')
     await expect(
       page.getByRole('heading', { name: 'Ingredients', level: 2 })
     ).toBeVisible()
@@ -41,6 +41,9 @@ test.describe('dark mode', () => {
     const item = explore(page)
       .getByRole('listitem')
       .filter({ has: page.getByRole('button', { name: DAHL, exact: true }) })
-    await expect(item).not.toHaveCSS('border-top-color', 'rgba(0, 0, 0, 0)')
+    await expect(item).toHaveCSS(
+      'border-bottom-color',
+      'rgba(237, 230, 218, 0.14)'
+    )
   })
 })

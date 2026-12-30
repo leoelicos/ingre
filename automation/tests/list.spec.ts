@@ -157,17 +157,24 @@ test.describe('ingredients-first page (#179)', () => {
   }) => {
     await pickRows(page, DAHL)
     const before = await chipOrder(page)
-    const colour = () =>
-      chip(page, 'tomato').evaluate((el) => getComputedStyle(el).borderTopColor)
-    const fruit = await colour()
     await page.getByRole('button', { name: 'Tomatoes details' }).click()
     const panel = page.getByRole('group', { name: 'Tomatoes details' })
+    const colour = () =>
+      panel.evaluate((el) => getComputedStyle(el).backgroundColor)
+    const fruit = await colour()
+    expect(fruit).toBe('rgb(236, 236, 226)')
     await chooseCategory(panel, 'Dairy')
     await expect(chip(page, 'tomato')).toHaveAttribute('data-category', 'Dairy')
-    expect(await colour()).not.toBe(fruit)
-    expect(await colour()).toBe(
+    await expect.poll(colour).not.toBe(fruit)
+    expect(await colour()).toBe('rgb(241, 237, 224)')
+    await expect(panel).toHaveCSS('color', 'rgb(31, 27, 23)')
+    expect(
+      await chip(page, 'tomato').evaluate(
+        (el) => getComputedStyle(el).borderBottomColor
+      )
+    ).toBe(
       await chip(page, 'butter').evaluate(
-        (el) => getComputedStyle(el).borderTopColor
+        (el) => getComputedStyle(el).borderBottomColor
       )
     )
     expect(await chipOrder(page)).toEqual(before)
@@ -246,7 +253,7 @@ test.describe('ingredients-first page (#179)', () => {
     await expect(fab(page)).toBeFocused()
   })
 
-  test('Recipe rows: one tap selects; pressed, bordered, ticked, announced; no Add button', async ({
+  test('Recipe rows: one tap selects; flat, hairline divider, ticked, announced; no Add button', async ({
     page
   }) => {
     await openExplore(page)
@@ -256,12 +263,20 @@ test.describe('ingredients-first page (#179)', () => {
       .filter({ has: page.getByRole('button', { name: DAHL, exact: true }) })
     const shadow = () => item.evaluate((el) => getComputedStyle(el).boxShadow)
     const raised = await shadow()
+    expect(raised).toBe('none')
     await expect(dahl).toHaveAttribute('aria-pressed', 'false')
     await dahl.click()
     await expect(dahl).toHaveAttribute('aria-pressed', 'true')
-    expect(await shadow()).not.toBe(raised)
-    expect(await shadow()).toContain('inset')
-    await expect(item).not.toHaveCSS('border-top-color', 'rgba(0, 0, 0, 0)')
+    expect(await shadow()).toBe('none')
+    await expect(item).toHaveCSS('border-bottom-width', '1px')
+    await expect(item).toHaveCSS(
+      'border-bottom-color',
+      'rgba(31, 27, 23, 0.14)'
+    )
+    await expect(dahl.getByTestId('row-check')).toHaveCSS(
+      'background-color',
+      'rgb(59, 77, 58)'
+    )
     await expect(dahl.getByTestId('row-check')).toHaveText('✓')
     await expect(item.getByRole('button')).toHaveCount(2)
     await expect(

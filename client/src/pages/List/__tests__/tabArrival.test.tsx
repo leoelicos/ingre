@@ -85,11 +85,11 @@ describe('arriving from a tab (#227)', () => {
     )
   })
 
-  it('Inventory: scrolls to Ingredients and focuses its heading, again each time it is pressed', async () => {
+  it('Pantry: scrolls to Ingredients and focuses its heading, again each time it is pressed', async () => {
     const user = userEvent.setup()
     renderApp('/')
-    await user.click(tab('Inventory'))
-    await user.click(tab('Inventory'))
+    await user.click(tab('Pantry'))
+    await user.click(tab('Pantry'))
     expect(scrolls).toEqual(['ingredients', 'ingredients'])
     await waitFor(() =>
       expect(
@@ -98,11 +98,11 @@ describe('arriving from a tab (#227)', () => {
     )
   })
 
-  it('Explore: back to the top, the Explore sheet open, search focused (#192)', async () => {
+  it('Discover: back to the top, the Explore sheet open, search focused (#192)', async () => {
     const user = userEvent.setup()
     renderApp('/#cook')
     expect(scrolls).toEqual(['recipes'])
-    await user.click(tab('Explore'))
+    await user.click(tab('Discover'))
     expect(tops).toEqual([{ top: 0, behavior: 'smooth' }])
     expect(
       await screen.findByRole('dialog', { name: 'Explore' })

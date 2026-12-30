@@ -24,13 +24,13 @@ const renderNav = (path: string) =>
 const nav = () => within(screen.getByRole('navigation', { name: 'Main' }))
 
 describe('bottom navigation (#227)', () => {
-  it('has exactly four tabs: Explore, Inventory, Cook, Profile', () => {
+  it('has exactly four tabs: Discover, Pantry, Cook, Profile', () => {
     renderNav('/')
     expect(
       nav()
         .getAllByRole('link')
         .map((l) => l.textContent)
-    ).toEqual(['Explore', 'Inventory', 'Cook', 'Profile'])
+    ).toEqual(['Discover', 'Pantry', 'Cook', 'Profile'])
   })
 
   it('is fixed to the bottom and leaves room under the page', () => {
@@ -51,9 +51,9 @@ describe('bottom navigation (#227)', () => {
   })
 
   it.each([
-    ['/', 'Explore'],
-    ['/#explore', 'Explore'],
-    ['/#inventory', 'Inventory'],
+    ['/', 'Discover'],
+    ['/#explore', 'Discover'],
+    ['/#inventory', 'Pantry'],
     ['/#cook', 'Cook'],
     ['/profile', 'Profile']
   ])('at %s the %s tab is current, and only it', (path, name) => {

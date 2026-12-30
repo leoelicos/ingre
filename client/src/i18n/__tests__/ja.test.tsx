@@ -6,6 +6,7 @@ import { useRef } from 'react'
 import {
   LOCALE_KEY,
   formatCount,
+  formatIngredientCount,
   formatItemCount,
   formatMass,
   formatMoney,
@@ -75,9 +76,16 @@ describe('switching to Japanese', () => {
     expect(document.documentElement.lang).toBe('ja')
     expect(localStorage.getItem(LOCALE_KEY)).toBe('ja')
     expect(translate('nav.explore')).toBe('さがす')
+    expect(translate('nav.inventory')).toBe('パントリー')
+    expect(translate('warRoom.open')).toBe('キッチン')
+    expect(formatIngredientCount(2)).toBe('2品')
     act(() => setLocale('en'))
     expect(document.documentElement.lang).toBe('en')
-    expect(translate('nav.explore')).toBe('Explore')
+    expect(translate('nav.explore')).toBe('Discover')
+    expect(translate('nav.inventory')).toBe('Pantry')
+    expect(translate('warRoom.open')).toBe('Kitchen')
+    expect(formatIngredientCount(1)).toBe('1 ingredient')
+    expect(formatIngredientCount(2)).toBe('2 ingredients')
   })
 
   it('an unsupported language reads as English to the formatters', () => {
@@ -153,7 +161,7 @@ describe('components follow a switch at once', () => {
 
   it('re-render in the new language, with a new translate function', async () => {
     render(<Probe />)
-    expect(screen.getByText('Explore')).toBeTruthy()
+    expect(screen.getByText('Discover')).toBeTruthy()
     expect(screen.getByText('locale en')).toBeTruthy()
     await userEvent.click(screen.getByRole('button', { name: 'switch' }))
     expect(screen.getByText('さがす')).toBeTruthy()

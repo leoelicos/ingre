@@ -18,6 +18,18 @@ const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']
 
 /** Axe over the whole page, including colour contrast (jsdom cannot check it). */
 const violations = async (page: Page) => {
+  // Measure the settled page, not the faded colours of an entering or leaving sheet.
+  await expect(page.locator('[data-entering], [data-exiting]')).toHaveCount(0)
+  await page.evaluate(async () => {
+    await document.fonts.ready
+    const finite = document.getAnimations().filter((animation) => {
+      const timing = animation.effect?.getComputedTiming()
+      return timing !== undefined && Number.isFinite(timing.endTime)
+    })
+    await Promise.all(
+      finite.map((animation) => animation.finished.catch(() => undefined))
+    )
+  })
   const results = await new AxeBuilder({ page }).withTags(WCAG).analyze()
   return results.violations.map((v) => ({
     id: v.id,
