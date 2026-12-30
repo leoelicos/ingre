@@ -4,20 +4,22 @@ How unfinished or optional features are switched on and off in ingré, and what 
 needs before it is turned on for everyone.
 
 Every fact below was checked against the code on `main`: `client/src/utils/flags/flags.ts`,
-`client/src/utils/flags/useFlag.ts`, `client/src/utils/flags/useServerFlags.ts`,
-`server/src/featureFlags/featureFlags.ts`, and each place that reads a flag.
+`client/src/utils/flags/useFlag.ts`, `client/src/utils/flags/useServerFlags.ts`, `client/src/pages/Profile/FeaturesSettings.tsx`,
+`client/src/pages/Profile/featureGroups.ts`, `server/src/featureFlags/featureFlags.ts`,
+`ios/IngreCore/Sources/IngreCore/ServerFlags.swift`, and each place that reads a flag.
 
 ## Rule: every flag is off by default
 
 - **Client.** A device starts with no flags (`resolveFlags` falls back to an empty list). A flag is
-  on only when the device turned it on, or the server lists it.
+  on only when the person turned it on in Settings, or the server lists it, and it is off when the
+  person turned it off in Settings.
 - **Server.** `FEATURE_FLAGS` unset or empty means no server flags are on (`serverFeatureFlags`).
 
 ## How client flags work
 
 Source: `client/src/utils/flags/flags.ts`. The known flags are the `FLAGS` list (23 names).
 
-- Each person turns flags on or off in **Profile, under the Features tab** (Settings). The
+- Each person turns flags on or off with the on/off switches in **Profile, under Settings, Features tab**. The
   choices are Settings user attributes kept on this device in `localStorage`: flags turned on
   under `ingre.flags` (`FLAGS_KEY`), flags turned off under `ingre.flags.off` (`FLAGS_OFF_KEY`).
 - The `?flags=` query parameter is no longer read. Flags a device turned on earlier with
@@ -30,8 +32,9 @@ Source: `client/src/utils/flags/flags.ts`. The known flags are the `FLAGS` list 
 - **Server flags on the client (B.15).** `useServerFlags` runs once inside `ApolloProvider`
   (`ServerFlags` in `client/src/App.tsx`). It asks the `featureFlags` query and keeps the answer in
   `localStorage` under `ingre.serverFlags` (`SERVER_FLAGS_KEY`). The flags a page runs with are the
-  device's flags plus the server's flags. If the server cannot be reached, the device flags are used
-  unchanged. A newly listed server flag shows from the next page load.
+  flags turned on in Settings plus the server's flags, minus the flags turned off in Settings. If the
+  server cannot be reached, the flags kept on the device are used unchanged. The app asks the server
+  once at start; readers follow flag changes, so the server's answer applies as soon as it is kept.
 - A flag the server lists is on unless the person turns it off in Settings. **Reset all
   features** forgets every Settings choice, so only the flags the server lists stay on.
 - The Profile page is split into Settings tabs: Account, Appearance, Features (with sub-tabs
@@ -63,9 +66,9 @@ environment setting or open decision recorded in the code.
 | Flag | Default | What it turns on | Where it is read | Before turning on for everyone |
 | --- | --- | --- | --- | --- |
 | `substitutions` | off | A.5: substitutes for one ingredient in a recipe row's ingredient details. Pressing a substitute swaps it in (removes the old one, adds the new one at 1). | `client/src/pages/List/RowDetails.tsx` (`CopyChips`), which renders `Substitutes` | None found in code. The map is the bundled `client/src/data/substitutions.json`. |
-| `offlinesync` | off | Nothing yet. See [`offlinesync` is not wired up yet](#offlinesync-is-not-wired-up-yet). | Nothing reads it | A screen has to use the sync queue first, and `syncQueued` has to run on reconnect. `docs/OFFLINE_SYNC.md` also says no server endpoint accepts client ids yet. |
+| `offlinesync` | off | B.9, wired in #439: changes made while the browser is offline, or that fail because the server could not be reached, wait in a queue in `localStorage` (`ingre.syncQueue`) and show on screen straight away. A status message says how many changes are waiting and offers **Sync now**. The queue replays oldest first (after last-write-wins for the same item) on mount when online, on the browser's `online` event, and on **Sync now**. Queued: saving and unsaving a recipe, signed-in meal plan entries, and household list items. See [`offlinesync` is wired up](#offlinesync-is-wired-up). | `client/src/App.tsx` (loads `OfflineSyncStatus`), `client/src/utils/sync/offlineGate.ts`, used by `client/src/utils/saved/useSaved.ts`, `client/src/utils/planner/usePlanner.ts`, `client/src/utils/household/useHousehold.ts` and `client/src/pages/Import/ImportPage.tsx` | No server endpoint accepts client ids yet, so a resent add could be applied twice if the first send reached the server but its answer was lost (`docs/OFFLINE_SYNC.md`). |
 | `analytics` | off | D.6: the consent prompt asking whether anonymous usage events may be sent; with consent, events are posted to `POST /analytics/events`. A.20: the `/owner` page, which counts this device's local event log and needs the person signed in (otherwise it goes to `/login`). Since #428 the prompt hides once **Share** or **No thanks** is chosen, and the choice is changed later in the **Anonymous usage sharing** section on Profile. | `client/src/components/AnalyticsConsent/AnalyticsConsent.tsx` (shown only until a choice is made), `client/src/pages/Profile/AnalyticsSharingSection.tsx` (change the choice later), `client/src/utils/analytics/remote.ts`, `client/src/pages/Admin/OwnerAnalytics.tsx` | Migration `0010_analytics_events.sql` applied, and `ANALYTICS_EVENTS=on` on the server (otherwise `POST /analytics/events` answers 404). The consent prompt says it is English only for now and its wording is the owner's to approve (`AnalyticsConsent.tsx`). |
-| `photoscan` | off | A.1: the photo scan panel in the Extra sheet. A free CLIP model on the device suggests items from a photo; the person confirms before anything is added. | `client/src/pages/List/Extra.tsx` | None found in code. The model (about 154 MB, `docs/PHOTO_SCAN.md`) is downloaded only after the person agrees. |
+| `photoscan` | off | A.1: the photo scan panel in the Extra sheet. A free CLIP model on the device suggests items from a photo; the person confirms before anything is added. | `client/src/pages/List/Extra.tsx` | None found in code. Since #441 the model (about 154 MB, `docs/PHOTO_SCAN.md`) is downloaded from **Profile, under Settings, AI & Models**, only when the person presses **Download model**; the same place can remove it. Until it is downloaded, the photo scan section links there. |
 | `expiry` | off | A.6: the pantry with expiry dates on the list page, with a banner and badges for items expiring within 3 days. Since #429, on screens below 576 px **Add to pantry** sits on its own line on the left, clear of the floating + button. | `client/src/pages/List/ListPage.tsx` | None found in code. The pantry is kept in `localStorage` (`ingre.pantry`) and is client-side only (`client/src/utils/pantry/expiry.ts`). |
 | `micro` | off | A.16: micro-interactions: buttons press down slightly while held, and chips just added to Ingredients fade and rise in. Still when the device asks for reduced motion. | `useMicro` in `client/src/utils/motion/micro.ts`, used by `client/src/pages/List/Fab.tsx`, `client/src/pages/List/Filters.tsx` and `client/src/pages/List/Ingredients.tsx` | None found in code. |
 | `optimistic` | off | A.17: saving or unsaving a recipe updates at once (Apollo `optimisticResponse`), and Profile's saved recipes show a skeleton while they load. | `client/src/utils/saved/useSaved.ts`, `client/src/pages/Profile/ProfilePage.tsx` | None found in code. |
@@ -102,12 +105,86 @@ pending, so none of the flags above is waiting on the database.
 To turn a flag on for every visitor, add its name to `FEATURE_FLAGS` on the server. Each visitor
 picks it up on the next page load after the app has asked the server.
 
-## `offlinesync` is not wired up yet
+## `offlinesync` is wired up
 
-`offlinesync` is in `FLAGS` and can be turned on in Settings, under Features. The offline
-sync queue (`client/src/utils/sync/syncQueue.ts` and `idbQueueStore.ts`, B.9) exists, but no screen
-queues its mutations and nothing calls `syncQueued` on reconnect (`docs/OFFLINE_SYNC.md`). The flag
-stays unwired until a screen uses the queue.
+Since #439, `offlinesync` is read by `offlineGate.ts` and by `App.tsx`, which loads the pending-sync
+status only while the flag is on. While it is off nothing is queued and no status is shown. With it
+on, the queue lives in `localStorage` under `ingre.syncQueue` (`LocalStorageQueueStore` in
+`client/src/utils/sync/offlineQueue.ts`), and `OfflineSyncStatus` replays it oldest first on mount
+when the browser is online, on the `online` event, and when **Sync now** is pressed. Details are in
+`docs/OFFLINE_SYNC.md`.
+
+## Where each flag appears in Settings
+
+**Profile, under Settings, Features** lists every flag in `FLAGS` as a switch, grouped into four
+sub-tabs (`GROUPED_FLAGS` in `client/src/pages/Profile/featureGroups.ts`). The names and descriptions
+are the English text in `client/src/i18n/locales/en.json` (`settings.flags`). A switch that is on
+because the server lists the flag says so.
+
+| Sub-tab | Flag | Name in Settings |
+| --- | --- | --- |
+| Cooking & Recipes | `substitutions` | Substitutes |
+| Cooking & Recipes | `scaler` | Serving scaler |
+| Cooking & Recipes | `cookwith` | Uses your ingredients |
+| Cooking & Recipes | `cookmode` | Cook mode |
+| Cooking & Recipes | `nutrition` | Nutrition and diet filter |
+| Cooking & Recipes | `recipeimport` | Recipe import |
+| Cooking & Recipes | `cards` | Recipe cards |
+| Cooking & Recipes | `planner` | Meal planner |
+| Pantry & Lists | `expiry` | Pantry expiry dates |
+| Pantry & Lists | `export` | Export the list |
+| Pantry & Lists | `household` | Household list |
+| Pantry & Lists | `photoscan` | Photo scan |
+| Sync & Offline | `offlinesync` | Offline sync |
+| Sync & Offline | `optimistic` | Instant saving |
+| Sync & Offline | `events` | List updates in this tab |
+| Sync & Offline | `coldstart` | Server waking up notice |
+| UI & Extras | `micro` | Small animations |
+| UI & Extras | `voicecommands` | Voice commands |
+| UI & Extras | `help` | Help page |
+| UI & Extras | `seasonal` | Seasonal banner |
+| UI & Extras | `credits` | Made by footer |
+| UI & Extras | `analytics` | Anonymous usage sharing |
+| UI & Extras | `brandhealth` | Brand health dashboard |
+
+**Reset all features**, under the sub-tabs, forgets every Settings choice on this device.
+
+**Profile, under Settings, AI & Models** holds the photo scan model: its status, a progress bar
+while it downloads, **Download model (154 MB)** and **Remove model**.
+
+## iOS flags
+
+Source: `ios/IngreCore/Sources/IngreCore/ServerFlags.swift` and `ios/Ingre/PhoneView.swift`. iOS does
+not use the web's Settings switches. Each iOS feature has its own launch argument, off by default:
+
+| Launch argument | Server flag names that turn it on |
+| --- | --- |
+| `-IngreAppearance` | `appearance` |
+| `-IngreBadges` | `badges`, `nutrition` |
+| `-IngreBarcode` | `barcode` |
+| `-IngreCookMode` | `cookmode` |
+| `-IngreCookTimer` | `cooktimer` |
+| `-IngreExpiryAlerts` | `expiryalerts`, `expiry` |
+| `-IngreHandoff` | `handoff` |
+| `-IngreHaptics` | `haptics` |
+| `-IngreIcons` | `icons` |
+| `-IngreLocalStore` | `localstore` |
+| `-IngreOCR` | `ocr`, `photoscan` |
+| `-IngreOnboarding` | `onboarding` |
+| `-IngrePlanner` | `planner` |
+| `-IngreShareImport` | `shareimport`, `recipeimport` |
+| `-IngreSiri` | `siri` |
+| `-IngreSplitView` | `splitview` |
+
+- When a feature's own launch argument is given, that argument decides that feature alone, so UI tests and developer
+  launches behave as before: `YES`, `1` or `true` turns it on, and any other value, such as `NO`,
+  turns it off.
+- Otherwise a feature compiled in stays on, and the server flags, or the shared `-IngreFlags`
+  launch argument (a comma-separated list, for example `-IngreFlags planner,cookmode`), can turn it on.
+- iOS asks the `featureFlags` query at launch and keeps the answer in `UserDefaults` under
+  `ingre.serverFlags`; the kept answer is used from the next launch.
+- `-IngreOnboardingAlways` and `-IngreAppearanceChoice` are launch arguments too, but they are not
+  feature switches.
 
 ## Keeping this page in step with the code
 
