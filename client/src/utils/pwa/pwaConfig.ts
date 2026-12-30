@@ -34,7 +34,9 @@ export const pwaOptions: Partial<VitePWAOptions> = {
     globIgnores: [
       '**/Purchases.es-*.js',
       '**/transformers.web-*.js',
-      '**/dishIndex.json'
+      '**/dishIndex.json',
+      /* the dish story shards load on demand when a recipe or dish is opened */
+      '**/dishStories/*.json'
     ],
     maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
     navigateFallback: '/index.html',
