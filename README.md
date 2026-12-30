@@ -89,7 +89,6 @@ During December 2026, roughly 80 planned improvements from `plans/Ingre_recommen
 | [#438](https://github.com/leoelicos/ingre/pull/438) | Web / API | Added the public `/privacy` policy page and self-service **Delete account** flow on Profile. |
 | [#439](https://github.com/leoelicos/ingre/pull/439) | Web | Wired the `localStorage` offline sync queue (`ingre.syncQueue`) and status indicator behind the `offlinesync` flag. |
 | [#443](https://github.com/leoelicos/ingre/pull/443) | Tooling | Upgraded type-checking to TypeScript `7.1.2` alongside the TypeScript 6 compiler API. |
-
 | [#440](https://github.com/leoelicos/ingre/pull/440) | Web | Added a full-screen recipe view, opened from an **Open <Recipe> full screen** button inside an expanded recipe, with portions, interactive ingredient chips, method steps, allergen notes, and an **About this dish** section showing whichever of the seven catalogue fields (`who`, `what`, `where`, `how`, `why`, `when`, `disambiguation`) the dish has. Recipe rows still expand inline as well; removing that inline expansion is a separate follow-up. |
 | [#441](https://github.com/leoelicos/ingre/pull/441) | Web | Split Profile into five Settings tabs (**Account**, **Appearance**, **Features**, **AI & Models**, **Privacy**) with four sub-tabs under **Features**; removed `?flags=` query-parameter activation in favour of persistent per-device toggle switches stored in `localStorage` (`ingre.flags` and `ingre.flags.off`); and moved the 154 MB on-device photo-scan model download and removal controls into **AI & Models**. |
 
@@ -293,7 +292,7 @@ Every route below is declared in `client/src/App.tsx`. Flag-gated routes render 
 | `/dishes/:id` | `DishDetailPage` | No | None | Single dish reference page with sources |
 | `/ideas` | `IdeasPage` | No | None | Local pantry-to-recipe matcher with allergen exclusions |
 | `/demo` | `DemoPage` | No | None | Interactive "Try the loop" onboarding sandbox |
-| `/profile` | `ProfilePage` | Partial* | None | Account, Saved recipes, Language, Appearance, Privacy (*tabbed in PR #441*) |
+| `/profile` | `ProfilePage` | Partial* | None | Account, Saved recipes, Language, Appearance, Privacy (Settings tabs since PR #441) |
 | `/login` | `Login` | No | None | Email/password, Google OAuth, and biometric sign-in |
 | `/signup` | `Signup` | No | None | New account registration |
 | `/privacy` | `PrivacyPage` | No | None | Public privacy policy document |
@@ -306,7 +305,7 @@ Every route below is declared in `client/src/App.tsx`. Flag-gated routes render 
 | `/saved`, `/ingredients`, `/tapoff` | Redirects | No | None | Legacy URL redirects to `/profile` or `/` |
 | `*` | `NoMatch` | No | None | Fallback 404 screen |
 
-**Profile is reachable signed out for Language, Appearance, and (in PR #441) Features/AI/Privacy; Saved recipes and Delete account require sign-in.*
+**Profile is reachable signed out for Language, Appearance, and, since PR #441, Features, AI & Models and Privacy; Saved recipes and Delete account require sign-in.*
 
 ### Navigation model
 
