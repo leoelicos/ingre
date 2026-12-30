@@ -4,6 +4,7 @@ import userEvent from '@testing-library/user-event'
 import { savedQuery, savedRecipe } from '../../../test/savedMocks'
 import {
   chip,
+  closeRecipeView,
   explore,
   closeSheet,
   fab,
@@ -13,6 +14,7 @@ import {
   pick,
   pickFromExplore,
   pickInExplore,
+  recipeView,
   recipes,
   renderList,
   searchBox
@@ -227,27 +229,31 @@ describe('Scenario: Browse and search (#181)', () => {
 })
 
 describe('Scenario: Explore results act in place (#181)', () => {
-  it('ticks a recipe from Explore, and See recipe expands the row in place', () => {
+  it('ticks a recipe from Explore, and See recipe opens it in the full-screen view', async () => {
+    const user = userEvent.setup()
     renderList()
     pickInExplore('Red lentil dahl')
     expect(
-      recipes().getByRole('button', { name: 'Red lentil dahl' })
+      recipes().getByRole('button', { name: 'Red lentil dahl', hidden: true })
     ).toHaveAttribute('aria-pressed', 'true')
     const see = explore().getByRole('button', {
       name: 'See recipe: Red lentil dahl'
     })
     expect(see).toHaveTextContent('See recipe')
-    fireEvent.click(see)
-    expect(see).toHaveAttribute('aria-expanded', 'true')
-    const details = document.getElementById(
-      see.getAttribute('aria-controls') ?? ''
-    )
-    expect(details?.closest('li')).toBe(see.closest('li'))
+    expect(see).toHaveAttribute('aria-haspopup', 'dialog')
+    const url = window.location.href
+    await user.click(see)
+    const view = recipeView('Red lentil dahl')
+    expect(view.getByRole('heading', { name: 'Method' })).toBeVisible()
     expect(
-      within(details ?? document.body).getByRole('heading', { name: 'Method' })
-    ).toBeVisible()
-    fireEvent.click(see)
-    expect(see).toHaveAttribute('aria-expanded', 'false')
+      screen.getByRole('dialog', { name: 'Red lentil dahl' })
+    ).toHaveAttribute('aria-modal', 'true')
+    /* nothing expands inline in the row */
+    expect(see.closest('li')?.querySelector('[data-collapse]')).toBeNull()
+    expect(window.location.href).toBe(url)
+    closeRecipeView('Red lentil dahl')
+    expect(screen.queryByRole('dialog', { name: 'Red lentil dahl' })).toBeNull()
+    expect(see).toHaveFocus()
   })
 
   it('an ingredient result adds it as an extra and stays in the sheet; again says it is in Extra (#192)', async () => {

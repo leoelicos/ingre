@@ -117,6 +117,16 @@ export const recipes = () => within(region('Recipes'))
 /** The FAB (#192): "+ Recipe" or "+ Pantry Item". */
 export const fab = () =>
   screen.getByRole('button', { name: /^Add a (recipe|pantry item)$/ })
+/** A recipe's full-screen view, named by the recipe title. */
+export const recipeView = (title: string) =>
+  within(screen.getByRole('dialog', { name: title }))
+
+/** Closes a recipe's full-screen view with its Close button. */
+export const closeRecipeView = (title: string) =>
+  fireEvent.click(
+    recipeView(title).getByRole('button', { name: 'Close ' + title })
+  )
+
 export const sheet = (name: string) => screen.queryByRole('dialog', { name })
 /** Opens a sheet from the FAB in the mode it is in now. */
 export const openSheet = () => fireEvent.click(fab())

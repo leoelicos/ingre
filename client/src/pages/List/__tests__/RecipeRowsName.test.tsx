@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom'
-import { fireEvent, within } from '@testing-library/react'
+import { fireEvent, screen, within } from '@testing-library/react'
 import { axe, toHaveNoViolations } from 'jest-axe'
 import { copyLines, newCopy, usedLines } from '../../../utils/balance/copies'
 import { catalogue, library } from '../../../utils/library/recipeLibrary'
@@ -34,18 +34,8 @@ const codes = (root: Element): string[] =>
   Array.from(root.querySelectorAll('*'), (el) => el.textContent).filter(
     (text) => CODE.test(text)
   )
-/** The row's details panel, from its chevron. */
-const detailsOf = (row: HTMLElement): HTMLElement => {
-  const id = within(row)
-    .getAllByRole('button')
-    .map((button) => button.getAttribute('aria-controls'))
-    .find((value) => value !== null)
-  const found = document.getElementById(id ?? '')
-  if (found === null) throw new Error('no details')
-  return found
-}
-const namesList = (row: HTMLElement) =>
-  within(row).queryByRole('list', { name: `Ingredients in ${DAHL}` })
+const namesList = (row: HTMLElement, hidden = false) =>
+  within(row).queryByRole('list', { name: `Ingredients in ${DAHL}`, hidden })
 
 /** The toggle is just the check mark and name: no preview list or description. */
 const expectNameToggle = (scope: Scope) => {
@@ -82,12 +72,15 @@ describe('Scenario: Recipes rows (#191)', () => {
     pick('dahl')
     const { container } = renderList()
     fireEvent.click(recipes().getByRole('button', { name: `${DAHL} details` }))
-    const row = rowOf(recipes(), DAHL)
-    expect(namesList(row)).toBeNull()
+    /* the row keeps its read-only names; the editable chips are in the full-screen view */
+    const row = document.querySelector<HTMLElement>('[data-recipe="dahl"]')
+    if (row === null) throw new Error('no row')
+    expect(namesList(row, true)).not.toBeNull()
     expect(
-      detailsOf(row).querySelectorAll('[data-scope="row-dahl"][data-chip]')
+      screen
+        .getByRole('dialog', { name: DAHL })
+        .querySelectorAll('[data-scope="row-dahl"][data-chip]')
     ).toHaveLength(12)
-    expectNameToggle(recipes())
     expect(codes(container)).toEqual([])
   })
 })
@@ -105,12 +98,15 @@ describe('Scenario: Explore results (#191)', () => {
     fireEvent.click(
       explore().getByRole('button', { name: `See recipe: ${DAHL}` })
     )
-    const row = rowOf(explore(), DAHL)
-    expect(namesList(row)).toBeNull()
-    expect(detailsOf(row).querySelectorAll('[data-ingredient]')).toHaveLength(
-      12
-    )
-    expectNameToggle(explore())
+    /* the row keeps its read-only names; the recipe's ingredients are in the full-screen view */
+    const row = document.querySelector<HTMLElement>('[data-recipe="dahl"]')
+    if (row === null) throw new Error('no row')
+    expect(namesList(row, true)).not.toBeNull()
+    expect(
+      screen
+        .getByRole('dialog', { name: DAHL })
+        .querySelectorAll('[data-ingredient]')
+    ).toHaveLength(12)
     expect(codes(container)).toEqual([])
   })
 })

@@ -15,6 +15,8 @@ import {
   panel,
   pick,
   recipes,
+  closeRecipeView,
+  recipeView,
   region,
   renderList,
   searchBox,
@@ -87,11 +89,8 @@ const scopedPanel = (id: string, scope: string) => {
 const openRow = async (user: User, title: string) => {
   const chevron = recipes().getByRole('button', { name: `${title} details` })
   await user.click(chevron)
-  const details = document.getElementById(
-    chevron.getAttribute('aria-controls') ?? ''
-  )
-  if (details === null) throw new Error(`no details for ${title}`)
-  return within(details)
+  /* recipes open in their full-screen view, named by the title */
+  return recipeView(title)
 }
 
 describe('Feature: Balance-sheet ingredients (#182)', () => {
@@ -275,6 +274,7 @@ describe('Feature: Extra (#182)', () => {
     await openRow(user, 'Red lentil dahl')
     expect(toggleOf('salt', 'row-dahl')).toBeChecked()
     await user.click(toggleOf('salt', 'row-dahl'))
+    closeRecipeView('Red lentil dahl')
     extra()
     expect(toggleOf('salt', 'extra')).not.toBeChecked()
   })
@@ -472,7 +472,14 @@ describe('Feature: Recipe copies (#182)', () => {
     renderList()
     const row = await openRow(user, 'Red lentil dahl')
     await user.click(toggleOf('tomato', 'row-dahl'))
-    expect(toggleOf('tomato')).toBeChecked()
+    /* the Ingredients list is behind the full-screen view, hidden from assistive tech */
+    expect(toggleOf('tomato', 'row-dahl')).toBeChecked()
+    expect(
+      within(document.getElementById('ingredients') as HTMLElement).getByRole(
+        'checkbox',
+        { name: /^Tomatoes, .*crossed off/, hidden: true }
+      )
+    ).toBeChecked()
     await user.click(chevronOf('tomato', 'row-dahl'))
     await setBox(user, box('Tomatoes details', /^Red lentil dahl, /), '0')
     await answer(user, 'Remove tomatoes from Red lentil dahl?', 'Yes')
@@ -543,11 +550,17 @@ describe('Feature: Recipe copies (#182)', () => {
     await answer(user, 'Remove butter from Red lentil dahl?', 'Yes')
     expect(row.queryByText('Contains: milk')).toBeNull()
     expect(row.getByText('Butter removed')).toBeInTheDocument()
-    expect(searchBox()).toHaveFocus()
+    /* focus stays inside the full-screen view */
+    expect(
+      screen.getByRole('dialog', { name: 'Red lentil dahl' })
+    ).toContainElement(document.activeElement as HTMLElement)
+    closeRecipeView('Red lentil dahl')
     await user.click(
       explore().getByRole('button', { name: 'See recipe: Red lentil dahl' })
     )
-    expect(explore().getByText('Contains: milk')).toBeInTheDocument()
+    expect(
+      recipeView('Red lentil dahl').getByText('Contains: milk')
+    ).toBeInTheDocument()
   })
 
   it('Scenario: Unpicking removes the copy; picking again starts from the original', async () => {
@@ -557,6 +570,7 @@ describe('Feature: Recipe copies (#182)', () => {
     await openRow(user, 'Red lentil dahl')
     await user.click(chevronOf('butter', 'row-dahl'))
     await setBox(user, box('Butter details', /^Red lentil dahl, /), '30')
+    closeRecipeView('Red lentil dahl')
     const tick = recipes().getByRole('button', { name: 'Red lentil dahl' })
     await user.click(tick)
     expect(hasChipEl('butter')).toBe(0)
@@ -601,7 +615,9 @@ describe('Feature: Recipe copies (#182)', () => {
       explore().getByRole('button', { name: 'See recipe: Red lentil dahl' })
     )
     await user.click(
-      await explore().findByRole('button', { name: 'Save Red lentil dahl' })
+      await recipeView('Red lentil dahl').findByRole('button', {
+        name: 'Save Red lentil dahl'
+      })
     )
     await waitFor(() => expect(seen).toHaveLength(1))
     expect(seen[0]?.customisations).toEqual({
@@ -609,11 +625,14 @@ describe('Feature: Recipe copies (#182)', () => {
       removed: [],
       changed: [{ ingredientId: 'butter', from: 15, to: 30 }]
     })
+    closeRecipeView('Red lentil dahl')
     await user.click(
       explore().getByRole('button', { name: 'See recipe: Butter chicken' })
     )
     await user.click(
-      explore().getByRole('button', { name: 'Save Butter chicken' })
+      recipeView('Butter chicken').getByRole('button', {
+        name: 'Save Butter chicken'
+      })
     )
     await waitFor(() => expect(seen).toHaveLength(2))
     expect(seen[1]?.customisations).toEqual({

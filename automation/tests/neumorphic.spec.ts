@@ -131,19 +131,10 @@ test.describe('neumorphic hierarchy', () => {
   }) => {
     await page.goto('/')
     await pickRows(page, DAHL)
-    await openDahl(page)
     const bg = await pageBackground(page)
     /* a chip's checkbox is drawn by the row (label) around it (#192) */
     const ringOf = (l: Locator) => l.locator('xpath=ancestor::label[1]')
-    for (const [target, ring] of [
-      [chipToggle(page, 'tomato'), ringOf(chipToggle(page, 'tomato'))],
-      [chevron(page, 'tomato'), chevron(page, 'tomato')],
-      [
-        chipToggle(page, 'tomato', 'row-dahl'),
-        ringOf(chipToggle(page, 'tomato', 'row-dahl'))
-      ],
-      [row(page, DAHL), row(page, DAHL)]
-    ] as const) {
+    const checkRing = async (target: Locator, ring: Locator) => {
       /* reach it from the keyboard, so React Aria shows its focus-visible ring */
       await target.focus()
       await page.keyboard.press('Shift+Tab')
@@ -155,6 +146,24 @@ test.describe('neumorphic hierarchy', () => {
       expect(
         contrast(await css(ring, 'outline-color'), bg)
       ).toBeGreaterThanOrEqual(3)
+    }
+    /* the page's chips and the recipe row, while no full-screen view covers them */
+    for (const [target, ring] of [
+      [chipToggle(page, 'tomato'), ringOf(chipToggle(page, 'tomato'))],
+      [chevron(page, 'tomato'), chevron(page, 'tomato')],
+      [row(page, DAHL), row(page, DAHL)]
+    ] as const) {
+      await checkRing(target, ring)
+    }
+    /* a recipe's own chips are in its full-screen view */
+    await openDahl(page)
+    for (const [target, ring] of [
+      [
+        chipToggle(page, 'tomato', 'row-dahl'),
+        ringOf(chipToggle(page, 'tomato', 'row-dahl'))
+      ]
+    ] as const) {
+      await checkRing(target, ring)
     }
   })
 })

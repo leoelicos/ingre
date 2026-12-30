@@ -33,11 +33,32 @@ export const FullScreenRecipeModal: FC<{
   useEffect(() => {
     if (isOpen) dialog.current?.setAttribute('aria-modal', 'true')
   }, [isOpen])
+  /*
+   * Escape closes the full-screen view, unless the recipe's "add an ingredient" area is
+   * open: then Escape closes that area first (and returns focus to its plus button).
+   * Listened for on the document, because focus may sit on the dialog itself.
+   */
+  useEffect(() => {
+    if (!isOpen) return undefined
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return
+      if (
+        dialog.current?.querySelector('[data-plus-zone] [aria-expanded="true"]')
+      ) {
+        return
+      }
+      onClose()
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [isOpen, onClose])
   return (
     <ModalOverlay
       isOpen={isOpen}
       /* a controlled modal only ever asks to close: Escape */
       onOpenChange={onClose}
+      /* Escape is handled above, so an open inner area can take it first */
+      isKeyboardDismissDisabled
       className="fixed inset-0 z-50 flex bg-bg"
     >
       <Modal className="flex h-[100dvh] w-full flex-col bg-bg text-text">

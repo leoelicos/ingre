@@ -25,7 +25,9 @@ import {
   searchBox,
   renderList,
   toggleOf,
-  chipBox
+  chipBox,
+  recipeView,
+  closeRecipeView
 } from '../../../test/renderList'
 import { savedParam, withSaved } from '../ListPage'
 import { toggled } from '../Recipes'
@@ -426,7 +428,7 @@ describe('Scenario: Recipe rows', () => {
 })
 
 describe('Scenario: Multiple rows open', () => {
-  it('keeps both rows open, each with ingredients, portions, method and notes', () => {
+  it('opens each row in its own full-screen view, with ingredients, portions, method and notes', () => {
     pick('dahl', 'vegetable-curry')
     renderList()
     const dahl = recipes().getByRole('button', {
@@ -435,32 +437,36 @@ describe('Scenario: Multiple rows open', () => {
     const curry = recipes().getByRole('button', {
       name: 'Potato, cauliflower and chickpea curry details'
     })
+    const CURRY = 'Potato, cauliflower and chickpea curry'
     fireEvent.click(dahl)
-    fireEvent.click(curry)
-    expect(dahl).toHaveAttribute('aria-expanded', 'true')
-    expect(curry).toHaveAttribute('aria-expanded', 'true')
-    const open = (button: HTMLElement) => {
-      const id = button.getAttribute('aria-controls') ?? ''
-      const region = document.getElementById(id)
-      if (region === null) throw new Error('no details')
-      return within(region)
-    }
-    ;[dahl, curry].forEach((button) => {
-      ;['Ingredients', 'Method'].forEach((name) =>
-        expect(open(button).getByRole('heading', { name })).toBeVisible()
-      )
+    expect(dahl).toHaveAttribute('aria-haspopup', 'dialog')
+    ;['Ingredients', 'Method', 'Notes'].forEach((name) =>
       expect(
-        open(button).getByRole('textbox', { name: 'Portions' })
-      ).toHaveValue('2')
-    })
+        recipeView('Red lentil dahl').getByRole('heading', { name })
+      ).toBeVisible()
+    )
+    expect(
+      recipeView('Red lentil dahl').getByRole('textbox', { name: 'Portions' })
+    ).toHaveValue('2')
     // F6: no "You'll also need"
-    expect(open(dahl).queryByText(/also need/)).toBeNull()
-    expect(open(dahl).getByRole('heading', { name: 'Notes' })).toBeVisible()
-    expect(open(dahl).getByText('Contains: milk')).toBeVisible()
-    expect(open(dahl).getByText('Red lentils')).toBeVisible()
-    fireEvent.click(dahl)
-    expect(dahl).toHaveAttribute('aria-expanded', 'false')
-    expect(curry).toHaveAttribute('aria-expanded', 'true')
+    expect(recipeView('Red lentil dahl').queryByText(/also need/)).toBeNull()
+    expect(
+      recipeView('Red lentil dahl').getByText('Contains: milk')
+    ).toBeVisible()
+    expect(recipeView('Red lentil dahl').getByText('Red lentils')).toBeVisible()
+    /* nothing expands inline in either row */
+    expect(dahl.closest('li')?.querySelector('[data-collapse]')).toBeNull()
+    closeRecipeView('Red lentil dahl')
+    expect(screen.queryByRole('dialog', { name: 'Red lentil dahl' })).toBeNull()
+    fireEvent.click(curry)
+    ;['Ingredients', 'Method'].forEach((name) =>
+      expect(recipeView(CURRY).getByRole('heading', { name })).toBeVisible()
+    )
+    expect(
+      recipeView(CURRY).getByRole('textbox', { name: 'Portions' })
+    ).toHaveValue('2')
+    closeRecipeView(CURRY)
+    expect(screen.queryByRole('dialog', { name: CURRY })).toBeNull()
     // picking is separate from opening
     expect(pickedIds()).toEqual(['dahl', 'vegetable-curry'])
   })
@@ -526,8 +532,8 @@ describe('Scenario: Motion', () => {
       ...document.querySelectorAll('[data-collapse]'),
       chip('tomato').nextElementSibling
     ]
-    // the filters, every recipe row and the chip panel
-    expect(parts.length).toBeGreaterThan(3)
+    // the filters, the chip panel and the chip's own details
+    expect(parts.length).toBeGreaterThan(2)
     parts.forEach((part) => {
       expect(part?.className).toContain(MOTION)
     })
@@ -644,14 +650,18 @@ describe('Scenario: Accessibility', () => {
       'Brown onion, 1 onion, Fruit & Veg, in 2 recipes, crossed off'
     )
     expect(toggleOf('onion')).toBeChecked()
-    ;[
-      chevronOf('onion'),
-      recipes().getByRole('button', { name: 'Red lentil dahl details' })
-    ].forEach((button) => {
+    ;[chevronOf('onion')].forEach((button) => {
       expect(button.tagName).toBe('BUTTON')
       expect(button).toHaveAttribute('aria-expanded')
       expect(button.className).toContain('focus-ring')
     })
+    /* a recipe row's details button opens the full-screen view instead of expanding */
+    const details = recipes().getByRole('button', {
+      name: 'Red lentil dahl details'
+    })
+    expect(details.tagName).toBe('BUTTON')
+    expect(details).toHaveAttribute('aria-haspopup', 'dialog')
+    expect(details.className).toContain('focus-ring')
   })
 
   it('works by keyboard: chips, chevrons, Sort, the FAB, the search box, tabs and rows', async () => {

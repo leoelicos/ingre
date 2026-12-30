@@ -11,7 +11,9 @@ import {
   setBox,
   sourceBox,
   crossOff,
-  chip
+  chip,
+  closeRecipeView,
+  recipeView
 } from './page'
 
 /* #181 Recipes: every ingredient inline, no recipe page, no tags; allergens from ingredients. */
@@ -75,27 +77,33 @@ test.describe('recipes (#181)', () => {
     await chevron(page, 'butter', 'row-dahl').click()
     await setBox(sourceBox(panel(page, 'Butter', 'row-dahl'), DAHL), '30')
     await expect(
-      recipesRegion(page).getByText('Butter 15 g → 30 g')
+      recipeView(page, DAHL).getByText('Butter 15 g → 30 g')
     ).toBeVisible()
-    const portions = recipesRegion(page).getByRole('textbox', {
+    const portions = recipeView(page, DAHL).getByRole('textbox', {
       name: 'Portions'
     })
     await expect(portions).toHaveValue('2')
     await setBox(portions, '4')
     await expect(lentils).toContainText('300 g')
     await expect(
-      recipesRegion(page).getByText('Butter 30 g → 60 g')
+      recipeView(page, DAHL).getByText('Butter 30 g → 60 g')
     ).toBeVisible()
-    await expect(recipesRegion(page).getByText('Portions 2 → 4')).toBeVisible()
+    await expect(
+      recipeView(page, DAHL).getByText('Portions 2 → 4')
+    ).toBeVisible()
     await expect(chip(page, 'red-lentils')).toContainText('300 g')
+    /* the full-screen view covers the page: close it before opening Explore */
+    await closeRecipeView(page, DAHL)
     await openExplore(page)
     await explore(page)
       .getByRole('button', { name: `See recipe: ${DAHL}` })
       .click()
-    const original = explore(page).locator('[data-ingredient="red-lentils"]')
+    const original = recipeView(page, DAHL).locator(
+      '[data-ingredient="red-lentils"]'
+    )
     await expect(original).toContainText('150 g')
     await expect(
-      explore(page).getByRole('textbox', { name: 'Portions' })
+      recipeView(page, DAHL).getByRole('textbox', { name: 'Portions' })
     ).toHaveCount(0)
   })
 
@@ -133,6 +141,8 @@ test.describe('recipes (#181)', () => {
     await explore(page)
       .getByRole('button', { name: `See recipe: ${DAHL}` })
       .click()
-    await expect(explore(page).getByText('Contains: milk')).toBeVisible()
+    await expect(
+      recipeView(page, DAHL).getByText('Contains: milk')
+    ).toBeVisible()
   })
 })

@@ -18,7 +18,9 @@ import {
   sourceBox,
   crossOff,
   toggleInExplore,
-  openExtra
+  openExtra,
+  closeRecipeView,
+  recipeView
 } from './page'
 
 /* #182 Stage 2: the remaining behaviours, one scenario each. */
@@ -37,7 +39,7 @@ const openRow = (page: Page, title: string) =>
     .getByRole('button', { name: `${title} details` })
     .click()
 const portions = (page: Page): Locator =>
-  recipesRegion(page).getByRole('textbox', { name: 'Portions' })
+  recipeView(page, DAHL).getByRole('textbox', { name: 'Portions' })
 const removeButterFromDahl = async (page: Page) => {
   await chevron(page, 'butter').click()
   await setBox(sourceBox(panel(page, 'Butter'), DAHL), '0')
@@ -77,6 +79,7 @@ test.describe('recipe copies, more (#182)', () => {
     await setBox(sourceBox(panel(page, 'Butter'), DAHL), '30')
     await openRow(page, DAHL)
     await setBox(portions(page), '4')
+    await closeRecipeView(page, DAHL)
     await crossOff(page, 'tomato')
     await expect(page.getByRole('button', { name: /undo/i })).toHaveCount(0)
     await toolbar(page, 'Ingredients actions')
@@ -90,7 +93,10 @@ test.describe('recipe copies, more (#182)', () => {
     await expect(chipToggle(page, 'butter')).toHaveAccessibleName(
       /^Butter, 15 g, /
     )
+    /* portions are shown in the recipe's full-screen view */
+    await openRow(page, DAHL)
     await expect(portions(page)).toHaveValue('2')
+    await closeRecipeView(page, DAHL)
     await expect(chipToggle(page, 'tomato')).toBeChecked()
     // staples belong to the recipe (owner decision 1): Refresh keeps them and adds no Extra
     await expect(chip(page, 'salt')).toHaveCount(1)
@@ -100,7 +106,7 @@ test.describe('recipe copies, more (#182)', () => {
   test('an expanded row has no "You\'ll also need" (F6)', async ({ page }) => {
     await pickRows(page, DAHL)
     await openRow(page, DAHL)
-    await expect(recipesRegion(page).getByText('Method')).not.toHaveCount(0)
+    await expect(recipeView(page, DAHL).getByText('Method')).not.toHaveCount(0)
     await expect(page.getByText(/also need/i)).toHaveCount(0)
   })
 
@@ -132,12 +138,13 @@ test.describe('recipe copies, more (#182)', () => {
     await chevron(page, 'butter').click()
     await setBox(sourceBox(panel(page, 'Butter'), DAHL), '30')
     await openRow(page, DAHL)
-    await recipesRegion(page)
+    await recipeView(page, DAHL)
       .getByRole('button', { name: `Save ${DAHL}` })
       .click()
     await expect(
-      recipesRegion(page).getByRole('button', { name: `Unsave ${DAHL}` })
+      recipeView(page, DAHL).getByRole('button', { name: `Unsave ${DAHL}` })
     ).toBeVisible()
+    await closeRecipeView(page, DAHL)
     await toggleInExplore(page, DAHL)
     await expect(row(page, DAHL)).toHaveCount(0)
     await toggleInExplore(page, DAHL)
@@ -177,7 +184,10 @@ test.describe('kept from before this release (#182, answers 6, 10, 45)', () => {
     await expect(row(page, DAHL)).toBeVisible()
     await openRow(page, DAHL)
     await expect(portions(page)).toHaveValue('3')
-    await expect(recipesRegion(page).getByText('Portions 2 → 3')).toBeVisible()
+    await expect(
+      recipeView(page, DAHL).getByText('Portions 2 → 3')
+    ).toBeVisible()
+    await closeRecipeView(page, DAHL)
     // 15 g at 2 portions is 22.5 g at 3; the old 5-pack override is gone
     await expect(chipToggle(page, 'butter')).toHaveAccessibleName(
       /^Butter, 22\.5 g, /

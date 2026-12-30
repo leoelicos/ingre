@@ -5,6 +5,7 @@ import { axe, toHaveNoViolations } from 'jest-axe'
 import {
   explore,
   pickedIds,
+  recipeView,
   region,
   renderList,
   searchBox
@@ -172,7 +173,7 @@ describe('Scenario: full recipe content stays opt-in (#204)', () => {
     fireEvent.click(
       suggestions().getByRole('button', { name: `See recipe: ${CHOPS}` })
     )
-    expect(suggestions().getByText('Method')).toBeVisible()
+    expect(recipeView(CHOPS).getByText('Method')).toBeVisible()
   })
 })
 
