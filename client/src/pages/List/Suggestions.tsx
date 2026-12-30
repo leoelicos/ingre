@@ -16,11 +16,11 @@ import { Tip } from './Tip'
 /* The ingredient-first loop's parts (#204): pick ingredients, see what they suggest. */
 
 const CHIP =
-  'inline-flex min-h-[44px] items-center gap-1 rounded-pill bg-bg px-3 text-sm font-semibold text-text shadow-chip data-[focus-visible]:focus-ring data-[pressed]:shadow-chip-pressed data-[selected]:bg-chip-active data-[selected]:shadow-chip-pressed'
+  'inline-flex min-h-[44px] items-center gap-1 rounded-control bg-bg px-3 text-sm font-semibold text-text shadow-chip data-[focus-visible]:focus-ring data-[pressed]:shadow-chip-pressed data-[selected]:bg-chip-active data-[selected]:shadow-chip-pressed'
 
 /** A filled button, for when adding is the one thing to do (Hand-held, #206). */
 const PRIMARY_BUTTON =
-  'inline-flex min-h-[44px] items-center justify-center rounded-pill bg-primary px-4 text-sm font-semibold text-on-primary data-[focus-visible]:focus-ring data-[pressed]:shadow-pressed'
+  'inline-flex min-h-[44px] items-center justify-center rounded-control bg-primary px-4 text-sm font-semibold text-on-primary data-[focus-visible]:focus-ring data-[pressed]:shadow-pressed'
 
 const ROW_NOTE = 'col-span-2 px-4 pb-4 pl-14'
 

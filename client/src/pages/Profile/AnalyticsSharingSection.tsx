@@ -1,7 +1,5 @@
 /*
- * D.6: the anonymous usage sharing choice, moved here from the floating prompt, which now
- * disappears once the person has chosen. Behind the 'analytics' flag, like the prompt.
- * English only for now, like the prompt; the wording is the owner's to approve.
+ * D.6: the anonymous usage sharing choice, styled as a compact single-line footer strip.
  */
 import type { FC } from 'react'
 import { useSyncExternalStore } from 'react'
@@ -13,10 +11,10 @@ import {
   subscribeConsent
 } from '../../utils/analytics/consent'
 
-const CARD = 'flex flex-col gap-3 rounded-card bg-surface p-4 shadow-card'
-const HEADING = 'm-0 text-xl font-semibold text-text'
-const BUTTON =
-  'inline-flex min-h-[44px] items-center rounded-pill border border-border bg-surface px-4 font-semibold text-text data-[focus-visible]:focus-ring'
+const STRIP =
+  'flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-t border-hairline py-2 font-sans text-xs text-text-secondary'
+const LINK_BUTTON =
+  'inline-flex min-h-[44px] items-center rounded-control bg-transparent px-1 font-sans text-xs font-medium text-text-secondary underline underline-offset-[3px] data-[focus-visible]:focus-ring'
 
 export const AnalyticsSharingSection: FC = () => {
   const enabled = useFlag('analytics')
@@ -26,25 +24,23 @@ export const AnalyticsSharingSection: FC = () => {
   return (
     <section
       aria-labelledby="profile-analytics"
-      className={CARD}
+      className={STRIP}
     >
       <h2
         id="profile-analytics"
-        className={HEADING}
+        className="sr-only"
       >
         Anonymous usage sharing
       </h2>
-      <p className="m-0 text-text">
+      <p className="m-0 text-text-secondary">
         {sharing ? 'You share anonymous usage.' : 'You do not share usage.'}
       </p>
-      <div>
-        <Button
-          onPress={() => saveConsentChoice(sharing ? 'no' : 'yes')}
-          className={BUTTON}
-        >
-          {sharing ? 'Stop sharing' : 'Share anonymous usage'}
-        </Button>
-      </div>
+      <Button
+        onPress={() => saveConsentChoice(sharing ? 'no' : 'yes')}
+        className={LINK_BUTTON}
+      >
+        {sharing ? 'Stop sharing' : 'Share anonymous usage'}
+      </Button>
     </section>
   )
 }

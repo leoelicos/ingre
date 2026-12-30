@@ -7,13 +7,11 @@ import {
 } from '../../utils/analytics/consent'
 
 const BUTTON =
-  'min-h-[44px] rounded-control border border-border bg-bg px-3 text-text focus-visible:focus-ring'
+  'min-h-[44px] rounded-control bg-transparent px-2 font-sans text-xs font-medium text-text-secondary underline underline-offset-[3px] focus-visible:focus-ring'
 
 /**
  * D.6: asks whether anonymous usage events may be sent. Shown only with the analytics flag,
- * and only until the person chooses. Once they have chosen, it disappears for good, so it
- * never covers the floating add button; the choice can be changed later on the Profile page.
- * English only for now; the wording is the owner's to approve.
+ * and only until the person chooses.
  */
 const AnalyticsConsent = () => {
   const enabled = useFlag('analytics')
@@ -23,26 +21,30 @@ const AnalyticsConsent = () => {
   return (
     <section
       aria-label="Anonymous usage sharing"
-      className="fixed bottom-16 left-2 right-2 z-50 flex flex-wrap items-center gap-2 rounded-card border border-border bg-surface p-3 text-sm text-text shadow-card"
+      className="fixed bottom-16 left-0 right-0 z-50 border-t border-hairline bg-surface px-4 py-1.5 font-sans text-xs text-text-secondary"
     >
-      <p className="m-0 w-full">
-        Share anonymous usage (which recipes are viewed and added, no names or
-        search text) to help improve ingré?
-      </p>
-      <button
-        type="button"
-        className={BUTTON}
-        onClick={() => saveConsentChoice('yes')}
-      >
-        Share
-      </button>
-      <button
-        type="button"
-        className={BUTTON}
-        onClick={() => saveConsentChoice('no')}
-      >
-        No thanks
-      </button>
+      <div className="mx-auto flex max-w-layout flex-wrap items-center justify-between gap-x-3 gap-y-1">
+        <p className="m-0">
+          Share anonymous usage (which recipes are viewed and added, no names or
+          search text) to help improve ingré?
+        </p>
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            className={BUTTON}
+            onClick={() => saveConsentChoice('yes')}
+          >
+            Share
+          </button>
+          <button
+            type="button"
+            className={BUTTON}
+            onClick={() => saveConsentChoice('no')}
+          >
+            No thanks
+          </button>
+        </div>
+      </div>
     </section>
   )
 }

@@ -132,7 +132,7 @@ const SortIcon: FC<{ direction: AuditSort['direction'] | null }> = ({
 const HEADER_BUTTON =
   'inline-flex min-h-[44px] items-center gap-1 rounded-control px-1 font-semibold text-text data-[focus-visible]:focus-ring'
 const PAGER_BUTTON =
-  'inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-pill border border-border bg-surface px-4 font-semibold text-text data-[focus-visible]:focus-ring aria-disabled:cursor-not-allowed aria-disabled:opacity-60'
+  'inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-control border border-border bg-surface px-4 font-semibold text-text data-[focus-visible]:focus-ring aria-disabled:cursor-not-allowed aria-disabled:opacity-60'
 /*
  * The table scrolls sideways inside its own box on a narrow screen, never the page. Width 0 with
  * a full min-width means the table's width never widens the row around it.

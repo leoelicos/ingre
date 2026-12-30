@@ -141,6 +141,10 @@ export const formatRecipeCount = (n: number): string =>
 export const formatItemCount = (n: number): string =>
   joinQuantity(formatNumber(n), formatItemUnit(n))
 
+/** "2 ingredients", "1 ingredient". */
+export const formatIngredientCount = (n: number): string =>
+  joinQuantity(formatNumber(n), translate('ingredient', { count: n }))
+
 /** Dollars as the shop shows them, always with cents: 14 -> "$14.00". */
 export const formatMoney = (dollars: number): string =>
   translate('suggest.money', {

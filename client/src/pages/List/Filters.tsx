@@ -33,7 +33,7 @@ import { displayName } from '../../utils/shopping/shoppingList'
 import { SavedFilter } from './SavedFilter'
 
 export const ACTION_BUTTON =
-  'inline-flex min-h-[44px] items-center rounded-pill border-2 border-primary px-4 text-sm font-semibold text-primary data-[focus-visible]:focus-ring data-[pressed]:opacity-80'
+  'inline-flex min-h-[44px] items-center gap-1.5 rounded-control border border-hairline bg-surface px-3.5 font-sans text-sm font-medium text-text data-[focus-visible]:focus-ring data-[pressed]:opacity-80'
 
 /** "Filter", or "Filter (2)" while two values are ticked. */
 export const filterButtonText = (active: number): string =>

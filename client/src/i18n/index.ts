@@ -13,6 +13,7 @@ export {
   formatCount,
   formatCountUnit,
   formatFraction,
+  formatIngredientCount,
   formatItemCount,
   formatItemUnit,
   formatMass,

@@ -1,11 +1,11 @@
-import { formatItemCount, translate, useT } from '../../i18n'
+import { formatIngredientCount, translate, useT } from '../../i18n'
 import type { FC } from 'react'
 import { useState } from 'react'
 import { Button } from 'react-aria-components'
 import type { LibraryIngredient } from '../../types/library'
 import { capitaliseFirst } from '../../utils/capitaliseFirst'
 import { HygieneNotes } from '../../components/HygieneNotes'
-import { CartExport } from './CartExport'
+import { ExportMenu } from './CartExport'
 import { useFlag } from '../../utils/flags/useFlag'
 import { focusById } from '../../utils/focus'
 import type { Chip } from '../../utils/chips/chips'
@@ -63,12 +63,12 @@ export const noChipsHint = (): string => translate('ingredients.empty')
 export const refreshQuestion = (): string =>
   translate('ingredients.refreshQuestion')
 
-/** "5 items, 2 crossed off" */
+/** "5 ingredients, 2 crossed off" */
 export const ingredientsSummary = (
   chips: readonly { crossed: boolean }[]
 ): string => {
   const crossed = chips.filter((chip) => chip.crossed).length
-  const items = formatItemCount(chips.length)
+  const items = formatIngredientCount(chips.length)
   return crossed === 0
     ? items
     : translate('ingredients.summaryCrossed', { items, count: crossed })
@@ -258,14 +258,12 @@ export const Ingredients: FC<{ state: IngredientsState }> = ({ state }) => {
           >
             {t('ingredients.sort')}
           </Button>
-          <Button
-            id={REFRESH_ID}
-            onPress={() => setAsking(true)}
-            className={ACTION_BUTTON}
-          >
-            {t('ingredients.refresh')}
-          </Button>
-          {exportOn && <CartExport chips={list.chips} />}
+          <ExportMenu
+            chips={list.chips}
+            exportOn={exportOn}
+            triggerId={REFRESH_ID}
+            onRefresh={() => setAsking(true)}
+          />
         </ActionsRow>
         {asking && (
           <RefreshQuestion

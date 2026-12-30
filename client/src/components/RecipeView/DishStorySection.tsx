@@ -63,30 +63,25 @@ export const DishStorySection: FC<{ catalogueId: string | null }> = ({
     <section
       aria-labelledby={headingId}
       data-testid="dish-story"
-      className="flex flex-col gap-3 rounded-card border border-border bg-surface p-4 text-text"
+      className="mt-2 flex flex-col gap-4 border-t border-hairline pt-6 text-text"
     >
       <h2
         id={headingId}
-        className="m-0 text-lg font-semibold text-text"
+        className="m-0 font-serif text-xl font-medium tracking-[-0.01em] text-text"
       >
         {t('recipeView.about')}
       </h2>
-      <dl className="m-0 grid grid-cols-1 gap-2 sm:grid-cols-2">
+      <dl className="m-0 flex flex-col">
         {entries.map(({ field, text }) => (
           <div
             key={field}
             data-story-field={field}
-            className={
-              'flex min-w-0 flex-col gap-1 rounded-control bg-bg px-3 py-2 ' +
-              (field === 'what' || field === 'disambiguation'
-                ? 'sm:col-span-2'
-                : '')
-            }
+            className="flex min-w-0 flex-col gap-1 border-t border-hairline py-3 first:border-t-0"
           >
-            <dt className="text-xs font-semibold uppercase tracking-wide text-text-secondary">
+            <dt className="font-sans text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-text-secondary">
               {fieldLabel(t, field)}
             </dt>
-            <dd className="m-0 min-w-0 max-w-full whitespace-pre-wrap break-words text-text [overflow-wrap:anywhere] [word-break:break-word]">
+            <dd className="m-0 min-w-0 max-w-full whitespace-pre-wrap break-words font-serif text-base font-normal leading-relaxed text-text [overflow-wrap:anywhere] [word-break:break-word]">
               {text}
             </dd>
           </div>

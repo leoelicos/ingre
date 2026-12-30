@@ -6,8 +6,8 @@ import type { Tab } from '../../utils/nav/tabs'
 import { activeTabs, tabs } from '../../utils/nav/tabs'
 
 const TAB =
-  'flex min-h-[56px] min-w-0 flex-1 items-center justify-center truncate rounded-control px-1.5 text-sm font-semibold text-text no-underline focus-visible:focus-ring sm:px-2'
-const TAB_ON = 'bg-chip-active text-primary'
+  'flex min-h-[56px] min-w-0 flex-1 items-center justify-center truncate border-t-2 border-transparent px-1.5 font-sans text-sm font-normal text-text-secondary no-underline focus-visible:focus-ring sm:px-2'
+const TAB_ON = 'border-primary font-semibold text-text'
 
 const TabLink: FC<{ tab: Tab; current: boolean }> = ({ tab, current }) => (
   <li className="flex min-w-0 flex-1">
@@ -28,10 +28,7 @@ export const NAV_SPACE = 'h-[calc(4.5rem+env(safe-area-inset-bottom))]'
 export const ABOVE_NAV = 'bottom-[calc(5.5rem+env(safe-area-inset-bottom))]'
 
 /**
- * The four tabs (#227): Explore, Inventory, Cook, Profile. One stable bar at the bottom of every
- * page, same order and place everywhere. Explore, Inventory and Cook take you to that part of the
- * one page; Profile is its own page, with Saved recipes under it. While the on-screen keyboard
- * is up the bar steps aside (#228), so typing keeps the whole visible screen.
+ * The four tabs (#227): Discover, Pantry, Cook, Profile.
  */
 export const BottomNav: FC = () => {
   const t = useT()
@@ -48,9 +45,9 @@ export const BottomNav: FC = () => {
       <nav
         aria-label={t('nav.label')}
         hidden={keyboard}
-        className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-surface pb-[env(safe-area-inset-bottom)]"
+        className="fixed inset-x-0 bottom-0 z-20 border-t border-hairline bg-surface pb-[env(safe-area-inset-bottom)]"
       >
-        <ul className="mx-auto m-0 flex max-w-layout list-none gap-1 p-1">
+        <ul className="mx-auto m-0 flex max-w-layout list-none gap-1 px-1 pb-1 pt-0">
           {tabs().map((tab) => (
             <TabLink
               key={tab.id}

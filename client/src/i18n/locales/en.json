@@ -257,8 +257,8 @@
   "skipLink": "Skip to content",
   "nav": {
     "label": "Main",
-    "explore": "Explore",
-    "inventory": "Inventory",
+    "explore": "Discover",
+    "inventory": "Pantry",
     "cook": "Cook",
     "profile": "Profile"
   },
@@ -381,8 +381,8 @@
     "cant": "{{name}} can't have: {{allergens}}"
   },
   "warRoom": {
-    "title": "War room",
-    "open": "War room",
+    "title": "Kitchen",
+    "open": "Kitchen",
     "added": "{{names}} added",
     "noMatch": "No match for {{terms}}",
     "talk": "Talk",
@@ -723,7 +723,8 @@
     "copy": "Copy as text",
     "csv": "Download CSV",
     "copied": "List copied",
-    "copyFailed": "Couldn’t copy the list"
+    "copyFailed": "Couldn’t copy the list",
+    "menu": "Export"
   },
   "cookWith": {
     "title": "Cook with what you have",
@@ -971,5 +972,7 @@
     "openFullScreenLabel": "Open {{title}} full screen",
     "close": "Close",
     "closeLabel": "Close {{title}}"
-  }
+  },
+  "ingredient_one": "ingredient",
+  "ingredient_other": "ingredients"
 }

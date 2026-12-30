@@ -19,10 +19,10 @@ const OVERLAY =
  * It slides (or fades) in over 0.2 s, and not at all with reduced motion.
  */
 const PANEL =
-  'flex max-h-[90dvh] w-full flex-col rounded-t-card bg-bg pb-[env(safe-area-inset-bottom)] text-text shadow-raised motion-safe:data-[entering]:animate-sheet-in motion-safe:data-[exiting]:animate-sheet-out desk:max-h-[85dvh] desk:max-w-5xl desk:rounded-card desk:pb-0 desk:motion-safe:data-[entering]:animate-fade-in desk:motion-safe:data-[exiting]:animate-fade-out'
+  'flex max-h-[90dvh] w-full flex-col rounded-t-card bg-surface pb-[env(safe-area-inset-bottom)] text-text shadow-raised motion-safe:data-[entering]:animate-sheet-in motion-safe:data-[exiting]:animate-sheet-out desk:max-h-[85dvh] desk:max-w-5xl desk:rounded-card desk:pb-0 desk:motion-safe:data-[entering]:animate-fade-in desk:motion-safe:data-[exiting]:animate-fade-out'
 
 const CLOSE_BUTTON =
-  'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-pill bg-bg text-lg font-bold text-text shadow-raised data-[pressed]:shadow-pressed data-[focus-visible]:focus-ring'
+  'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-control border border-hairline bg-bg text-lg font-medium text-text data-[focus-visible]:focus-ring'
 
 /** The close button's id: focus can land there when nothing else in the sheet is left. */
 export const sheetCloseId = (id: string): string => `${id}-close`
@@ -75,7 +75,7 @@ export const Sheet: FC<{
             <div className="flex items-center gap-2">
               <Heading
                 slot="title"
-                className="m-0 flex-1 text-xl font-bold"
+                className="m-0 flex-1 font-serif text-2xl font-medium tracking-[-0.01em]"
               >
                 {title}
               </Heading>
