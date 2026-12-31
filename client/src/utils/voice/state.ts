@@ -28,6 +28,7 @@ export type VoiceEvent =
   | { readonly type: 'download'; readonly progress: Download }
   | { readonly type: 'transcribing' }
   | { readonly type: 'end' }
+  | { readonly type: 'clearDenied' }
   | { readonly type: 'error'; readonly error: VoiceError }
 
 export const initialVoice = (engine: EngineKind | null): VoiceState => ({
@@ -70,6 +71,10 @@ export const voiceReducer = (
     case 'transcribing':
       return isActive(state)
         ? { ...state, phase: 'transcribing', level: null }
+        : state
+    case 'clearDenied':
+      return state.error === 'denied'
+        ? { ...initialVoice(state.engine) }
         : state
     case 'end':
       return state.phase === 'error' ? state : { ...initialVoice(state.engine) }

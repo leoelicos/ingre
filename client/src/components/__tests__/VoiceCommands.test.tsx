@@ -90,8 +90,6 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     show()
     await openPanel()
     expect(starts).toBe(0)
-    await userEvent.click(screen.getByRole('button', { name: 'Not now' }))
-    expect(starts).toBe(0)
     await userEvent.click(
       screen.getByRole('button', { name: 'Allow microphone' })
     )
@@ -102,6 +100,129 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     expect(
       screen.getByRole('button', { name: 'Start listening' })
     ).toBeInTheDocument()
+  })
+
+  it('Scenario: Not now removes the prompt and it stays away when reopened', async () => {
+    show()
+    await openPanel()
+    await userEvent.click(screen.getByRole('button', { name: 'Not now' }))
+    expect(starts).toBe(0)
+    expect(
+      screen.queryByRole('button', { name: 'Allow microphone' })
+    ).toBeNull()
+    const trigger = screen.getByRole('button', { name: 'Voice commands' })
+    expect(trigger).toHaveFocus()
+    await openPanel()
+    await openPanel()
+    expect(
+      screen.queryByRole('button', { name: 'Allow microphone' })
+    ).toBeNull()
+    await userEvent.keyboard('{Escape}')
+    expect(screen.queryByRole('group', { name: 'Voice commands' })).toBeNull()
+    expect(trigger).toHaveFocus()
+    await userEvent.keyboard('{Escape}')
+    await userEvent.keyboard('{Enter}')
+    expect(
+      screen.getByRole('group', { name: 'Voice commands' })
+    ).toBeInTheDocument()
+  })
+
+  describe('Scenario: microphone permission changes', () => {
+    let permission: EventTarget & { state: PermissionState }
+    const change = (state: PermissionState) =>
+      act(async () => {
+        permission.state = state
+        permission.dispatchEvent(new Event('change'))
+      })
+    beforeEach(() => {
+      permission = Object.assign(new EventTarget(), {
+        state: 'prompt' as PermissionState
+      })
+      Object.defineProperty(navigator, 'permissions', {
+        configurable: true,
+        value: { query: () => Promise.resolve(permission) }
+      })
+    })
+    afterEach(() => {
+      Reflect.deleteProperty(navigator, 'permissions')
+    })
+
+    it('refusal clears the prompt; granting later restores the choice without listening', async () => {
+      show()
+      await allow()
+      act(() => {
+        ;(document.activeElement as HTMLElement).blur()
+        listeners[0]?.error('denied')
+      })
+      expect(
+        screen.queryByRole('button', { name: 'Allow microphone' })
+      ).toBeNull()
+      expect(
+        screen.queryByRole('button', { name: 'Stop listening' })
+      ).toBeNull()
+      expect(screen.getByText(/The microphone is blocked/)).toBeInTheDocument()
+      expect(
+        screen.getByRole('button', { name: 'Voice commands' })
+      ).toHaveFocus()
+      await userEvent.keyboard('{Tab}')
+      const dismiss = screen.getByRole('button', {
+        name: 'Dismiss microphone note'
+      })
+      fireEvent.keyDown(dismiss, { key: 'Escape' })
+      expect(screen.queryByText(/The microphone is blocked/)).toBeNull()
+      expect(
+        screen.getByRole('group', { name: 'Voice commands' })
+      ).toBeInTheDocument()
+      await openPanel()
+      await openPanel()
+      expect(screen.queryByText(/The microphone is blocked/)).toBeNull()
+      expect(
+        screen.queryByRole('button', { name: 'Allow microphone' })
+      ).toBeNull()
+      expect(starts).toBe(1)
+
+      await change('granted')
+      expect(
+        screen.getByRole('button', { name: 'Allow microphone' })
+      ).toBeInTheDocument()
+      expect(starts).toBe(1)
+      await change('denied')
+      expect(screen.getByText(/The microphone is blocked/)).toBeInTheDocument()
+    })
+
+    it('an already blocked microphone shows the inline note instead of asking', async () => {
+      permission.state = 'denied'
+      show()
+      await act(async () => {
+        await Promise.resolve()
+      })
+      await openPanel()
+      expect(
+        screen.queryByRole('button', { name: 'Allow microphone' })
+      ).toBeNull()
+      expect(screen.getByText(/The microphone is blocked/)).toBeInTheDocument()
+      const input = screen.getByRole('textbox', { name: 'Type a command' })
+      input.focus()
+      screen.getByRole('button', { name: 'Run command' }).focus()
+      await change('granted')
+      await change('denied')
+      await openPanel()
+      await change('granted')
+      await openPanel()
+      await userEvent.click(screen.getByRole('button', { name: 'Not now' }))
+      await openPanel()
+      await change('granted')
+      await openPanel()
+      expect(
+        screen.getByRole('button', { name: 'Allow microphone' })
+      ).toBeInTheDocument()
+      fireEvent.blur(screen.getByRole('textbox', { name: 'Type a command' }), {
+        relatedTarget: screen.getByRole('button', { name: 'Voice commands' })
+      })
+      fireEvent.blur(screen.getByRole('textbox', { name: 'Type a command' }))
+      await change('denied')
+      expect(starts).toBe(0)
+    })
   })
 
   it('Scenario: a mocked "add milk" adds milk to Extra', async () => {
@@ -181,37 +302,22 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
 
     afterEach(() => install(null))
 
-    it('is fixed above the floating buttons, with its panel opening upwards', async () => {
+    it('stays in the page flow below its button and scrolls into view', async () => {
       install(null)
       show()
-      expect(dock()).toHaveClass('fixed', 'inset-x-4', 'flex-col-reverse')
-      expect(dock()?.className).toContain(
-        'bottom-[calc(13rem+env(safe-area-inset-bottom))]'
-      )
+      expect(dock()).toHaveClass('flex-col', 'w-full', 'px-gutter', 'pb-4')
+      expect(dock()).not.toHaveClass('fixed')
       await openPanel()
       const panel = screen.getByRole('group', { name: 'Voice commands' })
-      expect(panel).toHaveClass('w-full')
+      expect(panel).toHaveClass('w-full', 'min-w-0')
+      expect(dock()).toHaveClass('pb-52')
       expect(
         screen.getByRole('textbox', { name: 'Type a command' })
       ).toHaveClass('w-full', 'min-w-0')
-      /* the trigger comes first in the DOM, and the reversed column puts the panel above it */
       const button = screen.getByRole('button', { name: 'Voice commands' })
       expect(
         button.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING
       ).toBeTruthy()
-    })
-
-    it('goes back into the page flow while the on-screen keyboard is up', () => {
-      const viewport = new FakeViewport()
-      install(viewport)
-      window.innerHeight = 800
-      show()
-      expect(dock()).toHaveClass('fixed')
-      act(() => viewport.resizeTo(420))
-      expect(dock()).not.toHaveClass('fixed')
-      expect(dock()).toHaveClass('flex-col-reverse', 'px-gutter')
-      act(() => viewport.resizeTo(800))
-      expect(dock()).toHaveClass('fixed')
     })
   })
 })

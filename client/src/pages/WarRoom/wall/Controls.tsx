@@ -20,7 +20,9 @@ import {
   Radio,
   RadioGroup
 } from 'react-aria-components'
+import { MicNoteBox } from '../../../components/MicDeniedNote'
 import { useT } from '../../../i18n'
+import { useMicPermission } from '../../../utils/voice/micPermission'
 import type { Kind } from '../../../utils/warroom/rank'
 import { KINDS } from '../../../utils/warroom/rank'
 import { isList, listLines } from '../../../utils/warroom/entry'
@@ -65,6 +67,7 @@ export const useSlash = (): void =>
   }, [])
 
 const MIC_ABOUT_ID = 'war-room-mic-about'
+const MIC_ID = 'war-room-mic'
 
 const MicButton: FC<{ room: WarRoomState }> = ({ room }) => {
   const t = useT()
@@ -89,6 +92,7 @@ const MicButton: FC<{ room: WarRoomState }> = ({ room }) => {
         {about}
       </span>
       <Button
+        id={MIC_ID}
         aria-label={t('warRoom.talk')}
         aria-describedby={MIC_ABOUT_ID}
         aria-pressed={voice.active}
@@ -106,13 +110,19 @@ const MicButton: FC<{ room: WarRoomState }> = ({ room }) => {
   )
 }
 
-/** What the mic is doing, in one thin line (polite, and visible only while it matters). */
+/** What the mic is doing, below the search field (polite, and visible only while it matters). */
 export const VoiceLine: FC<{ room: WarRoomState }> = ({ room }) => {
   const t = useT()
   const { state } = room.voice
+  const denied = useMicPermission().note && state.engine !== null
+  const error = denied
+    ? 'denied'
+    : state.error === 'denied'
+    ? null
+    : state.error
   const text =
-    state.error !== null
-      ? t(`warRoom.voice.${state.error}`)
+    error !== null
+      ? t(`warRoom.voice.${error}`)
       : state.interim !== ''
       ? t('warRoom.voice.heard', { text: state.interim })
       : /* the model downloads while the mic is starting: say how far it has got */
@@ -129,14 +139,26 @@ export const VoiceLine: FC<{ room: WarRoomState }> = ({ room }) => {
       ? t('warRoom.voice.transcribing')
       : ''
   return (
-    <p
-      aria-live="polite"
-      className={`pointer-events-none absolute inset-x-2 -bottom-0.5 m-0 truncate text-[11px] italic leading-3 text-text-secondary ${
-        text === '' ? 'sr-only' : ''
-      }`}
-    >
-      {text}
-    </p>
+    <div className={text === '' ? 'sr-only' : 'mt-2 w-full min-w-0'}>
+      <MicNoteBox
+        denied={denied}
+        empty={text === ''}
+        restoreFocus={() => document.getElementById(MIC_ID)?.focus()}
+      >
+        <p
+          aria-live="polite"
+          className={
+            text === ''
+              ? 'sr-only'
+              : denied
+              ? 'm-0 min-w-0 flex-1 break-words py-1 text-sm text-text'
+              : 'm-0 min-w-0 flex-1 break-words rounded-control bg-surface px-3 py-1 text-xs italic text-text-secondary'
+          }
+        >
+          {text}
+        </p>
+      </MicNoteBox>
+    </div>
   )
 }
 
@@ -153,7 +175,7 @@ export const SearchBar: FC<{ room: WarRoomState; example: number }> = ({
   /* the mic sits on the field's right-hand edge, half over it: room for the outer half */
   const mic = room.voice.state.engine !== null
   return (
-    <div className="flex w-full items-center gap-1">
+    <div className="flex w-full flex-wrap items-center gap-1">
       <div className={`relative min-w-0 flex-1 ${mic ? 'mr-8' : ''}`}>
         <label
           htmlFor={SEARCH_ID}
@@ -172,7 +194,9 @@ export const SearchBar: FC<{ room: WarRoomState; example: number }> = ({
           aria-controls={WALL_ID}
           aria-describedby={COUNT_ID}
           aria-keyshortcuts="/"
-          placeholder={t('warRoomEntry.placeholder', { example: exampleText })}
+          placeholder={t('warRoomEntry.placeholder', {
+            example: exampleText
+          })}
           value={room.query}
           onChange={(event) => room.setQuery(event.target.value)}
           onKeyDown={(event) => {
@@ -206,7 +230,6 @@ export const SearchBar: FC<{ room: WarRoomState; example: number }> = ({
           } text-base text-text placeholder:text-placeholder focus-visible:focus-ring [&::-webkit-search-cancel-button]:hidden`}
         />
         <MicButton room={room} />
-        <VoiceLine room={room} />
       </div>
       <MenuTrigger>
         <Button
@@ -247,6 +270,7 @@ export const SearchBar: FC<{ room: WarRoomState; example: number }> = ({
           ? t('warRoomWall.noResults')
           : t('warRoomWall.results', { count: count.length })}
       </p>
+      <VoiceLine room={room} />
     </div>
   )
 }

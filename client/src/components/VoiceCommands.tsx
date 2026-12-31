@@ -5,13 +5,18 @@
  * Typing a command is always there as the fallback.
  */
 import type { FC, FormEvent } from 'react'
-import { useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Button } from 'react-aria-components'
 import { useNavigate } from 'react-router-dom'
 import { translate, useT } from '../i18n'
+import { MicDeniedNote } from './MicDeniedNote'
 import { useExplore } from '../utils/explore/ExploreContext'
 import { useFlag } from '../utils/flags/useFlag'
-import { useKeyboardOpen } from '../utils/layout/keyboard'
+import {
+  denyMic,
+  useMicPermission,
+  useMicPermissionChange
+} from '../utils/voice/micPermission'
 import { addExtraToStorage } from '../utils/voice/addExtra'
 import type { CommandResult } from '../utils/voice/commands'
 import { commandFor } from '../utils/voice/commands'
@@ -20,6 +25,8 @@ import { browserSetup, useVoiceCapture } from '../utils/voice/useVoiceCapture'
 
 const BUTTON =
   'inline-flex min-h-[44px] items-center rounded-pill border-2 border-primary px-4 text-sm font-semibold text-primary data-[focus-visible]:focus-ring'
+
+const PANEL_ID = 'voice-commands-panel'
 
 /** What happened, for the status line. */
 export const resultText = (result: CommandResult): string => {
@@ -37,13 +44,27 @@ export const resultText = (result: CommandResult): string => {
   }
 }
 
-const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
+const Panel: FC<{
+  setup: () => VoiceSetup
+  postponed: boolean
+  postpone: (value: boolean) => void
+  restoreFocus: () => void
+}> = ({ setup, postponed, postpone, restoreFocus }) => {
   const t = useT()
   const navigate = useNavigate()
   const explore = useExplore()
   const [allowed, setAllowed] = useState(false)
   const [typed, setTyped] = useState('')
   const [status, setStatus] = useState('')
+  const mic = useMicPermission()
+  useEffect(() => {
+    if (mic.denied && !mic.dismissed) denyMic()
+    // Only when the panel opens: a dismissed note stays dismissed.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mic.denied])
+  useMicPermissionChange(() => {
+    setAllowed(false)
+  })
   const run = (text: string): void =>
     setStatus(
       resultText(
@@ -55,6 +76,15 @@ const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
       )
     )
   const voice = useVoiceCapture(run, setup)
+  const hadFocus = useRef(false)
+  const previousDenied = useRef(mic.denied)
+  useEffect(() => {
+    if (previousDenied.current !== mic.denied) {
+      previousDenied.current = mic.denied
+      if (hadFocus.current && document.activeElement === document.body)
+        restoreFocus()
+    }
+  }, [mic.denied, restoreFocus])
   const submit = (event: FormEvent): void => {
     event.preventDefault()
     if (typed.trim() !== '') run(typed)
@@ -62,12 +92,25 @@ const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
   }
   return (
     <div
+      id={PANEL_ID}
+      onFocus={() => {
+        hadFocus.current = true
+      }}
+      onBlur={(event) => {
+        if (
+          event.relatedTarget !== null &&
+          !event.currentTarget.contains(event.relatedTarget)
+        )
+          hadFocus.current = false
+      }}
       role="group"
       aria-label={t('voiceCommands.title')}
-      className="flex w-full flex-col gap-2 rounded-card border-2 border-border bg-surface p-3 text-text shadow-card"
+      className="flex w-full min-w-0 flex-col gap-2 rounded-card border-2 border-border bg-surface p-3 text-text"
     >
       <p className="m-0 text-sm">{t('voiceCommands.help')}</p>
       {voice.state.engine !== null &&
+        !mic.denied &&
+        !postponed &&
         (allowed ? (
           <Button
             aria-pressed={voice.active}
@@ -77,7 +120,10 @@ const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
             {t(voice.active ? 'voiceCommands.stop' : 'voiceCommands.listen')}
           </Button>
         ) : (
-          <div className="flex flex-col gap-2">
+          <div
+            data-mic-prompt=""
+            className="flex flex-col gap-2"
+          >
             <p className="m-0 text-sm">{t('voiceCommands.permission')}</p>
             <div className="flex flex-wrap gap-2">
               <Button
@@ -90,7 +136,10 @@ const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
                 {t('voiceCommands.allow')}
               </Button>
               <Button
-                onPress={() => setAllowed(false)}
+                onPress={() => {
+                  postpone(true)
+                  restoreFocus()
+                }}
                 className={BUTTON}
               >
                 {t('voiceCommands.notNow')}
@@ -98,11 +147,14 @@ const Panel: FC<{ setup: () => VoiceSetup }> = ({ setup }) => {
             </div>
           </div>
         ))}
+      {voice.state.engine !== null && (
+        <MicDeniedNote restoreFocus={restoreFocus} />
+      )}
       <form
         onSubmit={submit}
         className="flex flex-wrap items-end gap-2"
       >
-        <label className="flex flex-col gap-1 text-sm">
+        <label className="flex min-w-0 flex-1 flex-col gap-1 text-sm">
           {t('voiceCommands.type')}
           <input
             value={typed}
@@ -134,30 +186,54 @@ export const VoiceCommands: FC<{ setup?: () => VoiceSetup }> = ({
   const t = useT()
   const on = useFlag('voicecommands')
   const [open, setOpen] = useState(false)
-  /* The on-screen keyboard covers the bottom of the screen and hides the floating buttons,
-     so while it is up the control goes back into the page flow, where it can scroll into view. */
-  const keyboard = useKeyboardOpen()
+  const [postponed, setPostponed] = useState(false)
+  const trigger = useRef<HTMLButtonElement>(null)
+  const dock = useRef<HTMLDivElement>(null)
+  const mic = useMicPermission()
+  useEffect(() => {
+    if (open) (dock.current as HTMLDivElement).scrollIntoView({ block: 'end' })
+  }, [open, mic.denied, mic.note])
+  const restoreFocus = useCallback(
+    (): void => trigger.current?.focus({ preventScroll: true }),
+    []
+  )
+  useMicPermissionChange((denied) => {
+    if (!denied) setPostponed(false)
+  })
   if (!on) return null
   return (
-    /* Fixed above the list page's bottom-right floating buttons (the FAB and scroll to top),
-       on every screen width, so neither the trigger nor its open panel is ever under them.
-       The trigger comes first, and the reversed column puts the panel above it. */
+    /* In the page flow, before the bottom navigation, so the panel never covers content. */
     <div
+      ref={dock}
       data-voice-commands=""
       className={
-        keyboard
-          ? 'mx-auto flex w-full max-w-layout flex-col-reverse items-start gap-2 px-gutter pb-4'
-          : 'fixed inset-x-4 bottom-[calc(13rem+env(safe-area-inset-bottom))] z-10 flex flex-col-reverse items-start gap-2'
+        'mx-auto flex w-full max-w-layout flex-col items-start gap-2 px-gutter ' +
+        (open ? 'pb-52' : 'pb-4')
       }
+      onKeyDown={(event) => {
+        if (open && event.key === 'Escape') {
+          event.stopPropagation()
+          setOpen(false)
+          trigger.current?.focus()
+        }
+      }}
     >
       <Button
+        ref={trigger}
         aria-expanded={open}
         onPress={() => setOpen(!open)}
         className={BUTTON + ' bg-surface'}
       >
         {t('voiceCommands.title')}
       </Button>
-      {open && <Panel setup={setup} />}
+      {open && (
+        <Panel
+          setup={setup}
+          postponed={postponed}
+          postpone={setPostponed}
+          restoreFocus={restoreFocus}
+        />
+      )}
     </div>
   )
 }

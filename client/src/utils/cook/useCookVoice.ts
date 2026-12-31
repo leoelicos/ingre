@@ -5,6 +5,12 @@
  * recognition the buttons still do everything.
  */
 import { useEffect, useRef, useState } from 'react'
+import {
+  denyMic,
+  micDenied,
+  useMicPermission,
+  useMicPermissionChange
+} from '../voice/micPermission'
 import type { RecogniserConstructor } from '../voice/speech'
 import { webSpeechEngine } from '../voice/speech'
 import type { Session, VoiceError } from '../voice/types'
@@ -28,6 +34,17 @@ export const useCookVoice = (
     latest.current = onCommand
   })
   useEffect(() => () => session.current?.cancel(), [])
+  useMicPermission()
+  useMicPermissionChange((denied) => {
+    if (denied) {
+      session.current?.cancel()
+      session.current = null
+      setListening(false)
+      setError('denied')
+    } else {
+      setError((previous) => (previous === 'denied' ? null : previous))
+    }
+  })
 
   const over = (): void => {
     session.current = null
@@ -35,6 +52,11 @@ export const useCookVoice = (
   }
 
   const start = (Class: RecogniserConstructor): void => {
+    if (micDenied()) {
+      denyMic()
+      setError('denied')
+      return
+    }
     setError(null)
     session.current = webSpeechEngine(Class)(COMMAND_LANG, {
       interim: nothing,
@@ -49,6 +71,7 @@ export const useCookVoice = (
       end: over,
       error: (kind) => {
         over()
+        if (kind === 'denied') denyMic()
         setError(kind)
       }
     })

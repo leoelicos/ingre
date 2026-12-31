@@ -85,14 +85,49 @@ describe('useCookVoice', () => {
     expect(result.current.error).toBeNull()
   })
 
-  it('reports why it stopped, and clears that on the next try', () => {
+  it('reports why it stopped, and clears that when permission changes', async () => {
+    const permission = Object.assign(new EventTarget(), {
+      state: 'prompt' as PermissionState
+    })
+    Object.defineProperty(navigator, 'permissions', {
+      configurable: true,
+      value: { query: () => Promise.resolve(permission) }
+    })
     const { result } = renderHook(() => useCookVoice(Fake, jest.fn()))
+    await act(async () => {
+      await Promise.resolve()
+    })
     act(() => result.current.toggle())
     act(() => Fake.last?.onerror?.({ error: 'not-allowed' }))
     expect(result.current.error).toBe('denied')
     expect(result.current.listening).toBe(false)
+    const refused = Fake.last as Fake | null
+    Fake.last = null
+    act(() => result.current.toggle())
+    expect(Fake.last).toBeNull()
+    expect(result.current.error).toBe('denied')
+    Fake.last = refused
+    const change = (state: PermissionState) =>
+      act(() => {
+        permission.state = state
+        permission.dispatchEvent(new Event('change'))
+      })
+    change('granted')
+    expect(result.current.error).toBeNull()
+    change('granted')
+    act(() => result.current.toggle())
+    change('denied')
+    expect(Fake.last?.abort).toHaveBeenCalled()
+    expect(result.current.error).toBe('denied')
+    change('denied')
+    change('granted')
+    act(() => result.current.toggle())
+    act(() => Fake.last?.onerror?.({ error: 'no-speech' }))
+    change('granted')
+    expect(result.current.error).toBe('noSpeech')
     act(() => result.current.toggle())
     expect(result.current.error).toBeNull()
+    Reflect.deleteProperty(navigator, 'permissions')
   })
 
   it('cancels listening when it unmounts', () => {
