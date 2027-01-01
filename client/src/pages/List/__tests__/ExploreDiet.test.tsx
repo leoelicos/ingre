@@ -1,6 +1,6 @@
 import '@testing-library/jest-dom'
 import { fireEvent, screen, within } from '@testing-library/react'
-import { explore, openSheet, renderList } from '../../../test/renderList'
+import { explore, openExplore, renderList } from '../../../test/renderList'
 
 const openFilter = () =>
   fireEvent.click(
@@ -20,7 +20,7 @@ describe('Explore dietary filter behind the nutrition flag (A.14)', () => {
 
   it('Scenario: flag off, Explore has no Diet group', () => {
     renderList()
-    openSheet()
+    openExplore()
     openFilter()
     expect(screen.queryByRole('radiogroup', { name: 'Diet' })).toBeNull()
   })
@@ -28,7 +28,7 @@ describe('Explore dietary filter behind the nutrition flag (A.14)', () => {
   it('Scenario: flag on, choosing Vegan hides recipes, counts the filter and Clear undoes it', () => {
     localStorage.setItem('ingre.flags', '["nutrition"]')
     renderList()
-    openSheet()
+    openExplore()
     openFilter()
     const before = rowCount()
     fireEvent.click(screen.getByRole('radio', { name: 'Vegan' }))

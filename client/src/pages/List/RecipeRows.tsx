@@ -121,25 +121,6 @@ export const dragOpacity = (offset: number): string =>
   offset === 0 ? '' : String(Math.max(0.3, 1 - offset / 300))
 
 /** The tick in a circle: filled once picked, an empty ring (3:1 against the row) before. */
-/** Compact square recipe thumbnail (48x48 mobile / 56x56 desktop, 4px radius, object-cover). */
-const RecipeThumbnail: FC<{ id: string }> = ({ id }) => (
-  <span
-    aria-hidden="true"
-    data-testid="recipe-thumbnail"
-    className="inline-flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-control bg-highlight desk:h-14 desk:w-14"
-  >
-    <img
-      src={`/recipes/${id}.svg`}
-      alt=""
-      width={56}
-      height={56}
-      loading="lazy"
-      decoding="async"
-      className="h-full w-full object-cover"
-    />
-  </span>
-)
-
 const CheckMark: FC<{ picked: boolean }> = ({ picked }) => (
   <span
     aria-hidden="true"
@@ -250,7 +231,6 @@ const RowCard: FC<{
         className="flex min-h-[44px] items-center gap-3 rounded-control py-3 pr-2 text-left data-[focus-visible]:focus-ring"
       >
         <CheckMark picked={picked} />
-        <RecipeThumbnail id={recipe.id} />
         <span
           id={`${id}-title`}
           className="min-w-0 font-serif text-xl font-medium leading-snug tracking-[-0.01em] text-text"
@@ -288,7 +268,7 @@ const RowCard: FC<{
       />
       <GuestFlag
         tags={linesAllergens(row.lines)}
-        className="col-span-2 mb-3 ml-[4.5rem] mr-3 desk:ml-[5rem]"
+        className="col-span-2 mb-3 ml-10 mr-3"
       />
       {row.note}
       {open && (

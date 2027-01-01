@@ -11,7 +11,7 @@ import { StoreProvider } from '../utils/state/GlobalState'
 import { newCopy } from '../utils/balance/copies'
 import type { RecipeCopy } from '../utils/balance/copies'
 import { COPIES_KEY, parseCopies } from '../utils/storage/shoppingState'
-import { fakeObserver, fire } from './observer'
+import { fakeObserver } from './observer'
 
 /* Shared helpers for the list page tests: the page in its providers, and its parts. */
 
@@ -41,7 +41,7 @@ const Where = () => {
 
 /**
  * The header and the list page at `path`, with a way to sign in and see the URL. A stand-in
- * IntersectionObserver lets tests move the FAB to "+ Pantry Item" (#192).
+ * IntersectionObserver lets tests move sections in and out of view.
  */
 export const renderList = (
   path = '/',
@@ -114,9 +114,12 @@ export const groupOf = (id: string, scope = 'chip') =>
 export const panel = (name: string) => screen.getByRole('group', { name })
 export const region = (name: string) => screen.getByRole('region', { name })
 export const recipes = () => within(region('Recipes'))
-/** The FAB (#192): "+ Recipe" or "+ Pantry Item". */
-export const fab = () =>
-  screen.getByRole('button', { name: /^Add a (recipe|pantry item)$/ })
+/** "Add recipe", in the Recipes header: opens the Explore sheet. */
+export const addRecipe = () =>
+  screen.getByRole('button', { name: 'Add recipe' })
+/** "Add pantry item", in the Ingredients header: opens the Extra sheet. */
+export const addPantryItem = () =>
+  screen.getByRole('button', { name: 'Add pantry item' })
 /** A recipe's full-screen view, named by the recipe title. */
 export const recipeView = (title: string) =>
   within(screen.getByRole('dialog', { name: title }))
@@ -128,25 +131,16 @@ export const closeRecipeView = (title: string) =>
   )
 
 export const sheet = (name: string) => screen.queryByRole('dialog', { name })
-/** Opens a sheet from the FAB in the mode it is in now. */
-export const openSheet = () => fireEvent.click(fab())
-/** Explore's sheet (#192), opened from "+ Recipe" first when it is shut. */
+/** Opens Explore from "Add recipe". */
+export const openExplore = () => fireEvent.click(addRecipe())
+/** Explore's sheet (#192), opened from "Add recipe" first when it is shut. */
 export const explore = () => {
-  if (sheet('Explore') === null) {
-    ingredientsAtTop(false)
-    openSheet()
-  }
+  if (sheet('Explore') === null) fireEvent.click(addRecipe())
   return within(screen.getByRole('dialog', { name: 'Explore' }))
 }
-/** Scrolls Ingredients to the top, so the FAB says "+ Pantry Item" (#192), or back. */
-export const ingredientsAtTop = (atTop: boolean) =>
-  fire('ingredients', { isIntersecting: atTop })
-/** The Extra sheet (#192), opened from "+ Pantry Item" first when it is shut. */
+/** The Extra sheet (#192), opened from "Add pantry item" first when it is shut. */
 export const extra = () => {
-  if (sheet('Extra') === null) {
-    ingredientsAtTop(true)
-    openSheet()
-  }
+  if (sheet('Extra') === null) fireEvent.click(addPantryItem())
   return within(screen.getByRole('dialog', { name: 'Extra' }))
 }
 /** Closes whichever sheet is open with its ✕. */

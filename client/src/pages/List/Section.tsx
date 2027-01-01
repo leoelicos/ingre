@@ -44,7 +44,9 @@ export const HeaderRow: FC<{
   /** true inside a raised section */
   flat: boolean
   sticky: boolean
-}> = ({ headingId, title, summary, flat, sticky }) => (
+  /** a quiet action at the end of the header row, e.g. "Add recipe" */
+  action?: ReactNode
+}> = ({ headingId, title, summary, flat, sticky, action }) => (
   <h2
     id={headingId}
     aria-labelledby={titleId(headingId)}
@@ -55,7 +57,7 @@ export const HeaderRow: FC<{
       <span className="flex min-w-0 flex-col">
         <span
           id={titleId(headingId)}
-          className="font-serif text-2xl font-medium tracking-[-0.01em] text-text"
+          className="truncate font-serif text-2xl font-medium tracking-[-0.01em] text-text"
         >
           {title}
         </span>
@@ -65,6 +67,7 @@ export const HeaderRow: FC<{
           </span>
         )}
       </span>
+      {action}
     </span>
   </h2>
 )
@@ -86,6 +89,8 @@ export const Section: FC<{
   /** the header stays pinned at the top while the section scrolls (Ingredients) */
   sticky?: boolean
   className?: string
+  /** a quiet action at the end of the header row */
+  action?: ReactNode
   children: ReactNode
 }> = ({
   id,
@@ -94,6 +99,7 @@ export const Section: FC<{
   raised = false,
   sticky = false,
   className = '',
+  action,
   children
 }) => (
   <section
@@ -107,6 +113,7 @@ export const Section: FC<{
       summary={summary}
       flat={raised}
       sticky={sticky}
+      action={action}
     />
     <div className="py-1">{children}</div>
   </section>

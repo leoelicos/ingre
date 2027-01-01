@@ -96,9 +96,14 @@ describe('Scenario: Phase 2, the mobile recipe row (#192)', () => {
     const names = card('Red lentil dahl').querySelector(
       '[data-testid="ingredient-names"]'
     )
-    expect(names).toHaveClass('flex-nowrap', 'overflow-x-auto')
-    expect(names).toHaveAttribute('tabindex', '0')
-    expect(names?.querySelector('li')).toHaveClass('shrink-0')
+    expect(names).toHaveClass(
+      'overflow-hidden',
+      'text-ellipsis',
+      'whitespace-nowrap',
+      'min-w-0'
+    )
+    expect(names).not.toHaveAttribute('tabindex')
+    expect(names?.querySelector('li')).toHaveClass('inline')
   })
 })
 

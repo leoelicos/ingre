@@ -70,26 +70,26 @@ describe('Keyboard-only', () => {
     expect(screen.getByRole('button', { name: /sign up/i })).toHaveFocus()
   })
 
-  it('the list has no Home control and no accordions; the FAB opens Explore from the keyboard, Escape gives focus back (#192)', async () => {
+  it('the list has no Home control and no accordions; Add recipe opens Explore from the keyboard, Escape gives focus back (#192)', async () => {
     const user = userEvent.setup()
     renderAt(<ListPage />, '/')
     expect(screen.queryByRole('button', { name: 'Home' })).toBeNull()
     expect(document.querySelector('[aria-expanded][id$="-toggle"]')).toBeNull()
-    const fab = screen.getByRole('button', { name: 'Add a recipe' })
-    fab.focus()
+    const add = screen.getByRole('button', { name: 'Add recipe' })
+    add.focus()
     await user.keyboard('{Enter}')
     const dialog = screen.getByRole('dialog', { name: 'Explore' })
     expect(within(dialog).getByRole('searchbox')).toHaveFocus()
     await user.keyboard('{Escape}')
     expect(screen.queryByRole('dialog')).toBeNull()
-    await waitFor(() => expect(fab).toHaveFocus())
+    await waitFor(() => expect(add).toHaveFocus())
   })
 
   it('an ingredient is a checkbox: Space crosses it off and back (#192)', async () => {
     const user = userEvent.setup()
     localStorage.setItem('ingre.copies', JSON.stringify([]))
     renderAt(<ListPage />, '/')
-    await user.click(screen.getByRole('button', { name: 'Add a recipe' }))
+    await user.click(screen.getByRole('button', { name: 'Add recipe' }))
     await user.click(screen.getByRole('button', { name: 'Red lentil dahl' }))
     await user.keyboard('{Escape}')
     const box = within(
@@ -136,7 +136,7 @@ describe('VoiceOver (ARIA name, role, state)', () => {
   it('the list Saved filter exposes on/off state as a switch', async () => {
     const user = userEvent.setup()
     renderAt(<ListPage />, '/')
-    await user.click(screen.getByRole('button', { name: 'Add a recipe' }))
+    await user.click(screen.getByRole('button', { name: 'Add recipe' }))
     await user.click(
       within(
         screen.getByRole('toolbar', { name: 'Explore actions' })

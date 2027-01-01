@@ -91,14 +91,17 @@ export const recipesRegion = (page: Page): Locator =>
   page.getByRole('region', { name: 'Recipes', exact: true })
 export const ingredientsRegion = (page: Page): Locator =>
   page.getByRole('region', { name: 'Ingredients', exact: true })
-/** Extra (#192): its own sheet, opened from "+ Pantry Item". */
+/** Extra (#192): its own sheet, opened from "Add pantry item". */
 export const extraRegion = (page: Page): Locator =>
   page.getByRole('dialog', { name: 'Extra', exact: true })
 export const searchBox = (page: Page): Locator =>
   page.getByRole('searchbox', { name: SEARCH })
-/** The floating action button (#192): "+ Recipe" or "+ Pantry Item". */
-export const fab = (page: Page): Locator =>
-  page.getByRole('button', { name: /^Add a (recipe|pantry item)$/ })
+/** "Add recipe", in the Recipes header: opens the Explore sheet. */
+export const addRecipe = (page: Page): Locator =>
+  page.getByRole('button', { name: 'Add recipe', exact: true })
+/** "Add pantry item", in the Ingredients header: opens the Extra sheet. */
+export const addPantryItem = (page: Page): Locator =>
+  page.getByRole('button', { name: 'Add pantry item', exact: true })
 
 /** A recipe row in Explore (the browse list or the matches). */
 export const exploreRow = (page: Page, title: string): Locator =>
@@ -107,33 +110,29 @@ export const exploreRow = (page: Page, title: string): Locator =>
 export const row = (page: Page, title: string): Locator =>
   recipesRegion(page).getByRole('button', { name: title, exact: true })
 
-/** Scrolls the page to the top, where the FAB says "+ Recipe". */
+/** Scrolls the page to the top. */
 export const toTop = async (page: Page) => {
   await page.evaluate(() => window.scrollTo(0, 0))
-  await expect(fab(page)).toHaveAccessibleName('Add a recipe')
 }
 
-/** Scrolls Ingredients to the top of the screen, where the FAB says "+ Pantry Item". */
+/** Scrolls Ingredients to the top of the screen. */
 export const toIngredients = async (page: Page) => {
   await ingredientsRegion(page).evaluate((el) =>
     window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY)
   )
-  await expect(fab(page)).toHaveAccessibleName('Add a pantry item')
 }
 
-/** Opens Explore from "+ Recipe", unless it is open already. */
+/** Opens Explore from "Add recipe", unless it is open already. */
 export const openExplore = async (page: Page) => {
   if (await explore(page).isVisible()) return
-  await toTop(page)
-  await fab(page).click()
+  await addRecipe(page).click()
   await expect(explore(page)).toBeVisible()
 }
 
-/** Opens the Extra sheet from "+ Pantry Item", unless it is open already. */
+/** Opens the Extra sheet from "Add pantry item", unless it is open already. */
 export const openExtra = async (page: Page) => {
   if (await extraRegion(page).isVisible()) return
-  await toIngredients(page)
-  await fab(page).click()
+  await addPantryItem(page).click()
   await expect(extraRegion(page)).toBeVisible()
 }
 

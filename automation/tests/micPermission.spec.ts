@@ -149,7 +149,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
       })
       await trigger.click()
       const allow = page.getByRole('button', { name: 'Allow microphone' })
-      const panel = page.getByRole('group', {
+      const panel = page.getByRole('dialog', {
         name: 'Voice commands',
         exact: true
       })
@@ -161,34 +161,29 @@ for (const colorScheme of ['light', 'dark'] as const) {
         page.getByRole('button', { name: 'Stop listening' })
       ).toHaveCount(0)
       await expect(note(page)).toBeVisible()
+      // The refusal note leaves the modal open, so focus stays inside it; closing the sheet
+      // returns focus to the header mic.
+      await expect(panel).toBeVisible()
+      await expect
+        .poll(() => panel.evaluate((el) => el.contains(document.activeElement)))
+        .toBe(true)
+
+      await dismiss(page).focus()
+      await page.keyboard.press('Enter')
+      await expect(note(page)).toHaveCount(0)
+      await expect(panel).toBeFocused()
+      await page.getByRole('button', { name: 'Close Voice commands' }).click()
+      await expect(panel).toHaveCount(0)
       await expect(trigger).toBeFocused()
-
-      const nav = page.locator('nav').filter({ hasText: 'Discover' }).last()
-      await panel.scrollIntoViewIfNeeded()
-      expect(
-        await page
-          .locator('[data-voice-commands]')
-          .evaluate((el) => getComputedStyle(el).position)
-      ).toBe('static')
-
-      await dismiss(page).click()
-      await trigger.click()
       await trigger.click()
       await expect(panel).toBeVisible()
       await expect(allow).toHaveCount(0)
       await expect(note(page)).toHaveCount(0)
       expect(await starts(page)).toBe(1)
 
-      if (await nav.isVisible()) {
-        const p = await panel.boundingBox()
-        const n = await nav.boundingBox()
-        expect(p!.y + p!.height).toBeLessThanOrEqual(n!.y + 1)
-      }
-
       await grant(page)
       await expect(allow).toBeVisible()
       expect(await starts(page)).toBe(1)
-      await trigger.focus()
       await page.keyboard.press('Escape')
       await expect(panel).toHaveCount(0)
       await expect(trigger).toBeFocused()

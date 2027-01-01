@@ -5,20 +5,21 @@ import {
   DAHL,
   box,
   explore,
-  fab,
+  extraRegion,
+  addPantryItem,
+  addRecipe,
   ingredientsRegion,
   openExplore,
   pickRows,
   recipesRegion,
   row,
-  toIngredients,
   toTop
 } from './page'
 
 /*
  * #192: one workspace. Recipes then Ingredients (side by side from 576px), the recipes in a
  * snapping sideways row on the phone, swipe to delete with Undo, a sticky Ingredients
- * header, rows that are labels, discovery in a bottom sheet or a centred modal, and a FAB.
+ * header, rows that are labels, discovery in a bottom sheet or a centred modal, and header actions in place of the old FAB.
  */
 
 const BEEF = 'Shaking beef'
@@ -125,7 +126,7 @@ test.describe('layout (#192)', () => {
       .toBeGreaterThan((await box(card(page, DAHL))).y + 20)
   })
 
-  test('on a phone one recipe card stays short of the screen and clear of the FAB', async ({
+  test('on a phone one recipe card stays short of the screen', async ({
     page
   }) => {
     await page.setViewportSize({ width: 390, height: 844 })
@@ -135,16 +136,12 @@ test.describe('layout (#192)', () => {
     const size = page.viewportSize() ?? { height: 0, width: 0 }
     const recipe = card(page, 'Lemongrass beef noodle salad')
     const closed = await box(recipe)
-    const button = await box(fab(page))
     expect(closed.height).toBeLessThan(size.height * 0.75)
-    expect(closed.y + closed.height).toBeLessThanOrEqual(button.y)
     await page
       .getByRole('button', { name: 'Lemongrass beef noodle salad details' })
       .click()
     const opened = await box(recipe)
     expect(opened.height).toBeLessThan(size.height)
-    /* short enough to scroll clear above the FAB, which sits over the bottom tabs (#210, #227) */
-    expect(opened.height).toBeLessThanOrEqual(button.y + 1)
   })
 
   test('the Ingredients header sticks to the top while its list scrolls under it', async ({
@@ -186,39 +183,77 @@ test.describe('layout (#192)', () => {
   })
 })
 
-test.describe('the FAB (#192)', () => {
-  test('fixed bottom right, above the bottom tabs, "+ Recipe" at the top and "+ Pantry Item" in Ingredients', async ({
+test.describe('the header actions (#192, FAB removed)', () => {
+  test('no floating + button; Add recipe and Add pantry item sit in their section headers, on one line, at least 44px', async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 320, height: 800 })
+    await page.goto('/')
+    await pickRows(page, DAHL, CURRY)
+    for (const width of [320, 390]) {
+      await page.setViewportSize({ width, height: 800 })
+      await expect(page.locator('#fab')).toHaveCount(0)
+      await expect(
+        page.getByRole('button', { name: /^Add a (recipe|pantry item)$/ })
+      ).toHaveCount(0)
+      for (const [button, region] of [
+        [addRecipe(page), recipesRegion(page)],
+        [addPantryItem(page), ingredientsRegion(page)]
+      ] as const) {
+        await expect(button).toBeVisible()
+        await expect(button).toHaveAttribute('aria-haspopup', 'dialog')
+        expect(await button.evaluate((el) => el.closest('h2') !== null)).toBe(
+          true
+        )
+        const b = await box(button)
+        expect(b.height).toBeGreaterThanOrEqual(44)
+        expect(b.width).toBeGreaterThanOrEqual(44)
+        expect(b.x + b.width).toBeLessThanOrEqual(width)
+        const heading = await box(region.getByRole('heading', { level: 2 }))
+        // on one line with the heading
+        expect(b.y).toBeLessThan(heading.y + heading.height)
+        expect(b.y + b.height).toBeGreaterThan(heading.y)
+      }
+      expect(
+        await page.evaluate(
+          () =>
+            document.documentElement.scrollWidth <=
+            document.documentElement.clientWidth
+        )
+      ).toBe(true)
+    }
+  })
+
+  test('Add recipe opens Explore; Add pantry item opens Extra; each returns focus to its button', async ({
+    page
+  }) => {
+    await page.goto('/')
+    await addRecipe(page).click()
+    await expect(explore(page)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(explore(page)).toHaveCount(0)
+    await expect(addRecipe(page)).toBeFocused()
+    await addPantryItem(page).click()
+    await expect(extraRegion(page)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(extraRegion(page)).toHaveCount(0)
+    await expect(addPantryItem(page)).toBeFocused()
+  })
+
+  test('Add pantry item stays usable in the pinned Ingredients header, and the last row clears the bottom tabs', async ({
     page
   }) => {
     await page.goto('/')
     await pickRows(page, DAHL, CURRY)
-    const button = fab(page)
-    /* the bottom-right area (#210) holds it, fixed, just above the tabs (#227) */
-    await expect(page.getByRole('group', { name: 'Quick actions' })).toHaveCSS(
-      'position',
-      'fixed'
+    await page.evaluate(() =>
+      window.scrollTo(0, document.documentElement.scrollHeight)
     )
-    const size = page.viewportSize() ?? { width: 0, height: 0 }
-    const b = await box(button)
-    expect(Math.round(size.width - (b.x + b.width))).toBe(16)
-    expect(b.height).toBeGreaterThanOrEqual(44)
-    const navTop =
-      (await page.getByRole('navigation', { name: 'Main' }).boundingBox())?.y ??
-      0
-    expect(b.y + b.height).toBeLessThanOrEqual(navTop)
-    expect(b.y + b.height).toBeGreaterThan(navTop - 40)
-
-    await toTop(page)
-    await expect(button).toHaveText(/\+\s*Recipe/)
-    await toIngredients(page)
-    await expect(button).toHaveText(/\+\s*Pantry Item/)
-    await toTop(page)
-    await expect(button).toHaveText(/\+\s*Recipe/)
-  })
-
-  test('never covers the last ingredient row', async ({ page }) => {
-    await page.goto('/')
-    await pickRows(page, DAHL, CURRY)
+    const button = addPantryItem(page)
+    await expect(button).toBeInViewport()
+    await button.click()
+    await expect(extraRegion(page)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(extraRegion(page)).toHaveCount(0)
     await page.evaluate(() =>
       window.scrollTo(0, document.documentElement.scrollHeight)
     )
@@ -226,9 +261,11 @@ test.describe('the FAB (#192)', () => {
       .locator('[data-scope="chip"] label')
       .last()
     await expect(last).toBeInViewport()
-    const button = await box(fab(page))
+    const navTop =
+      (await page.getByRole('navigation', { name: 'Main' }).boundingBox())?.y ??
+      0
     const lastRow = await box(last)
-    expect(lastRow.y + lastRow.height).toBeLessThanOrEqual(button.y)
+    expect(lastRow.y + lastRow.height).toBeLessThanOrEqual(navTop + 1)
   })
 })
 
@@ -266,7 +303,7 @@ test.describe('the sheet (#192)', () => {
     await expect(explore(page).locator('[data-sheet-grip] > span')).toBeHidden()
   })
 
-  test('a swipe down on the grip closes the sheet on the phone; focus goes back to the FAB', async ({
+  test('a swipe down on the grip closes the sheet on the phone; focus goes back to Add recipe', async ({
     page
   }) => {
     test.skip(!phone(page), 'the sheet is a centred modal from 576px')
@@ -291,7 +328,7 @@ test.describe('the sheet (#192)', () => {
     await expect(explore(page)).toBeVisible()
     await touchDrag(page, from, { x: from.x, y: from.y + 250 })
     await expect(explore(page)).toHaveCount(0)
-    await expect(fab(page)).toBeFocused()
+    await expect(addRecipe(page)).toBeFocused()
   })
 })
 

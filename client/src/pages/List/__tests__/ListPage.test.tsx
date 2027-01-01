@@ -13,8 +13,8 @@ import {
   hasChipEl,
   closeSheet,
   extra,
-  fab,
-  ingredientsAtTop,
+  addPantryItem,
+  addRecipe,
   sheet,
   panel,
   pick,
@@ -377,23 +377,23 @@ describe('Scenario: Add an existing ingredient', () => {
 })
 
 describe('Scenario: Sheets (#192)', () => {
-  it('Escape closes a sheet and focus goes back to the FAB', async () => {
+  it('Escape closes a sheet and focus goes back to Add recipe', async () => {
     const user = userEvent.setup()
     renderList()
-    await user.click(fab())
+    await user.click(addRecipe())
     expect(sheet('Explore')).toBeInTheDocument()
     await user.keyboard('{Escape}')
     expect(sheet('Explore')).toBeNull()
-    await waitFor(() => expect(fab()).toHaveFocus())
+    await waitFor(() => expect(addRecipe()).toHaveFocus())
   })
 
   it('the close button and a press on the dimmed page close it', async () => {
     const user = userEvent.setup()
     renderList()
-    await user.click(fab())
+    await user.click(addRecipe())
     await user.click(screen.getByRole('button', { name: 'Close Explore' }))
     expect(sheet('Explore')).toBeNull()
-    await user.click(fab())
+    await user.click(addRecipe())
     const dialog = screen.getByRole('dialog', { name: 'Explore' })
     const overlay = dialog.parentElement?.parentElement ?? document.body
     await user.click(overlay)
@@ -426,7 +426,7 @@ describe('Scenario: Recipe rows', () => {
     closeSheet()
     expect(region('Recipes')).toHaveTextContent('1 recipe picked')
     expect(
-      within(region('Recipes')).queryByRole('button', { name: /\bAdd\b/ })
+      within(region('Recipes')).queryByRole('button', { name: /^Add$/ })
     ).toBeNull()
     // the Recipes section shows only picked recipes (#181)
     expect(
@@ -677,7 +677,7 @@ describe('Scenario: Accessibility', () => {
     expect(details.className).toContain('focus-ring')
   })
 
-  it('works by keyboard: chips, chevrons, Sort, the FAB, the search box, tabs and rows', async () => {
+  it('works by keyboard: chips, chevrons, Sort, Add recipe, the search box, tabs and rows', async () => {
     const user = userEvent.setup()
     pick('dahl')
     renderList()
@@ -699,7 +699,7 @@ describe('Scenario: Accessibility', () => {
     ).toHaveFocus()
     screen.getByRole('button', { name: 'Sort' }).focus()
     await user.keyboard('{Enter}')
-    fab().focus()
+    addRecipe().focus()
     await user.keyboard('{Enter}')
     expect(searchBox()).toHaveFocus()
     const row = pickFromExplore('Shaking beef')
@@ -707,9 +707,8 @@ describe('Scenario: Accessibility', () => {
     await user.keyboard('{Enter}')
     expect(row).toHaveAttribute('aria-pressed', 'true')
     await user.keyboard('{Escape}')
-    await waitFor(() => expect(fab()).toHaveFocus())
-    ingredientsAtTop(true)
-    expect(fab()).toHaveAccessibleName('Add a pantry item')
+    await waitFor(() => expect(addRecipe()).toHaveFocus())
+    addPantryItem().focus()
     await user.keyboard('{Enter}')
     const tab = extra().getAllByRole('tab')[0]
     act(() => tab?.focus())

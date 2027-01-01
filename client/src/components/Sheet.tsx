@@ -12,14 +12,14 @@ import { DESKTOP_MIN_WIDTH, useMinWidth } from '../utils/media/useMinWidth'
 
 /** The overlay: dims the page; the sheet sits at the bottom, the modal in the centre (#192). */
 const OVERLAY =
-  'fixed inset-0 z-30 flex items-end justify-center bg-scrim desk:items-center desk:p-6 motion-safe:data-[entering]:animate-fade-in motion-safe:data-[exiting]:animate-fade-out'
+  'fixed inset-0 z-scrim flex items-end justify-center bg-scrim desk:items-center desk:p-6 motion-safe:data-[entering]:animate-fade-in motion-safe:data-[exiting]:animate-fade-out'
 
 /**
  * Mobile: a sheet up from the bottom, clear of the home indicator. Desktop: a centred modal.
  * It slides (or fades) in over 0.2 s, and not at all with reduced motion.
  */
 const PANEL =
-  'flex max-h-[90dvh] w-full flex-col rounded-t-card bg-surface pb-[env(safe-area-inset-bottom)] text-text shadow-raised motion-safe:data-[entering]:animate-sheet-in motion-safe:data-[exiting]:animate-sheet-out desk:max-h-[85dvh] desk:max-w-5xl desk:rounded-card desk:pb-0 desk:motion-safe:data-[entering]:animate-fade-in desk:motion-safe:data-[exiting]:animate-fade-out'
+  'relative z-sheet flex max-h-[90dvh] w-full flex-col rounded-t-card bg-surface pb-[env(safe-area-inset-bottom)] text-text shadow-raised motion-safe:data-[entering]:animate-sheet-in motion-safe:data-[exiting]:animate-sheet-out desk:max-h-[85dvh] desk:max-w-5xl desk:rounded-card desk:pb-0 desk:motion-safe:data-[entering]:animate-fade-in desk:motion-safe:data-[exiting]:animate-fade-out'
 
 const CLOSE_BUTTON =
   'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-control border border-hairline bg-bg text-lg font-medium text-text data-[focus-visible]:focus-ring'

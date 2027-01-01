@@ -5,7 +5,7 @@ import {
   DAHL,
   chevron,
   explore,
-  fab,
+  addRecipe,
   openExplore,
   pickRows,
   searchBox
@@ -161,7 +161,7 @@ test.describe('keyboard operability (#223)', () => {
     page
   }) => {
     await page.goto('/')
-    await fab(page).focus()
+    await addRecipe(page).focus()
     await page.keyboard.press('Enter')
     await expect(searchBox(page)).toBeFocused()
     await page.keyboard.type('carrot')

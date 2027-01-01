@@ -45,7 +45,7 @@ import {
 import { GuestFlag } from './GuestFlag'
 import { GuestsButton, GuestsPanel } from './Guests'
 import { GuidanceDial } from './GuidanceDial'
-import { IngredientPicture } from '../../components/IngredientPicture'
+import { IngredientDot } from '../../components/IngredientDot'
 import { IngredientDetails } from './IngredientJourney'
 import type { IngredientsState } from './Ingredients'
 import { noSavedHint } from './recipeFilter'
@@ -131,7 +131,7 @@ const IngredientResult: FC<{
         className={`${RESULT} ${SECTION_ACCENT[section]}`}
       >
         <span className="inline-flex items-center gap-2 font-semibold">
-          <IngredientPicture id={item.id} />
+          <IngredientDot id={item.id} />
           {onList
             ? t('explore.onListName', { name: capitaliseFirst(item.name) })
             : t('explore.add', { name: item.name })}

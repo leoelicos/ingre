@@ -93,4 +93,15 @@ describe('bottom navigation (#227)', () => {
     expect(screen.getByRole('navigation', { name: 'Main' })).toBeVisible()
     removeViewport()
   })
+
+  it('highlights the active tab in gold with a top pill bar and uses z-chrome', () => {
+    renderNav('/')
+    expect(screen.getByRole('navigation')).toHaveClass('z-chrome')
+    const discover = nav().getByRole('link', { name: 'Discover' })
+    expect(discover).toHaveClass('text-primary', 'font-semibold')
+    expect(discover.querySelector('[data-active-indicator]')).not.toBeNull()
+    const pantry = nav().getByRole('link', { name: 'Pantry' })
+    expect(pantry).toHaveClass('text-text-secondary')
+    expect(pantry.querySelector('[data-active-indicator]')).toBeNull()
+  })
 })

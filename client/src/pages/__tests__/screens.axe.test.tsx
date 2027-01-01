@@ -11,7 +11,7 @@ import { Header } from '../../components/Header'
 import { Login } from '../Admin/Login'
 import { Signup } from '../Admin/Signup'
 import { ListPage } from '../List/ListPage'
-import { fakeObserver, fire, resetObserver } from '../../test/observer'
+import { fakeObserver, resetObserver } from '../../test/observer'
 import { PICKED_KEY } from '../../utils/storage/shoppingState'
 
 expect.extend(toHaveNoViolations)
@@ -19,8 +19,8 @@ expect.extend(toHaveNoViolations)
 const searchBox = () =>
   screen.getByRole('searchbox', { name: 'Search ingredients and recipes' })
 
-const openFab = () =>
-  fireEvent.click(screen.getByRole('button', { name: /^Add a / }))
+const openExplore = () =>
+  fireEvent.click(screen.getByRole('button', { name: 'Add recipe' }))
 
 const renderScreen = (ui: React.ReactElement, path = '/') =>
   render(
@@ -57,7 +57,7 @@ describe('All screens accessibility (axe)', () => {
   it('Explore browsing, with an open See recipe row, has no axe violations (#181, #192)', async () => {
     localStorage.clear()
     renderScreen(<ListPage />, '/')
-    openFab()
+    openExplore()
     const container = document.body
     fireEvent.click(
       screen.getByRole('button', { name: 'See recipe: Red lentil dahl' })
@@ -70,7 +70,7 @@ describe('All screens accessibility (axe)', () => {
     async (query) => {
       localStorage.clear()
       renderScreen(<ListPage />, '/')
-      openFab()
+      openExplore()
       fireEvent.change(searchBox(), { target: { value: query } })
       expect(await axe(document.body)).toHaveNoViolations()
     }
@@ -96,8 +96,7 @@ describe('All screens accessibility (axe)', () => {
     localStorage.clear()
     fakeObserver()
     renderScreen(<ListPage />, '/')
-    fire('ingredients', { isIntersecting: true })
-    fireEvent.click(screen.getByRole('button', { name: 'Add a pantry item' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Add pantry item' }))
     expect(screen.getByRole('dialog', { name: 'Extra' })).toBeInTheDocument()
     expect(await axe(document.body)).toHaveNoViolations()
     resetObserver()

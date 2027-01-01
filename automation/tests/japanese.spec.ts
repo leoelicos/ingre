@@ -29,7 +29,7 @@ const nav = (page: Page) =>
 const exploreSheet = (page: Page) =>
   page.getByRole('dialog', { name: 'さがす', exact: true })
 
-/** Opens the Explore sheet (#192) from the FAB, "+ レシピ", unless it is open already. */
+/** Opens the Explore sheet (#192) from "レシピを追加" in the Recipes header, unless it is open already. */
 const openExplore = async (page: Page) => {
   if (await exploreSheet(page).isVisible()) return
   await page.getByRole('button', { name: 'レシピを追加', exact: true }).click()

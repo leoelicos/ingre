@@ -3,7 +3,7 @@ import { render } from '@testing-library/react'
 import { HiddenNote } from '../Filters'
 import {
   chip,
-  openSheet,
+  openExplore,
   pick,
   pickInExplore,
   renderList
@@ -54,7 +54,7 @@ describe('Feature: list-add animation when a recipe is picked (A.16)', () => {
 
   it('Scenario: chips that arrive with a newly picked recipe animate in', () => {
     renderList()
-    openSheet()
+    openExplore()
     pickInExplore('Red lentil dahl')
     const animated = [
       ...document.querySelectorAll('[data-chip="chip"] , li[data-chip]')

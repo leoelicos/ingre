@@ -1,6 +1,6 @@
 import type { Page } from '@playwright/test'
 import { expect, test } from './fixtures'
-import { closeSheet, fab, searchBox } from './page'
+import { closeSheet, addRecipe, searchBox } from './page'
 
 /* #211 First run: Landing (a hard stop), three skippable TMD questions, then Explore. */
 
@@ -72,7 +72,7 @@ test.describe('first run (#211)', () => {
       page.getByRole('slider', { name: 'Guidance', exact: true })
     ).toHaveAccessibleDescription('Hand-held')
     await page.reload()
-    await expect(fab(page)).toBeVisible()
+    await expect(addRecipe(page)).toBeVisible()
     await expect(getStarted(page)).toHaveCount(0)
   })
 

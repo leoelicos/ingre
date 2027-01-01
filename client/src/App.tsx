@@ -122,11 +122,6 @@ const OfflineSyncStatus = lazy(() =>
     default: mod.OfflineSyncStatus
   }))
 )
-const VoiceCommands = lazy(() =>
-  import('./components/VoiceCommands').then((mod) => ({
-    default: mod.VoiceCommands
-  }))
-)
 
 addFontAwesome()
 
@@ -206,7 +201,6 @@ export const Ingre: FC = () => {
   const [locale] = useLocale()
   const credits = useFlag('credits')
   const help = useFlag('help')
-  const voiceCommands = useFlag('voicecommands')
   const offlineSync = useFlag('offlinesync')
   changeTitle(translate('list.title'))
   return (
@@ -355,11 +349,6 @@ export const Ingre: FC = () => {
                   {credits && (
                     <PanelBoundary>
                       <Credits />
-                    </PanelBoundary>
-                  )}
-                  {voiceCommands && (
-                    <PanelBoundary>
-                      <VoiceCommands />
                     </PanelBoundary>
                   )}
                   <BottomNav />

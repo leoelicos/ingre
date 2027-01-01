@@ -16,7 +16,7 @@ export const Bra: FC<{ children: ReactNode }> = ({ children }) => {
       role="group"
       aria-label={t('bra.label')}
       data-bra=""
-      className={`fixed ${ABOVE_NAV} right-4 z-10 flex touch-pan-y flex-col items-end gap-3`}
+      className={`fixed ${ABOVE_NAV} right-4 z-fab flex touch-pan-y flex-col items-end gap-3`}
     >
       {children}
     </div>

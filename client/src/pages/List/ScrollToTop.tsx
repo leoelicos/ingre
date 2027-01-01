@@ -45,7 +45,7 @@ export const useScrolledPast = (id: string): boolean => {
  * Scroll to top (#179): shows once the watched section (#192: Recipes, at the top) has scrolled
  * out of view, and collapses while the on-screen keyboard is up (#228). Scrolls it back to the
  * top of the screen and moves focus to its heading, so keyboard and screen reader users land
- * there too. It sits just above the FAB.
+ * there too. It sits alone in the bottom-right area, just above the bottom tabs.
  */
 export const ScrollToTop: FC<{ watchId: string; headingId: string }> = ({
   watchId,
@@ -61,7 +61,7 @@ export const ScrollToTop: FC<{ watchId: string; headingId: string }> = ({
         scrollToStartOf(watchId)
         focusById(headingId)
       }}
-      className="fixed bottom-[calc(9.5rem+env(safe-area-inset-bottom))] right-4 z-10 inline-flex h-12 w-12 items-center justify-center rounded-control bg-primary text-xl text-on-primary shadow-raised data-[focus-visible]:focus-ring"
+      className="inline-flex h-12 w-12 items-center justify-center rounded-pill border border-hairline bg-surface text-xl text-text shadow-card data-[focus-visible]:focus-ring"
     >
       <span aria-hidden="true">↑</span>
     </Button>

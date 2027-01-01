@@ -1,31 +1,46 @@
 import { expect, test } from './fixtures'
-import { DAHL, explore, openExplore, pickRows, searchBox } from './page'
+import {
+  DAHL,
+  explore,
+  openExplore,
+  pickRows,
+  recipesRegion,
+  searchBox
+} from './page'
 
-/* The ingredient pictograms (#290) in Explore and the chips: they load, and stay decorative. */
+/* Ingredient pictograms and recipe thumbnails are gone from the Kitchen and its sheets:
+   ingredients show a plain coloured dot, recipes show text only. */
 
-test('Explore results and the chips show each ingredient picture, decorative and lazy', async ({
+test('Explore results, recipe previews and the chips show decorative coloured dots, no pictures', async ({
   page
 }) => {
   await page.goto('/')
   await pickRows(page, DAHL)
-  const chipPicture = page
-    .locator('[data-chip="garlic"] img[src="/ingredients/garlic.svg"]')
+  const checkDot = async (dot: import('@playwright/test').Locator) => {
+    await expect(dot).toBeVisible()
+    await expect(dot).toHaveAttribute('aria-hidden', 'true')
+    const b = await dot.boundingBox()
+    expect(b?.width).toBe(8)
+    expect(b?.height).toBe(8)
+  }
+  const chipDot = page
+    .locator('[data-chip="garlic"] [data-testid="ingredient-dot"]')
     .first()
-  await chipPicture.scrollIntoViewIfNeeded()
-  await expect(chipPicture).toHaveJSProperty('complete', true)
-  expect(
-    await chipPicture.evaluate((img: HTMLImageElement) => img.naturalWidth)
-  ).toBeGreaterThan(0)
+  await chipDot.scrollIntoViewIfNeeded()
+  await checkDot(chipDot)
+
+  await expect(
+    recipesRegion(page).getByTestId('ingredient-dot').first()
+  ).toBeVisible()
+  await expect(
+    page.locator('img[src^="/ingredients/"], img[src^="/recipes/"]')
+  ).toHaveCount(0)
+
   await openExplore(page)
+  await expect(explore(page).locator('img')).toHaveCount(0)
   await searchBox(page).fill('banana')
   const add = explore(page).getByRole('button', { name: 'Add banana' }).first()
   await expect(add).toBeVisible()
-  const picture = add.locator('img')
-  await expect(picture).toHaveAttribute('src', '/ingredients/banana.svg')
-  await expect(picture).toHaveAttribute('alt', '')
-  await expect(picture).toHaveAttribute('aria-hidden', 'true')
-  await expect(picture).toHaveAttribute('loading', 'lazy')
-  await expect
-    .poll(() => picture.evaluate((img: HTMLImageElement) => img.naturalWidth))
-    .toBeGreaterThan(0)
+  await expect(add.locator('img')).toHaveCount(0)
+  await checkDot(add.getByTestId('ingredient-dot'))
 })

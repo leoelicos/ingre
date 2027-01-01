@@ -1,9 +1,18 @@
 import type { FC } from 'react'
+import { Suspense, lazy } from 'react'
 import { Link } from 'react-router-dom'
 import { translate } from '../i18n'
 import { useAuthContext } from '../utils/auth/AuthContext'
+import { useFlag } from '../utils/flags/useFlag'
 import { IngreIconLogoEgg } from '../lib/icon/Icon'
 import { AccountMenu } from './AccountMenu/AccountMenu'
+import { PanelBoundary } from './ErrorBoundary'
+
+const VoiceCommands = lazy(() =>
+  import('./VoiceCommands').then((mod) => ({
+    default: mod.VoiceCommands
+  }))
+)
 
 /** The lowercase editorial serif wordmark. */
 export const LOGO_TEXT = 'ingré'
@@ -34,15 +43,24 @@ const WarRoomLink: FC = () => (
 )
 
 /**
- * One header everywhere (#164): the logo, the Kitchen link (#207) and the account menu.
+ * One header everywhere (#164): the logo, the Kitchen link (#207), optional voice commands
+ * trigger (A.15) and the account menu.
  */
 export const Header: FC = () => {
   const [auth] = useAuthContext()
+  const voiceCommands = useFlag('voicecommands')
   return (
-    <header className="ingre-navbar sticky top-0 z-30 -mt-[var(--safe-top)] border-b border-hairline bg-bg pt-[var(--safe-top)]">
+    <header className="ingre-navbar sticky top-0 z-chrome -mt-[var(--safe-top)] border-b border-hairline bg-bg pt-[var(--safe-top)]">
       <div className="ingre-page flex items-center gap-2 py-2 sm:gap-4 sm:py-3">
         <Logo />
         <WarRoomLink />
+        {voiceCommands && (
+          <PanelBoundary>
+            <Suspense fallback={null}>
+              <VoiceCommands />
+            </Suspense>
+          </PanelBoundary>
+        )}
         <AccountMenu loggedIn={auth.loggedIn} />
       </div>
     </header>

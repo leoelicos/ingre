@@ -39,7 +39,7 @@ describe('App', () => {
     ).toBeInTheDocument()
   })
 
-  it('opens on the one page: the header, Recipes, Ingredients and the FAB, no search (#164, #179, #192)', () => {
+  it('opens on the one page: the header, Recipes, Ingredients and the header actions, no search (#164, #179, #192)', () => {
     openAt('/')
     expect(screen.getByRole('link', { name: 'ingré' })).toHaveAttribute(
       'href',
@@ -52,7 +52,7 @@ describe('App', () => {
     ).toBeInTheDocument()
     expect(screen.queryByRole('region', { name: 'Explore' })).toBeNull()
     expect(
-      screen.getByRole('button', { name: 'Add a recipe' })
+      screen.getByRole('button', { name: 'Add recipe' })
     ).toBeInTheDocument()
     expect(
       screen.getByRole('heading', { level: 2, name: 'Ingredients' })

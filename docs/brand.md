@@ -22,8 +22,8 @@ The web app's current wording. It says what is missing, then what to do about it
 
 | Key                 | String                                                                                                           |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| `ingredients.empty` | "Nothing on your list yet. Add recipes with + Recipe, or pantry items with + Pantry Item."                       |
-| `recipes.empty`     | "No recipes picked yet. Add some with + Recipe and they show here."                                              |
+| `ingredients.empty` | "Nothing on your list yet. Add recipes with Add recipe, or pantry items with Add pantry item."                       |
+| `recipes.empty`     | "No recipes picked yet. Add some with Add recipe and they show here."                                              |
 | `extra.empty`       | "Nothing extra yet. Add staples and anything else below."                                                        |
 | `saved.empty`       | "No saved recipes yet. Sign in, open a recipe with its arrow, then tap its heart to save it. It will show here." |
 
