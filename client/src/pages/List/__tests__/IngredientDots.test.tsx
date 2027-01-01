@@ -2,7 +2,8 @@ import '@testing-library/jest-dom'
 import { fireEvent, render } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { axe, toHaveNoViolations } from 'jest-axe'
-import { IngredientPicture } from '../../../components/IngredientPicture'
+import { IngredientDot, FALLBACK_DOT } from '../../../components/IngredientDot'
+import { INGREDIENT_COLOURS } from '../../../components/ingredientColours'
 import { IngredientNames } from '../IngredientNames'
 import { catalogue } from '../../../utils/library/recipeLibrary'
 import {
@@ -20,55 +21,62 @@ addFontAwesome()
 
 beforeEach(() => localStorage.clear())
 
-/* Ingredient pictograms (#290) in Explore's rows and the chips: decorative and lazy. */
+/* Plain coloured dots in place of the ingredient pictograms (#290): decorative. */
 
-const pictures = (root: HTMLElement): HTMLImageElement[] =>
-  Array.from(root.querySelectorAll('img[data-testid="ingredient-picture"]'))
+const dots = (root: HTMLElement): HTMLElement[] =>
+  Array.from(root.querySelectorAll('[data-testid="ingredient-dot"]'))
+const pictures = (root: ParentNode): Element[] =>
+  Array.from(root.querySelectorAll('img[src^="/ingredients/"]'))
 
-describe('IngredientPicture', () => {
-  it('is the catalogue SVG at the text size, hidden from assistive tech, and lazy', async () => {
+describe('IngredientDot', () => {
+  it("is a plain round dot in the ingredient's colour, hidden from assistive tech", async () => {
     const { container } = render(
       <p>
-        <IngredientPicture id="banana" /> Banana
+        <IngredientDot id="banana" /> Banana
       </p>
     )
-    const [img] = pictures(container)
-    expect(img).toHaveAttribute('src', '/ingredients/banana.svg')
-    expect(img).toHaveAttribute('alt', '')
-    expect(img).toHaveAttribute('aria-hidden', 'true')
-    expect(img).toHaveAttribute('loading', 'lazy')
-    expect(img).toHaveClass('h-[1.25em]', 'w-[1.25em]')
+    const [dot] = dots(container)
+    expect(dot).toHaveStyle({ backgroundColor: INGREDIENT_COLOURS['banana'] })
+    expect(dot).toHaveAttribute('aria-hidden', 'true')
+    expect(dot).toHaveClass('rounded-pill', 'h-2', 'w-2')
+    expect(pictures(container)).toEqual([])
     expect(await axe(container)).toHaveNoViolations()
+  })
+
+  it('uses a muted colour for an id with no colour of its own', () => {
+    const { container } = render(<IngredientDot id="unknown-item" />)
+    expect(dots(container)[0]).toHaveStyle({ backgroundColor: FALLBACK_DOT })
   })
 })
 
-describe('Scenario: Explore and the chips show the ingredient picture', () => {
-  it('an ingredient result shows its picture, and its name is unchanged', async () => {
+describe('Scenario: Explore and the chips show a coloured dot, not a pictogram', () => {
+  it('an ingredient result shows its dot, and its name is unchanged', async () => {
     const user = userEvent.setup()
     renderList()
     await user.click(searchBox())
     await user.paste('banana')
     const add = explore().getAllByRole('button', { name: /^Add banana$/i })[0]!
-    expect(pictures(add).map((img) => img.getAttribute('src'))).toEqual([
-      '/ingredients/banana.svg'
-    ])
+    expect(dots(add).map((dot) => dot.getAttribute('data-ingredient'))).toEqual(
+      ['banana']
+    )
     await user.click(add)
     expect(
-      pictures(chip('banana')).map((img) => img.getAttribute('src'))
-    ).toEqual(['/ingredients/banana.svg'])
+      dots(chip('banana')).map((dot) => dot.getAttribute('data-ingredient'))
+    ).toEqual(['banana'])
+    expect(pictures(document.body)).toEqual([])
   })
 
-  it('each browse choice shows its picture and keeps its name', () => {
+  it('each browse choice shows its dot and keeps its name', () => {
     renderList()
     fireEvent.click(
       explore().getByRole('button', { name: 'Browse ingredients' })
     )
     const apples = explore().getByRole('button', { name: 'Apples' })
-    expect(pictures(apples)).toHaveLength(1)
-    expect(pictures(apples)[0]).toHaveAttribute('src', '/ingredients/apple.svg')
+    expect(dots(apples)).toHaveLength(1)
+    expect(dots(apples)[0]).toHaveAttribute('data-ingredient', 'apple')
   })
 
-  it('a typed extra has no catalogue picture, so its chip shows none', () => {
+  it('a typed extra has no catalogue item, so its chip shows no dot', () => {
     localStorage.setItem(
       EXTRAS_KEY,
       JSON.stringify([
@@ -82,10 +90,10 @@ describe('Scenario: Explore and the chips show the ingredient picture', () => {
     )
     if (candles === null) throw new Error('no typed extra')
     expect(candles).toHaveTextContent('Birthday candles')
-    expect(pictures(candles)).toEqual([])
+    expect(dots(candles)).toEqual([])
   })
 
-  it("a recipe row's ingredient chips show the picture, but not for a line with no catalogue item", () => {
+  it("a recipe row's ingredient preview shows the dot, but not for a line with no catalogue item", () => {
     const garlic = catalogue.find((item) => item.id === 'garlic')!
     const line = { quantity: 1, measure: '', original: 1 }
     render(
@@ -99,10 +107,10 @@ describe('Scenario: Explore and the chips show the ingredient picture', () => {
       />
     )
     const chips = document.querySelectorAll<HTMLElement>('[data-name-chip]')
-    expect(pictures(chips[0]!).map((img) => img.getAttribute('src'))).toEqual([
-      '/ingredients/garlic.svg'
-    ])
+    expect(
+      dots(chips[0]!).map((dot) => dot.getAttribute('data-ingredient'))
+    ).toEqual(['garlic'])
     expect(chips[0]).toHaveTextContent(/^Garlic$/)
-    expect(pictures(chips[1]!)).toEqual([])
+    expect(dots(chips[1]!)).toEqual([])
   })
 })

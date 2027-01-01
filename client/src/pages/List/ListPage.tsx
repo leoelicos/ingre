@@ -13,9 +13,7 @@ import { useSaved } from '../../utils/saved/useSaved'
 import type { ExploreProps } from './Explore'
 import { ExploreSheet, savedIdsOf } from './Explore'
 import { ExtraSheet } from './Extra'
-import type { FabMode } from './Fab'
-import { Fab, useFabMode } from './Fab'
-import { INGREDIENTS_ID, Ingredients, useIngredients } from './Ingredients'
+import { Ingredients, useIngredients } from './Ingredients'
 import { RECIPES_HEADING_ID, RECIPES_ID, Recipes } from './Recipes'
 import { useTabArrival } from './tabArrival'
 import { ScrollToTop } from './ScrollToTop'
@@ -47,15 +45,11 @@ export const withSaved = (
 /** Which discovery sheet is open (#192), if any. */
 export type OpenSheet = 'explore' | 'extra' | null
 
-/** "+ Recipe" opens Explore, "+ Pantry Item" opens Extra. */
-export const sheetFor = (mode: FabMode): OpenSheet =>
-  mode === 'pantry' ? 'extra' : 'explore'
-
 /**
  * The one page (#179, #192): a single workspace, no accordions. Recipes and Ingredients side by
  * side from 576px (Recipes on the left), Recipes above Ingredients below it. Discovery lives
- * in sheets (a bottom sheet on mobile, a centred modal from 576px) opened from the FAB:
- * Explore, with the search bar, from "+ Recipe" and Extra from "+ Pantry Item". The account
+ * in sheets (a bottom sheet on mobile, a centred modal from 576px) opened from the section
+ * headers: Explore, with the search bar, from "Add recipe" and Extra from "Add pantry item". The account
  * menu's Saved link ("?saved=1") opens Explore with its Saved filter on.
  */
 export const ListPage: FC = () => {
@@ -73,12 +67,11 @@ export const ListPage: FC = () => {
   const savedState = useSaved(loggedIn)
   const saved = loggedIn ? savedState : null
   const personal = usePersonal(list, savedIdsOf(saved))
-  /* Explore's sheet is open while Explore is expanded (#181, #192): the FAB, the Explore tab
+  /* Explore's sheet is open while Explore is expanded (#181, #192): "Add recipe", the Explore tab
      and the account menu's Saved link all expand it; it starts shut */
   const exploreOpen = explore.expanded === true
   const [extraOpen, setExtraOpen] = useState(false)
   const sheet: OpenSheet = exploreOpen ? 'explore' : extraOpen ? 'extra' : null
-  const mode = useFabMode(INGREDIENTS_ID)
   /* the Saved link opens Explore once each time it is followed, not on every render */
   const latest = useRef(explore)
   latest.current = explore
@@ -111,7 +104,7 @@ export const ListPage: FC = () => {
   }
   return (
     <div className="mx-auto flex w-full max-w-layout px-gutter">
-      <PageMain className="flex min-w-0 flex-1 flex-col gap-6 pb-[calc(96px+env(safe-area-inset-bottom))] pt-4">
+      <PageMain className="flex min-w-0 flex-1 flex-col gap-6 pb-4 pt-4">
         <h1 className="sr-only">{t('list.title')}</h1>
         <div
           data-workspace=""
@@ -120,8 +113,12 @@ export const ListPage: FC = () => {
           <Recipes
             list={list}
             saved={saved}
+            onAdd={() => open('explore')}
           />
-          <Ingredients state={ingredients} />
+          <Ingredients
+            state={ingredients}
+            onAdd={() => open('extra')}
+          />
         </div>
         {expiry && (
           <PanelBoundary>
@@ -145,10 +142,6 @@ export const ListPage: FC = () => {
           <ScrollToTop
             watchId={RECIPES_ID}
             headingId={RECIPES_HEADING_ID}
-          />
-          <Fab
-            mode={mode}
-            onPress={(pressed) => open(sheetFor(pressed))}
           />
         </Bra>
         <ExploreSheet

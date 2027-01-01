@@ -24,7 +24,6 @@ import {
   closeSheet,
   extra,
   pickInExplore,
-  ingredientsAtTop,
   storedCopies,
   toggleOf
 } from '../../../test/renderList'
@@ -337,16 +336,15 @@ describe('Feature: Extra (#182)', () => {
     ).toBeNull()
   })
 
-  it('Scenario: Escape closes the Extra sheet and focus goes back to the FAB (#192)', async () => {
+  it('Scenario: Escape closes the Extra sheet and focus goes back to Add pantry item (#192)', async () => {
     const user = userEvent.setup()
     renderList()
-    ingredientsAtTop(true)
-    await user.click(screen.getByRole('button', { name: 'Add a pantry item' }))
+    await user.click(screen.getByRole('button', { name: 'Add pantry item' }))
     await user.keyboard('{Escape}')
     expect(sheet('Extra')).toBeNull()
     await waitFor(() =>
       expect(
-        screen.getByRole('button', { name: 'Add a pantry item' })
+        screen.getByRole('button', { name: 'Add pantry item' })
       ).toHaveFocus()
     )
   })

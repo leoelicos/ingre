@@ -30,6 +30,7 @@ import { recipeCount } from './recipeFilter'
 import { RecipeRows } from './RecipeRows'
 import { CopyDetails } from './RowDetails'
 import { Section, headingId } from './Section'
+import { SectionAction } from './SectionAction'
 import { SMALL_BUTTON } from './Chips'
 import { useFocusAfterRender } from './usePanel'
 
@@ -144,7 +145,9 @@ export const useRemoval = (list: ChipsState) => {
 export const Recipes: FC<{
   list: ChipsState
   saved: SavedState | null
-}> = ({ list, saved }) => {
+  /** "Add recipe" in the header: opens the Explore sheet */
+  onAdd: () => void
+}> = ({ list, saved, onAdd }) => {
   const t = useT()
   const desktop = useMinWidth(DESKTOP_MIN_WIDTH)
   const removal = useRemoval(list)
@@ -161,6 +164,12 @@ export const Recipes: FC<{
       summary={t('recipes.picked', {
         recipes: recipeCount(list.entries.length)
       })}
+      action={
+        <SectionAction
+          label={t('recipes.add')}
+          onPress={onAdd}
+        />
+      }
     >
       <div className="flex flex-col gap-4">
         <UndoNote

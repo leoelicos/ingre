@@ -7,8 +7,8 @@ import {
   closeRecipeView,
   explore,
   closeSheet,
-  fab,
-  openSheet,
+  addRecipe,
+  openExplore,
   sheet,
   hasChipEl,
   pick,
@@ -102,7 +102,7 @@ describe('Scenario: Explore lives in a sheet (#192)', () => {
     expect(sheet('Explore')).toBeNull()
     expect(document.getElementById('explore')).toBeNull()
     expect(screen.queryByRole('search')).toBeNull()
-    openSheet()
+    openExplore()
     const dialog = screen.getByRole('dialog', { name: 'Explore' })
     expect(searchBox()).toHaveFocus()
     expect(
@@ -114,16 +114,16 @@ describe('Scenario: Explore lives in a sheet (#192)', () => {
     ).toBeTruthy()
   })
 
-  it('Escape clears a filled search first, then closes the sheet and focus goes back to the FAB', async () => {
+  it('Escape clears a filled search first, then closes the sheet and focus goes back to Add recipe', async () => {
     const user = userEvent.setup()
     renderList()
-    await user.click(fab())
+    await user.click(addRecipe())
     await user.paste('dahl')
     await user.keyboard('{Escape}')
     expect(searchBox()).toHaveValue('')
     await user.keyboard('{Escape}')
     expect(sheet('Explore')).toBeNull()
-    await waitFor(() => expect(fab()).toHaveFocus())
+    await waitFor(() => expect(addRecipe()).toHaveFocus())
   })
 
   it('keeps the query while it is shut, so it opens where it was left', async () => {

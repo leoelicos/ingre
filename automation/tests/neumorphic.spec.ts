@@ -103,6 +103,11 @@ test.describe('flat editorial hierarchy', () => {
       await expect(item).toHaveCSS('border-bottom-color', divider)
       expect(contrast(await css(item, 'color'), bg)).toBeGreaterThanOrEqual(4.5)
 
+      // Ingredient checklist rows use the lighter row hairline.
+      const rowDivider =
+        scheme === 'light'
+          ? 'rgba(31, 27, 23, 0.08)'
+          : 'rgba(255, 255, 255, 0.06)'
       for (const c of [
         chip(page, 'tomato'),
         chip(page, 'tomato', 'row-dahl')
@@ -111,7 +116,7 @@ test.describe('flat editorial hierarchy', () => {
         await expect(c).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
         await expect(c).toHaveCSS('background-image', 'none')
         await expect(c).toHaveCSS('border-bottom-width', '1px')
-        await expect(c).toHaveCSS('border-bottom-color', divider)
+        await expect(c).toHaveCSS('border-bottom-color', rowDivider)
         expect(contrast(await css(c, 'color'), bg)).toBeGreaterThanOrEqual(4.5)
       }
     })

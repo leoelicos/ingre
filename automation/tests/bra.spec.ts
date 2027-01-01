@@ -1,70 +1,77 @@
 import { expect, test } from './fixtures'
-import { DAHL, pickRows, searchBox } from './page'
+import { DAHL, addRecipe, pickRows, searchBox } from './page'
 
-/* #210 The bottom-right area: a fixed FAB cluster on the list page, content scrolling under it. */
+/* #210 The bottom-right area: fixed on the list page, content scrolling under it. Since the
+   floating + button went, it holds only Scroll to top, which shows once Recipes has scrolled away. */
 
 test.describe('bottom-right area (#210)', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/')
   })
 
-  test('the FAB (#192) sits in the bottom-right corner, above the tabs', async ({
-    page
-  }) => {
-    const add = page.getByRole('button', { name: 'Add a recipe', exact: true })
-    await expect(add).toBeVisible()
-    const box = await add.boundingBox()
-    const viewport = page.viewportSize()
-    if (box === null || viewport === null) throw new Error('no box')
-    expect(box.x + box.width).toBeGreaterThan(viewport.width - 40)
-    /* just above the bottom tabs (#227), which never cover it */
-    const navTop =
-      (await page.getByRole('navigation', { name: 'Main' }).boundingBox())?.y ??
-      0
-    expect(box.y + box.height).toBeLessThanOrEqual(navTop)
-    expect(box.y + box.height).toBeGreaterThan(navTop - 40)
-    expect(box.width).toBeGreaterThanOrEqual(44)
+  test('holds no floating + button', async ({ page }) => {
+    await expect(page.locator('#fab')).toHaveCount(0)
+    await expect(
+      page.getByRole('button', { name: /^Add a (recipe|pantry item)$/ })
+    ).toHaveCount(0)
   })
 
-  test('it stays put while the page scrolls underneath', async ({ page }) => {
-    /* the FAB's label changes as Ingredients comes up (#192), so watch the corner it sits in */
-    const area = page.getByRole('group', { name: 'Quick actions' })
-    const corner = async () => {
-      const box = await area.boundingBox()
-      if (box === null) throw new Error('no box')
-      return { right: box.x + box.width, bottom: box.y + box.height }
-    }
-    const before = await corner()
-    await page.evaluate(() =>
-      window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' })
-    )
-    await expect(area).toBeVisible()
-    expect(await corner()).toEqual(before)
-  })
-
-  test('the last content can be scrolled clear of the buttons', async ({
+  test('Scroll to top sits alone in the bottom-right corner, above the tabs, and stays put while the page scrolls', async ({
     page
   }) => {
     await pickRows(page, DAHL)
     await page.evaluate(() =>
       window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' })
     )
-    const cluster = page.getByRole('group', { name: 'Quick actions' })
-    const clusterTop = (await cluster.boundingBox())?.y ?? 0
+    const area = page.getByRole('group', { name: 'Quick actions' })
+    const top = page.getByRole('button', { name: 'Scroll to top' })
+    await expect(top).toBeVisible()
+    expect(await area.getByRole('button').count()).toBe(1)
+    const corner = async () => {
+      const box = await top.boundingBox()
+      if (box === null) throw new Error('no box')
+      return { right: box.x + box.width, bottom: box.y + box.height }
+    }
+    const viewport = page.viewportSize()
+    if (viewport === null) throw new Error('no viewport')
+    const before = await corner()
+    expect(before.right).toBeGreaterThan(viewport.width - 40)
+    const navTop =
+      (await page.getByRole('navigation', { name: 'Main' }).boundingBox())?.y ??
+      0
+    expect(before.bottom).toBeLessThanOrEqual(navTop)
+    expect(before.bottom).toBeGreaterThan(navTop - 40)
+    await page.evaluate(() =>
+      window.scrollTo({
+        top: document.body.scrollHeight - 50,
+        behavior: 'instant'
+      })
+    )
+    expect(await corner()).toEqual(before)
+  })
+
+  test('the last content can be scrolled clear of the bottom tabs', async ({
+    page
+  }) => {
+    await pickRows(page, DAHL)
+    await page.evaluate(() =>
+      window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' })
+    )
+    const navTop =
+      (await page.getByRole('navigation', { name: 'Main' }).boundingBox())?.y ??
+      0
     const lastBottom = await page.evaluate(
       () =>
         document.querySelector('[data-workspace]')?.getBoundingClientRect()
           .bottom ?? 0
     )
-    expect(lastBottom).toBeLessThanOrEqual(clusterTop + 1)
+    expect(lastBottom).toBeLessThanOrEqual(navTop + 1)
   })
 
-  test('+ Recipe opens Explore and puts the cursor in search', async ({
+  test('Add recipe opens Explore and puts the cursor in search', async ({
     page
   }) => {
-    await page
-      .getByRole('button', { name: 'Add a recipe', exact: true })
-      .click()
+    await addRecipe(page).click()
     await expect(searchBox(page)).toBeFocused()
   })
 })

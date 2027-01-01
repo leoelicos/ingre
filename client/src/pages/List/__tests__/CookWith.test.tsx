@@ -2,7 +2,7 @@ import '@testing-library/jest-dom'
 import { fireEvent, screen, within } from '@testing-library/react'
 import {
   explore,
-  openSheet,
+  openExplore,
   region,
   renderList
 } from '../../../test/renderList'
@@ -17,7 +17,7 @@ const choose = (name: string) =>
   )
 const start = () => {
   renderList()
-  openSheet()
+  openExplore()
   browse()
   choose('Brown onion')
 }

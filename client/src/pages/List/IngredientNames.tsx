@@ -1,6 +1,6 @@
 import { useT } from '../../i18n'
 import type { FC } from 'react'
-import { IngredientPicture } from '../../components/IngredientPicture'
+import { IngredientDot } from '../../components/IngredientDot'
 import type { CopyLine } from '../../utils/balance/copies'
 import { useGuestList } from '../../utils/guests/GuestsContext'
 import { flaggedIngredientIds } from '../../utils/guests/guests'
@@ -12,7 +12,7 @@ export const nameChipClass = (_line: CopyLine): string =>
 
 /** Closed-row names: single-line ellipsis on mobile cards, wrapped metadata on desktop. */
 export const namesClass = (scroll: boolean): string =>
-  `col-span-2 m-0 min-w-0 list-none pb-3 pl-[4.5rem] pr-3 pt-0 font-sans text-xs leading-snug text-text-secondary desk:pl-[5rem] ${
+  `col-span-2 m-0 min-w-0 list-none pb-3 pl-10 pr-3 pt-0 font-sans text-xs leading-snug text-text-secondary desk:pl-10 ${
     scroll
       ? 'block overflow-hidden text-ellipsis whitespace-nowrap'
       : 'flex flex-wrap items-center'
@@ -60,7 +60,7 @@ export const IngredientNames: FC<{
             ].join(' ')}
           >
             <span className="inline-flex items-center gap-1 align-middle">
-              {line.item !== null && <IngredientPicture id={line.item.id} />}
+              {line.item !== null && <IngredientDot id={line.item.id} />}
               {displayName(line)}
             </span>
           </li>

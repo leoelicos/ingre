@@ -161,10 +161,20 @@ for (const colorScheme of ['light', 'dark'] as const) {
         page.getByRole('button', { name: 'Stop listening' })
       ).toHaveCount(0)
       await expect(note(page)).toBeVisible()
-      await expect(trigger).toBeFocused()
+      // The refusal note leaves the modal open, so focus stays inside it; closing the sheet
+      // returns focus to the header mic.
+      await expect(panel).toBeVisible()
+      await expect
+        .poll(() => panel.evaluate((el) => el.contains(document.activeElement)))
+        .toBe(true)
 
-      await dismiss(page).click()
+      await dismiss(page).focus()
+      await page.keyboard.press('Enter')
+      await expect(note(page)).toHaveCount(0)
+      await expect(panel).toBeFocused()
       await page.getByRole('button', { name: 'Close Voice commands' }).click()
+      await expect(panel).toHaveCount(0)
+      await expect(trigger).toBeFocused()
       await trigger.click()
       await expect(panel).toBeVisible()
       await expect(allow).toHaveCount(0)

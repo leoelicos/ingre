@@ -13,7 +13,7 @@ import {
   TONE_CLASSES,
   sectionTone
 } from '../../components/SectionTone/badgeTone'
-import { IngredientPicture } from '../../components/IngredientPicture'
+import { IngredientDot } from '../../components/IngredientDot'
 import { ADD_IN } from '../../utils/motion/micro'
 import type { BadgeTone } from '../../components/SectionTone/tones'
 import type { Chip, ChipGroup } from '../../utils/chips/chips'
@@ -105,7 +105,7 @@ const ChipToggle: FC<{ chip: Chip; view: ChipView; warning: string }> = ({
         }`}
       >
         <span className="inline-flex items-center gap-1 font-semibold">
-          {chip.item !== null && <IngredientPicture id={chip.item.id} />}
+          {chip.item !== null && <IngredientDot id={chip.item.id} />}
           {displayName(chip)}
         </span>{' '}
         <span className="font-sans text-xs tabular-nums text-text-secondary">

@@ -47,13 +47,14 @@ import {
   HiddenNote
 } from './Filters'
 import { Section, headingId } from './Section'
+import { SectionAction } from './SectionAction'
 import { sheetCloseId } from '../../components/Sheet'
 import type { FocusTarget } from './usePanel'
 import { useFocusAfterRender, usePanel } from './usePanel'
 
 export const INGREDIENTS_ID = 'ingredients'
 export const INGREDIENTS_HEADING_ID = headingId(INGREDIENTS_ID)
-/** The Extra sheet (#192), opened from "+ Pantry Item". */
+/** The Extra sheet (#192), opened from "Add pantry item" in the Ingredients header. */
 export const EXTRA_SHEET_ID = 'extra-sheet'
 
 /** Shown when there are no chips yet. */
@@ -216,11 +217,14 @@ export const REFRESH_ID = 'refresh'
 
 /**
  * The Ingredients section (#179, #182, #192): actions, filter, and the chips by category, each
- * a full-width row. Its header stays pinned while the list scrolls; the section is at least a
- * screen tall, so the header can always reach the top (that is when the FAB says "+ Pantry
- * Item"), and room at the bottom keeps the last row clear of the FAB.
+ * a full-width row. Its header stays pinned while the list scrolls, with "Add pantry item" at
+ * its end; the section is at least a screen tall, so the header can always reach the top.
  */
-export const Ingredients: FC<{ state: IngredientsState }> = ({ state }) => {
+export const Ingredients: FC<{
+  state: IngredientsState
+  /** "Add pantry item" in the header: opens the Extra sheet */
+  onAdd: () => void
+}> = ({ state, onAdd }) => {
   const t = useT()
   const { list, filter, setFilter } = state
   const [filterOpen, setFilterOpen] = useState(false)
@@ -240,11 +244,14 @@ export const Ingredients: FC<{ state: IngredientsState }> = ({ state }) => {
       summary={ingredientsSummary(list.chips)}
       sticky
       className="min-h-dvh"
+      action={
+        <SectionAction
+          label={t('ingredients.add')}
+          onPress={onAdd}
+        />
+      }
     >
-      <div
-        data-fab-clearance=""
-        className="flex flex-col gap-4 pb-36"
-      >
+      <div className="flex flex-col gap-4 pb-4">
         <ActionsRow label={t('ingredients.actions')}>
           <FilterButton
             panelId={FILTER_ID}

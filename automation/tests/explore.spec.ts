@@ -6,10 +6,10 @@ import {
   chevron,
   chip,
   closeSheet,
+  addRecipe,
   explore,
   openExtra,
   exploreRow,
-  fab,
   openExplore,
   pageTop,
   panel,
@@ -94,16 +94,16 @@ test.describe('Explore (#181)', () => {
     )
   })
 
-  test('opens from "+ Recipe" by keyboard; Escape closes it and focus goes back to the FAB (#192)', async ({
+  test('opens from "Add recipe" by keyboard; Escape closes it and focus goes back to Add recipe (#192)', async ({
     page
   }) => {
-    await fab(page).focus()
+    await addRecipe(page).focus()
     await page.keyboard.press('Enter')
     await expect(explore(page)).toBeVisible()
     await expect(searchBox(page)).toBeFocused()
     await page.keyboard.press('Escape')
     await expect(explore(page)).toHaveCount(0)
-    await expect(fab(page)).toBeFocused()
+    await expect(addRecipe(page)).toBeFocused()
   })
 
   test('keeps focus inside while open (#192)', async ({ page }) => {
@@ -199,7 +199,7 @@ test.describe('Explore (#181)', () => {
   }) => {
     await typeQuery(page, 'dahl')
     await closeSheet(page)
-    await expect(fab(page)).toBeFocused()
+    await expect(addRecipe(page)).toBeFocused()
     await openExplore(page)
     await expect(searchBox(page)).toHaveValue('dahl')
     expect(await rowNames(explore(page))).toEqual([DAHL])

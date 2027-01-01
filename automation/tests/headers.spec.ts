@@ -17,7 +17,7 @@ const outlineShadow = (row: Locator) =>
       : own
   })
 
-test('Ingredients and Recipes are plain headings with hairline dividers with no button or chevron (#181, #192)', async ({
+test('Ingredients and Recipes are plain headings with hairline dividers, an add action and no chevron (#181, #192)', async ({
   page
 }) => {
   await page.goto('/')
@@ -25,8 +25,15 @@ test('Ingredients and Recipes are plain headings with hairline dividers with no 
   for (const name of ['Ingredients', 'Recipes']) {
     const heading = page.getByRole('heading', { level: 2, name, exact: true })
     await expect(heading).toBeVisible()
-    await expect(heading.getByRole('button')).toHaveCount(0)
+    // Not an accordion: the only button opens the section's add sheet.
+    await expect(heading.getByRole('button')).toHaveCount(1)
+    const add = heading.getByRole('button', {
+      name: name === 'Recipes' ? 'Add recipe' : 'Add pantry item',
+      exact: true
+    })
+    await expect(add).toHaveAttribute('aria-haspopup', 'dialog')
     await expect(heading.locator('[aria-expanded]')).toHaveCount(0)
+    expect(await heading.locator('button svg').count()).toBe(0)
     const row = heading.locator('span').first()
     expect(await outlineShadow(row)).toBe('none')
     await expect(row).toHaveCSS('border-bottom-width', '1px')

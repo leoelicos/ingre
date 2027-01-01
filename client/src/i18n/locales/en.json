@@ -115,11 +115,12 @@
   },
   "ingredients": {
     "title": "Ingredients",
+    "add": "Add pantry item",
     "actions": "Ingredients actions",
     "sort": "Sort",
     "refresh": "Refresh",
     "filter": "Filter ingredients",
-    "empty": "Nothing on your list yet. Add recipes with + Recipe, or pantry items with + Pantry Item.",
+    "empty": "Nothing on your list yet. Add recipes with Add recipe, or pantry items with Add pantry item.",
     "refreshQuestion": "Reset every recipe to its original ingredients and 2 portions?",
     "summaryCrossed": "{{items}}, {{count}} crossed off",
     "usedIn": "Used in",
@@ -128,9 +129,10 @@
   },
   "recipes": {
     "title": "Recipes",
+    "add": "Add recipe",
     "actions": "Recipes actions",
     "filter": "Filter recipes",
-    "empty": "No recipes picked yet. Add some with + Recipe and they show here.",
+    "empty": "No recipes picked yet. Add some with Add recipe and they show here.",
     "picked": "{{recipes}} picked",
     "removed": "Removed {{title}}",
     "undo": "Undo",
@@ -183,12 +185,6 @@
     "unknown": "Not in our list, so not added: {{names}}",
     "needsModel": "To scan a photo, download the model first in Settings, under AI & Models. You can still type items.",
     "openModelSettings": "Open AI & Models settings"
-  },
-  "fab": {
-    "recipe": "Recipe",
-    "pantry": "Pantry Item",
-    "recipeLabel": "Add a recipe",
-    "pantryLabel": "Add a pantry item"
   },
   "sheet": {
     "close": "Close {{title}}"

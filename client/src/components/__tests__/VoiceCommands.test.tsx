@@ -199,12 +199,16 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
       const dismiss = screen.getByRole('button', {
         name: 'Dismiss microphone note'
       })
+      const sheet = screen.getByRole('dialog', { name: 'Voice commands' })
+      expect(sheet).toHaveFocus()
       await userEvent.click(dismiss)
       expect(screen.queryByText(/The microphone is blocked/)).toBeNull()
+      expect(sheet).toHaveFocus()
       expect(
         screen.getByRole('dialog', { name: 'Voice commands' })
       ).toBeInTheDocument()
       await closePanel()
+      await waitFor(() => expect(triggerButton()).toHaveFocus())
       await openPanel()
       expect(screen.queryByText(/The microphone is blocked/)).toBeNull()
       expect(
@@ -246,12 +250,16 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
       expect(
         screen.getByRole('button', { name: 'Allow microphone' })
       ).toBeInTheDocument()
-      fireEvent.blur(screen.getByRole('textbox', { name: 'Type a command' }), {
-        relatedTarget: screen.getByRole('button', {
-          name: 'Close Voice commands'
-        })
-      })
-      fireEvent.blur(screen.getByRole('textbox', { name: 'Type a command' }))
+      screen.getByRole('dialog', { name: 'Voice commands' }).focus()
+      await change('denied')
+      expect(
+        screen.getByRole('dialog', { name: 'Voice commands' })
+      ).toHaveFocus()
+      screen.getByRole('button', { name: 'Close Voice commands' }).focus()
+      await change('granted')
+      expect(
+        screen.getByRole('button', { name: 'Close Voice commands' })
+      ).toHaveFocus()
       await change('denied')
       expect(starts).toBe(0)
     })

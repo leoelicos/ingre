@@ -102,14 +102,18 @@ const SheetBody: FC<{
   setup: () => VoiceSetup
   postponed: boolean
   onNotNow: () => void
-  restoreFocus: () => void
-}> = ({ setup, postponed, onNotNow, restoreFocus }) => {
+}> = ({ setup, postponed, onNotNow }) => {
   const t = useT()
   const navigate = useNavigate()
   const explore = useExplore()
   const [allowed, setAllowed] = useState(false)
   const [typed, setTyped] = useState('')
   const [status, setStatus] = useState('')
+  // While the modal sheet is open, keep focus inside it without opening the mobile keyboard;
+  // closing returns it to the header mic.
+  const focusSheet = useCallback((): void => {
+    document.getElementById(VOICE_SHEET_ID)?.focus({ preventScroll: true })
+  }, [])
   const mic = useMicPermission()
   useEffect(() => {
     if (mic.denied && !mic.dismissed) denyMic()
@@ -130,34 +134,23 @@ const SheetBody: FC<{
       )
     )
   const voice = useVoiceCapture(run, setup)
-  const hadFocus = useRef(false)
   const previousDenied = useRef(mic.denied)
   useEffect(() => {
     if (previousDenied.current !== mic.denied) {
       previousDenied.current = mic.denied
-      if (hadFocus.current && document.activeElement === document.body)
-        restoreFocus()
+      const active = document.activeElement
+      // Touch does not always focus a button, and the dialog may take back lost focus.
+      if (active === document.body || active?.id === VOICE_SHEET_ID)
+        focusSheet()
     }
-  }, [mic.denied, restoreFocus])
+  }, [mic.denied, focusSheet])
   const submit = (event: FormEvent): void => {
     event.preventDefault()
     if (typed.trim() !== '') run(typed)
     setTyped('')
   }
   return (
-    <div
-      onFocus={() => {
-        hadFocus.current = true
-      }}
-      onBlur={(event) => {
-        if (
-          event.relatedTarget !== null &&
-          !event.currentTarget.contains(event.relatedTarget)
-        )
-          hadFocus.current = false
-      }}
-      className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-4 pb-2 pt-1 text-text"
-    >
+    <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-4 pb-2 pt-1 text-text">
       <p className="m-0 text-sm text-text-secondary">
         {t('voiceCommands.help')}
       </p>
@@ -202,7 +195,7 @@ const SheetBody: FC<{
           </div>
         ))}
       {voice.state.engine !== null && (
-        <MicDeniedNote restoreFocus={restoreFocus} />
+        <MicDeniedNote restoreFocus={focusSheet} />
       )}
       <form
         onSubmit={submit}
@@ -322,7 +315,6 @@ export const VoiceCommands: FC<{ setup?: () => VoiceSetup }> = ({
               setup={setup}
               postponed={postponed}
               onNotNow={handleNotNow}
-              restoreFocus={restoreFocus}
             />
           </Dialog>
         </Modal>

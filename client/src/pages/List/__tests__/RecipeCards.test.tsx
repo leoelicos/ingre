@@ -27,34 +27,22 @@ describe('Feature: Visual recipe cards in a responsive grid (A.9)', () => {
     window.history.pushState({}, '', '/')
   })
 
-  it('Scenario: a responsive grid of cards, each with a picture, a title and a one-tap add', () => {
-    cards()
+  it('Scenario: a responsive grid of cards, each with a title and a one-tap add, and no picture', () => {
+    const { container } = cards()
     const grid = screen.getByRole('list', { name: 'Recipe cards' })
     expect(grid.className).toMatch(/grid-cols-2/)
     expect(grid.className).toMatch(/sm:grid-cols-3/)
     const items = within(grid).getAllByRole('listitem')
     expect(items).toHaveLength(4)
+    expect(container.querySelectorAll('img')).toHaveLength(0)
     for (const [index, item] of items.entries()) {
       const recipe = recipes[index]!
-      const img = within(item).getByRole('presentation', { hidden: true })
-      expect(img).toHaveAttribute('src', `/recipes/${recipe.id}.svg`)
       expect(within(item).getByText(recipe.name)).toBeInTheDocument()
       expect(
-        within(item).getByRole('button', { name: `Add ${recipe.name} to list` })
+        within(item).getByRole('button', {
+          name: 'Add ' + recipe.name + ' to list'
+        })
       ).toBeInTheDocument()
-    }
-  })
-
-  it('Scenario: pictures lazy-load and reserve their space, so the layout does not shift', () => {
-    const { container } = cards()
-    const images = Array.from(container.querySelectorAll('img'))
-    expect(images).toHaveLength(4)
-    for (const img of images) {
-      expect(img).toHaveAttribute('loading', 'lazy')
-      expect(img).toHaveAttribute('decoding', 'async')
-      expect(img).toHaveAttribute('width')
-      expect(img).toHaveAttribute('height')
-      expect(img.parentElement?.className).toMatch(/aspect-/)
     }
   })
 
@@ -71,13 +59,6 @@ describe('Feature: Visual recipe cards in a responsive grid (A.9)', () => {
     expect(remove).toHaveAttribute('aria-pressed', 'true')
     fireEvent.click(remove)
     expect(onToggle).toHaveBeenCalledWith(recipes[1])
-  })
-
-  it('Scenario: a picture that fails to load falls back to the recipe initials', () => {
-    cards()
-    const img = document.querySelector('img')!
-    fireEvent.error(img)
-    expect(screen.getByTestId('card-fallback')).toBeInTheDocument()
   })
 
   it('Scenario: no axe violations', async () => {

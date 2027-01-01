@@ -8,6 +8,7 @@ import {
   chipOrder,
   chipToggle,
   explore,
+  addRecipe,
   exploreRow,
   groupOf,
   extraRegion,
@@ -18,7 +19,7 @@ import {
   setBox,
   sourceBox,
   closeSheet,
-  fab,
+  addPantryItem,
   openExplore,
   openExtra,
   toIngredients,
@@ -60,8 +61,12 @@ test.describe('ingredients-first page (#179)', () => {
     const top = async (l: Locator) => (await l.boundingBox())?.y ?? 0
     // stacked on the phone, side by side (same top) on desktop
     expect(await top(recipes)).toBeLessThanOrEqual(await top(ingredients))
+    // No accordions: the headings hold only the two add actions, and no disclosure controls.
     await expect(
       page.getByRole('heading', { level: 2 }).getByRole('button')
+    ).toHaveText(['Add recipe', 'Add pantry item'])
+    await expect(
+      page.getByRole('heading', { level: 2 }).locator('[aria-expanded]')
     ).toHaveCount(0)
     await expect(page.getByRole('button', { name: 'Home' })).toHaveCount(0)
     await expect(page.getByText(/At home|At the shop/)).toHaveCount(0)
@@ -205,7 +210,7 @@ test.describe('ingredients-first page (#179)', () => {
     expect(await groupOf(page, 'butter')).toBe('Frozen')
   })
 
-  test('Add an extra: "+ Pantry Item" opens Extra, Dairy tab, Butter (#182, #192)', async ({
+  test('Add an extra: "Add pantry item" opens Extra, Dairy tab, Butter (#182, #192)', async ({
     page
   }) => {
     await expect(
@@ -242,7 +247,7 @@ test.describe('ingredients-first page (#179)', () => {
     await expect(sourceBox(panel(page, 'Butter'), 'Extra')).toHaveValue('1')
   })
 
-  test('The Extra sheet: a press inside keeps it, Escape closes it back to the FAB (#192)', async ({
+  test('The Extra sheet: a press inside keeps it, Escape closes it back to Add pantry item (#192)', async ({
     page
   }) => {
     await openExtra(page)
@@ -250,7 +255,7 @@ test.describe('ingredients-first page (#179)', () => {
     await expect(extraRegion(page)).toBeVisible()
     await page.keyboard.press('Escape')
     await expect(extraRegion(page)).toHaveCount(0)
-    await expect(fab(page)).toBeFocused()
+    await expect(addPantryItem(page)).toBeFocused()
   })
 
   test('Recipe rows: one tap selects; flat, hairline divider, ticked, announced; no Add button', async ({
@@ -448,7 +453,7 @@ test.describe('ingredients-first page (#179)', () => {
     expect(await details.evaluate((el) => el.tagName)).toBe('BUTTON')
 
     await toIngredients(page)
-    await fab(page).focus()
+    await addPantryItem(page).focus()
     await page.keyboard.press('Enter')
     await expect(extraRegion(page)).toBeVisible()
     const tab = catalogueIn(page).getByRole('tab').first()
@@ -456,10 +461,10 @@ test.describe('ingredients-first page (#179)', () => {
     await page.keyboard.press('ArrowRight')
     await expect(catalogueIn(page).getByRole('tab').nth(1)).toBeFocused()
     await page.keyboard.press('Escape')
-    await expect(fab(page)).toBeFocused()
+    await expect(addPantryItem(page)).toBeFocused()
 
     await toTop(page)
-    await fab(page).press('Enter')
+    await addRecipe(page).press('Enter')
     const beef = exploreRow(page, 'Shaking beef')
     await beef.focus()
     await page.keyboard.press('Enter')
