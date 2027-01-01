@@ -111,7 +111,7 @@ export const ListPage: FC = () => {
   }
   return (
     <div className="mx-auto flex w-full max-w-layout px-gutter">
-      <PageMain className="flex min-w-0 flex-1 flex-col gap-6 pb-36 pt-4">
+      <PageMain className="flex min-w-0 flex-1 flex-col gap-6 pb-[calc(96px+env(safe-area-inset-bottom))] pt-4">
         <h1 className="sr-only">{t('list.title')}</h1>
         <div
           data-workspace=""

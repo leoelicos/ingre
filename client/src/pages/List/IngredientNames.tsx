@@ -8,12 +8,14 @@ import { displayName } from '../../utils/shopping/shoppingList'
 
 /** Inline ingredient text styling in --ink-secondary (replaces nested pill boxes). */
 export const nameChipClass = (_line: CopyLine): string =>
-  'inline-flex items-center font-sans text-sm font-normal leading-snug text-text-secondary'
+  'inline-flex items-center font-sans text-xs font-normal leading-snug text-text-secondary'
 
-/** Closed-row names: inline dot-separated text in --ink-secondary. */
+/** Closed-row names: single-line ellipsis on mobile cards, wrapped metadata on desktop. */
 export const namesClass = (scroll: boolean): string =>
-  `col-span-2 m-0 flex list-none items-center pb-3 pl-[4.5rem] pr-3 pt-0 desk:pl-[5rem] ${
-    scroll ? 'flex-nowrap overflow-x-auto' : 'flex-wrap'
+  `col-span-2 m-0 min-w-0 list-none pb-3 pl-[4.5rem] pr-3 pt-0 font-sans text-xs leading-snug text-text-secondary desk:pl-[5rem] ${
+    scroll
+      ? 'block overflow-hidden text-ellipsis whitespace-nowrap'
+      : 'flex flex-wrap items-center'
   }`
 
 /** A guest's allergen (#209): an outline in the danger/accent colour; the row's words say who and what. */
@@ -37,7 +39,6 @@ export const IngredientNames: FC<{
       aria-label={t('row.ingredientsIn', { title })}
       data-testid="ingredient-names"
       className={namesClass(scroll)}
-      {...(scroll ? { tabIndex: 0 } : {})}
     >
       {lines.map((line, index) => {
         const isMissing = flagged.has(line.ingredientId)
@@ -49,17 +50,16 @@ export const IngredientNames: FC<{
             data-guest-flag={isGuest ? 'true' : undefined}
             data-flagged={String(isMissing)}
             className={[
-              nameChipClass(line),
+              scroll ? 'inline' : nameChipClass(line),
               ...(index > 0
                 ? [
                     "before:mx-1.5 before:text-text-secondary before:content-['·']"
                   ]
                 : []),
-              ...(scroll ? ['shrink-0'] : []),
               ...(isMissing || isGuest ? [FLAGGED] : [])
             ].join(' ')}
           >
-            <span className="inline-flex items-center gap-1">
+            <span className="inline-flex items-center gap-1 align-middle">
               {line.item !== null && <IngredientPicture id={line.item.id} />}
               {displayName(line)}
             </span>

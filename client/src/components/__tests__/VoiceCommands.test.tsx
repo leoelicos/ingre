@@ -4,7 +4,8 @@ import {
   fireEvent,
   render,
   renderHook,
-  screen
+  screen,
+  waitFor
 } from '@testing-library/react'
 import { axe, toHaveNoViolations } from 'jest-axe'
 import userEvent from '@testing-library/user-event'
@@ -16,7 +17,12 @@ import { CROSSED_KEY, EXTRAS_KEY } from '../../utils/storage/shoppingState'
 import { parseStringSet, useStored } from '../../utils/storage/useStored'
 import { addExtraToStorage } from '../../utils/voice/addExtra'
 import { catalogue } from '../../utils/library/recipeLibrary'
-import { VoiceCommands, resultText } from '../VoiceCommands'
+import {
+  VOICE_DISMISSED_KEY,
+  VOICE_SHEET_ID,
+  VoiceCommands,
+  resultText
+} from '../VoiceCommands'
 
 expect.extend(toHaveNoViolations)
 
@@ -64,8 +70,11 @@ const show = (flag = true) => {
 const extras = (): unknown =>
   JSON.parse(localStorage.getItem('ingre.list.extras') ?? '[]')
 const status = () => screen.getByRole('status', { name: '' })
-const openPanel = () =>
-  userEvent.click(screen.getByRole('button', { name: 'Voice commands' }))
+const triggerButton = () =>
+  screen.getByRole('button', { name: 'Voice commands' })
+const openPanel = () => userEvent.click(triggerButton())
+const closePanel = () =>
+  userEvent.click(screen.getByRole('button', { name: 'Close Voice commands' }))
 const allow = async () => {
   await openPanel()
   await userEvent.click(
@@ -86,6 +95,39 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     expect(screen.queryByRole('button', { name: 'Voice commands' })).toBeNull()
   })
 
+  it('Scenario: closed by default, opens from header mic as a modal bottom sheet, and Escape restores focus', async () => {
+    show()
+    const trigger = triggerButton()
+    expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    expect(trigger).toHaveAttribute('aria-controls', VOICE_SHEET_ID)
+    expect(trigger).toHaveClass('h-11', 'w-11')
+    expect(screen.queryByRole('dialog')).toBeNull()
+
+    await openPanel()
+    const dialog = screen.getByRole('dialog', { name: 'Voice commands' })
+    expect(dialog).toBeInTheDocument()
+    expect(dialog).toHaveAttribute('id', VOICE_SHEET_ID)
+    expect(trigger).toHaveAttribute('aria-expanded', 'true')
+
+    // Button hierarchy inside the sheet
+    expect(
+      screen.getByRole('button', { name: 'Allow microphone' })
+    ).toHaveClass('bg-primary', 'text-on-primary')
+    expect(screen.getByRole('button', { name: 'Run command' })).toHaveClass(
+      'text-primary',
+      'border'
+    )
+    expect(screen.getByRole('button', { name: 'Not now' })).toHaveClass(
+      'bg-transparent',
+      'border-0'
+    )
+
+    await userEvent.keyboard('{Escape}')
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
+    expect(localStorage.getItem(VOICE_DISMISSED_KEY)).toBe('1')
+    expect(trigger).toHaveFocus()
+  })
+
   it('Scenario: the microphone is not used until the person allows it', async () => {
     show()
     await openPanel()
@@ -102,29 +144,22 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     ).toBeInTheDocument()
   })
 
-  it('Scenario: Not now removes the prompt and it stays away when reopened', async () => {
+  it('Scenario: Not now dismisses the sheet, persists dismissal, and keeps the prompt hidden when reopened', async () => {
     show()
     await openPanel()
     await userEvent.click(screen.getByRole('button', { name: 'Not now' }))
     expect(starts).toBe(0)
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
+    expect(localStorage.getItem(VOICE_DISMISSED_KEY)).toBe('1')
+    const trigger = triggerButton()
+    expect(trigger).toHaveFocus()
+    await openPanel()
     expect(
       screen.queryByRole('button', { name: 'Allow microphone' })
     ).toBeNull()
-    const trigger = screen.getByRole('button', { name: 'Voice commands' })
+    await closePanel()
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
     expect(trigger).toHaveFocus()
-    await openPanel()
-    await openPanel()
-    expect(
-      screen.queryByRole('button', { name: 'Allow microphone' })
-    ).toBeNull()
-    await userEvent.keyboard('{Escape}')
-    expect(screen.queryByRole('group', { name: 'Voice commands' })).toBeNull()
-    expect(trigger).toHaveFocus()
-    await userEvent.keyboard('{Escape}')
-    await userEvent.keyboard('{Enter}')
-    expect(
-      screen.getByRole('group', { name: 'Voice commands' })
-    ).toBeInTheDocument()
   })
 
   describe('Scenario: microphone permission changes', () => {
@@ -161,19 +196,15 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
         screen.queryByRole('button', { name: 'Stop listening' })
       ).toBeNull()
       expect(screen.getByText(/The microphone is blocked/)).toBeInTheDocument()
-      expect(
-        screen.getByRole('button', { name: 'Voice commands' })
-      ).toHaveFocus()
-      await userEvent.keyboard('{Tab}')
       const dismiss = screen.getByRole('button', {
         name: 'Dismiss microphone note'
       })
-      fireEvent.keyDown(dismiss, { key: 'Escape' })
+      await userEvent.click(dismiss)
       expect(screen.queryByText(/The microphone is blocked/)).toBeNull()
       expect(
-        screen.getByRole('group', { name: 'Voice commands' })
+        screen.getByRole('dialog', { name: 'Voice commands' })
       ).toBeInTheDocument()
-      await openPanel()
+      await closePanel()
       await openPanel()
       expect(screen.queryByText(/The microphone is blocked/)).toBeNull()
       expect(
@@ -206,18 +237,19 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
       screen.getByRole('button', { name: 'Run command' }).focus()
       await change('granted')
       await change('denied')
-      await openPanel()
+      await closePanel()
       await change('granted')
       await openPanel()
       await userEvent.click(screen.getByRole('button', { name: 'Not now' }))
-      await openPanel()
       await change('granted')
       await openPanel()
       expect(
         screen.getByRole('button', { name: 'Allow microphone' })
       ).toBeInTheDocument()
       fireEvent.blur(screen.getByRole('textbox', { name: 'Type a command' }), {
-        relatedTarget: screen.getByRole('button', { name: 'Voice commands' })
+        relatedTarget: screen.getByRole('button', {
+          name: 'Close Voice commands'
+        })
       })
       fireEvent.blur(screen.getByRole('textbox', { name: 'Type a command' }))
       await change('denied')
@@ -242,12 +274,11 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     expect(screen.getByLabelText('where')).toHaveTextContent('/#explore|pasta')
   })
 
-  it('Scenario: typing a command is the fallback, and unknown words change nothing', async () => {
+  it('Scenario: typing a command works with Enter and Run command, and unknown words change nothing', async () => {
     show()
     await openPanel()
     const box = screen.getByRole('textbox', { name: 'Type a command' })
-    fireEvent.change(box, { target: { value: 'go to profile' } })
-    await userEvent.click(screen.getByRole('button', { name: 'Run command' }))
+    await userEvent.type(box, 'go to profile{Enter}')
     expect(screen.getByLabelText('where')).toHaveTextContent('/profile|')
     fireEvent.change(box, { target: { value: 'dance' } })
     await userEvent.click(screen.getByRole('button', { name: 'Run command' }))
@@ -256,7 +287,7 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     expect(starts).toBe(0)
   })
 
-  it('Scenario: passes axe with the panel open', async () => {
+  it('Scenario: passes axe with the bottom sheet open', async () => {
     const { container } = show()
     await openPanel()
     expect(await axe(container)).toHaveNoViolations()
@@ -281,43 +312,24 @@ describe('Feature: Voice commands for search, add and navigation (A.15)', () => 
     expect(localStorage.getItem(EXTRAS_KEY)).toContain(milk.id)
   })
 
-  describe('Scenario: the control stays clear of the floating + button', () => {
-    /** A visual viewport whose height a test can change, announcing each change like a browser. */
-    class FakeViewport extends EventTarget {
-      height = 800
-      resizeTo(height: number) {
-        this.height = height
-        this.dispatchEvent(new Event('resize'))
-      }
-    }
-    const install = (viewport: FakeViewport | null) =>
-      Object.defineProperty(window, 'visualViewport', {
-        configurable: true,
-        value: viewport
-      })
-    const dock = () =>
-      screen
-        .getByRole('button', { name: 'Voice commands' })
-        .closest('[data-voice-commands]')
-
-    afterEach(() => install(null))
-
-    it('stays in the page flow below its button and scrolls into view', async () => {
-      install(null)
-      show()
-      expect(dock()).toHaveClass('flex-col', 'w-full', 'px-gutter', 'pb-4')
-      expect(dock()).not.toHaveClass('fixed')
-      await openPanel()
-      const panel = screen.getByRole('group', { name: 'Voice commands' })
-      expect(panel).toHaveClass('w-full', 'min-w-0')
-      expect(dock()).toHaveClass('pb-52')
-      expect(
-        screen.getByRole('textbox', { name: 'Type a command' })
-      ).toHaveClass('w-full', 'min-w-0')
-      const button = screen.getByRole('button', { name: 'Voice commands' })
-      expect(
-        button.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING
-      ).toBeTruthy()
-    })
+  it('Scenario: swipe down on the grab handle closes the sheet and persists dismissal', async () => {
+    show()
+    await openPanel()
+    const grip = document.querySelector('[data-sheet-grip]') as HTMLElement
+    expect(grip).not.toBeNull()
+    const pointer = (type: string, x: number, y: number) =>
+      fireEvent(
+        grip,
+        Object.assign(new Event(type, { bubbles: true }), {
+          clientX: x,
+          clientY: y,
+          pointerId: 1
+        })
+      )
+    pointer('pointerdown', 200, 100)
+    pointer('pointermove', 200, 230)
+    pointer('pointerup', 200, 230)
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
+    expect(localStorage.getItem(VOICE_DISMISSED_KEY)).toBe('1')
   })
 })

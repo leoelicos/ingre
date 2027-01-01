@@ -68,7 +68,9 @@ const ChipCheck: FC<{ crossed: boolean }> = ({ crossed }) => (
   <span
     aria-hidden="true"
     data-testid="chip-check"
-    className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-[5px] border-2 border-current text-xs font-bold"
+    className={`inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-[5px] border-2 text-xs font-bold motion-safe:transition-colors motion-safe:duration-150 ${
+      crossed ? 'border-primary text-primary' : 'border-current'
+    }`}
   >
     {crossed ? '✓' : ''}
   </span>
@@ -94,12 +96,12 @@ const ChipToggle: FC<{ chip: Chip; view: ChipView; warning: string }> = ({
       aria-label={[chipLabel(chip, amount), warning]
         .filter((part) => part !== '')
         .join('. ')}
-      className="flex min-h-[44px] min-w-0 flex-1 cursor-pointer items-center gap-2 rounded-l-pill py-1 pl-3 pr-1 text-left data-[disabled]:cursor-default data-[focus-visible]:focus-ring"
+      className="flex min-h-[52px] min-w-0 flex-1 cursor-pointer items-center gap-3 rounded-l-pill py-2 pl-3 pr-1 text-left data-[disabled]:cursor-default data-[focus-visible]:focus-ring"
     >
       <ChipCheck crossed={chip.crossed} />
       <span
-        className={`flex flex-col leading-tight ${
-          chip.crossed ? 'line-through' : ''
+        className={`flex min-w-0 flex-col leading-tight motion-safe:transition-opacity motion-safe:duration-150 ${
+          chip.crossed ? 'line-through opacity-50' : 'opacity-100'
         }`}
       >
         <span className="inline-flex items-center gap-1 font-semibold">
@@ -116,7 +118,7 @@ const ChipToggle: FC<{ chip: Chip; view: ChipView; warning: string }> = ({
 
 /** What every chip shares: a pill with no fill, so it sits on whatever is behind it. */
 const CHIP_BASE =
-  'flex items-center gap-1 border-b border-hairline bg-transparent py-0.5'
+  'flex min-h-[54px] items-center gap-1 border-b border-hairline [border-bottom-color:var(--border-row-hairline)] bg-transparent py-1'
 
 /** A chip's depth: a small raised platform that sinks in once crossed off. */
 export const chipDepth = (crossed: boolean): string =>
@@ -138,7 +140,7 @@ export const chipClass = (
 
 /** The chevron: flat inside the raised chip; it turns while its panel is open. */
 const CHEVRON =
-  'm-1 flex min-h-[36px] min-w-[36px] items-center justify-center rounded-control text-text-secondary data-[focus-visible]:focus-ring'
+  'm-0.5 flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-control text-text-secondary data-[focus-visible]:focus-ring'
 
 /** A chip and its chevron, coloured by its current category. */
 const ChipItem: FC<{ chip: Chip; view: ChipView }> = ({ chip, view }) => {

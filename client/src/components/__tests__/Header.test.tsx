@@ -3,6 +3,7 @@ import { render, screen, within } from '@testing-library/react'
 import { MockedProvider } from '@apollo/client/testing'
 import { MemoryRouter } from 'react-router-dom'
 import { AuthProvider } from '../../utils/auth/AuthContext'
+import { ExploreProvider } from '../../utils/explore/ExploreContext'
 import { addFontAwesome } from '../../utils/addFontAwesome'
 import { Header, LOGO_TEXT } from '../Header'
 
@@ -66,5 +67,24 @@ describe('Header (#164, #192)', () => {
       'pt-[var(--safe-top)]',
       'bg-bg'
     )
+  })
+
+  it('shows the minimal 44x44 voice commands mic button beside the profile avatar when enabled', async () => {
+    localStorage.setItem('ingre.flags', '["voicecommands"]')
+    render(
+      <MockedProvider>
+        <MemoryRouter>
+          <AuthProvider>
+            <ExploreProvider>
+              <Header />
+            </ExploreProvider>
+          </AuthProvider>
+        </MemoryRouter>
+      </MockedProvider>
+    )
+    const mic = await screen.findByRole('button', { name: 'Voice commands' })
+    expect(mic).toHaveClass('h-11', 'w-11')
+    expect(screen.getByRole('banner')).toHaveClass('z-chrome')
+    localStorage.clear()
   })
 })

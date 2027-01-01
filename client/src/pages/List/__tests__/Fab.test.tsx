@@ -1,5 +1,11 @@
 import '@testing-library/jest-dom'
-import { fireEvent, render, renderHook, screen } from '@testing-library/react'
+import {
+  act,
+  fireEvent,
+  render,
+  renderHook,
+  screen
+} from '@testing-library/react'
 import {
   disconnected,
   fakeObserver,
@@ -7,7 +13,13 @@ import {
   margins,
   resetObserver
 } from '../../../test/observer'
-import { FAB_ROOT_MARGIN, Fab, fabMode, useFabMode } from '../Fab'
+import {
+  FAB_COLLAPSE_SCROLL,
+  FAB_ROOT_MARGIN,
+  Fab,
+  fabMode,
+  useFabMode
+} from '../Fab'
 import type { FabMode } from '../Fab'
 
 afterEach(resetObserver)
@@ -72,4 +84,34 @@ describe('Feature: The FAB (#192)', () => {
       expect(pressed).toEqual([mode])
     }
   )
+
+  it('collapses to a 56x56 circle past 60px scroll while keeping its accessible name', () => {
+    Object.defineProperty(window, 'scrollY', { configurable: true, value: 0 })
+    render(
+      <Fab
+        mode="recipe"
+        onPress={() => undefined}
+      />
+    )
+    const button = screen.getByRole('button', { name: 'Add a recipe' })
+    expect(button).toHaveAttribute('data-collapsed', 'false')
+    expect(button).toHaveClass('px-5')
+
+    Object.defineProperty(window, 'scrollY', {
+      configurable: true,
+      value: FAB_COLLAPSE_SCROLL + 10
+    })
+    act(() => {
+      window.dispatchEvent(new Event('scroll'))
+    })
+    expect(button).toHaveAttribute('data-collapsed', 'true')
+    expect(button).toHaveClass('w-14', 'h-14')
+    expect(button).toHaveAccessibleName('Add a recipe')
+
+    Object.defineProperty(window, 'scrollY', { configurable: true, value: 0 })
+    act(() => {
+      window.dispatchEvent(new Event('scroll'))
+    })
+    expect(button).toHaveAttribute('data-collapsed', 'false')
+  })
 })

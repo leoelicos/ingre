@@ -91,6 +91,13 @@ module.exports = {
       outlineWidth: {
         3: '3px'
       },
+      zIndex: {
+        content: 'var(--z-content)',
+        chrome: 'var(--z-chrome)',
+        fab: 'var(--z-fab)',
+        scrim: 'var(--z-scrim)',
+        sheet: 'var(--z-sheet)'
+      },
       /* #192: the bottom sheet slides up, the modal and the FAB label fade in */
       keyframes: {
         'sheet-in': {
